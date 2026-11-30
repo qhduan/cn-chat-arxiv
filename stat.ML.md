@@ -2,832 +2,1192 @@
 
 | Ref | Title | Summary |
 | --- | --- | --- |
-| [^1] | [Sliding-Window Detection of Hidden Regimes under Stochastic Switching](https://arxiv.org/abs/2611.34905) | 该论文证明了对随机切换的隐藏状态过程，滑动窗口内发生状态切换时错误概率恰好为 1/2，由此得到解码错误的上界为单状态错误率与切换率贡献之和。 |
-| [^2] | [The Look-Elsewhere Effect in Searches for New Physics: from Classical Methods to Machine Learning](https://arxiv.org/abs/2611.34888) | 本综述系统回顾了对撞机新物理搜索中的“观察别处效应”（LEE），涵盖基于Davies与Gross-Vitells的经典统计修正框架，并讨论了“别处”定义的模糊性以及机器学习搜索中隐含的后选择偏差等尚未解决的现代挑战。 |
-| [^3] | [Provably Efficient Offline Discounted Reinforcement Learning under Recursive Entropic Risk](https://arxiv.org/abs/2611.34840) | 本文提出了首个在递归熵风险度量下离线强化学习的可证明高效算法 ERM-VI-LCB，并给出匹配的样本复杂度上下界，同时覆盖风险厌恶与风险追求两种情形。 |
-| [^4] | [Conditional Independence Graph Learning from Dependent Data Via Time-Delay Embedding](https://arxiv.org/abs/2611.34616) | 提出一种基于时滞嵌入的时域方法，将相依时间序列的条件独立图估计转化为多属性随机向量图估计问题，突破了以往频域方法仅适用于短程相依数据的限制，可同时处理短程相依和长程相依的高维平稳多元高斯时间序列。 |
-| [^5] | [Global Convergence of Second-Order Methods for Physics-Informed Neural Networks in the Overparameterized Limit](https://arxiv.org/abs/2611.34452) | 本文首次为物理信息神经网络训练中的正则化牛顿法和Gauss-牛顿法建立了全局收敛理论，证明了在过参数化极限下训练动力学以显式速率概率收敛到确定性极限方程的解。 |
-| [^6] | [Change Point Detection with Generative Models](https://arxiv.org/abs/2611.34228) | 该论文提出利用生成模型对时间序列窗口进行数据增广，突破了基于窗口的变点检测中“样本量瓶颈”的根本局限，显著提升了变点检测的准确性与质量。 |
-| [^7] | [Cell-Type-Specific Expression Is Hard to Predict from Bulk, but It Is Still Useful](https://arxiv.org/abs/2611.34166) | 该论文通过推导闭式精度界从理论上解释了为何从bulk RNA数据预测细胞类型比例容易而预测细胞类型特异性表达困难，并证明尽管CTSE难以估计，对其进行目标性反卷积在非小细胞肺癌总生存期预测中仍具有预后价值。 |
-| [^8] | [Accelerated Proximal Gradient Methods for Multiobjective Optimization over Probability Measures via Hilbert-Space Lifting](https://arxiv.org/abs/2611.34073) | 本文提出基于希尔伯特空间提升的多目标Wasserstein近端梯度方法（MWPG）及其加速版本（MWAPG），通过隐式Wasserstein梯度步求解概率测度上KL散度的Pareto多目标优化问题，并提供严格的离散时间收敛保证。 |
-| [^9] | [Asymptotically Efficient Finite Impulse Response System Identification without Noise Knowledge](https://arxiv.org/abs/2611.34039) | 提出了一类无需噪声分布先验知识的自适应估计器（eMLE与epMLE），通过核密度估计和一致性初始估计的残差来近似似然函数，在未知或重尾噪声下实现了有限脉冲响应系统辨识的渐近有效性。 |
-| [^10] | [BReD: Block Replay Dithering for Stable Low-Bit EMA Optimizer States](https://arxiv.org/abs/2611.33951) | 提出 BReD 方法，通过将确定性种子重放与分块共享抖动值相结合的块重放抖动技术，减少 EMA 优化器状态迭代量化中的舍入偏差并控制舍入方差，从而解决误差累积问题、稳定大规模训练。 |
-| [^11] | [A Graphical Criterion for Linear Causal Bounds](https://arxiv.org/abs/2611.33950) | 本文针对每个混杂组件最多含两个隐藏原因的因果图，给出了判断尖锐边界能否通过求解单个线性规划得到的充分必要条件，并实现了Python包partialid以计算高效的方式获得尖锐边界。 |
-| [^12] | [CondUQ: Calibrated Conditional Uncertainty Quantification Using Distribution Matching](https://arxiv.org/abs/2611.33939) | 该论文提出 condUQ 方法，通过将误差模型条件化于可观测因素（如输入质量和运行条件）进行分布匹配，在不修改甚至黑盒的现有系统之上实现准确可靠的条件不确定性量化。 |
-| [^13] | [Correlation-Aware Evidential Fusion for Trusted Multi-View Classification](https://arxiv.org/abs/2611.33900) | 提出了相关性感知证据融合框架CAFE，通过显式建模视图间的相关性，避免重复计算冗余证据、强化互补信息，从而提升可信多视图分类的性能和不确定性估计的校准质量。 |
-| [^14] | [Certifying a Sufficient Gaussian Dependence Regime for Learned Weighted FDR Control](https://arxiv.org/abs/2611.33892) | 该论文提出利用参考观测认证单侧高斯检验的充分相依性条件，使学习得到的加权Benjamini-Hochberg程序在满足该条件时能严格控制错误发现率（FDR），并给出了匹配的极小极大样本量界。 |
-| [^15] | [RHOPE: LLM-Augmented Adaptive Experimental Design with Complex Contextual Information](https://arxiv.org/abs/2611.33767) | 该论文提出RHOPE框架，利用大语言模型将复杂上下文信息转化为代理结果，将有限批次自适应实验设计形式化为后验马尔可夫决策过程，并通过样本增强与决策前预观察代理结果两种方式提升估计精度和分配决策效果。 |
-| [^16] | [Understanding Double Descent through Universal Compression](https://arxiv.org/abs/2611.33759) | 该论文提出以通用压缩的全新理论视角解释深度学习中的双下降现象，将最大似然超额测试损失的上界分解为近似与偏移项、极小极大批次遗憾、先验代价和MLE与贝叶斯差距四个可解释的组成部分。 |
-| [^17] | [Learning to Infer: Statistical Inference through Meta Learning](https://arxiv.org/abs/2611.33742) | 该论文将统计决策理论与元学习相结合，提出残差循环深度集合网络架构，使神经网络能从模拟任务中学习推断规则并无需参数更新地应用于新数据，同时为学习到的规则建立了渐近有效性、模型选择一致性和高维变量选择等频率学派统计保证。 |
-| [^18] | [How Many Sources, Not Just How Many Problems: Planning the Precision of LLM Evaluations from Earlier Results](https://arxiv.org/abs/2611.33622) | 该论文提出利用试点数据或早期评估结果，结合经典设计效应与组内相关系数，在正式评估前预测当评估预算集中于更少来源时LLM评估分数标准差的增幅，从而事先规划评估的精度。 |
-| [^19] | [Improved Sample Complexity of Robust Reinforcement Learning with KL Uncertainty Sets](https://arxiv.org/abs/2611.33592) | 本文针对基于KL散度不确定性集的鲁棒强化学习，给出了更紧致且完备的样本复杂度上下界，填补了以往结果中的差距，并将下界覆盖范围扩展到完整的不确定性水平区间。 |
-| [^20] | [Amortizing Exact Orthogonality: Drift-Triggered Restoration for Orthogonal Fine-Tuning](https://arxiv.org/abs/2611.33589) | 该论文提出 RTOFT 方法，用一阶更新 W(I+S) 取代逐步构造正交变换，仅在漂移 ‖S‖₂ 超过容差 τ 时才通过极分解恢复精确正交性，从而以漂移触发的方式摊销正交微调的计算开销。 |
-| [^21] | [Adversarial Bandit Convex Optimization with $d^{3/2}\sqrt{n}$ Regret](https://arxiv.org/abs/2611.33531) | 本文提出一种带高斯探索的在线牛顿步算法，将对抗性赌博机凸优化的遗憾上界从 $\widetilde O(d^{5/2}\sqrt n)$ 改进为 $\widetilde O(d^{3/2}\sqrt n)$，匹配了此前被猜想的最优速率，并将极小极大遗憾确定到 $d^{1/6}$ 因子以内。 |
-| [^22] | [On the Impact of Extra Information in Bandit Learning: More is Not Always Merrier](https://arxiv.org/abs/2611.33479) | 该研究揭示了一个反直觉现象：在随机老虎机学习中，额外信息可能使UCB算法的遗憾变差而非改善，并提出了一种能为广泛类别老虎机算法可证明地保证“非退化性”的元算法。 |
-| [^23] | [Differentially Private Policy Optimization in Linear MDPs with Adversarial Rewards](https://arxiv.org/abs/2611.33469) | 本文针对具有未知转移和自适应对抗性奖励的线性MDP，提出了一种结合批量化PPO与乐观策略评估的差分隐私策略优化算法，在联合差分隐私下同时保护轨迹与奖励数据，并实现了保留 $\widetilde{O}\left(K^{3/4}\right)$ 主导项的高概率遗憾界。 |
-| [^24] | [PAC Learning to Sample: On Computational Aspects of Language Generation](https://arxiv.org/abs/2611.33464) | 该论文将PAC学习框架与极限语言生成模型相结合，首次为语言生成任务提供了关于样本复杂度和时间复杂度的定量保证。 |
-| [^25] | [Centered Kernel Distance: Dimension-Free Error Bounds for Comparing Neural Representations](https://arxiv.org/abs/2611.33447) | 本文提出中心核距离（CKD）这一神经表征相似性度量，证明其存在无偏估计量且估计误差以 1/M + 1/N 的速度衰减，同时收敛速率与实验条件空间维度无关，从而克服了表征相似性估计中的维度灾难。 |
-| [^26] | [Gaussian priors from nonlinear PDEs with the semiclassical approximation](https://arxiv.org/abs/2611.33400) | 本文提出利用半经典近似，通过在稳定解附近展开非线性PDE的变分能量或积分平方残差来构造高斯先验，从而将贝叶斯不确定性量化的概率数值方法拓展到非线性偏微分方程领域。 |
-| [^27] | [Evaluating Ensemble Methods for Algorithmic Stability Under Data Perturbations](https://arxiv.org/abs/2611.33375) | 本文揭示了集成方法对分类器稳定性的双面效应：子装袋可显著提升不稳定分类器的稳定性，但会破坏本已稳定的分类器，其有限装袋引入的蒙特卡洛噪声可通过膨胀argmax方法缓解。 |
-| [^28] | [Two Timescales of Forgetting in Fine-tuning of Language Models: Fast Behavioral Suppression and Slow Representational Drift](https://arxiv.org/abs/2611.33302) | 本研究通过在随机层次模型上预训练并用受限规则子集微调transformer，发现语言模型微调中的遗忘具有两个时间尺度——表面行为被快速抑制，而支撑该行为的潜在表征则以缓慢漂移的方式逐渐丢失。 |
-| [^29] | [B-SLIM: BART Sparse Linear Interactions Model for Heterogeneous Treatment Effects](https://arxiv.org/abs/2611.33246) | 提出B-SLIM半参数因果推断模型，将灵活的BART预后建模与经全局-局部收缩先验正则化的稀疏线性治疗效应组件（含主效应和交互效应）相结合，兼顾模型灵活性、治疗效应可解释性以及对治疗效应调节因子的直接推断能力。 |
-| [^30] | [A Causal Energy Prior for Learning Directed Acyclic Graphs](https://arxiv.org/abs/2611.33225) | 提出了局部-全局能量先验（LGE），通过结合局部结构差异（结构汉明距离）与因果差异（结构干预距离）构建DAG上的吉布斯分布，使贝叶斯DAG学习能够编码干预沿路径传播的因果信息，并量化了数据在先验部分错误时对先验的修正能力。 |
-| [^31] | [The Symmetry Budget: How Much Group Structure Should a Network Architecture Assume?](https://arxiv.org/abs/2611.33169) | 该论文提出“对称性预算”概念，在一个精确可解模型中以闭式形式推导出有限样本超额风险，证明当数据仅具有近似对称性时，网络架构中的中间对称性绑定程度永远不会严格最优。 |
-| [^32] | [Wavelet determinantal samplers: Optimal approximation rates adapting to regularity](https://arxiv.org/abs/2611.29992) | 该论文构造了基于小波的行列式点过程采样器，在流形与几何图上对线性统计量实现了 n^{1-2s/m} 阶的方差缩减，且该逼近速率能够自适应于观测量的 Hölder/Sobolev 正则性。 |
-| [^33] | [Out-of-the-Box Tabular Foundation Models for Bayesian Optimization in Materials Discovery](https://arxiv.org/abs/2611.12491) | 该论文证明 TabPFN 和 TabICL 等表格基础模型可以作为开箱即用的代理模型，在材料发现的贝叶斯优化中媲美高斯过程等传统方法，无需核函数选择或任务特定训练。 |
-| [^34] | [Compatible Likelihoods for Flow Matching on Manifolds](https://arxiv.org/abs/2610.31981) | 该论文针对黎曼流匹配中基于似然的目标可能产生推离数据分布的速度场这一失败模式，提出“相容性”概念刻画似然目标的有效性，并进一步设计了一种基于指数族的新型目标，既满足相容性又仅支持紧流形上可行的速度。 |
-| [^35] | [Gaussian Approximation of Besov Functions for Logistic Classification on Manifolds](https://arxiv.org/abs/2610.27022) | 该论文针对紧致光滑流形上的正则化逻辑斯蒂分类，借助常数线性依赖预测器上确界范数的Bernstein型不等式得到无需有界贝叶斯假设的快速预言机不等式，并通过多带宽高斯核积分算子的带符号组合与实插值方法，构造出同时利用内在维度与目标正则性且无饱和现象的Besov函数高斯逼近。 |
-| [^36] | [Federated Community Detection in Bipartite Networks](https://arxiv.org/abs/2610.25997) | 提出FLICKER与BiFLICKER方法，在原始数据不可共享的联邦环境下实现了二部网络的谱估计与社区检测，并提供了非渐近收敛与误聚类率的理论保证。 |
-| [^37] | [Minimax estimation of the pseudo-spectral gap of continuous Markov chains, with applications to empirical concentration bounds](https://arxiv.org/abs/2610.20007) | 本文提出了紧致连续状态空间马尔可夫链伪谱隙的首个极小极大最优估计器，结合 Bernstein 不等式推导出经验集中不等式，并据此在无需伪谱隙先验知识的情况下，为马尔可夫奖励老虎机问题给出了具有接近独立同分布情形遗憾界的 UCB 算法。 |
-| [^38] | [Extreme Binary Classification: Extreme Value Theory for Extreme Constraint on False Negative](https://arxiv.org/abs/2610.09984) | 本文提出“极端二分类”新问题，并基于极值理论设计了阈值自适应方法与基于置换检验的特征选择程序，使分类器的假负类率以快于 $1/N_1$ 的速率趋近于零，实验表现优于最先进方法。 |
-| [^39] | [Conformal Prediction and Conditional Coverage for Tabular Foundation Models](https://arxiv.org/abs/2609.34887) | 该论文提出C-USIM方法，一种无需额外训练或推理、可处理多模态预测的轻量级最高预测密度分割共形预测技术，为表格基础模型提供有限样本边际覆盖有效性保证，并显著改善条件覆盖和分组覆盖精度。 |
-| [^40] | [Online Non-Monotone DR-Submodular Maximization Matching the Offline $0.401$ Factor](https://arxiv.org/abs/2609.02145) | 该论文首次在对抗性在线设置下实现了非单调DR-次模最大化与非离线算法相同的0.401最优近似比，通过用加权在线学习器替代离线箱约束步骤并结合精确非对称平衡定理，在决策后全信息值预言机模型下达到次线性近似遗憾。 |
-| [^41] | [Improved Quantum Algorithms for Reinforcement Learning Under a Generative Model](https://arxiv.org/abs/2608.02826) | 本文将标准值迭代与量子均值估计、量子最大值查找等量子子程序相结合，提出了求解有限时域和无限时域折扣MDP近似最优策略的新量子算法，其查询复杂度优于以往工作并接近已有的量子下界。 |
-| [^42] | [Can Tabular In-Context Learners Generalize to Biomolecular Property Prediction?](https://arxiv.org/abs/2606.31126) | 本文评估了TabPFN和TabICL等表格基础模型能否作为小样本场景下的数据高效预测器泛化到生物分子性质预测任务，发现在ProteinGym上TabPFN3-ESMC600M与领先的监督方法具有竞争力并取得最低MSE，但Kermut在Spearman相关性上仍更强，且在更难的划分设置下性能明显下降。 |
-| [^43] | [Human-Centered Learning Mechanics: Observable Entropy Control under Protected-Risk Constraints](https://arxiv.org/abs/2605.22940) | 本文建立了在任务、风险与干预约束分离设定下的熵调控学习理论，通过噪声校准的对数行列式泛函导出精确谱力公式、可观测/预测零空间速度分解、标量反馈系数完整区间，以及多受保护风险下的极小极大可行性证书与锥投影公式，实现受保护风险约束下的可观测熵控制。 |
-| [^44] | [Guiding Multi-Objective Genetic Programming with Description Length Improves Symbolic Regression Solutions](https://arxiv.org/abs/2605.22374) | 该论文提出将描述长度（DL）和分数贝叶斯因子（FBF）作为遗传编程符号回归中原则性的选择与搜索准则，以缓解过拟合和结构膨胀，从而提升解的泛化性能。 |
-| [^45] | [Coreset-Induced Conditional Velocity Flow Matching](https://arxiv.org/abs/2605.12951) | 该论文提出CCVFM生成模型，通过熵Sinkhorn核心集构建闭式代理源替代分层整流流中内部流的高斯噪声源，使条件速度规律成为无需神经采样器即可采样的闭式高斯混合，并只需轻量级校正流即可完成训练。 |
-| [^46] | [Reinforcement Learning from Human Feedback: A Statistical Perspective](https://arxiv.org/abs/2604.02507) | 本综述首次系统地从统计学视角梳理了RLHF框架，将其核心组成部分（监督微调、奖励建模与策略优化）与BTL模型、潜效用估计、主动学习、实验设计和不确定性量化等经典统计概念联系起来。 |
-| [^47] | [BayesFlow 2: Multi-Backend Amortized Bayesian Inference in Python](https://arxiv.org/abs/2602.07098) | BayesFlow 2是一个支持多种深度学习后端的通用Python库，通过摊销贝叶斯推断实现对后验分布、似然和比率的快速估计，解决了传统贝叶斯方法在复杂模型和大数据集上的计算瓶颈。 |
-| [^48] | [Concentration Inequalities for Exchangeable Tensors and Matrix-valued Data](https://arxiv.org/abs/2601.20152) | 该论文在可交换性条件下为张量内积与序贯矩阵和等结构化加权和建立了 Hoeffding 与 Bernstein 型集中不等式，以最优常数恢复了已知结果并改进了矩阵组合和的偏差项常数，为多因子响应模型估计与固定设计草图方法提供了新的分析工具。 |
-| [^49] | [CoDeQ: Compression with a Dead-Zone Quantizer for Differentiable Joint Pruning--Quantization](https://arxiv.org/abs/2512.12981) | 该论文提出CoDeQ，通过可学习的死区量化器将剪枝与量化统一在同一训练框架中，以死区宽度控制逐层稀疏度并支持可学习的混合精度位宽，在单一全局压缩系数下联合优化权重与压缩参数，从而省去辅助分配流程和大量超参数调优。 |
-| [^50] | [Debiased Inference via Posterior Corrections for High-Dimensional Regression](https://arxiv.org/abs/2512.09257) | 该论文提出一种新颖的去偏方法，通过校正整个贝叶斯后验分布的偏差并建立新的Bernstein-von Mises定理，使高维回归中基于稀疏先验的后验分布具备频率学派有效性，其可信集可作为有效置信集。 |
-| [^51] | [Fixed Points and Envelope Dynamics on Credal Hyperspaces](https://arxiv.org/abs/2510.04769) | 本文证明了信度集超空间中包含单调且豪斯多夫连续的自映射在完备格的信度序区间上存在可由迭代求得的最小与最大不动点，并为随时间变化的更新族构造了界定所有容许轨迹的上下包络动力学。 |
-| [^52] | [Statistical Inference for Differentially Private Stochastic Gradient Descent](https://arxiv.org/abs/2507.20560) | 本文首次建立了随机化子采样规则下SGD的渐近性质并将其扩展到DP-SGD，证明了其渐近方差可分解为统计、采样和隐私诱导三个分量，并提出了代入法和随机缩放法两种构建有效置信区间的方法。 |
-| [^53] | [Stability Regularized Cross-Validation](https://arxiv.org/abs/2505.06927) | 该论文提出了一种嵌套 k 折交叉验证方案，通过最小化标准交叉验证误差与经验假设稳定性的加权和来选择超参数，并证明了由此得到的泛化界，显示在信噪比较低的场景下该方法对测试误差的改善最为显著。 |
-| [^54] | [Structural transfer learning of non-Gaussian DAG.](http://arxiv.org/abs/2310.10239) | 本文提出了一种用于非高斯有向无环图的结构迁移学习方法，通过引入新颖的DAG结构相似度度量并利用不同相似性水平的辅助DAG的信息，能够显著提高目标研究中的DAG重构效果。 |
-| [^55] | [Externally Valid Policy Choice.](http://arxiv.org/abs/2205.05561) | 本文研究了外部有效的个性化治疗策略的学习问题。研究表明，最大化福利的治疗策略对于实验和目标人群之间的结果分布变化具有鲁棒性。通过开发新的方法，作者提出了对结果和特征变化具有鲁棒性的策略学习方法，并强调实验人群内的治疗效果异质性对策略普适性的影响。 |
+| [^1] | [Local Matters: Calibration Requirements in Online Conformal Forecasting](https://arxiv.org/abs/2611.37953) | 本文提出局部校准要求（LCR）指出ACI在局部运营窗口和分布突变下预测区间仍会反复失效，并据此提出局部自适应保形推断（LACI）来改进在线保形预测的局部可靠性。 |
+| [^2] | [Agnostic Online Learning with Reliable Abstention](https://arxiv.org/abs/2611.37947) | 该论文首次在对抗性注入模型下研究了不可知在线学习，提出了对具有有界括号数的函数类在面对疏忽型和自适应型对手时，能同时保证次线性超额误分类误差与次线性弃权误差的在线算法。 |
+| [^3] | [Curvature-Matched Exploration: High-Probability $\widetilde{O}(\sqrt{dT})$ Regret for Adversarial Linear Bandits on the Euclidean Ball](https://arxiv.org/abs/2611.37836) | 本文提出一种曲率匹配探索算法，使欧氏球上的对抗性线性老虎机以高概率实现 $\widetilde{O}(\sqrt{dT})$ 的遗憾界，同时每轮仅需 $O(d)$ 的时间与内存。 |
+| [^4] | [Universality of certifiably 1-Lipschitz ReLU networks](https://arxiv.org/abs/2611.37762) | 本文证明在逐层权重矩阵范数不超过1的约束下，普通ReLU网络即可在紧集上一致逼近所有维度的1-Lipschitz向量值映射，无需特殊激活函数或架构，且该证明已在Lean 4中通过形式化验证。 |
+| [^5] | [Disagreeing for All the Wrong Reasons](https://arxiv.org/abs/2611.37730) | 该论文证明集成成员间分歧所携带的额外错误信息受与集成规模倒数成正比的量约束，即成员越多虽越易区分状态，但分歧作为错误识别信号的价值反而随之衰减。 |
+| [^6] | [Policy Learning via Active Preference Collection with Applications to AI Prompt Routing](https://arxiv.org/abs/2611.37600) | 本文提出了一种基于成对偏好反馈的主动学习框架，通过按不确定性自适应采样比较和构建鲁棒决策策略，在模型可能误设的情况下实现了极小极大最优的遗憾保证，并成功应用于从有限人类偏好反馈中为不同任务选择最佳AI模型的提示路由。 |
+| [^7] | [When is simple target encoding optimal? Moment exactness for sparse categorical features, and the limits of estimating their information](https://arxiv.org/abs/2611.37578) | 该论文证明：当类别特征满足可交换性（目标率与类别出现频次无关）时，匹配前两阶矩的 beta 先验使简单目标编码在低频类别上恰为贝叶斯最优，但矩检验表明 23 个真实特征中有 21 个违反该假设，此时最优先验须从多出现一次的类别中估计。 |
+| [^8] | [TokAudit: Auditing What Extra Capacity Buys in Time-Series Tokenizers](https://arxiv.org/abs/2611.37477) | 提出TokAudit框架，通过噪声重放将时序分词器额外容量带来的重建误差改善分解为状态分量与噪声相关分量，发现容量增加的增益主要源于噪声相关部分，且输出方差增大甚至可能恶化单次采样的状态误差。 |
+| [^9] | [Calibration in Context: A Case Study with Score Decompositions](https://arxiv.org/abs/2611.37445) | 该研究通过分数分解案例表明，仅关注校准误差可能掩盖整体预测性能的大幅下降，并提出基于保序回归及其线性插值的重校准方法，在不损失校准效果的前提下提升预测性能。 |
+| [^10] | [Comments on "Surrogate Modeling for Bayesian Optimization Beyond a Single Gaussian Process"](https://arxiv.org/abs/2611.37423) | 本文指出EGP-TS贝叶斯优化方法的核心理论证明存在多个问题而无法成立，原作者的修订版也未能解决这些问题，导致其所有遗憾界限的证明（包括并行设置）均失效。 |
+| [^11] | [MD-BED: Coordinating Multiple Designers in Bayesian Experimental Design](https://arxiv.org/abs/2611.37272) | 该论文提出了多设计者贝叶斯实验设计（MD-BED）这一新范式，研究多个设计者在去中心化执行、仅依赖本地历史的条件下如何协调实验选择，并通过信息论协调差距形式化了个体策略可能集体获取冗余信息的问题。 |
+| [^12] | [A fairness threshold is not a portable standard: a statistical protocol for auditing algorithmic decisions about people in places](https://arxiv.org/abs/2611.37270) | 本文提出了一个基于贝叶斯差异度量BFair的六步审计协议，用于在结果地理聚集且位置携带受保护身份信息的场景下，对算法决策进行严谨的公平性审计。 |
+| [^13] | [B-Fair - A Bayesian spatial individual fairness framework](https://arxiv.org/abs/2611.37218) | 该论文提出了B-Fair框架，将受保护属性建模为潜在的随机空间过程并把不确定性传递到最终估计中，首次在个体层面实现了考虑空间依赖性的贝叶斯算法公平性评估。 |
+| [^14] | [Learning Sufficient Extensions of Linear Causal Abstractions](https://arxiv.org/abs/2611.37190) | 该论文提出了最小充分扩展的概念与RSE算法，在仅有低层因果图和部分抽象变量、缺乏高层次数据的条件下，能够学习保证因果充分性且无冗余变量的线性因果抽象。 |
+| [^15] | [The $t$-spacing test for a spiked tensor](https://arxiv.org/abs/2611.37188) | 本文研究了无需已知噪声水平的 $t$-间距检验在尖峰张量信号检测中的功效，证明其漏检概率可被非中心 Student 分布精确界定并按 $\lambda^2$ 指数衰减，且当维度 $d$ 增大时功效趋近于已知方差检验的最优速率下界。 |
+| [^16] | [Bottleneck strata for bounds on probabilities of causation from combined experimental and observational data](https://arxiv.org/abs/2611.37116) | 提出一种基于信息瓶颈的分层方法，通过组合实验与观察数据，为因果概率提供有效且尽可能窄的边界，并从理论上刻画了边界宽度损失与条件互信息之间的关系。 |
+| [^17] | [Anytime-Valid Model Evaluation with Selective Queries: Top-K Identification and Target Qualification](https://arxiv.org/abs/2611.37108) | 本文提出PACE序贯评估框架，通过凸锥投影构造能消除问题效应的检验收益并借助e-process投注进行假设检验，实现了任意时刻统计有效的Top-K模型识别与目标模型资格判定，并通过选择性查询策略大幅降低评估成本。 |
+| [^18] | [Symmetry Slippage in Equivariant ML: Creation, Computation, and Corrections](https://arxiv.org/abs/2611.36912) | 本文首次系统研究了等变机器学习中“对称性滑移”现象（即实际实现的对称性与规定对称性不符），通过子架构分解框架识别了三种无意产生滑移的机制，并在九个研究领域中发现该现象，同时探讨了其估计与修正方法。 |
+| [^19] | [A Majorization-Minimization Algorithm for Robust Clustering under the L$_2$E Criterion](https://arxiv.org/abs/2611.36817) | 本文提出一种基于极大-极小化（MM）原理的高效优化算法，将L₂E稳健估计准则成功应用于聚类，无需手动修剪数据或调节超参数即可实现稳健的多变量聚类。 |
+| [^20] | [svylearn: Design-consistent statistical learning, calibration, and inference for complex surveys](https://arxiv.org/abs/2611.36783) | svylearn是一个R包，通过按初级抽样单元划分数据、在训练折内进行加权学习与超参数调优、以及嵌套折外重新校准，为复杂概率调查样本提供设计一致的统计学习、概率校准与有效的不确定性量化。 |
+| [^21] | [Revive What Pays: Evidence-Weighted Net-Gain Revival for Mini-Batch k-Means](https://arxiv.org/abs/2611.36708) | 该论文将小批量k均值中的中心“复活”决策视为不确定性下的决策问题，通过对估计值按证据强度向总体收缩（Gamma-Poisson速率、经验贝叶斯成本比、精度加权Paule-Mandel先验对数收益），并采用后验中位数作为判据，仅当分裂的预测收益很可能超过移除的预测成本时才移动中心，从而克服了现有基于成本规则对小型或年轻聚类估计不可靠的问题。 |
+| [^22] | [Unsupervised learning of physical concepts via causal representation learning](https://arxiv.org/abs/2611.36683) | 该论文提出了首个专为物理系统设计的对比式因果表征学习框架，证明了在标准实验设计条件即可满足的前提下物理潜在因果变量的可识别性，并在从经典力学到量子场论的多种系统中验证了其有效性。 |
+| [^23] | [How many dimensions do networks need? A minimum description length approach](https://arxiv.org/abs/2611.36674) | 本文提出利用黎曼梯度下降最大化贝叶斯后验来推断双曲空间图嵌入，并借助最小描述长度（MDL）原则自动选择最优维度，在D>2时能准确恢复合成图的真实维度，且计算时间少于现有最先进算法。 |
+| [^24] | [On the use of missing data indicators and pattern submodels in prediction problems with partially observed predictors](https://arxiv.org/abs/2611.36653) | 该论文系统比较了缺失数据指示变量法与模式子模型法在预测变量部分缺失的二元结局临床预测中的表现，阐明了其与完整病例建模的理论联系，并通过模拟实验将其与单一及多重插补方法的预测性能进行了对比评估。 |
+| [^25] | [Bayesian Neural Factor Copula Model for Spatial Data](https://arxiv.org/abs/2611.36610) | 该论文提出贝叶斯神经因子copula（BNFC）模型，将潜因子建模为由均匀随机变量和空间位置驱动的神经网络，使因子效应能在强度、形状和符号上随空间变化，同时保留一维积分的可计算性并能逼近任意因子分布。 |
+| [^26] | [Neural Network Operators, Shape Properties, Iteration and Associated Markov Chains](https://arxiv.org/abs/2611.36527) | 该论文通过递归平均构造保持对称性、单调性和单位分解性质的紧支撑核来生成神经网络算子，证明其导数可用有限差分表示从而保持单调性与高阶凸性，并利用不可约、非周期、可逆的有限马尔可夫链的平稳分布，对归一化算子迭代的极限及唯一不变概率测度给出了显式刻画和概率解释。 |
+| [^27] | [Minimax Optimal Regret Bound for Adversarial MDPs with Unknown Transitions](https://arxiv.org/abs/2611.36511) | 该论文提出了首个以高概率达到 $\widetilde O(H\sqrt{SAT})$ 后悔界的算法，解决了在老虎机反馈下具有对抗性损失和未知转移的表格MDP在线学习中长期存在的与下界之间的差距。 |
+| [^28] | [Outputs Converge Faster than Hidden States in Trained Deep ResNets](https://arxiv.org/abs/2611.36345) | 该论文证明了在凸损失下，训练后的深度ResNet的输出以 $1/L+1/\sqrt{LM}+D/(LM)$ 的速率收敛到无限宽深极限，解决了Chaintron、Chizat和Maass的上界猜想，并指出基于损失Hessian诱导的几何度量比欧氏距离更适合刻画这种收敛。 |
+| [^29] | [Navigating the Boolean Hypercube: Sharpness-Aware Minimization Directly in Discrete Loss Landscapes](https://arxiv.org/abs/2611.36343) | 提出 Hamming-SAM——首个原生运行在布尔超立方体上的锐度感知优化器，用 k 比特汉明球取代欧几里得球并配合贪心上升与位翻转下降，直接在离散损失地形中最小化锐度以提升二值神经网络的泛化能力，并给出由离散交互海森矩阵刻画的近似保证与收敛界。 |
+| [^30] | [Proxy-Manifold-Guided Denoising for Training-Free Adaptation of VLMs](https://arxiv.org/abs/2611.36237) | 该论文提出源独立域适应（SIDA）框架，主张将VLM预测优化与下游分类器训练解耦，并通过代理流形引导去噪实现免训练的视觉语言模型适应。 |
+| [^31] | [Sharp Dimension-Dependent Rates for Gaussian Mixtures with an Unknown Common Covariance](https://arxiv.org/abs/2611.36146) | 该论文精确刻画了高斯位置混合中未知共同协方差的统计代价，证明混合测度与协方差的极小极大最优估计速率分别为 1∧(d/n)^(1/(4k)) 和 1∧(d/n)^(1/(2k))，且由单一估计量无对数损失地同时实现，无需任何分离条件或最小混合权重假设。 |
+| [^32] | [A unified interpretable choice modelling framework with non-linear utility functions](https://arxiv.org/abs/2611.36136) | 本文提出了一个由系数函数、聚合函数、概率函数和损失函数四个组件构成的通用可解释选择建模框架，展示了梯度提升能够建模完全可解释的非线性系数，从而将参数线性模型与混合机器学习-离散选择模型统一起来。 |
+| [^33] | [Latent Class Concept Bottleneck Models](https://arxiv.org/abs/2611.36090) | 提出潜类概念瓶颈模型（LC-CBM），将概念建模为依赖输入的乘积伯努利分布混合，从而实现精确的似然和精确的贝叶斯干预，使概念纠正能够有效传播到相关概念，并在多个数据集上达到与基线相当或更优的准确率和最有效的干预效果。 |
+| [^34] | [Minimal Confidence Interval for heavy-tailed means](https://arxiv.org/abs/2611.36050) | 该论文通过放松anytime要求并采用组合论证，构造了与样本量无关的重尾均值置信区间，其宽度达到最优阶 $(\log(1/\delta)/n)^{\min\{1/2,\,\epsilon/(1+\epsilon)\}}$ 且渐近匹配理论下界。 |
+| [^35] | [EPR-NF: Simulation-Free Learning of Non-Equilibrium Energy Landscapes with Self-Bootstrapping Normalizing Flows](https://arxiv.org/abs/2611.35996) | 提出EPR-NF，一种基于自举归一化流的无模拟方法，可直接从给定漂移场学习高维随机系统的非平衡能量景观，并通过结合自采样EPR损失与HJB残差的增强损失显著提升精度。 |
+| [^36] | [EngressionTS: Turning Deep Time Series Models into Probabilistic Forecasters](https://arxiv.org/abs/2611.35695) | 提出EngressionTS通用框架，将engression分布学习方法与深度时间序列架构相结合，使标准深度学习模型无需分布假设、显式分位数估计或额外校准阶段，即可直接输出概率预测区间。 |
+| [^37] | [Releasing Low-Carbon Concrete Mixes on Model Predictions: A Case Study of Miscalibration at the Selected Mix and of Release Protocols with a Guaranteed Failure Rate](https://arxiv.org/abs/2611.35497) | 该论文通过案例研究揭示了依据高斯过程预测挑选低碳混凝土配合比会系统性地选中强度被高估的配合比，并提出基于加权共形预测的放行协议，在不假设模型正确的情况下也能在有限样本内保证放行失效率有上界。 |
+| [^38] | [Generalization of Sharpness-Aware Minimization with Interpolating Neural Networks](https://arxiv.org/abs/2611.35400) | 本文利用算法稳定性框架，为插值神经网络中的锐度感知最小化（SAM）建立了避免维度依赖因子的泛化误差界，证明当网络宽度足够大时全批次SAM的泛化差距可控。 |
+| [^39] | [Selective Inference for Shapley-Based Feature Selection in Nonlinear Regression Models: A Loss-Reduction Approach](https://arxiv.org/abs/2611.35326) | 本文针对非线性回归中基于Shapley值的特征选择提出了选择性推断方法，通过将特征重要性得分表示为响应变量的二次型并利用二次不等式刻画选择事件，推导出精确的条件检验以实现有效的统计推断。 |
+| [^40] | [Testing Homogeneity of Conditional Distributions: A $U$-Statistic Based on Flow Matching](https://arxiv.org/abs/2611.35320) | 该论文提出一种基于流匹配向量场的 U 统计量检验方法，将条件分布相等性检验转化为条件矩约束检验，可处理多变量响应与协变量且协变量分布不同的情形，并在原假设下具有渐近标准正态性。 |
+| [^41] | [Flat oceans: vast convex invariance at the end of training](https://arxiv.org/abs/2611.35280) | 本文发现并刻画了“平坦海洋”——参数空间中网络输出保持不变的大型高维凸区域，并提出了一种在多项式时间内运行、基于简单线性代数的构造性方法，可精确描述训练末期出现的广阔不变区域。 |
+| [^42] | [Conf-Guard: Dynamic Multi-Turn Jailbreak Detection with Conformal Guarantees](https://arxiv.org/abs/2611.35088) | 提出Conf-Guard框架，通过动态追踪对话中演变的标量分数并在超过阈值时终止对话来检测多轮越狱攻击，同时提供无分布假设的保形保证。 |
+| [^43] | [The Geometry of Multiclass Classification: From Primal-Dual Probability Coordinates to Euclidean Realization](https://arxiv.org/abs/2611.35070) | 本文揭示了独热—softmax—交叉熵框架的几何结构，证明概率分布与相对logits构成Legendre对偶的耦合描述，其中方向决定类别决策、半径控制预测集中程度，从而将概率坐标与神经网络的欧几里得特征空间统一起来。 |
+| [^44] | [The Dynamics of Spectral Bias in Operator Learning](https://arxiv.org/abs/2611.34988) | 该论文的核心发现是：算子学习中的谱偏差本质上由训练更新核的特征基决定而非波数基——误差沿核的小特征值方向收缩，光滑激励下所有线性与非线性模型都呈现高波数方向的谱偏差，而白噪声激励下线性模型可完全学到算子、非线性模型则在与训练样本耦合相关的慢方向上残留误差。 |
+| [^45] | [A Kernel Framework for Linear Operator Equations](https://arxiv.org/abs/2611.31626) | 该论文提出了一个统一的再生核希尔伯特空间框架，将带非局部项或异质约束的线性算子方程的求解归结为单个线性系统，并借助Nyström近似降低大规模配置点问题的计算成本。 |
+| [^46] | [The Value of Labels in Data Selection for Least Squares](https://arxiv.org/abs/2611.28169) | 该论文量化了最小二乘数据选择中“看到标签”的价值：仅用特征的最优选择者最坏情况超额损失率为 $d\kappa/n$，而利用标签可将主导常数改善至 $d\kappa/2$，即在低维（$d\le4$）情形下标签恰好带来两倍的收益。 |
+| [^47] | [Elliptic Sampling: Optimal Interpolant Schedules for Gaussians and Beyond](https://arxiv.org/abs/2611.18542) | 该论文提出了一种基于复化ODE轨迹解析性质的插值调度设计新框架，通过保角映射精确求解得到由雅可比椭圆函数参数化的保方差椭圆调度族，并结合Zolotarev最优有理函数逼近构建了能根据目标分布条件数自适应优化的新采样算法Zoloflow。 |
+| [^48] | [A Sensitivity Framework for Assessing External Validity](https://arxiv.org/abs/2611.16242) | 该论文提出了一个基于优化的部分识别敏感性分析框架，使研究者能够在站点数量有限的条件下，借助灵活的仿射参数限制（如效应层级原则）评估实验结果的外部有效性，并针对由此产生的估计量开发了新的去偏方法。 |
+| [^49] | [Sharp Covering-Number Bounds for Feedforward ReLU Networks via Parameter Symmetries](https://arxiv.org/abs/2611.15300) | 本文完整刻画了ReLU网络的参数对称性（正通道缩放与通道置换），证明商化这些对称性可得到紧致的覆盖数上界——指数从参数量S降至S-H并再除以置换因子G，且匹配下界证实了该界的最优性。 |
+| [^50] | [Poisson Super Learning For Survival And Competing Risks On A Discretized Time Scale](https://arxiv.org/abs/2611.03256) | 该论文提出泊松超级学习器，利用分段常数风险模型与泊松似然的对应关系，通过泊松元学习器几何式组合候选风险学习器，实现右删失数据下可扩展的生存与竞争风险预测。 |
+| [^51] | [Learning without relearning physical symmetry: an SO(3)-equivariant convolutional network (CNN) on the sphere](https://arxiv.org/abs/2610.23821) | 本文提出了一种专为HEALPix球面像素化设计的SO(3)等变卷积神经网络，利用可操纵滤波器、平行移动和自旋加权特征实现可证明的精确等变性，使网络无需消耗训练数据来学习物理对称性。 |
+| [^52] | [Reconstruction-Aware Distribution Matching for Inverse Problems with Unpaired Data](https://arxiv.org/abs/2610.06297) | 该论文在基于分布匹配的非配对前向算子估计中引入清晰图像一侧的重建比较——要求真实退化图像经可微即插即用算法重建后的分布匹配清晰图像分布——从而约束那些仅靠测量分布匹配几乎无法约束、却被逆问题试图恢复的被抑制成分，使算子估计更可靠地服务于逆问题求解。 |
+| [^53] | [PACE: Plug-and-Play Contextual Embedding for Feature Screening with Pretrained Tabular Foundation Models](https://arxiv.org/abs/2609.23574) | PACE通过在特征打分规则前插入冻结的预训练表格基础模型编码器，将特征扩展为高维上下文表示，从而以极小的额外成本显著提升高维表格数据的特征筛选效果和下游预测性能。 |
+| [^54] | [TabPFN-3.5: Technical Report](https://arxiv.org/abs/2609.17895) | TabPFN-3.5 是一款新的旗舰表格基础模型，在标准及非独立同分布、多模态、高基数、宽表等实际表格任务上全面超越 TabPFN-3 和现有基线，并提供了速度提升最高 3 倍的 TabPFN-3.5-Fast 和增强多模态能力的 TabPFN-3.5-Plus 变体。 |
+| [^55] | [Econometrics with Pre-Trained Embeddings for Unstructured Data](https://arxiv.org/abs/2607.17378) | 本文针对经济学家使用预训练深度学习模型提取嵌入向量作为协变量这一流行做法，提供了理论基础，并提出“可迁移性”等充分条件，以解决预训练模型跨任务适用性不明和嵌入函数识别困难这两大问题。 |
+| [^56] | [Accelerated Mixing Time of Randomized Hamiltonian Monte Carlo](https://arxiv.org/abs/2607.12902) | 本文证明了理想化随机化哈密顿蒙特卡洛在均匀、三角、指数等广泛的对数凹积分时间分布下，对满足 Talagrand 不等式的对数凹目标具有加速混合保证，总期望积分时间仅为 $(1/\sqrt{\alpha})\log(1/\varepsilon)$ 量级。 |
+| [^57] | [Decision-calibrated prediction sets for robust power system operations](https://arxiv.org/abs/2606.02081) | 该论文提出决策校准的条件多变量预测集作为电力系统鲁棒调度的不确定性集，通过两步框架将集合位置与形状的似然学习同集合大小校准相分离，避免了传统覆盖率校准导致集合过大和运行成本升高的问题。 |
+| [^58] | [The Complexity Router: Cost-Aware Foundation Model Deployment for Time Series Forecasting](https://arxiv.org/abs/2605.24381) | 提出一种推理前的“复杂度路由器”，仅依据谱熵、变异系数、季节自相关和趋势强度四个历史特征，将每条时间序列分配给基础模型或轻量级专门模型，在保持甚至提升预测精度的同时大幅降低基础模型的推理成本。 |
+| [^59] | [TabPFN-3: Technical Report](https://arxiv.org/abs/2605.13986) | TabPFN-3在合成数据上预训练，将表格基础模型的最先进性能扩展至百万行规模数据集，以单次前向传播在速度和精度上全面超越调优后的梯度提升树等基线模型，并将优势拓展至时间序列、关系型和表格文本数据。 |
+| [^60] | [Fit CATE Once: Model-Assisted Randomization Tests Without Sample Splitting](https://arxiv.org/abs/2605.09116) | 该论文提出了一种无需样本分割的模型辅助随机化检验方法，通过从残差化结果的协方差结构中估计无符号CATE，成功结合了随机化检验的有效推断能力与灵活处理效应模型捕捉效应异质性的能力。 |
+| [^61] | [Active Multiple-Prediction-Powered Inference](https://arxiv.org/abs/2605.08429) | 提出AM-PPI方法，在统一部署预算下将每个实例分配给成本适宜的多个预测器子集、按残差不确定性采样金标准标签并重新加权预测以最小化方差，从而实现无偏且渐近有效的置信区间。 |
+| [^62] | [Random Matrix Theory of Early-Stopped Gradient Flow: A Transient BBP Scenario](https://arxiv.org/abs/2604.18450) | 该论文建立了早停梯度流的随机矩阵理论，将学习过程刻画为一次瞬态的BBP相变——即孤立信号特征值短暂地从噪声体谱中分离、随后在过拟合阶段被重新吞没，从而解释了训练中信号先显现后被淹没的普遍现象。 |
+| [^63] | [Amortizing Maximum Inner Product Search with Learned Support Functions](https://arxiv.org/abs/2603.08001) | 本文提出摊销式MIPS方法，利用“MIPS值函数是键集合的支撑函数”这一关键洞察，训练两个互补的神经网络——回归支撑函数的SupportNet和直接回归最优键的KeyNet——来直接预测MIPS的解，从而摊销重复求解的计算成本。 |
+| [^64] | [Rich Insights from Cheap Signals: Efficient Evaluations via Tensor Factorization](https://arxiv.org/abs/2603.02029) | 该论文提出一种基于张量分解的统计模型，先用廉价自动评分数据预训练提示与生成模型的潜在表示，再通过少量人工标注进行校准对齐，从而实现样本高效、对自动评分器质量鲁棒的细粒度模型评估。 |
+| [^65] | [Efficient Targeted Maximum Likelihood Estimators for Two-Phase Design Problems](https://arxiv.org/abs/2602.24131) | 该论文在随机粗化假设下，基于两阶段设计数据的半参数理论，回顾了广义耙式估计与IPCW-TMLE等现有方法，并提出了一类新的基于TMLE框架的估计量以提升估计效率。 |
+| [^66] | [Privacy Amplification Persists under Unlimited Synthetic Data Release](https://arxiv.org/abs/2602.04895) | 本文证明对于线性生成器，即使发布无限数量的合成记录，隐私放大效应依然存在，从而突破了以往放大保证仅在模型维度远超发布记录数的渐近情形下才成立的限制。 |
+| [^67] | [Deep classifier kriging for probabilistic spatial prediction of air quality index](https://arxiv.org/abs/2512.23474) | 提出深度分类器克里金（DCK）这一无分布假设的深度学习框架，结合非参数数据融合机制，实现对非高斯AQI场的高精度概率空间预测。 |
+| [^68] | [Provably Efficient Sample Complexity for Robust CMDP](https://arxiv.org/abs/2511.07486) | 本文针对鲁棒约束马尔可夫决策过程（RCMDP），通过引入将剩余效用预算纳入状态的增广状态空间并据此提出鲁棒约束价值迭代方法，首次建立了可证明高效的样本复杂度保证。 |
+| [^69] | [Conformal Inference for Open-Set and Imbalanced Classification](https://arxiv.org/abs/2510.13037) | 该论文针对开集与高度不平衡分类提出了新的保形预测方法，通过引入检验新标签的保形 p 值以及优先稀有类的选择性样本划分方案，在仅假设可交换性的条件下保证边际覆盖率，并显著提升预测集的有效性。 |
+| [^70] | [GyroSwin: 5D Surrogates for Gyrokinetic Plasma Turbulence Simulations](https://arxiv.org/abs/2510.07314) | 本文提出GyroSwin，首个可扩展的5D神经代理模型，通过将层次化视觉Transformer扩展至5维来建模非线性回旋动理学等离子体湍流模拟，捕捉降阶模型忽略的物理现象，并准确估计湍流热输运。 |
+| [^71] | [Predictively Oriented Posteriors](https://arxiv.org/abs/2510.01915) | 本文提出了一种新的统计原则——预测导向后验分布，它以预测能力为核心来表达不确定性，能够收敛到预测最优的模型平均，在预测意义上优于经典和广义贝叶斯方法，并能根据模型误设程度自适应调整，在不发生误设时向真实模型集中，在存在误设时稳定为体现不可约减不确定性的非退化分布。 |
+| [^72] | [Alternative Graph Neural Networks: Synergizing GEV Models and Deep Learning for Travel Mode Choice Modeling](https://arxiv.org/abs/2509.07123) | 该论文提出备选图神经网络（Alt-GNNs），通过“备选图”结构在神经网络架构中显式编码选择备选方案之间的依赖关系，将GEV模型（多项Logit、嵌套Logit等）与深度学习统一融合，用于出行方式选择建模。 |
+| [^73] | [Asymptotically exact variational flows via involutive MCMC kernels](https://arxiv.org/abs/2506.02162) | 本文提出了一种从对合MCMC核构建免调参、渐近精确变分流的通用方法，其核心是把对合MCMC核表示为可逆保测度的迭代随机函数系统，由此得到三个具有可证明全变差收敛性的新变分族，且所需理论假设显著弱于MixFlows等现有方法。 |
+| [^74] | [Strategic Classification with Randomised Classifiers](https://arxiv.org/abs/2502.01313) | 该论文提出让学习者承诺并公开一个分类器上的分布、在每次预测时随机采样分类器，证明了最优随机化分类器不劣于最优确定性分类器，给出了其严格更优的充分条件，并将改进归因于混合分类器阻止策略性博弈的三种机制。 |
+| [^75] | [Class flipping for uplift modeling and Heterogeneous Treatment Effect estimation on imbalanced RCT data](https://arxiv.org/abs/2412.10009) | 该论文提出了一种通过翻转部分记录类别值来应对不均衡RCT数据的新方法，用于增益建模和异质处理效应估计，该方法既不会扭曲预测效应，也无需额外校准。 |
+| [^76] | [The Price of Failure Risk: Clipped Barrier Policy Gradients with Convex Regularization](https://arxiv.org/abs/2411.19193) | 提出截断势垒策略梯度框架，将截断水平 m 解释为失败风险的“价格”，证明训练价值可精确分解为失败前效用、余量成本与价格×风险三部分，并在凸正则化下实现了总体训练流的指数收敛。 |
+| [^77] | [Conditional regression for the Nonlinear Single-Variable Model](https://arxiv.org/abs/2411.09686) | 本文提出了一种针对非线性单变量组合模型的条件回归估计方法，通过响应切片和局部主成分分析克服了高维预测变量下的维度灾难。 |
+| [^78] | [On the Heavy-Tailed Theory of Stochastic Gradient Descent for Deep Neural Networks](https://arxiv.org/abs/1912.00018) | 本文挑战了SGD梯度噪声服从高斯分布的传统假设，基于广义中心极限定理指出梯度噪声实际收敛于重尾的α稳定分布，并据此提出用Lévy运动驱动的SDE来分析深度神经网络中的SGD这一新理论框架。 |
+| [^79] | [Robust Fitted-Q-Evaluation and Iteration under Sequentially Exogenous Unobserved Confounders.](http://arxiv.org/abs/2302.00662) | 提出了一种在顺序外源未观察到的混淆因素下的强健策略评估和优化方法，使用正交化的强健Fitted-Q迭代，并添加了分位数估计的偏差校正。 |
 
 # 详细
 
-[^1]: 随机切换下隐藏状态的滑动窗口检测
+[^1]: 局部性至关重要：在线保形预测中的校准要求
 
-    Sliding-Window Detection of Hidden Regimes under Stochastic Switching
+    Local Matters: Calibration Requirements in Online Conformal Forecasting
 
-    [https://arxiv.org/abs/2611.34905](https://arxiv.org/abs/2611.34905)
+    [https://arxiv.org/abs/2611.37953](https://arxiv.org/abs/2611.37953)
 
-    该论文证明了对随机切换的隐藏状态过程，滑动窗口内发生状态切换时错误概率恰好为 1/2，由此得到解码错误的上界为单状态错误率与切换率贡献之和。
+    本文提出局部校准要求（LCR）指出ACI在局部运营窗口和分布突变下预测区间仍会反复失效，并据此提出局部自适应保形推断（LACI）来改进在线保形预测的局部可靠性。
 
     
 
-    滑动窗口平均是估计隐藏状态切换过程（如隐马尔可夫模型）当前状态的一种简单方法。较长的窗口能平均掉更多噪声，但更可能包含一次状态切换，问题在于这种切换的代价有多大。我们分析了将最近 m 个观测值的平均值归入最近状态均值的解码器。对于两个具有条件独立、随机有序观测的状态，窗口内发生的一次切换（对其位置和方向进行均匀平均后）恰好以 1/2 的概率导致分类错误。因此，对于任意平稳切换律，错误概率至多为 $\bar P(m)+\bar s(m-1)/2$，其中 $\bar P(m)$ 是平稳加权的单状态错误率，$\bar s$ 是切换率。在马尔可夫切换下，通过时间反演可以证明：只要窗口内最旧状态与当前状态不同，该窗口就会以恰好 1/2 的概率被错误分类，而与窗口内切换次数无关……
+    本文强调了局部校准要求（LCR）对于用于实时、风险感知决策支持的概率预测模型的重要意义。我们首先形式化了概率预测模型校准要求的不同粒度层次，并从这些要求的角度分析了现有模型。我们表明，虽然自适应保形推断（ACI）满足全局校准要求，但它仅在有限程度上满足LCR，尤其是在突然的分布偏移情况下。然而，运营决策是在较短的局部运营窗口上做出的，在此期间，即使长期覆盖率达标，预测区间（PI）也可能反复失效。这就要求采用局部评估指标来量化PI在运营窗口内失效的频率和严重程度。受此分析启发，我们提出了局部自适应保形推断（LACI），一种简化……
 
-    arXiv:2611.34905v1 Announce Type: cross  Abstract: A sliding-window average is a simple estimator of the current state of a hidden regime-switching process, such as a hidden Markov model. A longer window averages out more noise but is more likely to contain a switch, and the question is what such a switch costs. We analyse the decoder that assigns the average of the last $m$ observations to the nearest regime mean. For two regimes with conditionally independent, stochastically ordered observations, a switch inside the window, averaged uniformly over its positions and directions, causes an error with probability exactly $1/2$. Consequently, for every stationary switching law, the error is at most $\bar P(m)+\bar s(m-1)/2$, where $\bar P(m)$ is the stationary-weighted single-regime error and $\bar s$ the switch rate. Under Markov switching, time reversal shows that a window whose oldest and current regimes differ is misclassified with probability exactly $1/2$, however many switches it c
+    arXiv:2611.37953v1 Announce Type: cross  Abstract: This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used in real-time, risk-aware decision support. We first formalize different granularities of calibration requirements for probabilistic forecasting models and analyze existing models through the lens of these requirements. We show that, while Adaptive Conformal Inference (ACI) meets the global calibration requirement, it satisfies the LCR only to a limited extent, particularly under sudden distribution shifts. However, operational decisions are made over short time local operational windows, during which Prediction Intervals (PIs) may fail repeatedly even when the long-run coverage is on target. It necessitates the adoption of local evaluation metrics that quantify how often, and how severely, PIs fail within operating windows. Motivated by this analysis, we propose Locally Adaptive Conformal Inference (LACI), a simpl
     
-[^2]: 新物理搜索中的“观察别处效应”：从经典方法到机器学习
+[^2]: 具有可靠弃权的不可知在线学习
 
-    The Look-Elsewhere Effect in Searches for New Physics: from Classical Methods to Machine Learning
+    Agnostic Online Learning with Reliable Abstention
 
-    [https://arxiv.org/abs/2611.34888](https://arxiv.org/abs/2611.34888)
+    [https://arxiv.org/abs/2611.37947](https://arxiv.org/abs/2611.37947)
 
-    本综述系统回顾了对撞机新物理搜索中的“观察别处效应”（LEE），涵盖基于Davies与Gross-Vitells的经典统计修正框架，并讨论了“别处”定义的模糊性以及机器学习搜索中隐含的后选择偏差等尚未解决的现代挑战。
+    该论文首次在对抗性注入模型下研究了不可知在线学习，提出了对具有有界括号数的函数类在面对疏忽型和自适应型对手时，能同时保证次线性超额误分类误差与次线性弃权误差的在线算法。
 
     
 
-    当效应在参数空间中的位置未被事先指定时，就会产生“观察别处效应”：扫描许多位置会夸大最大超出量的显著性，因此必须将局部p值修正为全局p值。一个成熟的框架——根植于Davies的工作，并由Gross和Vitells在粒子物理中加以实际应用——为连续参数扫描提供了这种修正。然而，某些方面仍存在争议。“别处”的定义是模糊的，其范围可以从单一分布延伸到整个实验项目。此外，经典框架的解析捷径并不适用于基于机器学习（ML）的搜索，后者受到一种隐式的后选择偏差影响，该偏差取决于模型的分辨率和表达能力。本综述涵盖了对撞机新物理搜索中的LEE，从其统计基础到这些现代挑战。
+    我们研究了对抗性注入模型（Goel、Hanneke、Moran 和 Shetty，2023）中的在线学习问题，其中每个实例要么是从未知分布中独立同分布抽取的，要么是一次任意的对抗性注入。学习器永远不知道哪些轮次是对抗性的，但可以在对抗性注入上弃权而不受惩罚。学习器的目标是在独立同分布的实例上实现尽量少的总误分类次数和尽量少的弃权次数。该模型介于由 VC 维刻画的经典统计学习与由 Littlestone 维刻画的对抗性在线学习之间。与以往主要关注可实现场景的工作不同，我们考虑了一种允许任意标签的不可知形式。我们提出了一种在线算法，对于具有有界括号数的函数类，在面对疏忽型对手和自适应型对手时，均能保证次线性的超额误分类误差和次线性的弃权误差。
 
-    arXiv:2611.34888v1 Announce Type: cross  Abstract: The look-elsewhere effect (LEE) arises when the location of an effect in parameter space is not specified in advance: scanning many locations inflates the significance of the largest excess, and the local $p$-value must be corrected into a global one. A well-established framework, rooted in the work of Davies and operationalised for particle physics by Gross and Vitells, provides this correction for scans over continuous parameters. Some aspects, however, remain unsettled. The definition of "elsewhere" is ambiguous and ranges from a single distribution to an entire experimental programme. Moreover, the analytical shortcuts of the classical framework do not carry over to searches based on machine learning (ML), which are affected by an implicit post-selection bias that depends on the model's resolution and expressiveness. This review covers the LEE in searches for new physics at colliders, from its statistical foundations to these moder
+    arXiv:2611.37947v1 Announce Type: cross  Abstract: We study online learning in the adversarial injection model (Goel, Hanneke, Moran, and Shetty, 2023), where each instance is either drawn i.i.d. from an unknown distribution or is an arbitrary adversarial injection. The learner never knows which rounds are adversarial, but may abstain without penalty on adversarial injections. The learner's goal is to make few total misclassifications and few abstentions on i.i.d. instances. This model lies between classical statistical learning, governed by the VC dimension, and adversarial online learning, governed by the Littlestone dimension. Unlike prior work, which has largely focused on the realizable setting, we consider an agnostic formulation that allows arbitrary labels. We present an online algorithm that guarantees sublinear excess misclassification error and sublinear abstention error, against oblivious and adaptive adversaries, for function classes that admit bounded bracketing number wi
     
-[^3]: 递归熵风险下可证明高效的离线折扣强化学习
+[^3]: 曲率匹配探索：欧氏球上对抗性线性老虎机的高概率 $\widetilde{O}(\sqrt{dT})$ 遗憾界
 
-    Provably Efficient Offline Discounted Reinforcement Learning under Recursive Entropic Risk
+    Curvature-Matched Exploration: High-Probability $\widetilde{O}(\sqrt{dT})$ Regret for Adversarial Linear Bandits on the Euclidean Ball
 
-    [https://arxiv.org/abs/2611.34840](https://arxiv.org/abs/2611.34840)
+    [https://arxiv.org/abs/2611.37836](https://arxiv.org/abs/2611.37836)
 
-    本文提出了首个在递归熵风险度量下离线强化学习的可证明高效算法 ERM-VI-LCB，并给出匹配的样本复杂度上下界，同时覆盖风险厌恶与风险追求两种情形。
+    本文提出一种曲率匹配探索算法，使欧氏球上的对抗性线性老虎机以高概率实现 $\widetilde{O}(\sqrt{dT})$ 的遗憾界，同时每轮仅需 $O(d)$ 的时间与内存。
 
     
 
-    我们研究了有限折扣无限时域马尔可夫决策过程（MDP）中基于递归熵风险度量（ERM）的风险敏感强化学习，该度量由参数 $\beta\neq 0$ 刻画。我们同时考虑了风险厌恶（$\beta>0$）和风险追求（$\beta<0$）两种设定。我们研究离线强化学习场景，即智能体获得一个固定数据集，并希望利用该数据集学习一个近似最优的策略。我们提出了一种基于模型的算法，称为 ERM 值迭代下置信界（ERM-VI-LCB），并推导出其样本复杂度的 PAC 型界。我们还建立了相应的下界，证明上界中所断言的对 $|\beta|/(1-\gamma)$ 的指数依赖在最坏情况下是不可避免的。所提出的界为递归 ERM 下的离线强化学习在风险厌恶和风险追求两种情形下提供了首个严格的样本复杂度保证。
+    我们研究 $d$ 维欧氏单位球上具有精确标量反馈的对抗性线性老虎机问题，提出了一个算法，在面对任意不可预知的自适应对手时，以高概率获得 $\widetilde{O}(\sqrt{dT})$ 的任意时刻遗憾界，且每轮仅需 $O(d)$ 的时间与内存。通过将探索分布的二阶矩与球面对数障碍函数的逆 Hessian 矩阵相匹配，每个比较器的估计损失差的方差可以通过其与领先者的平方距离被显式控制。随后，通过偶尔对累积估计量进行收缩，算法可以在遗憾界中获得与该平方距离成比例的“收益”。对整个球的一致控制则通过鞅扩张论证来实现，避免了朴素覆盖方法在控制估计偏差时引入的 $\sqrt{d}$ 因子。一个基于累积局部平方损失的二阶界以及相关项……（摘要在此截断）
 
-    arXiv:2611.34840v1 Announce Type: new  Abstract: We study risk-sensitive reinforcement learning in finite discounted infinite-horizon Markov Decision Processes with recursive entropic risk measures (ERM), parameterized by $\beta\neq 0$. We consider both risk-averse ($\beta>0$) and risk-seeking ($\beta<0$) settings. We consider the offline RL setting, where the agent is provided with a fixed dataset and wishes to learn a near-optimal policy using this dataset. We introduce a model-based algorithm, called ERM Value Iteration Lower Confidence Bound (ERM-VI-LCB) and derive a PAC-type bound on its sample complexity. We also establish a corresponding lower bound, demonstrating that exponential dependence on $|\beta|/(1-\gamma)$ asserted by the upper bound is unavoidable in the worst case. The presented bounds provide the first rigorous sample complexity guarantees for offline RL under recursive ERM across both risk-averse and risk-seeking regimes.
+    arXiv:2611.37836v1 Announce Type: new  Abstract: We study adversarial linear bandits on the $d$-dimensional Euclidean unit ball with exact scalar feedback, giving an algorithm attaining $\widetilde{O}(\sqrt{dT})$ anytime regret against every nonanticipating adaptive adversary, with high probability, and using $O(d)$ time and memory per round. By matching the second moment of the exploratory distribution to the inverse Hessian of the spherical log-barrier, the variance of each comparator's estimated loss difference can be explicitly controlled through its squared distance from the leader. Then, by occasionally contracting the accumulated estimate, the algorithm can earn credit proportional to that same squared distance in the regret bound. Uniform control over the ball then follows through a martingale dilation argument, avoiding the $\sqrt{d}$ naive covering introduces when controlling estimator deviation. A second-order bound in the cumulative local squared losses and a term associate
     
-[^4]: 基于时滞嵌入的相依数据条件独立图学习
+[^4]: 可证明1-Lipschitz的ReLU网络的普适性
 
-    Conditional Independence Graph Learning from Dependent Data Via Time-Delay Embedding
+    Universality of certifiably 1-Lipschitz ReLU networks
 
-    [https://arxiv.org/abs/2611.34616](https://arxiv.org/abs/2611.34616)
+    [https://arxiv.org/abs/2611.37762](https://arxiv.org/abs/2611.37762)
 
-    提出一种基于时滞嵌入的时域方法，将相依时间序列的条件独立图估计转化为多属性随机向量图估计问题，突破了以往频域方法仅适用于短程相依数据的限制，可同时处理短程相依和长程相依的高维平稳多元高斯时间序列。
+    本文证明在逐层权重矩阵范数不超过1的约束下，普通ReLU网络即可在紧集上一致逼近所有维度的1-Lipschitz向量值映射，无需特殊激活函数或架构，且该证明已在Lean 4中通过形式化验证。
 
     
 
-    我们研究高维平稳多元高斯时间序列的条件独立图（CIG）推断问题，该时间序列可以是短程相依（SRD）或长程相依（LRD）的。在时间序列图中，向量序列的每个分量由一个不同的节点表示，分量之间的关联由相应节点之间的边表示。我们考虑一种基于时滞嵌入的时域方法，将问题转化为随机向量的多属性图估计问题，其中图的每个节点都关联一个随机向量。对于嵌入维度 $d$，每个节点所关联的 $(d+1)$ 维随机向量由一个时间序列分量及其 $d$ 个延迟副本组成，延迟为不超过 $d \ge 1$ 的整数延迟。以往对相依数据的图估计研究多采用频域方法，但其分析仅限于短程相依数据。
+    计算神经网络的Lipschitz常数是NP难问题，在实际网络规模下难以求解。因此，可证明1-Lipschitz的ReLU网络通常在一种可处理的逐层证书下进行训练：每个权重矩阵被约束为范数不超过1。实验和负面的表示结果表明，这一充分条件过于苛刻，促使研究者在同样的逐层范式下探索其他激活函数和架构以提升性能。然而，这些方法中没有一个被证明对于带欧几里得范数的向量值映射具有普适性。我们证明，事实上，在该约束下的普通ReLU网络，对于所有的输入维数d和输出维数m，在紧集上一致稠密于从R^d到R^m的1-Lipschitz映射空间中。我们的证明已在Lean 4和Mathlib中完成了形式化验证。
 
-    arXiv:2611.34616v1 Announce Type: cross  Abstract: We consider the problem of inferring the conditional independence graph (CIG) of a high-dimensional stationary multivariate Gaussian time series which could be short-range dependent (SRD) or long-range dependent (LRD). In a time series graph, each component of the vector series is represented by a distinct node, and associations between components are represented by edges between the corresponding nodes. We consider a time-domain approach based on time-delay embedding, casting the problem as one of multi-attribute graph estimation for random vectors where a vector is associated with each node of the graph. For an embedding dimension $d$, at each node the associated $(d+1)$-dimensional random vector consists of a time series component and its $d$ delayed copies, with integer delays up to $d \ge 1$. Graph estimation from dependent data has been investigated in the past using frequency-domain methods whose analysis is restricted to SRD da
+    arXiv:2611.37762v1 Announce Type: new  Abstract: Computing the Lipschitz constant of a neural network is NP-hard and intractable at practical network sizes. Certifiably 1-Lipschitz ReLU networks are therefore typically trained under a tractable layer-wise certificate: every weight matrix is constrained to have norm at most one. Experiments and negative representation results suggested that this sufficient condition is overly restrictive, motivating other activations and architectures under the same layer-wise paradigm to improve performance. Yet none of these is known to be universal for vector-valued maps with Euclidean norms. We prove that, in fact, plain ReLU networks under this constraint are dense, uniformly on compact sets, in the 1-Lipschitz maps R^d -> R^m, for all d and m. Our proof has been formally verified in Lean 4 with Mathlib.
     
-[^5]: 过参数化极限下物理信息神经网络二阶优化方法的全局收敛性
+[^5]: 因种种错误理由而产生的分歧
 
-    Global Convergence of Second-Order Methods for Physics-Informed Neural Networks in the Overparameterized Limit
+    Disagreeing for All the Wrong Reasons
 
-    [https://arxiv.org/abs/2611.34452](https://arxiv.org/abs/2611.34452)
+    [https://arxiv.org/abs/2611.37730](https://arxiv.org/abs/2611.37730)
 
-    本文首次为物理信息神经网络训练中的正则化牛顿法和Gauss-牛顿法建立了全局收敛理论，证明了在过参数化极限下训练动力学以显式速率概率收敛到确定性极限方程的解。
+    该论文证明集成成员间分歧所携带的额外错误信息受与集成规模倒数成正比的量约束，即成员越多虽越易区分状态，但分歧作为错误识别信号的价值反而随之衰减。
 
     
 
-    求解高维偏微分方程（PDEs）是许多工程与科学领域的核心任务。物理信息神经网络（PINNs）和深度Galerkin方法通过最小化与PDE算子对应的残差以及外部约束，有效地利用机器学习模型来逼近已知PDE的解。尽管二阶优化器在训练神经网络求解PDE方面日益流行，并在速度和精度上都优于其一阶方法，但训练此类模型的收敛理论基本仅限于一阶方法。在本文中，我们填补了这一空白，为正则化牛顿法和Gauss-牛顿法建立了收敛性分析。当隐藏单元数量趋于无穷时，训练动力学以概率收敛（并具有显式收敛速率）到某个确定性极限方程的解。
+    审查者只能检查分类器决策中很小的一部分，因此一个有用的不确定性评分必须把分类器的错误决策排到审查队列的最前面。集成模型为此提供了两种信号：平均预测的熵，以及成员之间的分歧。我们在固定分类器标签的前提下对二者进行比较。在一个双状态高斯logit模型中，当成员散布的方差在不同状态之间存在差异时，散布可以帮助识别错误。主要结果将可归因于散布的条件错误概率变化限定在一个与集成规模倒数成正比的量之内。因此，增加更多成员可以使状态更容易区分，但同时也削弱了分歧所提供的额外错误信息。该结果针对基于平均logit进行的分类。此外，基于平均概率的仿真实验涵盖了3至50个成员的集成、五种散布比率以及每种设置下200次重复实验。在10%的审查预算下，分歧……
 
-    arXiv:2611.34452v1 Announce Type: cross  Abstract: Solving high-dimensional partial differential equations (PDEs) constitutes a core task in many engineering and scientific disciplines. Physics-informed neural networks and the deep Galerkin method effectively leverage machine learning models to approximate solutions of known PDEs by minimizing residuals corresponding to the PDE operator alongside external constraints. Although second-order optimizers are becoming increasingly popular for training neural networks (NNs) to solve PDEs and empirically outperform their first-order counterparts in both speed and accuracy, the convergence theory for training such models is essentially confined to first-order methods. In this paper, we close this gap and develop a convergence analysis for the regularized Newton and Gauss-Newton methods. As the number of hidden units tends to infinity, the training dynamics converge in probability, with explicit rates, to the solution of a deterministic limit e
+    arXiv:2611.37730v1 Announce Type: new  Abstract: Reviewers can inspect only a small fraction of a classifier's decisions, so a useful uncertainty score must bring its errors to the front of the queue. An ensemble offers two signals for this task, the entropy of its mean prediction and disagreement among its members. We compare them with the classifier's labels held fixed. In a two-regime Gaussian logit model, member scatter can help identify errors when its variance differs between regimes. The main result bounds the change in conditional error probability attributable to scatter by a quantity proportional to the inverse of ensemble size. More members can therefore make the regime easier to distinguish while reducing the extra error information it provides. This result concerns classification by the mean logit. Separately, simulations using mean probabilities cover ensembles of 3 to 50 members, five scatter ratios and 200 repeated studies per setting. At a 10\% review budget, disagreem
     
-[^6]: 基于生成模型的变点检测
+[^6]: 通过主动偏好收集的策略学习及其在AI提示路由中的应用
 
-    Change Point Detection with Generative Models
+    Policy Learning via Active Preference Collection with Applications to AI Prompt Routing
 
-    [https://arxiv.org/abs/2611.34228](https://arxiv.org/abs/2611.34228)
+    [https://arxiv.org/abs/2611.37600](https://arxiv.org/abs/2611.37600)
 
-    该论文提出利用生成模型对时间序列窗口进行数据增广，突破了基于窗口的变点检测中“样本量瓶颈”的根本局限，显著提升了变点检测的准确性与质量。
+    本文提出了一种基于成对偏好反馈的主动学习框架，通过按不确定性自适应采样比较和构建鲁棒决策策略，在模型可能误设的情况下实现了极小极大最优的遗憾保证，并成功应用于从有限人类偏好反馈中为不同任务选择最佳AI模型的提示路由。
 
     
 
-    变点检测（CPD）方法旨在识别时间序列属性中的突变，这是众多领域中的一个关键问题。一大类变点检测方法依赖于计算变点检测分数，即两个相邻样本（称为窗口）之间的差异或散度。基于窗口的变点检测方法存在一个根本性局限，即“样本量瓶颈”。为了确保时间精度，窗口必须很小；然而，小样本无法为目前用于计算变点检测分数的分类器和深度学习模型提供充分的统计证据，导致分数方差过大和频繁的误预测。我们的研究通过探索生成模型进行窗口增广来解决这一问题，有效地扩展了可用数据以提高变点检测质量。在合成数据和真实数据上的实验表明，所提出的方法显著提升了变点检测性能。
+    从有限的人类成对偏好反馈中识别出每个任务的最佳AI模型，是模型评估与路由中的一个关键挑战。在本文中，我们提出了一个利用成对偏好反馈进行上下文最佳臂识别的主动学习框架。我们首先设计了一种自适应的成对比较策略来优化数据获取。具体而言，我们不采用均匀采样候选对的方式，而是根据各比较的相对不确定性迭代地进行采样。在自适应收集的偏好数据基础上，我们随后开发了一种鲁棒的决策策略，该策略在潜在模型误设的情况下仍能保持可靠的性能。在理论方面，我们在仅要求底层奖励估计器具有半参数收敛速度的条件下，建立了极小极大最优的遗憾保证。我们进一步通过大量的模拟研究以及在三个真实世界LLM评估数据集上的实验验证了我们的理论结果。
 
-    arXiv:2611.34228v1 Announce Type: new  Abstract: Change point detection (CPD) methods aim to identify abrupt changes in the properties of time series, which is a key problem in numerous fields. A major class of CPD approaches relies on computing a CPD score, which is either a discrepancy or divergence between two subsequent samples, called windows. A fundamental limitation of window-based CPD is the 'sample size bottleneck.' To ensure temporal precision, windows must be small; however, small samples provide insufficient statistical evidence for the classifiers and deep-learning models currently used to compute CPD scores. This leads to high variance in the scores and frequent mispredictions. Our study tackles this issue by exploring generative models for window augmentation, effectively expanding available data to improve CPD quality. Experiments on synthetic and real data demonstrate that the proposed approach significantly enhances CPD. Specifically, we show that this approach allows
+    arXiv:2611.37600v1 Announce Type: new  Abstract: Identifying the best AI model for each task from limited human pairwise preference feedback is a key challenge in model evaluation and routing. In this paper, we propose an active learning framework for contextual best-arm identification using pairwise preference feedback. We first design an adaptive pairwise comparison strategy that optimizes data acquisition. Specifically, instead of uniformly sampling candidate pairs, we iteratively sample comparisons according to their relative uncertainties. Building upon the adaptively collected preference data, we then develop a robust decision policy that maintains reliable performance under potential model misspecification. Theoretically, we establish minimax-optimal regret guarantees while requiring only semiparametric convergence rates for the underlying reward estimators. We further validate our theoretical results through extensive simulation studies and experiments on three real-world LLM e
     
-[^7]: 从bulk数据预测细胞类型特异性表达虽困难但仍然有用
+[^7]: 简单目标编码何时最优？稀疏类别特征的矩精确性及其信息量估计的极限
 
-    Cell-Type-Specific Expression Is Hard to Predict from Bulk, but It Is Still Useful
+    When is simple target encoding optimal? Moment exactness for sparse categorical features, and the limits of estimating their information
 
-    [https://arxiv.org/abs/2611.34166](https://arxiv.org/abs/2611.34166)
+    [https://arxiv.org/abs/2611.37578](https://arxiv.org/abs/2611.37578)
 
-    该论文通过推导闭式精度界从理论上解释了为何从bulk RNA数据预测细胞类型比例容易而预测细胞类型特异性表达困难，并证明尽管CTSE难以估计，对其进行目标性反卷积在非小细胞肺癌总生存期预测中仍具有预后价值。
+    该论文证明：当类别特征满足可交换性（目标率与类别出现频次无关）时，匹配前两阶矩的 beta 先验使简单目标编码在低频类别上恰为贝叶斯最优，但矩检验表明 23 个真实特征中有 21 个违反该假设，此时最优先验须从多出现一次的类别中估计。
 
     
 
-    基于单细胞信息的反卷积方法能够为临床bulk RNA队列提供细胞类型分辨的特征。现有大多数方法预测K个组成细胞类型（CTs）的比例 π_k。较少的方法预测细胞类型 k 中基因 g 的细胞类型特异性表达（CTSE）μ_kg，它能捕捉比例所遗漏的细胞状态，但近期的基准测试发现这一任务要困难得多。我们用闭式精度界解释了这一差距。对于CTSE，我们推导了逐基因线性估计器的R²上限；对于比例，跨基因汇集证据的最优线性估计器具有闭式R²，且其可计算的界可预测哪些细胞类型是可学习的。我们研究了106个经生物学整理的（细胞类型，基因）对的目标反卷积，这些对在事后被发现具有更高的可学习性评分。在非小细胞肺癌的总生存期分析中，估计难度并不能预测这些目标位点的预后价值。然而，稀疏生存模型……
+    目标编码用目标率的平滑估计来替换高基数类别特征的每个水平。我们探讨：当大多数测试样本落在仅被见过零次、一次或两次的水平上时，任何编码器能做到多好、简单编码器在真实数据上会遗漏什么，以及该特征所携带的信息量 I(X;Y) 在此情形下能否被估计。在 n 次观测之后，贝叶斯预测仅依赖于先验的前 n+1 个矩。因此，当水平的目标率不依赖于其出现频次（可交换性）时，与两个矩相匹配的 beta 先验在至多见过一次的水平上恰好就是 oracle（贝叶斯最优）；当没有任何水平被见过超过两次时，II 型最大似然可以渐近地恢复它。一个矩检验在 23 个真实特征中的 21 个上拒绝了可交换性。在没有可交换性假设时，对于见过 n 次的水平，oracle 先验是“见过 n+1 次的水平中目标率的分布”；这一偏移产生了一个可以从……读取的修正（原文摘要在此处截断）。
 
-    arXiv:2611.34166v1 Announce Type: new  Abstract: Single-cell-informed deconvolution provides cell-type-resolved features for clinical bulk RNA cohorts. Most existing methods predict the proportions $\pi_k$ of the $K$ constituent cell types (CTs). Fewer predict cell-type-specific expression (CTSE) $\mu_{kg}$ of gene $g$ in CT $k$, which can capture cell states that proportions miss, but recent benchmarks find it much harder. We explain this gap with closed-form accuracy bounds. For CTSE, we derive an $R^2$ ceiling for per-gene linear estimators. For proportions, the best linear estimator, which pools evidence across genes, has a closed-form $R^2$, and a computable lower bound on it predicts which CTs are learnable. We study targeted deconvolution of 106 biologically curated (CT, gene) pairs, found post hoc to have higher learnability scores. On overall survival in non-small cell lung cancer, estimation difficulty does not predict prognostic value across these targets. Yet a sparse survi
+    arXiv:2611.37578v1 Announce Type: cross  Abstract: Target encoding replaces each level of a high-cardinality categorical feature by a smoothed estimate of the target rate. We ask how well any encoder can do when most test rows fall on levels seen zero, one or two times, what a simple encoder misses on real data, and whether the information $I(X;Y)$ the feature carries can be estimated in this regime. The Bayes prediction after $n$ observations depends only on the first $n+1$ moments of the prior. Hence, when a level's target rate does not depend on its popularity (exchangeability), a beta prior matched to two moments is exactly the oracle on levels seen at most once, and type-II maximum likelihood recovers it asymptotically when no level is seen more than twice. A moment test rejects exchangeability on 21 of 23 real features. Without it, the oracle prior for levels seen $n$ times is the law of the target rate among levels seen $n+1$ times; this shift yields a correction read off the si
     
-[^8]: 通过希尔伯特空间提升的概率测度上多目标优化的加速近端梯度方法
+[^8]: TokAudit：审计时序分词器中额外容量所换取的收益
 
-    Accelerated Proximal Gradient Methods for Multiobjective Optimization over Probability Measures via Hilbert-Space Lifting
+    TokAudit: Auditing What Extra Capacity Buys in Time-Series Tokenizers
 
-    [https://arxiv.org/abs/2611.34073](https://arxiv.org/abs/2611.34073)
+    [https://arxiv.org/abs/2611.37477](https://arxiv.org/abs/2611.37477)
 
-    本文提出基于希尔伯特空间提升的多目标Wasserstein近端梯度方法（MWPG）及其加速版本（MWAPG），通过隐式Wasserstein梯度步求解概率测度上KL散度的Pareto多目标优化问题，并提供严格的离散时间收敛保证。
+    提出TokAudit框架，通过噪声重放将时序分词器额外容量带来的重建误差改善分解为状态分量与噪声相关分量，发现容量增加的增益主要源于噪声相关部分，且输出方差增大甚至可能恶化单次采样的状态误差。
 
     
 
-    许多采样和推断任务需要一个能够平衡多个目标的单一分布。我们将该任务表述为在概率测度上对Kullback-Leibler (KL)散度进行Pareto意义下的多目标优化。粒子方法MWGraD（Nguyen等，2025）使用显式Wasserstein梯度步，而其加速版本A-MWGraD（Nguyen等，2026）缺乏离散时间保证。我们提出了使用隐式Wasserstein梯度步的多目标Wasserstein近端梯度方法（MWPG），以及其加速版本——具有严格离散时间保证的多目标Wasserstein加速近端梯度方法（MWAPG）。我们的核心思想是希尔伯特空间提升：每个测度被表示为希尔伯特空间中一个映射对固定基础测度的推前。该问题由此转化为关于传输映射的约束多目标复合优化问题，从而可以应用加速近端梯度方法求解。
+    当额外的分词器容量降低了重建误差时，究竟什么得到了改善？我们提出了TokAudit，一个用于衡量已训练时序分词器中额外容量所能带来何种收益的框架。给定一个已知或声明的状态以及条件观测噪声模型，TokAudit通过噪声重放将边际重建增益分离为条件均值状态分量和噪声相关分量，并将该分解结果与实际占用率、占用率匹配的高斯参考以及独立测量的下游效用一并报告。在重建误差与占用率近似匹配的条件下进行训练对比，可以揭示出可复现的组成差异。在不同的容量水平上，即使条件均值响应已逐渐逼近真实状态，输出方差仍可能增大到足以恶化单次采样的状态误差。尽管在所测试的逐点编解码器中，增益主要与噪声相关，但窗口压缩瓶颈会使增益转向以状态为主导。
 
-    arXiv:2611.34073v1 Announce Type: cross  Abstract: Many sampling and inference tasks require a single distribution that balances several targets. We formulate this task as multiobjective optimization of Kullback--Leibler (KL) divergences over probability measures, in the Pareto sense. The particle method MWGraD (Nguyen et al., 2025) uses explicit Wasserstein gradient steps, and its accelerated version A-MWGraD (Nguyen et al., 2026) lacks discrete-time guarantees. We propose the multiobjective Wasserstein proximal gradient (MWPG), which uses implicit Wasserstein gradient steps, and its accelerated version, multiobjective Wasserstein accelerated proximal gradient (MWAPG), with rigorous discrete-time guarantees. Our key idea is a Hilbert-space lifting: each measure is represented as the pushforward of a fixed base measure by a map in a Hilbert space. The problem then becomes a constrained multiobjective composite problem over transport maps, to which accelerated proximal gradient methods 
+    arXiv:2611.37477v1 Announce Type: new  Abstract: What improves when additional tokenizer capacity reduces reconstruction error? We introduce TokAudit, a framework for measuring what extra capacity buys in trained time-series tokenizers. Given a known or declared state and a conditional observation-noise model, TokAudit separates marginal reconstruction gains into a conditional-mean state component and a noise-related component through noise replay. It reports this split alongside realized occupancy, an occupancy-matched Gaussian reference and independently measured downstream utility. Training contrasts at approximately matched reconstruction and occupancy reveal reproducible composition differences. Across capacity levels, output variance can increase enough to worsen single-draw state error even as the conditional-mean response approaches the state. While gains are predominantly noise-related in the tested pointwise codecs, a window-compression bottleneck shifts to state-dominated ga
     
-[^9]: 无需噪声知识的渐近有效有限脉冲响应系统辨识
+[^9]: 上下文中的校准：基于分数分解的案例研究
 
-    Asymptotically Efficient Finite Impulse Response System Identification without Noise Knowledge
+    Calibration in Context: A Case Study with Score Decompositions
 
-    [https://arxiv.org/abs/2611.34039](https://arxiv.org/abs/2611.34039)
+    [https://arxiv.org/abs/2611.37445](https://arxiv.org/abs/2611.37445)
 
-    提出了一类无需噪声分布先验知识的自适应估计器（eMLE与epMLE），通过核密度估计和一致性初始估计的残差来近似似然函数，在未知或重尾噪声下实现了有限脉冲响应系统辨识的渐近有效性。
+    该研究通过分数分解案例表明，仅关注校准误差可能掩盖整体预测性能的大幅下降，并提出基于保序回归及其线性插值的重校准方法，在不损失校准效果的前提下提升预测性能。
 
     
 
-    在未知或重尾噪声条件下对有限脉冲响应（FIR）系统进行高效辨识，一直是系统识别领域的一个难题。经典估计方法，包括最小二乘法（LS）和最小绝对偏差（LAD）等稳健替代方法，在噪声特性偏离其基本假设时，往往对异常值敏感或统计效率低下。为解决这一问题，我们提出了一类新颖的自适应估计器，无需噪声分布的先验知识即可实现渐近有效性。我们的方法利用核密度估计构建了两类非参数极大似然型估计器：估计极大似然估计器和估计轮廓似然极大似然估计器。这些估计器利用来自一致性初始估计的残差来近似似然函数，从而避免了对噪声的参数化假设。我们建立了理论保证，表明在……（摘要在此处被截断）
+    将适当评分分数分解为误校准（可靠性）、判别力（分辨率）和不确定性的度量方法在天气预报领域有着悠久的历史。在机器学习（ML）领域，相关的校准误差指标目前正受到越来越多的关注。在本简报中，我回顾了这些概念之间的紧密联系，并针对文献中的图像分类器进行了小型案例研究。该研究表明，当校准的改进以整体预测性能的大幅下降为代价时，仅关注校准误差可能导致有失偏颇的结论。我批判性地审视了直方图分箱方法，并证明保序回归能产生更好的整体重校准结果。此外，研究表明对保序拟合进行简单的线性插值可以进一步提高预测性能，同时不损失校准效果。
 
-    arXiv:2611.34039v1 Announce Type: cross  Abstract: Efficient identification of finite impulse response systems under unknown or heavy-tailed noise remains a challenge in system identification. Classical estimators, including least squares (LS) and robust alternatives like least absolute deviations (LAD), are often sensitive to outliers or statistically inefficient when noise characteristics deviate from their underlying assumptions. To address this, we propose a novel class of adaptive estimators that achieves asymptotic efficiency without requiring prior knowledge of the noise distribution. Our approach leverages kernel density estimation to construct two nonparametric maximum likelihood-type estimators: the estimated maximum likelihood estimator (eMLE) and the estimated profiled MLE (epMLE). These estimators approximate the likelihood using residuals from consistent initial estimates, avoiding parametric assumptions on the noise. We establish theoretical guarantees showing that, unde
+    arXiv:2611.37445v1 Announce Type: cross  Abstract: Decompositions of proper scores into measures of miscalibration (reliability), discrimination (resolution), and uncertainty have a long history in weather forecasting. In machine learning (ML), related calibration error metrics are now seeing a surge of interest. In this note, I review the close connection between these concepts and present a small case study on image classifiers from the literature. The study exemplifies that an exclusive focus on calibration error may lead to questionable conclusions when improvements in calibration come at the expense of a drastic decline in overall predictive performance. I critically examine histogram binning and show that isotonic regression produces better overall recalibration results. A simple linear interpolation of the isotonic fit is shown to further improve predictive performance without loss of calibration.
     
-[^10]: BReD：用于稳定低比特 EMA 优化器状态的块重放抖动方法
+[^10]: 关于《超越单一高斯过程的贝叶斯优化代理建模》的评论
 
-    BReD: Block Replay Dithering for Stable Low-Bit EMA Optimizer States
+    Comments on "Surrogate Modeling for Bayesian Optimization Beyond a Single Gaussian Process"
 
-    [https://arxiv.org/abs/2611.33951](https://arxiv.org/abs/2611.33951)
+    [https://arxiv.org/abs/2611.37423](https://arxiv.org/abs/2611.37423)
 
-    提出 BReD 方法，通过将确定性种子重放与分块共享抖动值相结合的块重放抖动技术，减少 EMA 优化器状态迭代量化中的舍入偏差并控制舍入方差，从而解决误差累积问题、稳定大规模训练。
+    本文指出EGP-TS贝叶斯优化方法的核心理论证明存在多个问题而无法成立，原作者的修订版也未能解决这些问题，导致其所有遗憾界限的证明（包括并行设置）均失效。
 
     
 
-    优化器状态的低比特存储可以大幅减少大规模训练的内存占用。然而在实践中，这些状态并非只被量化一次：在每个训练步骤中，它们都会被反量化、更新、重新量化并写回。这种迭代式的量化流程可能会破坏训练的稳定性。我们识别出了导致这种不稳定性的一个失效模式：对于通过指数移动平均（EMA）更新的状态，量化误差会被递归地引入后续更新中。因此，有偏误差会随时间不断累积，而高方差误差则会被放大，尤其是当 EMA 衰减因子接近 1 时。为了解决这种误差累积问题，我们提出了 BReD（块重放抖动），一种在量化过程中减少舍入偏差并控制舍入方差的方法。BReD 通过将确定性种子重放与分块共享的抖动值相结合，将经典的减法抖动技术适配到了优化器状态量化中。
+    Lu等人（2023）提出了用于贝叶斯优化的集成高斯过程汤普森采样方法（EGP-TS），并推导了三种设置下贝叶斯遗憾的界限：标准顺序设置、异步并行设置和同步并行设置。在本文中，我们证明标准顺序设置下的证明由于多个问题而不成立，并且其最新修订版（Lu等人，2026）也未能解决这些问题。因此，并行设置下的证明也随之失效。
 
-    arXiv:2611.33951v1 Announce Type: new  Abstract: Low-bit storage of optimizer states can substantially reduce the memory footprint of large-scale training. In practice, however, these states are not quantized once: at every training step, they are dequantized, updated, requantized, and written back. This iterative quantization pipeline can destabilize training. We identify a failure mode behind this instability: for states updated via exponential moving averages (EMAs), quantization errors are recursively fed into subsequent updates. As a result, biased errors accumulate over time while high-variance errors are amplified, particularly when the EMA decay factor is close to 1. To address this error accumulation, we propose BReD (Block Replay Dithering), a method that reduces rounding bias and controls rounding variance during quantization. BReD adapts classical subtractive dithering to optimizer-state quantization by combining deterministic seed replay with block-wise shared dither value
+    arXiv:2611.37423v1 Announce Type: cross  Abstract: Lu et al. (2023) proposed Ensemble Gaussian Process Thompson Sampling (EGP-TS) for Bayesian Optimization and derived bounds on the Bayesian regret in three settings: a standard sequential setting, an asynchronously parallel setting, and a synchronously parallel setting. In this paper, we show that the proof for the standard sequential setting does not hold due to multiple issues and that a recent revision (Lu et al., 2026) does not resolve these issues. Consequently, the proofs for the parallel settings are also invalidated.
     
-[^11]: 线性因果边界的图形判定准则
+[^11]: MD-BED：贝叶斯实验设计中的多设计者协调
 
-    A Graphical Criterion for Linear Causal Bounds
+    MD-BED: Coordinating Multiple Designers in Bayesian Experimental Design
 
-    [https://arxiv.org/abs/2611.33950](https://arxiv.org/abs/2611.33950)
+    [https://arxiv.org/abs/2611.37272](https://arxiv.org/abs/2611.37272)
 
-    本文针对每个混杂组件最多含两个隐藏原因的因果图，给出了判断尖锐边界能否通过求解单个线性规划得到的充分必要条件，并实现了Python包partialid以计算高效的方式获得尖锐边界。
+    该论文提出了多设计者贝叶斯实验设计（MD-BED）这一新范式，研究多个设计者在去中心化执行、仅依赖本地历史的条件下如何协调实验选择，并通过信息论协调差距形式化了个体策略可能集体获取冗余信息的问题。
 
     
 
-    在存在未观测混杂因素的情况下，因果效应和反事实的值通常只能通过观测数据进行部分识别。对于离散值变量，在特定条件下，可以通过求解单个线性规划来推导出尖锐边界，这使得许多因果问题在计算上是可处理的。本文针对每个混杂组件最多包含两个隐藏原因的因果图，给出了对于任意（正）输入概率表，尖锐边界等于单个线性规划最优解的充分必要条件。该算法已在一个名为"partialid"的新Python包中实现，允许用户组合假设、查询和数据，以计算高效的方式获得尖锐边界。
+    迄今为止，贝叶斯实验设计（BED）的研究主要关注单个自适应策略应如何选择实验。然而，许多现实世界中的数据采集系统将实验决策分散给多个设计者，例如实验室、实地团队或去中心化的机器人。我们提出了多设计者贝叶斯实验设计（MD-BED）作为BED的一个通用范式，其中实验决策分布于多个设计者，并在该范式内聚焦于具有去中心化执行的完全合作设定。在这种机制下，设计者共享同一推断目标，但仅依据各自的本地历史来选择实验，由此产生一个协调问题：单个具有信息量的策略在集体层面可能获取冗余信息。我们通过信息论意义上的“协调差距”对这种失效进行了形式化，并证明在条件独立采集的情况下，它恰好可由……刻画（原文在此处截断）。
 
-    arXiv:2611.33950v1 Announce Type: cross  Abstract: The values of causal effects and counterfactuals are typically only partially identified from observational data in the presence of unobserved confounding. With discretely-valued variables, under certain conditions, sharp bounds can be derived by solving one linear program. This is then computationally tractable for many causal questions. In this paper, for every diagram in which each confounded component has at most two hidden causes, we give necessary and sufficient conditions for the sharp bounds to be equal to the optimum of one linear program for every (positive) input probability table. This algorithm is implemented in a new Python package, called "partialid", that allows users to compose assumptions, queries, and data to obtain sharp bounds in a computationally tractable manner.
+    arXiv:2611.37272v1 Announce Type: cross  Abstract: To date, Bayesian experimental design (BED) has largely studied how a single adaptive policy should choose experiments. Yet many real-world data-acquisitionsystems distribute experimental decisions across multiple designers, such as laboratories, field teams, or decentralised robots. We introduce multi-designer Bayesian experimental design (MD-BED) as a general paradigm for BED in which experimental decisions are distributed across multiple designers, and within this paradigm focus on a fully cooperative setting with decentralised execution. In this regime, designers share an inferential objective but choose experiments using only their local histories, creating a coordination problem: individually informative policies may collectively acquire redundant information. We formalise this failure through an information-theoretic coordination gap and show that, under conditionally independent acquisition, it is exactly characterised by the t
     
-[^12]: CondUQ：基于分布匹配的校准条件不确定性量化
+[^12]: 公平性阈值并非可移植的标准：一种用于审计针对特定地点人群的算法决策的统计协议
 
-    CondUQ: Calibrated Conditional Uncertainty Quantification Using Distribution Matching
+    A fairness threshold is not a portable standard: a statistical protocol for auditing algorithmic decisions about people in places
 
-    [https://arxiv.org/abs/2611.33939](https://arxiv.org/abs/2611.33939)
+    [https://arxiv.org/abs/2611.37270](https://arxiv.org/abs/2611.37270)
 
-    该论文提出 condUQ 方法，通过将误差模型条件化于可观测因素（如输入质量和运行条件）进行分布匹配，在不修改甚至黑盒的现有系统之上实现准确可靠的条件不确定性量化。
+    本文提出了一个基于贝叶斯差异度量BFair的六步审计协议，用于在结果地理聚集且位置携带受保护身份信息的场景下，对算法决策进行严谨的公平性审计。
 
     
 
-    许多应用，尤其是可靠性和安全性关键的应用，需要对基于模型或学习的测量、估计和预测系统的输出进行准确的不确定性量化。此类系统的误差往往随输入质量和运行条件等因素变化，因此无法用单一的 高斯模型准确描述。尽管高斯混合模型和校准分位数可以近似此类误差分布，但它们的无条件形式无法捕捉误差行为对这些因素的依赖关系。因此，我们提出了 condUQ，一种将误差模型条件化于可观测因素的方法，以实现准确可靠的不确定性量化。condUQ 构建于现有系统之上而无需修改该系统，即使系统是黑盒也能适用。首先，condUQ 将可观测因素映射到一个潜在的质量指数，使得共享相同 QI 的误差服从相同的分布……（摘要在此处被截断）
+    监管机构日益要求对自动化决策进行公平性审计，英国皇家统计学会也呼吁提供在分布偏移条件下经过检验的、有统计学依据的证据。据我们所知，目前没有任何审计框架明确规定了当决策对象是身处特定地点的人群时应如何开展审计——在这类地区，结果会因合法或不合法的原因在地理上聚集，而地理位置本身携带着与受保护身份相关的信息。我们为此类审计提出了一个六步协议，该协议建立在BFair之上——这是一种贝叶斯式的差异度量方法，用于衡量在受保护情境下具有可比资质的个体之间的差异。其中两步是在查看结果之前需要做出的声明：谁应被视为可比个体，以及一个公平的系统可以表现出哪些空间变异。三步是计算内容：在不使用结果数据的情况下拟合的空间干扰模型、差异的后验分布，以及针对被审计人群本身对决策进行校准。最后一步是一个代码仓库（摘要在此处被截断）。
 
-    arXiv:2611.33939v1 Announce Type: new  Abstract: Many applications, especially reliability- and safety-critical ones, require accurate uncertainty quantification for the outputs of model- or learning-based measurement, estimation, and prediction systems. The errors of such systems often vary with factors such as input quality and operating conditions, and thus cannot be accurately described by a single Gaussian model. Although Gaussian mixture models and calibrated quantiles can approximate such error distributions, their unconditional forms do not capture how the error behavior depends on these factors. Hence, we propose condUQ, an approach that conditions error models on observable factors for enabling accurate and reliable uncertainty quantification. condUQ is built on top of an existing system without modifying it and applies even when the system is a black box. First, condUQ maps the observable factors to a latent quality index (QI) such that errors sharing the same QI follow a co
+    arXiv:2611.37270v1 Announce Type: cross  Abstract: Regulators increasingly require fairness audits of automated decisions, and the Royal Statistical Society asks for statistically grounded evidence tested under distribution shift. To our knowledge, no audit framework specifies how to proceed when decisions are made about people in places where outcomes cluster geographically, whether for legitimate or illegitimate reasons, and where location itself carries information about protected status. We propose a six-step protocol for such audits, built on BFair, a Bayesian measure of disparity among merit-comparable individuals aligned with protected context. Two steps are declarations made before outcomes are examined: who counts as comparable and which spatial variation a fair system may show. Three are computations: nuisance spatial models fitted without outcomes, a posterior distribution of disparity, and calibration of the decision against the audited population itself. The last is a repo
     
-[^13]: 面向可信多视图分类的相关性感知证据融合
+[^13]: B-Fair——一个贝叶斯空间个体公平性框架
 
-    Correlation-Aware Evidential Fusion for Trusted Multi-View Classification
+    B-Fair - A Bayesian spatial individual fairness framework
 
-    [https://arxiv.org/abs/2611.33900](https://arxiv.org/abs/2611.33900)
+    [https://arxiv.org/abs/2611.37218](https://arxiv.org/abs/2611.37218)
 
-    提出了相关性感知证据融合框架CAFE，通过显式建模视图间的相关性，避免重复计算冗余证据、强化互补信息，从而提升可信多视图分类的性能和不确定性估计的校准质量。
+    该论文提出了B-Fair框架，将受保护属性建模为潜在的随机空间过程并把不确定性传递到最终估计中，首次在个体层面实现了考虑空间依赖性的贝叶斯算法公平性评估。
 
     
 
-    可信多视图分类旨在通过整合来自多个视图的信息，做出准确且可靠的预测。现有方法通常为每个视图估计类别证据和不确定性，并通过聚合规则组合由此产生的观点。然而，这些方法通常将不同视图视为独立的信息源，忽略了视图之间的相关性。高度相关的视图往往会产生相似的证据，将它们视为独立信息源可能会重复计算一致的信息并赋予其不成比例的影响力，同时削弱提供额外信息的互补性证据。因此，这种不考虑相关性的融合不仅可能限制分类性能，还可能产生校准不佳的不确定性估计。为解决这一问题，我们提出了相关性感知证据融合（CAFE）框架，用于可信多视图分类。CAFE通过对……
+    算法公平性研究常常忽略空间依赖性，尽管地理位置可能与受保护属性以及与才能相关的特征都存在关联。这给标准公平性指标带来了一个根本性问题，因为同行之间的比较可能会被空间结构所扭曲，而非被我们想要研究的实质性关系所扭曲。为了解决这一问题，我们提出了贝叶斯个体空间公平性框架（B-Fair），该框架在个体层面定义公平性，同时将受保护背景显式地建模为一个连续的随机空间表面。在B-Fair中，受保护的人口统计表面被视为一个潜在空间过程，由此产生的不确定性会被传递到最终的公平性估计中。B-Fair泛函将同行相似性、人口统计差异和结果差异耦合为一个后验量，使得公平性不再被简化为单一的点估计，而是以带有不确定性的分布形式来表达。
 
-    arXiv:2611.33900v1 Announce Type: cross  Abstract: Trusted multi-view classification aims to make accurate and reliable predictions by integrating information from multiple views. Existing methods typically estimate class evidence and uncertainty for each view and combine the resulting opinions through aggregation rules. However, they generally treat different views as independent information sources, overlooking the correlations among them. Highly correlated views tend to produce similar evidence, and treating them as independent sources may repeatedly count consistent information and give it disproportionate influence, while weakening complementary evidence that provides additional information. Consequently, such correlation-unaware fusion may not only limit classification performance but also produce miscalibrated uncertainty estimates. To address this issue, we propose Correlation-Aware Fusion of Evidence (CAFE), a framework for trusted multi-view classification. CAFE applies compl
+    arXiv:2611.37218v1 Announce Type: cross  Abstract: Spatial dependence is often ignored in algorithmic fairness, even though location may be tied to both protected attributes and merit-relevant features. This creates a basic problem for standard fairness metrics, because peer comparisons can be distorted by spatial structure rather than by the substantive relationship we want to study. To address this, we introduce Bayesian Individual Spatial Fairness (B-Fair), a framework that defines fairness at the individual level while explicitly modeling protected context as a continuous stochastic spatial surface. In B-Fair, the protected demographic surface is treated as a latent spatial process, and the resulting uncertainty is carried through to the final fairness estimate. The B-Fair functional couples peer similarity, demographic disparity, and outcome differences into a single posterior quantity, so that fairness is not reduced to a point estimate but expressed as a distribution with uncert
     
-[^14]: 为学习型加权FDR控制认证充分的高斯相依性条件
+[^14]: 学习线性因果抽象的充分扩展
 
-    Certifying a Sufficient Gaussian Dependence Regime for Learned Weighted FDR Control
+    Learning Sufficient Extensions of Linear Causal Abstractions
 
-    [https://arxiv.org/abs/2611.33892](https://arxiv.org/abs/2611.33892)
+    [https://arxiv.org/abs/2611.37190](https://arxiv.org/abs/2611.37190)
 
-    该论文提出利用参考观测认证单侧高斯检验的充分相依性条件，使学习得到的加权Benjamini-Hochberg程序在满足该条件时能严格控制错误发现率（FDR），并给出了匹配的极小极大样本量界。
+    该论文提出了最小充分扩展的概念与RSE算法，在仅有低层因果图和部分抽象变量、缺乏高层次数据的条件下，能够学习保证因果充分性且无冗余变量的线性因果抽象。
 
     
 
-    从信息丰富的辅助数据中学习假设权重可以提升多重检验的功效。即使权重是独立于检验而学习的，加权Benjamini-Hochberg方法的有效性仍取决于权重与检验的联合分布。我们利用参考观测来认证单侧高斯检验的一个充分相依性条件。一个针对不确定相关符号的交集-并集检验决定是应用加权Benjamini-Hochberg方法，还是在调整后的水平上应用预先指定的后备方法。在认证与检验实现条件分离的前提下，该程序对每一个满足所述抽样假设和权重约束的高斯相关矩阵都能控制错误发现率（FDR）。我们还建立了统一认证的边界性障碍，并针对最坏情形配对集合和全配对问题给出了匹配的极小极大样本量界。
+    因果抽象将复杂的低层因果模型总结为更小、更易于解释的抽象模型。从数据中学习抽象通常需要大量的抽象层面知识，例如抽象图、高层次样本或干预性样本，或者从低层变量到抽象变量的完整映射。我们转而考虑在没有高层次数据的情况下对线性加性噪声模型进行抽象，此时仅已知低层因果图和抽象变量的一个子集。由于即使低层模型是因果充分的，一致的抽象模型也可能不是因果充分的，我们引入了初始抽象变量的最小充分扩展这一类概念，它在保证因果充分性的同时不引入冗余变量。随后，我们提出了相关充分性扩展器（RSE）算法，该算法被证明可以精确枚举出所有最小充分扩展。其数据驱动的变体dataRSE则利用低层样本和抽象……
 
-    arXiv:2611.33892v1 Announce Type: cross  Abstract: Learning hypothesis weights from informative auxiliary data can improve the power of multiple testing. Even when the weights are learned independently of the tests, the validity of weighted Benjamini-Hochberg depends on their joint distribution. We use reference observations to certify a sufficient dependence condition for one-sided Gaussian tests. An intersection-union test of uncertain correlation signs determines whether to apply weighted Benjamini-Hochberg or a prespecified fallback at an adjusted level. Under conditional separation of certification and testing, the procedure controls the false discovery rate (FDR) for every Gaussian correlation matrix satisfying the stated sampling assumptions and weight constraints. We establish a boundary obstruction to uniform certification and matching minimax sample-size bounds for worst-case pair sets and the all-pairs problem. In the parameter ranges of the matching bounds, the minimax samp
+    arXiv:2611.37190v1 Announce Type: cross  Abstract: Causal abstraction summarizes complex low-level causal models into smaller and more interpretable abstract models. Learning abstractions from data usually requires substantial abstract-level knowledge, such as the abstract graph, high-level or interventional samples, or a complete map from low-level to abstract variables. We instead consider abstracting linear Additive Noise Models without high-level data, where only the low-level causal graph and a subset of the abstract variables are known. Since a consistent abstract model might not be causally sufficient even when the low-level model is, we introduce the class of minimal sufficient extensions (MiSE) of the initial abstract variables, which guarantee causal sufficiency without redundant variables. We then propose the Relevant Sufficiency Extender (RSE) algorithm, which provably enumerates exactly the MiSE. Its data-driven variant, dataRSE, uses low-level samples and the abstraction 
     
-[^15]: RHOPE：利用大语言模型增强的复杂上下文信息自适应实验设计
+[^15]: 尖峰张量的 $t$-间距检验
 
-    RHOPE: LLM-Augmented Adaptive Experimental Design with Complex Contextual Information
+    The $t$-spacing test for a spiked tensor
 
-    [https://arxiv.org/abs/2611.33767](https://arxiv.org/abs/2611.33767)
+    [https://arxiv.org/abs/2611.37188](https://arxiv.org/abs/2611.37188)
 
-    该论文提出RHOPE框架，利用大语言模型将复杂上下文信息转化为代理结果，将有限批次自适应实验设计形式化为后验马尔可夫决策过程，并通过样本增强与决策前预观察代理结果两种方式提升估计精度和分配决策效果。
+    本文研究了无需已知噪声水平的 $t$-间距检验在尖峰张量信号检测中的功效，证明其漏检概率可被非中心 Student 分布精确界定并按 $\lambda^2$ 指数衰减，且当维度 $d$ 增大时功效趋近于已知方差检验的最优速率下界。
 
     
 
-    实验设计将有限的测量资源分配到候选处理方案上，以学习其期望结果。自适应设计会随着证据的积累不断优化分配策略，从而提升估计精度和处理方案的选择效果。上下文信息可以为这些决策提供依据，但如何利用非结构化或高维度的上下文信息仍然具有挑战性。我们使用大语言模型（LLM）将复杂的上下文信息转化为代理结果，并提出了面向预测驱动实验的残差视野优化方法（RHOPE）——一个有原则的贝叶斯自适应实验框架，它将真实结果与LLM生成的代理结果相结合，并将有限批次的设计问题形式化为后验马尔可夫决策过程（MDP）。我们的方法通过两种方式利用代理结果：样本增强可以提高估计精度，而在每次分配决策之前观察代理结果则能提供前瞻性信息。合成实验和半合成……
+    我们在 $\mathbb R^{d}$ 上观测到一个奇数阶 $k$ 的对称张量 $Y=\lambda\,e^{\otimes k}+\sigma W$，其中 $W$ 为高斯噪声，并检验 $\lambda=0$。观测本身无法确定噪声水平 $\sigma$，因此使用 $\sigma$ 的检验需要外部信息。Azaïs、Dalmao 和 De Castro 提出的 $t$-间距检验不需要 $\sigma$，并且在任意 $\sigma$、$k$ 和 $d$ 下都是精确的，具有封闭形式。我们研究了该检验的功效。在任意 $\lambda$ 处，我们将检验漏检幅度为 $\lambda$ 的信号的概率用非中心 Student 分布函数加以界定。在固定 $(k,d)$ 的条件下，该概率随 $\lambda$ 增大而以 $\lambda^{2}$ 的指数速度衰减，我们识别出了这一衰减速率。该速率低于我们为已知方差情形的间距检验速率证明的下界，并随着 $d$ 的增长趋于该下界。当 $k$ 固定而 $d$ 增大时，若 $\lambda/\sigma$ 是 $\sqrt d$ 的足够大的倍数，则检验功效趋于一。该检验还给出一个估计量。
 
-    arXiv:2611.33767v1 Announce Type: cross  Abstract: Experimental design allocates limited measurement effort across candidate treatments to learn their expected outcomes. Adaptive designs refine allocations as evidence accumulates, improving estimation and treatment selection. Contextual information can inform these decisions, but exploiting unstructured or high-dimensional context remains challenging. We use large language models (LLMs) to transform complex context into proxy outcomes and propose Residual Horizon Optimization for Prediction-Powered Experimentation (RHOPE), a principled Bayesian adaptive experimentation framework that combines true outcomes with LLM-generated proxy outcomes and formulates finite-batch design as a posterior Markov decision process (MDP). Our methodology uses proxy outcomes in two ways: sample augmentation improves estimation precision, while observing proxies before each allocation decision provides advance information. Synthetic experiments and semi-syn
+    arXiv:2611.37188v1 Announce Type: cross  Abstract: We observe one symmetric tensor $Y=\lambda\,e^{\otimes k}+\sigma W$ of odd order $k$ on $\mathbb R^{d}$, with Gaussian noise $W$, and test $\lambda=0$. The observation does not determine the noise level $\sigma$, so a test that uses it needs external information. The $t$-spacing test of Aza\"is, Dalmao, and De Castro needs none and is exact at every $\sigma$, $k$ and $d$, in closed form. We study its power. At every $\lambda$ we bound the probability that the test misses a signal of amplitude $\lambda$ by a noncentral Student distribution function. At fixed $(k,d)$ this probability decays exponentially in~$\lambda^{2}$ as $\lambda$ grows, and we identify the rate. The rate is below the lower bound we prove for the rate of the known-variance spacing test. It tends to this bound as~$d$ grows. As $d$ grows at fixed $k$, the power tends to one when $\lambda/\sigma$ is a large enough multiple of $\sqrt d$. The test also returns an estimator
     
-[^16]: 通过通用压缩理解双下降现象
+[^16]: 基于实验与观察数据组合的因果概率边界的瓶颈分层方法
 
-    Understanding Double Descent through Universal Compression
+    Bottleneck strata for bounds on probabilities of causation from combined experimental and observational data
 
-    [https://arxiv.org/abs/2611.33759](https://arxiv.org/abs/2611.33759)
+    [https://arxiv.org/abs/2611.37116](https://arxiv.org/abs/2611.37116)
 
-    该论文提出以通用压缩的全新理论视角解释深度学习中的双下降现象，将最大似然超额测试损失的上界分解为近似与偏移项、极小极大批次遗憾、先验代价和MLE与贝叶斯差距四个可解释的组成部分。
+    提出一种基于信息瓶颈的分层方法，通过组合实验与观察数据，为因果概率提供有效且尽可能窄的边界，并从理论上刻画了边界宽度损失与条件互信息之间的关系。
 
     
 
-    许多深度学习模型表现出双下降现象，即测试损失在插值阈值附近出现急剧峰值，然后随着模型规模的进一步增大而再次下降，这与经典偏差-方差权衡所预测的U形曲线相反。双下降现象已在简单的经典模型中被发现并得到解释，但尽管经过了大量实证研究，其在现代深度学习中仍未被充分理解。我们通过通用压缩这一全新视角来解释双下降现象。具体而言，我们将最大似然的超额测试损失的上界表示为四项之和：近似与偏移项、极小极大批次遗憾、先验代价，以及最大似然估计（MLE）与贝叶斯方法之间的差距。在精确后验采样条件下，我们进一步证明，在设定良好的情况下，预期的MLE与集成方法之间的差距可对MLE与贝叶斯方法之间的差距进行下界化。在我们的实验中，采用高斯先验的SGLD对贝叶斯预测器进行近似，与SGD不同，……
+    因果概率，例如某治疗对于某结果而言既是必要的又是充分的概率，在将实验数据与观察数据相结合时只能被部分识别，并且当每个分层中都拥有每个设计组的足够数量的单位时，处理前协变量可以缩小这些边界。该方法利用信息瓶颈学习少量分层，其相关性变量是结果，并在两阶段随机化偏好设计中通过设计组与所接受的处理进行增广。任何依赖于处理前协变量的分层器都能给出有效的边界，而更粗略的分层器所给出的边界至少同样宽。某分层器损失的边界宽度等于约束项之间的期望差距，K个分层的最窄边界可通过对项的成对组合进行有限搜索获得，且损失的宽度至多是一个常数乘以该瓶颈所最小化的条件互信息的平方根。约束项选择……
 
-    arXiv:2611.33759v1 Announce Type: cross  Abstract: Many deep learning models exhibit a double-descent phenomenon, where test loss exhibits a sharp peak near the interpolation threshold and then descends a second time as model size grows further, contrary to the U-shape predicted by the classical bias--variance tradeoff. The double-descent phenomenon has been found and explained in toy classical models, but is not well-understood in modern deep learning despite extensive empirical study. We interpret double descent through the novel lens of universal compression. Specifically, we upper bound the maximum-likelihood excess test loss as a sum of four terms: an approximation-and-shift term, a minimax batch regret, a prior cost, and an MLE-vs-Bayes gap. Under exact posterior sampling, we further show that the expected MLE-vs-ensemble gap lower-bounds the MLE-vs-Bayes gap in the well-specified setting. In our experiments, a Gaussian-prior SGLD approximation to the Bayes predictor, unlike SGD,
+    arXiv:2611.37116v1 Announce Type: new  Abstract: Probabilities of causation, such as the probability that a treatment was necessary and sufficient for an outcome, are partially identified when experimental and observational data are combined, and pre-treatment covariates narrow the bounds when every stratum holds enough units of every design arm. The method learns a few strata with the information bottleneck, whose relevance variable is the outcome augmented with the design arm and the received treatment in a two-stage randomized preference design. Every stratifier that depends on pre-treatment covariates gives valid bounds, and a coarser stratifier gives bounds at least as wide. The width lost by a stratifier equals an expected gap between binding terms, the narrowest bounds of K strata follow from a finite search over pairs of terms, and the width lost is at most a constant times the square root of the conditional mutual information that the bottleneck minimizes. Binding terms select
     
-[^17]: 学会推断：通过元学习实现统计推断
+[^17]: 基于选择性查询的任意时刻有效模型评估：Top-K识别与目标模型资格判定
 
-    Learning to Infer: Statistical Inference through Meta Learning
+    Anytime-Valid Model Evaluation with Selective Queries: Top-K Identification and Target Qualification
 
-    [https://arxiv.org/abs/2611.33742](https://arxiv.org/abs/2611.33742)
+    [https://arxiv.org/abs/2611.37108](https://arxiv.org/abs/2611.37108)
 
-    该论文将统计决策理论与元学习相结合，提出残差循环深度集合网络架构，使神经网络能从模拟任务中学习推断规则并无需参数更新地应用于新数据，同时为学习到的规则建立了渐近有效性、模型选择一致性和高维变量选择等频率学派统计保证。
+    本文提出PACE序贯评估框架，通过凸锥投影构造能消除问题效应的检验收益并借助e-process投注进行假设检验，实现了任意时刻统计有效的Top-K模型识别与目标模型资格判定，并通过选择性查询策略大幅降低评估成本。
 
     
 
-    我们研究用于统计推断的元学习，其中神经网络从模拟任务中学习推断规则，并将其应用于新数据集而无需参数更新，从而提供了一种形式的上下文学习。我们借鉴统计决策理论来设计训练目标，使其总体最小化器为贝叶斯规则，并利用其与经典推断程序之间的联系，为学习到的规则建立频率学派的统计保证。经典推断程序的结构也启发了我们神经网络架构的设计，该架构称为残差循环深度集合，它以置换不变的方式反复聚合观测之间的信息，并通过残差更新来精炼其内部状态。在适当的正则性和训练条件下，我们建立了参数估计的渐近有效性、模型选择的一致性，以及高维情形下的变量选择保证。
+    许多模型评估任务只需要识别出表现最好的Top-K个模型，或者判断某个目标模型是否属于该集合，而无需恢复完整的排名。然而，让每个模型都在每个测试问题上运行的成本十分高昂。本文提出了PACE，一个序贯评估框架，涵盖Top-K识别和目标模型资格判定，并同时支持完全观测和选择性查询两种模式。PACE通过将过去的均值估计投影到凸锥上，构造出同一问题上两个新鲜评分加权平均值之差，以此检验每个候选假设。这种收益结构消除了各模型共享的加性问题效应，并通过“遵循正则化领导者”投注策略更新e-process，从而剔除错误的候选模型。在选择性查询模式下，PACE利用剩余候选模型和当前估计值来决定哪些模型需要回答每个新问题，在不需要时跳过某些模型，当不确定性重新出现时再进行查询。
 
-    arXiv:2611.33742v1 Announce Type: cross  Abstract: We study meta learning for statistical inference, in which neural networks learn inference rules from simulated tasks and apply them to new datasets without parameter updates, providing a form of in-context learning. We draw on statistical decision theory to design training objectives whose population minimizers are Bayes rules and exploit their connections to classical inference procedures to establish frequentist guarantees for the learned rules. The structure of classical inference procedures also motivates the design of our neural network architecture, called Residual Recurrent Deep Sets (RRDS), which repeatedly aggregates information across observations in a permutation-invariant manner and refines its internal state through residual updates. Under suitable regularity and training conditions, we establish asymptotic efficiency in parameter estimation, consistency in model selection, and variable selection guarantees in high-dimens
+    arXiv:2611.37108v1 Announce Type: cross  Abstract: Many model evaluations only need to identify the Top-$K$ models or decide whether a target model belongs to that set, rather than recover a complete ranking. Running every model on every test question is costly. We introduce PACE, a sequential evaluation framework covering Top-$K$ identification and target qualification under both full observation and selective querying. PACE tests each candidate hypothesis by projecting past mean estimates onto a convex cone to form a difference between two weighted averages of fresh scores on the same question. This payoff cancels any additive question effect shared by the models and updates an e-process via Follow-the-Regularized-Leader betting to eliminate false candidates. Under selective querying, PACE uses the remaining candidates and current estimates to choose which models answer each new question, skipping models when they are not needed and querying them again if uncertainty returns. Allowin
     
-[^18]: 不仅是问题的数量，还有来源的数量：从早期结果规划LLM评估的精度
+[^18]: 等变机器学习中的对称性滑移：产生、计算与修正
 
-    How Many Sources, Not Just How Many Problems: Planning the Precision of LLM Evaluations from Earlier Results
+    Symmetry Slippage in Equivariant ML: Creation, Computation, and Corrections
 
-    [https://arxiv.org/abs/2611.33622](https://arxiv.org/abs/2611.33622)
+    [https://arxiv.org/abs/2611.36912](https://arxiv.org/abs/2611.36912)
 
-    该论文提出利用试点数据或早期评估结果，结合经典设计效应与组内相关系数，在正式评估前预测当评估预算集中于更少来源时LLM评估分数标准差的增幅，从而事先规划评估的精度。
+    本文首次系统研究了等变机器学习中“对称性滑移”现象（即实际实现的对称性与规定对称性不符），通过子架构分解框架识别了三种无意产生滑移的机制，并在九个研究领域中发现该现象，同时探讨了其估计与修正方法。
 
     
 
-    当基准测试中的问题共享来源时（例如同一模板的变体或来自同一代码仓库的任务），评估预算必须同时固定来源的数量和问题的数量。我们探讨这样一个问题：试点数据或早期评估结果能否在正式评估运行之前，预测当相同的预算集中于更少来源时，分数标准差（SD）会增长多少。我们使用经典的设计效应（design effect）方法，其中组内相关系数在与用于检验预测的数据不相交的数据上进行估计。在GSM-Symbolic上，以10个模板×10个变体方式抽取的100个问题的标准差为9.2个百分点，而100个不同模板对应的标准差仅为2.7个百分点；在纳入实际抽样计划后，基于15个其他问题的试点数据预测出的比值为3.49，与在留出问题上实测的3.52非常接近（20次划分的中位数；单次划分的误差为-13%至+16%）。在SWE-bench Verified上，随机选取的10个公开提交预测出了中位数比值……（摘要在此处被截断）
+    基于对称性的归纳偏置在面向科学的机器学习及更广泛领域中普遍存在。然而，架构所实际实现的对称性往往与其所规定的对称性不一致。这种不匹配可能以两种方式出现：一是规定的对称性未被实现（欠等变性），二是未被规定的对称性被实现；我们将这一现象称为对称性滑移。尽管对称性滑移的著名例子比比皆是，但对其起源、估计与修正的系统性研究尚不存在。本工作旨在开启这样一项研究。我们借助子架构分解的形式化框架来刻画对称性滑移，并利用这一框架识别出现代技术可能无意中产生对称性滑移的三种常见机制。这些产生机制重现了已知的相关例子，为流行的启发式做法提供了理论依据，并在九个活跃的研究领域中识别出对称性滑移现象。虽然我们发现保证不存在对称性滑移（该部分内容在提供的摘要中被截断）
 
-    arXiv:2611.33622v1 Announce Type: cross  Abstract: When benchmark problems share sources, such as variants of one template or tasks from one repository, an evaluation budget must fix the number of sources as well as the number of problems. We ask whether pilot data or earlier evaluation results can predict, before an evaluation is run, how much the standard deviation (SD) of the score grows when the same budget is concentrated on fewer sources. We use the classical design effect with an intraclass correlation estimated on data disjoint from those used to check the prediction. On GSM-Symbolic, 100 problems drawn as 10 templates x 10 variants have an SD of 9.2 pp against 2.7 pp from 100 templates; pilot data on 15 other questions predict the ratio as 3.49 against 3.52 measured on held-out questions (medians over 20 splits; single splits err by -13% to +16%), once the actual sampling plan is included. On SWE-bench Verified, 10 randomly selected public submissions predict the median ratio 
+    arXiv:2611.36912v1 Announce Type: new  Abstract: Symmetry-based inductive biases are prevalent throughout machine learning for science and beyond. Often, the symmetries realized by an architecture differ from those prescribed. This mismatch can occur in two ways: when prescribed symmetries are not realized (under-equivariance) and when non-prescribed symmetries are realized; we call this symmetry slippage. Although famous examples of symmetry slippage abound, a systematic study of its origin, estimation, and corrections has yet to exist. This work aims to initiate such a study. We formulate symmetry slippage in terms of subarchitectural decompositions, and use this framing to identify three common mechanisms by which contemporary techniques can unintentionally create it. These creation mechanisms recover the familiar examples, theoretically ground popular heuristics, and identify symmetry slippage across nine active research areas. While we find that guaranteeing an absence of symmetry
     
-[^19]: 基于KL不确定性集的鲁棒强化学习样本复杂度的改进
+[^19]: 基于L₂E准则的稳健聚类极大-极小化（MM）算法
 
-    Improved Sample Complexity of Robust Reinforcement Learning with KL Uncertainty Sets
+    A Majorization-Minimization Algorithm for Robust Clustering under the L$_2$E Criterion
 
-    [https://arxiv.org/abs/2611.33592](https://arxiv.org/abs/2611.33592)
+    [https://arxiv.org/abs/2611.36817](https://arxiv.org/abs/2611.36817)
 
-    本文针对基于KL散度不确定性集的鲁棒强化学习，给出了更紧致且完备的样本复杂度上下界，填补了以往结果中的差距，并将下界覆盖范围扩展到完整的不确定性水平区间。
+    本文提出一种基于极大-极小化（MM）原理的高效优化算法，将L₂E稳健估计准则成功应用于聚类，无需手动修剪数据或调节超参数即可实现稳健的多变量聚类。
 
     
 
-    本文研究了采用Kullback-Leibler（KL）散度定义的不确定性集的分布鲁棒强化学习。目标是找到一个能够最大化鲁棒价值函数的策略，该鲁棒价值函数定义为不确定性集中所有转移核对应的最坏情况值。在假设可以使用生成模型的前提下，我们旨在理解寻找ε-最优鲁棒策略所需的样本复杂度。文献中已知的最佳样本复杂度结果表明，上界与下界之间存在大小为 $\mathcal{O}\{\max\{p_\wedge^{-1}(1-\gamma)^{-1},(1-\gamma)^{-2}\}\}$ 的非平凡差距，其中 $p_\wedge$ 表示标称转移核的最小正转移概率，$\gamma$ 为折扣因子。更重要的是，现有关于下界的结果仅覆盖了有限范围的不确定性水平。在本文中，我们为基于KL不确定性集的鲁棒强化学习开发出更紧致且完备的上下界。
+    稳健聚类的主流方法依赖于数据修剪。遗憾的是，修剪的性能对如何设定丢弃数据的比例以及如何判定离群点十分敏感。本文转而重新审视了久经考验的用于稳健估计的L₂E准则，该准则以一种有原则的方式自适应地降低观测值的权重。L₂E准则已在许多统计问题中获得成功，但由于其计算需求，在聚类中的应用十分有限。我们提出了一种源于极大-极小化（MM）原理的新优化框架。由此得到一种适用于多变量数据的计算高效算法，该算法建立在Scott等人（2009）关于L₂E的一系列工作之上，而这些工作此前一直缺乏相应的算法。与高斯混合模型相比，我们的方法需要更少的参数假设，并能产生无需手动调节超参数的闭式更新。
 
-    arXiv:2611.33592v1 Announce Type: cross  Abstract: In this paper, we study distributionally robust reinforcement learning with Kullback--Leibler (KL) divergence-defined uncertainty sets. The goal is to find a policy that maximizes the robust value function, defined as the worst-case value over all transition kernels in the uncertainty set. Assuming access to a generative model, we aim to understand the sample complexity of finding an $\epsilon$-optimal robust policy. The best-known sample complexity results in the literature show a non-trivial gap of $\mathcal{O}\{\max\{p_\wedge^{-1}(1-\gamma)^{-1},(1-\gamma)^{-2}\}\}$ between the upper and lower bounds, where $p_\wedge$ denotes the minimum positive transition probability of the nominal transition kernel, and $\gamma$ is the discount factor. More importantly, existing results on the lower bound only cover a limited range of the uncertainty level. In this paper, we develop tighter and complete upper and lower bounds for robust RL with K
+    arXiv:2611.36817v1 Announce Type: cross  Abstract: The predominant approach to robust clustering relies on trimming data. Unfortunately, trimming performance is sensitive to how one specifies the proportion of discarded data and how one deems points as outliers. This article instead revisits the well-established $L_2 E$ criterion for robust estimation, which adaptively downweights observations in a principled way. The $L_2 E $ criterion has found success in many statistical problems, but has only found limited use in clustering due to its computational demands. We contribute a new optimization framework derived from the majorization-minimization (MM) principle. This leads to a computationally efficient algorithm suitable for multivariate data that builds on a line of work by \citet{scott2009l2e} that has since lacked an algorithm. Our approach requires fewer parametric assumptions than Gaussian mixture models and yields closed form updates that require no manual tuning of hyperparamete
     
-[^20]: 摊销精确正交性：面向正交微调的漂移触发恢复方法
+[^20]: svylearn：面向复杂调查的设计一致性统计学习、校准与推断
 
-    Amortizing Exact Orthogonality: Drift-Triggered Restoration for Orthogonal Fine-Tuning
+    svylearn: Design-consistent statistical learning, calibration, and inference for complex surveys
 
-    [https://arxiv.org/abs/2611.33589](https://arxiv.org/abs/2611.33589)
+    [https://arxiv.org/abs/2611.36783](https://arxiv.org/abs/2611.36783)
 
-    该论文提出 RTOFT 方法，用一阶更新 W(I+S) 取代逐步构造正交变换，仅在漂移 ‖S‖₂ 超过容差 τ 时才通过极分解恢复精确正交性，从而以漂移触发的方式摊销正交微调的计算开销。
+    svylearn是一个R包，通过按初级抽样单元划分数据、在训练折内进行加权学习与超参数调优、以及嵌套折外重新校准，为复杂概率调查样本提供设计一致的统计学习、概率校准与有效的不确定性量化。
 
     
 
-    正交微调（OFT）通过正交变换来适配预训练权重，并保持其奇异值和行间角度，但现有方法在每次优化步骤中都需要构造精确或近似的正交变换。我们通过正交性缺陷 ‖AᵀA−I‖₂ 来衡量变换 A 偏离正交的程度。对于截断 Cayley-Neumann 级数的 OFTv2，我们证明截断阶数并不能决定缺陷大小：在默认阶数下，参考实现检查点中的分块缺陷跨越五个数量级。我们提出重启切线正交微调，它使用带斜对称矩阵 S 的权重 W 的一阶更新 W(I+S)，并且仅在漂移 ‖S‖₂ 达到容差 τ 时，才通过极分解恢复精确正交性。由于 I+S 的缺陷恰好为 ‖S‖₂²，因此只需在每次更新后读取漂移，并在……（摘要在此处被截断）
+    标准机器学习工作流程假设观测值是独立同分布的，当应用于复杂概率样本时，会导致过于乐观的风险估计、概率校准失准以及无效的不确定性量化。我们提出了svylearn，这是一个用于横截面和纵向调查中设计一致性统计学习、重新校准和推断的R包。svylearn建立在模型开发与评估的严格分离之上：按整个初级抽样单元划分数据（保留纵向受试者的所有波次），严格在训练折内部学习加权预处理和进行超参数调优，并对罕见结局应用嵌套的折外重新校准及可审计的稳定化规则。统一的评估接口svy_eval()报告基于设计的适当评分、排名指标、校准诊断、临床效用、协变量偏移迁移检验、加权……
 
-    arXiv:2611.33589v1 Announce Type: new  Abstract: Orthogonal finetuning (OFT) adapts a pretrained weight by an orthogonal transform and preserves its singular values and row angles, but existing methods construct an exact or approximate orthogonal transform at every optimization step. We measure how far a transform $A$ is from orthogonal by its orthogonality defect $\|A^\top A-I\|_2$. For OFTv2, which truncates a Cayley-Neumann series, we show that the truncation order does not determine the defect. At its default order, block defects in checkpoints from the reference implementation span five orders of magnitude. We propose Restarted Tangent Orthogonal Finetuning (RTOFT), which uses the first-order update $W(I+S)$ of a weight $W$ with a skew-symmetric $S$ and restores exact orthogonality by a polar decomposition only when the drift $\|S\|_2$ reaches a tolerance $\tau$. The defect of $I+S$ is exactly $\|S\|_2^2$. Therefore, reading the drift after every update and restoring before the ne
+    arXiv:2611.36783v1 Announce Type: cross  Abstract: Standard machine-learning workflows assume independent, identically distributed observations, leading to optimistic risk estimates, miscalibrated probabilities, and invalid uncertainty quantification when applied to complex probability samples. We introduce svylearn, an R package for design-consistent statistical learning, recalibration, and inference across cross-sectional and longitudinal surveys. Built on a strict separation between model development and evaluation, svylearn partitions data by whole primary sampling units (preserving all waves of longitudinal subjects), learns weighted preprocessing and hyperparameter tuning strictly inside training folds, and applies nested out-of-fold recalibration with auditable stabilization rules for rare outcomes. A unified evaluation interface (svy_eval()) reports design-based proper scores, rank metrics, calibration diagnostics, clinical utility, covariate-shift transport checks, weighted sp
     
-[^21]: 具有 $d^{3/2}\sqrt{n}$ 遗憾的对抗性赌博机凸优化
+[^21]: 复活有价值的中心：面向小批量k均值的证据加权净收益复活方法
 
-    Adversarial Bandit Convex Optimization with $d^{3/2}\sqrt{n}$ Regret
+    Revive What Pays: Evidence-Weighted Net-Gain Revival for Mini-Batch k-Means
 
-    [https://arxiv.org/abs/2611.33531](https://arxiv.org/abs/2611.33531)
+    [https://arxiv.org/abs/2611.36708](https://arxiv.org/abs/2611.36708)
 
-    本文提出一种带高斯探索的在线牛顿步算法，将对抗性赌博机凸优化的遗憾上界从 $\widetilde O(d^{5/2}\sqrt n)$ 改进为 $\widetilde O(d^{3/2}\sqrt n)$，匹配了此前被猜想的最优速率，并将极小极大遗憾确定到 $d^{1/6}$ 因子以内。
+    该论文将小批量k均值中的中心“复活”决策视为不确定性下的决策问题，通过对估计值按证据强度向总体收缩（Gamma-Poisson速率、经验贝叶斯成本比、精度加权Paule-Mandel先验对数收益），并采用后验中位数作为判据，仅当分裂的预测收益很可能超过移除的预测成本时才移动中心，从而克服了现有基于成本规则对小型或年轻聚类估计不可靠的问题。
 
     
 
-    我们研究对抗性赌博机凸优化问题：在 $n$ 轮中的每一轮，学习者选择凸体 $\mathcal{K}\subset\mathbb{R}^d$ 中的一个点 $A_t$，并仅观测到该点处凸损失函数 $f_t:\mathcal{K}\to[0,1]$ 的含噪值。损失函数由对手选择，对手可以逐轮改变损失函数，并根据学习者过去的动作进行自适应调整。我们将该问题目前已知的最佳遗憾界从 $\widetilde O(d^{5/2}\sqrt n)$（Lattimore, 2020, 2026）改进为 $\widetilde O(d^{3/2}\sqrt n)$，这与 Bubeck 等人（2017）所猜测的速率相匹配。结合 Rajaraman 和 Han（2026）最近给出的 $\Omega(d^{4/3}\sqrt n)$ 下界，该结果将极小极大遗憾确定到 $d^{1/6}$ 因子和对数因子范围之内。该算法是带高斯探索的在线牛顿步方法。与以往同类方法不同，它使用高斯平滑后函数的梯度与 Hessian 矩阵的无偏估计……
+    诸如e-means等小批量k均值算法会周期性地将很少使用的中心移动到能更多降低误差的位置，这一步骤称为“复活”。迄今为止最强的规则是为FAISS库提出的基于成本的复活方法，它比较移除一个中心的运行成本估计与分裂另一个中心的收益估计。这些估计对于大型、长期存在的聚类是精确的，但对于小型或年轻的聚类则大多只是噪声，而该规则对它们一视同仁地信任。我们将每次移动视为不确定性下的决策：只有当其资助的分裂的预测收益很可能超过其移除的预测成本时，才移动该中心。每个估计都根据其证据向中心总体收缩（Gamma-Poisson速率、经验贝叶斯成本比，以及采用精度加权Paule-Mandel先验的对数收益），且决策使用后验中位数——与后验均值不同，后验中位数不会给那些（摘要在此处截断）……
 
-    arXiv:2611.33531v1 Announce Type: cross  Abstract: We study adversarial bandit convex optimization, where in each of $n$ rounds a learner chooses a point $A_t$ in a convex body $\mathcal{K}\subset\mathbb{R}^d$ and observes only a noisy value of a convex loss $f_t:\mathcal{K}\to[0,1]$ at that point. The losses are chosen by an adversary, who may change them from round to round and adapt them to the learner's past actions. We improve the best known regret bound for this problem from $\widetilde O(d^{5/2}\sqrt n)$ (Lattimore, 2020, 2026) to $\widetilde O(d^{3/2}\sqrt n)$, which matches the rate conjectured by Bubeck et al. (2017). Together with the recent lower bound of $\Omega(d^{4/3}\sqrt n)$ due to Rajaraman and Han (2026), it determines the minimax regret up to a factor of $d^{1/6}$ and logarithmic factors. The algorithm is an online Newton step with Gaussian exploration. Unlike earlier methods of this kind, it uses unbiased estimates of the gradient and Hessian of the Gaussian smooth
+    arXiv:2611.36708v1 Announce Type: new  Abstract: Mini-batch k-means algorithms such as e-means periodically move rarely used centers to where they reduce the error more, a step called revival. The strongest rule so far, the cost-based revival proposed for the FAISS library, compares running estimates of the cost of removing a center and of the gain of splitting another. These estimates are precise for large, long-lived clusters and mostly noise for small or young ones, and the rule trusts them alike. We treat each move as a decision under uncertainty: a center is moved only if the predicted gain of the split it funds is more likely than not to exceed the predicted cost of its removal. Each estimate is shrunk toward the population of centers according to its evidence (Gamma-Poisson rates, empirical-Bayes cost ratios, and log-gains with a precision-weighted Paule-Mandel prior), and the decision uses posterior medians, which, unlike posterior means, give no credit to centers about which n
     
-[^22]: 论额外信息对老虎机学习的影响：更多并非总是更好
+[^22]: 通过因果表征学习实现物理概念的无监督学习
 
-    On the Impact of Extra Information in Bandit Learning: More is Not Always Merrier
+    Unsupervised learning of physical concepts via causal representation learning
 
-    [https://arxiv.org/abs/2611.33479](https://arxiv.org/abs/2611.33479)
+    [https://arxiv.org/abs/2611.36683](https://arxiv.org/abs/2611.36683)
 
-    该研究揭示了一个反直觉现象：在随机老虎机学习中，额外信息可能使UCB算法的遗憾变差而非改善，并提出了一种能为广泛类别老虎机算法可证明地保证“非退化性”的元算法。
+    该论文提出了首个专为物理系统设计的对比式因果表征学习框架，证明了在标准实验设计条件即可满足的前提下物理潜在因果变量的可识别性，并在从经典力学到量子场论的多种系统中验证了其有效性。
 
     
 
-    通常认为更多的数据会提高学习性能，然而我们证明这一直觉在序列决策问题中可能出人意料地失效。在带有外生额外信息的随机老虎机设置下，我们探究免费且无偏的额外奖励样本是否必然能降低学习者的遗憾。我们引入了“额外信息下的非退化性”这一形式化概念，并证明广泛使用的置信上界算法（UCB）违反了这一性质，即存在某些良性的额外信息，反而使UCB产生严格高于无额外信息时的遗憾。我们将这种行为与汤普森采样和“先探索后承诺”算法进行对比，后者似乎能从相同的额外信息中受益。作为建设性贡献，我们提出了一种元算法，可证明地为一大类老虎机算法保证非退化性。我们还通过实证模拟来研究该元算法的表现。
+    从原始观测数据中识别支配物理系统的潜在因果变量是各个科学领域的核心问题。因果表征学习为此任务提供了一个有原则的框架：通过利用多环境结构——即通过对底层物理参数进行干预而相互关联的分布——它可以在形式可识别性保证下恢复潜在变量（最多相差置换、平移和缩放）。然而，尽管存在这种天然的契合性，目前尚无方法以从数据中恢复物理因果变量为明确目标而开发。我们通过引入一个专为物理系统量身定制的对比式因果表征学习框架来填补这一空白，证明了在标准实验设计直接满足的条件下潜在因果变量的可识别性。我们通过在从经典力学、统计力学到量子场论等一系列系统中恢复因果变量来验证该框架。
 
-    arXiv:2611.33479v1 Announce Type: cross  Abstract: More data is commonly assumed to improve learning performance, however, we show that this intuition can surprisngly fail in sequential decision-making. Considering a stochastic bandits setup with exogenous extra information, we ask if the free and unbiased extra reward samples are guaranteed to reduce the regret of the learner. We introduce a formal notion of `non-degradation under extra information' and demonstrate that the widely used Upper Confidence Bound algorithm (UCB) violates this property, i.e., there exist benign extra-information under which UCB incurs strictly higher regret than when run without extra information. We contrast this behaviour with Thompson Sampling and Explore-Then-Commit, which appear to benefit from the same extra information. Constructively, we propose a meta-algorithm that provably enforces non-degradation for a broad class of bandit algorithms. We also run empirical simulations to study our meta-algorith
+    arXiv:2611.36683v1 Announce Type: cross  Abstract: Identifying the latent causal variables that govern a physical system from raw observational data is a central problem across the sciences. Causal representation learning (CRL) provides a principled framework for this task: by exploiting multi-environment structure---distributions related by interventions on the underlying physical parameters---it recovers latent variables up to permutation, translation and scaling with formal identifiability guarantees. However, despite this natural alignment, no method has been developed with the explicit aim of recovering physical causal variables from data. We close this gap by introducing a contrastive CRL framework tailored to physical systems, proving identifiability of the latent causal variables under conditions directly satisfied by standard experimental designs. We validate the framework by recovering causes across a range of systems from classical and statistical mechanics to quantum field 
     
-[^23]: 具有对抗性奖励的线性马尔可夫决策过程中的差分隐私策略优化
+[^23]: 网络需要多少个维度？一种基于最小描述长度的方法
 
-    Differentially Private Policy Optimization in Linear MDPs with Adversarial Rewards
+    How many dimensions do networks need? A minimum description length approach
 
-    [https://arxiv.org/abs/2611.33469](https://arxiv.org/abs/2611.33469)
+    [https://arxiv.org/abs/2611.36674](https://arxiv.org/abs/2611.36674)
 
-    本文针对具有未知转移和自适应对抗性奖励的线性MDP，提出了一种结合批量化PPO与乐观策略评估的差分隐私策略优化算法，在联合差分隐私下同时保护轨迹与奖励数据，并实现了保留 $\widetilde{O}\left(K^{3/4}\right)$ 主导项的高概率遗憾界。
+    本文提出利用黎曼梯度下降最大化贝叶斯后验来推断双曲空间图嵌入，并借助最小描述长度（MDL）原则自动选择最优维度，在D>2时能准确恢复合成图的真实维度，且计算时间少于现有最先进算法。
 
     
 
-    个性化服务中的强化学习（RL）通常依赖于敏感的交互数据。出于保护这些数据的需求，我们研究了在全信息反馈下、具有未知转移和自适应对抗性线性奖励的分段式线性马尔可夫决策过程（MDP）中的差分隐私（DP）策略优化。这一设定带来了两个关键挑战：过去的轨迹会被重复用于策略评估，且奖励的选择可能依赖于先前发布的私有统计量。所提出的算法将批量化的近端策略优化（PPO）更新与乐观策略评估相结合，利用私有回归统计量和奖励估计，在联合差分隐私（JDP）下同时保护轨迹和奖励函数。在所有其他参数固定的情况下，我们的高概率遗憾界保留了关于回合数的主要 $\widetilde{O}\left(K^{3/4}\right)$ 依赖关系。
+    双曲空间中的几何随机图能够自然地再现经验复杂网络中观察到的许多特性，例如幂律度分布、社区结构和高聚类等。然而，找到最能刻画给定图结构的双曲空间维数（D）仍然是一个悬而未决的问题。利用黎曼梯度下降，我们提出通过最大化似然以及贝叶斯模型的后验概率来推断双曲空间中的图嵌入。然后，我们基于最小描述长度（MDL）原则，利用贝叶斯后验来选择最优维度。对于D>2的情况，在顶点数量足够的前提下，我们的方法能够忠实地恢复合成图的原始维度，并且以更少的计算时间系统性地优于当前寻找最大似然嵌入的最先进算法。我们表明，似然计算的扩展性问题可以……
 
-    arXiv:2611.33469v1 Announce Type: new  Abstract: Reinforcement learning (RL) in personalized services often relies on sensitive interaction data. Motivated by the need to protect these data, we study differentially private (DP) policy optimization in episodic linear Markov decision processes (MDPs) with unknown transitions and adaptive adversarial linear rewards under full-information feedback. This setting poses two key challenges: past trajectories are repeatedly reused for policy evaluation, and reward choices may depend on previously released private statistics. The proposed algorithm combines batched proximal policy optimization (PPO) updates with optimistic policy evaluation, using private regression statistics and reward estimates to protect both trajectories and reward functions under joint differential privacy (JDP). With all other parameters fixed, our high-probability regret bound retains the same leading $\widetilde{O}\left(K^{3/4}\right)$ dependence on the number of episod
+    arXiv:2611.36674v1 Announce Type: cross  Abstract: Geometric random graphs in hyperbolic space naturally reproduce many properties observed in empirical complex networks, such as power-law degree distributions, community structures, and high clustering, among others. Yet, finding the number of dimensions of hyperbolic space (D) that best captures the structure of a given graph remains an open problem. Using Riemannian gradient descent, we propose to infer graph embeddings in hyperbolic space by maximizing the likelihood as well as the posterior of Bayesian models. We then use the latter to select the optimal dimension using the minimum description length (MDL) principle. For D>2, our approach faithfully recovers the original dimension of synthetic graphs given a sufficient number of vertices, and systematically outperforms current state-of-the-art algorithms for finding the maximum likelihood embedding with less computing time. We show that scaling issues of likelihood computation can 
     
-[^24]: PAC学习采样：论语言生成的计算复杂性
+[^24]: 关于在预测变量部分缺失的预测问题中使用缺失数据指示变量与模式子模型的研究
 
-    PAC Learning to Sample: On Computational Aspects of Language Generation
+    On the use of missing data indicators and pattern submodels in prediction problems with partially observed predictors
 
-    [https://arxiv.org/abs/2611.33464](https://arxiv.org/abs/2611.33464)
+    [https://arxiv.org/abs/2611.36653](https://arxiv.org/abs/2611.36653)
 
-    该论文将PAC学习框架与极限语言生成模型相结合，首次为语言生成任务提供了关于样本复杂度和时间复杂度的定量保证。
+    该论文系统比较了缺失数据指示变量法与模式子模型法在预测变量部分缺失的二元结局临床预测中的表现，阐明了其与完整病例建模的理论联系，并通过模拟实验将其与单一及多重插补方法的预测性能进行了对比评估。
 
     
 
-    语言模型的成功推动了从离散域分布中学习采样的理论研究。一个重要的抽象模型是由Kleinberg和Mullainathan（NeurIPS 2024）提出的“极限语言生成”模型，其中算法必须在经过有限但未指定数量的正例后从目标语言中进行生成。虽然该模型的积极结果出奇地具有普适性，但大多数保证都是定性的。在这项工作中，我们受统计学习理论和计算学习理论的启发，寻求关于样本复杂度和时间复杂度的定量保证。为此，我们研究了由De、Diakonikolas和Servedio（SODA 2015）在另一背景下提出的语言生成PAC模型，其中定义在{-1,1}^n上的布尔概念类C定义了目标语言：给定未知概念f ∈ C的均匀随机正例，学习者必须输出一个采样器，其输出……
+    我们针对指示变量法和模式子模型方法在预测应用中的表现进行了比较评估，这些应用中的校准数据与验证（应用/实施）数据均受到预测变量缺失值的影响。我们的研究重点是在未来样本可能被部分观测（正如过去的校准记录一样）的情形下进行二分类结局预测，并考虑使用逻辑回归模型进行预测，这是应用临床数据分析中的主要应用模板之一。我们在该背景下给出了指示变量法和模式子模型方法的精确定义，并阐明了指示变量法、模式子建模与完整病例建模之间的理论联系。我们通过模拟实验研究了预测性能，并将其与基于单一插补和多重插补的替代方法进行了比较。
 
-    arXiv:2611.33464v1 Announce Type: cross  Abstract: The success of language models has motivated theoretical work on learning to sample from distributions on discrete domains. A prominent abstraction is the model of language generation in the limit, introduced by Kleinberg and Mullainathan (NeurIPS 2024), in which the algorithm must generate from the target language after some finite but unspecified number of positive examples. While its positive results are surprisingly general, most guarantees are qualitative. In this work, we seek quantitative guarantees on sample and time complexity, inspired by statistical and computational learning theory.   To this end, we study a PAC model of language generation, proposed (in a different context) by De, Diakonikolas, and Servedio (SODA 2015), in which a Boolean concept class $C$ over $\{-1,1\}^n$ defines the target languages: given uniformly random positive examples of an unknown concept $f \in C$, the learner must output a sampler whose output 
+    arXiv:2611.36653v1 Announce Type: cross  Abstract: We present a comparative assessment focused on the indicator and pattern submodel approaches in prediction applications where both the calibration and validation (application/implementation) data are affected by missing predictor values. Our focus is on binary outcome prediction when future samples may be partially observed (as for the past calibration records) and consider the logistic regression model for prediction, which is one of the main application templates in applied clinical data analysis. We provide precise definitions of the indicator and pattern submodeling approaches in this context. Theoretical connections between the indicator method, pattern submodelling and complete-cases modeling are explained. We study predictive performance using a simulation exercise and compare with both single, but also multiple imputation-based alternatives.
     
-[^25]: 中心核距离：用于比较神经表征的无维度依赖误差界
+[^25]: 面向空间数据的贝叶斯神经因子Copula模型
 
-    Centered Kernel Distance: Dimension-Free Error Bounds for Comparing Neural Representations
+    Bayesian Neural Factor Copula Model for Spatial Data
 
-    [https://arxiv.org/abs/2611.33447](https://arxiv.org/abs/2611.33447)
+    [https://arxiv.org/abs/2611.36610](https://arxiv.org/abs/2611.36610)
 
-    本文提出中心核距离（CKD）这一神经表征相似性度量，证明其存在无偏估计量且估计误差以 1/M + 1/N 的速度衰减，同时收敛速率与实验条件空间维度无关，从而克服了表征相似性估计中的维度灾难。
+    该论文提出贝叶斯神经因子copula（BNFC）模型，将潜因子建模为由均匀随机变量和空间位置驱动的神经网络，使因子效应能在强度、形状和符号上随空间变化，同时保留一维积分的可计算性并能逼近任意因子分布。
 
     
 
-    中心核对齐（CKA）和表征相似性分析（RSA）等表征相似性度量的渐近误差已被充分刻画，但对于表征相似性的估计如何同时依赖于采样神经元数量（N）和实验条件数量（M），目前尚缺乏符合实际的误差界。我们研究了CKA和RSA的自然度量对应物，称之为中心核距离（CKD）。我们证明CKD存在无偏估计量，而包括CKA在内的几种流行的相似性度量则不存在无偏估计量。在温和的假设条件下，我们证明CKD的估计误差以 1/M + 1/N 的比例衰减。引人注目的是，该误差界中的收敛速率不依赖于实验条件空间的维度。因此，相似性估计不会受到维度灾难的影响，而维度灾难正困扰着高维统计中的类似问题。
+    因子copula通过在高斯过程中引入一个共同潜因子，扩展了用于重复观测空间数据的高斯过程模型。由此得到的copula可以是不对称且具有尾部相关性的，其密度只需计算一维积分。然而，其尾部行为由一个必须事先选定的参数化因子族所固定，并且该因子以相同方式作用于每个位置。我们提出贝叶斯神经因子copula（BNFC），其中因子是一个由单个均匀随机变量和位置作为输入的神经网络，因此其影响可以在空间上改变强度、形状和符号；不含位置输入的平稳版本是其特例。该构造保留了一维积分的可计算性，能够逼近任意因子分布，并且在位置依赖形式下，其诱导的因子协方差可以是任意半正定矩阵，从而使长程依赖的强度可以随空间变化。
 
-    arXiv:2611.33447v1 Announce Type: cross  Abstract: The asymptotic error of representational similarity metrics such as centered kernel alignment (CKA) and representational similarity analysis (RSA) has been well-characterized, but there are no realistic bounds on how estimates of representational similarity $\textit{simultaneously}$ depend on the number of sampled neurons ($N$) and experimental conditions ($M$). We study the natural metric counterpart of CKA and RSA, which we call the Centered Kernel Distance (CKD). We show that CKD admits an unbiased estimator, whereas several popular similarity measures including CKA have no unbiased estimator. Under mild assumptions, we show that estimation error of CKD decays in proportion to $1/M + 1/N$. Strikingly, the rate in this bound does not depend on the dimensionality of the space of experimental conditions. Thus, similarity estimation does not suffer from the curse of dimensionality, which plagues similar problems in high-dimensional stat
+    arXiv:2611.36610v1 Announce Type: cross  Abstract: Factor copulas extend Gaussian process models for replicated spatial data by adding a common latent factor to a Gaussian process. The resulting copulas can be asymmetric and tail dependent, with densities that require only one-dimensional integrals. Their tail behavior is, however, fixed by a parametric factor family that must be chosen in advance, and the factor affects every location in the same way. We propose the Bayesian neural factor copula (BNFC), in which the factor is a neural network of a single uniform random variable and of the location, so that its effect can change in strength, shape and sign over space; a stationary version without the location input is a special case. The construction keeps the one-dimensional integrals, can approximate any factor distribution and, in its location-dependent form, induces factor covariances that can be any positive semidefinite matrix, so that long-range dependence may change in strength
     
-[^26]: 基于半经典近似从非线性偏微分方程构造高斯先验
+[^26]: 神经网络算子、形状性质、迭代与相关马尔可夫链
 
-    Gaussian priors from nonlinear PDEs with the semiclassical approximation
+    Neural Network Operators, Shape Properties, Iteration and Associated Markov Chains
 
-    [https://arxiv.org/abs/2611.33400](https://arxiv.org/abs/2611.33400)
+    [https://arxiv.org/abs/2611.36527](https://arxiv.org/abs/2611.36527)
 
-    本文提出利用半经典近似，通过在稳定解附近展开非线性PDE的变分能量或积分平方残差来构造高斯先验，从而将贝叶斯不确定性量化的概率数值方法拓展到非线性偏微分方程领域。
+    该论文通过递归平均构造保持对称性、单调性和单位分解性质的紧支撑核来生成神经网络算子，证明其导数可用有限差分表示从而保持单调性与高阶凸性，并利用不可约、非周期、可逆的有限马尔可夫链的平稳分布，对归一化算子迭代的极限及唯一不变概率测度给出了显式刻画和概率解释。
 
     
 
-    arXiv:2611.33400v1 公告类型：cross 摘要：偏微分方程（PDE）的概率数值方法将控制方程的物理规律与观测数据相结合，把求解PDE视为一个贝叶斯逆问题。这使得人们能够在模型形式误差存在的情况下量化场重建中的不确定性。在大多数情况下，会给感兴趣的场分配一个高斯先验，并在无穷维设置下利用贝叶斯定理推导后验分布。虽然高斯分布已被证明非常适合线性PDE，但对非线性PDE的类似处理仍是一个悬而未决的问题。在本工作中，我们研究利用半经典近似，从变分能量或积分平方残差中构造用于概率数值方法的高斯先验。该先验通过在稳定解附近对PDE能量进行展开并揭示出高斯形式而得到。随后，我们分析了所得先验的不同特性，以及它们在……（摘要原文在此处截断）
+    我们通过递归平均构造了S形函数族和紧支撑核，并研究了由这些核生成的神经网络算子。该构造在保持核的对称性、单调性和单位分解性质的同时，提供了递增的光滑性。我们推导出了用采样函数的有限差分表示算子导数的公式，从而在适当的内部区间上实现单调性和高阶凸性的保持。我们还研究了原始算子及其归一化版本的迭代。对于归一化版本，我们显式地确定了极限算子和唯一的不变概率测度。相关的有限马尔可夫链是不可约的、非周期的且可逆的，其平稳分布为极限算子提供了概率解释。对于固定核，这些平稳分布……
 
-    arXiv:2611.33400v1 Announce Type: cross  Abstract: Probabilistic numerical methods for partial differential equations (PDE) combines the governing physics with observations to treat solving the PDE as a Bayesian inverse problem. This allows techniques to quantify the uncertainty in the field reconstruction under model-form error. In the majority of cases, a Gaussian prior is assigned to the field of interest, and Bayes's theorem in the infinite-dimensional setting is used to derive the posterior. While Gaussians have been shown to be well-suited for linear PDEs, a similar treatment for nonlinear PDEs remains open-ended. In this work, study the use of the semiclassical approximation to construct Gaussian priors from variational energies or integrated square residuals for probabilistic numerics. The prior is derived by expanding the PDE energy about a stable solution and uncovering a Gaussian form. We then analyze the different characteristics of the resulting priors as they pertain to t
+    arXiv:2611.36527v1 Announce Type: cross  Abstract: We construct families of sigmoidal functions and compactly supported kernels by recursive averaging and study the neural network operators generated by these kernels. The construction provides increasing smoothness while preserving symmetry, monotonicity, and the partition-of-unity property of the kernels. We derive formulas expressing the derivatives of the operators in terms of finite differences of the sampled function, yielding preservation of monotonicity and higher-order convexity on suitable interior intervals. We also investigate the iterates of both the original operators and their normalized versions. For the latter, we determine the limit operator and the unique invariant probability measure explicitly. The associated finite Markov chains are irreducible, aperiodic, and reversible, and their stationary distributions give a probabilistic interpretation of the limiting operator. For a fixed kernel, these stationary distributio
     
-[^27]: 评估数据扰动下算法稳定性的集成方法
+[^27]: 具有未知转移的对抗性马尔可夫决策过程的最小最大最优后悔界
 
-    Evaluating Ensemble Methods for Algorithmic Stability Under Data Perturbations
+    Minimax Optimal Regret Bound for Adversarial MDPs with Unknown Transitions
 
-    [https://arxiv.org/abs/2611.33375](https://arxiv.org/abs/2611.33375)
+    [https://arxiv.org/abs/2611.36511](https://arxiv.org/abs/2611.36511)
 
-    本文揭示了集成方法对分类器稳定性的双面效应：子装袋可显著提升不稳定分类器的稳定性，但会破坏本已稳定的分类器，其有限装袋引入的蒙特卡洛噪声可通过膨胀argmax方法缓解。
+    该论文提出了首个以高概率达到 $\widetilde O(H\sqrt{SAT})$ 后悔界的算法，解决了在老虎机反馈下具有对抗性损失和未知转移的表格MDP在线学习中长期存在的与下界之间的差距。
 
     
 
-    标准分类算法通常在决策边界附近表现出敏感性，这可能加剧因对高影响样本子集过拟合而已经存在的不稳定性。集成学习常被用于稳定分类器，但我们证明它反而可能破坏那些本已稳定的分类器。成熟有效的子装袋方法可以带来稳定性方面的显著改进，我们在死因分类场景中验证了这一点。然而，其效果取决于扰动水平，并且对于稳定的分类器而言，有限数量的装袋会引入破坏稳定性的蒙特卡洛噪声，且该噪声随着装袋数量的增长而缩减缓慢。不过，这种不稳定性可以通过最近提出的膨胀argmax（inflated argmax）方法来缓解，该方法允许在模糊情况下进行多类预测。我们进一步研究了Rashomon集——即实现接近最优预测性能的不同模型的集合——在多大程度上……
+    我们研究了在老虎机反馈下，具有对抗性损失和未知转移的分段表格马尔可夫决策过程（MDP）中的在线学习问题。对于该问题，目前已知最好的后悔界是 $\widetilde O(HS\sqrt{AT})$ 和 $\widetilde O(H^{5/2}\sqrt{SAT})$，其中 $H$ 是时域长度，$S$ 是状态数，$A$ 是动作数，$T$ 是回合数。然而，这些界与下界 $\Omega(H\sqrt{SAT})$ 不匹配，长期以来人们一直不知道这一差距能否被弥补。我们通过给出第一个以高概率达到 $\widetilde O(H\sqrt{SAT})$ 后悔的算法来弥补这一差距，该算法在相差对数因子的意义上匹配下界。我们的算法在占用度量上运行正则化跟随领导者（FTRL），并避免了此类现有算法中额外因子 $\sqrt S$ 的两个来源。首先，我们不再去界定估计占用度量与真实占用度量之间的失配（摘要在此处截断）
 
-    arXiv:2611.33375v1 Announce Type: cross  Abstract: Standard classification algorithms often exhibit sensitivity near decision boundaries, which can compound instability that already exists from overfitting to a subset of high-influence samples. Ensembling is commonly used to stabilize classifiers, but we show that it can destabilize those that are already stable. The well-established practice of subbagging can yield substantial improvements in stability, as we validate in the cause-of-death classification setting. However, its effect depends on the perturbation level, and for stable classifiers the finite number of bags introduces destabilizing Monte Carlo noise that shrinks only slowly as the number of bags grows. This instability can be mitigated, though, by the recently proposed inflated argmax, which allows for multi-class predictions in ambiguous cases. We further examine the extent to which the Rashomon set, the collection of distinct models that achieve near-optimal predictive p
+    arXiv:2611.36511v1 Announce Type: new  Abstract: We study online learning in episodic tabular Markov decision processes (MDPs) with adversarial losses and unknown transitions under bandit feedback. For this problem, the best known regret bounds are $\widetilde O(HS\sqrt{AT})$ and $\widetilde O(H^{5/2}\sqrt{SAT})$, where $H$ is the horizon, $S$ the number of states, $A$ the number of actions, and $T$ the number of episodes. However, these bounds do not match the lower bound $\Omega(H\sqrt{SAT})$, and it has long been unknown whether this gap can be closed. We close this gap by giving the first algorithm that attains regret $\widetilde O(H\sqrt{SAT})$ with high probability, which matches the lower bound up to logarithmic factors. Our algorithm runs follow-the-regularized-leader (FTRL) over occupancy measures and avoids the two sources of the extra factor $\sqrt S$ in existing algorithms of this type. First, instead of bounding the mismatch between the estimated and true occupancy measure
     
-[^28]: 语言模型微调中遗忘的两个时间尺度：快速的行为抑制与缓慢的表征漂移
+[^28]: 在训练后的深度ResNet中，输出比隐藏状态收敛得更快
 
-    Two Timescales of Forgetting in Fine-tuning of Language Models: Fast Behavioral Suppression and Slow Representational Drift
+    Outputs Converge Faster than Hidden States in Trained Deep ResNets
 
-    [https://arxiv.org/abs/2611.33302](https://arxiv.org/abs/2611.33302)
+    [https://arxiv.org/abs/2611.36345](https://arxiv.org/abs/2611.36345)
 
-    本研究通过在随机层次模型上预训练并用受限规则子集微调transformer，发现语言模型微调中的遗忘具有两个时间尺度——表面行为被快速抑制，而支撑该行为的潜在表征则以缓慢漂移的方式逐渐丢失。
+    该论文证明了在凸损失下，训练后的深度ResNet的输出以 $1/L+1/\sqrt{LM}+D/(LM)$ 的速率收敛到无限宽深极限，解决了Chaintron、Chizat和Maass的上界猜想，并指出基于损失Hessian诱导的几何度量比欧氏距离更适合刻画这种收敛。
 
     
 
-    当今，人工智能系统的核心流程是先在广泛的文本语料库上进行预训练，然后在特定任务或期望行为上进行微调。然而，对于在受限数据分布上进行微调如何改变预训练期间获得的表征，我们的理解仍然有限。尤其是，表面行为的抑制是否与支撑该行为的潜在表征的擦除同时发生，这一点仍不清楚。在这项工作中，我们研究了监督微调（SFT）：先在一个具有分层潜在结构的受控上下文无关文法——随机层次模型上预训练transformer模型，再使用其生成规则的一个受限子集进行微调。虽然在预训练期间，模型依据正确语法规则进行生成的能力与构建相应潜在变量的内部表征是同步发生的，但我们发现SFT表现出截然不同的动力学：(i)（摘要在此处被截断，后续内容缺失）
+    我们考虑深度为 $L$ 的ResNet，其残差块是作用在维度为 $D$ 的嵌入上的宽度为 $M$ 的两层感知机，并通过最大局部更新（MLU）参数化下的裁剪梯度下降进行训练，同时将它们的输出与无限宽和无限深极限下的输出进行比较。对于凸损失函数，我们证明了 Chaintron、Chizat 和 Maass 关于固定嵌入维度下深度和宽度方向的锐利定量收敛率的上界猜想。凸性仅用于在由损失函数的 Hessian 矩阵所诱导的几何结构中度量模型输出之间的差异，我们认为对于许多学习任务而言，这种度量方式比欧氏距离更为合适。在高概率下，对于高斯初始化，所得的伪度量距离至多为 $\frac1L+\frac1{\sqrt{LM}}+\frac D{LM}$ 的量级（仅存在依赖于训练步数 $K$ 和失败概率的对数因子）。
 
-    arXiv:2611.33302v1 Announce Type: cross  Abstract: Today, a core pipeline of artificial intelligence systems is pretraining on a broad range of text corpora and then fine-tuning on specific tasks or desired behaviors. Yet we still have limited understanding of how fine-tuning on a restricted data distribution modifies representations acquired during pretraining. In particular, it remains unclear whether surface behavioral suppression happens together with the erasure of latent representations that support it. In this work, we study supervised fine-tuning (SFT) by pretraining transformers on a controlled context-free grammar with hierarchical latent structure, the Random Hierarchy Model (RHM), and fine-tuning with a restricted subset of its generative rules. While during pretraining the model's ability to generate with the correct grammar rules coincides with building the internal representations of the corresponding latent, we find that SFT exhibits a very different dynamics: (i) the g
+    arXiv:2611.36345v1 Announce Type: cross  Abstract: We consider ResNets of depth $L$, whose residual blocks are two-layer perceptrons of width $M$ acting on an embedding of dimension $D$, trained by clipped gradient descent in the Maximal Local Update (MLU) parameterisation, and compare their outputs with those of the infinitely wide and deep limit. For convex losses, we prove the conjectured upper bound of Chaintron, Chizat and Maass on sharp quantitative convergence rates in depth and width at fixed embedding dimension. Convexity is used only to measure the discrepancy between model outputs in the geometry induced by the Hessian of the loss, which we argue is more appropriate than the Euclidean distance for many learning tasks. With high probability, the resulting pseudometric distance is at most of order $\frac1L+\frac1{\sqrt{LM}}+\frac D{LM}$, up to logarithmic factors depending only on the number of training steps $K$ and the failure probability, for Gaussian initialisation. For no
     
-[^29]: B-SLIM：用于异质性治疗效应的BART稀疏线性交互模型
+[^29]: 遨游布尔超立方体：直接在离散损失地形中进行锐度感知最小化
 
-    B-SLIM: BART Sparse Linear Interactions Model for Heterogeneous Treatment Effects
+    Navigating the Boolean Hypercube: Sharpness-Aware Minimization Directly in Discrete Loss Landscapes
 
-    [https://arxiv.org/abs/2611.33246](https://arxiv.org/abs/2611.33246)
+    [https://arxiv.org/abs/2611.36343](https://arxiv.org/abs/2611.36343)
 
-    提出B-SLIM半参数因果推断模型，将灵活的BART预后建模与经全局-局部收缩先验正则化的稀疏线性治疗效应组件（含主效应和交互效应）相结合，兼顾模型灵活性、治疗效应可解释性以及对治疗效应调节因子的直接推断能力。
+    提出 Hamming-SAM——首个原生运行在布尔超立方体上的锐度感知优化器，用 k 比特汉明球取代欧几里得球并配合贪心上升与位翻转下降，直接在离散损失地形中最小化锐度以提升二值神经网络的泛化能力，并给出由离散交互海森矩阵刻画的近似保证与收敛界。
 
     
 
-    估计依赖于协变量的治疗效应是个性化医疗中的核心挑战。现有方法通常要么采用完全参数化模型（存在模型误设的风险），要么使用灵活的机器学习方法（可能需要大样本才能检测到医疗场景中常见的微小治疗效应异质性）。我们提出了B-SLIM（BART稀疏线性交互模型），这是一种用于因果推断的半参数模型，它将灵活的贝叶斯加性回归树（BART）预后组件与稀疏线性治疗效应组件相结合。这种混合结构将灵活的预后建模与可解释的治疗效应相结合。治疗效应组件包含主效应和成对交互效应，并通过全局-局部收缩先验进行正则化。该模型允许协变量同时对两个组件作出贡献，并提供对治疗效应调节因子的直接推断以及条件均……（摘要在此处截断）
+    锐度感知最小化（SAM）能够在连续权重设置下提升深度学习的泛化能力。然而，通过潜在权重启发式方法将其应用于二值神经网络时存在几何失配问题：连续扰动无法忠实地探测 {-1,+1}^n 上的离散损失地形。我们提出 Hamming-SAM，这是首个原生运行于布尔超立方体之上的锐度感知优化器。它用 k 比特汉明球取代欧几里得 ℓ_p 球，并通过贪心上升加锐度感知的位翻转下降来求解由此产生的离散极小极大问题。该目标函数从 PAC-贝叶斯、压缩和分布鲁棒优化的角度获得了理论支撑。我们证明了上升步骤的近似保证以及下降过程的有限时间收敛界，二者均由离散交互海森矩阵——伪布尔分析中的经典二阶导数——所支配……（摘要原文在此处截断）
 
-    arXiv:2611.33246v1 Announce Type: cross  Abstract: Estimating covariate-dependent treatment effects is a central challenge in personalized medicine. Existing approaches often emphasize either fully parametric models, risking misspecification, or flexible machine learning methods, which may require large samples to detect the small treatment effect heterogeneity common in medical settings. We propose B-SLIM (BART Sparse Linear Interaction Model), a semi-parametric model for causal inference that combines a flexible Bayesian Additive Regression Trees (BART) prognostic component with a sparse linear treatment effect component. This hybrid structure combines flexible prognosis modelling with interpretable treatment effects. The treatment effect component includes main effects and pairwise interactions, regularized through a global-local shrinkage prior. The model allows covariates to contribute to both components and provides direct inference on treatment effect modifiers, conditional mean
+    arXiv:2611.36343v1 Announce Type: new  Abstract: Sharpness-Aware Minimization (SAM) improves generalization in deep learning with continuous weights. However, applying it to binary neural networks through latent-weight heuristics suffers from a geometric mismatch: continuous perturbations do not faithfully probe the discrete loss landscape on $\{-1,+1\}^n$. We introduce Hamming-SAM, the first sharpness-aware optimizer that operates natively on the Boolean hypercube. It replaces the Euclidean $\ell_p$-ball with a $k$-bit Hamming ball and solves the resulting discrete min-max problem by greedy ascent followed by sharpness-aware bit-flip descent. The objective is theoretically justified through the lens of PAC-Bayes, compression, and distributionally robust optimization. We prove an approximation guarantee for the ascent step and a finite-time convergence bound for the descent. Both are governed by the discrete interaction Hessian, the classical second-order derivative of pseudo-Boolean a
     
-[^30]: 一种用于学习有向无环图的因果能量先验
+[^30]: 基于代理流形引导去噪的视觉语言模型免训练适应
 
-    A Causal Energy Prior for Learning Directed Acyclic Graphs
+    Proxy-Manifold-Guided Denoising for Training-Free Adaptation of VLMs
 
-    [https://arxiv.org/abs/2611.33225](https://arxiv.org/abs/2611.33225)
+    [https://arxiv.org/abs/2611.36237](https://arxiv.org/abs/2611.36237)
 
-    提出了局部-全局能量先验（LGE），通过结合局部结构差异（结构汉明距离）与因果差异（结构干预距离）构建DAG上的吉布斯分布，使贝叶斯DAG学习能够编码干预沿路径传播的因果信息，并量化了数据在先验部分错误时对先验的修正能力。
+    该论文提出源独立域适应（SIDA）框架，主张将VLM预测优化与下游分类器训练解耦，并通过代理流形引导去噪实现免训练的视觉语言模型适应。
 
     
 
-    贝叶斯有向无环图（DAG）学习长期以来依赖于无信息或弱信息先验，其假设是有信息先验所需的信息很少可用。在遗传学和系统生物学中，注释数据库如今使得在从数据学习之前构建先验DAG成为可能。现有的有信息先验是局部的：它们逐条弧地对DAG进行评分，无法编码干预如何沿其路径传播。因此，我们提出了局部-全局能量先验（LGE），这是一种DAG上的吉布斯分布，其能量结合了与先验DAG的局部差异（结构汉明距离）和因果差异（结构干预距离）。我们推导了仅从先验DAG出发校准其衰减速度以及两种差异权重的规则。当先验DAG部分不正确时，我们量化了有多少先验概率质量保留在真实DAG上，以及需要多少数据才能推翻该先验。在仿真实验中，LGE……
+    尽管其名称如此，无源域适应（SFDA）并非完全“无源”。虽然源数据在适应阶段不可访问，但现有方法仍需要一个针对特定任务训练的源模型。最近的SFDA方法越来越多地采用视觉语言模型（VLM）来指导适应过程。尽管VLM引导的方法优于传统方法，但在不同的源域初始化下，其目标域准确率变化有限。这促使研究者改进VLM引导方式，并提出了一个问题：能否将独立于特定任务源模型进行优化的VLM预测，作为视觉分类器适应更有效的监督信号？我们将这一视角表述为源独立域适应（SIDA），这是一个统一的分类体系，主张将基础模型（FM）的直推式预测优化与下游分类器训练解耦。基于此，我们提出了代理流形引导去噪方法……
 
-    arXiv:2611.33225v1 Announce Type: cross  Abstract: Bayesian learning of directed acyclic graphs (DAGs) has long relied on non- or weakly informative priors, on the assumption that the information needed for an informative one is rarely available. In genetics and systems biology, annotation databases now make it possible to assemble a prior DAG before learning from data. Existing informative priors are local: they score a DAG arc by arc and cannot encode how interventions propagate along its paths. Thus, we propose the local-global energy prior (LGE), a Gibbs distribution over DAGs whose energy combines a local divergence from the prior DAG, the Structural Hamming Distance, and a causal one, the Structural Intervention Distance. We derive rules to calibrate its decay and the weight of the two divergences from the prior DAG alone. We quantify how much prior mass stays on the true DAG, and how much data overturn the prior, when the prior DAG is partially incorrect. In simulations, LGE imp
+    arXiv:2611.36237v1 Announce Type: cross  Abstract: In spite of its name, source-free domain adaptation (SFDA) is not entirely source-free. Although source data remains inaccessible during adaptation, existing methods require a task-specific source-trained model. Recent SFDA approaches increasingly employ VLMs to guide adaptation. Despite outperforming conventional approaches, VLM-guided methods exhibit limited variation in target-domain accuracy across various source-domain initializations. This motivates improving the VLM guidance and raises the question: can VLM predictions that are refined independently of a task-specific source model provide more effective supervision for vision classifier adaptation? We frame this perspective as source-independent domain adaptation (SIDA), a unifying taxonomy which advocates decoupling transductive prediction refinement of foundation models (FMs) from downstream classifier training. Building on this, we propose Proxy-Manifold-Guided Denoising (Pro
     
-[^31]: 对称性预算：网络架构应该假设多少群结构？
+[^31]: 具有未知共同协方差的高斯混合模型的尖锐维度依赖收敛速率
 
-    The Symmetry Budget: How Much Group Structure Should a Network Architecture Assume?
+    Sharp Dimension-Dependent Rates for Gaussian Mixtures with an Unknown Common Covariance
 
-    [https://arxiv.org/abs/2611.33169](https://arxiv.org/abs/2611.33169)
+    [https://arxiv.org/abs/2611.36146](https://arxiv.org/abs/2611.36146)
 
-    该论文提出“对称性预算”概念，在一个精确可解模型中以闭式形式推导出有限样本超额风险，证明当数据仅具有近似对称性时，网络架构中的中间对称性绑定程度永远不会严格最优。
+    该论文精确刻画了高斯位置混合中未知共同协方差的统计代价，证明混合测度与协方差的极小极大最优估计速率分别为 1∧(d/n)^(1/(4k)) 和 1∧(d/n)^(1/(2k))，且由单一估计量无对数损失地同时实现，无需任何分离条件或最小混合权重假设。
 
     
 
-    网络架构在很大程度上是一种对称性假设：卷积将权重在平移之间进行绑定，注意力机制将权重在置换之间进行绑定，而全连接层则不做任何绑定。当数据仅具有近似对称性时，这种绑定会在近似误差与估计误差之间进行权衡，而适当的绑定程度是数据集的属性，而非仅由架构本身决定。我们在一个精确可解的模型中研究这种权衡：循环群 $\mathbb{Z}_d$ 上信号的线性映射，其架构由 $\mathbb{Z}_d$ 的子群格索引，使得单个整数 $k \mid d$ 可以在无约束层（$k=1$，$d^2$ 个参数）和完全等变层（$k=d$，$d$ 个参数）之间进行插值。我们以闭式形式推导了有限样本超额风险，证明对于一般的对称性缺陷，主导阶风险与 $1/k$ 呈仿射关系，并证明此时中间架构永远不会严格最优：
+    我们确定了有限高斯位置混合中各分量共享的任意未知协方差所带来的统计代价。对于固定的 k≥2，我们考虑在固定欧氏球内至多含有 k 个原子的混合测度，以及特征值位于固定正区间内的噪声协方差。在所有样本量 n 和维度 d 上一致地，混合测度的极小极大期望 Wasserstein 损失的阶为 1∧(d/n)^(1/(4k))，而协方差的极小极大期望算子范数损失的阶为 1∧(d/n)^(1/(2k))。这些常数与 n、d 无关，并且单个联合可行的可测估计量在无对数损失的情况下同时达到这两个速率。无需分离条件或最小混合权重假设。上界的证明利用了已有的标量矩比较和有限支撑投影不等式，并结合稳健的方向矩以及对联合参数类的拟合。对于下界，（摘要在此处被截断）
 
-    arXiv:2611.33169v1 Announce Type: cross  Abstract: A network architecture is, in large part, a symmetry assumption: convolution ties weights across translations, attention ties them across permutations, and a fully connected layer ties nothing. When the data are only approximately symmetric, tying trades approximation error against estimation error, and the right amount of tying is a property of the dataset, not of the architecture alone. We study this trade-off in an exactly solvable model: linear maps on signals over the cyclic group $\mathbb{Z}_d$, with architectures indexed by the subgroup lattice of $\mathbb{Z}_d$, so that a single integer $k \mid d$ interpolates between an unconstrained layer ($k=1$, $d^2$ parameters) and a fully equivariant one ($k=d$, $d$ parameters). We derive the finite-sample excess risk in closed form, show that for a generic symmetry defect the leading-order risk is affine in $1/k$, and prove that intermediate architectures are then never strictly optimal:
+    arXiv:2611.36146v1 Announce Type: cross  Abstract: We determine the statistical cost of an arbitrary unknown covariance shared by the components of a finite Gaussian location mixture. For fixed $k\ge2$, we consider mixing measures with at most $k$ atoms in a fixed Euclidean ball and noise covariances whose eigenvalues lie in a fixed positive interval. Uniformly over all sample sizes $n$ and dimensions $d$, the minimax expected Wasserstein loss for the mixing measure is of order $1\wedge(d/n)^{1/(4k)}$, and the minimax expected operator-norm loss for the covariance is of order $1\wedge(d/n)^{1/(2k)}$. The constants are independent of $n,d$, and one jointly feasible measurable estimator attains both rates without logarithmic loss. No separation or minimum mixing weight is required. The upper bound uses established scalar moment comparison and finite-support projection inequalities, together with robust directional moments and a fit over the joint parameter class. For the lower bound, Gau
     
-[^32]: 小波行列式采样器：自适应于正则性的最优逼近速率
+[^32]: 一个具有非线性效用函数的统一可解释选择建模框架
 
-    Wavelet determinantal samplers: Optimal approximation rates adapting to regularity
+    A unified interpretable choice modelling framework with non-linear utility functions
 
-    [https://arxiv.org/abs/2611.29992](https://arxiv.org/abs/2611.29992)
+    [https://arxiv.org/abs/2611.36136](https://arxiv.org/abs/2611.36136)
 
-    该论文构造了基于小波的行列式点过程采样器，在流形与几何图上对线性统计量实现了 n^{1-2s/m} 阶的方差缩减，且该逼近速率能够自适应于观测量的 Hölder/Sobolev 正则性。
+    本文提出了一个由系数函数、聚合函数、概率函数和损失函数四个组件构成的通用可解释选择建模框架，展示了梯度提升能够建模完全可解释的非线性系数，从而将参数线性模型与混合机器学习-离散选择模型统一起来。
 
     
 
-    我们在流形与几何图上构造了基于小波的行列式采样器，其逼近速率能够自适应于观测量的正则性。在维度为 $m$ 的黎曼流形上，我们的小波行列式点过程（DPP）对于 $s$-Hölder 观测量和 $H^s$ 观测量的线性统计量实现了 $n^{1-2s/m}$ 阶的方差缩减，其中 $0 < s < m/2$。
+    将机器学习与随机效用理论相结合的混合模型能够从数据中学习非线性效用函数，同时保持可解释性和行为一致性。然而，文献中的混合建模方法主要依赖于简单的模型结构，据我们所知，目前尚不存在可扩展至任意模型结构的通用可解释混合建模框架。基于先前关于利用梯度提升研究非线性效用函数的工作，我们在此提出了一个通用的选择建模框架。我们用四个组件来描述选择模型：系数函数；聚合函数；概率函数；以及损失函数。随后，我们利用该框架比较了参数线性模型与混合机器学习-离散选择模型，并在此过程中展示了梯度提升如何对完全可解释的非线性系数进行建模。
 
-    arXiv:2611.29992v1 Announce Type: cross  Abstract: We construct wavelet-based determinantal samplers on manifolds and geometric graphs whose approximation rates adapt to the regularity of the observable. On a Riemannian manifold of dimension $m$, our wavelet DPPs satisfy variance reduction of order $n^{1-2s/m}$ for linear statistics of both $s$-H\"older and $H^s$ observables, where $0
+    arXiv:2611.36136v1 Announce Type: cross  Abstract: Hybrid models that combine machine learning with random utility theory can learn non-linear utility functions from data while maintaining interpretability and behavioural consistency. However, hybrid modelling approaches in the literature predominantly rely on simple model structures and, to the best of our knowledge, no general, interpretable hybrid modelling frameworks exist that can be extended to arbitrary model structures. Building on previous work investigating non-linear utility functions with gradient boosting, we present here a general choice modelling framework. We describe a choice model by four components: the coefficient function; the aggregation function; the probability function; and the loss function. We then use this framework to compare linear-in-parameter models with hybrid Machine Learning (ML)--Discrete Choice Models (DCMs) and, in doing so, show how gradient boosting can model fully interpretable non-linear coeffi
     
-[^33]: 材料发现中贝叶斯优化的开箱即用表格基础模型
+[^33]: 潜类概念瓶颈模型
 
-    Out-of-the-Box Tabular Foundation Models for Bayesian Optimization in Materials Discovery
+    Latent Class Concept Bottleneck Models
 
-    [https://arxiv.org/abs/2611.12491](https://arxiv.org/abs/2611.12491)
+    [https://arxiv.org/abs/2611.36090](https://arxiv.org/abs/2611.36090)
 
-    该论文证明 TabPFN 和 TabICL 等表格基础模型可以作为开箱即用的代理模型，在材料发现的贝叶斯优化中媲美高斯过程等传统方法，无需核函数选择或任务特定训练。
+    提出潜类概念瓶颈模型（LC-CBM），将概念建模为依赖输入的乘积伯努利分布混合，从而实现精确的似然和精确的贝叶斯干预，使概念纠正能够有效传播到相关概念，并在多个数据集上达到与基线相当或更优的准确率和最有效的干预效果。
 
     
 
-    贝叶斯优化被广泛应用于材料科学的主动学习循环中。高斯过程是事实上的代理模型家族，但需要依赖具体任务的核函数选择，并且可能缺乏对复杂关系的建模能力。表格基础模型（TFMs）最近已成为结构化数据预测任务的最先进方法，无需定制核函数或超参数调优。我们评估了两个表格基础模型 TabPFN 和 TabICL，在两个标准的材料科学基准上作为开箱即用的代理模型，并与涵盖高斯过程、随机森林和 CatBoost 的大量基线方法进行比较。我们的研究结果表明，TFMs 在这两个基准上都是极具竞争力的代理模型，且无需针对主动学习的任务特定训练或 GP 核函数选择。我们的结果为将 TFMs 进一步发展为材料发现中主动学习的代理模型提供了动力。
+    概念瓶颈模型（CBMs）是一类可解释的图像模型，它通过一层人类可理解的概念来预测目标。由于预测仅通过这些概念依赖于输入，用户可以在测试时纠正被误预测的概念，从而改变预测结果。然而，标准CBM将概念视为相互独立的，因此对某个概念的纠正不会传播到其他概念。最近，随机概念瓶颈模型（SCBMs）通过概念logits上的高斯分布来建模概念之间的依赖关系，但其干预依赖于启发式方法而非精确的条件推断。我们提出了潜类概念瓶颈模型（LC-CBMs），将概念建模为依赖于输入的乘积伯努利分布混合。这使得模型拥有精确的似然和精确的贝叶斯干预。在合成数据、CUB、CIFAR-10和CIFAR-100数据集上，LC-CBM在目标准确率和概念准确率上与基线方法相当或更优，并实现了最有效的干预效果。
 
-    arXiv:2611.12491v3 Announce Type: replace  Abstract: Bayesian optimization is widely used in active learning loops for materials science. Gaussian processes serve as the de-facto surrogate model family, but require task-dependent kernel choices and can lack the modeling capacity for complex relationships. Tabular foundation models (TFMs) have recently emerged as the state-of-the-art for predictive tasks on structured data, without requiring bespoke kernels or hyperparameter tuning. We evaluate two TFMs, TabPFN and TabICL, as out-of-the-box surrogate models on two standard materials science benchmarks, comparing against a large field of baselines encompassing Gaussian processes, random forests, and CatBoost. Our findings indicate that TFMs are highly competitive surrogate models across the two benchmarks, without task-specific training for active learning or GP kernel selection. Our results motivate developing TFMs further as surrogates for active learning in materials discovery.
+    arXiv:2611.36090v1 Announce Type: cross  Abstract: Concept bottleneck models (CBMs) are interpretable image models that predict a target through a layer of human-understandable concepts. Because the prediction depends on the input only through these concepts, a user can correct mispredicted concepts at test time and thereby change the prediction. Standard CBMs, however, treat concepts as independent, so a correction never propagates to other concepts. Recently, Stochastic CBMs (SCBMs) have modeled concept dependencies with a Gaussian on the concept logits, but their interventions rely on a heuristic rather than exact conditioning. We propose Latent Class CBMs (LC-CBMs), which model the concepts as an input-dependent mixture of product-Bernoulli distributions. This gives an exact likelihood and exact Bayesian interventions. Across synthetic data, CUB, CIFAR-10 and CIFAR-100, LC-CBM matches or outperforms the baselines in target and concept accuracy, and achieves the most effective inter
     
-[^34]: 流形上流匹配的相容似然
+[^34]: 重尾均值的极小置信区间
 
-    Compatible Likelihoods for Flow Matching on Manifolds
+    Minimal Confidence Interval for heavy-tailed means
 
-    [https://arxiv.org/abs/2610.31981](https://arxiv.org/abs/2610.31981)
+    [https://arxiv.org/abs/2611.36050](https://arxiv.org/abs/2611.36050)
 
-    该论文针对黎曼流匹配中基于似然的目标可能产生推离数据分布的速度场这一失败模式，提出“相容性”概念刻画似然目标的有效性，并进一步设计了一种基于指数族的新型目标，既满足相容性又仅支持紧流形上可行的速度。
+    该论文通过放松anytime要求并采用组合论证，构造了与样本量无关的重尾均值置信区间，其宽度达到最优阶 $(\log(1/\delta)/n)^{\min\{1/2,\,\epsilon/(1+\epsilon)\}}$ 且渐近匹配理论下界。
 
     
 
-    在最简单的非欧几里得流形——一维平坦环面上，我们展示了一个分布，其中最近提出的黎曼流匹配扩展方法被一个将样本推离数据分布的速度场全局优化。我们将这种失败模式追溯到一个我们称之为“相容性”的性质：如果一个基于似然的流匹配目标的总体最小化器能够恢复由数据和耦合所诱导的边际速度场，则称该目标是相容的。我们给出了相容性的一般条件，将其应用于现有方法，并通过在相容性条件下消失的残差分量来界定最坏情况误差。此外，我们注意到现有的相容目标将概率密度置于紧流形上不可行的速度上。为此，我们提出了一个基于端点上指数族构建的目标，以条件速度作为充分统计量，该目标既满足相容性，又仅支持可行的速度。
+    我们考虑一个经典问题：在重尾矩约束 $\mathbb E_{\eta}|X|^{1+\epsilon}\leq B$ 下，基于未知概率测度 $\eta$ 的独立同分布观测，构造 $(1-\delta)$ 有效的置信区间。此类问题中的自然统计量是矩约束的 Kullback–Leibler 投影 $\mathrm{KL}_{\inf}$，它同时支配着重尾老虎机问题中的遗憾下界、均值检验的错误指数以及经验似然。现有的 anytime（任意时刻）置信区间（如 \cite{thesis}）包含对样本量 $n$ 的 $2\log(n+1)$ 依赖。通过放松 anytime 要求，我们得到了与样本量无关的置信区间，并证明其稳定且最优——即渐近匹配理论下界，且宽度达到最优阶 $(\log(1/\delta)/n)^{\min\{1/2,\,\epsilon/(1+\epsilon)\}}$。我们采用了一种组合论证方法，这与 Robbins 型遗憾最小化的方法形成对比。
 
-    arXiv:2610.31981v1 Announce Type: cross  Abstract: On the simplest non-Euclidean manifold, the 1D flat torus, we exhibit a distribution where a recently proposed extension of Riemannian flow matching is globally optimized by a velocity field that pushes samples away from the data distribution. We trace this failure mode to a property we call compatibility; a likelihood-based flow matching objective is compatible if its population minimizer recovers the marginal velocity field induced by the data and coupling. We give a general condition for compatibility, apply it to existing methods, and bound the worst-case error in terms of a residual component vanishing under compatibility. Next, we note that existing compatible objectives put density on velocities that are infeasible on compact manifolds. We propose an objective built from an exponential family over endpoints, with the conditional velocity as sufficient statistic, which is both compatible and supported only on feasible velocities.
+    arXiv:2611.36050v1 Announce Type: cross  Abstract: We consider the classical problem of constructing a $(1-\delta)$-valid confidence interval from i.i.d. observations of an unknown probability measure $\eta$ under the heavy-tailed moment constraint $\mathbb E_{\eta}|X|^{1+\epsilon}\leq B$. The natural statistic in this class is the moment-constrained Kullback--Leibler projection $\mathrm{KL}_{\inf}$, which also governs regret lower bounds in heavy-tailed bandits, error exponents of tests for the mean, and empirical likelihood. Existing anytime confidence intervals, such as \cite{thesis} contain a $2\log(n +1)$ dependence on the sample size $n$. Relaxing the anytime requirement, we obtain sample size-free confidence intervals which are provably stable and optimal, in the sense that they match the lower bound asymptotically, and have optimal width $(\log(1/\delta)/n)^{\min\{1/2,\,\epsilon/(1+\epsilon)\}}$. We employ a combinatorial argument, in contrast to Robbins-type regret minimizatio
     
-[^35]: 流形上逻辑斯蒂分类的Besov函数高斯逼近
+[^35]: EPR-NF：基于自举归一化流的无模拟非平衡能量景观学习
 
-    Gaussian Approximation of Besov Functions for Logistic Classification on Manifolds
+    EPR-NF: Simulation-Free Learning of Non-Equilibrium Energy Landscapes with Self-Bootstrapping Normalizing Flows
 
-    [https://arxiv.org/abs/2610.27022](https://arxiv.org/abs/2610.27022)
+    [https://arxiv.org/abs/2611.35996](https://arxiv.org/abs/2611.35996)
 
-    该论文针对紧致光滑流形上的正则化逻辑斯蒂分类，借助常数线性依赖预测器上确界范数的Bernstein型不等式得到无需有界贝叶斯假设的快速预言机不等式，并通过多带宽高斯核积分算子的带符号组合与实插值方法，构造出同时利用内在维度与目标正则性且无饱和现象的Besov函数高斯逼近。
+    提出EPR-NF，一种基于自举归一化流的无模拟方法，可直接从给定漂移场学习高维随机系统的非平衡能量景观，并通过结合自采样EPR损失与HJB残差的增强损失显著提升精度。
 
     
 
-    我们研究了连通、紧致、光滑的嵌入流形 $X\subset\mathbb R^d$（无边界，内在维度为 $\varrho$）上的高斯核逼近与正则化逻辑斯蒂分类问题。两个主要挑战分别是：在不假设贝叶斯函数有界的前提下推导快速的预言机不等式，以及构造既能利用内在维度又能利用目标函数正则性、且不出现饱和现象的高斯逼近器。对于第一个挑战，我们通过一个Bernstein型不等式加以解决，该不等式中的常数与预测器的上确界范数呈线性依赖关系。结合局部化的复杂度估计，由此得到了可分赋范函数空间上的预言机不等式。针对第二个挑战，我们建立了一个一致的Sobolev算子展开，并利用不同带宽下高斯核积分算子的带符号组合来抵消其低阶偏差项。随后通过实插值方法，进而得到Besov函数的 $L_2(X)$ 逼近（摘要原文在此处截断）。
+    非平衡景观 $U=-D\log p_{\mathrm{ss}}$ 为随机动力系统提供了全局刻画和稳定性度量。然而，对于高维系统而言，景观本身的数值构建极具挑战性。基于先前设计的 EPR-Net 框架——该框架通过熵产生率（EPR）变分原理采用力投影策略学习景观——我们提出了 EPR-NF，这是一种自举归一化流方法，能够直接从给定的漂移场中学习，而无需预先计算的稳态轨迹。在 EPR-NF 中，单一的归一化密度模型既表示景观、生成训练样本，又提供控制方程所需的空间导数。通过采用增强的 EPR——将自采样的 EPR 损失与稳态 Fokker–Planck 方程的粘性 Hamilton–Jacobi–Bellman（HJB）残差相结合——实现了更高的精度。
 
-    arXiv:2610.27022v1 Announce Type: cross  Abstract: We study Gaussian kernel approximation and regularized logistic classification on a connected compact smooth embedded manifold $X\subset\mathbb R^d$ without boundary and of intrinsic dimension $\varrho$. Two main challenges are to derive a fast oracle inequality without assuming a bounded Bayes function and to construct Gaussian approximants that exploit both the intrinsic dimension and the target's regularity without saturation. We address the first challenge through a Bernstein-type inequality whose constant depends linearly on the supremum norm of the predictor. Combined with localized complexity estimates, this yields an oracle inequality over separable normed function spaces. To address the second challenge, we establish a uniform Sobolev operator expansion and cancel its lower-order bias terms using a signed combination of Gaussian kernel integral operators at different bandwidths. Real interpolation then gives an $L_2(X)$ approx
+    arXiv:2611.35996v1 Announce Type: cross  Abstract: The non-equilibrium landscape $U=-D\log p_{\mathrm{ss}}$ provides a global characterization and a stability measure of a stochastic dynamical system. However, numerical construction of the landscape itself is challenging for high dimensional systems. Based on previously designed EPR-Net formulation, which learns the landscape by a force projection strategy through the entropy production rate (EPR) variational principle, we introduce EPR-NF, a self-bootstrapping normalizing-flow method that learns from a prescribed drift without precomputed stationary trajectories. In EPR-NF, a single normalized density model represents the landscape, generates training samples, and provides the spatial derivatives required by the governing equation. Better accuracy is achieved by using the enhanced EPR, which combines a self-sampled EPR loss with the viscous Hamilton--Jacobi--Bellman (HJB) residual of the stationary Fokker--Planck equation evaluated at
     
-[^36]: 二部网络中的联邦社区检测
+[^36]: EngressionTS：将深度时间序列模型转变为概率预测器
 
-    Federated Community Detection in Bipartite Networks
+    EngressionTS: Turning Deep Time Series Models into Probabilistic Forecasters
 
-    [https://arxiv.org/abs/2610.25997](https://arxiv.org/abs/2610.25997)
+    [https://arxiv.org/abs/2611.35695](https://arxiv.org/abs/2611.35695)
 
-    提出FLICKER与BiFLICKER方法，在原始数据不可共享的联邦环境下实现了二部网络的谱估计与社区检测，并提供了非渐近收敛与误聚类率的理论保证。
+    提出EngressionTS通用框架，将engression分布学习方法与深度时间序列架构相结合，使标准深度学习模型无需分布假设、显式分位数估计或额外校准阶段，即可直接输出概率预测区间。
 
     
 
-    我们研究了当一个大矩阵被水平划分到无法共享原始数据的多台服务器上时的联邦谱估计问题。我们提出了FLICKER，一种针对特定目标的基于梯度的幂迭代方法，它仅通过在本地数据块上执行矩阵-向量乘积，即可恢复与预定谱目标相关联的奇异方向。不同的目标方向可以独立且并行地恢复。我们建立了非渐近收敛保证，并提供了一种用于谱目标选择的递归网格搜索程序。基于FLICKER，我们开发了用于二部网络联邦社区检测的BiFLICKER，并针对相近或重复的奇异方向提出了顺序投影变体。在稀疏二部随机块模型下，我们证明了来自参考服务器的经过适当缩放的主奇异值可以提供有效的全局目标，并且顺序BiFLICKER实现了趋近于零的误聚类率。
+    深度学习极大地推动了时间序列预测的发展，然而许多最先进的深度时间序列模型并不能自然地量化预测的不确定性。现有的概率预测方法通常通过参数化似然、基于分位数的目标函数或事后共形校准来解决这一局限。然而，参数化方法依赖于可能被错误设定的分布假设，分位数回归需要显式估计所选的条件分位数，而共形方法往往引入额外的校准阶段。我们提出了EngressionTS，这是一个将engression（一种分布学习方法）与深度时间序列架构相结合的通用框架。通过将engression构建为模型内在但与架构无关的框架，EngressionTS使标准的深度学习模型能够直接输出概率区间。我们通过实验评估了engression增强的模型……
 
-    arXiv:2610.25997v2 Announce Type: replace-cross  Abstract: We study federated spectral estimation when a large matrix is horizontally partitioned across servers that cannot share raw data. We propose FLICKER, a target-specific gradient-based power iteration that recovers a singular direction associated with a prescribed spectral target using only matrix-vector products on local blocks. Different target directions can be recovered independently and in parallel. We establish non-asymptotic convergence guarantees and provide a recursive grid-search procedure for spectral target selection. Building on FLICKER, we develop BiFLICKER for federated community detection in bipartite networks, together with a sequential projected variant for nearby or repeated singular directions. Under a sparse bipartite stochastic block model, we show that properly rescaled leading singular values from a reference server provide valid global targets, and that Sequential BiFLICKER achieves a vanishing miscluster
+    arXiv:2611.35695v1 Announce Type: new  Abstract: Deep learning has substantially advanced time series (TS) forecasting, yet many state-of-the-art deep TS models do not naturally quantify predictive uncertainty. Existing probabilistic forecasting approaches typically address this limitation through parametric likelihoods, quantile-based objectives, or post-hoc conformal calibration. However, parametric methods rely on distributional assumptions that may be misspecified, quantile regression requires explicitly estimating selected conditional quantiles, and conformal approaches often introduce an additional calibration stage. We introduce EngressionTS, a general framework that integrates engression (a distributional learning method) with deep TS architectures. By formulating engression as a model-intrinsic yet architecture-agnostic framework, EngressionTS enables standard deep learning models to directly output probabilistic intervals. We empirically evaluate the engression-augmented mode
     
-[^37]: 连续马尔可夫链伪谱隙的极小极大估计及其在经验集中界中的应用
+[^37]: 基于模型预测放行低碳混凝土配合比：所选配合比校准失准的案例研究与具有保证失效率的放行协议
 
-    Minimax estimation of the pseudo-spectral gap of continuous Markov chains, with applications to empirical concentration bounds
+    Releasing Low-Carbon Concrete Mixes on Model Predictions: A Case Study of Miscalibration at the Selected Mix and of Release Protocols with a Guaranteed Failure Rate
 
-    [https://arxiv.org/abs/2610.20007](https://arxiv.org/abs/2610.20007)
+    [https://arxiv.org/abs/2611.35497](https://arxiv.org/abs/2611.35497)
 
-    本文提出了紧致连续状态空间马尔可夫链伪谱隙的首个极小极大最优估计器，结合 Bernstein 不等式推导出经验集中不等式，并据此在无需伪谱隙先验知识的情况下，为马尔可夫奖励老虎机问题给出了具有接近独立同分布情形遗憾界的 UCB 算法。
+    该论文通过案例研究揭示了依据高斯过程预测挑选低碳混凝土配合比会系统性地选中强度被高估的配合比，并提出基于加权共形预测的放行协议，在不假设模型正确的情况下也能在有限样本内保证放行失效率有上界。
 
     
 
-    我们研究了基于单条轨迹观测来对马尔可夫链伪谱隙 $\gamma_{ps}$ 进行极小极大估计的问题。通过扩展 Wolfer 和 Kontorovich (2024) 关于有限状态空间链的早期工作，我们针对紧致连续状态空间的情形提出了一个估计器。在转移算子具有 Lipschitz 密度的链类上，我们的估计器在相差对数因子的意义下似乎是极小极大最优的。将该估计器与 Paulin 版本的 Bernstein 不等式相结合，可以为马尔可夫链推导出经验集中不等式。这开启了许多应用，包括置信区间、主动学习和泛化界。特别地，对于具有马尔可夫奖励的静止老虎机问题，我们提出了一个 UCB 算法版本，其遗憾界与独立同分布情形类似，且无需对链的伪谱隙有任何先验知识。
+    预拌混凝土生产商在采用一种新的低碳配合比时，必须在决定其是否合规的28天抗压强度尚无法测得之前就将其放行。我们利用成熟的统计工具，在一项涵盖公开数据集中103个实验室配合比、超过300次重复实验的案例研究中考察了这一质量决策。采用约束贝叶斯优化中常见的那类高斯过程强度模型预测强度，其均方根误差为0.9 MPa；然而，在它评为合格的最便宜配合比处，模型给出的合格概率为0.985，而该配合比在重复实验中实际合格的比例仅为0.727。选择最有利的配合比恰好会选中那些强度被模型高估的配合比。随后，我们应用加权共形预测——其似然比由校准试验的设计所固定——作为一种放行协议，在不假设模型正确的前提下，该协议在有限样本中放行强度不合格配合比的概率是有界的……（原文摘要在此处截断）
 
-    arXiv:2610.20007v1 Announce Type: cross  Abstract: We study the minimax estimation of the pseudo-spectral gap $\gamma_{ps}$ of a Markov chain from the observation of a single trajectory. Extending earlier works on finite-state space chains by Wolfer and Kontorovich (2024), we provide an estimator in the case of a compact, continuous state-space. Our estimator appears to be minimax-optimal on the class of chains with a transition operator with Lipschitz density, up to logarithmic terms. Our estimator, combined with Paulin's version of Bernstein inequality, allows to derive empirical concentration inequalities for Markov chains. This unlocks many applications, from confidence intervals, to active learning and generalization bounds. In particular, for rested bandits with Markov rewards, we provide a version of UCB with a regret bound similar to the one in the iid case, without assuming any knowledge on the pseudo-spectral gap of the chains.
+    arXiv:2611.35497v1 Announce Type: cross  Abstract: A ready-mixed concrete producer who adopts a new low-carbon mix must release it before its 28-day compressive strength, which decides compliance, can be measured. We present a case study of this quality decision on 103 laboratory mixes from a public data set, over 300 replications, using established statistical tools. A Gaussian process strength model of the kind used in constrained Bayesian optimization predicted strength with a root mean squared error of 0.9 MPa, yet at the cheapest mix it rated compliant it stated a compliance probability of 0.985 while that mix complied in only 0.727 of replications. Choosing the most favorable mix selects the mixes whose strength the model overstates. We then apply weighted conformal prediction, with the likelihood ratio fixed by the design of the calibration tests, as a release protocol whose probability of releasing a strength-failing mix is bounded in finite samples without assuming the model c
     
-[^38]: 极端二分类：利用极值理论实现对假负类的极端约束
+[^38]: 插值神经网络下锐度感知最小化的泛化研究
 
-    Extreme Binary Classification: Extreme Value Theory for Extreme Constraint on False Negative
+    Generalization of Sharpness-Aware Minimization with Interpolating Neural Networks
 
-    [https://arxiv.org/abs/2610.09984](https://arxiv.org/abs/2610.09984)
+    [https://arxiv.org/abs/2611.35400](https://arxiv.org/abs/2611.35400)
 
-    本文提出“极端二分类”新问题，并基于极值理论设计了阈值自适应方法与基于置换检验的特征选择程序，使分类器的假负类率以快于 $1/N_1$ 的速率趋近于零，实验表现优于最先进方法。
+    本文利用算法稳定性框架，为插值神经网络中的锐度感知最小化（SAM）建立了避免维度依赖因子的泛化误差界，证明当网络宽度足够大时全批次SAM的泛化差距可控。
 
     
 
-    尽管二分类是机器学习中研究最为广泛的问题之一，但以学习一个假负类率几乎为零的分类器为目标的这一情形在很大程度上仍未被探索。在本文中，我们提出了“极端二分类”问题，其目标是学习一个假负类率 $\alpha$ 受 $\epsilon_{N_1}=o_{N_1\to\infty}(1/N_1)$ 约束的分类器，其中 $N_1$ 表示训练集中正例样本的数量。为了解决这一问题，我们提出了一种基于极值理论推导的理论保证的阈值自适应方法，并结合一种基于对样本最大值进行置换检验的特征选择程序。在四个不同规模的真实数据集上的实验结果表明，我们的方法优于当前最先进的方法。此外，我们还通过……展示了该方法的可解释性。
+    神经网络即使在高度过参数化并完美插值训练数据的情况下，也往往表现出卓越的泛化能力。锐度感知最小化通过最小-最大化优化来寻找平坦极小值，即最小化损失函数在局部邻域内的值，从而提升泛化性能。尽管已有大量实证结果，但对插值神经网络中SAM的严格理论理解仍然有限。在本工作中，我们在自约束损失和神经网络可实现性假设下，研究了浅层网络二分类问题中的SAM，这些假设刻画了过参数化网络在实现插值的同时保持接近初始化状态的能力。利用算法稳定性框架，我们推导出了泛化误差界，避免了PAC-贝叶斯分析中典型的维度相关因子。对于全批次SAM，我们证明了当网络宽度足够大时，期望泛化差距以（摘要在此处截断）
 
-    arXiv:2610.09984v1 Announce Type: cross  Abstract: While binary classification is one of the most extensively studied problems in machine learning,   the regime in which the goal is to learn a classifier with an almost zero false negative rate remains largely unexplored.   In this paper, we introduce the Extreme Binary Classification problem, where the objective is to learn a classifier whose false negative rate $\alpha$ is constrained by $\epsilon_{N_1}=o_{N_1\to\infty}(1/N_1)$, with $N_1$ denoting the number of positive examples in the training set.   To address this problem, we propose a threshold adaptation method theoretically grounded in guarantees derived from Extreme Value Theory, together with a feature selection procedure based on a permutation test applied to sample maxima.   Experimental results on four real-world datasets of varying sizes demonstrate that our approach compares favorably with state-of-the-art methods.   In addition, we illustrate its interpretability throug
+    arXiv:2611.35400v1 Announce Type: new  Abstract: Neural networks often generalize remarkably well even when highly over-parameterized and perfectly interpolating the training data. Sharpness-Aware Minimization (SAM) improves generalization by seeking flat minima via a min-max optimization that minimizes loss in a local neighborhood. Despite empirical results, a rigorous theoretical understanding of SAM in interpolating neural networks remains limited. In this work, we study SAM for binary classification with shallow networks under a self-bounded loss and a neural network realizability assumption, which capture the ability of over-parameterized networks to interpolate while staying close to initialization.Using an algorithmic stability framework, we derive generalization error bounds that avoid the dimension-dependent factors typical of PAC-Bayesian analyses. For the full-batch SAM, we prove that when the network width is sufficiently large, the expected generalization gap is bounded by
     
-[^39]: 面向表格基础模型的共形预测与条件覆盖
+[^39]: 非线性回归模型中基于Shapley值的特征选择的选择性推断：一种损失降低方法
 
-    Conformal Prediction and Conditional Coverage for Tabular Foundation Models
+    Selective Inference for Shapley-Based Feature Selection in Nonlinear Regression Models: A Loss-Reduction Approach
 
-    [https://arxiv.org/abs/2609.34887](https://arxiv.org/abs/2609.34887)
+    [https://arxiv.org/abs/2611.35326](https://arxiv.org/abs/2611.35326)
 
-    该论文提出C-USIM方法，一种无需额外训练或推理、可处理多模态预测的轻量级最高预测密度分割共形预测技术，为表格基础模型提供有限样本边际覆盖有效性保证，并显著改善条件覆盖和分组覆盖精度。
+    本文针对非线性回归中基于Shapley值的特征选择提出了选择性推断方法，通过将特征重要性得分表示为响应变量的二次型并利用二次不等式刻画选择事件，推导出精确的条件检验以实现有效的统计推断。
 
     
 
-    表格基础模型（TFMs）为回归任务提供预测分布，但即使点预测准确，其预测区间仍可能出现覆盖不足或覆盖过度的问题。我们提出了C-USIM（条件均匀化得分积分方法），这是最高预测密度分割共形预测的一种轻量级应用，能够适应多模态预测。在给定校准集和测试集输出的情况下，该方法无需额外的训练或模型推理。在我们的假设下，它提供了有限样本的边际有效性保证。我们利用分布估计误差和得分离散性对条件-边际覆盖差距进行了界定，并通过百分位秩-得分图考察了覆盖的异质性。在TabPFN和TabICL上的实验表明，该方法提高了边际覆盖的准确性，并降低了平均条件覆盖误差和分组覆盖误差。在固定数据预算下，将更多的观测数据分配给校准阶段可以减少（条件覆盖误差）……
+    基于Shapley值的方法通过聚合特征在不同特征子集上的贡献来评估特征重要性，为捕捉非线性关系和特征交互提供了灵活的框架。然而，基于高重要性得分选出的特征并不一定具有统计显著性，有效的推断必须考虑这种数据依赖的选择过程。本文提出了一种针对基于Shapley值的特征选择的选择性推断（SI）方法，重点关注单个特征对降低回归损失的贡献。我们的方法使用非参数基函数回归来量化非线性特征效应，并使用Shapley权重聚合它们在特征子集上的贡献。通过将所得的重要性得分表示为响应变量的二次型，我们通过二次不等式刻画了特征选择事件，并推导出精确的条件检验。
 
-    arXiv:2609.34887v2 Announce Type: replace-cross  Abstract: Tabular foundation models (TFMs) provide predictive distributions for regression, but their prediction regions can exhibit undercoverage or overcoverage even when point predictions are accurate. We introduce C-USIM (Conditionally-Uniformized Score Integration Method), a lightweight application of highest predictive density split conformal prediction that accommodates multimodal predictions. Given calibration and test outputs, it requires no additional training or model inference. It provides finite-sample marginal validity under our assumptions. We bound conditional-marginal coverage gaps using distribution-estimation error and score discreteness, and examine coverage heterogeneity through percentile rank-score plots. Experiments with TabPFN and TabICL show improved marginal coverage accuracy and lower average conditional and group coverage errors. Under a fixed data budget, allocating more observations to calibration can reduc
+    arXiv:2611.35326v1 Announce Type: cross  Abstract: Shapley-value-based approaches evaluate feature importance by aggregating contributions across different subsets of features, providing a flexible framework for capturing nonlinear relationships and feature interactions. However, features selected based on high importance scores are not necessarily statistically significant, and valid inference must account for the data-dependent selection process. In this paper, we propose a selective inference (SI) method for Shapley-based feature selection, focusing on the contributions of individual features to reducing regression loss. Our approach uses nonparametric basis-function regression to quantify nonlinear feature effects and aggregates their contributions across feature subsets using Shapley weights. By expressing the resulting importance scores as quadratic forms in the response, we characterize the feature-selection event through quadratic inequalities and derive exact conditional tests
     
-[^40]: 在线非单调DR-次模最大化：匹配离线0.401近似比
+[^40]: 条件分布同质性检验：一种基于流匹配的 U 统计量
 
-    Online Non-Monotone DR-Submodular Maximization Matching the Offline $0.401$ Factor
+    Testing Homogeneity of Conditional Distributions: A $U$-Statistic Based on Flow Matching
 
-    [https://arxiv.org/abs/2609.02145](https://arxiv.org/abs/2609.02145)
+    [https://arxiv.org/abs/2611.35320](https://arxiv.org/abs/2611.35320)
 
-    该论文首次在对抗性在线设置下实现了非单调DR-次模最大化与非离线算法相同的0.401最优近似比，通过用加权在线学习器替代离线箱约束步骤并结合精确非对称平衡定理，在决策后全信息值预言机模型下达到次线性近似遗憾。
+    该论文提出一种基于流匹配向量场的 U 统计量检验方法，将条件分布相等性检验转化为条件矩约束检验，可处理多变量响应与协变量且协变量分布不同的情形，并在原假设下具有渐近标准正态性。
 
     
 
-    我们研究在 $d$ 维单位立方体的紧凸下闭子集上，非负、非单调DR-次模函数的在线最大化问题。在相应的元可解性假设下，目前已知最好的构造性离线近似比为 $0.401$，而可比的对抗性在线保证一直停留在 $1/e$。我们证明该 $0.401$ 近似比同样可以在线实现。在决策后全信息值预言机模型中，当预言机反馈条件无偏且有界时，我们的算法以次线性近似遗憾达到了 $0.401$ 的近似比。该在线算法并不在变化的目标函数上运行离线构造，而是用加权在线学习器替代离线算法中依赖于目标的箱约束步骤，以累积方式控制所需的残差项。一个精确的非对称平衡定理使得离线系数在对抗性变化下仍得以保持。直接实现（原文摘要在此处截断）……
+    我们提出了一种基于流匹配的方法来检验条件分布的相等性，该方法适用于多变量响应和多变量协变量的情形，并允许两组协变量分布不同。我们的检验建立在一个关键观察之上：在适当条件下，检验两个条件分布的相等性等价于比较它们从同一源分布出发所对应的流匹配向量场。这两个向量场几乎处处相等，当且仅当两个回归残差（一个对应群组成员身份的回归，一个对应混合流匹配的回归）的乘积在给定回归输入的条件下均值为零。为检验这一条件矩约束，我们使用交叉拟合的残差估计构造了一个学生化的交叉 U 统计量，该统计量在原假设下渐近服从标准正态分布。所提出的检验方法在含条件均值（分布）偏移的模拟实验中与现有方法进行了比较。
 
-    arXiv:2609.02145v1 Announce Type: cross  Abstract: We study online maximization of nonnegative, non-monotone DR-submodular functions over compact convex down-closed subsets of the $d$-dimensional unit cube. The best known constructive offline approximation factor is $0.401$ under the corresponding meta-solvability assumptions, whereas comparable adversarial online guarantees had remained at $1/e$. We show that this factor is also achievable online. In the post-decision full-information value-oracle model, our algorithm attains factor $0.401$ with sublinear approximate regret when oracle feedback is conditionally unbiased and bounded.   The online algorithm does not run the offline construction on a changing objective. Instead, it replaces the offline objective-dependent box step by a weighted online learner that controls the required residual terms cumulatively. An exact asymmetric balance theorem preserves the offline coefficients despite adversarial variation. The direct implementati
+    arXiv:2611.35320v1 Announce Type: cross  Abstract: We propose a flow-matching-based approach for testing the equality of conditional distributions, accommodating both multivariate responses and covariates and allowing the covariate distributions to differ. Our test builds on the key observation that, under suitable conditions, testing the equality of two conditional distributions is equivalent to comparing their corresponding flow-matching vector fields from a common source. The two vector fields agree almost everywhere if and only if the product of two regression residuals, one for group membership and one for pooled flow matching, has conditional mean zero given the regression inputs. To test this conditional moment restriction, We use cross-fitted estimates of the residuals to construct a studentized cross $U$-statistic that is asymptotically standard normal under the null hypothesis. The proposed test is compared with existing methods in simulations with shifts in the conditional m
     
-[^41]: 生成模型下强化学习的改进量子算法
+[^41]: 平坦海洋：训练末期广阔的凸不变性
 
-    Improved Quantum Algorithms for Reinforcement Learning Under a Generative Model
+    Flat oceans: vast convex invariance at the end of training
 
-    [https://arxiv.org/abs/2608.02826](https://arxiv.org/abs/2608.02826)
+    [https://arxiv.org/abs/2611.35280](https://arxiv.org/abs/2611.35280)
 
-    本文将标准值迭代与量子均值估计、量子最大值查找等量子子程序相结合，提出了求解有限时域和无限时域折扣MDP近似最优策略的新量子算法，其查询复杂度优于以往工作并接近已有的量子下界。
+    本文发现并刻画了“平坦海洋”——参数空间中网络输出保持不变的大型高维凸区域，并提出了一种在多项式时间内运行、基于简单线性代数的构造性方法，可精确描述训练末期出现的广阔不变区域。
 
     
 
-    强化学习是机器学习的一个子领域，研究智能体如何与环境进行交互，从而获取尽可能大的奖励。研究这种交互的标准方法是通过马尔可夫决策过程（MDP）以及选择最优策略的任务——策略是一个告诉智能体应采取何种动作的函数。在这项工作中，我们研究了两种时间相关的MDP——有限时域MDP和无限时域折扣MDP，并提出了用于计算近似最优策略的新量子算法。我们的量子算法基于标准值迭代与量子子程序（如量子均值估计和量子最大值查找）的一种新组合，并整体上融合了样本最优经典算法的技术加以增强。我们得到的查询复杂度优于以往工作，从而接近已经建立的量子下界。
+    平坦性在神经网络优化、贝叶斯推断和泛化中扮演着核心角色，然而常用的平坦性表征方法在数值上十分脆弱，且仅限于局部近似。我们发现并刻画了“平坦海洋”：参数空间中巨大的高维凸区域，在这些区域内，网络在给定数据集上的输出保持完全或近似恒定。我们的分析始于对网络响应中非线性项的精确分解，将其分解为一个捕捉跨层交互的多项式以及一个依赖于激活函数的残差项。与以往工作不同，我们以构造性的方式研究函数不变性问题。我们设计了能够在多项式时间内运行、仅使用简单线性代数的程序，来描述任意参数周围的平坦海洋。我们的构造是精确的，并且适用于多种网络架构和激活函数。实验表明，大型不变空间会出现……
 
-    arXiv:2608.02826v2 Announce Type: replace-cross  Abstract: Reinforcement learning is a subfield of machine learning that studies how an agent interacts with an environment in order to extract as large a reward as possible. A standard approach to study such interaction is through Markov Decision Processes (MDPs) and the task of choosing an optimal policy---a function that tells the agent which action to take. In this work, we study two types of time-dependent MDP---finite-horizon and infinite-horizon discounted---and propose new quantum algorithms for computing approximate optimal policies. Our quantum algorithms are based on a new combination of standard value iteration and quantum subroutines like quantum mean estimation and quantum maximum finding, overall enhanced with techniques from sample-optimal classical algorithms. Our resulting query complexities improve upon previous works, thus approaching already established quantum lower bounds.
+    arXiv:2611.35280v1 Announce Type: cross  Abstract: Flatness plays a central role in neural network optimization, Bayesian inference and generalization, yet commonly used characterizations are numerically delicate and limited to local approximations. We discover and characterize flat oceans: large, high-dimensional convex regions in parameter space within which a network's outputs on a given dataset remain exactly or approximately constant. Our analysis starts from an exact decomposition of the non-linear terms in the network response into a polynomial capturing cross-layer interactions and an activation-dependent residual. Differently from prior work, we approach the question of functional invariance constructively. We design procedures to describe flat oceans around any parameter which run in polynomial-time and use simple linear algebra. Our construction is precise and works across several architectures and activation functions. Experiments show that large invariant spaces emerge and
     
-[^42]: 表格上下文学习者能否泛化到生物分子性质预测？
+[^42]: Conf-Guard：具有保形保证的动态多轮越狱检测
 
-    Can Tabular In-Context Learners Generalize to Biomolecular Property Prediction?
+    Conf-Guard: Dynamic Multi-Turn Jailbreak Detection with Conformal Guarantees
 
-    [https://arxiv.org/abs/2606.31126](https://arxiv.org/abs/2606.31126)
+    [https://arxiv.org/abs/2611.35088](https://arxiv.org/abs/2611.35088)
 
-    本文评估了TabPFN和TabICL等表格基础模型能否作为小样本场景下的数据高效预测器泛化到生物分子性质预测任务，发现在ProteinGym上TabPFN3-ESMC600M与领先的监督方法具有竞争力并取得最低MSE，但Kermut在Spearman相关性上仍更强，且在更难的划分设置下性能明显下降。
+    提出Conf-Guard框架，通过动态追踪对话中演变的标量分数并在超过阈值时终止对话来检测多轮越狱攻击，同时提供无分布假设的保形保证。
 
     
 
-    从有限的标注数据预测生物分子性质是蛋白质工程和小分子设计中的一个核心瓶颈。随着强大的预训练编码器如今能够提供丰富的固定长度表示，难点已从表示学习转向为小样本场景构建数据高效的预测器。TabPFN和TabICL等表格基础模型在合成表格上完成预训练后，可通过上下文推理来执行此类预测。我们测试了它们能否作为在信息丰富的固定生物分子表示之上运作的灵活插值器。将每种方法视为预测器-表示对，我们在两个领域进行了评估。在ProteinGym上，TabPFN3-ESMC600M与领先的监督替换模型条目具有竞争力，并在所考虑的排行榜上下文行中取得了最低的MSE，而Kermut在Spearman相关性上仍更胜一筹。在模运算和连续留出设置下，性能显著降低……（原文摘要在此处截断）
+    随着大型语言模型（LLM）的应用扩展到关键领域，其拒答能力变得日益重要。当前方法大多将拒答视为单轮问题，而非对话性问题。这一问题对于保障LLM免受对抗性威胁尤为重要，因为这些威胁近期已从单轮攻击演变为复杂的多轮对话利用手段，恶意意图会在多轮对话中逐渐显现。传统防御方法难以防范多轮攻击，且无法对其拦截攻击的比例提供正式保证。在此，我们提出了Conf-Guard，这是一个新颖的框架，其运作方式是跟踪一个在整个对话过程中动态演变的标量分数，并在该分数突破阈值时终止对话。我们证明，可以选择适当的阈值以实现无分布假设的保形保证。
 
-    arXiv:2606.31126v3 Announce Type: replace  Abstract: Predicting biomolecular properties from limited labeled data is a central bottleneck in protein engineering and small-molecule design. As strong pretrained encoders now supply rich fixed-length representations, the difficulty has shifted from representation learning to building a data-efficient predictor for the few-shot regime. Tabular foundation models such as TabPFN and TabICL perform this prediction through in-context inference after pretraining on synthetic tables. We test whether they can act as flexible interpolators over informative fixed biomolecular representations. Treating each method as a predictor-representation pair, we evaluate across two domains. On ProteinGym, TabPFN3-ESMC600M is competitive with leading supervised-substitution entries and obtains the lowest MSE among the leaderboard-context rows considered, while Kermut remains stronger by Spearman. Performance is substantially lower under modulo and contiguous hol
+    arXiv:2611.35088v1 Announce Type: cross  Abstract: As the applications of large language models (LLMs) expand to critical domains, their capacity for abstention becomes increasingly vital. Current methods treat abstention mostly as a single-turn problem, rather than a conversational one. This issue is of particular importance for securing LLMs against adversarial threats, which have recently shifted from single-turn attacks to sophisticated conversational exploits where malicious intent gradually unfolds across multiple turns. Traditional defences struggle to guard against multi-turn attacks and do not offer formal guarantees on the percentage of attacks they block. Here, we propose Conf-Guard, a novel framework that operates by keeping track of a scalar score which dynamically evolves throughout the conversation, and by terminating the conversation if the score breaches a threshold. We show that the threshold can be selected so as to achieve a distribution-free conformal guarantee, wh
     
-[^43]: 以人为中心的学习力学：受保护风险约束下的可观测熵控制
+[^43]: 多分类的几何学：从原始-对偶概率坐标到欧几里得实现
 
-    Human-Centered Learning Mechanics: Observable Entropy Control under Protected-Risk Constraints
+    The Geometry of Multiclass Classification: From Primal-Dual Probability Coordinates to Euclidean Realization
 
-    [https://arxiv.org/abs/2605.22940](https://arxiv.org/abs/2605.22940)
+    [https://arxiv.org/abs/2611.35070](https://arxiv.org/abs/2611.35070)
 
-    本文建立了在任务、风险与干预约束分离设定下的熵调控学习理论，通过噪声校准的对数行列式泛函导出精确谱力公式、可观测/预测零空间速度分解、标量反馈系数完整区间，以及多受保护风险下的极小极大可行性证书与锥投影公式，实现受保护风险约束下的可观测熵控制。
+    本文揭示了独热—softmax—交叉熵框架的几何结构，证明概率分布与相对logits构成Legendre对偶的耦合描述，其中方向决定类别决策、半径控制预测集中程度，从而将概率坐标与神经网络的欧几里得特征空间统一起来。
 
     
 
-    熵降低并非一个安全准则：它可能使预测保持不变，或伴随着受保护群体风险的上升。我们研究在分别指定的任务、风险与干预约束下的熵调控学习。一个经噪声校准的对数行列式泛函给出了精确的谱力公式，以及将速度度量分解为可观测分量与预测零空间分量的方法。对于标量反馈，我们刻画了在保持任务下降比例并满足熵速率要求时系数的完整区间；而将干预限制在可观测方向上可能使该区间为空。对于多个受保护风险，我们在指定子空间与范数预算内推导出精确的极小极大可行性证书、针对不确定约束行的精确鲁棒扩展，以及保护后剩余熵削减的锥投影公式。这些公式采用标准的凸几何方法，但……
+    多分类任务通过交叉熵将类别预测与独热目标进行比较，而神经网络则通过logits（对数几率）和所学习的欧几里得特征来实现这些预测。我们研究了传统的独热—softmax—交叉熵表述的几何结构如何连接这些表示。概率分布与相对logits构成类别模型的耦合描述：负熵与log-sum-exp是Legendre对偶势函数，而独热交叉熵既是KL散度也是Fenchel-Young间隙。中心化操作消除了logits的公共平移冗余。在此空间中，方向决定相对对数几率与类别决策，而半径控制对数几率的大小与预测的集中程度。我们结合两条互补的路径来识别规范的类别方向。概率空间中保持对称性的重心到顶点的线段，在逆softmax映射下映为规范的（类别方向）……
 
-    arXiv:2605.22940v2 Announce Type: replace-cross  Abstract: Entropy reduction is not a safety criterion: it can leave predictions unchanged or accompany increasing risk for a protected group. We study entropy-regulated learning under separately specified task, risk, and intervention constraints. A noise-calibrated log-determinant functional yields an exact spectral force formula and a metric decomposition into observable and prediction-null velocities. For scalar feedback, we characterize the complete interval of coefficients preserving a task-descent fraction and meeting an entropy-rate request; restricting intervention to observable directions can make that interval empty. For several protected risks, we derive an exact minimax certificate of feasibility within a specified subspace and norm budget, an exact robust extension for uncertain constraint rows, and a cone-projection formula for the entropy reduction remaining after protection. These formulas use standard convex geometry but 
+    arXiv:2611.35070v1 Announce Type: cross  Abstract: Multiclass classification compares categorical predictions with one-hot targets through cross-entropy, while neural networks realize these predictions through logits and learned Euclidean features. We investigate how the geometry of the conventional one-hot, softmax, cross-entropy formulation connects these representations. Probability distributions and relative logits form coupled descriptions of the categorical model: negative entropy and log-sum-exp are Legendre-dual potentials, and one-hot cross-entropy is both a KL divergence and a Fenchel--Young gap. Centering removes the common-shift redundancy of logits. In this space, direction determines relative log-odds and class decisions, while radius controls log-odds magnitude and prediction concentration. We combine two complementary paths to identify canonical class directions. A symmetry-preserving barycenter-to-vertex segment in probability space maps under inverse softmax to a cano
     
-[^44]: 使用描述长度引导多目标遗传编程以改进符号回归解决方案
+[^44]: 算子学习中谱偏差的动力学
 
-    Guiding Multi-Objective Genetic Programming with Description Length Improves Symbolic Regression Solutions
+    The Dynamics of Spectral Bias in Operator Learning
 
-    [https://arxiv.org/abs/2605.22374](https://arxiv.org/abs/2605.22374)
+    [https://arxiv.org/abs/2611.34988](https://arxiv.org/abs/2611.34988)
 
-    该论文提出将描述长度（DL）和分数贝叶斯因子（FBF）作为遗传编程符号回归中原则性的选择与搜索准则，以缓解过拟合和结构膨胀，从而提升解的泛化性能。
+    该论文的核心发现是：算子学习中的谱偏差本质上由训练更新核的特征基决定而非波数基——误差沿核的小特征值方向收缩，光滑激励下所有线性与非线性模型都呈现高波数方向的谱偏差，而白噪声激励下线性模型可完全学到算子、非线性模型则在与训练样本耦合相关的慢方向上残留误差。
 
     
 
-    基于遗传编程的符号回归（GPSR）可能遭受过拟合和结构膨胀问题，尤其是在存在噪声的情况下。本文评估了描述长度（DL）和分数贝叶斯因子（FBF）准则，作为启发式方法的原则性、数据高效替代方案，用于选择泛化能力良好的紧凑表达式。我们使用基于Fisher信息的参数编码实现了DL，并将其与赤池信息准则（AIC）和贝叶斯信息准则（BIC）在多个数据集上进行比较，包括含噪声的合成基准和真实世界的回归问题。我们研究了三种搜索/选择策略：(i) 先针对精度和程序长度进行多目标搜索，随后用DL/FBF进行选择；(ii) 直接将DL作为目标的多目标搜索；(iii) 以DL/FBF作为适应度的单目标优化。在各个数据集中，我们发现DL/FBF后选择改进了测试
+    谱偏差是指神经网络在学习目标时先学习低波数内容、后学习高波数内容的现象。我们分析了神经算子在离散泊松问题上的训练动力学，发现这种偏差是支配训练更新的核的特征基的性质，而非通常用来报告偏差的波数基的性质。未能学到算子的模型会将误差保留在该核的小特征值对应的特征方向上，这些特征值决定了训练收缩误差的速率。在光滑激励（其高波数方差很小）下，无论线性还是非线性模型，在高波数内容的特征向量方向上都具有小特征值。在白噪声激励下，线性模型能够学到算子，而非线性模型在慢方向上保留误差，这些慢方向依赖于核中训练样本之间的耦合，对于GELU全连接网络而言……（原文摘要在此处截断）
 
-    arXiv:2605.22374v2 Announce Type: replace-cross  Abstract: Symbolic regression with genetic programming (GPSR) may suffer from overfitting and structural bloat, especially when noise is present. In this paper we evaluate description length (DL) and fractional Bayes factor (FBF) criteria as principled, data-efficient alternatives to heuristics for selecting compact expressions that generalise well. We implement DL using a Fisher-information-based parameter encoding and compare it to the Akaike Information Criterion (AIC) and the Bayesian Information Criterion (BIC) across multiple datasets, including noisy synthetic benchmarks and real-world regression problems. We study three search/selection strategies: (i) multi-objective search for accuracy and program length followed by DL/FBF selection; (ii) multi-objective search using DL directly as an objective; and (iii) single-objective optimisation with DL/FBF as the fitness. Across datasets, we find that DL/FBF post-selection improves test 
+    arXiv:2611.34988v1 Announce Type: cross  Abstract: Spectral bias is the phenomenon where neural networks learn the low-wavenumber content of a target before its high-wavenumber content. We analyze the training dynamics of neural operators on the discrete Poisson problem and find that the bias is a property of the eigenbasis of the kernel that governs the training update, not of the wavenumber basis in which it is usually reported. A model that does not learn the operator retains its error in the eigendirections of this kernel with small eigenvalues, the rates at which training contracts the error. Under smooth forcing, which places little variance at high wavenumbers, every model, linear or nonlinear, has small eigenvalues along eigenvectors with high-wavenumber content. Under white forcing the linear models learn the operator, while the nonlinear models retain error in slow directions that depend on the coupling between training samples in the kernel and, for the GELU dense network, v
     
-[^45]: 核心集诱导的条件速度流匹配
+[^45]: 线性算子方程的核框架
 
-    Coreset-Induced Conditional Velocity Flow Matching
+    A Kernel Framework for Linear Operator Equations
 
-    [https://arxiv.org/abs/2605.12951](https://arxiv.org/abs/2605.12951)
+    [https://arxiv.org/abs/2611.31626](https://arxiv.org/abs/2611.31626)
 
-    该论文提出CCVFM生成模型，通过熵Sinkhorn核心集构建闭式代理源替代分层整流流中内部流的高斯噪声源，使条件速度规律成为无需神经采样器即可采样的闭式高斯混合，并只需轻量级校正流即可完成训练。
+    该论文提出了一个统一的再生核希尔伯特空间框架，将带非局部项或异质约束的线性算子方程的求解归结为单个线性系统，并借助Nyström近似降低大规模配置点问题的计算成本。
 
     
 
-    我们提出了核心集诱导的条件速度流匹配（CCVFM），这是一种生成模型，它通过由数据信息构建的源分布来增强分层整流流。标准流匹配仅回归速度的条件均值；而分层流匹配则通过速度空间中的第二个内部流来建模完整的条件速度规律，但这个内部流需要从头开始将各向同性高斯噪声传输到多峰的目标速度分布。我们的关键观察是：这个内部源可以被一个由目标核心集构建的闭式代理分布所替代。CCVFM首先使用熵正则化的Sinkhorn核心集将目标压缩为加权原子，并将其提升为高斯混合。由此诱导的条件速度规律是一个闭式高斯混合，无需学习神经采样器即可进行采样。基于该代理源训练的轻量级校正流，t...
+    求解具有非局部项或异质约束的线性算子方程通常需要特定的数值格式。我们开发了一种基于将此类方程嵌入再生核希尔伯特空间（RKHS）的统一方法。微分算子、边界算子和积分算子在RKHS中由其Riesz表示元表示。方程在有限多个配置点上以正则化最小二乘意义求解。所得解是算子诱导表示元的有限线性组合，并通过求解单个线性系统获得。其敏感性（如金融中的希腊字母）可通过直接微分得到。为降低大规模配置点集的计算成本，我们引入了一种基于对算子诱导表示元进行子采样的Nyström近似。在正则化经验范数意义下，该方法在缩减的试探空间内给出该解的最佳逼近。数值算例涵盖常（微分方程等）
 
-    arXiv:2605.12951v3 Announce Type: replace  Abstract: We propose Coreset-Induced Conditional Velocity Flow Matching (CCVFM), a generative model that augments hierarchical rectified flow with a data-informed source distribution. Standard flow matching regresses only the conditional mean of the velocity; hierarchical flow matching instead models the full conditional velocity law with a second, inner flow in velocity space, but this inner flow is asked to transport isotropic Gaussian noise to a multimodal target velocity distribution from scratch. Our key observation is that this inner source can be replaced by a closed-form surrogate built from a coreset of the target. CCVFM first compresses the target into weighted atoms using an entropic Sinkhorn coreset and lifts them to a Gaussian mixture. The induced conditional velocity law is then a closed-form Gaussian mixture that can be sampled without a learned neural sampler. A lightweight correction flow, trained from this surrogate source, t
+    arXiv:2611.31626v1 Announce Type: cross  Abstract: Solving linear operator equations with nonlocal terms or heterogeneous constraints often requires specific numerical schemes. We develop a unified approach based on embedding such equations into a reproducing kernel Hilbert space (RKHS). Differential, boundary, and integral operators are represented by their Riesz representers in the RKHS. The equations are solved in the regularized least-squares sense at finitely many collocation points. The solution is a finite linear combination of operator-induced representers and is obtained from a single linear system. Its sensitivities, such as financial Greeks, follow by direct differentiation. To reduce the computational cost for large collocation sets, we introduce a Nystr\"om approximation based on subsampling the operator-induced representers. It yields the best approximation of this solution within the reduced trial space, in a regularized empirical norm. Numerical examples cover ordinary,
     
-[^46]: 基于人类反馈的强化学习：统计视角
+[^46]: 最小二乘数据选择中标签的价值
 
-    Reinforcement Learning from Human Feedback: A Statistical Perspective
+    The Value of Labels in Data Selection for Least Squares
 
-    [https://arxiv.org/abs/2604.02507](https://arxiv.org/abs/2604.02507)
+    [https://arxiv.org/abs/2611.28169](https://arxiv.org/abs/2611.28169)
 
-    本综述首次系统地从统计学视角梳理了RLHF框架，将其核心组成部分（监督微调、奖励建模与策略优化）与BTL模型、潜效用估计、主动学习、实验设计和不确定性量化等经典统计概念联系起来。
+    该论文量化了最小二乘数据选择中“看到标签”的价值：仅用特征的最优选择者最坏情况超额损失率为 $d\kappa/n$，而利用标签可将主导常数改善至 $d\kappa/2$，即在低维（$d\le4$）情形下标签恰好带来两倍的收益。
 
     
 
-    基于人类反馈的强化学习（RLHF）已成为将大语言模型（LLM）与人类偏好对齐的核心框架。尽管在实践中取得了成功，RLHF由于依赖嘈杂、主观且异构的反馈来学习奖励模型并优化策略，因而引发了一些根本性的统计学问题。本综述从统计学的视角审视RLHF，主要聚焦于大语言模型的对齐。我们介绍了RLHF的主要组成部分，包括监督微调、奖励建模和策略优化，并将它们与人们熟知的统计概念联系起来，如Bradley-Terry-Luce（BTL）模型、潜效用估计、主动学习、实验设计和不确定性量化。我们回顾了从成对偏好数据中学习奖励函数的方法，以及通过两阶段RLHF流程和新兴的一阶段方法（如直接偏好优化）来优化策略的相关方法。
+    假设一个选择者面对一个有限的带标签数据集，并从中选取 $n$ 行（允许重复）。随后对被选中的行拟合普通最小二乘（不加权），并以最优损失为单位衡量该拟合在整个数据集上的超额损失。在没有进一步假设的情况下，该比率不会随 $n$ 衰减。我们研究了具有 $d$ 个特征、且各行归一化杠杆值至多为 $\kappa$ 的情形，并确定或界定了其主导常数。必须在看到标签之前就确定其选择规则的选择者，无论怎样利用特征信息，其最优最坏情况比率在一阶意义下均为 $d\kappa/n$。而对于标量标签，能够看到标签的选择者可以取得介于 $d\kappa/(2n)$ 与 $d\kappa\Lambda_d/n$ 之间的值，其中 $\Lambda_d<1$ 是均值选择的舍入常数。当 $d\le4$ 时，该常数为 $d\kappa/2$，因此在这种情形下标签恰好价值两倍；而对于单一特征的情形……（原文截断）
 
-    arXiv:2604.02507v2 Announce Type: replace-cross  Abstract: Reinforcement learning from human feedback (RLHF) has emerged as a central framework for aligning large language models (LLMs) with human preferences. Despite its practical success, RLHF raises fundamental statistical questions because it relies on noisy, subjective, and heterogeneous feedback to learn reward models and optimize policies. This survey provides a statistical perspective on RLHF, focusing primarily on LLM alignment. We introduce the main components of RLHF, including supervised fine-tuning, reward modeling, and policy optimization, and relate them to familiar statistical concepts such as the Bradley-Terry-Luce (BTL) model, latent utility estimation, active learning, experimental design, and uncertainty quantification. We review methods for learning reward functions from pairwise preference data and for optimizing policies through both two-stage RLHF pipelines and emerging one-stage approaches such as direct prefer
+    arXiv:2611.28169v1 Announce Type: cross  Abstract: Suppose a selector sees a finite labelled dataset and chooses $n$ of its rows, with repetition. Ordinary least squares is then fitted to the rows that were chosen, without weights, and the excess loss of the fit on the full dataset is measured in units of the optimal loss. Without further assumptions this ratio does not decay with $n$. We examine the problem for $d$ features and rows of normalized leverage at most $\kappa$, and determine or bound the leading constants. A selector that must establish its rule before seeing the labels has an optimal worst-case ratio of $d\kappa/n$ to leading order, whatever use it makes of the features. With scalar labels, a selector that sees the labels achieves a value between $d\kappa/(2n)$ and $d\kappa\Lambda_d/n$, where $\Lambda_d<1$ is the rounding constant of mean selection. For $d\le4$, the constant is then $d\kappa/2$, so that labels are worth exactly a factor of two there, and for one feature a
     
-[^47]: BayesFlow 2：Python中的多后端摊销贝叶斯推断
+[^47]: 椭圆采样：面向高斯分布及更广泛情形的最优插值调度
 
-    BayesFlow 2: Multi-Backend Amortized Bayesian Inference in Python
+    Elliptic Sampling: Optimal Interpolant Schedules for Gaussians and Beyond
 
-    [https://arxiv.org/abs/2602.07098](https://arxiv.org/abs/2602.07098)
+    [https://arxiv.org/abs/2611.18542](https://arxiv.org/abs/2611.18542)
 
-    BayesFlow 2是一个支持多种深度学习后端的通用Python库，通过摊销贝叶斯推断实现对后验分布、似然和比率的快速估计，解决了传统贝叶斯方法在复杂模型和大数据集上的计算瓶颈。
+    该论文提出了一种基于复化ODE轨迹解析性质的插值调度设计新框架，通过保角映射精确求解得到由雅可比椭圆函数参数化的保方差椭圆调度族，并结合Zolotarev最优有理函数逼近构建了能根据目标分布条件数自适应优化的新采样算法Zoloflow。
 
     
 
-    现代贝叶斯推断涉及多种计算方法的组合，用于在系统性工作流程中对概率模型进行估计、验证并从中得出结论。许多贝叶斯方法的一个共同特征是速度相对较慢，在将复杂模型拟合到大型数据集时，这往往成为难以逾越的障碍。摊销贝叶斯推断为解决贝叶斯方法的计算挑战提供了一条途径。ABI通过在模型模拟数据上训练神经网络，使用户能够快速推断任何模型隐含的量，例如点估计、似然或完整的后验分布。在这项工作中，我们介绍了用于通用ABI的Python库BayesFlow第2版。除了直接的后验、似然和比率估计外，该软件还支持多种流行的深度学习后端，并提供丰富的用于采样和密度估计的生成网络集合。
+    基于随机插值的生成建模需要确定两个关键选择：连接初始分布与目标分布的插值调度，以及由此得到的概率流ODE的高效离散化方法。在这项工作中，我们提出了一个基于（复化后）ODE轨迹解析性质的调度/离散化联合设计新框架，该解析性质进而保证了良好的数值行为。我们的公式可以通过保角映射精确求解，从而得到一个由雅可比椭圆函数参数化的、自然的保方差椭圆调度族。将椭圆调度与量身定制的离散化方法相结合，我们得到了Zoloflow——一种与Zolotarev最优有理函数逼近密切相关的新采样算法。关键之处在于，椭圆调度与Zoloflow都显式地纳入了目标分布的条件数 $\kappa$，并可退化为经典的……（摘要截断）
 
-    arXiv:2602.07098v3 Announce Type: replace-cross  Abstract: Modern Bayesian inference involves a mixture of computational methods for estimating, validating, and drawing conclusions from probabilistic models as part of principled workflows. An overarching motif of many Bayesian methods is that they are relatively slow, which often becomes prohibitive when fitting complex models to large data sets. Amortized Bayesian inference (ABI) offers a path to solving the computational challenges of Bayes. ABI trains neural networks on model simulations, rewarding users with rapid inference of any model-implied quantity, such as point estimates, likelihoods, or full posterior distributions. In this work, we present the Python library BayesFlow, Version 2, for general-purpose ABI. Along with direct posterior, likelihood, and ratio estimation, the software includes support for multiple popular deep learning backends, a rich collection of generative networks for sampling and density estimation, comple
+    arXiv:2611.18542v1 Announce Type: cross  Abstract: Generative modeling based on stochastic interpolants requires specifying two key choices: an interpolant schedule bridging the initial and target distributions, and an efficient discretization of the resulting probability-flow ODE. In this work, we introduce a new framework for joint schedule/discretization design based on the analyticity properties of the (complexified) ODE trajectories, which in turn ensure good numerical behavior. Our formulation can be solved exactly via conformal mapping, yielding a natural family of variance-preserving elliptic schedules, parametrized by Jacobi elliptic functions. Pairing an elliptic schedule with a tailored discretization, we obtain Zoloflow, a new sampling algorithm closely connected to Zolotarev's optimal rational function approximants. Crucially, both the elliptic schedule and Zoloflow explicitly incorporate the condition number $\kappa$ of the target distribution and reduce to the classical 
     
-[^48]: 可交换张量与矩阵值数据的集中不等式
+[^48]: 评估外部有效性的敏感性分析框架
 
-    Concentration Inequalities for Exchangeable Tensors and Matrix-valued Data
+    A Sensitivity Framework for Assessing External Validity
 
-    [https://arxiv.org/abs/2601.20152](https://arxiv.org/abs/2601.20152)
+    [https://arxiv.org/abs/2611.16242](https://arxiv.org/abs/2611.16242)
 
-    该论文在可交换性条件下为张量内积与序贯矩阵和等结构化加权和建立了 Hoeffding 与 Bernstein 型集中不等式，以最优常数恢复了已知结果并改进了矩阵组合和的偏差项常数，为多因子响应模型估计与固定设计草图方法提供了新的分析工具。
+    该论文提出了一个基于优化的部分识别敏感性分析框架，使研究者能够在站点数量有限的条件下，借助灵活的仿射参数限制（如效应层级原则）评估实验结果的外部有效性，并针对由此产生的估计量开发了新的去偏方法。
 
     
 
-    我们研究随机数据的结构化加权和的集中不等式，包括 张量内积以及 序贯矩阵和。我们关注在可交换性条件下这些结构化加权和的尾界与集中不等式，从而将研究范围拓展至超越经典独立项框架的情形。我们在结构相关的可交换性条件下建立了 Hoeffding 界和 Bernstein 界。在此过程中，我们以最优常数重新得到了关于可交换随机变量加权和以及独立同分布随机矩阵和的已知结果。我们还推导了矩阵阵列组合和的集中界，其偏差项中的常数相比可交换对方法有所改进。在应用方面，更丰富的结构为我们提供了新颖的分析工具，可用于估计多因子响应模型的平均效应以及研究固定设计草图方法。
+    评估实验结果的外部有效性是因果推断中普遍存在的挑战，因为内部有效的发现未必能够推广到实验开展站点之外。由于站点数量通常少于调节因果效应的站点级变量数量，我们开发了一个部分识别框架，使研究者能够在允许跨站点级变量进行外推的广泛假设下评估外部有效性。我们基于优化的方法可以容纳任意仿射族的参数限制，例如交互项受直接效应支配（即“效应层级原则”）。由于标准的估计方程论证不适用于我们的设定——负责部分识别的欠定参数方向会使协方差矩阵奇异——我们针对由此得到的估计量开发了一种新颖的去偏方法。
 
-    arXiv:2601.20152v4 Announce Type: replace-cross  Abstract: We study concentration inequalities for structured weighted sums of random data, including (i) tensor inner products and (ii) sequential matrix sums. We are interested in tail bounds and concentration inequalities for those structured weighted sums under exchangeability, extending beyond the classical framework of independent terms.   We develop Hoeffding and Bernstein bounds provided with structure-dependent exchangeability. Along the way, we recover known results in weighted sum of exchangeable random variables and i.i.d. sums of random matrices to the optimal constants. We also derive a concentration bound for combinatorial sums of matrix arrays with an improved constant in the bias term compared with that by the method of exchangeable pairs.   For applications, the richer structures provide us with novel analytical tools for estimating the average effect of multi-factor response models and studying fixed-design sketching me
+    arXiv:2611.16242v2 Announce Type: replace-cross  Abstract: Assessing the external validity of experimental results is a pervasive challenge in causal inference as internally valid findings need not generalize beyond sites in which the experiments were conducted. Since the number of sites is often smaller than the number of site-level variables that moderate causal effects, we develop a partial identification framework that lets practitioners assess external validity under a wide range of assumptions that allow extrapolation across site-level variables. Our optimization-driven approach can accommodate any affine family of parameter restrictions, such as interaction terms being dominated by direct effects (the "effect hierarchy principle"). Since standard estimating-equation arguments do not apply in our setting---underspecified parameter directions responsible for partial identification make the covariance matrix singular---we develop a novel debiasing approach for estimands given by co
     
-[^49]: CoDeQ：使用死区量化器实现可微联合剪枝与量化的模型压缩
+[^49]: 基于参数对称性的前馈ReLU网络的紧致覆盖数界
 
-    CoDeQ: Compression with a Dead-Zone Quantizer for Differentiable Joint Pruning--Quantization
+    Sharp Covering-Number Bounds for Feedforward ReLU Networks via Parameter Symmetries
 
-    [https://arxiv.org/abs/2512.12981](https://arxiv.org/abs/2512.12981)
+    [https://arxiv.org/abs/2611.15300](https://arxiv.org/abs/2611.15300)
 
-    该论文提出CoDeQ，通过可学习的死区量化器将剪枝与量化统一在同一训练框架中，以死区宽度控制逐层稀疏度并支持可学习的混合精度位宽，在单一全局压缩系数下联合优化权重与压缩参数，从而省去辅助分配流程和大量超参数调优。
+    本文完整刻画了ReLU网络的参数对称性（正通道缩放与通道置换），证明商化这些对称性可得到紧致的覆盖数上界——指数从参数量S降至S-H并再除以置换因子G，且匹配下界证实了该界的最优性。
 
     
 
-    联合剪枝与量化可以降低神经网络的推理成本，但确定各层的稀疏度与精度通常需要辅助的分配流程以及大量的超参数调优。我们提出CoDeQ，这是一种量化感知训练方法，通过一个可学习的死区量化器将剪枝与量化统一起来。其学习到的死区宽度可以控制各层的稀疏度，而位宽既可以保持固定，也可以在混合精度模式下进行学习。一个剪枝感知的缩放因子会在保留的范围内分配所有可用的非零重建电平。我们推导了在固定位宽和范围端点条件下，能够最小化该范围内最坏情况重建误差的间距。模型权重与压缩参数在一个全局压缩系数下联合优化，压缩参数共享同一学习率。在VGG7/CIFAR-10上，使用2位激活的CoDeQ实现了0.05%的相对……
+    在神经网络中，不同的参数配置可以实现相同的输入-输出映射，这表明名义上的参数数量夸大了函数复杂度。我们刻画了ReLU和Leaky ReLU网络在全连接、卷积和残差架构中的参数空间对称性。具体而言，我们证明了每个保持网络函数的全局拟解析参数映射都是正通道缩放与通道置换的复合。对这两种对称性进行商化处理，可以得到有界参数网络的一致覆盖数上界：正缩放将指数从参数数量 $S$ 降低到 $S-H$（其中 $H$ 为可缩放通道数），而置换对称性则将该界除以通道置换的阶乘数 $G$。匹配的下界表明，对于每个固定架构，$S-H$ 都是紧致的。对于单隐层全连接网络，在一般可辨识条件下……（摘要原文在此处截断）
 
-    arXiv:2512.12981v2 Announce Type: replace  Abstract: Joint pruning and quantization can reduce the inference cost of neural-networks, but determining layerwise sparsity and precision often requires auxiliary allocation procedures and considerable hyperparameter tuning. We introduce CoDeQ, a quantization-aware training method that unifies pruning and quantization through a learnable dead-zone quantizer. Its learned dead-zone width controls layerwise sparsity, while bit widths can be held fixed or learned in mixed-precision mode. A pruning-aware scale allocates all available nonzero reconstruction levels over the retained range. We derive the spacing that minimizes worst-case reconstruction error over this range for a fixed bit width and range endpoint. Model weights and compression parameters are optimized jointly under one global compression coefficient, with a shared learning rate for the compression parameters. On VGG7/CIFAR-10, CoDeQ with 2-bit activations achieves 0.05% relative BO
+    arXiv:2611.15300v2 Announce Type: replace  Abstract: In neural networks, distinct parameter configurations can realize the same input--output mapping, indicating that nominal parameter counts overstate functional complexity. We characterize the parameter-space symmetries of ReLU and Leaky ReLU networks across fully connected, convolutional, and residual architectures. Specifically, we prove that every global quasianalytic parameter map preserving the network function is a composition of positive channel scaling and channel permutation. Quotienting out both symmetries yields uniform covering-number upper bounds for bounded-parameter networks: positive scaling reduces the exponent from the parameter count $S$ to $S-H$ (for $H$ scalable channels), while permutation symmetry divides the bound by the factorial count $G$ of channel permutations. Matching lower bounds show that $S-H$ is sharp for each fixed architecture. For one-hidden-layer fully connected networks and under generic identifi
     
-[^50]: 通过后验校正实现高维回归的去偏推断
+[^50]: 离散时间尺度上用于生存分析与竞争风险的泊松超级学习
 
-    Debiased Inference via Posterior Corrections for High-Dimensional Regression
+    Poisson Super Learning For Survival And Competing Risks On A Discretized Time Scale
 
-    [https://arxiv.org/abs/2512.09257](https://arxiv.org/abs/2512.09257)
+    [https://arxiv.org/abs/2611.03256](https://arxiv.org/abs/2611.03256)
 
-    该论文提出一种新颖的去偏方法，通过校正整个贝叶斯后验分布的偏差并建立新的Bernstein-von Mises定理，使高维回归中基于稀疏先验的后验分布具备频率学派有效性，其可信集可作为有效置信集。
+    该论文提出泊松超级学习器，利用分段常数风险模型与泊松似然的对应关系，通过泊松元学习器几何式组合候选风险学习器，实现右删失数据下可扩展的生存与竞争风险预测。
 
     
 
-    基于稀疏性诱导先验（如spike-and-slab先验和马蹄先验）的高维回归贝叶斯推断已取得显著进展。然而，由此产生的后验分布通常不具备理想的频率学派性质，因此其可信集即使在渐近意义下也无法作为有效的置信集。我们提出了一种新颖的去偏方法，对整个（可能是近似的）贝叶斯后验分布进行偏差校正。我们建立了新的Bernstein-von Mises定理，以保证去偏后分布的频率学派有效性。我们通过蒙特卡洛模拟和经济学中的两个实证应用展示了该方法在实际中的表现。
+    我们提出了泊松超级学习器（Poisson Super Learner），这是一种可扩展的集成学习方法，用于处理带右删失数据的生存分析与竞争风险预测。该方法利用了分段常数风险模型的似然与泊松似然之间的对应关系。在将数据按选定的时间划分进行扩展后，各候选风险学习器在统一的泊松损失下进行训练，并通过泊松元学习器将交叉验证得到的对数风险预测进行组合。最终得到的集成模型是各候选风险函数的几何组合，可用于估计生存概率和特定病因的绝对风险。泊松超级学习框架具有模块化特性，原则上可以纳入任何能够估计区间特定风险的模型，包括参数模型、惩罚模型、加性模型以及其他机器学习风险模型。训练过程直接针对特定病因风险，无需显式建模……
 
-    arXiv:2512.09257v2 Announce Type: replace  Abstract: There has been significant progress in Bayesian inference based on sparsity-inducing priors, such as spike-and-slab and horseshoe priors, for high-dimensional regression. The resulting posteriors, however, in general do not possess desirable frequentist properties, and the credible sets thus cannot serve as valid confidence sets even asymptotically. We introduce a novel debiasing approach that corrects the bias for the entire (possibly approximate) Bayesian posterior distribution. We establish new Bernstein-von Mises theorems that guarantee the frequentist validity of the debiased law. We demonstrate the practical performance of our proposal through Monte Carlo simulations and two empirical applications in economics.
+    arXiv:2611.03256v2 Announce Type: replace-cross  Abstract: We introduce the Poisson Super Learner, a scalable ensemble method for survival and competing risks prediction with right-censored data. The approach exploits the correspondence between the likelihood of piecewise-constant hazard models and the Poisson likelihood. After expanding the data over a chosen time partition, candidate hazard learners are trained under a common Poisson loss, and cross-validated log-hazard predictions are combined by a Poisson meta learner. The resulting ensemble is a geometric combination of candidate hazards, and can be used to estimate survival probabilities and cause-specific absolute risks. The Poisson Super Learner framework is modular and can in principle incorporate any learner that can estimate interval-specific hazards, including parametric, penalised, additive, and other machine-learning hazard models. Training targets the cause-specific hazard directly and does not require explicit modelling
     
-[^51]: 信度超空间上的不动点与包络动力学
+[^51]: 无需重新学习物理对称性：球面上的SO(3)等变卷积神经网络（CNN）
 
-    Fixed Points and Envelope Dynamics on Credal Hyperspaces
+    Learning without relearning physical symmetry: an SO(3)-equivariant convolutional network (CNN) on the sphere
 
-    [https://arxiv.org/abs/2510.04769](https://arxiv.org/abs/2510.04769)
+    [https://arxiv.org/abs/2610.23821](https://arxiv.org/abs/2610.23821)
 
-    本文证明了信度集超空间中包含单调且豪斯多夫连续的自映射在完备格的信度序区间上存在可由迭代求得的最小与最大不动点，并为随时间变化的更新族构造了界定所有容许轨迹的上下包络动力学。
+    本文提出了一种专为HEALPix球面像素化设计的SO(3)等变卷积神经网络，利用可操纵滤波器、平行移动和自旋加权特征实现可证明的精确等变性，使网络无需消耗训练数据来学习物理对称性。
 
     
 
-    设 $X$ 为紧度量空间，考虑由 $X$ 上博雷尔概率测度的非空弱闭凸集构成的超空间 $\mathscr C_X$，称为信度集。这些集合表示关于哪种概率规律支配所研究现象的不确定性。我们用由弱收敛度量诱导的豪斯多夫度量来装备 $\mathscr C_X$。信度序区间 $[\mathcal{A},\mathcal{B}] = \{ \mathcal{P}\in\mathscr C_X: \mathcal{A}\subseteq\mathcal{P}\subseteq\mathcal{B} \}$ 是完备格，且此类区间上的每个包含单调、豪斯多夫连续的自映射都具有最小和最大不动点，它们可分别作为从 $\mathcal{A}$ 和 $\mathcal{B}$ 出发迭代所得的极限而得到。对于可能随时间变化的一族包含单调更新，我们构造了下包络映射和上包络映射，用以界定每条容许轨迹。当这些包络映射为豪斯多夫连续时，每条轨迹与……的距离（摘要在此处被截断）
+    许多物理科学中最重要的数据集天然存在于球面上，且这些数据通常不带有优先的位置或取向。使用不反映这种对称性的方法会导致高得多的模拟需求，这对科学分析而言可能是灾难性的（迫使人们依赖廉价且不完善的模型，从而使结果产生偏差）。我们提出了一种新颖的球面规范等变网格架构实现，该架构专为球面的层次等面积等纬度像素化（HEALPix）而设计。SO(3)等变卷积由可操纵滤波器、平行移动和自旋加权特征构建而成。该架构直接提供了精确的对称性，因此网络无需花费训练数据去学习它。在给定频带限制的条件下，卷积运算被构建为具有可证明的精确等变性。我们的完整CNN可以将SO(3)不变性误差控制在……（原文在此截断）
 
-    arXiv:2510.04769v3 Announce Type: replace-cross  Abstract: Let $X$ be a compact metric space and consider the hyperspace $\mathscr C_X$ of nonempty weakly closed convex sets of Borel probability measures on $X$, called credal sets. These sets represent uncertainty about which probability law governs the phenomenon of interest. We equip $\mathscr C_X$ with the Hausdorff metric induced by a metric for weak convergence. Credal order intervals $[\mathcal{A},\mathcal{B}] = \{ \mathcal{P}\in\mathscr C_X: \mathcal{A}\subseteq\mathcal{P}\subseteq\mathcal{B} \}$ are complete lattices, and every inclusion-monotone, Hausdorff-continuous self map of such an interval has least and greatest fixed points obtained as limits of iteration from $\mathcal{A}$ and $\mathcal{B}$. For families of inclusion-monotone updates that may vary with time, we construct lower and upper envelope maps that bound every admissible trajectory. When these envelope maps are Hausdorff-continuous, the distance of every traject
+    arXiv:2610.23821v1 Announce Type: cross  Abstract: Many of the most important datasets in the physical sciences live natively on the sphere, and these data often carry no preferred position or orientation. Using methods that do not reflect this symmetry leads to far higher simulation requirements, which can be catastrophic for scientific analyses (forcing reliance on cheap, imperfect models that bias results). We present a novel spherical implementation of a gauge equivariant mesh architecture that is specifically designed for the Hierarchical Equal Area isoLatitude Pixelization (\healpix{}) of the sphere. The $\mathrm{SO}(3)$-equivariant convolution is built from steerable filters, parallel transport and spin-weighted features. The architecture supplies the exact symmetry, so the network does not spend training data learning it. The convolution operations are constructed to give provably exact equivariance, given a band-limit. Our full CNNs can achieve SO(3)-invariance error at per-ce
     
-[^52]: 差分隐私随机梯度下降的统计推断
+[^52]: 面向非配对数据逆问题的重建感知分布匹配
 
-    Statistical Inference for Differentially Private Stochastic Gradient Descent
+    Reconstruction-Aware Distribution Matching for Inverse Problems with Unpaired Data
 
-    [https://arxiv.org/abs/2507.20560](https://arxiv.org/abs/2507.20560)
+    [https://arxiv.org/abs/2610.06297](https://arxiv.org/abs/2610.06297)
 
-    本文首次建立了随机化子采样规则下SGD的渐近性质并将其扩展到DP-SGD，证明了其渐近方差可分解为统计、采样和隐私诱导三个分量，并提出了代入法和随机缩放法两种构建有效置信区间的方法。
+    该论文在基于分布匹配的非配对前向算子估计中引入清晰图像一侧的重建比较——要求真实退化图像经可微即插即用算法重建后的分布匹配清晰图像分布——从而约束那些仅靠测量分布匹配几乎无法约束、却被逆问题试图恢复的被抑制成分，使算子估计更可靠地服务于逆问题求解。
 
     
 
-    机器学习中的隐私保护，特别是通过差分隐私随机梯度下降（DP-SGD）实现的隐私保护，对于分析敏感数据至关重要。然而，现有的SGD统计推断方法主要集中于循环子采样，而DP-SGD需要随机化子采样。本文首次通过建立随机化规则下SGD的渐近性质并将这些结果扩展到DP-SGD来弥合这一差距。对于DP-SGD，我们证明了渐近方差可分解为统计分量、采样分量和隐私诱导分量三个部分。我们提出了两种构建有效置信区间的方法：代入法和随机缩放法。我们还进行了广泛的数值分析，结果表明所提出的置信区间在保持隐私的同时达到了名义覆盖率。
+    从非配对数据中恢复成像系统的前向算子，既能省去标定硬件，也无需监督学习所要求的清晰/退化图像对——而对于真实镜头，这样的图像对往往无法获取。现有的通过分布匹配显式估计前向算子的非配对方法，仅通过候选算子所生成的测量结果来评估该算子，即要求其生成测量的分布与真实测量的分布相匹配。被算子抑制的成分在退化图像中几乎不出现，因此在这样的准则下对算子的约束极弱；然而逆问题恰恰是要恢复这些成分。其结果是，作为前向模型几乎难以区分的两个算子，在逆求解时可能表现出巨大差异。我们通过在清晰图像一侧增加比较来解决这一问题：真实退化图像经重建后，其分布应与清晰图像的分布相符。重建由可微分的即插即用算法计算……
 
-    arXiv:2507.20560v3 Announce Type: replace-cross  Abstract: Privacy preservation in machine learning, particularly through Differentially Private Stochastic Gradient Descent (DP-SGD), is crucial for analyzing sensitive data. However, existing statistical inference methods for SGD predominantly focus on cyclic subsampling, while DP-SGD requires randomized subsampling. This paper first bridges this gap by establishing the asymptotic properties of SGD under the randomized rule and extending these results to DP-SGD. For DP-SGD, we show that the asymptotic variance decomposes into statistical, sampling, and privacy-induced components. We propose two methods for constructing valid confidence intervals: the plug-in method and the random scaling method. We also perform extensive numerical analysis showing that the proposed confidence intervals achieve nominal coverage rates while maintaining privacy.
+    arXiv:2610.06297v2 Announce Type: replace  Abstract: Recovering the forward operator of an imaging system from unpaired data avoids both calibration hardware and the clean/degraded pairs that supervision requires---pairs that, for a real lens, are often impossible to acquire. Existing unpaired approaches that explicitly estimate the forward operator by distribution matching evaluate a candidate only through the measurements it generates, whose distribution should match that of the real ones. Components suppressed by the operator are barely present in the degraded images, and therefore barely constrain the operator under such a criterion. Yet inversion precisely tries to recover them. As a result, two operators that are nearly indistinguishable as forward models can invert very differently. We address this by adding a comparison on the clean side: real degraded images, once restored, should be distributed like clean ones. Restorations are computed by a differentiable plug-and-play algor
     
-[^53]: 稳定性正则化交叉验证
+[^53]: PACE：基于预训练表格基础模型的即插即用上下文嵌入特征筛选方法
 
-    Stability Regularized Cross-Validation
+    PACE: Plug-and-Play Contextual Embedding for Feature Screening with Pretrained Tabular Foundation Models
 
-    [https://arxiv.org/abs/2505.06927](https://arxiv.org/abs/2505.06927)
+    [https://arxiv.org/abs/2609.23574](https://arxiv.org/abs/2609.23574)
 
-    该论文提出了一种嵌套 k 折交叉验证方案，通过最小化标准交叉验证误差与经验假设稳定性的加权和来选择超参数，并证明了由此得到的泛化界，显示在信噪比较低的场景下该方法对测试误差的改善最为显著。
+    PACE通过在特征打分规则前插入冻结的预训练表格基础模型编码器，将特征扩展为高维上下文表示，从而以极小的额外成本显著提升高维表格数据的特征筛选效果和下游预测性能。
 
     
 
-    我们研究通过交叉验证进行超参数选择的问题，其动机源于这样的场景：所选模型的 k 折交叉验证误差会低估该模型的测试误差。我们提出了一种嵌套的 k 折交叉验证方案，该方案最小化标准交叉验证误差与经验假设稳定性的加权和，其中稳定性权重由外层交叉验证循环来选择。我们推导出了一个泛化界，利用交叉验证误差和经验假设稳定性（以及每个候选模型共有的修正项）来控制测试误差。在一个简化的岭回归设定中，我们进一步表明，稳定性权重能否提升期望测试集性能取决于信噪比，当信噪比较小时提升效果最为显著。在 13 个真实世界的回归数据集上，该程序相比 k 折交叉验证降低了平均样本外 MSE。
+    在高维表格学习中，特征筛选提供了一种轻量级、与模型无关的方法，可在模型拟合前去除无关特征。然而，直接对原始值进行打分可能会遗漏非线性或分布结构。我们提出了PACE（即插即用上下文嵌入），它在现有的特征打分规则之前插入一个冻结的表格基础模型（TFM）列编码器，将每个特征扩展为更高维度的上下文表示。在对照研究中，PACE仅以适度的额外编码成本，改进了对复杂非线性依赖关系的原始空间筛选。这些收益进一步转化为TALENT数据集上的下游预测性能提升：PACE-DC将二分类AUC提升了0.077，多分类宏平均AUC提升了0.064，在十个学习器上归一化RMSE的中位数改进为0.063。匹配的随机权重和随机特征对照实验表明，PACE的收益来自预训练结构本身，而非单纯的维度扩展。
 
-    arXiv:2505.06927v3 Announce Type: replace-cross  Abstract: We study hyperparameter selection via cross-validation, motivated by settings in which the selected $k$-fold cross-validation error underestimates the selected model's test error. We propose a nested $k$-fold cross-validation scheme that minimizes a weighted sum of the standard cross-validation error and empirical hypothesis stability, with the stability weight selected by an outer cross-validation loop. We derive a generalization bound that controls test error using the cross-validation error and empirical hypothesis stability, together with correction terms common to every candidate. In a stylized ridge regression setting, we then show that whether the stability weight improves expected test-set performance depends on the signal-to-noise ratio, with the greatest improvement when the signal-to-noise ratio is small. On $13$ real-world regression datasets, the procedure reduces the average out-of-sample MSE relative to $k$-fold 
+    arXiv:2609.23574v1 Announce Type: cross  Abstract: In high-dimensional tabular learning, feature screening provides a lightweight, model-agnostic way to remove irrelevant features before model fitting. However, scoring raw values directly can miss nonlinear or distributional structure. We introduce PACE (Plug-and-Play Contextual Embedding), which inserts a frozen tabular foundation model (TFM) column encoder before an existing feature-scoring rule, expanding each feature into a higher-dimensional contextual representation. Across controlled studies, PACE improves raw-space screening of complex nonlinear dependence with only modest additional encoding cost. These gains translate to downstream prediction on TALENT datasets: PACE-DC improves binary AUC by 0.077 and multiclass macro-AUC by 0.064, with a median normalized RMSE improvement of 0.063 across ten learners. Matched random-weight and random-feature controls show that PACE gains from pretrained structure beyond generic dimensional 
     
-[^54]: 非高斯有向无环图的结构迁移学习
+[^54]: TabPFN-3.5：技术报告
 
-    Structural transfer learning of non-Gaussian DAG. (arXiv:2310.10239v1 [stat.ML])
+    TabPFN-3.5: Technical Report
 
-    [http://arxiv.org/abs/2310.10239](http://arxiv.org/abs/2310.10239)
+    [https://arxiv.org/abs/2609.17895](https://arxiv.org/abs/2609.17895)
 
-    本文提出了一种用于非高斯有向无环图的结构迁移学习方法，通过引入新颖的DAG结构相似度度量并利用不同相似性水平的辅助DAG的信息，能够显著提高目标研究中的DAG重构效果。
+    TabPFN-3.5 是一款新的旗舰表格基础模型，在标准及非独立同分布、多模态、高基数、宽表等实际表格任务上全面超越 TabPFN-3 和现有基线，并提供了速度提升最高 3 倍的 TabPFN-3.5-Fast 和增强多模态能力的 TabPFN-3.5-Plus 变体。
 
     
 
-    有向无环图(DAG)被广泛用于表示一组收集到的节点之间的方向关系。然而，一次单独研究中可用的数据往往有限，不足以准确地重构DAG，而异构数据可能会从多个相关研究中收集到。如何将异构数据汇集到目标研究中以更好地重构DAG结构仍然是一个未解决的问题。在本文中，我们首先引入了一套新颖的DAG结构相似度度量，然后提出了一个传输DAG学习框架，通过有效地利用不同相似性水平的辅助DAG的信息来提高目标研究中的DAG重构效果。我们的理论分析表明，在目标DAG没有整体与辅助DAG相似的情况下，我们的方法也能在DAG重构方面实现显著的改进，这与大多数现有的传输学习方法形成鲜明对比。我们的实验结果也支持了所提出的传输DAG学习的优势。
+    我们推出 TabPFN-3.5，这是我们的全新旗舰表格基础模型。它在广泛的表格任务上显著超越了其前代模型 TabPFN-3 以及所有现有基线。TabPFN-3.5 在 TabArena 的标准表格预测任务上创造了新的最先进水平，并将其扩展到实际从业者会遇到的数据场景：具有时间或分组划分的非独立同分布数据、包含字符串、文本和图像的表格、高基数类别特征，以及具有众多特征的宽表。这些优势延续到我们的任务专用框架中：在关系型数据上达到最先进水平，并具备更强的时间序列预测能力。为了实现更快的推理，我们的变体 TabPFN-3.5-Fast 运行速度最高可达 TabPFN-3 的 3 倍，同时保留了大部分精度提升。此外，我们升级了 TabPFN-3.5-Plus，通过先进的文本和日期处理以及专有推理优化扩展了多模态能力。最后，我们发布了一个新的版本。
 
-    Directed acyclic graph (DAG) has been widely employed to represent directional relationships among a set of collected nodes. Yet, the available data in one single study is often limited for accurate DAG reconstruction, whereas heterogeneous data may be collected from multiple relevant studies. It remains an open question how to pool the heterogeneous data together for better DAG structure reconstruction in the target study. In this paper, we first introduce a novel set of structural similarity measures for DAG and then present a transfer DAG learning framework by effectively leveraging information from auxiliary DAGs of different levels of similarities. Our theoretical analysis shows substantial improvement in terms of DAG reconstruction in the target study, even when no auxiliary DAG is overall similar to the target DAG, which is in sharp contrast to most existing transfer learning methods. The advantage of the proposed transfer DAG learning is also supported by extensive numerical ex
+    arXiv:2609.17895v1 Announce Type: new  Abstract: We introduce TabPFN-3.5, our new flagship Tabular Foundation Model. It significantly outperforms its predecessor, TabPFN-3, and all existing baselines across a broad range of tabular problems. TabPFN-3.5 sets a new state of the art on standard tabular prediction in TabArena, and extends it to the data practitioners encounter in practice: non-i.i.d. data with temporal or grouped splits, tables with strings, text and images, high-cardinality categorical features, and wide tables with many features. These gains carry over to our task-specific harnesses: state of the art on relational data and stronger time-series forecasting. For faster inference, our variant TabPFN-3.5-Fast runs up to 3x faster than TabPFN-3 while keeping most of the accuracy gains. In addition, we upgrade TabPFN-3.5-Plus, expanding our multimodal capabilities with advanced text and date handling alongside proprietary inference optimizations. Finally, we release a new vers
     
-[^55]: 外部有效的策略选择
+[^55]: 基于预训练嵌入向量的非结构化数据计量经济学
 
-    Externally Valid Policy Choice. (arXiv:2205.05561v2 [econ.EM] UPDATED)
+    Econometrics with Pre-Trained Embeddings for Unstructured Data
 
-    [http://arxiv.org/abs/2205.05561](http://arxiv.org/abs/2205.05561)
+    [https://arxiv.org/abs/2607.17378](https://arxiv.org/abs/2607.17378)
 
-    本文研究了外部有效的个性化治疗策略的学习问题。研究表明，最大化福利的治疗策略对于实验和目标人群之间的结果分布变化具有鲁棒性。通过开发新的方法，作者提出了对结果和特征变化具有鲁棒性的策略学习方法，并强调实验人群内的治疗效果异质性对策略普适性的影响。
+    本文针对经济学家使用预训练深度学习模型提取嵌入向量作为协变量这一流行做法，提供了理论基础，并提出“可迁移性”等充分条件，以解决预训练模型跨任务适用性不明和嵌入函数识别困难这两大问题。
 
     
 
-    我们考虑学习个性化治疗策略的问题，这些策略是外部有效或广义化的：它们在除了实验（或训练）人群外的其他目标人群中表现良好。我们首先证明，对于实验人群而言，最大化福利的策略对于实验和目标人群之间的结果（但不是特征）分布变化具有鲁棒性。然后，我们开发了新的方法来学习对结果和特征变化具有鲁棒性的策略。在这样做时，我们强调了实验人群内的治疗效果异质性如何影响策略的普适性。我们的方法可以使用实验或观察数据（其中治疗是内生的）。我们的许多方法可以使用线性规划实现。
+    图像和文本等非结构化数据在实证经济学中的应用日益增多。由于在非结构化数据上训练机器学习模型成本高昂，经济学家通常使用计算机科学家开发的现成预训练深度学习模型来提取嵌入向量，然后将这些嵌入向量作为协变量用于目标经济分析。尽管这种做法很流行，但其理论基础仍然有限，主要存在两个困难：第一，预训练模型通常是在不同的数据集上针对不同的任务训练的，因此尚不清楚何时能够将其可靠地用于目标任务；第二，嵌入函数存在识别问题，这使其估计误差以及该误差对目标任务影响的分析变得复杂。我们提供了克服这些困难的充分条件，其中我们称之为“可迁移性”的关键条件决定了收敛速度（摘要在此处截断）
 
-    We consider the problem of learning personalized treatment policies that are externally valid or generalizable: they perform well in other target populations besides the experimental (or training) population from which data are sampled. We first show that welfare-maximizing policies for the experimental population are robust to shifts in the distribution of outcomes (but not characteristics) between the experimental and target populations. We then develop new methods for learning policies that are robust to shifts in outcomes and characteristics. In doing so, we highlight how treatment effect heterogeneity within the experimental population affects the generalizability of policies. Our methods may be used with experimental or observational data (where treatment is endogenous). Many of our methods can be implemented with linear programming.
+    arXiv:2607.17378v2 Announce Type: replace  Abstract: Unstructured data, such as images and text, are increasingly used in empirical economics. Since training machine-learning models on unstructured data is costly, economists often use off-the-shelf pre-trained deep learning models developed by computer scientists to extract embeddings, which are then used as covariates in target economic analyses. Despite the popularity of this practice, its theoretical foundations remain limited. There are two main difficulties. First, pre-trained models are typically trained on different datasets and for different tasks, making it unclear when they can be used reliably for the target task. Second, the embedding function is subject to an identification problem, complicating the analysis of its estimation error and the effect of that error on the target task. We provide sufficient conditions to overcome these difficulties. A key condition, which we call transferability, governs the convergence rate we 
+    
+[^56]: 随机化哈密顿蒙特卡洛的加速混合时间
+
+    Accelerated Mixing Time of Randomized Hamiltonian Monte Carlo
+
+    [https://arxiv.org/abs/2607.12902](https://arxiv.org/abs/2607.12902)
+
+    本文证明了理想化随机化哈密顿蒙特卡洛在均匀、三角、指数等广泛的对数凹积分时间分布下，对满足 Talagrand 不等式的对数凹目标具有加速混合保证，总期望积分时间仅为 $(1/\sqrt{\alpha})\log(1/\varepsilon)$ 量级。
+
+    
+
+    我们证明了理想化的随机化哈密顿蒙特卡洛（RHMC）对于支撑在 $\mathbb{R}^d$ 上、形如 $\nu\propto e^{-f}$ 的对数凹密度具有加速混合保证，其中 $f$ 二次连续可微且梯度满足 Lipschitz 连续。RHMC 交替执行独立随机积分时间下的精确哈密顿流与高斯速度刷新。我们的保证对于 $[0,\infty)$ 上具有非增对数凹密度的任意积分时间分布均成立，包括均匀分布、三角分布和指数分布。我们以规定迭代次数后输出分布的 KL 散度衡量精度，以总期望积分时间衡量计算成本。对于满足常数为 $\alpha$ 的 Talagrand 不等式的对数凹目标，我们采用量级为 $1/\sqrt{\alpha}$ 的常数积分时间尺度，得到了量级为 $(1/\sqrt{\alpha})\log(1/\varepsilon)$ 的总期望积分时间（原文摘要在此处截断）。
+
+    arXiv:2607.12902v2 Announce Type: replace-cross  Abstract: We show that idealized Randomized Hamiltonian Monte Carlo (RHMC) has accelerated mixing guarantees for log-concave densities $\nu\propto e^{-f}$ supported on $\mathbb{R}^d$, where $f$ is twice continuously differentiable with Lipschitz-continuous gradient. RHMC alternates exact Hamiltonian flow for independent random integration times with Gaussian velocity refreshments. Our guarantee holds for every integration-time distribution with non-increasing log-concave density on $[0,\infty)$, including the uniform, triangular, and exponential distributions. We measure accuracy by the KL divergence of the output law after a prescribed number of iterations, and cost by the total expected integration time. For a log-concave target satisfying Talagrand's inequality with constant $\alpha$, we use a constant integration-time scale of order $1/\sqrt{\alpha}$ and obtain a total expected integration time of order $(1/\sqrt{\alpha})\log(1/\vare
+    
+[^57]: 面向鲁棒电力系统运行的决策校准预测集
+
+    Decision-calibrated prediction sets for robust power system operations
+
+    [https://arxiv.org/abs/2606.02081](https://arxiv.org/abs/2606.02081)
+
+    该论文提出决策校准的条件多变量预测集作为电力系统鲁棒调度的不确定性集，通过两步框架将集合位置与形状的似然学习同集合大小校准相分离，避免了传统覆盖率校准导致集合过大和运行成本升高的问题。
+
+    
+
+    鲁棒优化提供了一种可行的途径，用于在受天气依赖性可再生能源不确定性主导的电力系统中平衡运行成本与可靠性，但其性能关键取决于不确定性集的构建。数据驱动方法从历史观测数据或预测模型构建不确定性集，并通常针对规定的覆盖率进行校准，这足以满足运行可靠性要求。然而，由于运行决策即使对于不确定性集之外的实现场景也能满足所有约束条件，基于覆盖率的校准可能导致不确定性集不必要地过大，从而带来更高的运行成本。我们提出了决策校准的条件多变量预测集，作为鲁棒调度的不确定性集。我们的两步框架将基于似然的集合位置和形状学习与满足运行可靠性目标的集合大小校准分离开来。首先，我们使用基于范数的分数来捕捉……
+
+    arXiv:2606.02081v2 Announce Type: replace-cross  Abstract: Robust optimization offers a tractable approach to balance operating costs and reliability in power systems dominated by weather-dependent renewable uncertainty, but its performance depends critically on the uncertainty set. Data-driven approaches construct uncertainty sets from historical observations or predictive models and often calibrate them for prescribed coverage, which suffices for operational reliability. However, as operating decisions can satisfy all constraints for realizations outside the uncertainty set, coverage-based calibration can lead to unnecessarily large sets and higher operating costs. We propose decision-calibrated conditional multivariate prediction sets that serve as uncertainty sets for robust scheduling. Our two-step framework separates likelihood-based learning of set location and shape from calibration of set size to meet an operational reliability target. First, we use norm-based scores that capt
+    
+[^58]: 复杂度路由器：面向时间序列预测的成本感知基础模型部署
+
+    The Complexity Router: Cost-Aware Foundation Model Deployment for Time Series Forecasting
+
+    [https://arxiv.org/abs/2605.24381](https://arxiv.org/abs/2605.24381)
+
+    提出一种推理前的“复杂度路由器”，仅依据谱熵、变异系数、季节自相关和趋势强度四个历史特征，将每条时间序列分配给基础模型或轻量级专门模型，在保持甚至提升预测精度的同时大幅降低基础模型的推理成本。
+
+    
+
+    面向时间序列预测的基础模型具备零样本泛化能力，但其推理成本可能显著高于轻量级监督式专门模型，而从业者在何种情况下值得付出这一成本方面缺乏指导。我们提出了“复杂度路由器”，这是一种推理前的路由器，利用序列历史的四个特征——谱熵、变异系数、季节自相关和趋势强度——将每条序列分配给基础模型或专门模型。路由阶段不运行任何模型。基础模型和专门模型在部署前于校准集上选定，我们在100次重复的校准/留出集划分上对留出序列报告结果，每个模型仅训练一次。在M4 Daily数据集上，当基础模型与线性专门模型精度接近时，"4选1投票”规则优于始终使用基础模型的策略（MASE分别为1.179和1.206），同时仅将31.6%的序列发送给基础模型，且该结论在全部100次重复实验中均成立。（原文摘要在此处截断）
+
+    arXiv:2605.24381v2 Announce Type: replace-cross  Abstract: Foundation models (FMs) for time series forecasting offer zero-shot generalization, but their inference cost can be significantly higher than that of lightweight supervised specialists, and practitioners lack guidance on when that cost is justified. We introduce the Complexity Router, a pre-inference router that assigns each series to an FM or to a specialist using four features of its history: spectral entropy, coefficient of variation, seasonal autocorrelation and trend strength. No model is run at routing time. The FM and the specialist are chosen on a calibration split before deployment, and we report results on held-out series over 100 repeated calibration and holdout splits, with each model trained once. On M4 Daily, where the FM and a linear specialist are close in accuracy, a 1-of-4 vote rule improves on always-FM (MASE 1.179 against 1.206) while sending only 31.6% of series to the FM, and does so in all 100 repeated ro
+    
+[^59]: TabPFN-3：技术报告
+
+    TabPFN-3: Technical Report
+
+    [https://arxiv.org/abs/2605.13986](https://arxiv.org/abs/2605.13986)
+
+    TabPFN-3在合成数据上预训练，将表格基础模型的最先进性能扩展至百万行规模数据集，以单次前向传播在速度和精度上全面超越调优后的梯度提升树等基线模型，并将优势拓展至时间序列、关系型和表格文本数据。
+
+    
+
+    表格数据支撑着科学和工业领域中大多数高价值的预测问题，而TabPFN已经推动了这一模态的基础模型革命。TabPFN-3基于用户反馈设计，在此前版本的基础上，将最先进的性能扩展到拥有100万训练行的数据集，并大幅缩短训练和推理时间。TabPFN-3仅在来自先验分布的合成数据上进行预训练，极大地推进了表格预测的前沿水平，并在时间序列、关系型数据和表格文本数据上带来了显著增益。在标准表格基准TabArena上，TabPFN-3仅需一次前向传播便能以显著优势超越所有其他模型（包括经过调优和集成的基线方法），并在速度/性能权衡上实现帕累托最优。在更加多样化的数据集上，TabPFN-3在多类别数据集上排名第一，并在训练行数多达100万的数据集上击败了经过8小时调优的梯度提升树基线模型。
+
+    arXiv:2605.13986v4 Announce Type: replace  Abstract: Tabular data underpins most high-value prediction problems in science and industry, and TabPFN has driven the foundation model revolution for this modality. Designed with feedback from our users, TabPFN-3 builds on this foundation to scale state-of-the-art performance to datasets with 1M training rows and substantially reduce training and inference time. Pretrained exclusively on synthetic data from our prior, TabPFN-3 dramatically pushes the frontier of tabular prediction and brings substantial gains on time series, relational, and tabular-text data. On the standard tabular benchmark TabArena, a forward pass of TabPFN-3 outperforms all other models, including tuned and ensembled baselines, by a significant margin, and pareto-dominates the speed/performance frontier. On more diverse datasets, TabPFN-3 ranks first on datasets with many classes, and beats 8-hour-tuned gradient-boosted-tree baselines on datasets up to 1M training rows a
+    
+[^60]: 一次拟合CATE：无需样本分割的模型辅助随机化检验
+
+    Fit CATE Once: Model-Assisted Randomization Tests Without Sample Splitting
+
+    [https://arxiv.org/abs/2605.09116](https://arxiv.org/abs/2605.09116)
+
+    该论文提出了一种无需样本分割的模型辅助随机化检验方法，通过从残差化结果的协方差结构中估计无符号CATE，成功结合了随机化检验的有效推断能力与灵活处理效应模型捕捉效应异质性的能力。
+
+    
+
+    随机化检验和灵活的处理效应模型为分析随机化面板实验数据提供了互补的优势：前者在已知分配机制下提供有效推断，而后者能够捕捉效应异质性的复杂模式。我们开发了无需样本分割即可结合这两种优势的模型辅助随机化检验。其关键思想是从残差化结果变量的协方差结构中估计无符号版本的条件下平均处理效应（CATE），同时将实际实现的分配留给随机化推断。我们为所提出的无符号CATE估计量建立了识别性和一致性，并为CATE辅助随机化检验建立了有效性。在交错采用、平行组和交叉设计下的合成数据实验表明，所提出的CATE辅助随机化检验能够控制第一类错误并实现……
+
+    arXiv:2605.09116v2 Announce Type: replace-cross  Abstract: Randomization tests and flexible treatment-effect models offer complementary strengths for analyzing data from randomized panel experiments: the former provide valid inference under the known assignment mechanism, while the latter can capture complex patterns of effect heterogeneity. We develop model-assisted randomization tests that combine these strengths without sample splitting. The key idea is to estimate an unsigned version of the conditional average treatment effect (CATE) from the covariance structure of residualized outcomes, while leaving the realized assignments for randomization inference. We establish identification and consistency for the proposed unsigned CATE estimators, as well as validity for the CATE-assisted randomization tests. Synthetic data experiments under staggered-adoption, parallel-group, and crossover designs show that the proposed CATE-assisted randomization test controls Type I error and achieves 
+    
+[^61]: 主动多预测驱动推断
+
+    Active Multiple-Prediction-Powered Inference
+
+    [https://arxiv.org/abs/2605.08429](https://arxiv.org/abs/2605.08429)
+
+    提出AM-PPI方法，在统一部署预算下将每个实例分配给成本适宜的多个预测器子集、按残差不确定性采样金标准标签并重新加权预测以最小化方差，从而实现无偏且渐近有效的置信区间。
+
+    
+
+    人工智能在科学和工业中的日益广泛应用，正在不断增加对人工标注与评估的需求。预测驱动推断（PPI）可以通过引入模型预测来减少标注需求，但不同预测器在准确性和查询成本上存在差异，这带来了标注资源分配的联合挑战。标准的PPI和主动统计推断（ASI）形式仅关注单一预测器。我们提出主动多预测驱动推断（AM-PPI），该方法将每个实例路由到成本适宜的预测器子集，按子集残差不确定性的比例抽样金标准标签，并重新加权预测以最小化估计量方差，而这一切都在单一的部署时预算下完成。我们证明了该估计量的无偏性和渐近正态性，从而得到渐近有效的置信区间（CI）。在合成回归、临床一致性监测等实验中……
+
+    arXiv:2605.08429v2 Announce Type: replace-cross  Abstract: The growing use of artificial intelligence (AI) in science and industry is increasing the need for human labels and evaluation. Prediction-powered inference (PPI) can reduce labeling requirements by incorporating model predictions, but predictors differ in both accuracy and query cost, creating a joint challenge of allocating labeling resources. Standard formulations of PPI and active statistical inference (ASI) focus on a single predictor. We propose Active Multiple-Prediction-Powered Inference (AM-PPI), which routes each instance to a cost-appropriate predictor subset, samples gold-standard labels in proportion to the residual uncertainty of the subset, and reweights predictions to minimize estimator variance, all under a single deployment-time budget. We establish unbiasedness and asymptotic normality, yielding asymptotically valid confidence intervals (CIs). Experiments on synthetic regression, clinical consistency monitori
+    
+[^62]: 早停梯度流的随机矩阵理论：一个瞬态BBP情景
+
+    Random Matrix Theory of Early-Stopped Gradient Flow: A Transient BBP Scenario
+
+    [https://arxiv.org/abs/2604.18450](https://arxiv.org/abs/2604.18450)
+
+    该论文建立了早停梯度流的随机矩阵理论，将学习过程刻画为一次瞬态的BBP相变——即孤立信号特征值短暂地从噪声体谱中分离、随后在过拟合阶段被重新吞没，从而解释了训练中信号先显现后被淹没的普遍现象。
+
+    
+
+    对训练后模型的实证研究常常报告存在一个瞬态区间：在过拟合占主导之前，信号可在有限的梯度下降时间窗口内被检测到。我们提出了一个解析可处理的随机矩阵模型，在线性教师-学生设定下重现了梯度流中的这一现象。在该框架中，学习发生在一个孤立特征值从含噪的体谱中分离出来之时，随后该特征值在过拟合阶段最终消失。关键要素在于输入协方差的各向异性，它在学习动力学中诱导出快速与慢速方向。在一个两块结构的协方差模型中，我们通过一个 $2\times 2$ 的 Dyson 方程推导出了对称化权重矩阵完整的时变体谱，并通过一个秩二行列式公式得到了秩一教师的显式离群特征值条件。由此产生了一个瞬态的 Baik-Ben Arous-Péché (BBP) 相变：依据信号强度和……
+
+    arXiv:2604.18450v2 Announce Type: replace-cross  Abstract: Empirical studies of trained models often report a transient regime in which signal is detectable in a finite gradient descent time window before overfitting dominates. We provide an analytically tractable random-matrix model that reproduces this phenomenon for gradient flow in a linear teacher--student setting. In this framework, learning occurs when an isolated eigenvalue separates from a noisy bulk, before eventually disappearing in the overfitting regime. The key ingredient is anisotropy in the input covariance, which induces fast and slow directions in the learning dynamics. In a two-block covariance model, we derive the full time-dependent bulk spectrum of the symmetrized weight matrix through a $2\times 2$ Dyson equation, and we obtain an explicit outlier condition for a rank-one teacher via a rank-two determinant formula. This yields a transient Baik-Ben Arous-P\'ech\'e (BBP) transition: depending on signal strength and
+    
+[^63]: 基于学习支撑函数的最大内积搜索摊销方法
+
+    Amortizing Maximum Inner Product Search with Learned Support Functions
+
+    [https://arxiv.org/abs/2603.08001](https://arxiv.org/abs/2603.08001)
+
+    本文提出摊销式MIPS方法，利用“MIPS值函数是键集合的支撑函数”这一关键洞察，训练两个互补的神经网络——回归支撑函数的SupportNet和直接回归最优键的KeyNet——来直接预测MIPS的解，从而摊销重复求解的计算成本。
+
+    
+
+    最大内积搜索（MIPS）是机器学习中的一个关键子程序，需要在数据库（即键）中识别出与给定查询最匹配的向量。我们提出摊销式MIPS：一种基于回归的方法，训练神经网络直接预测MIPS的解，从而摊销在固定键数据库上对从已知分布中抽取的查询反复求解MIPS的成本。我们的核心洞察是，MIPS的值函数正是键集合的支撑函数——这是一种被广泛研究的凸函数，其梯度能够给出最优键。这一洞察启发了两个互补的摊销模型：SupportNet，一个被训练用于回归支撑函数的输入凸神经网络；以及KeyNet，一个直接回归最优键的向量值神经网络。SupportNet可以作为聚类路由器，将查询引导至相关的数据库分区，而KeyNet则可以用作即插即用的……
+
+    arXiv:2603.08001v4 Announce Type: replace  Abstract: Maximum inner product search (MIPS) is a crucial subroutine in machine learning, requiring the identification of a vector taken within a database (the keys) that best aligns with a given query. We propose amortized MIPS: a regression-based approach that trains neural networks to directly predict MIPS solutions, amortizing the cost of repeatedly solving MIPS for queries drawn from a known distribution over a fixed key database. Our key insight is that the MIPS value function is the \emph{support} function of the set of keys, a well-studied convex function whose gradient yields the optimal key. This motivates two complementary amortized models: SupportNet, an input-convex neural network trained to regress the support function, and KeyNet, a vector-valued network that directly regresses the optimal key. SupportNet can serve as a cluster router, steering queries toward relevant database partitions, while KeyNet can be used as a drop-in r
+    
+[^64]: 从廉价信号中获取丰富洞察：基于张量分解的高效评估方法
+
+    Rich Insights from Cheap Signals: Efficient Evaluations via Tensor Factorization
+
+    [https://arxiv.org/abs/2603.02029](https://arxiv.org/abs/2603.02029)
+
+    该论文提出一种基于张量分解的统计模型，先用廉价自动评分数据预训练提示与生成模型的潜在表示，再通过少量人工标注进行校准对齐，从而实现样本高效、对自动评分器质量鲁棒的细粒度模型评估。
+
+    
+
+    超越那种将生成模型在不同异构提示上的表现进行笼统汇总的评估方式，转向提示级别或在相对同质子集内的细粒度评估，对于诊断生成模型的优势与不足是必要的。然而，这种细粒度评估面临数据瓶颈：在此规模下，人工黄金标准标注成本过高，而自动评分结果往往与人类判断不一致。为解决这一挑战，我们提出了一种基于张量分解的新型统计模型，将廉价的自动评分器数据与有限的人工黄金标准标签相结合。具体而言，我们的方法利用自动评分器的分数对提示和生成模型的潜在表示进行预训练，然后使用一个小型校准集将这些预训练表示与人类偏好对齐。这种样本高效的方法对自动评分器的质量具有鲁棒性，并能在预（训练等任务中）达到或超越强基线。
+
+    arXiv:2603.02029v3 Announce Type: replace  Abstract: Moving beyond evaluations that collapse performance across heterogeneous prompts toward fine-grained evaluation at the prompt level, or within relatively homogeneous subsets, is necessary to diagnose generative models' strengths and weaknesses. Such fine-grained evaluations, however, suffer from a data bottleneck: human gold-standard labels are too costly at this scale, while automated ratings are often misaligned with human judgment. To resolve this challenge, we propose a novel statistical model based on tensor factorization that merges cheap autorater data with a limited set of human gold-standard labels. Specifically, our approach uses autorater scores to pretrain latent representations of prompts and generative models, and then aligns those pretrained representations to human preferences using a small calibration set. This sample-efficient methodology is robust to autorater quality, matches or improves on strong baselines in pre
+    
+[^65]: 两阶段设计问题的高效目标最大似然估计量
+
+    Efficient Targeted Maximum Likelihood Estimators for Two-Phase Design Problems
+
+    [https://arxiv.org/abs/2602.24131](https://arxiv.org/abs/2602.24131)
+
+    该论文在随机粗化假设下，基于两阶段设计数据的半参数理论，回顾了广义耙式估计与IPCW-TMLE等现有方法，并提出了一类新的基于TMLE框架的估计量以提升估计效率。
+
+    
+
+    在典型的两阶段设计中，第一阶段从目标总体中抽取一个随机样本，此时仅收集部分变量的数据。在第二阶段，从第一阶段队列中选取一个子样本，并对其测量额外的变量。这种设置使第二阶段的数据呈现粗化数据结构。我们假设粗化是随机的，即第二阶段的抽样机制仅依赖于被完整观测的变量。在两阶段数据与粗化数据已有的半参数理论框架内，我们考虑对全数据目标参数的估计。我们回顾了现有的估计量，包括广义耙式估计量，以及删失逆概率加权目标最大似然估计（IPCW-TMLE）及其针对第二阶段抽样机制进行建模以提升效率的扩展方法。我们进一步引入了在TMLE框架下构建的一类新估计量……
+
+    arXiv:2602.24131v2 Announce Type: replace-cross  Abstract: In a typical two-phase design, a random sample is drawn from the target population in phase 1, during which only a subset of variables is collected. In phase 2, a subsample of the phase-1 cohort is selected, and additional variables are measured. This setting induces a coarsened data structure on the data from the second phase. We assume coarsening at random, that is, the phase-2 sampling mechanism depends only on variables fully observed. Within the established semiparametric theory for two-phase and coarsened data, we consider estimation of full-data parameters of interest. We review existing estimators, including the generalized raking estimator and the inverse probability of censoring weighted targeted maximum likelihood estimation (IPCW-TMLE) along with its extensions that also target the phase-2 sampling mechanism to improve efficiency. We further introduce a new class of estimators constructed within the TMLE framework t
+    
+[^66]: 无限制合成数据发布下的隐私放大依然持续存在
+
+    Privacy Amplification Persists under Unlimited Synthetic Data Release
+
+    [https://arxiv.org/abs/2602.04895](https://arxiv.org/abs/2602.04895)
+
+    本文证明对于线性生成器，即使发布无限数量的合成记录，隐私放大效应依然存在，从而突破了以往放大保证仅在模型维度远超发布记录数的渐近情形下才成立的限制。
+
+    
+
+    我们研究通过合成数据发布实现的隐私放大，这是一种当仅发布合成数据而非私有生成模型本身时，差分隐私保证得到改善的现象。Pierquin等人（2025年）的近期工作首次为线性生成器建立了形式化的放大保证，但这些保证仅适用于模型维度远超所发布合成记录数量的渐近情形，限制了其实际意义。在本工作中，我们证明这一限制并非根本性的，并得出了一个令人惊讶的结论：对于线性生成器，即使发布数量无上限的合成记录，隐私放大依然可以持续存在。为证明这一结果，我们开发了新的分析工具来刻画合成数据发布所导致的隐私损失。特别地，我们利用充分统计量归约来刻画隐私泄露，并引入了一种新颖的判据。
+
+    arXiv:2602.04895v2 Announce Type: replace-cross  Abstract: We study privacy amplification by synthetic data release, a phenomenon in which differential privacy guarantees improve when releasing only synthetic data rather than the private generative model itself. Recent work by Pierquin et al. (2025) established the first formal amplification guarantees for a linear generator, but they apply only in asymptotic regimes where the model dimension far exceeds the number of released synthetic records, limiting practical relevance. In this work, we show that this restriction is not fundamental and establish that, surprisingly, for linear generators, privacy amplification can persist even when releasing an unbounded number of synthetic records. To prove this result, we develop new analytical tools for characterizing the privacy loss induced by synthetic data release. In particular, we leverage a sufficient-statistics reduction to characterize privacy leakage, and introduce a novel criterion th
+    
+[^67]: 用于空气质量指数概率空间预测的深度分类器克里金方法
+
+    Deep classifier kriging for probabilistic spatial prediction of air quality index
+
+    [https://arxiv.org/abs/2512.23474](https://arxiv.org/abs/2512.23474)
+
+    提出深度分类器克里金（DCK）这一无分布假设的深度学习框架，结合非参数数据融合机制，实现对非高斯AQI场的高精度概率空间预测。
+
+    
+
+    基于多种空气污染物浓度计算得到的空气质量指数（AQI）的精确空间插值对于监管决策至关重要。AQI场本质上是非高斯的，且常常表现出经典统计建模框架无法充分捕捉的复杂非线性空间结构。此外，从气象站（“金标准”）获取的AQI测量数据较为稀疏，这使得数据密集型的神经网络模型难以有效优化。为解决这些问题，我们首先提出了一种非参数数据融合机制，能够对非同址的双变量过程进行建模，并整合异构的空气污染数据源。其次，我们提出了深度分类器克里金（DCK），这是一个灵活的、无分布假设的深度学习框架，用于估计单变量和双变量空间预测的完整预测分布函数。
+
+    arXiv:2512.23474v2 Announce Type: replace-cross  Abstract: Accurate spatial interpolation of the air quality index (AQI), computed from concentrations of multiple air pollutants, is essential for regulatory decision-making. AQI fields are inherently non-Gaussian and often exhibit complex nonlinear spatial structures that are not adequately captured by classical statistical modeling frameworks. Additionally, AQI measurements obtained from weather stations (`gold standard') are sparsely available, making it difficult for data-intensive neural network-based models to optimize effectively. To address these issues, we first propose a nonparametric data fusion mechanism that enables the modeling of non-collocated bivariate processes and the integration of heterogeneous air pollution data sources. Second, we introduce deep classifier kriging (DCK), a flexible, distribution-free deep learning framework for estimating full predictive distribution functions for univariate and bivariate spatial p
+    
+[^68]: 鲁棒约束马尔可夫决策过程的可证明高效样本复杂度
+
+    Provably Efficient Sample Complexity for Robust CMDP
+
+    [https://arxiv.org/abs/2511.07486](https://arxiv.org/abs/2511.07486)
+
+    本文针对鲁棒约束马尔可夫决策过程（RCMDP），通过引入将剩余效用预算纳入状态的增广状态空间并据此提出鲁棒约束价值迭代方法，首次建立了可证明高效的样本复杂度保证。
+
+    
+
+    我们研究在真实环境与模拟器或名义模型存在差异的情况下，学习既满足安全约束又最大化累积奖励的策略问题。我们聚焦于鲁棒约束马尔可夫决策过程（RCMDP），其中智能体必须在不确定性集合内最坏情况动态下最大化奖励，同时确保累积效用超过给定阈值。尽管近期工作已通过策略优化为RCMDP建立了有限时间迭代复杂度保证，但其样本复杂度保证在很大程度上仍未被探索。在本文中，我们首先证明，与无约束的鲁棒MDP不同，即使在矩形不确定性集合下，马尔可夫策略也可能不是最优的。为解决这一问题，我们引入了一个增广状态空间，将剩余效用预算纳入状态表示中。基于这一公式化，我们提出了一种新颖的鲁棒约束价值迭代方法……
+
+    arXiv:2511.07486v2 Announce Type: replace  Abstract: We study the problem of learning policies that maximize cumulative reward while satisfying safety constraints, even when the real environment differs from a simulator or nominal model. We focus on robust constrained Markov decision processes (RCMDPs), where the agent must maximize reward while ensuring cumulative utility exceeds a threshold under the worst-case dynamics within an uncertainty set. While recent works have established finite-time iteration complexity guarantees for RCMDPs using policy optimization, their sample complexity guarantees remain largely unexplored. In this paper, we first show that Markovian policies may fail to be optimal even under rectangular uncertainty sets unlike the {\em unconstrained} robust MDP. To address this, we introduce an augmented state space that incorporates the remaining utility budget into the state representation. Building on this formulation, we propose a novel Robust constrained Value i
+    
+[^69]: 开集与不平衡分类的保形推断
+
+    Conformal Inference for Open-Set and Imbalanced Classification
+
+    [https://arxiv.org/abs/2510.13037](https://arxiv.org/abs/2510.13037)
+
+    该论文针对开集与高度不平衡分类提出了新的保形预测方法，通过引入检验新标签的保形 p 值以及优先稀有类的选择性样本划分方案，在仅假设可交换性的条件下保证边际覆盖率，并显著提升预测集的有效性。
+
+    
+
+    本文研究了高度不平衡且开集情形下的保形预测问题，其中数据满足可交换性，但可能类别众多且并非所有类别都被观测到。我们证明现有保形方法隐含地假设所有标签均已被观测，因此当测试阶段出现新标签时可能无法保证覆盖率；此外，这些方法对不平衡数据的利用效率低下，有时会产生信息量不足的预测集。为解决第一个局限，我们引入了用于检验测试点是否带有新标签的保形 p 值，研究了其最优性，并将其与 Good 和 Turing 的经典工作相联系。在此基础上，我们提出了一种仅在可交换性假设下即可保证边际覆盖率的保形预测方法，并给出渐近有效的调整以降低保守性。为解决第二个局限，我们提出了一种选择性样本划分方案，优先纳入稀有类别的样本……
+
+    arXiv:2510.13037v2 Announce Type: replace-cross  Abstract: This paper studies conformal prediction for highly imbalanced and open-set classification, where the data are exchangeable but there are many possible classes and not all may be observed. We show that existing conformal methods implicitly assume that all labels are observed, so they may undercover when new labels arise at test time; moreover, they make inefficient use of imbalanced data, sometimes producing uninformative prediction sets. To address the first limitation, we introduce conformal $p$-values for testing whether a test point has a new label, study their optimality, and connect them to classical work by Good and Turing. Building on these, we develop a conformal prediction method that guarantees marginal coverage under exchangeability alone, together with an asymptotically valid adjustment that reduces conservativeness. To address the second limitation, we propose a selective sample splitting scheme that prioritizes ra
+    
+[^70]: GyroSwin：用于回旋动理学等离子体湍流模拟的5D代理模型
+
+    GyroSwin: 5D Surrogates for Gyrokinetic Plasma Turbulence Simulations
+
+    [https://arxiv.org/abs/2510.07314](https://arxiv.org/abs/2510.07314)
+
+    本文提出GyroSwin，首个可扩展的5D神经代理模型，通过将层次化视觉Transformer扩展至5维来建模非线性回旋动理学等离子体湍流模拟，捕捉降阶模型忽略的物理现象，并准确估计湍流热输运。
+
+    
+
+    核聚变在追求可靠且可持续的能源生产中起着关键作用。实现可行聚变发电的一大障碍是理解等离子体湍流，它会显著削弱等离子体约束，并对下一代反应堆设计至关重要。等离子体湍流由非线性回旋动理学方程控制，该方程随时间演化一个5维分布函数。由于其计算成本极高，实践中通常采用降阶模型来近似湍流能量输运。然而，这些模型忽略了完整5维动力学所特有的非线性效应。为解决这一问题，我们提出了GyroSwin，这是首个可扩展的5D神经代理模型，能够对5D非线性回旋动理学模拟进行建模，从而捕捉被降阶模型所忽略的物理现象，同时提供准确的湍流热输运估计。GyroSwin（i）将层次化视觉Transformer扩展到5D，（ii）引入了跨……
+
+    arXiv:2510.07314v4 Announce Type: replace-cross  Abstract: Nuclear fusion plays a pivotal role in the quest for reliable and sustainable energy production. A major roadblock to viable fusion power is understanding plasma turbulence, which significantly impairs plasma confinement, and is vital for next-generation reactor design. Plasma turbulence is governed by the nonlinear gyrokinetic equation, which evolves a 5D distribution function over time. Due to its high computational cost, reduced-order models are often employed in practice to approximate turbulent transport of energy. However, they omit nonlinear effects unique to the full 5D dynamics. To tackle this, we introduce GyroSwin, the first scalable 5D neural surrogate that can model 5D nonlinear gyrokinetic simulations, thereby capturing the physical phenomena neglected by reduced models, while providing accurate estimates of turbulent heat transport. GyroSwin (i) extends hierarchical Vision Transformers to 5D, (ii) introduces cros
+    
+[^71]: 预测导向的后验分布
+
+    Predictively Oriented Posteriors
+
+    [https://arxiv.org/abs/2510.01915](https://arxiv.org/abs/2510.01915)
+
+    本文提出了一种新的统计原则——预测导向后验分布，它以预测能力为核心来表达不确定性，能够收敛到预测最优的模型平均，在预测意义上优于经典和广义贝叶斯方法，并能根据模型误设程度自适应调整，在不发生误设时向真实模型集中，在存在误设时稳定为体现不可约减不确定性的非退化分布。
+
+    
+
+    我们倡导一种新的统计原则，它结合了参数推断和密度估计各自最理想的特性。由此我们提出了预测导向后验分布，它将不确定性表达为预测能力的结果。我们证明了这些后验分布会收敛到预测最优的模型平均，并在预测意义上优于经典贝叶斯和广义贝叶斯的后验预测分布。此外，PrO后验分布能够自适应于模型误设的程度：当模型能够恢复数据生成分布时，它们会像经典和广义贝叶斯策略一样向真实模型集中；而当存在非平凡形式的模型误设时，它们不会向单一模型集中。相反，它们会稳定于一个非退化的预测最优后验分布，该分布代表了由于模型误设而产生的一种不可约减的不确定性。
+
+    arXiv:2510.01915v4 Announce Type: replace-cross  Abstract: We advocate for a new statistical principle that combines the most desirable aspects of both parameter inference and density estimation. This leads us to the predictively oriented (PrO) posterior, which expresses uncertainty as a consequence of predictive ability. We show that these posteriors converge to the predictively optimal model average and predictively dominate both classical and generalised Bayes posterior predictive distributions. Further, PrO posteriors adapt to the level of model misspecification: while they concentrate around the true model in the same way as classical and generalised Bayesian strategies if the model can recover the data-generating distribution, they do not concentrate around a single model in the presence of non-trivial forms of model misspecification. Instead, they stabilise towards a non-degenerate predictively optimal posterior distribution that represents a form of irreducible uncertainty due 
+    
+[^72]: 备选图神经网络：协同广义极值（GEV）模型与深度学习进行出行方式选择建模
+
+    Alternative Graph Neural Networks: Synergizing GEV Models and Deep Learning for Travel Mode Choice Modeling
+
+    [https://arxiv.org/abs/2509.07123](https://arxiv.org/abs/2509.07123)
+
+    该论文提出备选图神经网络（Alt-GNNs），通过“备选图”结构在神经网络架构中显式编码选择备选方案之间的依赖关系，将GEV模型（多项Logit、嵌套Logit等）与深度学习统一融合，用于出行方式选择建模。
+
+    
+
+    广义极值（GEV）模型能够捕捉离散选择建模中选择备选方案之间的依赖关系，但要求这种依赖关系必须预先定义、对称，并在所有个体之间统一共享。近年来将离散选择模型与深度神经网络相结合的研究提升了预测性能，但仍无法在神经架构内显式表示备选方案之间的依赖关系。为弥补这些不足，我们引入了“备选图”（alternative graph）——一种以节点表示选择备选方案、以边编码其依赖关系的图——并提出了备选图神经网络（Alt-GNNs），这是一族基于图神经网络（GNN）的离散选择模型，可在统一框架内嵌入备选方案间的依赖关系。从理论上讲，Alt-GNNs 将多项Logit、嵌套Logit 和 ASU-DNN 作为特例纳入其中，并支持创新的模型设计，包括 Nested Alt-GNN、Complete Alt-GNN 和 Attention Alt-GNN。Alt-GNNs 是 c（原文摘要在此处截断）
+
+    arXiv:2509.07123v3 Announce Type: replace-cross  Abstract: Generalized extreme value models capture dependence among choice alternatives in discrete choice modeling, but require this dependence to be predefined, symmetric, and shared uniformly across individuals. Recent efforts to synergize discrete choice models with deep neural networks have improved predictive performance but still cannot explicitly represent alternative dependence within neural architectures. To address these gaps, we introduce the alternative graph -- a graph in which nodes represent choice alternatives and edges encode their dependence -- and propose Alternative Graph Neural Networks (Alt-GNNs), a family of GNN-based discrete choice models that embed alternative dependence within a unified framework. Theoretically, Alt-GNNs incorporate multinomial logit, nested logit, and ASU-DNN as special cases and enable innovative model designs, including Nested Alt-GNN, Complete Alt-GNN, and Attention Alt-GNN. Alt-GNNs are c
+    
+[^73]: 通过对合MCMC核实现渐近精确的变分流
+
+    Asymptotically exact variational flows via involutive MCMC kernels
+
+    [https://arxiv.org/abs/2506.02162](https://arxiv.org/abs/2506.02162)
+
+    本文提出了一种从对合MCMC核构建免调参、渐近精确变分流的通用方法，其核心是把对合MCMC核表示为可逆保测度的迭代随机函数系统，由此得到三个具有可证明全变差收敛性的新变分族，且所需理论假设显著弱于MixFlows等现有方法。
+
+    
+
+    大多数表达能力强的变分族——例如标准化流——缺乏实用的收敛保证，因为其理论保证通常仅在难以求解的全局最优解处成立。在本工作中，我们提出了一种通用方法，可以从对合MCMC核出发，在任意状态空间上构建免调参、渐近精确的变分流。该方法的核心组成部分是一种新颖的表示方式：将一般的对合MCMC核表示为可逆的、保测度的迭代随机函数系统，这些系统充当了我们变分流的流映射。由此得到了三个具有可证明的全变差收敛性的新变分族。我们的框架解决了具有类似保证的现有变分族（如MixFlows）的关键实践局限，同时所需的理论假设要弱得多。最后，我们在包括多项任务（原文此处截断）中展示了我们的流的竞争性表现。
+
+    arXiv:2506.02162v4 Announce Type: replace-cross  Abstract: Most expressive variational families -- such as normalizing flows -- lack practical convergence guarantees, as their theoretical assurances typically hold only at the intractable global optimum. In this work, we present a general recipe for constructing tuning-free, asymptotically exact variational flows on arbitrary state spaces from involutive MCMC kernels. The core methodological component is a novel representation of general involutive MCMC kernels as invertible, measurepreserving iterated random function systems, which act as the flow maps of our variational flows. This leads to three new variational families with provable total variation convergence. Our framework resolves key practical limitations of existing variational families with similar guarantees (e.g., MixFlows), while requiring substantially weaker theoretical assumptions. Finally, we demonstrate the competitive performance of our flows across tasks including po
+    
+[^74]: 基于随机化分类器的策略性分类
+
+    Strategic Classification with Randomised Classifiers
+
+    [https://arxiv.org/abs/2502.01313](https://arxiv.org/abs/2502.01313)
+
+    该论文提出让学习者承诺并公开一个分类器上的分布、在每次预测时随机采样分类器，证明了最优随机化分类器不劣于最优确定性分类器，给出了其严格更优的充分条件，并将改进归因于混合分类器阻止策略性博弈的三种机制。
+
+    
+
+    策略性分类通常假设学习者部署单个确定性分类器，从而给智能体一个固定的目标分类器进行博弈。我们转而考虑这样一种设定：学习者承诺一个分类器上的分布，并在每次进行预测时从中采样一个分类器。该分布是公开披露的，因此智能体知道混合分布，但不知道最终会对其应用哪个分类器。我们证明最优随机化分类器永远不会比最优确定性分类器差，并针对任意假设类和特征空间给出了随机化方法严格更优的充分条件。我们将这种改进分解为混合分类器阻止博弈行为的三种机制。我们在三个表格数据集上的实证结果表明，由两个决策树组成的均匀混合模型在中等操纵代价下优于策略最优的确定性分类器。
+
+    arXiv:2502.01313v3 Announce Type: replace  Abstract: Strategic classification typically assumes a Learner deploys a single deterministic classifier, giving Agents a fixed target classifier to game. We instead consider the setting where a Learner commits to a distribution over classifiers, and samples a classifier each time a pre- diction is made. This distribution is disclosed, so the Agents know the mixture but not which classifier will ultimately be applied to them. We show that the optimal randomised classifier can never be worse than the optimal deterministic one, and give sufficient conditions for arbi- trary hypothesis classes and feature spaces under which the randomised approach is strictly better. We decompose this improvement into three mechanisms by which mixing classifiers deters gaming. Our empirical results on three tabular datasets show that two-component uniform mixtures of decision trees outperform the strategically optimal deterministic classi- fier for intermediate c
+    
+[^75]: 面向不均衡随机对照试验（RCT）数据的增益建模与异质处理效应估计的类别翻转方法
+
+    Class flipping for uplift modeling and Heterogeneous Treatment Effect estimation on imbalanced RCT data
+
+    [https://arxiv.org/abs/2412.10009](https://arxiv.org/abs/2412.10009)
+
+    该论文提出了一种通过翻转部分记录类别值来应对不均衡RCT数据的新方法，用于增益建模和异质处理效应估计，该方法既不会扭曲预测效应，也无需额外校准。
+
+    
+
+    增益建模和异质处理效应（HTE）估计旨在预测某一行动（如医疗治疗或营销活动）对特定个体的因果效应。本文聚焦于来自随机对照实验的数据，这类数据保证了结果因果解释的有效性。类别不平衡是增益建模/HTE中的一个重要问题，因为它普遍存在于该方法应用的许多领域，例如在线广告。遗憾的是，经典的欠采样或过采样方法难以在此情境下应用，因为它们会扭曲预测的效应。过去曾有人提出校准方法，但它们无法保证预测的正确性。在这项工作中，我们提出了一种替代欠采样的方法，其核心是基于翻转所选记录的类别值。我们证明了所提出的方法不会扭曲预测效应，并且不需要校准。
+
+    arXiv:2412.10009v2 Announce Type: replace  Abstract: Uplift modeling and Heterogeneous Treatment Effect (HTE) estimation aim to predict the causal effect of an action, such as a medical treatment or a marketing campaign on a specific individual. In this paper, we focus on data from Randomized Controlled Experiments which guarantee a causal interpretation of the outcomes. Class imbalance is an important problem in uplift modeling/HTE because it occurs in many domains where it is applied, such as online advertising. Unfortunately classical undersampling or oversampling based approaches are difficult to apply in this context because they distort the predicted effect. Calibration methods have been proposed in the past, however, they do not guarantee correct predictions. In this work, we propose an approach alternative to undersampling, based on flipping the class value of selected records. We show that the proposed approach does not distort the predicted effect and does not require calibra
+    
+[^76]: 失败风险的代价：带凸正则化的截断势垒策略梯度
+
+    The Price of Failure Risk: Clipped Barrier Policy Gradients with Convex Regularization
+
+    [https://arxiv.org/abs/2411.19193](https://arxiv.org/abs/2411.19193)
+
+    提出截断势垒策略梯度框架，将截断水平 m 解释为失败风险的“价格”，证明训练价值可精确分解为失败前效用、余量成本与价格×风险三部分，并在凸正则化下实现了总体训练流的指数收敛。
+
+    
+
+    许多操作运行在必须极少耗尽的预算之上，例如磨损余量。一个包装器将剩余预算保留在状态中，减去一个随预算缩减而增长的势垒，并将组合奖励从下方截断于 -m，随后标准的策略梯度学习器无需改动即可正常训练。截断水平 m 是失败风险的“价格”，因为训练得到的价值恰好分解为失败前的效用、余量的成本以及价格乘以风险之和，因此在其优化误差范围内，策略训练返回的策略是在所有风险不更高的策略中，扣除该成本后获得最多此类效用的策略。当被计入的成本保持有界时，其风险超过对比策略的幅度至多为 1/m 的量级，且可由价值函数或验证数据加以认证。主要理论结果是：在任何沿网络单元运动为凸且对价格足够强的参数正则化下，总体训练流具有指数收敛性。
+
+    arXiv:2411.19193v3 Announce Type: replace-cross  Abstract: Many operations run on a budget that must rarely run out, such as a wear allowance. A wrapper keeps the remaining budget in the state, subtracts a barrier that grows as the budget shrinks and clips the combined reward from below at -m, and a standard policy-gradient learner trains unchanged. The clip level m is a price of failure risk, since the trained value splits exactly into utility before failure, the cost of a margin and the price times the risk, so whatever policy training returns earns the most such utility net of that cost among policies with no greater risk, up to its optimization error. Its risk exceeds a comparison policy's by at most order 1/m when charged costs stay bounded, and value or validation data certify it. The main theoretical result is exponential convergence of the population training flow under any parameter regularizer convex along the motions of the network's units and strong enough against the price
+    
+[^77]: 非线性单变量模型的条件回归
+
+    Conditional regression for the Nonlinear Single-Variable Model
+
+    [https://arxiv.org/abs/2411.09686](https://arxiv.org/abs/2411.09686)
+
+    本文提出了一种针对非线性单变量组合模型的条件回归估计方法，通过响应切片和局部主成分分析克服了高维预测变量下的维度灾难。
+
+    
+
+    arXiv:2411.09686v4 公告类型：替换 摘要：在不遭受统计和计算维度灾难的情况下对定义在 $\mathbb{R}^d$ 上的函数 $F$ 进行回归，需要可利用的结构。组合模型 $F=f\circ g$ 中，$g$ 具有低维值域，这包括经典的单指数和多指数模型以及某些神经网络；虽然线性 $g$ 的情形已被充分理解，但对于非线性 $g$ 的认知则显著不足。我们研究模型 $F(X)=f(\Pi_\gamma X)$，其中 $\Pi_\gamma$ 是与未知正则曲线 $\gamma$ 相关联的最近点坐标，而 $f$ 是未知的一维链接函数。预测变量 $X$ 不必是内在低维的，其变异性可以在曲线的管状邻域内具有全维度变化。我们构建了一种基于响应切片、局部主成分分析、数据自适应切片分配和一维局部多项式回归的非参数估计器。在粗（coarse）条件下...
+
+    arXiv:2411.09686v4 Announce Type: replace  Abstract: Regressing a function $F$ on $\mathbb{R}^d$ without incurring the statistical and computational curse of dimensionality requires exploitable structure. Compositional models $F=f\circ g$ in which $g$ has a low-dimensional range include classical single- and multi-index models as well as certain neural networks; while the case of linear $g$ is well understood, substantially less is known for nonlinear $g$. We study the model $F(X)=f(\Pi_\gamma X)$, where $\Pi_\gamma$ is the closest-point coordinate associated with an unknown regular curve $\gamma$, and $f$ is an unknown one-dimensional link function. The predictor $X$ need not be intrinsically low-dimensional and may have full-dimensional variation throughout a tubular neighborhood of the curve. We construct a nonparametric estimator based on response slicing, local principal component analysis, data-adaptive slice assignment, and one-dimensional local polynomial regression. Under coar
+    
+[^78]: 深度神经网络随机梯度下降的重尾理论研究
+
+    On the Heavy-Tailed Theory of Stochastic Gradient Descent for Deep Neural Networks
+
+    [https://arxiv.org/abs/1912.00018](https://arxiv.org/abs/1912.00018)
+
+    本文挑战了SGD梯度噪声服从高斯分布的传统假设，基于广义中心极限定理指出梯度噪声实际收敛于重尾的α稳定分布，并据此提出用Lévy运动驱动的SDE来分析深度神经网络中的SGD这一新理论框架。
+
+    
+
+    在随机梯度下降（SGD）算法中，梯度噪声（GN）在大数据情形下通常被认为服从高斯分布，其依据是假设经典中心极限定理（CLT）会生效。这一假设往往只是为了数学上的便利，因为它使得SGD可以被建模为由布朗运动驱动的随机微分方程（SDE）来进行分析。我们认为高斯性假设在深度学习场景中可能并不成立，从而使基于布朗运动的分析方法不再适用。受非高斯自然现象的启发，我们在更一般的背景下考察梯度噪声，并引入广义中心极限定理，该定理表明梯度噪声收敛于一个重尾的α稳定随机向量，其中尾部指数α决定了分布的重尾程度。据此，我们提出将SGD分析为由Lévy运动驱动的随机微分方程的离散化……
+
+    arXiv:1912.00018v2 Announce Type: replace-cross  Abstract: The gradient noise (GN) in the stochastic gradient descent (SGD) algorithm is often considered to be Gaussian in the large data regime by assuming that the \emph{classical} central limit theorem (CLT) kicks in. This assumption is often made for mathematical convenience, since it enables SGD to be analyzed as a stochastic differential equation (SDE) driven by a Brownian motion. We argue that the Gaussianity assumption might fail to hold in deep learning settings and hence render the Brownian motion-based analyses inappropriate. Inspired by non-Gaussian natural phenomena, we consider the GN in a more general context and invoke the \emph{generalized} CLT, which suggests that the GN converges to a \emph{heavy-tailed} $\alpha$-stable random vector, where \emph{tail-index} $\alpha$ determines the heavy-tailedness of the distribution. Accordingly, we propose to analyze SGD as a discretization of an SDE driven by a L\'{e}vy motion. Suc
+    
+[^79]: 强健的Fitted-Q评估和迭代在顺序外源未观察到的混淆因素下
+
+    Robust Fitted-Q-Evaluation and Iteration under Sequentially Exogenous Unobserved Confounders. (arXiv:2302.00662v2 [stat.ML] UPDATED)
+
+    [http://arxiv.org/abs/2302.00662](http://arxiv.org/abs/2302.00662)
+
+    提出了一种在顺序外源未观察到的混淆因素下的强健策略评估和优化方法，使用正交化的强健Fitted-Q迭代，并添加了分位数估计的偏差校正。
+
+    
+
+    在医学、经济和电子商务等领域，离线强化学习非常重要，因为在线实验可能成本高昂、危险或不道德，并且真实模型未知。然而，大多数方法假设行为策略的所有协变量都是已观察到的。尽管这个假设"顺序可忽略性"在观察数据中不太可能成立，但大部分考虑进入治疗因素的数据可能是观察到的，这激励了敏感性分析。我们研究了在敏感性模型下顺序外源未观察到的混淆因素下的强健策略评估和策略优化。我们提出并分析了正交化的强健Fitted-Q迭代，该方法使用强健贝尔曼算子的封闭形式解来导出强健Q函数的损失最小化问题，并对分位数估计加入偏差校正。我们的算法兼具Fitted-Q迭代的计算简便性和统计优势。
+
+    Offline reinforcement learning is important in domains such as medicine, economics, and e-commerce where online experimentation is costly, dangerous or unethical, and where the true model is unknown. However, most methods assume all covariates used in the behavior policy's action decisions are observed. Though this assumption, sequential ignorability/unconfoundedness, likely does not hold in observational data, most of the data that accounts for selection into treatment may be observed, motivating sensitivity analysis. We study robust policy evaluation and policy optimization in the presence of sequentially-exogenous unobserved confounders under a sensitivity model. We propose and analyze orthogonalized robust fitted-Q-iteration that uses closed-form solutions of the robust Bellman operator to derive a loss minimization problem for the robust Q function, and adds a bias-correction to quantile estimation. Our algorithm enjoys the computational ease of fitted-Q-iteration and statistical 
     
 

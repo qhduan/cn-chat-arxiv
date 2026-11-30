@@ -1,0 +1,12 @@
+{
+    "title": "Accounting for News",
+    "abstract": "arXiv:2611.36771v1 Announce Type: new  Abstract: Language-model embeddings of news explain returns but lack economic units. We define a text's meaning as the revision it induces in expected outcomes. An exact identity linking the outcomes divides the price move the text accounts for among fundamentals, later returns, and valuation. In a decade of 8-K filings, the text accounts for 5.5% of event-day return variance. Within a week, later returns add about a tenth to that part, mainly in smaller firms, and little to the remainder. That part carries 28% of the comovement between event-day returns and next-year sales growth, including sales from quarters begun after filing.",
+    "link": "https://arxiv.org/abs/2611.36771",
+    "context": "Title: Accounting for News\nAbstract: arXiv:2611.36771v1 Announce Type: new  Abstract: Language-model embeddings of news explain returns but lack economic units. We define a text's meaning as the revision it induces in expected outcomes. An exact identity linking the outcomes divides the price move the text accounts for among fundamentals, later returns, and valuation. In a decade of 8-K filings, the text accounts for 5.5% of event-day return variance. Within a week, later returns add about a tenth to that part, mainly in smaller firms, and little to the remainder. That part carries 28% of the comovement between event-day returns and next-year sales growth, including sales from quarters begun after filing.",
+    "path": "papers/26/11/2611.36771.json",
+    "total_tokens": 1387,
+    "translated_title": "新闻的核算",
+    "translated_abstract": "新闻的语言模型嵌入能够解释收益，但缺乏经济单位。我们将文本的含义定义为它在预期结果中所引发的修正。一个连接这些结果的精确恒等式，将文本所能解释的价格变动在基本面、后续收益和估值之间进行分解。在十年的8-K文件中，文本解释了事件日收益方差的5.5%。在一周内，后续收益使该部分增加约十分之一，这一现象主要出现在规模较小的公司中，而对其余部分几乎没有贡献。该部分承载了事件日收益与来年销售增长之间联动性的28%，其中甚至包括申报之后才开始季度的销售。",
+    "tldr": "该论文将文本含义定义为其对预期结果引发的修正，并利用精确恒等式将新闻可解释的价格变动分解为基本面、后续收益与估值三部分，发现十年8-K文件的文本可解释事件日收益方差的5.5%，且该部分与来年销售增长联动性的占比达28%。",
+    "en_tdlr": "The paper defines a text's meaning as the revision it induces in expected outcomes and uses an exact identity to decompose news-explained price moves into fundamentals, later returns, and valuation, finding that text from a decade of 8-K filings accounts for 5.5% of event-day return variance and carries 28% of its comovement with next-year sales growth."
+}

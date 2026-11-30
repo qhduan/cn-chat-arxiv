@@ -1,0 +1,12 @@
+{
+    "title": "An Edge-Computing Reference Architecture for Real-Time Structural Health Monitoring: Design and Validation on Three In-Service Bridges",
+    "abstract": "arXiv:2611.35202v1 Announce Type: new  Abstract: Structural health monitoring of bridge inventories is limited less by sensors or detection algorithms than by the computing architecture that turns continuous vibration streams into operational information. Centralized designs stream raw waveforms to a server, add tens of seconds of delay, scale poorly in cost, and stop working during the network disruptions that accompany the events they are meant to observe. This paper presents a reference architecture that moves anomaly detection to an edge node at the structure and transmits only compact health summaries and anomaly events. The edge tier combines a structure-specific spectrogram front end with a reconstruction-error detector trained on reference-condition windows only and a threshold calibrated per structure. The design is validated on openly licensed data from three in-service bridges of three structural forms: a steel bowstring railway bridge with a documented connection deficiency",
+    "link": "https://arxiv.org/abs/2611.35202",
+    "context": "Title: An Edge-Computing Reference Architecture for Real-Time Structural Health Monitoring: Design and Validation on Three In-Service Bridges\nAbstract: arXiv:2611.35202v1 Announce Type: new  Abstract: Structural health monitoring of bridge inventories is limited less by sensors or detection algorithms than by the computing architecture that turns continuous vibration streams into operational information. Centralized designs stream raw waveforms to a server, add tens of seconds of delay, scale poorly in cost, and stop working during the network disruptions that accompany the events they are meant to observe. This paper presents a reference architecture that moves anomaly detection to an edge node at the structure and transmits only compact health summaries and anomaly events. The edge tier combines a structure-specific spectrogram front end with a reconstruction-error detector trained on reference-condition windows only and a threshold calibrated per structure. The design is validated on openly licensed data from three in-service bridges of three structural forms: a steel bowstring railway bridge with a documented connection deficiency",
+    "path": "papers/26/11/2611.35202.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

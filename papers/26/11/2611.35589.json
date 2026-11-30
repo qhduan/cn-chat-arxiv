@@ -1,0 +1,12 @@
+{
+    "title": "Closed-Form Fisher-Guided Compression-Rate Allocation for Large Language Models",
+    "abstract": "arXiv:2611.35589v1 Announce Type: new  Abstract: Most existing compression methods default to a uniform compression rate across all layers, ignoring the strong heterogeneity of layer importance in large models. Meanwhile, current allocation algorithms are divided into cheap-but-unjustified heuristics and principled-but-costly optimization methods. Thus, no method is both cheap to compute and mathematically tied to the task loss. In this paper, we propose closed-form compression-rate allocation grounded in the empirical Fisher information: a smooth fair rule (DIFW_Fair) and a knapsack formulation (DTFMW), computed from a single backward pass and provably near-optimal under a second-order approximation of the task loss. Applied on top of low-rank (SVD-based), sparsity, and quantization compressors on LLaMA-2 and LLaMA-3, the proposed allocation matches or beats uniform, searched (Bolaco), and gradient-proportional (FLRC) allocation at the same compression rate in all but one setting. Mos",
+    "link": "https://arxiv.org/abs/2611.35589",
+    "context": "Title: Closed-Form Fisher-Guided Compression-Rate Allocation for Large Language Models\nAbstract: arXiv:2611.35589v1 Announce Type: new  Abstract: Most existing compression methods default to a uniform compression rate across all layers, ignoring the strong heterogeneity of layer importance in large models. Meanwhile, current allocation algorithms are divided into cheap-but-unjustified heuristics and principled-but-costly optimization methods. Thus, no method is both cheap to compute and mathematically tied to the task loss. In this paper, we propose closed-form compression-rate allocation grounded in the empirical Fisher information: a smooth fair rule (DIFW_Fair) and a knapsack formulation (DTFMW), computed from a single backward pass and provably near-optimal under a second-order approximation of the task loss. Applied on top of low-rank (SVD-based), sparsity, and quantization compressors on LLaMA-2 and LLaMA-3, the proposed allocation matches or beats uniform, searched (Bolaco), and gradient-proportional (FLRC) allocation at the same compression rate in all but one setting. Mos",
+    "path": "papers/26/11/2611.35589.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "title": "Systemic Correlation by Simple Counting",
+    "abstract": "arXiv:2611.36747v1 Announce Type: new  Abstract: We show that the systemic correlation among the constituents of a stock index can be measured by simple counting of sign concordances, which bypasses the need to estimate volatilities. The daily measure depends only on the numbers of positive and negative stock returns, and is closely related to the sign concordance between the stocks and the index. We model these quantities with a simple score-driven model, and apply it to daily returns for the constituents of the S&P 500 index, 1990-2025. The sign-based measure is shown to closely track the average pairwise Pearson correlation.",
+    "link": "https://arxiv.org/abs/2611.36747",
+    "context": "Title: Systemic Correlation by Simple Counting\nAbstract: arXiv:2611.36747v1 Announce Type: new  Abstract: We show that the systemic correlation among the constituents of a stock index can be measured by simple counting of sign concordances, which bypasses the need to estimate volatilities. The daily measure depends only on the numbers of positive and negative stock returns, and is closely related to the sign concordance between the stocks and the index. We model these quantities with a simple score-driven model, and apply it to daily returns for the constituents of the S&P 500 index, 1990-2025. The sign-based measure is shown to closely track the average pairwise Pearson correlation.",
+    "path": "papers/26/11/2611.36747.json",
+    "total_tokens": 853,
+    "translated_title": "通过简单计数度量系统性相关性",
+    "translated_abstract": "我们证明，股票指数成分股之间的系统性相关性可以通过对符号一致性的简单计数来度量，从而无需估计波动率。这一日度度量仅取决于股票收益为正和为负的数量，并与个股与指数之间的符号一致性密切相关。我们采用一个简单的评分驱动模型对这些量进行建模，并将其应用于1990年至2025年标普500指数成分股的日度收益数据。结果表明，这一基于符号的度量方法能够紧密跟踪平均两两皮尔逊相关性。",
+    "tldr": "该论文提出只需统计股票收益涨跌符号一致的次数即可度量股指成分股间的系统性相关性，无需估计波动率，且该方法能紧密跟踪平均两两皮尔逊相关系数。",
+    "en_tdlr": "The paper shows that systemic correlation among index constituents can be measured by simply counting sign concordances—bypassing volatility estimation—with this sign-based measure closely tracking the average pairwise Pearson correlation."
+}

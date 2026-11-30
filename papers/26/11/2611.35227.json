@@ -1,0 +1,12 @@
+{
+    "title": "\"Please Reach Out\": Evaluating LLM Referrals to Professional Support After Mental Health Disclosures",
+    "abstract": "arXiv:2611.35227v1 Announce Type: new  Abstract: Large language models (LLMs) encounter disclosures of mental health distress from users. Drawing on guidelines for mental health first aid, a peer mental health support framework that does not presume clinical expertise, we examine how mental health disclosure severity level, symptom type, and conversational context shape LLM referrals to professional help. We introduce MH-Disclosure, a manually written dataset of 840 prompts covering 42 depression and anxiety symptoms and 4 severity levels. Across 8 LLMs, we measure referrals to three destinations: mental health professionals, general healthcare professionals, and support helplines. We find that LLMs sharply increase referrals between inputs disclosing no symptoms versus mild symptoms, while responses to further changes in symptom severity vary greatly across models. We also find that symptom type affects referral destination for all LLMs. To simulate circumstances associated with model",
+    "link": "https://arxiv.org/abs/2611.35227",
+    "context": "Title: \"Please Reach Out\": Evaluating LLM Referrals to Professional Support After Mental Health Disclosures\nAbstract: arXiv:2611.35227v1 Announce Type: new  Abstract: Large language models (LLMs) encounter disclosures of mental health distress from users. Drawing on guidelines for mental health first aid, a peer mental health support framework that does not presume clinical expertise, we examine how mental health disclosure severity level, symptom type, and conversational context shape LLM referrals to professional help. We introduce MH-Disclosure, a manually written dataset of 840 prompts covering 42 depression and anxiety symptoms and 4 severity levels. Across 8 LLMs, we measure referrals to three destinations: mental health professionals, general healthcare professionals, and support helplines. We find that LLMs sharply increase referrals between inputs disclosing no symptoms versus mild symptoms, while responses to further changes in symptom severity vary greatly across models. We also find that symptom type affects referral destination for all LLMs. To simulate circumstances associated with model",
+    "path": "papers/26/11/2611.35227.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

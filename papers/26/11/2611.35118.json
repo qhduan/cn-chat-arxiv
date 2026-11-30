@@ -1,0 +1,12 @@
+{
+    "title": "Shot-budgeted Gibbs objective function-based training for QAOA as a sampler",
+    "abstract": "arXiv:2611.35118v1 Announce Type: new  Abstract: An increasingly studied feature of the QAOA is its ability to serve as a sampler. Given a pragmatic shot budget K, the objective is to use QAOA to return with high probability at least one bitstring that improves upon a reference bitstring \"to beat\" obtained classically. From this perspective, the goal is not to train the QAOA output probability distribution until full concentration on the optimal bitstring(s), but to shape the distribution so that sufficient probability mass is assigned to bitstrings whose energies lie below the energy of the reference bitstring. The standard (mean energy) QAOA objective function is not the best suited for such a task as it does not place a higher \"weight\" on the low-energy tail of the distribution. The conditional value at risk (CVaR) and Gibbs objective functions are recognized as better-suited but depend on hyper-parameters, $\\alpha$ and $\\eta$ respectively, whose values can strongly influence the ef",
+    "link": "https://arxiv.org/abs/2611.35118",
+    "context": "Title: Shot-budgeted Gibbs objective function-based training for QAOA as a sampler\nAbstract: arXiv:2611.35118v1 Announce Type: new  Abstract: An increasingly studied feature of the QAOA is its ability to serve as a sampler. Given a pragmatic shot budget K, the objective is to use QAOA to return with high probability at least one bitstring that improves upon a reference bitstring \"to beat\" obtained classically. From this perspective, the goal is not to train the QAOA output probability distribution until full concentration on the optimal bitstring(s), but to shape the distribution so that sufficient probability mass is assigned to bitstrings whose energies lie below the energy of the reference bitstring. The standard (mean energy) QAOA objective function is not the best suited for such a task as it does not place a higher \"weight\" on the low-energy tail of the distribution. The conditional value at risk (CVaR) and Gibbs objective functions are recognized as better-suited but depend on hyper-parameters, $\\alpha$ and $\\eta$ respectively, whose values can strongly influence the ef",
+    "path": "papers/26/11/2611.35118.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

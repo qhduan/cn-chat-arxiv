@@ -1,0 +1,11 @@
+{
+    "title": "Learning Optimal Search Strategies",
+    "abstract": "arXiv:2603.02356v2 Announce Type: replace  Abstract: We explore the question of how to learn an optimal search strategy within the example of a parking problem where parking opportunities arrive according to an unknown inhomogeneous Poisson process. The optimal policy is a threshold-type stopping rule characterized by an indifference position. We propose an algorithm that learns this threshold by estimating the integrated jump intensity rather than the intensity function itself. We show that our algorithm achieves a logarithmic regret growth, uniformly over a broad class of environments. Moreover, we prove a logarithmic minimax regret lower bound, establishing the growth optimality of the proposed approach.",
+    "link": "https://arxiv.org/abs/2603.02356",
+    "context": "Title: Learning Optimal Search Strategies\nAbstract: arXiv:2603.02356v2 Announce Type: replace  Abstract: We explore the question of how to learn an optimal search strategy within the example of a parking problem where parking opportunities arrive according to an unknown inhomogeneous Poisson process. The optimal policy is a threshold-type stopping rule characterized by an indifference position. We propose an algorithm that learns this threshold by estimating the integrated jump intensity rather than the intensity function itself. We show that our algorithm achieves a logarithmic regret growth, uniformly over a broad class of environments. Moreover, we prove a logarithmic minimax regret lower bound, establishing the growth optimality of the proposed approach.",
+    "path": "papers/26/03/2603.02356.json",
+    "total_tokens": 844,
+    "translated_title": "学习最优搜索策略",
+    "translated_abstract": "我们在停车问题这一实例中探讨了如何学习最优搜索策略的问题，其中停车机会按照一个未知的非齐次泊松过程到达。最优策略是一种阈值类型的停止规则，由一个无差异位置来刻画。我们提出了一种算法，通过估计积分跳跃强度（而非强度函数本身）来学习该阈值。我们证明了该算法在广泛的一类环境中均匀地实现对数级的遗憾增长。此外，我们证明了对数级的极小极大遗憾下界，从而确立了所提方法在增长速率上的最优性。",
+    "tldr": "该论文提出通过估计积分跳跃强度来学习最优阈值停止规则的算法，在停车搜索问题中实现了对数级遗憾增长，并通过遗憾下界证明了该方法在增长速率上是最优的。"
+}

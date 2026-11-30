@@ -1,0 +1,12 @@
+{
+    "title": "Aligning Language Models for Differentially Private Text Generation: A Human-centered Pathway for Better Acceptability and Usability",
+    "abstract": "arXiv:2611.35153v1 Announce Type: new  Abstract: Integrating Differential Privacy (DP) into text privatization has been bolstered by leveraging generative models for private text generation. However, the inherent requirement of DP for noise injection presents problems for coherent text outputs. Grounded in the theoretical notion of acceptability, our work confirms, through a survey with 294 humans and a subsequent thematic analysis, that DP text generation is generally not human acceptable. Seeking to remedy this, we use the human preferences collected from our survey study to align the decoder of DP-BART, a seminal method in document-level, encoder-decoder DP text generation. We show that alignment with human preferences improves coherence and acceptability, without loss to (and sometimes gaining) utility and empirical privacy. Based on our findings, we argue that addressing the usability challenge in DP text privatization must be grounded in human preferences, which can in turn infor",
+    "link": "https://arxiv.org/abs/2611.35153",
+    "context": "Title: Aligning Language Models for Differentially Private Text Generation: A Human-centered Pathway for Better Acceptability and Usability\nAbstract: arXiv:2611.35153v1 Announce Type: new  Abstract: Integrating Differential Privacy (DP) into text privatization has been bolstered by leveraging generative models for private text generation. However, the inherent requirement of DP for noise injection presents problems for coherent text outputs. Grounded in the theoretical notion of acceptability, our work confirms, through a survey with 294 humans and a subsequent thematic analysis, that DP text generation is generally not human acceptable. Seeking to remedy this, we use the human preferences collected from our survey study to align the decoder of DP-BART, a seminal method in document-level, encoder-decoder DP text generation. We show that alignment with human preferences improves coherence and acceptability, without loss to (and sometimes gaining) utility and empirical privacy. Based on our findings, we argue that addressing the usability challenge in DP text privatization must be grounded in human preferences, which can in turn infor",
+    "path": "papers/26/11/2611.35153.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

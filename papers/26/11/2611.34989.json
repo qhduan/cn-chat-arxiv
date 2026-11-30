@@ -1,0 +1,12 @@
+{
+    "title": "ERA5-Derived Data and Resources for Generative Modeling of 2-m Air Temperature over South Asia",
+    "abstract": "arXiv:2611.34989v1 Announce Type: new  Abstract: Reliable, high-resolution temperature datasets are essential for characterizing regional climate variability, developing data-driven weather and climate applications, and benchmarking machine-learning methods for geophysical data using personal computers or workstations. We present machine learning resources and applications for a 40-year, 3-hourly, 0.25{\\deg} gridded sub-sampled dataset of 2-m air temperature derived from ERA5 over South Asia and surrounding regions for 1985--2024. The dataset provides spatially and temporally consistent near-surface temperature fields. With machine-learning-ready preprocessing, including temporal conditioning by day of year and 3-hourly time of day, standardized data representation, and predefined training and testing periods, these characteristics facilitate reproducible experimentation with spatiotemporal learning and generative modeling while preserving seasonal and diurnal temperature variability. ",
+    "link": "https://arxiv.org/abs/2611.34989",
+    "context": "Title: ERA5-Derived Data and Resources for Generative Modeling of 2-m Air Temperature over South Asia\nAbstract: arXiv:2611.34989v1 Announce Type: new  Abstract: Reliable, high-resolution temperature datasets are essential for characterizing regional climate variability, developing data-driven weather and climate applications, and benchmarking machine-learning methods for geophysical data using personal computers or workstations. We present machine learning resources and applications for a 40-year, 3-hourly, 0.25{\\deg} gridded sub-sampled dataset of 2-m air temperature derived from ERA5 over South Asia and surrounding regions for 1985--2024. The dataset provides spatially and temporally consistent near-surface temperature fields. With machine-learning-ready preprocessing, including temporal conditioning by day of year and 3-hourly time of day, standardized data representation, and predefined training and testing periods, these characteristics facilitate reproducible experimentation with spatiotemporal learning and generative modeling while preserving seasonal and diurnal temperature variability. ",
+    "path": "papers/26/11/2611.34989.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

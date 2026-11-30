@@ -1,0 +1,12 @@
+{
+    "title": "Silicon Formalism: Rules, Standards, and Judge AI",
+    "abstract": "arXiv:2611.35183v1 Announce Type: new  Abstract: This paper replicates a judicial experiment originally conducted on 61 U.S. federal judges, this time with GPT-5 as the decision-maker. The experiment involves a choice-of-law dispute in a hypothetical automobile accident case, where three variables are manipulated: (1) whether the applicable doctrine is a rule or a standard, (2) whether the plaintiff or defendant is portrayed more sympathetically, and (3) the location of the accident, which affects the legal outcome under different states' choice-of-law rules. Consistent with our prior work, we find that the LLM adheres to the legally correct outcome, as determined by the experimental design, significantly more often than human judges. In fact, the LLM makes no errors at all.",
+    "link": "https://arxiv.org/abs/2611.35183",
+    "context": "Title: Silicon Formalism: Rules, Standards, and Judge AI\nAbstract: arXiv:2611.35183v1 Announce Type: new  Abstract: This paper replicates a judicial experiment originally conducted on 61 U.S. federal judges, this time with GPT-5 as the decision-maker. The experiment involves a choice-of-law dispute in a hypothetical automobile accident case, where three variables are manipulated: (1) whether the applicable doctrine is a rule or a standard, (2) whether the plaintiff or defendant is portrayed more sympathetically, and (3) the location of the accident, which affects the legal outcome under different states' choice-of-law rules. Consistent with our prior work, we find that the LLM adheres to the legally correct outcome, as determined by the experimental design, significantly more often than human judges. In fact, the LLM makes no errors at all.",
+    "path": "papers/26/11/2611.35183.json",
+    "total_tokens": 1436,
+    "translated_title": "硅基形式主义：规则、标准与法官AI",
+    "translated_abstract": "本文复现了一项最初针对61名美国联邦法官进行的司法实验，此次以GPT-5作为决策者。该实验涉及一起假设的汽车事故案件中的法律选择争议，其中操纵了三个变量：(1) 所适用的法律原则是规则还是标准；(2) 原告或被告哪一方被描绘得更具同情色彩；(3) 事故发生的地点——在不同州的法律选择规则下，事故地点会影响法律判决结果。与我们先前的研究一致，我们发现该大语言模型遵循实验设计所确定的法律上正确结果的频率显著高于人类法官。事实上，该大语言模型没有出现任何错误。",
+    "tldr": "本研究用GPT-5复现了最初针对61名美国联邦法官的法律选择司法实验，发现大语言模型做出法律上正确判决的比例显著高于人类法官，且完全零错误。",
+    "en_tdlr": "This paper replicates a choice-of-law judicial experiment originally conducted on 61 U.S. federal judges using GPT-5, finding that the LLM adheres to the legally correct outcome significantly more often than human judges, making no errors at all."
+}

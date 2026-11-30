@@ -1,0 +1,12 @@
+{
+    "title": "The Limits of Tolerance",
+    "abstract": "arXiv:2501.00578v3 Announce Type: replace  Abstract: I propose a model of aggregation of intervals relevant to the study of legal standards of tolerance. Using this model, I introduce the family of endpoint rules, which aggregate intervals according to the p-th lowest lower endpoint and the q-th highest upper endpoint. This family includes extreme tolerance (allowing anything permitted by anyone) and a form of majoritarianism (the median rule). I show that the family of endpoint rules is characterized by the combination of anonymity, responsiveness, continuity, and ordinal neutrality, as well as by the combination of anonymity, strategyproofness, and translation equivariance.",
+    "link": "https://arxiv.org/abs/2501.00578",
+    "context": "Title: The Limits of Tolerance\nAbstract: arXiv:2501.00578v3 Announce Type: replace  Abstract: I propose a model of aggregation of intervals relevant to the study of legal standards of tolerance. Using this model, I introduce the family of endpoint rules, which aggregate intervals according to the p-th lowest lower endpoint and the q-th highest upper endpoint. This family includes extreme tolerance (allowing anything permitted by anyone) and a form of majoritarianism (the median rule). I show that the family of endpoint rules is characterized by the combination of anonymity, responsiveness, continuity, and ordinal neutrality, as well as by the combination of anonymity, strategyproofness, and translation equivariance.",
+    "path": "papers/25/01/2501.00578.json",
+    "total_tokens": 972,
+    "translated_title": "宽容的界限",
+    "translated_abstract": "我提出了一个与法律容忍标准研究相关的区间聚合模型。利用该模型，我引入了端点规则族，该规则族根据第 p 低的下端点和第 q 高的上端点来聚合区间。这一规则族既包含极端容忍（允许任何人所允许的一切），也包含一种多数主义形式（中位数规则）。我证明了端点规则族可以由匿名性、响应性、连续性和序数中性这四种性质的组合来刻画，也可以由匿名性、策略防操纵性和平移等变性这三种性质的组合来刻画。",
+    "tldr": "本文提出了一种用于研究法律容忍标准的区间聚合模型，并引入端点规则族，证明了该规则族可由匿名性、响应性、连续性与序数中性（或匿名性、策略防操纵性与平移等变性）的公理组合唯一刻画。",
+    "en_tdlr": "This paper proposes an interval aggregation model for legal standards of tolerance and introduces the family of endpoint rules, characterizing them axiomatically by combinations of anonymity, responsiveness, continuity, and ordinal neutrality, or by anonymity, strategyproofness, and translation equivariance."
+}

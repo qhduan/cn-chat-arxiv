@@ -1,0 +1,12 @@
+{
+    "title": "Hyperbolic machine learning moment closures for the Vlasov--Poisson--BGK equations",
+    "abstract": "arXiv:2611.34990v1 Announce Type: new  Abstract: We develop a hyperbolic machine learning moment closure for the Vlasov--Poisson--Bhatnagar--Gross--Krook (VPBGK) system by extending the characteristic-root gradient closure in Christlieb et al. (Multiscale Modeling & Simulation 23(1), 187-217, 2025) to self-consistent electrostatic coupling. For local, field-independent closure coefficients, we show that the periodic Poisson coupling leaves the principal transport matrix unchanged at a given admissible moment state. The neural network predicts real characteristic roots, which are mapped algebraically to coefficients that express the gradient of the unresolved moment in terms of retained-moment gradients. A prescribed positive minimum root gap enforces strict hyperbolicity of the transport part. Numerical tests show that a suitable minimum root gap reduces the number of failure simulations. Compared with classical moment closures at the same moment order, the model gives smaller errors o",
+    "link": "https://arxiv.org/abs/2611.34990",
+    "context": "Title: Hyperbolic machine learning moment closures for the Vlasov--Poisson--BGK equations\nAbstract: arXiv:2611.34990v1 Announce Type: new  Abstract: We develop a hyperbolic machine learning moment closure for the Vlasov--Poisson--Bhatnagar--Gross--Krook (VPBGK) system by extending the characteristic-root gradient closure in Christlieb et al. (Multiscale Modeling & Simulation 23(1), 187-217, 2025) to self-consistent electrostatic coupling. For local, field-independent closure coefficients, we show that the periodic Poisson coupling leaves the principal transport matrix unchanged at a given admissible moment state. The neural network predicts real characteristic roots, which are mapped algebraically to coefficients that express the gradient of the unresolved moment in terms of retained-moment gradients. A prescribed positive minimum root gap enforces strict hyperbolicity of the transport part. Numerical tests show that a suitable minimum root gap reduces the number of failure simulations. Compared with classical moment closures at the same moment order, the model gives smaller errors o",
+    "path": "papers/26/11/2611.34990.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

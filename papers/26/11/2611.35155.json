@@ -1,0 +1,12 @@
+{
+    "title": "Error Bounds and Periodic-Point Approximation in Autonomous Echo State Networks",
+    "abstract": "arXiv:2611.35155v1 Announce Type: new  Abstract: A reservoir computer trained only to predict one step of a dynamical system can be run autonomously by feeding its own prediction back as input. Its multistep predictions then approximate iterates of the map, although the reservoir is never trained on them. We establish explicit bounds on what these predictions inherit from the iterated map. If the reservoir has just received a periodic point of the map, its autonomous prediction one period later returns within a computable distance of that point. A global bound on the multistep prediction error depends on the Lipschitz constant of the map, a sharper local bound depends on the Jacobians along the orbit, and a residual bound shows that a periodic point of the autonomous reservoir is an approximate periodic point of the map. A Lyapunov-rate heuristic defines a practical prediction horizon. We validate the framework on the logistic map, the H\\'enon map, and a time-discretized Lorenz system,",
+    "link": "https://arxiv.org/abs/2611.35155",
+    "context": "Title: Error Bounds and Periodic-Point Approximation in Autonomous Echo State Networks\nAbstract: arXiv:2611.35155v1 Announce Type: new  Abstract: A reservoir computer trained only to predict one step of a dynamical system can be run autonomously by feeding its own prediction back as input. Its multistep predictions then approximate iterates of the map, although the reservoir is never trained on them. We establish explicit bounds on what these predictions inherit from the iterated map. If the reservoir has just received a periodic point of the map, its autonomous prediction one period later returns within a computable distance of that point. A global bound on the multistep prediction error depends on the Lipschitz constant of the map, a sharper local bound depends on the Jacobians along the orbit, and a residual bound shows that a periodic point of the autonomous reservoir is an approximate periodic point of the map. A Lyapunov-rate heuristic defines a practical prediction horizon. We validate the framework on the logistic map, the H\\'enon map, and a time-discretized Lorenz system,",
+    "path": "papers/26/11/2611.35155.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

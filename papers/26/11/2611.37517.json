@@ -1,0 +1,12 @@
+{
+    "title": "Delegation and Oversight: The Design of AI Products",
+    "abstract": "arXiv:2611.37517v1 Announce Type: new  Abstract: AI products combine richer interfaces with higher autonomy. I study how an AI provider designs and prices a product line for users who differ in their readiness to delegate. Each user privately observes her readiness, selects a product, and interacts with an AI that privately observes its reliability. When the readiness density and reliability hazard rate are non-decreasing, I characterize a globally optimal deterministic menu at every readiness. Interface richness and available autonomy increase weakly with readiness. Active users can share a product only at the top, where the product permits full autonomy and every AI type accepts delegation.",
+    "link": "https://arxiv.org/abs/2611.37517",
+    "context": "Title: Delegation and Oversight: The Design of AI Products\nAbstract: arXiv:2611.37517v1 Announce Type: new  Abstract: AI products combine richer interfaces with higher autonomy. I study how an AI provider designs and prices a product line for users who differ in their readiness to delegate. Each user privately observes her readiness, selects a product, and interacts with an AI that privately observes its reliability. When the readiness density and reliability hazard rate are non-decreasing, I characterize a globally optimal deterministic menu at every readiness. Interface richness and available autonomy increase weakly with readiness. Active users can share a product only at the top, where the product permits full autonomy and every AI type accepts delegation.",
+    "path": "papers/26/11/2611.37517.json",
+    "total_tokens": 928,
+    "translated_title": "委托与监督：AI产品的设计",
+    "translated_abstract": "AI产品将更丰富的界面与更高的自主性相结合。我研究了AI提供商如何为委托意愿各不相同的用户设计和定价一条产品线。每个用户私下观察自己的委托意愿，选择一款产品，并与一个私下知晓自身可靠性的AI进行交互。当委托意愿的密度和可靠性的风险率均为非递减时，我在每个委托意愿水平上刻画了全局最优的确定性菜单。界面的丰富度和可获得的自主性随委托意愿弱递增。活跃用户只能在最高端共享同一款产品，该产品允许完全自主，且所有类型的AI都会接受委托。",
+    "tldr": "本文刻画了面向委托意愿异质用户的AI产品最优定价菜单，证明界面的丰富度与自主性随用户委托意愿单调递增，且只有最高端产品才能实现完全自主并被所有类型的AI接受委托。",
+    "en_tdlr": "The paper characterizes the globally optimal menu of AI products for users with heterogeneous delegation readiness, showing that interface richness and available autonomy increase weakly with readiness, and only the top product permits full autonomy with delegation accepted by every AI type."
+}

@@ -1,0 +1,12 @@
+{
+    "title": "Fast Weights Recurrent Transformer",
+    "abstract": "arXiv:2611.36210v1 Announce Type: new  Abstract: The key--value (KV) cache of softmax attention can be viewed as a nonlinear fast-weight network, yet standard sliding-window caching updates it through first-in-first-out (FIFO) replacement. By dropping the requirement for sequence-parallel training, we build on recurrent Transformers and replace FIFO updates with sparse, content-dependent gated refinement of a fixed-size KV memory. On FineWeb, learned refinement reduces validation loss significantly relative to FIFO-based recurrent Transformers at tested memory sizes up to 128 entries. On associative-recall and needle-in-a-haystack tasks, it learns faster and supports successful retrieval in settings where FIFO-based baselines fail, respectively.",
+    "link": "https://arxiv.org/abs/2611.36210",
+    "context": "Title: Fast Weights Recurrent Transformer\nAbstract: arXiv:2611.36210v1 Announce Type: new  Abstract: The key--value (KV) cache of softmax attention can be viewed as a nonlinear fast-weight network, yet standard sliding-window caching updates it through first-in-first-out (FIFO) replacement. By dropping the requirement for sequence-parallel training, we build on recurrent Transformers and replace FIFO updates with sparse, content-dependent gated refinement of a fixed-size KV memory. On FineWeb, learned refinement reduces validation loss significantly relative to FIFO-based recurrent Transformers at tested memory sizes up to 128 entries. On associative-recall and needle-in-a-haystack tasks, it learns faster and supports successful retrieval in settings where FIFO-based baselines fail, respectively.",
+    "path": "papers/26/11/2611.36210.json",
+    "total_tokens": 975,
+    "translated_title": "快速权重循环Transformer",
+    "translated_abstract": "softmax注意力的键值（KV）缓存可以被视为一个非线性的快速权重网络，然而标准的滑动窗口缓存是通过先进先出（FIFO）替换来更新它的。通过放弃序列并行训练的要求，我们在循环Transformer的基础上，用稀疏的、依赖于内容的门控精细化机制来替换FIFO更新，从而维护固定大小的KV记忆。在FineWeb数据集上，在所测试的高达128个条目的记忆容量下，学习到的精细化机制相比基于FIFO的循环Transformer显著降低了验证损失。在联想回忆和大海捞针任务中，该方法分别表现出更快的学习速度，并能在基于FIFO的基线失败的场景中实现成功检索。",
+    "tldr": "本文提出用稀疏的、内容相关的门控精细化机制替代传统的FIFO替换策略来更新固定大小的KV记忆，使循环Transformer在语言建模、联想回忆和大海捞针任务中显著优于基于FIFO的基线方法。",
+    "en_tdlr": "This paper replaces FIFO replacement with sparse, content-dependent gated refinement of a fixed-size KV memory in recurrent Transformers, significantly outperforming FIFO-based baselines on language modeling, associative recall, and needle-in-a-haystack tasks."
+}

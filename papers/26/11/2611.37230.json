@@ -1,0 +1,12 @@
+{
+    "title": "Interpretable & Fine-grained Novelty Detection via LLM Embeddings",
+    "abstract": "arXiv:2611.37230v1 Announce Type: new  Abstract: Novelty in research has often been considered an integral part of good research. As the number of papers rises, it becomes increasingly challenging to find novel works relevant to ones work. Current research focuses on LLM judgement, which functions as a black box that is difficult to tune and interpret. An alternative method is that which measures the semantic similarity of research works with respect to its peers. Nevertheless, most works of this nature have adopted a relatively coarse approach. We provide a more tractable definition of novelty and provide a method for detecting novelty without time lag that we argue to computationally mimic our perception of novelty.",
+    "link": "https://arxiv.org/abs/2611.37230",
+    "context": "Title: Interpretable & Fine-grained Novelty Detection via LLM Embeddings\nAbstract: arXiv:2611.37230v1 Announce Type: new  Abstract: Novelty in research has often been considered an integral part of good research. As the number of papers rises, it becomes increasingly challenging to find novel works relevant to ones work. Current research focuses on LLM judgement, which functions as a black box that is difficult to tune and interpret. An alternative method is that which measures the semantic similarity of research works with respect to its peers. Nevertheless, most works of this nature have adopted a relatively coarse approach. We provide a more tractable definition of novelty and provide a method for detecting novelty without time lag that we argue to computationally mimic our perception of novelty.",
+    "path": "papers/26/11/2611.37230.json",
+    "total_tokens": 919,
+    "translated_title": "基于大语言模型嵌入的可解释与细粒度新颖性检测",
+    "translated_abstract": "研究中的新颖性通常被认为是优秀研究不可或缺的组成部分。随着论文数量的不断增加，寻找与自己工作相关的创新性成果变得越来越具有挑战性。当前的研究主要依赖于大语言模型（LLM）的判断，但这如同一个难以调整和解释的黑盒。另一种替代方法是通过衡量研究工作相对于同类工作的语义相似度来评估新颖性。然而，大多数此类研究采用的方法都相对粗糙。我们提供了更易于处理的新颖性定义，并提出了一种无时间滞后的新颖性检测方法，我们认为该方法在计算上模拟了人类对新颖性的感知。",
+    "tldr": "该论文提出了一种基于大语言模型嵌入的新颖性检测方法，实现了可解释、细粒度且无时间滞后的新颖性评估，在计算上模拟了人类对新颖性的感知。",
+    "en_tdlr": "This paper proposes an interpretable, fine-grained, and lag-free novelty detection method based on LLM embeddings, which computationally mimics human perception of novelty."
+}

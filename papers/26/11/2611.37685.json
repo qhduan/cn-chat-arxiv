@@ -1,0 +1,12 @@
+{
+    "title": "Generalised Market Impact for Equities and Derivatives",
+    "abstract": "arXiv:2611.37685v1 Announce Type: new  Abstract: Market impact is often discussed from the perspective of the liquidity taker, whose orders move the price. We take the perspective of the liquidity provider, who must decide at what price to accept the resulting inventory. Under a mean-variance criterion, we derive how the provider's quote adjustment scales with position size. The resulting exponent depends on three inputs. Two govern the scaling of incremental portfolio variance with position size and time. The third relates the anticipated holding period to position size. The model extends to options and shows how inventory risk can contribute to the asymmetry between overnight and intraday returns.",
+    "link": "https://arxiv.org/abs/2611.37685",
+    "context": "Title: Generalised Market Impact for Equities and Derivatives\nAbstract: arXiv:2611.37685v1 Announce Type: new  Abstract: Market impact is often discussed from the perspective of the liquidity taker, whose orders move the price. We take the perspective of the liquidity provider, who must decide at what price to accept the resulting inventory. Under a mean-variance criterion, we derive how the provider's quote adjustment scales with position size. The resulting exponent depends on three inputs. Two govern the scaling of incremental portfolio variance with position size and time. The third relates the anticipated holding period to position size. The model extends to options and shows how inventory risk can contribute to the asymmetry between overnight and intraday returns.",
+    "path": "papers/26/11/2611.37685.json",
+    "total_tokens": 922,
+    "translated_title": "股票与衍生品的广义市场冲击",
+    "translated_abstract": "市场冲击通常从流动性需求方的视角来讨论，因为其订单会推动价格变动。本文则从流动性提供方的视角出发，该提供方必须决定以何种价格接受由此产生的库存头寸。在均值-方差准则下，我们推导出了提供方报价调整随持仓规模的缩放关系。所得的幂指数取决于三个输入量：其中两个决定了增量组合方差随持仓规模和时间的缩放关系，第三个将预期持有期与持仓规模联系起来。该模型可扩展至期权，并展示了库存风险如何对隔夜收益与日内收益之间的不对称性产生影响。",
+    "tldr": "本文从流动性提供方视角出发，基于均值-方差准则推导出报价调整随持仓规模的缩放指数，并将模型扩展至期权，解释了库存风险如何导致隔夜收益与日内收益之间的不对称性。",
+    "en_tdlr": "This paper derives, from the liquidity provider's perspective under a mean-variance criterion, how quote adjustments scale with position size, extending the model to options and showing how inventory risk contributes to the asymmetry between overnight and intraday returns."
+}

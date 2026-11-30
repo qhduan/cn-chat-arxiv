@@ -1,0 +1,12 @@
+{
+    "title": "Measuring Word-Order Flexibility Without Syntactic Annotations",
+    "abstract": "arXiv:2611.37256v1 Announce Type: new  Abstract: Languages exhibit different levels of flexibility regarding word order. Metrics that use syntactic annotations to measure this flexibility are limited in their applicability. We propose word-pair asymmetry, a corpus-driven metric that does not require annotations. We validate this metric against existing annotation- and typology-based metrics, finding that it (1) correlates significantly with both, and (2) correlates more strongly than an annotation-free metric inspired by previous shuffling-based approaches. We also investigate how word-pair asymmetry behaves across data sizes, domains, and parameters, showing that reliable estimates can be obtained with as few as a thousand sentences.",
+    "link": "https://arxiv.org/abs/2611.37256",
+    "context": "Title: Measuring Word-Order Flexibility Without Syntactic Annotations\nAbstract: arXiv:2611.37256v1 Announce Type: new  Abstract: Languages exhibit different levels of flexibility regarding word order. Metrics that use syntactic annotations to measure this flexibility are limited in their applicability. We propose word-pair asymmetry, a corpus-driven metric that does not require annotations. We validate this metric against existing annotation- and typology-based metrics, finding that it (1) correlates significantly with both, and (2) correlates more strongly than an annotation-free metric inspired by previous shuffling-based approaches. We also investigate how word-pair asymmetry behaves across data sizes, domains, and parameters, showing that reliable estimates can be obtained with as few as a thousand sentences.",
+    "path": "papers/26/11/2611.37256.json",
+    "total_tokens": 951,
+    "translated_title": "无需句法标注测量语序灵活性",
+    "translated_abstract": "不同语言在语序上表现出不同程度的灵活性。使用句法标注来测量这种灵活性的指标在适用性上存在局限。我们提出了词对不对称性，这是一种无需标注的语料库驱动指标。我们将该指标与现有的基于标注和基于类型学的指标进行对比验证，发现它（1）与两者均显著相关，并且（2）比受先前基于打乱方法启发的无标注指标具有更强的相关性。我们还研究了词对不对称性在不同数据规模、领域和参数设置下的表现，结果表明仅需一千个句子即可获得可靠的估计。",
+    "tldr": "本文提出了一种无需句法标注的语料库驱动指标“词对不对称性”来测量语言的语序灵活性，该指标与现有基于标注和类型学的指标显著相关，且仅需约一千个句子即可获得可靠估计。",
+    "en_tdlr": "This paper proposes word-pair asymmetry, an annotation-free corpus-driven metric for measuring word-order flexibility, which significantly correlates with existing annotation- and typology-based metrics and yields reliable estimates with as few as a thousand sentences."
+}

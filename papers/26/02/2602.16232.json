@@ -1,0 +1,12 @@
+{
+    "title": "A Wiener Chaos Approach to Martingale Modelling and Implied Volatility Calibration",
+    "abstract": "arXiv:2602.16232v2 Announce Type: replace  Abstract: Calibration to a surface of option prices requires specifying a suitably flexible martingale model for the discounted asset price under a risk-neutral measure. Assuming Brownian noise, we construct an over-parameterized model for integrable nonnegative terminal prices using the normalized square of a finite Wiener chaos expansion. We work with the expansion in its Hermite polynomial formulation, obtaining explicit expressions for the conditional expectations that determine the price process, enabling fast calibration to a target implied-volatility surface. We illustrate the flexibility and expressive power of the resulting model through numerical experiments on both simulated and real market data.",
+    "link": "https://arxiv.org/abs/2602.16232",
+    "context": "Title: A Wiener Chaos Approach to Martingale Modelling and Implied Volatility Calibration\nAbstract: arXiv:2602.16232v2 Announce Type: replace  Abstract: Calibration to a surface of option prices requires specifying a suitably flexible martingale model for the discounted asset price under a risk-neutral measure. Assuming Brownian noise, we construct an over-parameterized model for integrable nonnegative terminal prices using the normalized square of a finite Wiener chaos expansion. We work with the expansion in its Hermite polynomial formulation, obtaining explicit expressions for the conditional expectations that determine the price process, enabling fast calibration to a target implied-volatility surface. We illustrate the flexibility and expressive power of the resulting model through numerical experiments on both simulated and real market data.",
+    "path": "papers/26/02/2602.16232.json",
+    "total_tokens": 954,
+    "translated_title": "一种用于鞅建模与隐含波动率校准的维纳混沌方法",
+    "translated_abstract": "在校准期权价格曲面时，需要在风险中性测度下为贴现资产价格设定一个具有足够灵活性的鞅模型。在假设布朗噪声的前提下，我们利用有限维纳混沌展开的归一化平方，为可积的非负终端价格构建了一个过参数化模型。我们以埃尔米特多项式的形式处理该展开，得到了决定价格过程的条件期望的显式表达式，从而能够快速校准到目标隐含波动率曲面。我们通过在模拟数据和真实市场数据上的数值实验，展示了该模型的灵活性与表达能力。",
+    "tldr": "该论文提出了一种基于有限维纳混沌展开归一化平方的过参数化鞅模型，并借助埃尔米特多项式形式获得条件期望的显式表达式，从而实现对目标隐含波动率曲面的快速校准。",
+    "en_tdlr": "The paper constructs an over-parameterized martingale model using the normalized square of a finite Wiener chaos expansion, deriving explicit conditional expectation expressions through Hermite polynomial formulations to enable fast calibration to target implied-volatility surfaces."
+}

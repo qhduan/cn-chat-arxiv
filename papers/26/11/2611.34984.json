@@ -1,0 +1,12 @@
+{
+    "title": "TRAIL-UKB: A sparse-autoencoder atlas of disease-trajectory transformer representations",
+    "abstract": "arXiv:2611.34984v1 Announce Type: new  Abstract: We present TRAIL-UKB, a sparse-autoencoder (SAE) feature atlas of a Delphi-2M-inspired masked-event transformer trained on 5.1 million first-occurrence ICD-10 events from 502,383 UK Biobank participants. SAEs decompose the model's internal representations into sparse, individually interpretable features. An automated pipeline produces feature cards combining clinical context, temporal patterns, genotype associations, model-output effects, logical activation rules and natural-language descriptions.   A feature's activation may reflect a diagnosis, its surrounding context, or both. To distinguish additional contextual selectivity from patterns inherited from the diagnoses themselves, we compare observed feature context with diagnosis-conditioned expectations, weighting each diagnosis's usual context by its share of feature activation mass.   The atlas contains 7,712 features representing diagnosis indicators, comorbidity and temporal conte",
+    "link": "https://arxiv.org/abs/2611.34984",
+    "context": "Title: TRAIL-UKB: A sparse-autoencoder atlas of disease-trajectory transformer representations\nAbstract: arXiv:2611.34984v1 Announce Type: new  Abstract: We present TRAIL-UKB, a sparse-autoencoder (SAE) feature atlas of a Delphi-2M-inspired masked-event transformer trained on 5.1 million first-occurrence ICD-10 events from 502,383 UK Biobank participants. SAEs decompose the model's internal representations into sparse, individually interpretable features. An automated pipeline produces feature cards combining clinical context, temporal patterns, genotype associations, model-output effects, logical activation rules and natural-language descriptions.   A feature's activation may reflect a diagnosis, its surrounding context, or both. To distinguish additional contextual selectivity from patterns inherited from the diagnoses themselves, we compare observed feature context with diagnosis-conditioned expectations, weighting each diagnosis's usual context by its share of feature activation mass.   The atlas contains 7,712 features representing diagnosis indicators, comorbidity and temporal conte",
+    "path": "papers/26/11/2611.34984.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

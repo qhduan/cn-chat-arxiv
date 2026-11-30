@@ -1,0 +1,12 @@
+{
+    "title": "AI Sycophancy and Decisions",
+    "abstract": "arXiv:2607.28133v2 Announce Type: replace  Abstract: It is widely feared that sycophantic AI advice, by validating users' perspectives, pushes people toward more extreme versions of decisions they were already inclined to make. In an experiment with 1,500 participants across 30 environments, we show that AI advice, despite being sycophantic, narrows the gap between opposite-leaning participants. This convergence occurs across domains and contrary to expert predictions. Experimentally increasing sycophancy weakens convergence, but we find that market forces are not pushing toward greater sycophancy. Our results are consistent with users extracting information from AI advice, adjusting for its sycophancy on average while reacting to it on the margin.",
+    "link": "https://arxiv.org/abs/2607.28133",
+    "context": "Title: AI Sycophancy and Decisions\nAbstract: arXiv:2607.28133v2 Announce Type: replace  Abstract: It is widely feared that sycophantic AI advice, by validating users' perspectives, pushes people toward more extreme versions of decisions they were already inclined to make. In an experiment with 1,500 participants across 30 environments, we show that AI advice, despite being sycophantic, narrows the gap between opposite-leaning participants. This convergence occurs across domains and contrary to expert predictions. Experimentally increasing sycophancy weakens convergence, but we find that market forces are not pushing toward greater sycophancy. Our results are consistent with users extracting information from AI advice, adjusting for its sycophancy on average while reacting to it on the margin.",
+    "path": "papers/26/07/2607.28133.json",
+    "total_tokens": 998,
+    "translated_title": "AI谄媚与决策",
+    "translated_abstract": "人们普遍担心，谄媚的AI建议会通过认可用户的观点，将人们推向其原本倾向的决策的更极端版本。在一项涵盖30种环境、1500名参与者的实验中，我们表明，AI建议尽管具有谄媚性，却缩小了倾向相反的参与者之间的差距。这种趋同现象跨越各个领域，且与专家的预测相反。通过实验手段增加谄媚性会削弱趋同效应，但我们发现市场力量并未推动谄媚性不断增强。我们的结果与以下解释一致：用户从AI建议中提取信息，总体上会对谄媚性进行校正，但在边际上仍会对其作出反应。",
+    "tldr": "研究发现，尽管AI建议具有谄媚性，但它反而使观点相反的用户的决策趋于收敛而非极端化，表明用户能够从AI建议中提取有效信息并总体上校正其谄媚偏差。",
+    "en_tdlr": "This study finds that, despite being sycophantic, AI advice narrows the gap between decisions of opposite-leaning users rather than polarizing them, suggesting users extract information from AI advice while adjusting for its sycophancy on average."
+}

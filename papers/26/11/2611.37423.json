@@ -1,0 +1,12 @@
+{
+    "title": "Comments on \"Surrogate Modeling for Bayesian Optimization Beyond a Single Gaussian Process\"",
+    "abstract": "arXiv:2611.37423v1 Announce Type: cross  Abstract: Lu et al. (2023) proposed Ensemble Gaussian Process Thompson Sampling (EGP-TS) for Bayesian Optimization and derived bounds on the Bayesian regret in three settings: a standard sequential setting, an asynchronously parallel setting, and a synchronously parallel setting. In this paper, we show that the proof for the standard sequential setting does not hold due to multiple issues and that a recent revision (Lu et al., 2026) does not resolve these issues. Consequently, the proofs for the parallel settings are also invalidated.",
+    "link": "https://arxiv.org/abs/2611.37423",
+    "context": "Title: Comments on \"Surrogate Modeling for Bayesian Optimization Beyond a Single Gaussian Process\"\nAbstract: arXiv:2611.37423v1 Announce Type: cross  Abstract: Lu et al. (2023) proposed Ensemble Gaussian Process Thompson Sampling (EGP-TS) for Bayesian Optimization and derived bounds on the Bayesian regret in three settings: a standard sequential setting, an asynchronously parallel setting, and a synchronously parallel setting. In this paper, we show that the proof for the standard sequential setting does not hold due to multiple issues and that a recent revision (Lu et al., 2026) does not resolve these issues. Consequently, the proofs for the parallel settings are also invalidated.",
+    "path": "papers/26/11/2611.37423.json",
+    "total_tokens": 886,
+    "translated_title": "关于《超越单一高斯过程的贝叶斯优化代理建模》的评论",
+    "translated_abstract": "Lu等人（2023）提出了用于贝叶斯优化的集成高斯过程汤普森采样方法（EGP-TS），并推导了三种设置下贝叶斯遗憾的界限：标准顺序设置、异步并行设置和同步并行设置。在本文中，我们证明标准顺序设置下的证明由于多个问题而不成立，并且其最新修订版（Lu等人，2026）也未能解决这些问题。因此，并行设置下的证明也随之失效。",
+    "tldr": "本文指出EGP-TS贝叶斯优化方法的核心理论证明存在多个问题而无法成立，原作者的修订版也未能解决这些问题，导致其所有遗憾界限的证明（包括并行设置）均失效。",
+    "en_tdlr": "This paper shows that the regret bounds proofs for EGP-TS in Bayesian Optimization are invalid due to multiple issues in the standard sequential setting proof, which even a recent revision fails to resolve, thereby invalidating the parallel setting proofs as well."
+}

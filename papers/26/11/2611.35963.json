@@ -1,0 +1,12 @@
+{
+    "title": "Product Cycle and the Industry Cycle",
+    "abstract": "arXiv:2611.35963v1 Announce Type: new  Abstract: We consider the problem of dynamic product portfolio choice over a new product (market introduction) and an old product (market stretching) of a firm in a competitive industry. Under complete financial markets, creative destruction is countercyclical. Under incomplete financial markets, creative destruction can be procyclical, (the weight on the old product countercyclical), if the combination of the persistence of industry cycle and degree of financial leverage is high enough. Our model generates an S-curve for creative destruction (measured against shocks in demand), offering alternative foundations for the traditional S-curve of product life cycle.",
+    "link": "https://arxiv.org/abs/2611.35963",
+    "context": "Title: Product Cycle and the Industry Cycle\nAbstract: arXiv:2611.35963v1 Announce Type: new  Abstract: We consider the problem of dynamic product portfolio choice over a new product (market introduction) and an old product (market stretching) of a firm in a competitive industry. Under complete financial markets, creative destruction is countercyclical. Under incomplete financial markets, creative destruction can be procyclical, (the weight on the old product countercyclical), if the combination of the persistence of industry cycle and degree of financial leverage is high enough. Our model generates an S-curve for creative destruction (measured against shocks in demand), offering alternative foundations for the traditional S-curve of product life cycle.",
+    "path": "papers/26/11/2611.35963.json",
+    "total_tokens": 1030,
+    "translated_title": "产品周期与行业周期",
+    "translated_abstract": "本文研究了竞争性行业中企业在一种新产品（市场引入）与一种旧产品（市场延伸）之间的动态产品组合选择问题。在完全金融市场中，创造性破坏是逆周期的。在不完全金融市场中，当行业周期的持续性与金融杠杆程度的组合足够高时，创造性破坏可以是顺周期的（即旧产品的权重是逆周期的）。我们的模型生成了以需求冲击衡量的创造性破坏S曲线，为传统的产品生命周期S曲线提供了另一种理论基础。",
+    "tldr": "本文通过竞争行业中的动态产品组合选择模型证明：完全金融市场下创造性破坏是逆周期的，而不完全金融市场下当行业周期持续性与金融杠杆足够高时创造性破坏可变为顺周期，并由此生成创造性破坏的S曲线，为产品生命周期S曲线提供了新的理论基础。",
+    "en_tdlr": "This paper develops a dynamic product portfolio choice model showing that creative destruction is countercyclical under complete financial markets but can become procyclical under incomplete markets when industry cycle persistence and financial leverage are sufficiently high, generating an S-curve for creative destruction that offers an alternative foundation for the traditional product life cycle S-curve."
+}

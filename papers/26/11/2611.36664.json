@@ -1,0 +1,12 @@
+{
+    "title": "Tournament on Path: Global Relation Abstraction and Pair-wise Ranking for Knowledge Graph Reasoning",
+    "abstract": "arXiv:2611.36664v1 Announce Type: new  Abstract: While Large Language Models (LLMs) integrated with Knowledge Graphs (KGs) show promise in multi-hop reasoning, existing step-wise frameworks suffer from shortsighted pruning decisions and unstable individual candidate scoring. To address these limitations, we propose Tournament on Path (ToP), which abstracts graphs into entity-agnostic relation paths, enabling global reasoning, and introduces a tournament pair-wise ranking strategy for more robust candidate selection. Evaluated on four benchmarks, ToP consistently outperforms strong baseline and improves scaling behavior across different foundation models. Source code: https://github.com/yihanwu1024/top.",
+    "link": "https://arxiv.org/abs/2611.36664",
+    "context": "Title: Tournament on Path: Global Relation Abstraction and Pair-wise Ranking for Knowledge Graph Reasoning\nAbstract: arXiv:2611.36664v1 Announce Type: new  Abstract: While Large Language Models (LLMs) integrated with Knowledge Graphs (KGs) show promise in multi-hop reasoning, existing step-wise frameworks suffer from shortsighted pruning decisions and unstable individual candidate scoring. To address these limitations, we propose Tournament on Path (ToP), which abstracts graphs into entity-agnostic relation paths, enabling global reasoning, and introduces a tournament pair-wise ranking strategy for more robust candidate selection. Evaluated on four benchmarks, ToP consistently outperforms strong baseline and improves scaling behavior across different foundation models. Source code: https://github.com/yihanwu1024/top.",
+    "path": "papers/26/11/2611.36664.json",
+    "total_tokens": 933,
+    "translated_title": "路径锦标赛：面向知识图谱推理的全局关系抽象与成对排序",
+    "translated_abstract": "尽管将大语言模型（LLM）与知识图谱（KG）相结合的方法在多跳推理中展现出潜力，但现有的逐步推理框架存在剪枝决策目光短浅以及单个候选评分不稳定的问题。为了解决这些局限性，我们提出了路径锦标赛方法，该方法将图抽象为与实体无关的关系路径，从而实现全局推理，并引入锦标赛式的成对排序策略以实现更稳健的候选选择。在四个基准测试上的评估表明，ToP 持续优于强大的基线方法，并改善了不同基础模型上的扩展行为。",
+    "tldr": "该论文提出ToP方法，通过将知识图谱抽象为与实体无关的关系路径实现全局推理，并引入锦标赛式成对排序策略，克服了现有逐步推理框架中剪枝短视和候选评分不稳定的问题。",
+    "en_tdlr": "This paper proposes ToP, which abstracts knowledge graphs into entity-agnostic relation paths for global reasoning and introduces a tournament pair-wise ranking strategy to overcome shortsighted pruning and unstable candidate scoring in existing step-wise frameworks."
+}
