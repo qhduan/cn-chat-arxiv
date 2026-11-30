@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2611.35049",
     "context": "Title: Absolute or squared shortfalls, or a likelihood? Fitting criteria for value-based sorting compared on small reference sets\nAbstract: arXiv:2611.35049v1 Announce Type: new  Abstract: Given examples of assignments to categories, UTADIS (UTilit\\'es Additives DIScriminantes) derives an additive value function and cut-off points, minimising total absolute underachievement. We consider instead minimising total squared underachievement, or maximising a proportional odds likelihood, for an equivalent value function. A margin is specified from each side of all cut-off points for both UTADIS and the problem with squares. Both use the same tuning range and may have cut-off points subsequently adjusted. A further variant adds ridge penalties to sums of absolute underachievement. Only the form of the value function is common to the likelihood. Results are therefore reported for the overall method. For QS university rankings, 4 other published examples and 6 sets of simulated data, least squares is on average 2.4 points better than UTADIS using 20 references for QS (5 criteria, 4 categories), and up to about 2.8 points better in ",
     "path": "papers/26/11/2611.35049.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1208,
+    "translated_title": "绝对偏差、平方偏差还是似然函数？基于小规模参照集比较基于价值的分类拟合准则",
+    "translated_abstract": "给定分配到各类别的示例，UTADIS（可加效用判别法）会推导出一个可加价值函数和各截止点，并使总的绝对不足量最小化。我们考虑改为最小化总的平方不足量，或最大化比例优势模型似然，以得到等价的价值函数。无论是UTADIS还是采用平方的方法，都在所有截止点的两侧指定了一个间隔。两者使用相同的调参范围，且截止点随后均可进行调整。另一个变体则在绝对不足量之和上添加岭惩罚。似然法与上述方法仅共享价值函数的形式，因此结果按整体方法进行报告。基于QS大学排名、其他4个已发表实例以及6组模拟数据的实验表明，在QS场景下使用20个参照（5个准则、4个类别）时，最小二乘法平均比UTADIS高2.4分，在某些情况下最高高出约2.8分。",
+    "tldr": "本文比较了UTADIS框架中绝对偏差最小化、平方偏差最小化以及比例优势似然最大化三种拟合准则在基于价值的分类中的表现，发现最小二乘法在小规模参照集上平均比传统UTADIS高出约2.4分。",
+    "en_tdlr": "This paper compares three fitting criteria—minimizing absolute shortfalls, minimizing squared shortfalls, and maximizing a proportional odds likelihood—for value-based sorting in the UTADIS framework, showing that least squares outperforms traditional UTADIS by about 2.4 points on average with small reference sets."
 }

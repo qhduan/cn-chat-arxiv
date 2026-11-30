@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2611.35011",
     "context": "Title: One Model, Many Depths: Straightening Latent Trajectories for Post-Hoc Depth Reduction\nAbstract: arXiv:2611.35011v1 Announce Type: new  Abstract: Stacked layers in a transformer can be read as steps of a discretized ODE acting on a latent state. In standard models, this latent trajectory is strongly curved, and pruning layers after training sharply degrades performance. We propose a trajectory-straightening regularizer that penalizes each layer's update for deviating from the average update, which pushes successive layers to move the hidden state in a shared direction. At inference, an extrapolation rule replaces dropped layers by repeating the last computed update. We test the idea on vision transformers (for classification of MNIST, CIFAR100, satellite cloud images) and on diffusion transformers (for MNIST super-resolution, Moving MNIST video prediction, 2m temperature nowcasting). The regularizer lowers a directional-misalignment measure by one to several orders of magnitude and, at moderate strengths, largely preserves full-depth quality on most tasks. Models trained with it d",
     "path": "papers/26/11/2611.35011.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1338,
+    "translated_title": "一个模型，多种深度：拉直潜在轨迹以实现训练后深度削减",
+    "translated_abstract": "Transformer中的堆叠层可以被解读为作用于潜在状态的离散化常微分方程（ODE）的迭代步骤。在标准模型中，这一潜在轨迹高度弯曲，训练后剪除层会导致性能急剧下降。我们提出了一种轨迹拉直正则化器，它惩罚每一层的更新偏离平均更新的程度，从而促使相邻各层沿共享方向移动隐藏状态。在推理阶段，通过外推规则重复最后计算出的更新来替换被丢弃的层。我们在视觉Transformer（用于MNIST、CIFAR100和卫星云图分类）以及扩散Transformer（用于MNIST超分辨率、Moving MNIST视频预测和2米温度临近预报）上验证了这一想法。该正则化器将方向不对齐度量降低了一到几个数量级，并且在中等强度下，能在大多数任务上基本保持完整深度的模型质量。用它训练的模型……",
+    "tldr": "该论文提出一种轨迹拉直正则化方法，促使Transformer各层沿共享方向更新潜在状态，从而使模型在训练后可通过外推规则剪除部分层而基本保持性能，实现“一个模型，多种深度”。",
+    "en_tdlr": "This paper proposes a trajectory-straightening regularizer that encourages transformer layers to update the latent state in a shared direction, enabling post-training layer pruning with an extrapolation rule while largely preserving full-depth performance—yielding one model with many depths."
 }

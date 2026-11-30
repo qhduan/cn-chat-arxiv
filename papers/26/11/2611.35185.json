@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2611.35185",
     "context": "Title: What Is in a WER? Reproducible Evaluation of Whisper for Sudanese Arabic\nAbstract: arXiv:2611.35185v1 Announce Type: new  Abstract: Published word error rates (WER) for dialectal Arabic speech recognition are hard to compare, because text normalisation, decoding settings and data splits often go unreported. For practitioners who choose a model for real users, this matters. We re-evaluate Whisper on Sudanese Arabic with a fully specified protocol. (1) An independent run of a public fine-tuned checkpoint reproduces its reported score (67.38 vs. 67.7 WER). (2) Arabic orthographic normalisation (alef, ya, ta marbuta and the conjunction wa) lowers cross-corpus WER by 10.8-12.7 points for models fine-tuned on the open Sudanese corpus, against 4.9-7.1 points for zero-shot models. Much of the apparent cross-corpus error is spelling convention, not recognition. (3) Zero-shot Whisper large-v3 matches the fine-tuned small model on WER, though not on CER. (4) On a new speaker-disjoint split, LoRA adaptation helps unseen speakers of the same corpus but brings no significant gain ",
     "path": "papers/26/11/2611.35185.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1540,
+    "translated_title": "WER 中究竟有什么？针对苏丹阿拉伯语 Whisper 的可复现评估",
+    "translated_abstract": "方言阿拉伯语语音识别已发表的词错误率（WER）难以相互比较，因为文本规范化方式、解码设置和数据划分往往未被报告。对于需要为真实用户选择模型的从业者来说，这一点至关重要。我们采用完全明确的协议在苏丹阿拉伯语上重新评估了 Whisper。(1) 对一个公开微调检查点的独立运行成功复现了其报告的分数（67.38 对 67.7 WER）。(2) 阿拉伯语正字法规范化（alef、ya、ta marbuta 以及连接词 wa）使在公开苏丹语料库上微调的模型跨语料库 WER 降低了 10.8–12.7 个百分点，而零样本模型仅降低 4.9–7.1 个百分点。表面上的跨语料库错误中有很大一部分其实是拼写惯例差异，而非识别错误。(3) 零样本的 Whisper large-v3 在 WER 上可与微调的 small 模型相媲美，但在 CER 上则不然。(4) 在新的说话人不相交划分上，LoRA 适配有助于同一语料库的未见说话人，但并未带来显著提升。",
+    "tldr": "该论文以完全明确的协议可复现地重新评估了 Whisper 在苏丹阿拉伯语上的表现，发现正字法规范化可大幅降低跨语料库 WER（许多表面错误实为拼写惯例差异而非识别错误），且零样本 Whisper large-v3 在 WER 上可与微调小模型相匹敌。",
+    "en_tdlr": "This paper reproducibly re-evaluates Whisper for Sudanese Arabic under a fully specified protocol, showing that orthographic normalization substantially reduces cross-corpus WER (much of the apparent error stems from spelling convention rather than recognition) and that zero-shot Whisper large-v3 matches a fine-tuned small model on WER."
 }

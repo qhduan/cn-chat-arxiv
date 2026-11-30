@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2611.36231",
     "context": "Title: Unpredictable But Expected: Informativity Effects in Large Language Models\nAbstract: arXiv:2611.36231v1 Announce Type: new  Abstract: Human comprehenders are sensitive not only to how predictable an utterance is, but also to how \\textit{informative} it is: in contexts that raise expectations of newsworthy content (e.g., a surprising protagonist), unpredictable but informative continuations are easier to process than predictable ones. We investigate whether such \\textbf{informativity effects}, well documented in human reading times, also arise in LLMs. We find that model surprisal does not capture the reversal effect (that an unpredictable continuation is easier to process than a predictable one). In contrast, sentence completions become more variable and less typical when the context licenses informativity. Verbalized judgments from reasoning models exhibit informativity effects --- but only when the context raises informativity expectations through explicit semantic cues. Our results suggest that under a surprisal account of processing effort, models' next-word distri",
     "path": "papers/26/11/2611.36231.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1200,
+    "translated_title": "不可预测但符合预期：大语言模型中的信息量效应",
+    "translated_abstract": "人类理解者不仅对话语的可预测性敏感，也对话语的信息量敏感：在那些引发对新信息期待的语境中（例如，一个令人惊讶的主角），不可预测但信息丰富的续写比可预测的续写更容易处理。我们研究这种在人类阅读时间数据中被充分记录的**信息量效应**是否也出现在大语言模型中。我们发现，模型惊奇度并不能捕捉这种反转效应（即不可预测的续写比可预测的续写更容易处理）。相比之下，当语境允许信息性内容时，句子补全变得更加多样且更不典型。推理模型的言语化判断表现出信息量效应——但仅当语境通过显式语义线索引发信息量期待时才会出现。我们的结果表明，在处理难度的惊奇度解释框架下，模型的下一个词分布……",
+    "tldr": "该研究考察大语言模型是否表现出人类阅读中已证实的信息量效应，发现模型惊奇度无法捕捉反转效应，而推理模型仅在语境包含显式语义线索时才在言语化判断中表现出信息量效应。",
+    "en_tdlr": "This study investigates whether LLMs exhibit the informativity effects documented in human reading, finding that model surprisal fails to capture the reversal effect, while reasoning models show informativity effects in verbalized judgments only when contexts raise informativity expectations through explicit semantic cues."
 }

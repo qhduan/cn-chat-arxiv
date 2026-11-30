@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2611.35118",
     "context": "Title: Shot-budgeted Gibbs objective function-based training for QAOA as a sampler\nAbstract: arXiv:2611.35118v1 Announce Type: new  Abstract: An increasingly studied feature of the QAOA is its ability to serve as a sampler. Given a pragmatic shot budget K, the objective is to use QAOA to return with high probability at least one bitstring that improves upon a reference bitstring \"to beat\" obtained classically. From this perspective, the goal is not to train the QAOA output probability distribution until full concentration on the optimal bitstring(s), but to shape the distribution so that sufficient probability mass is assigned to bitstrings whose energies lie below the energy of the reference bitstring. The standard (mean energy) QAOA objective function is not the best suited for such a task as it does not place a higher \"weight\" on the low-energy tail of the distribution. The conditional value at risk (CVaR) and Gibbs objective functions are recognized as better-suited but depend on hyper-parameters, $\\alpha$ and $\\eta$ respectively, whose values can strongly influence the ef",
     "path": "papers/26/11/2611.35118.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1493,
+    "translated_title": "基于有限测量预算的吉布斯目标函数训练：将QAOA用作采样器",
+    "translated_abstract": "QAOA（量子近似优化算法）日益受到关注的一个特性是其作为采样器的能力。给定一个实际的测量次数预算K，目标是使用QAOA以高概率返回至少一个优于经典方法获得的参考比特串（即“待击败”比特串）的比特串。从这个角度来看，目标并非训练QAOA的输出概率分布直到其完全集中于最优比特串上，而是塑造该分布，使得足够大的概率质量被分配到那些能量低于参考比特串能量的比特串上。标准的（平均能量）QAOA目标函数并不最适合此类任务，因为它没有在分布的低能量尾部赋予更高的“权重”。条件风险价值（CVaR）目标函数和吉布斯目标函数被认为更适合该任务，但它们分别依赖于超参数α和η，这些超参数的取值会强烈影响训练效果。",
+    "tldr": "该论文提出在有限测量预算下采用吉布斯目标函数训练作为采样器的QAOA，使其以高概率返回优于经典参考解的比特串，而非一味追求将概率质量集中于最优解。",
+    "en_tdlr": "This paper proposes training QAOA as a sampler with the Gibbs objective function under a shot budget, so that it returns with high probability at least one bitstring better than a classically obtained reference bitstring, rather than concentrating all probability mass on the optimal solutions."
 }

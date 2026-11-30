@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2611.34954",
     "context": "Title: Tool-Relevance-Aware Cache Eviction with Conformal Guarantees for Agentic Inference\nAbstract: arXiv:2611.34954v1 Announce Type: new  Abstract: Agentic large language models equipped with many tools spend most of their KV cache on tool schemas, and this schema-dominated portion sets the practical compression ceiling. Existing compression methods are commonly tuned against cheap proxies such as perplexity, and how much of the schema cache a turn actually needs to preserve task success remains unknown. On the Berkeley Function Calling benchmark, a turn exposes about 28 tools while its reference calls invoke an average of 1.7. The schema cache of the uninvoked tools occupies 77\\% to 86\\% of the prefix, and removing it at prefill leaves task success essentially unchanged, whereas same-count random removal is catastrophic. We turn this finding into TRACE: a lightweight predictor ranks the tools of the current turn, a keep rule prefills the turn's cache with only their schemas, and a conformal layer calibrates the keep size against a risk budget. To our knowledge, this calibration giv",
     "path": "papers/26/11/2611.34954.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1260,
+    "translated_title": "面向智能体推理的具有保形保证的工具相关性感知缓存逐出方法",
+    "translated_abstract": "配备大量工具的智能体大语言模型将其大部分KV缓存消耗在工具模式上，这部分以模式为主的内容构成了实际的压缩上限。现有压缩方法通常针对困惑度等廉价代理指标进行调优，而一轮对话实际上需要保留多少模式缓存才能维持任务成功仍然未知。在Berkeley函数调用基准测试中，一轮对话会暴露约28个工具，而其参考调用平均仅调用1.7个。未被调用工具的模式缓存占前缀的77%至86%，在预填充阶段将其移除后任务成功率基本不变，而移除相同数量的随机工具则是灾难性的。我们将这一发现转化为TRACE方法：一个轻量级预测器对当前轮次的工具进行排序，一个保留规则在预填充时仅缓存这些工具的模式，一个保形层则根据风险预算校准保留数量。据我们所知，这种校准为……（原文截断）",
+    "tldr": "提出TRACE方法，利用轻量级预测器识别当前轮次所需的工具并仅预填充其模式缓存，同时通过保形校准层根据风险预算控制保留数量，在几乎不损失任务成功率的情况下大幅减少智能体LLM的KV缓存占用。",
+    "en_tdlr": "TRACE is a tool-relevance-aware KV cache eviction method that prefills only the schemas of tools predicted to be needed in the current turn, with a conformal layer calibrating the keep size against a risk budget to preserve task success while drastically reducing cache usage in agentic inference."
 }

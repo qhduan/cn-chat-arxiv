@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2611.35265",
     "context": "Title: From Confidence Scores to Decision Consequences: A Decision-Theoretic Approach to Communicating Uncertainty for Atrial-Fibrillation Detection\nAbstract: arXiv:2611.35265v1 Announce Type: new  Abstract: While deep learning models have significant potential to improve treatment outcomes, the risk of poor performance on previously unseen data hinders their deployment in practical settings. Uncertainty quantification (UQ) in deep learning may provide an indication of the trustworthiness of model predictions. However, the practical utility of uncertainties for detecting outputs that may negatively impact clinical workflows is often unclear given common UQ evaluation frameworks do not convey the consequences of acting on a model prediction. We investigate decision-theoretic uncertainty as a mechanism for communicating the consequences of using a model's atrial fibrillation classification prediction. Rather than treating confidence scores as an indicator of accuracy, we express Venn-Abers recalibrated confidence scores as expected costs under a toy decision-cost model inspired by screening pathways for wearable devices. We then evaluate when ",
     "path": "papers/26/11/2611.35265.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1152,
+    "translated_title": "从置信度分数到决策后果：一种用于房颤检测不确定性传达的决策理论方法",
+    "translated_abstract": "尽管深度学习模型在改善治疗效果方面具有巨大潜力，但其在对未见数据上表现不佳的风险阻碍了它们在实际场景中的部署。深度学习中的不确定性量化（UQ）可以为模型预测的可信度提供指示。然而，由于常见的不确定性量化评估框架无法传达基于模型预测采取行动的后果，不确定性在检测可能对临床工作流程产生负面影响的输出方面的实际效用往往不明确。我们研究了决策理论不确定性，将其作为一种传达使用模型房颤分类预测后果的机制。我们不再将置信度分数视为准确性的指标，而是在一个受可穿戴设备筛查路径启发的玩具决策成本模型下，将经过Venn-Abers重新校准的置信度分数表示为预期成本。随后，我们评估何时（原文在此处截断）",
+    "tldr": "该论文提出一种决策理论方法，将Venn-Abers重新校准的置信度分数在受可穿戴设备筛查路径启发的决策成本模型下转化为预期成本，从而以决策后果的形式传达房颤检测模型预测的不确定性。",
+    "en_tdlr": "The paper proposes a decision-theoretic approach that expresses Venn-Abers recalibrated confidence scores as expected costs under a screening-inspired decision-cost model, thereby communicating the decision consequences of uncertainty in atrial fibrillation detection predictions."
 }

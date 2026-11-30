@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2611.34983",
     "context": "Title: CED-MoE: Reversible Service Tiers from Frozen Expert Routers\nAbstract: arXiv:2611.34983v1 Announce Type: new  Abstract: Web services that serve released Mixture-of-Experts (MoE) models must trade quality for cost as traffic changes, yet each router executes a fixed number of experts per token. Skipping experts in a frozen model offers this control, but prevailing skipping rules such as NAEE and ACE renormalize the retained gate weights. We find that this renormalization, which inflates the gain of the expert branch, raises perplexity more than six times as much as changing which experts are skipped. We introduce CED-MoE, which applies Calibrated Expert Deferral (CED). A prefix-relative router score decides which later experts execute, retained experts keep their native mixture coefficients, and one threshold calibrated on unlabeled router traces meets a requested average budget while capping the depth of every token. At matched compute on Qwen3-30B-A3B, CED lowers C4 perplexity by 17.5% relative to both NAEE and ACE, and it wins all 18 calibrated comparis",
     "path": "papers/26/11/2611.34983.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1524,
+    "translated_title": "CED-MoE：基于冻结专家路由器的可逆服务层级",
+    "translated_abstract": "服务已发布混合专家模型（MoE）的网络服务必须随流量变化在质量与成本之间进行权衡，但每个路由器对每个 token 执行固定数量的专家。在冻结模型中跳过专家可以提供这种控制能力，但现有的主流跳过规则（如 NAEE 和 ACE）会对保留的门控权重进行重新归一化。我们发现，这种会放大专家分支增益的重新归一化，其导致的困惑度上升是“改变跳过哪些专家”的六倍以上。我们提出 CED-MoE，它采用校准专家延迟执行（Calibrated Expert Deferral, CED）：由基于前缀的路由器相对分数决定后续哪些专家执行，被保留的专家保持其原始混合系数，并且仅需在无标签路由器轨迹上校准的一个阈值，即可在满足请求的平均预算的同时限制每个 token 的执行深度。在 Qwen3-30B-A3B 上匹配计算量的条件下，CED 相对于 NAEE 和 ACE 将 C4 困惑度降低了 17.5%，并在全部 18 个校准比较中获胜（原文此处截断）。",
+    "tldr": "提出CED-MoE，通过校准专家延迟执行（CED）避免对保留门控权重重新归一化，仅需在无标签路由轨迹上校准一个阈值，即可在冻结MoE模型上实现可逆的服务层级，在匹配计算量下相对NAEE和ACE将C4困惑度降低17.5%。",
+    "en_tdlr": "CED-MoE applies Calibrated Expert Deferral (CED), which avoids renormalizing retained gate weights and uses a prefix-relative router score with a single calibrated threshold to deliver reversible service tiers in frozen MoE models, cutting C4 perplexity by 17.5% relative to NAEE and ACE at matched compute."
 }

@@ -4,9 +4,8 @@
     "link": "https://arxiv.org/abs/2611.35440",
     "context": "Title: CriticGEC: Learning Diagnostic Feedback for Chinese Grammatical Error Correction\nAbstract: arXiv:2611.35440v1 Announce Type: new  Abstract: Chinese grammatical error correction (CGEC) aims to detect and correct errors in Chinese text while preserving the intended meaning. Existing methods primarily produce corrected sentences. However, in educational settings, the goal is not only to provide a correct sentence, but also to diagnose learners' own correction attempts and guide them through further revision. To address this need, we propose CriticGEC, a diagnostic feedback model that examines a candidate correction to identify Undercorrection, Overcorrection and Miscorrection, and generates explanatory natural-language critiques. To train CriticGEC, we automatically construct 253,223 high-quality critique examples from existing CGEC corpora without additional manual annotation. We further introduce two complementary mechanisms for utilizing these critiques. Sequential Revision guides the actor through successive rounds of diagnosis and revision, while Parallel Revision generate",
     "path": "papers/26/11/2611.35440.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1097,
+    "translated_title": "CriticGEC：面向中文语法纠错的学习诊断反馈",
+    "translated_abstract": "中文语法纠错（CGEC）旨在检测并纠正中文文本中的错误，同时保留作者的本意。现有方法主要产出纠正后的句子，然而在教育场景中，目标不仅是给出一个正确的句子，还需要诊断学习者自身的纠错尝试，并引导他们进行进一步的修改。为满足这一需求，我们提出了CriticGEC，一个诊断反馈模型，它可以审查候选的纠正结果，识别出“纠正不足”、“过度纠正”和“误纠正”三类问题，并生成解释性的自然语言评语。为训练CriticGEC，我们在无需额外人工标注的情况下，从现有的CGEC语料库中自动构建了253,223条高质量的评语样本。我们进一步引入了两种互补的机制来利用这些评语：序贯修订通过连续多轮的诊断与修改来引导生成模型，而并行修订生成……（摘要原文在此处截断）",
+    "tldr": "论文提出诊断反馈模型CriticGEC，能识别中文语法纠错结果中的纠正不足、过度纠正和误纠正三类问题并生成解释性评语，且无需额外人工标注即可从现有语料自动构建25万余条高质量评语数据，进而通过序贯修订和并行修订机制引导模型迭代改进纠错效果。"
 }

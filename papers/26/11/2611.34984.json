@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2611.34984",
     "context": "Title: TRAIL-UKB: A sparse-autoencoder atlas of disease-trajectory transformer representations\nAbstract: arXiv:2611.34984v1 Announce Type: new  Abstract: We present TRAIL-UKB, a sparse-autoencoder (SAE) feature atlas of a Delphi-2M-inspired masked-event transformer trained on 5.1 million first-occurrence ICD-10 events from 502,383 UK Biobank participants. SAEs decompose the model's internal representations into sparse, individually interpretable features. An automated pipeline produces feature cards combining clinical context, temporal patterns, genotype associations, model-output effects, logical activation rules and natural-language descriptions.   A feature's activation may reflect a diagnosis, its surrounding context, or both. To distinguish additional contextual selectivity from patterns inherited from the diagnoses themselves, we compare observed feature context with diagnosis-conditioned expectations, weighting each diagnosis's usual context by its share of feature activation mass.   The atlas contains 7,712 features representing diagnosis indicators, comorbidity and temporal conte",
     "path": "papers/26/11/2611.34984.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1345,
+    "translated_title": "TRAIL-UKB：疾病轨迹Transformer表示的稀疏自编码器图谱",
+    "translated_abstract": "我们提出TRAIL-UKB，这是一个稀疏自编码器（SAE）特征图谱，基于一个受Delphi-2M启发的掩码事件Transformer模型构建，该模型在502,383名英国生物银行（UK Biobank）参与者的510万条首次发生的ICD-10疾病事件上训练而成。稀疏自编码器将模型的内部表示分解为稀疏的、可单独解释的特征。一个自动化流水线生成特征卡片，将临床背景、时间模式、基因型关联、模型输出效应、逻辑激活规则和自然语言描述整合在一起。特征的激活可能反映某个诊断、其周围的上下文背景，或两者兼有。为了区分额外的上下文选择性与从诊断本身继承的模式，我们将观察到的特征上下文与诊断条件下的预期进行比较，按每个诊断在特征激活质量中的占比对其通常的上下文进行加权。该图谱包含7,712个特征，代表诊断指标、共病和时间背景等信息。",
+    "tldr": "TRAIL-UKB基于50万余名英国生物银行参与者的疾病轨迹数据训练Transformer模型，并利用稀疏自编码器将其内部表示分解为7712个可解释特征，通过自动化特征卡片整合临床、时间、基因型和模型输出等多维度信息，构建了首个疾病轨迹模型的稀疏自编码器特征图谱。",
+    "en_tdlr": "TRAIL-UKB introduces a sparse-autoencoder feature atlas that decomposes a disease-trajectory transformer trained on 502K UK Biobank participants into 7,712 interpretable features, with an automated pipeline producing feature cards that integrate clinical context, temporal patterns, genotype associations, and model-output effects."
 }

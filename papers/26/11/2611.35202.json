@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2611.35202",
     "context": "Title: An Edge-Computing Reference Architecture for Real-Time Structural Health Monitoring: Design and Validation on Three In-Service Bridges\nAbstract: arXiv:2611.35202v1 Announce Type: new  Abstract: Structural health monitoring of bridge inventories is limited less by sensors or detection algorithms than by the computing architecture that turns continuous vibration streams into operational information. Centralized designs stream raw waveforms to a server, add tens of seconds of delay, scale poorly in cost, and stop working during the network disruptions that accompany the events they are meant to observe. This paper presents a reference architecture that moves anomaly detection to an edge node at the structure and transmits only compact health summaries and anomaly events. The edge tier combines a structure-specific spectrogram front end with a reconstruction-error detector trained on reference-condition windows only and a threshold calibrated per structure. The design is validated on openly licensed data from three in-service bridges of three structural forms: a steel bowstring railway bridge with a documented connection deficiency",
     "path": "papers/26/11/2611.35202.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1341,
+    "translated_title": "一种面向实时结构健康监测的边缘计算参考架构：基于三座在役桥梁的设计与验证",
+    "translated_abstract": "桥梁群体结构健康监测的瓶颈更多不在于传感器或检测算法，而在于将连续振动数据流转化为可操作信息的计算架构。集中式方案将原始波形流式传输到服务器，会引入数十秒的延迟，成本扩展性差，并且在网络中断——恰恰是伴随其本应观测的事件而发生的——期间停止工作。本文提出一种参考架构，将异常检测下沉至结构现场的边缘节点，仅传输紧凑的健康摘要和异常事件。边缘层将结构专属的频谱图前端、仅在参考状态窗口上训练的重构误差检测器，以及针对每个结构单独校准的阈值相结合。该设计在三座不同结构形式在役桥梁的开放授权数据上得到验证，其中包括一座存在记录在案连接缺陷的钢弓弦铁路桥……",
+    "tldr": "该论文提出将桥梁异常检测下沉至结构现场的边缘计算参考架构——结合结构专属频谱图前端、仅用参考状态数据训练的重构误差检测器及逐结构校准的阈值，只传输紧凑健康摘要与异常事件，并在三座在役桥梁数据上验证了其有效性与鲁棒性。",
+    "en_tdlr": "This paper proposes an edge-computing reference architecture that moves bridge anomaly detection to on-structure edge nodes—combining structure-specific spectrogram front ends, reconstruction-error detectors trained only on reference-condition windows, and per-structure calibrated thresholds—transmitting only compact health summaries and anomaly events, validated on openly licensed data from three in-service bridges."
 }

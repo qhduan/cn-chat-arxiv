@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2611.35671",
     "context": "Title: LegalScope: Measuring Exam-to-Case Transfer in LLM Legal Reasoning\nAbstract: arXiv:2611.35671v1 Announce Type: new  Abstract: Public legal exams are widely used to evaluate legal reasoning in large language models, yet it remains unclear whether exam performance reflects the ability to reason over real-case facts. We introduce LegalScope, a dual-track benchmark that pairs 861 legal-exam questions with 276 lawyer-reviewed issue-stance prompts derived from de-identified Chinese judgments. LegalScope evaluates models under both reference-answer scoring and case-based rubric scoring, enabling direct analysis of exam-to-case transfer. Across 28 model groups, public-exam scores correlate with real-case scores (Pearson r = 0.817) but do not fully predict them; citation relevance receives lower mean scores than argument validity under both automatic and lawyer evaluation. We further show that automated evaluation aligns strongly with human review on exam answers but less reliably on real-case legal analysis, highlighting the need for expert-grounded case evaluation.",
     "path": "papers/26/11/2611.35671.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1013,
+    "translated_title": "LegalScope：测量大语言模型法律推理中从考试到案例的迁移能力",
+    "translated_abstract": "公开的法律考试被广泛用于评估大语言模型的法律推理能力，然而考试成绩是否反映了模型对真实案例事实进行推理的能力仍不清楚。我们提出了LegalScope，这是一个双轨基准，将861道法律考试题与276个经律师审核、源自脱敏中国裁判文书的争议焦点立场提示进行配对。LegalScope在参考答案评分和基于案例的评分标准评分两种方式下评估模型，从而能够直接分析从考试到案例的迁移能力。在28个模型组的实验中，公开考试成绩与真实案例成绩相关（皮尔逊相关系数 r = 0.817），但并不能完全预测后者；在自动评估和律师评估下，引用相关性的平均得分均低于论证有效性得分。我们进一步表明，自动评估在考试答案上与人工审核高度一致，但在真实案例法律分析上的可靠性较低，这凸显了基于专家的案例评估的必要性。",
+    "tldr": "该研究提出双轨基准LegalScope，发现法律考试成绩与真实案例分析表现相关但不能完全预测，且自动评估在真实案例分析上可靠性不足，凸显了基于专家的案例评估需求。",
+    "en_tdlr": "This paper introduces LegalScope, a dual-track benchmark showing that legal exam scores correlate with but do not fully predict real-case reasoning performance, and automated evaluation is less reliable on real-case legal analysis, highlighting the need for expert-grounded case evaluation."
 }

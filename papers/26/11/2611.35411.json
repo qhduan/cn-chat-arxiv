@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2611.35411",
     "context": "Title: Bayesian Language Decision: Looking Back and Planning Ahead\nAbstract: arXiv:2611.35411v1 Announce Type: new  Abstract: System I decision models select among candidate actions directly, whereas System II models allocate additional inference-time computation to deliberative planning. Pairing the two lets a fast actor pursue long-horizon plans without invoking the planner at every step. Between planner calls, however, each decision must weigh what recent interactions reveal against where the plan points. We treat this trade-off as Bayesian inference over actions, with the past forming a prior and the planned future serving as evidence. Scoring this evidence directly would require knowing where each action leads. Under a simple factorization, Bayes' rule instead recasts it as how much the planned future raises or lowers each action's probability under the actor itself. We introduce Bayesian Language Decision (BLaDe), a training-free framework that queries one frozen actor under three contexts (the observation alone, with recent history, and with the planner'",
     "path": "papers/26/11/2611.35411.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1205,
+    "translated_title": "贝叶斯语言决策：回望过去与规划未来",
+    "translated_abstract": "系统I决策模型直接在候选动作中进行选择，而系统II模型则分配额外的推理时计算来进行深思熟虑的规划。将两者结合可以让一个快速的执行器追求长期计划，而无需在每一步都调用规划器。然而，在两次规划器调用之间，每个决策都必须权衡近期交互所揭示的信息与计划所指的方向。我们将这种权衡视为对动作的贝叶斯推断：过去形成先验，而规划的未来充当证据。直接对证据进行评分需要知道每个动作会导致什么结果。在一个简单的因子分解下，贝叶斯法则将其重新表述为规划的未来在执行器自身作用下提升或降低每个动作概率的程度。我们提出了贝叶斯语言决策，这是一个无需训练的框架，它在三种上下文中查询同一个冻结的执行器（仅观察、结合近期历史、以及结合规划器的规划）。",
+    "tldr": "提出了无需训练的贝叶斯语言决策框架BLaDe，将过去交互作为先验、规划的未来作为证据，通过贝叶斯法则在两次规划器调用之间对动作进行推断，实现系统I快速执行与系统II长期规划的高效结合。",
+    "en_tdlr": "Introduces BLaDe, a training-free Bayesian framework that treats past interactions as a prior and planned futures as evidence, using Bayes' rule to guide action selection between planner calls, thereby efficiently combining fast System I execution with deliberative System II planning."
 }

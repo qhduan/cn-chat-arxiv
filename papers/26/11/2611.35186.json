@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2611.35186",
     "context": "Title: GSETS: Gaussian Smoothed Efficient Transition Sampling for Data-Driven Digital Twin Models\nAbstract: arXiv:2611.35186v1 Announce Type: new  Abstract: Data-driven models and digital twins are fundamentally limited by the quality of their training data, and acquisition cost often constrains how much can be collected. Conventional one-shot methods such as uniform grid and random sampling determine where samples are placed in the operating space, but not the order in which they are visited, leaving the step transitions that dictate transient behavior unoptimized. Adaptive sampling partially addresses this, but only through a closed loop that retrains the surrogate at every step, which is impractical when data acquisition and training are structurally decoupled. This paper introduces Gaussian-Smoothed Efficient Transition Sampling (GSETS), a one-shot trajectory generation framework that maximizes transition diversity and information density per sample. Base GSETS performs a memory-augmented random walk over a discretized state space, tracking prior exploration in a global visitation heatma",
     "path": "papers/26/11/2611.35186.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1229,
+    "translated_title": "GSETS：面向数据驱动数字孪生模型的高斯平滑高效转移采样方法",
+    "translated_abstract": "数据驱动模型和数字孪生从根本上受限于其训练数据的质量，而数据采集成本往往限制了可收集数据的数量。传统的单次采样方法（如均匀网格和随机采样）仅决定样本在运行空间中的放置位置，却不考虑样本被访问的顺序，导致决定瞬态行为的步进转移未被优化。自适应采样部分解决了这一问题，但它依赖于在每个步骤都重新训练代理模型的闭环机制，这在数据采集与模型训练在结构上相互解耦的场景中并不实用。本文提出高斯平滑高效转移采样（GSETS），这是一种单次轨迹生成框架，可最大化每个样本的转移多样性和信息密度。基础版GSETS在离散化状态空间上执行记忆增强的随机游走，并通过全局访问热力图跟踪先前的探索情况……",
+    "tldr": "本文提出GSETS，一种单次轨迹生成采样框架，通过记忆增强的随机游走最大化样本间的转移多样性和信息密度，无需闭环重训练即可为数据驱动数字孪生模型生成高质量训练数据。",
+    "en_tdlr": "GSETS is a one-shot trajectory generation framework that employs a memory-augmented random walk to maximize transition diversity and information density per sample, enabling high-quality training data acquisition for data-driven digital twin models without requiring closed-loop retraining."
 }

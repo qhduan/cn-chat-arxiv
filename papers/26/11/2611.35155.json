@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2611.35155",
     "context": "Title: Error Bounds and Periodic-Point Approximation in Autonomous Echo State Networks\nAbstract: arXiv:2611.35155v1 Announce Type: new  Abstract: A reservoir computer trained only to predict one step of a dynamical system can be run autonomously by feeding its own prediction back as input. Its multistep predictions then approximate iterates of the map, although the reservoir is never trained on them. We establish explicit bounds on what these predictions inherit from the iterated map. If the reservoir has just received a periodic point of the map, its autonomous prediction one period later returns within a computable distance of that point. A global bound on the multistep prediction error depends on the Lipschitz constant of the map, a sharper local bound depends on the Jacobians along the orbit, and a residual bound shows that a periodic point of the autonomous reservoir is an approximate periodic point of the map. A Lyapunov-rate heuristic defines a practical prediction horizon. We validate the framework on the logistic map, the H\\'enon map, and a time-discretized Lorenz system,",
     "path": "papers/26/11/2611.35155.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1278,
+    "translated_title": "自主回声状态网络中的误差界与周期点逼近",
+    "translated_abstract": "仅训练用于预测动力系统单步演化的储备池计算机可以通过将其自身的预测反馈作为输入而自主运行。其多步预测随后能够近似映射的迭代，尽管储备池从未针对这些迭代进行过训练。我们为这些预测从迭代映射中继承的性质建立了显式界。如果储备池刚刚接收到映射的一个周期点，则其一个周期后的自主预测将在可计算的距离内返回到该点附近。多步预测误差的全局界取决于映射的Lipschitz常数，更精细的局部界取决于轨道沿线的雅可比矩阵，而残差界表明自主储备池的周期点是映射的近似周期点。基于Lyapunov速率的启发式方法定义了实用的预测视界。我们在逻辑斯蒂映射、Hénon映射和时间离散化的Lorenz系统上验证了该框架。",
+    "tldr": "本文为仅经单步预测训练的储备池计算机的自主多步预测建立了显式误差界，证明其能以可计算的距离逼近动力系统映射的周期点，并给出全局界、局部界、残差界及基于Lyapunov速率的实用预测视界。",
+    "en_tdlr": "This paper establishes explicit error bounds for the autonomous multistep predictions of reservoir computers trained only on single-step prediction, proving that they approximate periodic points of the dynamical system's map within computable distances, with global, local, and residual bounds and a Lyapunov-rate-based prediction horizon."
 }

@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2611.35007",
     "context": "Title: The Content-Geometry Tradeoff in World Models: When JEPA Learns Latent Maps\nAbstract: arXiv:2611.35007v1 Announce Type: new  Abstract: A latent world model for planning needs two properties: latent distances that smoothly track progress toward a goal (geometry), and task-relevant factors that remain decodable from the latent representation (content). Common approaches prevent representation collapse with a stop-gradient (SG) target or a distributional regularizer, but we find that both often yield poor latent geometry. In this paper, we introduce sliced variance regularization (SVReg), which imposes a variance floor on latent projections along random directions. SVReg learns a smooth map of the agent's state. Its latent trajectories are smooth, and its latent distances track progress in navigation and reaching. These geometric benefits, however, can come with a tradeoff in content. SVReg can discard slowly changing, hard-to-predict factors, such as the pose of a manipulated object, that SG variants tend to preserve. To address this tradeoff, we propose Slow SVReg, which",
     "path": "papers/26/11/2611.35007.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1483,
+    "translated_title": "世界模型中的内容-几何权衡：当JEPA学习潜在地图时",
+    "translated_abstract": "用于规划的潜在世界模型需要两个特性：能够平滑跟踪朝目标进展的潜在距离（几何），以及任务相关因素在潜在表示中保持可解码（内容）。常见方法通过停止梯度（SG）目标或分布正则化器来防止表示坍缩，但我们发现这两种方法通常会产生较差的潜在几何。本文引入了切片方差正则化（SVReg），它对沿随机方向的潜在投影施加方差下限。SVReg能够学习到智能体状态的平滑地图：其潜在轨迹平滑，且其潜在距离能在导航和够取任务中跟踪进展。然而，这些几何上的收益可能伴随着内容上的权衡——SVReg可能丢弃变化缓慢、难以预测的因素，例如被操作物体的姿态，而SG变体往往保留这些因素。为解决这一权衡，我们提出了Slow SVReg，它",
+    "tldr": "本文提出切片方差正则化（SVReg），通过在随机方向的潜在投影上施加方差下限，使JEPA世界模型学习到平滑的潜在地图并有效跟踪任务进展，同时揭示了潜在几何与内容保留之间的权衡，并提出Slow SVReg来缓解SVReg丢弃难以预测因素的问题。",
+    "en_tdlr": "This paper proposes Sliced Variance Regularization (SVReg), which imposes a variance floor on latent projections along random directions so that JEPA world models learn smooth latent maps that track task progress, while revealing a geometry-content tradeoff and proposing Slow SVReg to mitigate the loss of hard-to-predict factors."
 }

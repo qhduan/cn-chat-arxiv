@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2611.36334",
     "context": "Title: BoschDreams-7V: Controllable Surround-View Video World Model for Long-Horizon Autonomous Driving\nAbstract: arXiv:2611.36334v1 Announce Type: cross  Abstract: Closed-loop validation of autonomous driving requires surround-camera video streams that preserve 3D geometric coherence across overlapping views, remain visually stable over multi-minute rollouts, respond faithfully to counterfactual maneuvers, and run at real-time sensor rates. We present BoschDreams-7V, a controllable seven-camera world model that decouples physical state evolution from neural sensor synthesis. An explicit 3D simulator advances traffic dynamics and projects HDMap vectors and oriented 3D bounding boxes into each calibrated camera. This lets a 28-block causal Diffusion Transformer focus on photorealistic rendering over a sparse 7-edge (14-directed-edge) physical rig adjacency graph. A four-stage curriculum progresses from a bidirectional surround teacher and a block-causal student through few-step self-forcing distillation to Antiphon Forcing. This final stage combines a Layout-Aware Kernel Score (LAK) with role-decou",
     "path": "papers/26/11/2611.36334.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1559,
+    "translated_title": "BoschDreams-7V：面向长时程自动驾驶的可控环视视频世界模型",
+    "translated_abstract": "自动驾驶的闭环验证需要环视相机视频流，这些视频流需在重叠视角之间保持3D几何一致性、在多分钟的推演过程中保持视觉稳定性、能够真实地响应反事实操控，并以实时传感器帧率运行。我们提出了 BoschDreams-7V，这是一个可控的七相机世界模型，它将物理状态演化与神经传感器合成相解耦。一个显式3D模拟器推进交通动力学演化，并将高精地图（HDMap）矢量与带朝向的3D边界框投影到每个经过标定的相机中。这使得一个28块的因果扩散Transformer能够专注于在稀疏的7条边（14条有向边）物理相机架邻接图上完成照片级逼真渲染。一个四阶段的训练课程从双向环视教师模型与分块因果学生模型出发，经过少步自强制蒸馏，最终进入“反唱强制”阶段。这一最终阶段将布局感知核分数与角色解耦……（摘要原文在此处截断）",
+    "tldr": "BoschDreams-7V 通过显式3D模拟器将物理状态演化与神经渲染解耦，并采用包含布局感知核分数与反唱强制的四阶段课程训练28块因果扩散Transformer，从而生成几何一致、长时程稳定且可实时运行的可控七相机环视视频，服务于自动驾驶的闭环验证。",
+    "en_tdlr": "BoschDreams-7V is a controllable seven-camera surround-view video world model that decouples physical state evolution from neural sensor synthesis via an explicit 3D simulator and a 28-block causal Diffusion Transformer trained with a four-stage curriculum, enabling geometrically coherent, long-horizon, real-time video generation for closed-loop autonomous driving validation."
 }

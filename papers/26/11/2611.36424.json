@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2611.36424",
     "context": "Title: cuDNN Linear Attention: Optimized Mamba-2, GDN, GDP, KDA, and GDN-2 Kernels for NVIDIA GPUs\nAbstract: arXiv:2611.36424v1 Announce Type: new  Abstract: Linear attention replaces the softmax attention of Transformers with a fixed-size recurrent state, so that the runtime of prefill grows linearly rather than quadratically with the sequence length and the runtime of every decode step is constant in it. Many recent models have adopted a hybrid architecture where some layers swap dense attention for linear attention variants. cuDNN now ships optimized fused kernels for five linear attention variants, Mamba-2, Gated DeltaNet (GDN), Gated DeltaProduct (GDP), Kimi Delta Attention (KDA), and Gated DeltaNet-2 (GDN-2), on Blackwell (SM100, SM103), covering the training forward and backward passes. All of the kernels are open source and ship in cuDNN at https://github.com/NVIDIA/cudnn-frontend. In this paper, we walk through the optimizations that produce speedups over the state-of-the-art baselines. We start the kernel design from a single persistent kernel per pass. Then, in low $B \\cdot H$ sett",
     "path": "papers/26/11/2611.36424.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1453,
+    "translated_title": "cuDNN 线性注意力：面向 NVIDIA GPU 的优化 Mamba-2、GDN、GDP、KDA 和 GDN-2 内核",
+    "translated_abstract": "线性注意力用固定大小的循环状态取代了 Transformer 的 softmax 注意力，使得预填充阶段的运行时间随序列长度线性增长而非二次方增长，且每个解码步骤的运行时间保持恒定。许多近期模型采用了混合架构，其中部分层将密集注意力替换为线性注意力变体。cuDNN 现已在 Blackwell 架构（SM100、SM103）上发布针对五种线性注意力变体的优化融合内核：Mamba-2、门控 DeltaNet（GDN）、门控 DeltaProduct（GDP）、Kimi Delta Attention（KDA）和门控 DeltaNet-2（GDN-2），涵盖训练的前向和后向传播。所有内核均为开源，并随 cuDNN 一起发布，地址为 https://github.com/NVIDIA/cudnn-frontend。在本文中，我们详细介绍了相对于最先进基线实现加速的各项优化方法。我们从每次传递使用单个持久化内核开始进行内核设计。随后，在低 B·H 设定中……",
+    "tldr": "NVIDIA 在 cuDNN 中发布了面向 Blackwell GPU 的五种线性注意力变体（Mamba-2、GDN、GDP、KDA、GDN-2）的开源优化融合内核，通过持久化内核设计等优化手段实现了超越现有最先进基线的加速。",
+    "en_tdlr": "NVIDIA ships open-source optimized fused cuDNN kernels for five linear attention variants (Mamba-2, GDN, GDP, KDA, and GDN-2) on Blackwell GPUs, achieving speedups over state-of-the-art baselines through persistent kernel design and other optimizations."
 }

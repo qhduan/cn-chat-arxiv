@@ -4,9 +4,8 @@
     "link": "https://arxiv.org/abs/2611.35055",
     "context": "Title: Triangles Are All You Need: Subcubic Protein Structure Prediction with TriHyena\nAbstract: arXiv:2611.35055v1 Announce Type: new  Abstract: Triangle attention (TriAttn) and triangle multiplication (TriMul) are core operations in protein structure models, but their cubic scaling limits training and inference on large biomolecules. We introduce TriHyena, a gated FFT-based triangle mixer with O(L^2 logL) compute complexity. At sequence length 2048, TriHyena trains 3.2 - 7.0x faster than TriAttn and 1.5 - 1.7x faster than TriMul across NVIDIA B300, B200, H200, H100, and A100 GPUs, with further gains at wider pair representations. In reduced-scale RoseTTAFold3 (RF3) ablations, replacing TriAttn with TriHyena preserves baseline protein and protein-protein interface lDDT. Replacing both TriAttn and TriMul with TriHyena, yielding an all-TriHyena model, retains baseline lDDT for monomers and is close in lDDT (-0.04) for protein interfaces. In protein generation with Genie2, replacing TriMul with TriHyena yields comparable designability and diversity. TriHyena is thus an efficient sub",
     "path": "papers/26/11/2611.35055.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1483,
+    "translated_title": "三角形就是你所需要的全部：基于TriHyena的亚立方复杂度蛋白质结构预测",
+    "translated_abstract": "三角注意力和三角乘法是蛋白质结构模型中的核心操作，但其立方级的计算复杂度限制了对大型生物分子的训练与推理。我们提出了TriHyena，一种基于门控FFT的三角混合器，其计算复杂度为O(L²logL)。在序列长度为2048时，TriHyena在NVIDIA B300、B200、H200、H100和A100各款GPU上的训练速度比TriAttn快3.2至7.0倍，比TriMul快1.5至1.7倍，并且在更宽的配对表示下能获得进一步的加速。在缩减规模的RoseTTAFold3（RF3）消融实验中，用TriHyena替换TriAttn能够保持基线的蛋白质及蛋白质-蛋白质界面的lDDT分数。将TriAttn和TriMul全部替换为TriHyena（即全TriHyena模型）后，在单体上保持基线lDDT水平，在蛋白质界面上lDDT也接近基线（仅低0.04）。在使用Genie2进行蛋白质生成时，用TriHyena替换TriMul可获得相当的可设计性和多样性。因此，TriHyena是一种高效的亚立方……",
+    "tldr": "提出TriHyena，一种基于门控FFT的三角混合器，将蛋白质结构模型中三角注意力/三角乘法的立方计算复杂度降低至O(L²logL)，在多款GPU上实现数倍加速的同时，保持了与基线相当的蛋白质结构预测与生成性能。"
 }

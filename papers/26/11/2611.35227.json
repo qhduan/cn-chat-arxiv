@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2611.35227",
     "context": "Title: \"Please Reach Out\": Evaluating LLM Referrals to Professional Support After Mental Health Disclosures\nAbstract: arXiv:2611.35227v1 Announce Type: new  Abstract: Large language models (LLMs) encounter disclosures of mental health distress from users. Drawing on guidelines for mental health first aid, a peer mental health support framework that does not presume clinical expertise, we examine how mental health disclosure severity level, symptom type, and conversational context shape LLM referrals to professional help. We introduce MH-Disclosure, a manually written dataset of 840 prompts covering 42 depression and anxiety symptoms and 4 severity levels. Across 8 LLMs, we measure referrals to three destinations: mental health professionals, general healthcare professionals, and support helplines. We find that LLMs sharply increase referrals between inputs disclosing no symptoms versus mild symptoms, while responses to further changes in symptom severity vary greatly across models. We also find that symptom type affects referral destination for all LLMs. To simulate circumstances associated with model",
     "path": "papers/26/11/2611.35227.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1568,
+    "translated_title": "“请寻求专业帮助”：评估大语言模型在用户披露心理健康困扰后对专业支持的转介",
+    "translated_abstract": "大型语言模型（LLM）会面对用户披露的心理健康困扰。借鉴“心理健康急救”指南——一个不预设临床专业知识要求的同伴心理健康支持框架——我们研究了心理健康披露的严重程度、症状类型和对话情境如何塑造LLM对专业帮助的转介。我们推出了MH-Disclosure，一个手工编写的包含840条提示的数据集，涵盖42种抑郁和焦虑症状以及4个严重程度等级。我们在8个大语言模型上测量了向三个目的地的转介情况：心理健康专业人员、一般医疗专业人员和援助热线。我们发现，从披露无症状到披露轻度症状之间，LLM的转介数量急剧增加，而对症状严重程度进一步变化的响应在不同模型之间差异巨大。我们还发现，症状类型会影响所有LLM的转介目的地。为了模拟与模型……（摘要原文在此处截断）",
+    "tldr": "该论文构建了涵盖42种抑郁和焦虑症状、4个严重程度等级的840条提示数据集MH-Disclosure，系统评估8个大语言模型在用户披露心理困扰后向心理健康专业人员、一般医疗人员和援助热线的转介行为，发现模型在无症状与轻度症状之间显著增加转介、但响应严重程度进一步变化的方式因模型而异，且症状类型影响所有模型的转介目的地。",
+    "en_tdlr": "The paper introduces MH-Disclosure, an 840-prompt dataset covering 42 depression and anxiety symptoms across four severity levels, and evaluates how 8 LLMs refer users disclosing mental distress to professionals or helplines, finding that referrals rise sharply from no to mild symptoms but responses to further severity changes vary widely across models, with symptom type shaping the referral destination for all LLMs."
 }

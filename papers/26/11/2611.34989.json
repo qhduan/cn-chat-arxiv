@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2611.34989",
     "context": "Title: ERA5-Derived Data and Resources for Generative Modeling of 2-m Air Temperature over South Asia\nAbstract: arXiv:2611.34989v1 Announce Type: new  Abstract: Reliable, high-resolution temperature datasets are essential for characterizing regional climate variability, developing data-driven weather and climate applications, and benchmarking machine-learning methods for geophysical data using personal computers or workstations. We present machine learning resources and applications for a 40-year, 3-hourly, 0.25{\\deg} gridded sub-sampled dataset of 2-m air temperature derived from ERA5 over South Asia and surrounding regions for 1985--2024. The dataset provides spatially and temporally consistent near-surface temperature fields. With machine-learning-ready preprocessing, including temporal conditioning by day of year and 3-hourly time of day, standardized data representation, and predefined training and testing periods, these characteristics facilitate reproducible experimentation with spatiotemporal learning and generative modeling while preserving seasonal and diurnal temperature variability. ",
     "path": "papers/26/11/2611.34989.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1205,
+    "translated_title": "基于ERA5的南亚2米气温生成建模数据与资源",
+    "translated_abstract": "可靠的高分辨率温度数据集对于刻画区域气候变率、开发数据驱动的天气与气候应用，以及在使用个人电脑或工作站的情况下对地球物理数据的机器学习方法进行基准测试至关重要。我们展示了用于机器学习的资源与应用，其数据集是基于ERA5的南亚及周边地区1985–2024年间40年、3小时间隔、0.25°网格采样的2米气温数据。该数据集提供了时空一致的近地表温度场。通过机器学习就绪的预处理，包括按一年中的日期（day of year）和3小时时刻进行时间条件化、标准化的数据表示，以及预定义的训练与测试时期，这些特性便于开展可复现的时空学习与生成建模实验，同时保留了温度的季节性和日变化特征。",
+    "tldr": "该论文发布了基于ERA5的南亚及周边地区40年、3小时分辨率、0.25°网格的2米气温机器学习就绪数据集，通过标准化预处理和预定义训练测试划分，支持可复现的时空学习与生成建模实验。",
+    "en_tdlr": "The paper releases a machine-learning-ready 40-year, 3-hourly, 0.25° gridded ERA5-derived 2-m air temperature dataset over South Asia, with standardized preprocessing and predefined training/testing periods enabling reproducible spatiotemporal learning and generative modeling experiments while preserving seasonal and diurnal temperature variability."
 }

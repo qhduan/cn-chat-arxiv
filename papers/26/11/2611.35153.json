@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2611.35153",
     "context": "Title: Aligning Language Models for Differentially Private Text Generation: A Human-centered Pathway for Better Acceptability and Usability\nAbstract: arXiv:2611.35153v1 Announce Type: new  Abstract: Integrating Differential Privacy (DP) into text privatization has been bolstered by leveraging generative models for private text generation. However, the inherent requirement of DP for noise injection presents problems for coherent text outputs. Grounded in the theoretical notion of acceptability, our work confirms, through a survey with 294 humans and a subsequent thematic analysis, that DP text generation is generally not human acceptable. Seeking to remedy this, we use the human preferences collected from our survey study to align the decoder of DP-BART, a seminal method in document-level, encoder-decoder DP text generation. We show that alignment with human preferences improves coherence and acceptability, without loss to (and sometimes gaining) utility and empirical privacy. Based on our findings, we argue that addressing the usability challenge in DP text privatization must be grounded in human preferences, which can in turn infor",
     "path": "papers/26/11/2611.35153.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1313,
+    "translated_title": "面向差分隐私文本生成的语言模型对齐：一条以人为中心的更好可接受性与可用性路径",
+    "translated_abstract": "将差分隐私（DP）融入文本隐私化处理，近年来通过利用生成式模型进行私有文本生成而得到了有力推动。然而，DP固有的噪声注入要求给连贯的文本输出带来了难题。基于可接受性这一理论概念，我们的工作通过对294人的问卷调查及随后的主题分析证实，DP文本生成的结果通常无法被人类所接受。为了解决这一问题，我们利用调查研究中收集的人类偏好来对齐DP-BART的解码器——DP-BART是文档级、编码器-解码器架构DP文本生成中的一项开创性方法。结果表明，与人类偏好进行对齐可以改善生成文本的连贯性和可接受性，同时不损失（有时甚至提升）效用和经验隐私。基于我们的研究发现，我们认为，解决DP文本隐私化中的可用性挑战必须以人类偏好为基础，而这些偏好反过来又能为进一步……",
+    "tldr": "该研究通过对294人的调查证实差分隐私文本生成结果普遍不被人类接受，并利用收集到的人类偏好对齐DP-BART解码器，在不损失（甚至提升）效用与经验隐私的前提下显著改善了生成文本的连贯性和可接受性。",
+    "en_tdlr": "This paper confirms through a survey of 294 people that differentially private text generation is generally unacceptable to humans, and aligns the DP-BART decoder with collected human preferences, improving coherence and acceptability without sacrificing—and sometimes even enhancing—utility and empirical privacy."
 }

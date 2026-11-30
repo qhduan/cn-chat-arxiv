@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2611.34985",
     "context": "Title: Interference-Aware DeltaNet for Streaming Data\nAbstract: arXiv:2611.34985v1 Announce Type: new  Abstract: Transformers excel at sequence modeling through attention, but their quadratic compute and growing key-value cache make them costly for long-range streaming tasks. Linear attention variants, such as DeltaNet, address this by reformulating attention as a recurrent memory equipped with an error-corrective update rule. However, we show that DeltaNet's update rule induces unintended interference on past-key responses, as the correction signal leaks into every past key that is not orthogonal to the current one. We propose Interference-Aware DeltaNet (IA-DeltaNet), which generalizes the delta rule by decoupling the key used for error evaluation from the direction along which the memory is updated. We formulate the choice of write direction as a constrained quadratic program that minimizes the total squared interference on past-key responses while exactly preserving DeltaNet's current-key correction, and derive its closed-form solution as a pre",
     "path": "papers/26/11/2611.34985.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1608,
+    "translated_title": "面向流式数据的干扰感知DeltaNet",
+    "translated_abstract": "Transformer通过注意力机制在序列建模方面表现出色，但其二次方计算量以及不断增长的键值缓存，使得它们在长程流式任务中代价高昂。诸如DeltaNet等线性注意力变体通过将注意力重新表述为配备误差修正更新规则的循环记忆来解决这一问题。然而，我们发现DeltaNet的更新规则会对过去键的响应产生意外的干扰，因为修正信号会泄露到每一个与当前键不正交的过去键中。为此，我们提出干扰感知DeltaNet（IA-DeltaNet），它通过将用于误差评估的键与记忆更新的方向解耦，从而对delta规则进行了推广。我们将写入方向的选择表述为一个约束二次规划问题，该问题在精确保留DeltaNet对当前键的修正的同时，最小化对过去键响应的总平方干扰，并推导出其闭式解为一种预……（原文摘要在此处截断）",
+    "tldr": "本文提出干扰感知DeltaNet（IA-DeltaNet），通过将误差评估所用的键与记忆更新方向解耦，并将写入方向的选择表述为约束二次规划以最小化对过去键响应的干扰，解决了DeltaNet更新规则中修正信号泄露到过去键所导致的意外干扰问题。",
+    "en_tdlr": "IA-DeltaNet generalizes the delta rule by decoupling the error-evaluation key from the memory update direction, formulating write direction selection as a constrained quadratic program that minimizes interference on past keys while preserving DeltaNet's current-key correction."
 }

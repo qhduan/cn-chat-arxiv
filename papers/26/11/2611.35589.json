@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2611.35589",
     "context": "Title: Closed-Form Fisher-Guided Compression-Rate Allocation for Large Language Models\nAbstract: arXiv:2611.35589v1 Announce Type: new  Abstract: Most existing compression methods default to a uniform compression rate across all layers, ignoring the strong heterogeneity of layer importance in large models. Meanwhile, current allocation algorithms are divided into cheap-but-unjustified heuristics and principled-but-costly optimization methods. Thus, no method is both cheap to compute and mathematically tied to the task loss. In this paper, we propose closed-form compression-rate allocation grounded in the empirical Fisher information: a smooth fair rule (DIFW_Fair) and a knapsack formulation (DTFMW), computed from a single backward pass and provably near-optimal under a second-order approximation of the task loss. Applied on top of low-rank (SVD-based), sparsity, and quantization compressors on LLaMA-2 and LLaMA-3, the proposed allocation matches or beats uniform, searched (Bolaco), and gradient-proportional (FLRC) allocation at the same compression rate in all but one setting. Mos",
     "path": "papers/26/11/2611.35589.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1363,
+    "translated_title": "面向大语言模型的闭式Fisher信息引导压缩率分配",
+    "translated_abstract": "大多数现有的压缩方法默认对所有层采用统一的压缩率，忽略了大模型中层重要性的高度异质性。与此同时，当前的分配算法分为两类：廉价但缺乏理论依据的启发式方法，以及有理论依据但计算代价高昂的优化方法。因此，目前尚无一种方法既能低成本计算，又能在数学上与任务损失建立关联。本文提出了基于经验Fisher信息的闭式压缩率分配方法：包括一个平滑公平规则和一个背包问题形式化方法，仅需一次反向传播即可完成计算，并且在任务损失的二阶近似下可证明接近最优。将该方法应用于LLaMA-2和LLaMA-3上的低秩（基于SVD）、稀疏化及量化压缩器之上，在相同压缩率下，所提出的分配方法在除一个设置外的所有设置中均达到或超越了统一分配、搜索式分配（Bolaco）以及梯度成比例分配（FLRC）的效果。",
+    "tldr": "本文提出基于经验Fisher信息的两种闭式压缩率分配方法（DIFW_Fair与DTFMW），仅需一次反向传播即可计算，在理论上接近最优，并在LLaMA-2/3的多种压缩场景下达到或超越统一分配及现有启发式分配方法的效果。",
+    "en_tdlr": "Proposes two closed-form Fisher-information-based compression-rate allocation rules (DIFW_Fair and DTFMW) computable with a single backward pass and provably near-optimal, matching or beating uniform and existing heuristic allocations across low-rank, sparsity, and quantization compression on LLaMA-2/3."
 }
