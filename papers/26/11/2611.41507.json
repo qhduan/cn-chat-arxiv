@@ -4,10 +4,9 @@
     "link": "https://arxiv.org/abs/2611.41507",
     "context": "Title: RoboNoid: Scaling Humanoid Intelligence through Agentic Composition and Adaptation\nAbstract: arXiv:2611.41507v1 Announce Type: cross  Abstract: Despite considerable advances in robotics and foundation models, there is still limited understanding of what data, representations, and architectures are necessary for general-purpose humanoid intelligence. Addressing this challenge requires studying humanoids as autonomous systems operating in realistic settings, rather than merely as collections of individually learned tasks. RoboNoid investigates scalable humanoid intelligence that meets the demands of dynamic real-world environments. Our approach is grounded in two complementary principles: reducing the constraints on data acquisition and reducing the reliance on precision and predictability during execution. The former motivates an RGB-centric approach to learning, making use of visual data that can be acquired at scale across diverse sources and embodiments. The latter calls for agents capable of adapting not only to unfamiliar environments and tasks, but also to noisy observati",
     "path": "papers/26/11/2611.41507.json",
-    "total_tokens": 1179,
-    "translated_title": "RoboNoid：通过智能体组合与自适应扩展人形机器人智能",
-    "pending": [
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1277,
+    "translated_title": "RoboNoid：通过智能体组合与适应实现人形智能的规模化",
+    "translated_abstract": "尽管机器人技术和基础模型已取得长足进展，但人们对通用型人形智能究竟需要什么样的数据、表示和架构仍知之甚少。应对这一挑战，需要将人形机器人视为在真实环境中运行的自主系统来研究，而不仅仅是各种单独学习任务的集合。RoboNoid 研究了能够满足动态真实环境需求的可扩展人形智能。我们的方法基于两个互补的原则：一是减少数据获取上的限制，二是降低执行过程中对精度和可预测性的依赖。前者促使我们采用以 RGB 为中心的学习方法，利用可从多种来源和不同本体大规模获取的视觉数据；后者则要求智能体不仅能够适应陌生的环境和任务，还能适应带噪声的观测……",
+    "tldr": "RoboNoid 提出通过以 RGB 为中心的大规模视觉数据学习和具备组合与适应能力的智能体架构，降低对数据获取条件和执行精度的依赖，从而实现适应动态真实环境的人形智能规模化。",
+    "en_tdlr": "RoboNoid scales humanoid intelligence by combining RGB-centric learning that eases data acquisition constraints with agentic composition and adaptation that reduces reliance on execution precision, enabling operation in dynamic real-world environments."
 }
