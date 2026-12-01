@@ -1,0 +1,13 @@
+{
+    "title": "RoboNoid: Scaling Humanoid Intelligence through Agentic Composition and Adaptation",
+    "abstract": "arXiv:2611.41507v1 Announce Type: cross  Abstract: Despite considerable advances in robotics and foundation models, there is still limited understanding of what data, representations, and architectures are necessary for general-purpose humanoid intelligence. Addressing this challenge requires studying humanoids as autonomous systems operating in realistic settings, rather than merely as collections of individually learned tasks. RoboNoid investigates scalable humanoid intelligence that meets the demands of dynamic real-world environments. Our approach is grounded in two complementary principles: reducing the constraints on data acquisition and reducing the reliance on precision and predictability during execution. The former motivates an RGB-centric approach to learning, making use of visual data that can be acquired at scale across diverse sources and embodiments. The latter calls for agents capable of adapting not only to unfamiliar environments and tasks, but also to noisy observati",
+    "link": "https://arxiv.org/abs/2611.41507",
+    "context": "Title: RoboNoid: Scaling Humanoid Intelligence through Agentic Composition and Adaptation\nAbstract: arXiv:2611.41507v1 Announce Type: cross  Abstract: Despite considerable advances in robotics and foundation models, there is still limited understanding of what data, representations, and architectures are necessary for general-purpose humanoid intelligence. Addressing this challenge requires studying humanoids as autonomous systems operating in realistic settings, rather than merely as collections of individually learned tasks. RoboNoid investigates scalable humanoid intelligence that meets the demands of dynamic real-world environments. Our approach is grounded in two complementary principles: reducing the constraints on data acquisition and reducing the reliance on precision and predictability during execution. The former motivates an RGB-centric approach to learning, making use of visual data that can be acquired at scale across diverse sources and embodiments. The latter calls for agents capable of adapting not only to unfamiliar environments and tasks, but also to noisy observati",
+    "path": "papers/26/11/2611.41507.json",
+    "total_tokens": 1179,
+    "translated_title": "RoboNoid：通过智能体组合与自适应扩展人形机器人智能",
+    "pending": [
+        "translated_abstract",
+        "tldr"
+    ]
+}

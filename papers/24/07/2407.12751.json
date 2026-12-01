@@ -1,0 +1,12 @@
+{
+    "title": "Scalable Monte Carlo for Bayesian Learning",
+    "abstract": "arXiv:2407.12751v2 Announce Type: replace-cross  Abstract: This book aims to provide a graduate-level introduction to advanced topics in Markov chain Monte Carlo (MCMC) algorithms, as applied broadly in the Bayesian computational context. Most, if not all of these topics (stochastic gradient MCMC, non-reversible MCMC, continuous time MCMC, and new techniques for convergence assessment) have emerged as recently as the last decade, and have driven substantial recent practical and theoretical advances in the field. A particular focus is on methods that are scalable with respect to either the amount of data, or the data dimension, motivated by the emerging high-priority application areas in machine learning and AI.",
+    "link": "https://arxiv.org/abs/2407.12751",
+    "context": "Title: Scalable Monte Carlo for Bayesian Learning\nAbstract: arXiv:2407.12751v2 Announce Type: replace-cross  Abstract: This book aims to provide a graduate-level introduction to advanced topics in Markov chain Monte Carlo (MCMC) algorithms, as applied broadly in the Bayesian computational context. Most, if not all of these topics (stochastic gradient MCMC, non-reversible MCMC, continuous time MCMC, and new techniques for convergence assessment) have emerged as recently as the last decade, and have driven substantial recent practical and theoretical advances in the field. A particular focus is on methods that are scalable with respect to either the amount of data, or the data dimension, motivated by the emerging high-priority application areas in machine learning and AI.",
+    "path": "papers/24/07/2407.12751.json",
+    "total_tokens": 1015,
+    "translated_title": "面向贝叶斯学习的可扩展蒙特卡洛方法",
+    "translated_abstract": "本书旨在对马尔可夫链蒙特卡洛（MCMC）算法中的高级主题提供研究生水平的介绍，这些算法广泛应用于贝叶斯计算领域。这些主题（包括随机梯度MCMC、非可逆MCMC、连续时间MCMC以及收敛性评估的新技术）中的绝大多数都是最近十年内才出现的，并推动了该领域近年来在实践和理论上的重大进展。本书特别关注那些在数据量或数据维度方面具有可扩展性的方法，其动机源于机器学习和人工智能领域新兴的高优先级应用。",
+    "tldr": "本书系统介绍了近十年涌现的可扩展MCMC高级方法（如随机梯度MCMC、非可逆MCMC、连续时间MCMC等），重点阐述在数据量和数据维度上均具可扩展性的贝叶斯计算技术，以满足机器学习与人工智能的应用需求。",
+    "en_tdlr": "This book offers a graduate-level introduction to recently emerged scalable MCMC methods—such as stochastic gradient MCMC, non-reversible MCMC, and continuous-time MCMC—focusing on Bayesian computation techniques that scale with data size and dimension for machine learning and AI applications."
+}

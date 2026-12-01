@@ -1,0 +1,12 @@
+{
+    "title": "Probabilistic Weak Contraposition",
+    "abstract": "arXiv:2611.39500v1 Announce Type: new  Abstract: We study Weak Contraposition in a probabilistic framework. While Contraposition is not valid in nonmonotonic reasoning and probability logic, Weak Contraposition preserves nonmonotonicity and provides a more plausible inference pattern. Using a coherence-based approach to probability, we provide a probabilistic semantics for Weak Contraposition and derive probability propagation rules for the conclusion given the premises. We study both precise and interval-valued probability assessments and consider cases with and without background knowledge. We also extend the framework to iterated conditionals using conditional random quantities and coherent previsions.",
+    "link": "https://arxiv.org/abs/2611.39500",
+    "context": "Title: Probabilistic Weak Contraposition\nAbstract: arXiv:2611.39500v1 Announce Type: new  Abstract: We study Weak Contraposition in a probabilistic framework. While Contraposition is not valid in nonmonotonic reasoning and probability logic, Weak Contraposition preserves nonmonotonicity and provides a more plausible inference pattern. Using a coherence-based approach to probability, we provide a probabilistic semantics for Weak Contraposition and derive probability propagation rules for the conclusion given the premises. We study both precise and interval-valued probability assessments and consider cases with and without background knowledge. We also extend the framework to iterated conditionals using conditional random quantities and coherent previsions.",
+    "path": "papers/26/11/2611.39500.json",
+    "total_tokens": 845,
+    "translated_title": "概率弱逆否命题",
+    "translated_abstract": "我们在概率框架下研究弱逆否命题。虽然逆否命题在非单调推理和概率逻辑中并不有效，但弱逆否命题保持了非单调性，并提供了一种更合理的推理模式。基于相容性概率方法，我们为弱逆否命题提供了概率语义，并在给定前提的情况下推导出结论的概率传播规则。我们研究了精确概率评估和区间值概率评估两种情况，并考虑了有无背景知识的情形。我们还利用条件随机量和相容预期将这一框架扩展到了迭代条件句。",
+    "tldr": "本文在概率框架下研究弱逆否命题，利用相容性概率方法为其提供概率语义并推导出概率传播规则，同时将该框架扩展至迭代条件句。",
+    "en_tdlr": "This paper studies Weak Contraposition in a probabilistic framework, providing a coherence-based probabilistic semantics with probability propagation rules, and extending the framework to iterated conditionals using conditional random quantities."
+}

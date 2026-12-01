@@ -1,0 +1,12 @@
+{
+    "title": "Toward Secure AI at the Edge: Threats, Defenses, and Open Research Challenges",
+    "abstract": "arXiv:2611.41515v1 Announce Type: cross  Abstract: AI at the edge is increasingly used to provide high speed, low latency analytics and decision making capabilities in critical applications such as autonomous systems. Unlike traditional AI models deployed in well resourced data centers and protected by multiple layers of security, AI models deployed on edge devices are more vulnerable to tamper and theft. In this paper we explore ways attackers exploit edge AI, how defenders can protect sensitive models, and lay out a vision for future research to enhance the security of AI models deployed at the edge.",
+    "link": "https://arxiv.org/abs/2611.41515",
+    "context": "Title: Toward Secure AI at the Edge: Threats, Defenses, and Open Research Challenges\nAbstract: arXiv:2611.41515v1 Announce Type: cross  Abstract: AI at the edge is increasingly used to provide high speed, low latency analytics and decision making capabilities in critical applications such as autonomous systems. Unlike traditional AI models deployed in well resourced data centers and protected by multiple layers of security, AI models deployed on edge devices are more vulnerable to tamper and theft. In this paper we explore ways attackers exploit edge AI, how defenders can protect sensitive models, and lay out a vision for future research to enhance the security of AI models deployed at the edge.",
+    "path": "papers/26/11/2611.41515.json",
+    "total_tokens": 840,
+    "translated_title": "迈向安全的边缘人工智能：威胁、防御与开放研究挑战",
+    "translated_abstract": "边缘人工智能（AI at the edge）正越来越多地被应用于自动驾驶系统等关键应用中，以提供高速、低延迟的分析与决策能力。与部署在资源充足的数据中心并受到多层安全保护的传统AI模型不同，部署在边缘设备上的AI模型更容易受到篡改和窃取的威胁。在本文中，我们探讨了攻击者利用边缘AI的方式、防御者如何保护敏感模型，并展望了未来研究如何增强部署在边缘的AI模型安全性的愿景。",
+    "tldr": "本文系统分析了边缘AI面临的安全威胁与相应防御手段，并提出了一个旨在提升边缘部署AI模型安全性的未来研究蓝图。",
+    "en_tdlr": "This paper systematically examines security threats and defenses for edge AI and lays out a vision for future research to enhance the security of AI models deployed at the edge."
+}

@@ -1,0 +1,12 @@
+{
+    "title": "Merit-optimality and Elongation of Transversal Matroids",
+    "abstract": "arXiv:2611.39883v1 Announce Type: new  Abstract: We introduce the (s)-fold elongation of a transversal matroid as a new analytical tool for matching theory. By using this tool, we provide an alternative proof to establish that the meritorious horizontal choice rule of S\\\"onmez and Yenmez (2022) is merit-optimal.",
+    "link": "https://arxiv.org/abs/2611.39883",
+    "context": "Title: Merit-optimality and Elongation of Transversal Matroids\nAbstract: arXiv:2611.39883v1 Announce Type: new  Abstract: We introduce the (s)-fold elongation of a transversal matroid as a new analytical tool for matching theory. By using this tool, we provide an alternative proof to establish that the meritorious horizontal choice rule of S\\\"onmez and Yenmez (2022) is merit-optimal.",
+    "path": "papers/26/11/2611.39883.json",
+    "total_tokens": 774,
+    "translated_title": "横截拟阵的优值最优性与延伸",
+    "translated_abstract": "我们引入了横截拟阵的（s）重延伸作为匹配理论的一种新的分析工具。利用这一工具，我们提供了一个替代性证明，以确立Sönmez和Yenmez（2022）提出的优值水平选择规则是优值最优的。",
+    "tldr": "本文引入横截拟阵的（s）重延伸这一新分析工具，为Sönmez和Yenmez（2022）的优值水平选择规则的优值最优性提供了另一种证明方法。",
+    "en_tdlr": "This paper introduces the (s)-fold elongation of transversal matroids as a new analytical tool and uses it to provide an alternative proof that the meritorious horizontal choice rule of Sönmez and Yenmez (2022) is merit-optimal."
+}

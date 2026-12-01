@@ -1,0 +1,12 @@
+{
+    "title": "Measuring Assortativeness: Axiomatic Foundations and Evidence from a Japanese Marriage Agency Platform",
+    "abstract": "arXiv:2512.21465v3 Announce Type: replace  Abstract: This paper studies the axiomatic foundations of measures of assortative matching and applies these measures to real-world data. We show that an existing axiomatization of a measure called the aggregate likelihood ratio is not valid as stated. We then propose two modifications that recover the intended axiomatization. We further extend the axiomatization to weighted aggregate likelihood ratios. We also develop corresponding measures for many-to-many matching markets. Finally, using data from a Japanese marriage agency platform, we show how assortative matching evolves across stages of the partner-selection process.",
+    "link": "https://arxiv.org/abs/2512.21465",
+    "context": "Title: Measuring Assortativeness: Axiomatic Foundations and Evidence from a Japanese Marriage Agency Platform\nAbstract: arXiv:2512.21465v3 Announce Type: replace  Abstract: This paper studies the axiomatic foundations of measures of assortative matching and applies these measures to real-world data. We show that an existing axiomatization of a measure called the aggregate likelihood ratio is not valid as stated. We then propose two modifications that recover the intended axiomatization. We further extend the axiomatization to weighted aggregate likelihood ratios. We also develop corresponding measures for many-to-many matching markets. Finally, using data from a Japanese marriage agency platform, we show how assortative matching evolves across stages of the partner-selection process.",
+    "path": "papers/25/12/2512.21465.json",
+    "total_tokens": 1071,
+    "translated_title": "测量同类匹配性：公理化基础与来自日本婚恋中介平台的证据",
+    "translated_abstract": "本文研究同类匹配度量的公理化基础，并将这些度量应用于现实世界数据。我们证明了一种名为“总似然比”的度量的现有公理化表述按其原样并不成立。随后我们提出两种修正方案，以恢复其预期的公理化结果。我们进一步将该公理化扩展到加权总似然比，还为多对多匹配市场开发了相应的度量方法。最后，利用来自日本婚恋中介平台的数据，我们展示了同类匹配在择偶过程的各个阶段中如何演变。",
+    "tldr": "本文修正并扩展了同类匹配度量（总似然比）的公理化基础，将其推广至多对多匹配市场，并利用日本婚恋平台数据揭示了同类匹配在择偶各阶段的演变规律。",
+    "en_tdlr": "This paper corrects and extends the axiomatic foundations of assortative matching measures (aggregate likelihood ratios), generalizes them to many-to-many matching markets, and uses Japanese marriage agency data to reveal how assortative matching evolves across stages of partner selection."
+}

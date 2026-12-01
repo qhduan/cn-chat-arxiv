@@ -1,0 +1,12 @@
+{
+    "title": "Efficient Low-Rank Matrix Recovery based on Randomized Least Squares",
+    "abstract": "arXiv:2611.40333v1 Announce Type: new  Abstract: Low-rank matrix recovery is a fundamental task. Two common recovery techniques are alternating least squares (ALS) and nuclear norm minimization, which require iterative optimization of the recovered matrix which can be computationally expensive. In this paper, we propose a substantially faster alternative based on randomized least squares (RLS), which requires no iterative optimization. Experimental results on six real-world datasets demonstrate its efficacy, where RLS performs similarly to these counterparts but is often at least 10 times faster.",
+    "link": "https://arxiv.org/abs/2611.40333",
+    "context": "Title: Efficient Low-Rank Matrix Recovery based on Randomized Least Squares\nAbstract: arXiv:2611.40333v1 Announce Type: new  Abstract: Low-rank matrix recovery is a fundamental task. Two common recovery techniques are alternating least squares (ALS) and nuclear norm minimization, which require iterative optimization of the recovered matrix which can be computationally expensive. In this paper, we propose a substantially faster alternative based on randomized least squares (RLS), which requires no iterative optimization. Experimental results on six real-world datasets demonstrate its efficacy, where RLS performs similarly to these counterparts but is often at least 10 times faster.",
+    "path": "papers/26/11/2611.40333.json",
+    "total_tokens": 884,
+    "translated_title": "基于随机化最小二乘的高效低秩矩阵恢复",
+    "translated_abstract": "低秩矩阵恢复是一项基础性任务。两种常见的恢复技术是交替最小二乘法（ALS）和核范数最小化，它们需要对恢复的矩阵进行迭代优化，这在计算上可能非常昂贵。在本文中，我们提出了一种基于随机化最小二乘（RLS）的大幅更快的替代方法，该方法无需迭代优化。在六个真实世界数据集上的实验结果证明了其有效性，RLS 的性能与这些同类方法相当，但通常至少快10倍。",
+    "tldr": "本文提出了一种基于随机化最小二乘（RLS）的低秩矩阵恢复新方法，无需迭代优化，性能与交替最小二乘法和核范数最小化等现有方法相当，但速度通常至少快10倍。",
+    "en_tdlr": "This paper proposes a randomized least squares (RLS) based approach for low-rank matrix recovery that requires no iterative optimization, achieving performance comparable to ALS and nuclear norm minimization while being at least 10 times faster."
+}

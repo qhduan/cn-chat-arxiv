@@ -1,0 +1,11 @@
+{
+    "title": "Can We Share Speech Data With Differential Privacy?",
+    "abstract": "arXiv:2611.38236v1 Announce Type: cross  Abstract: We study whether speech can be shared with formal privacy guarantees. We present speaker anonymization mechanisms with local differential privacy, acting on the speaker embedding of a zero-shot TTS system: one adds calibrated Laplace noise, the other selects a surrogate identity from a public donor pool via the exponential mechanism. We find that additive noise requires prohibitively large privacy budgets, whereas selection reaches the same empirical privacy at far smaller budgets. Our analysis identifies practical operating points for differential privacy in speech, reveals worst-case acoustic identity leakage, and quantifies the impact of informed adversaries.",
+    "link": "https://arxiv.org/abs/2611.38236",
+    "context": "Title: Can We Share Speech Data With Differential Privacy?\nAbstract: arXiv:2611.38236v1 Announce Type: cross  Abstract: We study whether speech can be shared with formal privacy guarantees. We present speaker anonymization mechanisms with local differential privacy, acting on the speaker embedding of a zero-shot TTS system: one adds calibrated Laplace noise, the other selects a surrogate identity from a public donor pool via the exponential mechanism. We find that additive noise requires prohibitively large privacy budgets, whereas selection reaches the same empirical privacy at far smaller budgets. Our analysis identifies practical operating points for differential privacy in speech, reveals worst-case acoustic identity leakage, and quantifies the impact of informed adversaries.",
+    "path": "papers/26/11/2611.38236.json",
+    "total_tokens": 973,
+    "translated_title": "我们能在差分隐私保护下共享语音数据吗？",
+    "translated_abstract": "我们研究语音数据是否能够在正式的隐私保证下进行共享。我们提出了基于本地差分隐私的说话人匿名化机制，作用于零样本语音合成（TTS）系统的说话人嵌入向量：一种方法是添加经过校准的拉普拉斯噪声，另一种方法是通过指数机制从公开的捐赠者身份池中选取替代身份。我们发现，加性噪声需要大得难以承受的隐私预算，而选择机制却能以小得多的预算达到相同的经验隐私水平。我们的分析确定了语音差分隐私的实用操作点，揭示了最坏情况下的声学身份泄露风险，并量化了知情对手所带来的影响。",
+    "tldr": "该论文提出两种作用于零样本TTS说话人嵌入的本地差分隐私匿名化机制，发现从公开身份池中选择替代身份比添加拉普拉斯噪声能以小得多的隐私预算实现同等隐私保护，为语音数据的差分隐私共享确定了实用操作点。"
+}

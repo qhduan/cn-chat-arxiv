@@ -1,0 +1,12 @@
+{
+    "title": "Refuting the Log-Star Conjecture for Private Learning",
+    "abstract": "arXiv:2611.39890v1 Announce Type: new  Abstract: Several researchers have conjectured that the sample complexity of PAC learning a class $H$ under differential privacy is at most ${\\rm poly}({\\rm VC}(H),\\, \\log^*({\\rm Ldim}(H)))$, where ${\\rm Ldim}$ is the Littlestone dimension. We refute this conjecture by showing that the private sample complexity can grow superlinearly in the Littlestone dimension, even when the VC dimension is constant. This rules out even a generic upper bound of the form ${\\rm poly}({\\rm VC}(H),\\, \\log({\\rm Ldim}(H)))$. Using the same technique, we also show that the private sample complexity of a class $H$ of VC dimension two can be as large as $\\Omega(\\log\\log\\log|H|)$.",
+    "link": "https://arxiv.org/abs/2611.39890",
+    "context": "Title: Refuting the Log-Star Conjecture for Private Learning\nAbstract: arXiv:2611.39890v1 Announce Type: new  Abstract: Several researchers have conjectured that the sample complexity of PAC learning a class $H$ under differential privacy is at most ${\\rm poly}({\\rm VC}(H),\\, \\log^*({\\rm Ldim}(H)))$, where ${\\rm Ldim}$ is the Littlestone dimension. We refute this conjecture by showing that the private sample complexity can grow superlinearly in the Littlestone dimension, even when the VC dimension is constant. This rules out even a generic upper bound of the form ${\\rm poly}({\\rm VC}(H),\\, \\log({\\rm Ldim}(H)))$. Using the same technique, we also show that the private sample complexity of a class $H$ of VC dimension two can be as large as $\\Omega(\\log\\log\\log|H|)$.",
+    "path": "papers/26/11/2611.39890.json",
+    "total_tokens": 1182,
+    "translated_title": "反驳私有学习中的Log-Star猜想",
+    "translated_abstract": "多位研究者曾猜想，在差分隐私下对类 $H$ 进行PAC学习的样本复杂度至多为 ${\\rm poly}({\\rm VC}(H),\\, \\log^*({\\rm Ldim}(H)))$，其中 ${\\rm Ldim}$ 是Littlestone维数。我们通过证明即使VC维数是常数，私有样本复杂度也可以随Littlestone维数呈超线性增长，从而反驳了这一猜想。这甚至排除了 ${\\rm poly}({\\rm VC}(H),\\, \\log({\\rm Ldim}(H)))$ 形式的一般性上界。利用相同的技术，我们还证明了VC维数为2的类 $H$ 的私有样本复杂度可以大到 $\\Omega(\\log\\log\\log|H|)$。",
+    "tldr": "本文反驳了差分隐私PAC学习中关于样本复杂度的Log-Star猜想，证明私有样本复杂度可随Littlestone维数超线性增长，且VC维数为2的类其私有样本复杂度可高达 $\\Omega(\\log\\log\\log|H|)$。",
+    "en_tdlr": "This paper refutes the log-star conjecture for private PAC learning, showing that private sample complexity can grow superlinearly in the Littlestone dimension, and that a class of VC dimension two can have private sample complexity as large as $\\Omega(\\log\\log\\log|H|)$."
+}

@@ -1,0 +1,12 @@
+{
+    "title": "Why Neural Networks Forget: Catastrophic Forgetting Through the Lens of Sloppiness",
+    "abstract": "arXiv:2611.38746v1 Announce Type: new  Abstract: Catastrophic forgetting has been one of the biggest challenges of continual learning in Neural Networks (NNs). Several studies have formulated multiple techniques and methods to circumvent this problem. However, an optimization theory-based framework of forgetting using geometry is less explored. Using the geometry of parameter spaces, we present a framework through sloppiness to explain catastrophic forgetting and a solution to circumvent it in continual learning. We show that for continual learning, training networks along sloppy directions can minimise the amount of forgetting. Our method performs better than current projection and first-order methods, particularly in situations where forgetting happens frequently.",
+    "link": "https://arxiv.org/abs/2611.38746",
+    "context": "Title: Why Neural Networks Forget: Catastrophic Forgetting Through the Lens of Sloppiness\nAbstract: arXiv:2611.38746v1 Announce Type: new  Abstract: Catastrophic forgetting has been one of the biggest challenges of continual learning in Neural Networks (NNs). Several studies have formulated multiple techniques and methods to circumvent this problem. However, an optimization theory-based framework of forgetting using geometry is less explored. Using the geometry of parameter spaces, we present a framework through sloppiness to explain catastrophic forgetting and a solution to circumvent it in continual learning. We show that for continual learning, training networks along sloppy directions can minimise the amount of forgetting. Our method performs better than current projection and first-order methods, particularly in situations where forgetting happens frequently.",
+    "path": "papers/26/11/2611.38746.json",
+    "total_tokens": 1089,
+    "translated_title": "神经网络为何遗忘：从迟钝性视角看灾难性遗忘",
+    "translated_abstract": "灾难性遗忘一直是神经网络持续学习中最大的挑战之一。已有若干研究提出了多种技术和方法来规避这一问题。然而，基于优化理论并从几何角度理解遗忘的框架仍较少被探索。我们利用参数空间的几何结构，提出了一个通过迟钝性（sloppiness）来解释灾难性遗忘的框架，以及在持续学习中规避遗忘的解决方案。我们证明，在持续学习中，沿着迟钝方向训练网络可以最小化遗忘量。我们的方法优于现有的投影方法和一阶方法，尤其是在遗忘频繁发生的情形下。",
+    "tldr": "本文提出一个基于参数空间几何与“迟钝性”的框架来解释灾难性遗忘，并证明沿着迟钝方向训练网络能够最小化遗忘，其效果优于现有的投影方法和一阶方法。",
+    "en_tdlr": "This paper proposes a geometry-based framework using sloppiness to explain catastrophic forgetting and shows that training networks along sloppy directions minimizes forgetting, outperforming existing projection and first-order methods."
+}

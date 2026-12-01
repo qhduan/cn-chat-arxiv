@@ -1,0 +1,12 @@
+{
+    "title": "AGrEe: a NeSy Automatic Gradient Engine",
+    "abstract": "arXiv:2611.41478v1 Announce Type: new  Abstract: The Automatic GRadient Engine (AGrEe) offers an adaptive pipeline   seamlessly supporting both sparse and dense tensor inputs, while also   providing tensors or loss functions as output layer nodes. By enhancing   JIT-compile time and computation graph compression by reducing the   computation node size as well as providing novel solutions to   efficiently compute Einstein Sum queries, we offer a solution   outperforming PyTorch even when JIT compiled over C++. We also offer   ForESum, a learning-driven query plan algorithm using learning-based   agents to estimate the best kernel composition to be picked to schedule.",
+    "link": "https://arxiv.org/abs/2611.41478",
+    "context": "Title: AGrEe: a NeSy Automatic Gradient Engine\nAbstract: arXiv:2611.41478v1 Announce Type: new  Abstract: The Automatic GRadient Engine (AGrEe) offers an adaptive pipeline   seamlessly supporting both sparse and dense tensor inputs, while also   providing tensors or loss functions as output layer nodes. By enhancing   JIT-compile time and computation graph compression by reducing the   computation node size as well as providing novel solutions to   efficiently compute Einstein Sum queries, we offer a solution   outperforming PyTorch even when JIT compiled over C++. We also offer   ForESum, a learning-driven query plan algorithm using learning-based   agents to estimate the best kernel composition to be picked to schedule.",
+    "path": "papers/26/11/2611.41478.json",
+    "total_tokens": 963,
+    "translated_title": "AGrEe：一种神经符号自动梯度引擎",
+    "translated_abstract": "自动梯度引擎（Automatic GRadient Engine, AGrEe）提供了一个自适应流水线，可无缝支持稀疏和稠密张量输入，同时提供张量或损失函数作为输出层节点。通过缩短JIT编译时间、减小计算节点规模以实现计算图压缩，并提供高效计算爱因斯坦求和查询的新颖解决方案，我们提供了一个即使在C++上进行JIT编译的情况下也能超越PyTorch的方案。我们还提出了ForESum，这是一种学习驱动的查询计划算法，使用基于学习的智能体来估计应选择调度的最佳内核组合。",
+    "tldr": "AGrEe是一种神经符号自动梯度引擎，通过优化JIT编译、压缩计算图和高效计算爱因斯坦求和，性能超越PyTorch，并引入基于学习的ForESum算法自动选择最佳内核调度方案。",
+    "en_tdlr": "AGrEe is a neuro-symbolic automatic gradient engine that outperforms PyTorch via JIT-compile optimization, computation graph compression, and efficient Einstein sum computation, while introducing ForESum, a learning-driven algorithm for selecting optimal kernel scheduling plans."
+}

@@ -1,0 +1,12 @@
+{
+    "title": "Redefining the Pareto Frontier with AWX, a Swarm-Native Agent Orchestration with Cost-Aware Multi-Tier Intelligence",
+    "abstract": "arXiv:2611.37962v1 Announce Type: cross  Abstract: Production deployments of large language models face a cost-quality dilemma: frontier models are expensive at scale, while cheaper models fail unpredictably. We present Agent Weaver eXtreme (AWX), a domain-agnostic framework that coordinates heterogeneous LLMs through swarm-intelligence-inspired stigmergic signals. AWX attains accuracy comparable to state-of-the-art frontier LLMs at a fraction of their cost, redefining the Pareto frontier for multi-model systems.",
+    "link": "https://arxiv.org/abs/2611.37962",
+    "context": "Title: Redefining the Pareto Frontier with AWX, a Swarm-Native Agent Orchestration with Cost-Aware Multi-Tier Intelligence\nAbstract: arXiv:2611.37962v1 Announce Type: cross  Abstract: Production deployments of large language models face a cost-quality dilemma: frontier models are expensive at scale, while cheaper models fail unpredictably. We present Agent Weaver eXtreme (AWX), a domain-agnostic framework that coordinates heterogeneous LLMs through swarm-intelligence-inspired stigmergic signals. AWX attains accuracy comparable to state-of-the-art frontier LLMs at a fraction of their cost, redefining the Pareto frontier for multi-model systems.",
+    "path": "papers/26/11/2611.37962.json",
+    "total_tokens": 906,
+    "translated_title": "使用AWX重新定义帕累托前沿：一种具有成本感知多层级智能的群体原生智能体编排框架",
+    "translated_abstract": "大型语言模型的生产化部署面临成本与质量的两难困境：前沿模型在规模化应用时成本高昂，而更便宜的模型则会出现不可预测的失败。我们提出了Agent Weaver eXtreme（AWX），这是一个与领域无关的框架，通过受群体智能启发的共识性信号来协调异构的大语言模型。AWX以极低的成本实现了与最先进前沿大语言模型相当的准确率，重新定义了多模型系统的帕累托前沿。",
+    "tldr": "AWX框架通过受群体智能启发的共识性信号协调异构大语言模型，以极低成本实现了与最先进前沿模型相当的准确率，重新定义了多模型系统的成本-质量帕累托前沿。",
+    "en_tdlr": "AWX is a domain-agnostic framework that coordinates heterogeneous LLMs through swarm-intelligence-inspired stigmergic signals, achieving accuracy comparable to frontier models at a fraction of the cost, thereby redefining the Pareto frontier for multi-model systems."
+}

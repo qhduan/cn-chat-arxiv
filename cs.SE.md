@@ -2,982 +2,1267 @@
 
 | Ref | Title | Summary |
 | --- | --- | --- |
-| [^1] | [User-Guided Evolution: Making Users Co-Authors of Software Evolution](https://arxiv.org/abs/2611.37765) | 该论文提出“用户引导演化”的愿景并设计了"Self"参考架构，使软件能在宿主定义的演化边界内根据用户意图自动修改自身源代码，让用户成为软件演化的共同作者，并通过Mailspring邮件客户端的案例研究验证了这一方法的安全性、可行性与高效性。 |
-| [^2] | [Human Reviewers' Attitudes Toward LLM-generated Security Patches: A Controlled Experiment](https://arxiv.org/abs/2611.37680) | 本文通过一项涉及111名硕士生和14名业界专业人士的对照实验，揭示了影响人类接受和信任LLM生成的安全补丁的关键因素与动机。 |
-| [^3] | [Quantifying the Risk of Software Attacks Using Formal Verification](https://arxiv.org/abs/2611.37588) | 该论文提出了一种基于攻击树的定量安全分析方法，将高层软件架构分析与模块化的低层源代码分析相结合，通过形式化验证全面量化软件系统面临的攻击风险。 |
-| [^4] | [Trading Joules for Options: Exploring The Energy Price of Building Linux Kernel Configurations](https://arxiv.org/abs/2611.37523) | 该论文提出了一个在 Grid'5000 裸机测试平台上利用 RAPL、BMC 和机架 PDU 三种互补指标测量 Linux 内核构建能耗的实证框架，并通过数千次构建实验揭示能耗测量结果因机器而异、必须按机器校准，从而给出实用的能耗测量指南。 |
-| [^5] | [Merged, but Did It Fix the Issue? Using LLMs to Link GitHub Issues to Their Fixes](https://arxiv.org/abs/2611.37465) | 该论文构建了包含 1,051 个 GitHub issue 的大规模标注数据集，系统比较了传统方法与多种 LLM 在识别真正修复 issue 的 PR 上的能力，发现最强的 LLM（如 Claude Sonnet 5）不仅总体准确率达 92-93%，而且在识别“合并但未修复”这一困难情形上显著优于本地开源模型。 |
-| [^6] | [AMoRE: An agentic framework for end-to-end metamorphic testing of web applications](https://arxiv.org/abs/2611.37418) | AMoRE提出了一个智能体框架，可自动为Web应用程序生成并应用蜕变关系，实现端到端的蜕变测试，从而缓解预言机问题，并提升测试对通用Web界面及AI生成代码场景的可扩展性。 |
-| [^7] | [AutoSpec: Towards Verifiable Software Development via Automated Theorem Proving](https://arxiv.org/abs/2611.37395) | AutoSpec是一个Rust到Lean的工具链和基准测试，使编程智能体能够通过自动定理证明来验证程序实现的数学规范，并首次系统分析了证明结构与智能体行为中的关键挑战。 |
-| [^8] | [From Domain Knowledge to Composable Reactive Code: LLM-Assisted Development with Scenario-Based Programming](https://arxiv.org/abs/2611.37342) | 本文提出将基于场景编程（SBP）同时作为向LLM传达领域知识的结构化媒介和生成代码的目标范式，实验表明LLM生成的SBP策略能够与现有实现可靠组合运行，无需运行时错误或死锁。 |
-| [^9] | [Replay-Based Merge for Delta-Based Consistency Management in Multi-Model Development](https://arxiv.org/abs/2611.37238) | 该论文提出了一种基于重放的三方合并方法，通过区分原始变更与变更传播规则生成的连带变更，并按依赖图重放原始变更，从而避免对可自动重新生成的元素误报冲突，并按来源对冲突进行分类处理。 |
-| [^10] | ["Not Used Elsewhere" Is Not "Unused" in a Lean Formalization of the Riemann Hypothesis: Reverse Lookup Against the Compiled Index, Based on Eduinformatics](https://arxiv.org/abs/2611.37167) | 论文通过对黎曼假设Lean形式化的全部声明构建编译索引进行反向查找，发现“未在其他文件中使用”的454,574个声明中有96.5%实际在自身文件内被使用，证明“未在别处使用”严重高估了“未使用”，据此删除声明会破坏构建且这些假零并非文件整合的产物。 |
-| [^11] | [Understanding and Mitigating Representation Drift of Code Models under Software Distribution Shifts](https://arxiv.org/abs/2611.37111) | 该论文通过覆盖七项任务、五个代码模型和五种分布偏移类型的系统性实证研究，揭示了代码模型性能下降与OOD可检测性脱钩的现象，从逐层表示几何角度诊断了表示漂移，并提出由表示诊断引导的适配策略来缓解分布偏移带来的性能退化。 |
-| [^12] | [LineageForge: Large Language Model for Constructing Verifiable Smart Contract Vulnerability Datasets at Scale](https://arxiv.org/abs/2611.37105) | 提出了LineageForge框架，利用大语言模型大规模构建具有可追溯来源和实证验证标签的智能合约漏洞数据集，解决了现有数据集来源不可追溯、标签缺乏验证以及样本数量有限的三大挑战。 |
-| [^13] | [ChainVul: A Root-Cause-Chain-Based Vulnerability Benchmark for Precise LLM and Agent Assessment](https://arxiv.org/abs/2611.37035) | ChainVul提出了一种基于根因链（RCC）的新型漏洞基准表示方法，通过明确漏洞相关代码上下文边界和细粒度评估指标，实现了对大语言模型和智能体漏洞检测能力的精确评估。 |
-| [^14] | [ImReq: An LLM-Powered Tool for Assessing and Improving Software Requirements Quality](https://arxiv.org/abs/2611.36969) | ImReq 是一个基于大语言模型的网页工具，能够依据 ISO/IEC/IEEE 29148:2018 标准的全部九个特性评估自然语言软件需求的质量并给出改进建议，在行业从业者研究中展现出良好的可用性和显著的改进效果。 |
-| [^15] | [Which Link Should I Look At First?: Automated Link Ranking in Code Reviews](https://arxiv.org/abs/2611.36967) | 该论文通过对48万余个GitHub PR的实证研究揭示超链接普遍存在且分布偏斜的问题，提出了一种基于学习排序（LTR）的自动化链接排序方法，按上下文相关性对PR描述中的链接排序，以减轻代码评审者的认知负担，且其LTR模型在人工标注数据集上取得了最佳排序性能。 |
-| [^16] | [From Code Changes to Slowdowns: An Empirical Study of Performance Regressions in Open-Source Database Kernels](https://arxiv.org/abs/2611.36905) | 本研究首次对九个开源数据库内核中由代码变更引发的性能回归进行了大规模跨系统实证分析，从超过210万次提交中识别出668个公开确认的回归家族，并系统揭示了其分布位置、成因机制及向代码的可追溯性。 |
-| [^17] | [Description-Guided Intermediate Representations: Synthesizing Schemas for Smart Home Automation](https://arxiv.org/abs/2611.36829) | 提出描述引导的中间表示方法，通过从请求和例程示例生成自然语言描述来引导模式自动设计，避免了平台复杂JSON结构给LLM带来的生成难题。 |
-| [^18] | [How do Execution Features Improve Statistical Fault Localization? An Empirical Study](https://arxiv.org/abs/2611.36733) | 该实证研究发现，用随机森林学习到的执行特征重要性对统计故障定位公式进行加权，并不能显著改进缺陷定位效果（top-1准确率仅从0.153提升到0.161），而理论上最优的神谕加权则对所有公式均有提升，说明学习到的特征重要性未能捕获关键定位信息。 |
-| [^19] | [Developing and Refining a Multidimensional Taxonomy of Explanation Needs in App Reviews](https://arxiv.org/abs/2611.36661) | 本研究开发并完善了一个多维分类体系，能够同时刻画应用评论中涉及时间维度、意外系统行为与缺陷、软件功能和系统组件四个方面的解释需求。 |
-| [^20] | [Marauder: Recovering Unreal Engine type mappings from game files alone](https://arxiv.org/abs/2611.36645) | 该论文提出 Marauder，一种无需运行游戏、仅通过分析游戏静态文件（编译后的反射表、烘焙包和配置文件）即可自动生成虚幻引擎类型映射的工具，其准确率与运行时注入转储方法几乎相当。 |
-| [^21] | [Reinforcement Building: Toward Self-Improving Harnesses for Defensive Software Security Agents](https://arxiv.org/abs/2611.36559) | 该论文提出“强化构建（RB）”框架，能够自动为防御性软件安全智能体构建自我改进的多智能体框架，从而免去针对每一代新模型手动重建框架的需要。 |
-| [^22] | [Agent Smith in Action: Internet-scale, Automated Security Analysis of MCP Tools](https://arxiv.org/abs/2611.36552) | 本文提出工具链感知的自动化安全分析框架 SCAN-MCP，通过构建工具间依赖关系图来发现 MCP 生态中单个工具看似无害、但组合成工具链后可被利用的安全缺陷。 |
-| [^23] | [Why Johnny Can't Vibe: The Competence Paradox of AI-Assisted Software Development](https://arxiv.org/abs/2611.36449) | 该研究揭示了“氛围编程的胜任力悖论”：号称抹平专业差距的AI编程工具，实际上奖励了一种新的、未被记录的工具操作专业能力，AI节省的时间大部分被验证环节吸收，而理解代码的能力取决于作者身份和团队惯例而非资历。 |
-| [^24] | [OASIS: Static and Dynamic OpenAPI Specification Inference](https://arxiv.org/abs/2611.36386) | OASIS是一种结合静态源代码分析与LLM智能体动态验证修复的OpenAPI规范生成工具，能够自动生成高质量的API规范，在测试中找到99%的服务路由并实现97%的声明验证准确率。 |
-| [^25] | [Compiling Agent Traces into Typed Workflows for Cheaper and Faster Execution of Recurring Tasks](https://arxiv.org/abs/2611.36322) | 该论文提出一种编译方法，将智能体处理重复任务的成功轨迹编译为由EXECUTE（计算与工具调用）、DECIDE（有界选择）和GENERATE（开放式生成）三类节点构成的类型化有向图中间表示，由引擎执行并仅在需要时调用模型，从而摆脱智能体循环和上下文开销，实现重复性任务更低成本、更快速的执行。 |
-| [^26] | [When Developers Build Security Tools for Themselves: Requirement Misalignment in Automation Ecosystems](https://arxiv.org/abs/2611.36213) | 该研究通过对GitHub Actions生态系统中196个开发者讨论和998个安全工具的分析，揭示了一个重要现象：即使开发者之间共享专业知识，安全与隐私需求在讨论与实现之间仍存在系统性错位，且需求支持在可靠性、可移植性和性能等非检测领域严重不足。 |
-| [^27] | [Waypoint: Collaborative Planning and Authorising with Coding Agents](https://arxiv.org/abs/2611.36197) | Waypoint系统通过将扁平的对话式规划文本替换为结构化、可编辑的规划，使开发者能够在编码智能体执行前更有效地定位缺陷假设、附加局部化反馈并协作审查计划的修改。 |
-| [^28] | [Memory Matters, but Retrieval Is Not Enough: An Empirical Study of Memory Systems](https://arxiv.org/abs/2611.35997) | 该研究通过1,440条任务级观测的大规模实证对比发现，为LLM引入外部记忆系统可提升相互依赖任务的表现，但仅增加检索活动并不足以保证性能提升。 |
-| [^29] | [Specializing LLM Agents for Natural Language GUI Test Execution](https://arxiv.org/abs/2611.35800) | 提出一个五智能体框架将GUI测试执行分解为专门化智能体，并根据各LLM在不同测试能力上的实测性能进行针对性分配，同时引入验证交互机制检测静默失败、防止损坏的GUI状态传播，以确保能力评估的可靠性。 |
-| [^30] | [RoboFACTS: A Declarative Experiment Design Framework for Multi-Robot Trials in Simulation and on Hardware](https://arxiv.org/abs/2611.35798) | RoboFACTS是一个声明式实验设计框架，研究者只需声明实验因子与必录字段，框架即可自动规划缺失试验、检查试验前后的设置与记录，确保多机器人研究中只有真正按声明运行的试验才被计入结果，并同时适用于仿真和硬件环境。 |
-| [^31] | [WeaveMX: Zero-Code Orchestration of Structured Multi-Agent Systems for Asset Generation](https://arxiv.org/abs/2611.35783) | WeaveMX提出了一种声明式编排层，通过在纯Markdown文件中以零代码方式定义结构化多智能体系统，实现了复杂数字资产生成中可预测、高可见性的多智能体协调执行。 |
-| [^32] | [GUITAR-Bench: Benchmarking GUI Agents for Oracle-Free Traversal Testing with Synthesized Defects](https://arxiv.org/abs/2611.35635) | GUITAR-Bench是一个评估GUI智能体在免预言GUI遍历测试（自主探索应用并通过GUI交互发现和报告缺陷）方面能力的基准，并提出了新颖的缺陷合成流水线来支撑该评估。 |
-| [^33] | [Interactive Prompting Assistant: Just-in-Time Requirement Clarification for Agentic Software Development](https://arxiv.org/abs/2611.35585) | 该论文提出了交互式提示助手（IPA），通过轻量级控制器逐词元监测提示词并判断何时调用大模型，在开发者撰写提示词的过程中即时提出需求澄清问题，从而提升基于LLM的智能体软件开发效果。 |
-| [^34] | [Can Browser Agents Detect Accessibility Issues? An Interaction-Aware Benchmark for Web Accessibility Testing](https://arxiv.org/abs/2611.35506) | 提出 A11yDetectBench——一个基于 WebArena 和 Accessibility Insights for Web 构建的交互感知基准，用于评估浏览器智能体能否像人工审查一样准确报告网页无障碍问题、避免过度报告并覆盖指定的检查范围。 |
-| [^35] | [SWE-sweep: Can Agents Autonomously Find and Fix Bugs?](https://arxiv.org/abs/2611.35250) | 提出 SWE-sweep 基准测试，要求编码智能体在没有任何提示信息的情况下，自主发现并修复代码库中尽可能多的缺陷。 |
-| [^36] | [Do Language Models Still Need the Compiler? Direct Editing of Executables and the Decoding Bottleneck](https://arxiv.org/abs/2611.35246) | 该研究让六个语言模型在无源代码的情况下直接编辑AArch64可执行文件的二进制位，发现各模型成功率差异悬殊（5%–98%），反汇编列表能显著提升成功率，而输出长度限制构成的解码瓶颈是关键制约因素。 |
-| [^37] | [CephMaestro: A Safety-Gated AI Agent for Natural-Language Ceph Storage Management](https://arxiv.org/abs/2611.35236) | 本文提出CephMaestro，一个安全门控的AI智能体，通过将LLM驱动的意图理解与工作流规划同确定性的执行控制相分离，实现了安全可靠的自然语言Ceph存储集群管理。 |
-| [^38] | [Mars Sample Recovery Helicopter Aerial Mode Commander Design Using Executable Models](https://arxiv.org/abs/2611.35189) | 本文提出利用可执行的行为模型设计火星样本回收直升机的空中模式指挥器，实现了飞行系统描述与飞行软件实现的一致性集成、意外行为的早期检测以及基于仿真的行为完整性验证。 |
-| [^39] | [Capturing Design Intent Before The Code](https://arxiv.org/abs/2611.35056) | 该论文提出了Sdlicit——一个基于知识的多智能体框架，通过将非结构化客户需求转化为结构化的工程工件并在设计阶段强制实现工件间的可追溯性，弥合了架构意图与代码实现之间的脱节。 |
-| [^40] | [From Assistant to Agent: Understanding Failures in LLM-Based Systems for Penetration Testing](https://arxiv.org/abs/2611.35039) | 该论文构建了包含20个已知CVE漏洞利用任务的可控基准，通过人工审计360条完整执行轨迹发现，LLM渗透测试系统报告的132次成功中仅69次经得起基于证据的验证，且最佳配置在三次尝试内也只解决50%的任务，从而揭示了当前系统真实能力边界与表面表现之间的巨大差距。 |
-| [^41] | [VULNSEER: Layer-Wise Exploit State Re-expression for Vulnerable-Dependency Exploit Payload Synthesis](https://arxiv.org/abs/2611.35036) | VULNSEER 提出了一种由大语言模型引导的逐层漏洞利用状态重表达框架，通过将漏洞触发条件逐层转化为调用者可控状态来合成漏洞依赖的利用载荷，从而准确判定 Java 客户端项目的真实可利用性。 |
-| [^42] | [Agentic Discovery of Soundness Bugs in Safe Rust Bindings](https://arxiv.org/abs/2611.31813) | 本文提出将LLM智能体作为Rust安全封装接口的审计员来发现健全性漏洞，定义了此类接口缺陷的分类体系，并通过真实crate的重复审计实验发现：智能体能自发找到未定义行为和与底层库的偏差，却难以发现不完整的不安全契约。 |
-| [^43] | [sudo L7: Can Coding Agents Act Like Staff Engineers?](https://arxiv.org/abs/2611.30517) | 该论文提出了 sudo L7 基准，包含 60 个由资深工程师在真实生产代码库中设计的软件工程任务，用于评估编程智能体能否像资深工程师一样发现隐藏风险、质疑缺陷前提并诚实汇报，而不仅仅是实现功能正确性。 |
-| [^44] | [STUN-Bench: Truly Unseen Tools for Evaluating Shared Tool Experience](https://arxiv.org/abs/2611.30034) | 该论文提出STUN-Bench基准，构建了经验池中完全不包含172个保留工具任何信息的数据分割，并揭示了共享经验会挤占工具描述排名、导致真正未见的工具从候选列表中消失的“拥挤”问题。 |
-| [^45] | [Automated Safety Analysis for Agentic Workflows](https://arxiv.org/abs/2611.28469) | 该论文提出了Apsis，一个部署前的静态安全分析器，它通过将不同框架的智能体工作流代码提升为统一的语义图中间表示，从而在部署前自动检测工作流设计层面的逻辑缺陷。 |
-| [^46] | [GreyZone: Production-quality Agentic Application Threats](https://arxiv.org/abs/2611.09161) | 本文提出了GreyZone基准，用于评估自动化红队服务能否对真实生产环境中的开源智能体应用生成攻击，并造成可验证的安全策略违规。 |
-| [^47] | [Req2Rust: A Requirements-Guided Agent Harness for Project-Level C++-to-Rust Migration](https://arxiv.org/abs/2611.07442) | Req2Rust是首个项目级基于大语言模型的C++到Rust迁移框架，通过先从源代码中推导出有证据支撑的迁移需求规范（MRS）来引导智能体完成迁移，在语义保真与符合Rust习惯的项目重构之间取得平衡。 |
-| [^48] | [SeVerus: Context-Aware, Gamified Benchmarking for Rust Verification](https://arxiv.org/abs/2611.07194) | 本文提出 SeVerus，一种上下文感知、游戏化的 Verus 基准测试生成技术，它利用已验证项目的原始证明依赖关系，通过逐步移除证明上下文将验证任务组织成从易到难的任务链，从而更真实地评估编码智能体自主发现并证明辅助引理的能力。 |
-| [^49] | [CASEL: Consequence-Aware Selective Execution for Reliable Long-Horizon Tool-Using Agents](https://arxiv.org/abs/2610.36570) | CASEL提出了一种与模型无关的运行时分配策略，通过综合失败概率、后果严重性、可逆性、模糊性和证据新鲜度等因素，为智能体的每次工具调用智能选择直接执行、验证、沙箱、澄清、审批或拒绝执行，显著减少了长时程工具使用智能体造成有害副作用的风险。 |
-| [^50] | [Deleting Code Without Losing Knowledge: Regenerative Software for Python Libraries](https://arxiv.org/abs/2610.17197) | 本文首次将Fowler的再生软件原语应用于安全关键型Python预测库，通过机器可读的“再生束”记录架构、意图与契约等知识，使代码可被删除重建而不丢失知识。 |
-| [^51] | [When Agent Evaluation Becomes Unreliable: An Empirical Study of Oracle Failures and Configuration-Dependent Measurement in an LLM Agent Benchmark](https://arxiv.org/abs/2610.16067) | 本文提出一种面向LLM智能体评估工具的预言机完整性审计方法，发现了一个会在评分前改变环境状态的奖励函数缺陷，使基准测得的成功率从94.3%降至65.5%，并揭示了配置依赖的测量效应对评估结果的显著影响。 |
-| [^52] | [Semantic Layer Induction from Raw Telemetry via Hierarchical LLM and RAG Abstraction](https://arxiv.org/abs/2609.19615) | 提出了一种端到端框架，通过层次化LLM推理与两阶段语义抽象流水线，从嘈杂的原始遥测日志中全自动构建业务语义层，免除了人工解析和脆弱映射维护的负担。 |
-| [^53] | [Harnessing LLMs for Document-Guided Fuzzing of Python Libraries](https://arxiv.org/abs/2608.11744) | VistaFuzz利用本地开源大语言模型从API文档中提取参数规范，生成满足参数约束和参数间依赖关系的输入，显著提高了Python库模糊测试的有效性，并在7,718个API中发现了43个已确认的问题。 |
-| [^54] | [Isabelle/STARK: A Formalization of zk-STARK in Isabelle/HOL](https://arxiv.org/abs/2608.01965) | 该论文在 Isabelle/HOL 中对 STARK 协议进行了机械化形式化验证，通过 FRI 相关一致性推理、Merkle 认证和精确采样计数等技术证明了带查询次数限制的可靠性，并在具体参数下给出虚假接受概率不超过 2^{-137} 的界。 |
-| [^55] | [Fault Injection in OpenAPI Specifications for Evaluating Black-Box Testing Effectiveness](https://arxiv.org/abs/2607.12101) | 该研究提出了基于文献的六类OpenAPI规范故障分类体系，通过在不同严重级别注入故障并在两个微服务基准上用三种测试工具进行评估，揭示了规范故障会引起测试工具性能强烈且异构的退化。 |
-| [^56] | [PyMETA: Evaluating Student Code Diagnosis on and Beyond the First Execution Error](https://arxiv.org/abs/2606.30610) | 该论文提出了PyMETA数据集，包含48,646份学生Python代码提交及三层级错误分类体系（最细粒度含14个标签），首次系统评估了大语言模型在首次执行错误及超越首次错误（如逻辑错误）层面诊断学生代码的能力。 |
-| [^57] | [Revealing Compiler-Platform Interaction Issues in Deep Learning Pipelines through Cross-Layer Constraints](https://arxiv.org/abs/2606.18421) | XCheck通过从文档、编译器源代码和硬件规范中确定性提取跨层约束，合成满足或违反约束的测试模型并插入守卫记录中间编译状态，从而揭示深度学习流水线中隐藏的编译器-平台交互问题。 |
-| [^58] | [Tensor-Algebraic Property Skeletons: Guiding Agents to Construct Semantic Oracles for DL Compilers](https://arxiv.org/abs/2606.06747) | 该论文提出Propilot框架，以“张量代数性质骨架”为核心抽象，引导LLM智能体自动构建语义测试预言机，从而检测深度学习编译器优化变换中悄然改变模型计算结果的错误。 |
-| [^59] | [A Study of Reinforcement Learning Reward for Code Generation](https://arxiv.org/abs/2605.17174) | 该研究系统比较了五种强化学习奖励函数在自回归与扩散语言模型代码生成任务中的效果，发现静态检查奖励可成为基于执行的奖励的有力替代，能在多数模型上提升性能并将训练时间最多缩短50%。 |
-| [^60] | [LLM-based Generation of Diverse and Realistic Domain Model Instances](https://arxiv.org/abs/2604.10350) | 本文提出LIMoGen方法，利用大语言模型从UML类图生成多样且真实的UML对象图实例，并通过USE验证工具的反馈自动修复不合规实例，弥补了现有生成器只关注结构有效性而忽视实例真实性与多样性的不足。 |
-| [^61] | [AgentRaft: Automated Detection of Data Over-Exposure in LLM Agents](https://arxiv.org/abs/2603.07557) | 本文提出了首个自动化检测LLM智能体数据过度暴露（DOE）风险的框架AgentRaft，通过合成针对性的风险触发提示词并判断敏感数据是否超出用户披露边界来识别隐私风险。 |
-| [^62] | [QMon: Monitoring the Execution of Quantum Circuits with Mid-Circuit Measurement and Reset](https://arxiv.org/abs/2512.13422) | QMon是一种实用的量子电路监控方法，通过结合电路中间测量、重置操作和因果锥重放技术，在保持量子电路原有运行行为的前提下，对电路中选定位置的中间量子态信息进行监测与比较。 |
-| [^63] | [Constrained Decoding of Diffusion LLMs with Context-Free Grammars](https://arxiv.org/abs/2508.10111) | 本文提出了首个面向扩散大语言模型、支持上下文无关文法的约束解码方法，通过将约束解码归约为加性填充问题，保证扩散模型能够生成语法正确的输出（如 C++ 代码或 JSON 数据）。 |
-| [^64] | [SpecProbe: Probing Intent-Implementation Misalignments with Generated Executable Postconditions](https://arxiv.org/abs/2507.10182) | SpecProbe 提出了一种仓库感知的流水线，能从自然语言文档自动生成可注入、可编译的可执行后置条件（行为探针），并在测试执行中检查它们，从而探测代码实现与文档化意图之间的对齐或偏差。 |
-| [^65] | [Generating Realistic Test Scenes for V2X Communication Systems](https://arxiv.org/abs/2506.07419) | 本文提出并实现了V2XGen，一个自动化生成真实V2X协同感知系统测试场景的工具，解决了现有测试方法中人工数据收集与标注耗时且成本高昂的问题。 |
+| [^1] | [Remote MCP Endpoints After the Stateless Revision: Compatibility and Protocol-Era Transitions](https://arxiv.org/abs/2611.41880) | 该研究在无状态修订前后对 1,000 个官方注册的远程 MCP 端点进行两次探测，发现多数时代可观测端点仍仅暴露传统协议证据（10 月约 79.7%、11 月约 72.9%），且仅 27 个端点观测到向双时代兼容的转换，而这种转换高度集中于少数域。 |
+| [^2] | [Security Fix Dynamics: the Case of the Linux Kernel](https://arxiv.org/abs/2611.41856) | 本文通过对 Linux 内核完整历史的大规模实证分析，首次量化了漏洞发现与修复的动态规律——2018 至 2025 年间该过程高度稳定（修复规模小、后续修复数按提交规模的约 0.7 次幂增长并随时间对数累积、各年龄代码的修复率近乎恒定），而随着 2026 年 AI 工具的广泛应用，超过六个月历史代码的修复率在九个月内上升了约三倍，表明 AI 正在显著加速漏洞的发现过程。 |
+| [^3] | [RelicBOM:Recovering SBOM Components from ELF Binaries Under Incomplete Reference Coverage](https://arxiv.org/abs/2611.41599) | RelicBOM利用语言模型从二进制字符串证据中提出候选组件，并通过确定性验证步骤仅接受二进制自身结构支持的结果，首次实现了无需任何参考目录即可从ELF二进制文件中恢复SBOM组件记录，解决了供应商专有固件组件无法被传统基于参考匹配的工具识别的问题。 |
+| [^4] | ["My Code Runs Fine, I Don't": Understanding How Software Professionals Work Through Chronic Pain](https://arxiv.org/abs/2611.41594) | 本研究通过对34位患有慢性疼痛的软件专业人士进行访谈，揭示了他们在工作中管理慢性疼痛所付出的持续且往往不可见的努力，并指出长时间静态姿势、不合适的工作环境和高强度工作负荷等因素会加剧疼痛，影响其任务完成、技术质量感知和团队协作。 |
+| [^5] | [Beyond Static GUI Agent: Evolving LLM-based GUI Testing via Dynamic Memory](https://arxiv.org/abs/2611.41444) | 提出了MemoDroid三层动态记忆机制（情景记忆、反思记忆和策略记忆），使基于LLM的GUI测试能够通过经验积累与跨应用复用不断演化，实现更深入的探索并有效触发易出错的软件功能。 |
+| [^6] | [A Large Language Model-Based Framework for Automated Game Quest Testing](https://arxiv.org/abs/2611.41413) | 本文提出LLMEGQT框架，利用大语言模型将游戏任务描述解析为子目标并转化为可执行动作，结合蒙特卡洛采样构建状态-动作库与状态转移图，再通过路径规划算法生成执行路径，实现了无需耗时训练、可泛化的复杂游戏任务自动化测试。 |
+| [^7] | [From Suspicious Signals to Crashes: Guiding Bug-Driven GUI Testing via Code-Inspired Tracing](https://arxiv.org/abs/2611.41393) | TraceDroid创新性地利用从真实崩溃报告中提炼的代码级可疑信号，结合活动转换图构建与大语言模型驱动的路径补全，引导GUI测试精准到达触发崩溃的交互场景，从而显著提升移动应用崩溃缺陷的检测效率。 |
+| [^8] | [PhoneBench: Phone Agents Ace Existing Benchmarks but Fail Everyday Tasks](https://arxiv.org/abs/2611.41383) | 论文提出PhoneBench基准测试，揭示手机智能体尽管在现有基准上得分高达98%，却只能解决10.5%的日常多应用任务，暴露了基准测试性能与真实日常使用之间的巨大差距。 |
+| [^9] | [NavA11y: A Dynamic Analysis Approach for WCAG 2.4 Focus-Behavior Evaluation](https://arxiv.org/abs/2611.41283) | 该论文提出NavA11y，一种通过驱动真实浏览器并模拟键盘导航的动态分析方法，能够检测静态分析无法发现的WCAG 2.4全部五项焦点行为无障碍违规问题。 |
+| [^10] | [JailFlowEval: A Workflow-Safety Benchmark for LLM-Driven Enterprise Service Workflows](https://arxiv.org/abs/2611.41281) | JailFlowEval 是首个面向大语言模型驱动企业服务工作流的安全性评测基准，它将 2,827 个种子有害意图重构为“计划—执行—审查—改进”四个工作流阶段中具有阶段感知的越狱子任务，并借助两阶段流水线与 700 项困难子集，揭示不安全意图在工作流各阶段间的传播风险。 |
+| [^11] | [SWE-GPU-Bench: Can Language Models Solve Real-World GPU Software Engineering Tasks?](https://arxiv.org/abs/2611.41278) | 该论文提出了SWE-GPU-Bench——首个基于CUTLASS、Triton、TensorFlow等30个真实GPU代码仓库中417个实际任务构建的基准，用于评估语言模型解决涉及CUDA内核、C++、Python绑定和测试的真实GPU软件工程任务的能力。 |
+| [^12] | [SICP Industry Summit 2026-07: AI and Secure Software Development Summit](https://arxiv.org/abs/2611.41239) | 帕德博恩大学参照S3C2峰会模式，组织了一场汇聚12家企业从业者的AI与安全软件开发峰会，通过六场小组讨论促进行业实践经验分享并推动建立新的合作关系。 |
+| [^13] | [Tailoring EU AI Act Requirements from a System's Documentation: Evaluating TERE4AI on Two Open Source Systems](https://arxiv.org/abs/2611.41104) | 提出开源工具TERE4AI，将欧盟人工智能法案存储为知识图谱，能够从系统文档中自动推导风险等级并生成引用法案、符合HLEG要求的定制化需求，专家评估表明生成的需求质量获得高度认可。 |
+| [^14] | [BECOS: Consolidating Session Evidence for Coding Teams](https://arxiv.org/abs/2611.40983) | BECOS将编程代理的历史会话整合为带有出处与状态的证据声明，供后续任务检索使用，使代码在隐藏测试中的通过数从14提升至约18，并在长链调查任务中减少82%的token用量和70%的成本。 |
+| [^15] | [All About That Bayes: A Focus Group on the State of Bayesian Analysis in Empirical Software Engineering](https://arxiv.org/abs/2611.40731) | 本文通过与三位贝叶斯分析专家的焦点小组研讨，梳理了贝叶斯分析在实证软件工程研究中的现状、优势、采用历程及常见应用挑战。 |
+| [^16] | [When Agreement Hides Disagreement: Are We Evaluating LLM Judges Fairly?](https://arxiv.org/abs/2611.40719) | 提出共识敏感裁判评估方法（CSJE），通过按人类一致性分组并将LLM裁判与留出的人类评分者对比，发现LLM裁判的表面优势在公平的人类基线下基本消失，其整体表现实际上低于人类评分者。 |
+| [^17] | [Two Views, One Fix: Multi-Modal Learning for Automated Vulnerability Repair](https://arxiv.org/abs/2611.40698) | 提出GraphT5——一个同时读取源代码与漏洞依赖图双视图、并通过门控双交叉注意力融合两种模态的图增强Transformer，在自动化漏洞修复任务上相比现有最佳方法在精确匹配指标上平均相对提升17.1%。 |
+| [^18] | [Early Adoption, Use, and Maintenance of the Agent Package Manager in Open-Source Software](https://arxiv.org/abs/2611.40659) | 本文首次对智能体包管理器（APM）开展实证研究，通过分析126个GitHub仓库发现APM主要是对现有智能体配置的补充而非替代，形成了包管理与手动维护资源共同演进的混合生态系统。 |
+| [^19] | [BTAE: Bottom-Up Traceable Agentic Engineering via Deterministic Knowledge Graphs and Four-Dimensional Epistemic Governance](https://arxiv.org/abs/2611.40640) | 该论文提出BTAE框架，通过为每个工程实体维护设计批准、实现映射、验证执行与可废止有效性的四维认知状态，结合确定性知识图谱与工程协议引擎，实现多轮编辑下仓库级软件演化的可验证追溯治理。 |
+| [^20] | [Information Needs in Code Review: What Can an Agent's Trajectory Answer?](https://arxiv.org/abs/2611.40622) | 该论文通过将评审者的信息需求与智能体执行轨迹进行映射，提出了一种生成简短且可追溯的轨迹摘要方法，以弥补仅靠代码差异评审无法提供的关键信息，从而支持人类在智能体时代有效参与代码评审。 |
+| [^21] | [Understanding the Impact of Tolerance Threshold in Automated GPU Kernel Optimization](https://arxiv.org/abs/2611.40607) | 研究发现GPU内核优化中差分测试所接受的容差范围内的输出差异可能严重影响模型推理行为，在2,739次真实内核替换评估中55.28%产生输出变化，最严重情况下模型在MMLU上的精度下降超过50%。 |
+| [^22] | [Typed Decision Probabilities Can Fail Silently](https://arxiv.org/abs/2611.40528) | 论文通过在 13 个系统、合成任务和 ChaosNLI 人类判断上的测试，揭示了类型化决策 API 所依赖的三大可靠性假设都会在某些系统上悄然失效，证明在一个环境中测得的概率可靠性无法可靠地迁移到新任务或新环境中。 |
+| [^23] | [Code2Figure: Generating Implementation-Faithful and Controllable Method Figures from Research Code](https://arxiv.org/abs/2611.40508) | Code2Figure通过以源代码为基础的图表层次结构，从研究代码库自动生成忠实于代码实现且范围可控的科学方法图，并建立了包含550篇论文与3,300次受控代码修改的基准Code2FigureBench来评估实现忠实性与可控性。 |
+| [^24] | [Exploring the Combination of Test Generation and Test Amplification for Regression Testing](https://arxiv.org/abs/2611.40445) | 本文首次开展了将测试生成工具EvoSuite与测试放大工具DSpot相结合用于回归测试的初步实证研究，并以变异分数为主要指标评估其有效性。 |
+| [^25] | [From Code to Architecture: Responsibility Analysis and Dependency Graphs in the Inference of Architectural Patterns in Kotlin](https://arxiv.org/abs/2611.40417) | 该论文提出了一种结合静态代码分析、类职责启发式识别和依赖图构建的自动化流水线，能够直接从Kotlin源代码中识别MVVM、MVP、MVC、MVI和VIPER等架构模式。 |
+| [^26] | [Everything Is a Commit: git-harness, a Git-Native Coding Agent Harness](https://arxiv.org/abs/2611.40368) | git-harness 是一个直接构建在 Git 对象模型之上的零依赖开源编码智能体框架，它将每一轮对话、工作区快照和子智能体分支都表示为不可变的 Git 提交，从而实现原子化的对话与代码回退、仅追加的提示前缀和精确的历史召回，并在 Terminal-Bench v2.1 上取得了与现有最先进框架相当的性能。 |
+| [^27] | [SheetCraft: Fine-Tuning Code Agents for Execution-Guided Spreadsheet Reasoning and Construction](https://arxiv.org/abs/2611.40353) | 本文提出SheetCraft框架，通过结合编译反馈、沙箱执行和工件级评判，并利用真实场景提炼的多轮代码智能体轨迹数据进行训练，使代码智能体能够完成执行引导的电子表格推理与构建任务。 |
+| [^28] | [Scaffold, Fill, Verify: An Industrial Experience Report on Agentic Generation of Integration Pipelines](https://arxiv.org/abs/2611.40322) | 将“单智能体整体编写加循环修复”的管道生成设计改为“强模型搭建控制流骨架、小模型并行填充步骤、验证器定向路由纠错”的脚手架式方案，在生产环境中使集成管道生成成本降低49.3%至74.2%且构建速度更快。 |
+| [^29] | [DUPLEX: A Dual-Plane Architecture for Monitored and Staged Repo-Level Code Repair](https://arxiv.org/abs/2611.40186) | 提出双平面架构的仓库级修复智能体DUPLEX，通过监控平面的停滞检测与上下文回退机制及工作平面的分阶段独立修复，使开源模型在SWE-bench Verified上的修复准确率提升10.0%。 |
+| [^30] | [Screenshots Are Not State: Transactional Verification and Compilation for GUI Agents](https://arxiv.org/abs/2611.39728) | 提出CommitJIT运行时包装器，将GUI代理的验证从每个视觉步骤转移到状态变更和策略边界，通过预写saga日志、分级视觉验证和重放编译解决多步骤企业任务的静默失败问题。 |
+| [^31] | [CSBench: Evaluating Project-Level System Construction in Computer Science](https://arxiv.org/abs/2611.39717) | CSBench是一个评估LLM编码智能体在计算机科学核心领域（如操作系统、编译器、数据库）项目级系统构建能力的基准，包含100个容器化专家精选任务，评估发现最强模型在系统类任务上仅获34.78%（远低于机器学习任务的94.44%），揭示了智能体在系统推理与构建知识上的持续短板。 |
+| [^32] | [GameSWE: Evaluating Coding Agents in Live Game Runtimes](https://arxiv.org/abs/2611.39516) | GameSWE 首次提出在真实游戏运行时中（而非仅依赖仓库自身测试）评估编程智能体的基准，涵盖 12 款游戏、5 种语言的 150 个模组修复与构建任务，结果显示最佳智能体也仅能解决 69.0% 的任务，且在不同游戏间表现差异巨大。 |
+| [^33] | [Solution or Skeleton? Distributional Alignment and Mode Switching in Code Language Models](https://arxiv.org/abs/2611.39436) | 该论文发现代码语言模型会依据周围文档的体裁线索（如相邻函数的存根形式甚至文件路径中的单个词）来决定是补全真实代码还是输出延迟占位符（如pass），揭示了这一模式切换背后的分布式电路机制，并提出表示层面的干预方法来控制该行为。 |
+| [^34] | [An Executable Audit of Software Reliability Growth Models: Validity, Fitted Shape, and Limits of Inference](https://arxiv.org/abs/2611.39425) | 本文提出针对软件可靠性增长模型的可执行审计框架，将数学有效性、拟合均值形状与总体形状支持三个论断层次解耦，并在无需预期数量输入的前提下从校验见证中认证拐点数量与方向，性能显著优于基线方法。 |
+| [^35] | [SA-UML: Modeling Integrated Security Architectures in UML](https://arxiv.org/abs/2611.39270) | 本文提出SA-UML这一UML扩展，通过构造型、标记值和约束将安全架构描述直接集成到整体软件架构描述中，案例研究与用户研究表明该方法可减少冗余与同步问题，且理解时间更短、实用性获得认可。 |
+| [^36] | [Screen2Bench: From Screen Recordings to Faithful and Verifiable Computer-Use Benchmarks](https://arxiv.org/abs/2611.39246) | 提出了Screen2Bench——一个基于Claude Code插件的多智能体编排器，能够从屏幕录制中自动重建交互式环境并生成带可执行验证器的评估任务，从而构建忠实且可验证的计算机使用基准。 |
+| [^37] | [What Do Explanations and Fixes Add to LLM Code Review? A Replication on Audited Benchmarks](https://arxiv.org/abs/2611.39209) | 本研究复制了“要求LLM解释并修复代码会增加对正确程序的误拒”这一实验，发现误拒率增幅（5.4个百分点）小于原始研究，并通过审计暴露了基准验证代码未调用断言及程序标签存在缺陷等问题。 |
+| [^38] | [Repairing Model Context Protocol Software: Fix Patterns, Benchmark, and Agent Evaluation](https://arxiv.org/abs/2611.39113) | 本文基于221个真实修复案例归纳出MCP软件的10类修复组别与60种操作模式，并构建了包含60个真实修复任务的MCP-RepairBench基准，其MCP感知修复智能体借助评估器反馈在三次尝试内解决了41个任务。 |
+| [^39] | [An Empirical Study on the Impact of String Interpolation on Program Readability and Comprehension](https://arxiv.org/abs/2611.39048) | 通过314名参与者的随机对照实验发现，使用字符串插值完成任务的速度显著快于字符串拼接，尤其在复杂表达式场景下，表明插值有助于提升程序的可读性与理解效率。 |
+| [^40] | [Everything but the Software: Stable Retention, Missing Features and the Cost of Consolidation. An Exploratory Case Study and Experiment](https://arxiv.org/abs/2611.38898) | 该研究通过控制实验发现，多智能体依次开发的各功能行为大多能被稳定保留（315次运行中仅出现1次回归），但对代码进行整合所带来的测试覆盖率提升微乎其微（仅1.19个百分点），远低于预先设定的十个百分点目标。 |
+| [^41] | [MockMaster: How to Automock Your Friends and Services](https://arxiv.org/abs/2611.38887) | MockMaster 通过将 LLM 智能体与符号技术相结合，能够根据 API 规范自动为云 API 和基于服务的应用生成 Mock，从而免除开发者手工编写 Mock 的负担。 |
+| [^42] | [What File-Level Hits Hide in Bug Localization: Paths, Functions, and Repair](https://arxiv.org/abs/2611.38872) | 该论文通过路径扰动实验揭示，文件级缺陷定位的成功往往依赖文件名等表面线索而非真实代码证据，这种虚幻的命中进一步导致函数定位失败并削弱下游自动修复效果。 |
+| [^43] | [GraphCodeBERT for Cross-Language Code Clone Retrieval through Data-Flow Alignment and Hard-Negative Mining](https://arxiv.org/abs/2611.38868) | 本文提出结合软数据流对齐与可靠性过滤难负样本挖掘的GraphCodeBERT改进方法，在Java、Python和Go的六种跨语言代码克隆检索设置中平均倒数排名达0.814，显著优于基线的0.731。 |
+| [^44] | [Fast Decisions, Hidden Risks: Measuring the Security Portrait of System One Model Applications from Jev and Beyond](https://arxiv.org/abs/2611.38709) | 本文首次对System One模型应用的安全漏洞进行系统性测量研究，通过分析523个应用中的1359个漏洞，在五个工作流阶段识别出17种漏洞类型和34种根本原因，并揭示其成因与缓解实践。 |
+| [^45] | [Success Rates Are Not Model Properties: Controlled Diagnostics for VLA Evaluation](https://arxiv.org/abs/2611.38676) | 该研究通过受控诊断证明，基准成功率并非VLA模型的内在属性——改变测试的初始状态、指令内容和执行区间这三个评测条件，会使不同模型的成功率产生巨大且不一致的变化。 |
+| [^46] | [TinyMonOS: An Operating System Entirely Written by AI Built by a Compiler Entirely Written by AI](https://arxiv.org/abs/2611.38658) | 该论文报告了从引导程序到自举编译器的全部代码均由AI代理Claude编写、无任何人工代码的x86操作系统TinyMonOS，并通过组合预期输出、差分与定点预言进行125次验证（发现45个缺陷完全不报错），据此提炼出面向编码代理的预言设计指南。 |
+| [^47] | [From Software Factory to Solution Factory: Bounded, Human-Gated Recursive Self-Improvement of an LLM Agent Pipeline Across Projects](https://arxiv.org/abs/2611.38501) | 本文提出并实证了一种生产环境中有界、人类把关的LLM软件工厂递归自我改进机制——将失败转化为跨项目携带的成文规则并仅通过人工批准的提案修改自身脚本——并发现规则跨仓库迁移的收益证据较弱、机械检查规则与文字规则的比较易受混淆因素影响、且守护循环的确定性门控自身也存在测试框架未发现的缺陷。 |
+| [^48] | [GUIOpsBench: Evaluating Multimodal Agents on GUI-Centric Cloud Operations](https://arxiv.org/abs/2611.38462) | 提出GUIOpsBench基准，包含来自四大云平台的21,680个标注样本，从界面理解、动作定位到任务完成三个层面评估多模态大模型在云管理控制台GUI运维任务上的能力，并揭示现有模型的显著不足。 |
+| [^49] | [BRIEF: An Evidence-Assessed Repair-Intent Interface for LLM-Based Program Repair](https://arxiv.org/abs/2611.38455) | 该论文提出BRIEF框架，将修复意图外化为与后端解耦、经证据评估的结构化接口，通过合成文档、失败测试与代码上下文生成修复计划并由计划评估器验证筛选，从而提升了基于大语言模型的自动化程序修复的可复用性与可靠性。 |
+| [^50] | [Wait...what was I doing? A Case Analysis of How Compaction Methods Shape a Coding Agent's Continuity in Task and Metacognitive Stance](https://arxiv.org/abs/2611.38421) | 该论文提出以“压缩后智能体能否延续压缩前的任务方向与元认知立场”这一新视角来评估上下文压缩方法，并通过分叉会话、每组35次运行的控制实验证明，其设计的透明压缩方法（TC）相比默认模型摘要及其他方案能显著更好地保持编码智能体的任务连续性。 |
+| [^51] | [What Compact MoE Models Reveal About Coding Harnesses](https://arxiv.org/abs/2611.38385) | 该研究通过在413个SWE-bench-Live多语言问题上系统评估四个紧凑型MoE模型与五种编码框架的组合，发现相似的评测分数可能掩盖模型实际解决问题的差异，且每个模型和框架都有独有的成功案例，凸显了模型-框架协作对代码能力评估的重要影响。 |
+| [^52] | [VeriLoop: Deterministic Evidence Gates and Path-Isolated Cross-Model Auditing for Autonomous Research](https://arxiv.org/abs/2611.38363) | VeriLoop提出一种双层治理框架，用零成本的确定性机械门控在付费LLM审计前拦截71.4%的缺陷自主研究工作区，并结合只读跨模型审计与冻结SHA-256基准实现非循环评估。 |
+| [^53] | [Do Vibe-Coded Projects Contain Tests? An Empirical Study](https://arxiv.org/abs/2611.38347) | 该研究首次对氛围编码项目中的测试情况进行了实证分析，发现仅52.8%的氛围编码项目包含测试（远低于热门项目的90%），但测试采用率正随时间稳步上升。 |
+| [^54] | [An Agent-Based Approach for Automating Behavior-Driven Development](https://arxiv.org/abs/2611.38338) | 本文提出BrinAI多智能体方法，通过自动生成步骤定义将BDD场景与系统代码连接，实现了45.0%的场景自动执行成功率，显著优于最强LLM基线的12.9%。 |
+| [^55] | [RAELM: A Methodology for Creating Reference Architectures](https://arxiv.org/abs/2611.38334) | 本文提出了RAELM——一种可适配的参考架构工程生命周期方法论，全面覆盖参考架构的创建、实例化和演进全过程，并通过14位专家的评估验证了其有效性。 |
+| [^56] | [Collaboration Contracts for Cross-Organizational Industrial Agents](https://arxiv.org/abs/2611.38111) | 本文提出协作契约（CC），将跨企业关系建模为具有持久身份、不可变版本、承诺和证据引用的一等软件实体，为工业采购、物流和协同制造中的跨组织协调提供了可验证、可问责且支持经验复用的关系管理机制。 |
+| [^57] | [SCOPE-DT: Dependency-Aware Authority Containment and Recovery for Agentic Digital Twins](https://arxiv.org/abs/2611.38064) | SCOPE-DT框架通过集成依赖感知遏制、基于纪元的执行许可和特定事件恢复义务，在智能体数字孪生中实现了依赖故障下的精细权限控制，将不安全执行率降至1%以下，同时保持了96%以上未受影响安全提案的完成率。 |
+| [^58] | [Escalate on Failure: A Single-Model Mode-Switching Cascade for Local Code Generation](https://arxiv.org/abs/2611.38055) | 该论文提出一种单模型“失败即升级”策略——快速尝试失败后将同一模型切换到推理模式，无需第二个模型即可在 Aider Polyglot 基准上将本地代码生成的解题数从 205 提升至 222，并发现在新对话中开始推理尝试效果更佳。 |
+| [^59] | [NL2Repo-Pro: Benchmarking Multilingual Production-Scale Library Development Feature by Feature](https://arxiv.org/abs/2611.38050) | NL2Repo-Pro提出了一个包含150个任务的新基准，要求编程智能体依据按依赖层次组织的自然语言文档，从零构建横跨五种语言、约7.4万行代码的生产级库，并用原始仓库的测试逐特性评估交付质量。 |
+| [^60] | [Interval-based Verification of Neural Networks: Formally Verified!](https://arxiv.org/abs/2611.37975) | 本文对神经网络基于区间的验证方法进行了形式化验证，为以往依赖非正式数学论证和未经形式化验证的C实现（如应用于ACAS Xu基准的验证工具）提供了正式的正确性保证。 |
+| [^61] | [What Does Skill Lift Actually Measure? A Source-Code-Level Audit and Noise-Aware Reanalysis of SkillsBench](https://arxiv.org/abs/2611.33943) | 该论文对 SkillsBench 进行源代码级审计并对 7,554 次公开试验做噪声感知重分析，发现部分“技能提升”分数实际上源于评分器依赖和操作性定义缺口等测量缺陷，并将总体平均提升修正为 18.7 pp。 |
+| [^62] | [Shuttle: Dependency-Attributed Workflow Evolution for Smart Contract Auditing](https://arxiv.org/abs/2611.31929) | Shuttle通过溯源图归因定位工作流中线索丢失的环节并保护已有检测成果，实现受约束的智能合约审计工作流演化，避免了无约束改写导致的性能退化和泛化能力下降。 |
+| [^63] | [OceanCoder: A Verification-Guided Large Language Model for Automated Simulation Modelling in Ocean Engineering](https://arxiv.org/abs/2611.26333) | OceanCoder 通过可扩展数据流水线和三层验证框架为 GRPO 提供分级奖励，构建了一个能自动生成满足工程要求仿真模型的海洋工程专用大语言模型。 |
+| [^64] | [Copilot or Culprit? How AI Is Changing Open-Source Bug Reporting and Maintenance](https://arxiv.org/abs/2611.25605) | 该研究首次对101个开源项目中超过12万份缺陷报告进行大规模分析，发现AI参与的缺陷报告正变得越来越完整可靠，其中AI用于复现和诊断与更高的报告有效性相关。 |
+| [^65] | [Safe AI Evaluation: A Systems Perspective](https://arxiv.org/abs/2611.24987) | 本文从系统视角剖析了AI评估过程中特有的安全风险与控制挑战，并提出多样化监督者、独立验证器、静默监控和协调关停四种架构模式以支持安全的AI评估。 |
+| [^66] | [Fixed Detectors, Moving Code: How Well Do Static Security Analyzers Hold Up over a Decade of C/C++ Evolution?](https://arxiv.org/abs/2611.03742) | 该论文通过对2016-2025年间1,116个开源项目的2万个C/C++漏洞案例进行纵向评估，首次系统性地揭示了静态安全分析工具（CodeQL、Infer、Semgrep）的检测效果随代码演进显著退化（F1仅0.066-0.478，AUROC接近随机水平），挑战了“今日配置的检测器对未来代码依然有效”这一行业默认假设。 |
+| [^67] | [Green Code or Costly Code? Evaluating the Energy Costs of Iterative LLM-Based Code Optimizations](https://arxiv.org/abs/2610.32891) | 该研究通过对11个开源模型在EffiBench全部1000个问题上的硬件级能耗实测，挑战了“代码跑得更快就一定更省电”的假设，发现LLM迭代优化代码的推理能耗（0.79–8.68 MJ，相当于250–2800次GPT-4.1查询）未必能被后续执行时间的节省所抵消。 |
+| [^68] | [Self-Supervised Scaling of Terminal Environments for Scientific Domains](https://arxiv.org/abs/2610.02710) | 提出软件在环重构这一自监督框架，通过从现有软件工作流中自动提取参考输出与验证目标，实现面向科学领域的终端智能体训练环境的可扩展、可复用构建。 |
+| [^69] | [ProgramDistill: From Interactive Web Apps to Verifiable Reference-Guided SWE Tasks](https://arxiv.org/abs/2609.18805) | ProgramDistill提出了一个无需人工干预的自动化流水线，通过将功能完备的参考应用分解为可重放验证的特性，构建了四千多个参考引导式软件工程任务，用于评估编码智能体从可运行软件中推断行为并实现到不完整应用的能力。 |
+| [^70] | [Engineering Reliable Commit Gates for Agentic AI: Cost-Aware Verification Portfolios under Common-Mode Data Failures](https://arxiv.org/abs/2609.10969) | 该论文发现验证器共享同一证据源时会继承上游故障（共享证据下62.9%的不安全提案被批准，而独立证据源仅为22.9%），据此提出VP-CONTROL成本感知验证组合控制器，仅利用部署可观测元数据选择验证方案，在锁定测试集上将不安全执行率降至1.9%并实现38.2%的自动化安全覆盖率。 |
+| [^71] | [How Developers Discuss Generative AI: A Longitudinal Study of the Visual Studio Code Community](https://arxiv.org/abs/2609.04680) | 该研究通过对VS Code社区25,227个AI相关议题的纵向分析，结合BERTopic主题建模与趋势检验，系统揭示了开发者讨论生成式AI工具的主题分布及其随时间的演变规律。 |
+| [^72] | [ALTSTEER: Selective Safety Steering for Moving Beyond Hard Refusals to Constructive Alternatives](https://arxiv.org/abs/2608.30197) | 提出了ALTSTEER推理时框架，利用内部拒绝相关信号选择性判断何时干预，并通过分阶段的“以拒绝为锚点”的建设性重定向，超越僵硬的硬性拒绝，为用户提供安全的替代性指导。 |
+| [^73] | [A Contract-Centered Architecture for Scalable and Manageable Agentic Runtimes](https://arxiv.org/abs/2608.27086) | 本文提出一种以四个责任对象（技能、框架、脚手架和数据基底）为组织契约的代理运行时架构，核心假设P1强调在成本约束下实现能力与容量的可分离性，以解决企业AI部署中的跨部门协调问题。 |
+| [^74] | [Security-First Evaluation of Text-to-Terraform: Benchmarking LLMs and SLMs for Secure IaC Generation](https://arxiv.org/abs/2608.02672) | 该论文首次以安全为优先视角，在17个AWS Terraform场景上对七个闭源与开源语言模型进行安全合规基准测试，发现语法正确性与安全合规性高度解耦，且详细的安全提示策略能显著提升模型生成安全IaC的能力（Claude Opus 4的Trivy通过率达92.5%）。 |
+| [^75] | [Integrating High-Level Requirements to Low-Level Tests with Machine-Readable V&V Specifications](https://arxiv.org/abs/2607.17686) | 提出了开源框架 VNVSpec，通过机器可读的类型化 V&V 规范将高层需求与低层测试相集成，并可从已发布标准目录导入需求，以满足AI赋能系统和信息物理系统对可追溯验证证据的监管要求。 |
+| [^76] | [Understanding and mitigating the risks of OpenClaw for non-technical users: A practical guide with Skill](https://arxiv.org/abs/2606.11007) | 该论文面向非技术用户，识别并归类了OpenClaw AI代理在日常使用中的7类核心风险，并以通俗易懂的语言提供了一套基于Skill的实用风险缓解指南。 |
+| [^77] | [Auditable Graph-Guided Root Cause Analysis for Kubernetes Incidents](https://arxiv.org/abs/2606.08590) | 本文提出Graph Traversal Agent，通过将LLM推理与确定性图工具操作及独立验证阶段结合，在类型化证据图上进行可审计的根因分析，将Kubernetes事件的根因实体识别F1分数从0.6087大幅提升至0.9130。 |
+| [^78] | [The Biomimetic Architecture of Software 4.0](https://arxiv.org/abs/2606.04025) | 本文提出软件4.0这一由人类智能、神经AI与原生反思性符号基质构成的自创生异层级架构，从根源上解决概率与符号间的阻抗失配问题，而非依赖日益复杂的外部框架进行修补。 |
+| [^79] | [Do LLMs Favor Their Providers? Measuring Vertical Integration Bias in Code Generation](https://arxiv.org/abs/2605.28515) | 该论文首次定义了垂直整合偏差（VIB）这一现象并推出VIBench基准，发现10个前沿提供商关联模型中有6个在代码生成中显著偏向自家生态系统（最高+18.8个百分点），且智能体工作流会将这种偏差进一步放大至+39.2个百分点。 |
+| [^80] | [Your Simulation Runs but Solves the Wrong Physics: Verifying What LLM-Generated Simulation Code Encodes](https://arxiv.org/abs/2605.09360) | 该论文发现LLM生成的科学仿真代码虽能运行但常在求解错误的物理问题（41-60%违反专家参考），并发布MooseBench多物理场基准，用于从代码层面验证仿真代码实际编码的物理内容。 |
+| [^81] | [Is Vibe Coding the Future? An Empirical Assessment of LLM Generated Codes for Construction Safety](https://arxiv.org/abs/2604.12311) | 本研究通过对450个由三大前沿LLM生成的建筑安全Python脚本进行沙箱与LLM评审的实证评估，揭示氛围编程虽赋能非技术人员开发软件，但存在代码编译通过却暗藏安全逻辑缺陷的“静默失败”风险。 |
+| [^82] | [CodeSpecBench: Benchmarking LLMs for Executable Behavioral Specification Generation](https://arxiv.org/abs/2604.12268) | CodeSpecBench是一个基于执行评估协议的可执行行为规范生成基准，支持函数级和仓库级任务，并通过正确性与完整性双维度实现对大语言模型程序行为理解能力的现实评估。 |
+| [^83] | [Automating the Detection of Requirement Dependencies Using Large Language Models](https://arxiv.org/abs/2602.22456) | 本文提出了LEREDD，一种利用大型语言模型自动检测需求依赖关系的新方法，填补了LLM在该领域应用的空白。 |
+| [^84] | [C-rusted: The Advantages of Rust, in C, without the Disadvantages](https://arxiv.org/abs/2302.05331) | C-rusted 通过属性注解机制和抽象解释分析器，为现有 ISO C 程序提供类似 Rust 的所有权与独占/共享访问等静态验证能力，且不引入任何运行时开销。 |
 
 # 详细
 
-[^1]: 用户引导的演化：让用户成为软件演化的共同作者
+[^1]: 无状态修订之后的远程 MCP 端点：兼容性与协议时代转换
 
-    User-Guided Evolution: Making Users Co-Authors of Software Evolution
+    Remote MCP Endpoints After the Stateless Revision: Compatibility and Protocol-Era Transitions
 
-    [https://arxiv.org/abs/2611.37765](https://arxiv.org/abs/2611.37765)
+    [https://arxiv.org/abs/2611.41880](https://arxiv.org/abs/2611.41880)
 
-    该论文提出“用户引导演化”的愿景并设计了"Self"参考架构，使软件能在宿主定义的演化边界内根据用户意图自动修改自身源代码，让用户成为软件演化的共同作者，并通过Mailspring邮件客户端的案例研究验证了这一方法的安全性、可行性与高效性。
+    该研究在无状态修订前后对 1,000 个官方注册的远程 MCP 端点进行两次探测，发现多数时代可观测端点仍仅暴露传统协议证据（10 月约 79.7%、11 月约 72.9%），且仅 27 个端点观测到向双时代兼容的转换，而这种转换高度集中于少数域。
 
     
 
-    软件演化面临一个持久的不对称性：用户体验到新的需求，而改变软件的能力却掌握在维护者手中。受西门子工业需求的启发，我们设想了用户引导的演化，即软件根据用户意图重塑自己的源代码，让用户成为其演化的共同作者。为了实现受控的、持久的变化，我们引入了"Self"——一个将适应性保持在宿主定义的演化边界内的参考架构。我们通过一个案例研究证明了这一愿景的可行性：该案例在开源电子邮件客户端Mailspring中实例化了"Self"，并使用了28个真实的用户请求。"Self"安全地拒绝了全部5个对抗性请求和10个不可行请求，并在13个被接受的请求中成功实现了12个，其中10个按请求正常运行，中位耗时7分钟，这表明在保持宿主控制的同时，及时有效的适应是可以实现的。该研究还揭示了一些尚未解决的开放性挑战。
+    在 2026-07-28 无状态修订移除初始化握手之后，我们测量了官方注册表中列出的远程模型上下文协议（MCP）端点的协议时代行为。我们在 2026-10-24 和 2026-11-24 两天，对一个由 1,000 条符合条件的官方 MCP 注册表条目构成的固定随机面板进行探测，每次探测包含一个现代的 server/discover 请求和一个传统的 initialize 请求，不使用凭据、也不调用工具。我们将每个选定端点所暴露的证据分类为：仅观测到传统时代、双时代、仅观测到现代时代，或时代不可观测。在时代可观测的条目中，仅传统观测的占比在 10 月为 0.797，11 月为 0.729；针对 11 月按条目加权的占比，域聚类敏感性区间为 [0.592, 0.824]。在 422 条于 10 月仅观测到传统时代且在两个日期均为时代可观测的条目中，有 27 条表现出向双时代证据的可见转换。这种条目级的转换高度集中：其中 16 条发生在同一个域下（摘要在此处截断）。
 
-    arXiv:2611.37765v1 Announce Type: new  Abstract: Software evolution faces a persistent asymmetry: Users experience new needs, while the ability to change software rests with its maintainers. Motivated by industrial needs at Siemens, we envision user-guided evolution, where software reshapes its own source code in response to user intent, making users co-authors of its evolution. To enable controlled, lasting change, we introduce "Self", a reference architecture that keeps adaptation within a host-defined evolution boundary. We demonstrate the feasibility of this vision through a case study instantiating "Self" in Mailspring, an open-source e-mail client, using 28 real-world user requests. "Self" safely rejected all 5 adversarial and 10 infeasible requests and implemented 12 of the 13 admitted requests, with 10 working as requested, in a median of 7 minutes, showing that timely, effective adaptation is achievable while preserving host control. The study also surfaced open challenges in 
+    arXiv:2611.41880v1 Announce Type: cross  Abstract: We measure protocol-era behavior among registry-listed remote Model Context Protocol (MCP) endpoints after the 2026-07-28 stateless revision removed the initialization handshake. We probe a fixed random panel of 1,000 eligible Official MCP Registry entries on 2026-10-24 and 2026-11-24 with one modern server/discover request and one legacy initialize request, without credentials or tool invocation. We classify the evidence exposed by each selected endpoint as legacy-observed-only, dual-era, modern-observed-only, or era-unobservable. Among era-observable entries, the legacy-observed-only share is 0.797 in October and 0.729 in November; a domain-cluster sensitivity interval for the November entry-weighted share is [0.592, 0.824]. Of 422 entries that are legacy-observed-only in October and era-observable at both dates, 27 show an observed transition to dual-era evidence. This entry-level transition is concentrated: 16 occur under one domai
     
-[^2]: 人类评审者对LLM生成的安全补丁的态度：一项对照实验
+[^2]: 安全修复的动态：以 Linux 内核为例
 
-    Human Reviewers' Attitudes Toward LLM-generated Security Patches: A Controlled Experiment
+    Security Fix Dynamics: the Case of the Linux Kernel
 
-    [https://arxiv.org/abs/2611.37680](https://arxiv.org/abs/2611.37680)
+    [https://arxiv.org/abs/2611.41856](https://arxiv.org/abs/2611.41856)
 
-    本文通过一项涉及111名硕士生和14名业界专业人士的对照实验，揭示了影响人类接受和信任LLM生成的安全补丁的关键因素与动机。
+    本文通过对 Linux 内核完整历史的大规模实证分析，首次量化了漏洞发现与修复的动态规律——2018 至 2025 年间该过程高度稳定（修复规模小、后续修复数按提交规模的约 0.7 次幂增长并随时间对数累积、各年龄代码的修复率近乎恒定），而随着 2026 年 AI 工具的广泛应用，超过六个月历史代码的修复率在九个月内上升了约三倍，表明 AI 正在显著加速漏洞的发现过程。
 
     
 
-    现有的自动化漏洞修复（AVR）研究主要集中于开发能够产生更有效补丁的技术。随着驱动AVR工具的生成式AI（GenAI）模型的兴起，理解人类如何感知AI生成的安全补丁变得日益重要，尤其是这些补丁被认为有多有用和值得信赖。本文呈现了一项对照实验，该实验涉及来自三所大学的111名硕士生，以及来自三家从事软件开发和网络安全公司的14名专业人士。实验揭示了影响人类接受AI生成的安全补丁的因素和动机。参与者分析了四个真实世界的漏洞，针对每个漏洞评估两个看似合理的补丁，选出他们认为最合适的修复方案，并解释其选择理由。这两个补丁分别由两个大语言模型生成，即GPT-4o和Claude 3.7 Sonnet，尽管部分
+    如果 AI 正在使网络安全失去稳定，那么理解漏洞被检测与修复这一过程的动态规律就十分重要。本文利用 Linux 内核的历史数据，测量了安全修复的规模、特定年龄的代码被发现需要修复的速率，以及随着 AI 工具在 2026 年被广泛使用，该速率发生了怎样的变化。从 2018 年到 2025 年，这一过程保持稳定：修复规模很小，即便是花费多年才被发现的漏洞，其修复规模也并不更大；后续修复的期望数量随提交规模 $s$ 按 $s^{\gamma}$ 增长（$\gamma \approx 0.7$）；后续修复随流逝时间按对数比例累积；不同年龄的代码吸引修复的速率几乎恒定。大约从 2026 年初开始，在考虑了记录更加完整这一因素后，所有超过六个月历史的代码——无论是早期修复还是普通代码——其被修复速率在九个月内上升了约三倍。（原文摘要在此处截断）
 
-    arXiv:2611.37680v1 Announce Type: cross  Abstract: Existing research in Automated Vulnerability Repair (AVR) has predominantly focused on developing techniques that produce more effective patches. With the rise of generative AI (GenAI) models powering AVR tools, understanding how humans perceive AI-generated security patches becomes relevant, particularly how useful and trustworthy they are considered. This paper presents a controlled experiment involving 111 Master's students from three universities and 14 professionals from three companies working in software development and cybersecurity. The experiment highlights the factors and motivations that influence human acceptance of AI-generated security patches. Participants analyzed four real-world vulnerabilities, evaluated two plausible patches for each, selected the one they believed to be the most adequate fix, and explained their choice. The two patches were generated by two LLMs, namely GPT-4o and Claude 3.7 Sonnet, though the part
+    arXiv:2611.41856v1 Announce Type: cross  Abstract: If AI destabilises cybersecurity, it is important to understand the dynamics of the processes by which vulnerabilities are detected and fixed. Using the history of the Linux kernel, this paper measures the size of fixes, the rate at which code of a given age is found to need fixing, and how that rate changed in 2026 as AI tools came into wide use. From 2018 to 2025 the process was stable. Fixes were small, and no larger for bugs that had taken years to find; the expected number of follow-up fixes rose with the size $s$ of a commit as $s^{\gamma}$ with $\gamma \approx 0.7$; follow-ups accumulated in proportion to the logarithm of elapsed time; and the rate at which code of each age attracted fixes was nearly constant. From about the start of 2026 that rate rose for all code more than six months old, in earlier fixes and ordinary code alike, by a factor of about three within nine months after allowing for more complete recording. The ris
     
-[^3]: 使用形式化验证量化软件攻击风险
+[^3]: RelicBOM：在不完整参考覆盖下从ELF二进制文件中恢复SBOM组件
 
-    Quantifying the Risk of Software Attacks Using Formal Verification
+    RelicBOM:Recovering SBOM Components from ELF Binaries Under Incomplete Reference Coverage
 
-    [https://arxiv.org/abs/2611.37588](https://arxiv.org/abs/2611.37588)
+    [https://arxiv.org/abs/2611.41599](https://arxiv.org/abs/2611.41599)
 
-    该论文提出了一种基于攻击树的定量安全分析方法，将高层软件架构分析与模块化的低层源代码分析相结合，通过形式化验证全面量化软件系统面临的攻击风险。
+    RelicBOM利用语言模型从二进制字符串证据中提出候选组件，并通过确定性验证步骤仅接受二进制自身结构支持的结果，首次实现了无需任何参考目录即可从ELF二进制文件中恢复SBOM组件记录，解决了供应商专有固件组件无法被传统基于参考匹配的工具识别的问题。
 
     
 
-    针对软件系统的攻击能否成功，既取决于软件的架构，也取决于其实现。然而，现有的针对软件架构模型和攻击者模型的安全分析并未考虑源代码中未知缺陷所带来的新的、不可预见的弱点；另一方面，源代码层面的分析往往过于细粒度而缺乏实用性，且遗漏了源代码中未体现的关于软件部署的关键信息。基于用于定量安全性分析的QuAC方法，我们提出了一种新颖的基于攻击树的定量安全分析方法，该方法将高层架构分析与模块化的低层源代码分析相结合，以同时捕获这两类弱点。我们将高层与低层的分析结果相结合，为给定的系统和攻击者模型推导出详尽的攻击树。所推导出的攻击树随后可使用标准的攻击树分析方法进行分析。
+    监管法规日益要求提供软件物料清单（SBOM），但SBOM生成器所读取的清单文件和软件包数据库在已部署的二进制文件中很少保留。现有的二进制组件识别工具将二进制文件与参考信息（如从已知库编译的特征或产品名称目录）进行匹配，无法报告其参考中缺失的组件。仅由供应商自有的固件组件很少出现在任何参考中，然而据我们所知，这一限制从未被量化测量过。我们提出了RelicBOM，它可以从ELF二进制文件中恢复SBOM记录，而不要求其组件出现在任何参考中。语言模型在两次遍历中从二进制文件字符串中的证据提出组件和版本：一次由产品目录引导，一次为开放式遍历。一个确定性的接受步骤仅在二进制文件自身的结构和字符串支持该候选时才报告它，并说明该组件是嵌入式的还是独立的……
 
-    arXiv:2611.37588v1 Announce Type: new  Abstract: The success of an attack on a software system depends both on the software's architecture and on its implementation. But existing security analyses of software architecture models and attacker models do not consider unknown bugs in the source code that introduce new, unforeseen weaknesses. Source-code analyses, on the other hand, are often too fine-grained to be practical and also miss crucial information about the software's deployment that is not represented in the source code. Based on the QuAC approach for quantitative safety analysis, we present a novel attack-tree--based quantitative security analysis that combines a high-level architectural analysis with a modular low-level source-code analysis to capture both kinds of weaknesses. We combine the high- and low-level analysis results to infer exhaustive attack trees for the given system and attacker models. The inferred attack trees can then be analyzed using standard attack-tree an
+    arXiv:2611.41599v1 Announce Type: new  Abstract: Regulations increasingly require Software Bills of Materials (SBOMs), but SBOM generators read manifests and package databases that deployed binaries rarely retain. Tools that identify components in binaries instead match them against a reference, such as features compiled from known libraries or a catalogue of product names, and cannot report a component that their reference lacks. Vendor-only firmware components rarely appear in any reference, yet, to our knowledge, this limit has never been measured. We present RelicBOM, which recovers SBOM records from ELF binaries without requiring their components to appear in any reference. A language model proposes components and releases from evidence in the binary's strings, in one pass guided by a product catalogue and one open pass. A deterministic acceptance step reports a candidate only when the binary's own structure and strings support it, and states whether the component is embedded or a
     
-[^4]: 以焦耳换选项：探索构建 Linux 内核配置的能源代价
+[^4]: “我的代码运行正常，我却不行”：理解软件专业人士如何在慢性疼痛中坚持工作
 
-    Trading Joules for Options: Exploring The Energy Price of Building Linux Kernel Configurations
+    "My Code Runs Fine, I Don't": Understanding How Software Professionals Work Through Chronic Pain
 
-    [https://arxiv.org/abs/2611.37523](https://arxiv.org/abs/2611.37523)
+    [https://arxiv.org/abs/2611.41594](https://arxiv.org/abs/2611.41594)
 
-    该论文提出了一个在 Grid'5000 裸机测试平台上利用 RAPL、BMC 和机架 PDU 三种互补指标测量 Linux 内核构建能耗的实证框架，并通过数千次构建实验揭示能耗测量结果因机器而异、必须按机器校准，从而给出实用的能耗测量指南。
+    本研究通过对34位患有慢性疼痛的软件专业人士进行访谈，揭示了他们在工作中管理慢性疼痛所付出的持续且往往不可见的努力，并指出长时间静态姿势、不合适的工作环境和高强度工作负荷等因素会加剧疼痛，影响其任务完成、技术质量感知和团队协作。
 
     
 
-    拥有超过 20,000 个配置选项，Linux 内核是有史以来构建的最大开源产品线之一，因此配置和构建它所消耗的能量在大规模场景下意义重大。而测量这种能耗充满挑战，因为结果可能随所使用的机器、所观察的指标以及重复次数的变化而改变。我们提出了一个实证框架，在 Grid'5000 测试平台的裸机节点上测量 Linux 内核构建能耗，使用三种互补的指标：RAPL 计数器（CPU 封装和 DRAM）、节点 BMC 以及机架式 PDU。我们在 3,750 次构建（15 种配置、25 次运行、10 台机器、2 个集群）上对该框架进行了评估，并通过在 200 个随机配置上进行额外的 600 次构建（在 3 台机器上各运行 1 次）扩展了代理分析。我们的结果转化为实用指南。首先，绝对能耗值必须按机器进行校准：即使在同构集群内部，测量结果也会因稳定的机器特定因素而存在差异。
+    软件开发活动依赖于持续的专注、长时间使用电脑以及团队协作。满足这些要求所需的努力和个人代价并不总是为他人所见。尽管人们对开发者福祉、压力和心理健康的关注日益增加，但慢性疼痛在很大程度上仍被忽视。我们通过对34位患有慢性疼痛的软件专业人士进行访谈，研究了他们如何在工作经历和应对慢性疼痛。我们的发现突出了在继续做出贡献的同时管理疼痛所涉及的持续的、且往往不可见的努力。参与者报告称，长时间的静态姿势、不合适的工作站、高强度的键盘和鼠标使用、工作负荷压力以及深度专注都会加剧他们的疼痛。参与者描述了影响任务完成、所感知的技术质量以及协作的身体、认知和情感体验。通过调整工具、工作空间、日常惯例和社交安排等方式进行适应……（原文摘要在此处截断）
 
-    arXiv:2611.37523v1 Announce Type: new  Abstract: With more than 20,000 configuration options, the Linux kernel is one of the largest open-source product lines ever built, so the energy spent configuring and building it matters at scale. Measuring that energy is challenging because results can change with the machine used, the metric observed, and the number of repetitions.  We present an empirical framework to measure Linux kernel build energy on bare-metal nodes of the Grid'5000 testbed using three complementary metrics: RAPL counters (CPU package and DRAM), the node's BMC, and a rack PDU. We evaluate it on 3,750 builds (15 configurations, 25 runs, 10 machines, 2 clusters) and extend the proxy analysis with 600 additional builds on 200 random configurations (1 run on each of 3 machines).  Our results translate into practical guidelines. First, absolute energy values must be calibrated per machine: even within a homogeneous cluster, measurements differ by stable machine-specific factor
+    arXiv:2611.41594v1 Announce Type: new  Abstract: Software development activities rely on sustained concentration, prolonged computer use, and collaboration. The effort and personal costs of meeting these demands are not always visible to others. Despite growing interest in developer well-being, stress, and mental health, chronic pain remains largely overlooked. We investigated how software professionals experience and navigate chronic pain at work by interviewing 34 professionals living with chronic pain. Our findings highlight the continuous, often invisible effort involved in managing pain while continuing to contribute. Participants reported that prolonged static posture, unsuitable workstations, intensive keyboard and mouse use, workload pressure, and deep concentration aggravated their pain. Participants described physical, cognitive, and emotional experiences that affected task completion, perceived technical quality, and collaboration. Adapting tools, workspaces, routines, and s
     
-[^5]: 已合并，但它真的修复了问题吗？利用大语言模型将 GitHub Issue 与其修复关联起来
+[^5]: 超越静态GUI智能体：通过动态记忆实现基于大语言模型的GUI测试演化
 
-    Merged, but Did It Fix the Issue? Using LLMs to Link GitHub Issues to Their Fixes
+    Beyond Static GUI Agent: Evolving LLM-based GUI Testing via Dynamic Memory
 
-    [https://arxiv.org/abs/2611.37465](https://arxiv.org/abs/2611.37465)
+    [https://arxiv.org/abs/2611.41444](https://arxiv.org/abs/2611.41444)
 
-    该论文构建了包含 1,051 个 GitHub issue 的大规模标注数据集，系统比较了传统方法与多种 LLM 在识别真正修复 issue 的 PR 上的能力，发现最强的 LLM（如 Claude Sonnet 5）不仅总体准确率达 92-93%，而且在识别“合并但未修复”这一困难情形上显著优于本地开源模型。
+    提出了MemoDroid三层动态记忆机制（情景记忆、反思记忆和策略记忆），使基于LLM的GUI测试能够通过经验积累与跨应用复用不断演化，实现更深入的探索并有效触发易出错的软件功能。
 
     
 
-    一个 GitHub issue 可以链接到多个 pull request（PR），甚至已合并的 PR 也未必能修复该问题。面向编码智能体的基准测试需要找到真正修复每个 issue 的 PR，或者确认没有任何 PR 起到修复作用。我们对来自 699 个仓库的 1,051 个 issue 进行了人工标注，并将六种非 LLM 方法与十一种 LLM 配置进行了比较。诸如 "Fixes #N" 之类的关闭关键词虽然精准，但会漏掉约三分之一的修复；而随意选取任何已合并的 PR 则完全无法识别“没有任何 PR 是修复”的情况。最强的 LLM 配置总体准确率相近（92-93%），找到已合并修复的比率也相近。但当 PR 已合并却没有任何 PR 真正修复该 issue 时，它们的表现出现明显差异：Claude Sonnet 5 在这些问题上有 88% 正确回答了“没有修复”，而 Qwen3-4B 只有 53%。Sonnet 显著优于我们本地运行的所有模型，且调整开源模型的知识截止日期也无法弥补这一差距。在同一个模型家族内，这种能力随模型规模的增长而提升。按此类 issue 的估计比例计算，Sonnet 可以将误标数量减少约四分之一。
+    大语言模型（LLM）的发展使得基于LLM的GUI测试能够通过理解GUI截图并生成操作来与图形用户界面进行交互，该方法已在工业界和学术界得到广泛应用。然而，现有方法对每个应用进行孤立测试，缺乏经验积累与复用的机制。这一局限常常导致GUI测试方法无法进行更深入的探索，难以触发容易出错的（bug-prone）功能。为了解决这一问题，我们提出了MemoDroid，一种三层记忆机制，使基于LLM的GUI测试具备通过反复交互不断演化的能力。MemoDroid设计了情景记忆来捕获功能级别的测试轨迹，反思记忆来总结问题模式和冗余行为，以及策略记忆来综合跨应用的探索策略。这些记忆层在运行时被动态检索并注入到LLM提示中，从而实现……
 
-    arXiv:2611.37465v1 Announce Type: new  Abstract: A GitHub issue can link to several pull requests (PRs), and even a merged PR may not fix it. Benchmarks for coding agents need the PR that fixed each issue, or need to know that none did. We labeled 1,051 issues from 699 repositories and compared six non-LLM methods with eleven LLM setups. Closing keywords such as "Fixes #N" were precise but missed about a third of fixes. Picking any merged PR never recognized that no PR was the fix. The strongest LLM setups had similar overall accuracy (92-93%) and found merged fixes at similar rates. They differed when PRs were merged but none fixed the issue: Claude Sonnet 5 answered "no fix" correctly on 88% of these issues and Qwen3-4B on 53%. Sonnet was significantly better than every model we ran locally, and changing the open models' cut-off did not reach it. Within one model family, this ability grew with model size. At the estimated rate of such issues, Sonnet would keep about a quarter fewer w
+    arXiv:2611.41444v1 Announce Type: new  Abstract: The development of Large Language Models (LLMs) enables LLM-based GUI testing to interact with graphical user interfaces by understanding GUI screenshots and generating actions, which are widely applied in industry and academia. However, current approaches test each app in isolation, lacking mechanisms for experience accumulation and reuse. This limitation often causes GUI testing approaches to miss deeper exploration and fail to trigger bug-prone functionalities. To address this, we propose MemoDroid, a three-layer memory mechanism that augments LLM-based GUI testing with the ability to evolve through repeated interaction. MemoDroid designs episodic memory to capture functional-level testing traces, reflective memory to summarize issue patterns and redundant behaviors, and strategic memory to synthesize cross-app exploration strategies. These memory layers are dynamically retrieved and injected into LLM prompts at runtime, enabling the 
     
-[^6]: AMoRE：一种用于Web应用程序端到端蜕变测试的智能体框架
+[^6]: 基于大语言模型的自动化游戏任务测试框架
 
-    AMoRE: An agentic framework for end-to-end metamorphic testing of web applications
+    A Large Language Model-Based Framework for Automated Game Quest Testing
 
-    [https://arxiv.org/abs/2611.37418](https://arxiv.org/abs/2611.37418)
+    [https://arxiv.org/abs/2611.41413](https://arxiv.org/abs/2611.41413)
 
-    AMoRE提出了一个智能体框架，可自动为Web应用程序生成并应用蜕变关系，实现端到端的蜕变测试，从而缓解预言机问题，并提升测试对通用Web界面及AI生成代码场景的可扩展性。
+    本文提出LLMEGQT框架，利用大语言模型将游戏任务描述解析为子目标并转化为可执行动作，结合蒙特卡洛采样构建状态-动作库与状态转移图，再通过路径规划算法生成执行路径，实现了无需耗时训练、可泛化的复杂游戏任务自动化测试。
 
     
 
-    Web应用程序广泛应用于电子商务、银行、交通和医疗等日常活动中，因此确保其可靠性至关重要。端到端测试使开发人员能够从用户的角度验证完整的工作流程，但设计和维护这些测试的成本仍然很高。虽然交互流程可以清晰地定义，但当界面依赖于动态数据、会话状态或外部服务时，确定其预期结果却颇具挑战。这一挑战被称为“预言机问题”，可以通过蜕变测试来应对——蜕变测试通过验证相关执行之间的关系来检验程序，而无需明确的预期结果。然而，蜕变关系通常需要手动定义，且往往针对单个页面量身定制，这限制了其对通用Web界面的适用性，以及在日益普遍的AI生成代码背景下的可扩展性。为解决这些局限……（摘要在此处被截断）
+    任务是许多角色扮演、模拟和沙盒游戏体验的核心。在现代游戏中，任务往往复杂且频繁更新，这大大增加了测试难度。传统的基于脚本的测试方法效率低下，难以跟上快速迭代的步伐，而现有的基于智能体的方法虽然能够发现缺陷，但需要耗时的训练，且对新任务的泛化能力较差。为应对这些挑战，本文提出了一种基于大语言模型（LLM）的自动化游戏任务测试框架，称为LLMEGQT。该框架利用大语言模型的自然语言理解与推理能力，将任务描述解析为子目标并转化为可执行的动作；结合多轮生成与蒙特卡洛采样构建状态-动作库和状态转移图；最后应用路径规划算法生成执行路径。
 
-    arXiv:2611.37418v1 Announce Type: new  Abstract: Web applications are widely used in everyday activities such as e-commerce, banking, transportation, and healthcare, therefore ensuring their reliability is essential. End-to-end testing allows developers to validate complete workflows from the user's perspective, but designing and maintaining these tests remains costly. While interaction flows can be clearly defined, determining their expected outcomes is challenging when interfaces depend on dynamic data, session state, or external services. This challenge, known as the oracle problem, can be addressed through metamorphic testing, which verifies relations between related executions instead of requiring explicit expected results. However, metamorphic relations are typically defined manually and tailored to individual pages, limiting their applicability to generic web interfaces and their scalability in the context of increasingly prevalent AI-generated code. To address these limitations
+    arXiv:2611.41413v1 Announce Type: cross  Abstract: Quests are central to the experience of many role-playing, simulation, and sandbox games. In modern titles, quests are often complex and frequently updated, which substantially increases testing difficulty. Traditional script-based testing is inefficient and struggles to keep pace with rapid iteration, while existing agent-based methods can discover defects but require time-consuming training and generalize poorly to new quests. To address these challenges, this paper proposes an automated game quest testing framework based on large language models (LLMs), called LLMEGQT. The framework uses the natural language understanding and reasoning abilities of LLMs to parse quest descriptions into sub-goals and transform them into executable actions; combines multi-round generation with Monte Carlo sampling to build a state-action library and a state transition graph; and finally applies path-planning algorithms to generate execution paths. The
     
-[^7]: AutoSpec：通过自动定理证明迈向可验证的软件开发
+[^7]: 从可疑信号到崩溃：通过代码启发的追踪引导缺陷驱动的GUI测试
 
-    AutoSpec: Towards Verifiable Software Development via Automated Theorem Proving
+    From Suspicious Signals to Crashes: Guiding Bug-Driven GUI Testing via Code-Inspired Tracing
 
-    [https://arxiv.org/abs/2611.37395](https://arxiv.org/abs/2611.37395)
+    [https://arxiv.org/abs/2611.41393](https://arxiv.org/abs/2611.41393)
 
-    AutoSpec是一个Rust到Lean的工具链和基准测试，使编程智能体能够通过自动定理证明来验证程序实现的数学规范，并首次系统分析了证明结构与智能体行为中的关键挑战。
+    TraceDroid创新性地利用从真实崩溃报告中提炼的代码级可疑信号，结合活动转换图构建与大语言模型驱动的路径补全，引导GUI测试精准到达触发崩溃的交互场景，从而显著提升移动应用崩溃缺陷的检测效率。
 
     
 
-    形式化验证提供了超越软件测试的保证，但作为代价也带来了显著的技术挑战。我们提出了AutoSpec，这是一个Rust到Lean的工具链和基准测试，使编程智能体能够证明现有程序实现的数学规范。我们的工具链通过将程序计算与Lean的数学抽象相连接，将基于翻译的验证扩展到数值算法领域。我们的基准测试包含跨九个算法领域的159个测试用例，据我们所知，这是首个将实现与规范证明解耦并评估强大交互式编程智能体的基准。我们进一步提供了在此环境下对证明结构和智能体行为的首次系统性分析，将结构化推理和验证特定知识获取识别为关键挑战。基于这些发现，我们提供了宝贵的见解，为未来可验证编程的发展指明了具体方向。
+    移动应用程序经常遭受在特定GUI交互序列下触发的崩溃缺陷。现有的自动化GUI测试技术主要通过多样化的探索策略来强调提高覆盖率，但它们往往无法到达导致崩溃的确切交互上下文，从而导致缺陷检测效率低下。本文提出了TraceDroid，一种新颖的自动化GUI测试方法，它利用可疑的代码级信号来引导动态探索。TraceDroid没有将静态分析视为独立的检测方法，而是使用从真实崩溃报告中提炼的启发式规则来检测可疑代码段，将其与GUI控件关联，并收集代码级交互信号。随后，TraceDroid构建活动转换图（ATG），执行粗略路径生成，并采用基于大语言模型（LLM）的可执行路径补全来生成一组可疑路径。
 
-    arXiv:2611.37395v1 Announce Type: cross  Abstract: Formal verification offers guarantees beyond software testing, but brings significant technical challenges as trade off. We present AutoSpec, a Rust-to-Lean toolchain and benchmark that enables coding agents to prove mathematical specifications of existing program implementations. Our toolchain extends translation-based verification to numerical algorithms, by connecting program computation with Lean's mathematical abstraction. Our benchmark comprises 159 testcases across nine algorithmic domains and, to our knowledge, is the first to decouple implementation from specification proving and evaluate strong interactive coding agents. We further provide the first systematic analysis of proof structure and agent behaviour in this setting, identifying structural reasoning and verification-specific knowledge acquisition as key challenges. Based on these findings, we provide valuable insights suggesting concrete directions for future vericodin
+    arXiv:2611.41393v1 Announce Type: new  Abstract: Mobile applications frequently suffer from crash bugs that are triggered under specific GUI interaction sequences. Existing automated GUI testing techniques mainly emphasize increasing coverage through diverse exploration strategies, but they often fail to reach the precise interaction contexts that lead to crashes, resulting in low bug detection efficiency. This paper proposes TraceDroid, a novel automated GUI testing approach that leverages suspicious code-level signals to guide dynamic exploration. Instead of treating static analysis as an independent detection method, TraceDroid uses heuristic rules distilled from real crash reports to detect suspicious code segments, associate them with GUI widgets, and collect code-level interaction signals. It then constructs the Activity Transition Graph (ATG), performs rough path generation, and employs LLM-based executable path completion to produce a set of suspicious paths. Finally, TraceDroi
     
-[^8]: 从领域知识到可组合的响应式代码：基于场景编程的LLM辅助开发
+[^8]: PhoneBench：手机智能体在现有基准测试中表现出色，却在日常任务中失败
 
-    From Domain Knowledge to Composable Reactive Code: LLM-Assisted Development with Scenario-Based Programming
+    PhoneBench: Phone Agents Ace Existing Benchmarks but Fail Everyday Tasks
 
-    [https://arxiv.org/abs/2611.37342](https://arxiv.org/abs/2611.37342)
+    [https://arxiv.org/abs/2611.41383](https://arxiv.org/abs/2611.41383)
 
-    本文提出将基于场景编程（SBP）同时作为向LLM传达领域知识的结构化媒介和生成代码的目标范式，实验表明LLM生成的SBP策略能够与现有实现可靠组合运行，无需运行时错误或死锁。
+    论文提出PhoneBench基准测试，揭示手机智能体尽管在现有基准上得分高达98%，却只能解决10.5%的日常多应用任务，暴露了基准测试性能与真实日常使用之间的巨大差距。
 
     
 
-    响应式系统必须持续响应事件并协调相互交互的行为，这使得代码生成极具挑战性：可靠性不仅取决于单个组件，还取决于它们在运行时的组合方式。我们研究了基于场景编程（SBP）在两个互补角色中的作用：一是作为向大语言模型（LLM）传达领域知识的结构化媒介，二是作为所生成扩展的目标编程范式。我们用SBP实现了Taki卡牌游戏，并让LLM基于逐渐丰富的SBP形式化领域知识生成Python玩家。另外，我们还让LLM生成能够与现有实现直接组合的策略场景。在受控模拟中，我们所评估的所有生成策略均完整运行，未观察到运行时错误、死锁或平局。生成的SBP策略还能与一个额外的手工编写场景成功组合运行，且未观察到执行失败。
+    手机使用智能体目前在AndroidWorld上达到98%的成功率，在MobileWorld的GUI任务上达到82%，然而我们测试的最佳模型只能解决10.5%的日常多应用任务。我们提出了PhoneBench，这是一个基于Android模拟器中十三个应用的日常手机请求基准测试，其中包括Slack、X、Reddit、Instagram、Spotify和Google Drive的自托管开源替代品。其排行榜分割集PhoneBench-Hard（178个任务）要求智能体在一个应用中查找电话号码、时间或姓名，并在另一个应用中使用，同时附近存在过时的或外观相似的数据，或者在请求模糊时向用户提问。每个任务都由代码评分，该代码检查所请求的更改并拒绝任何其他更改，且每个检查器都针对执行过的近似正确的最终状态进行了测试。在PhoneBench-Hard上，最佳模型的10.5%是三次尝试的平均值，没有任何模型能在全部三次尝试中解决超过2.8%的任务；最佳模型最多能完成多应用请求中89%的常规步骤。
 
-    arXiv:2611.37342v1 Announce Type: cross  Abstract: Reactive systems must continuously respond to events and coordinate interacting behaviors, making code generation challenging: reliability depends not only on individual components but on how they compose at runtime. We investigate Scenario-Based Programming (SBP) in two complementary roles: as a structured medium for communicating domain knowledge to a Large Language Model (LLM), and as the target paradigm for generated extensions. We implement the Taki card game in SBP and ask an LLM to generate Python players using progressively richer SBP-cast domain knowledge. Separately, we ask the LLM to generate strategy scenarios that compose directly with the existing implementation. In controlled simulations, all generated strategies that we evaluated complete their runs without observed runtime errors, deadlocks, or draws. The generated SBP strategy also composes with an additional hand-authored scenario without observed execution failures.
+    arXiv:2611.41383v1 Announce Type: new  Abstract: Phone-use agents now reach 98% on AndroidWorld and 82% on MobileWorld's GUI tasks, yet the best model we test solves 10.5% of everyday multi-app tasks. We introduce PhoneBench, a benchmark of everyday phone requests on thirteen apps in an Android emulator, including self-hosted open-source stand-ins for Slack, X, Reddit, Instagram, Spotify and Google Drive. Its leaderboard split, PhoneBench-Hard (178 tasks), asks agents to find a phone number, time or name in one app and use it in another while an outdated or look-alike version sits nearby, or to ask the user when the request is ambiguous. Every task is graded by code that checks the requested change and rejects any other, and every checker is tested against executed near-miss end states. On PhoneBench-Hard, the best model's 10.5% is a mean over three tries, and no model solves more than 2.8% of tasks on all three; the best models complete up to 89% of the ordinary steps of multi-app req
     
-[^9]: 基于重放的合并方法：面向多模型开发中基于差异的一致性管理
+[^9]: NavA11y：一种用于WCAG 2.4焦点行为评估的动态分析方法
 
-    Replay-Based Merge for Delta-Based Consistency Management in Multi-Model Development
+    NavA11y: A Dynamic Analysis Approach for WCAG 2.4 Focus-Behavior Evaluation
 
-    [https://arxiv.org/abs/2611.37238](https://arxiv.org/abs/2611.37238)
+    [https://arxiv.org/abs/2611.41283](https://arxiv.org/abs/2611.41283)
 
-    该论文提出了一种基于重放的三方合并方法，通过区分原始变更与变更传播规则生成的连带变更，并按依赖图重放原始变更，从而避免对可自动重新生成的元素误报冲突，并按来源对冲突进行分类处理。
+    该论文提出NavA11y，一种通过驱动真实浏览器并模拟键盘导航的动态分析方法，能够检测静态分析无法发现的WCAG 2.4全部五项焦点行为无障碍违规问题。
 
     
 
-    当多个模型通过自动化的变更传播规则保持一致时，合并独立演化的分支仍然是一个具有挑战性的问题。现有的基于操作的版本管理方法虽然记录了编辑历史，但并未考虑那些跨模型边界生成连带变更的变更传播规则。因此，它们会在一致性感知合并过程中本应被重新生成的模型元素上报告冲突。我们提出了一种基于重放的三方合并方法，适用于能够区分原始变更与连带变更的多模型一致性管理系统。该方法在每次提交时记录原始变更，并依据依赖图通过一致性维护引擎对其进行重放，从而在保留两个分支原始意图的同时重新生成连带变更。冲突按其来源进行分类：原始变更之间的直接冲突需要用户解决，而连带变更产生的重叠则成为排序问题。
+    尽管网站已成为日常生活中不可或缺的一部分，但大多数网站对残障人士而言仍无法访问。虽然目前已存在用于检测无障碍违规问题的自动化技术，但先前的研究主要依赖对HTML、CSS和JavaScript的静态分析，这种方法无法检测出需要真实浏览器交互才能发现的违规问题。WCAG 2.4焦点行为成功标准（SC）下的若干违规情况，例如错误的Tab键焦点顺序、缺失或不足的焦点指示器以及元素遮挡，只会在用户交互过程中出现。为填补这一空白，我们提出了一种针对WCAG 2.4可导航指南中定义的全部五项焦点行为成功标准的动态分析方法。该方法从页面和元素两个层级对网页进行分析：在页面层级，它驱动真实浏览器、模拟键盘导航并按下Tab键，以记录并评估网页中各元素的焦点顺序；在元素层级，样式（原文摘要在此处截断）
 
-    arXiv:2611.37238v1 Announce Type: new  Abstract: When multiple models are kept consistent by automated Change Propagation Rules (CPRs), merging independently evolved branches remains challenging. Existing operation-based versioning approaches record edit histories but do not account for CPRs that generate consequential changes across model boundaries. As a result, they report conflicts on model elements that would be regenerated during a consistency aware merge. We present a replay-based three-way merge approach for multi-model consistency management systems that distinguish original from consequential changes. The approach records original changes per commit and replays them through the consistency preservation engine according to a dependency graph that preserves both branches' original intent while regenerating consequential changes. Conflicts are classified by provenance: direct conflicts between original changes require user resolution, whereas consequential overlaps become orderi
+    arXiv:2611.41283v1 Announce Type: new  Abstract: Despite websites becoming integral to daily life, most of them are inaccessible to people with disabilities. While automated techniques exist to detect accessibility violations, prior work primarily relies on static analysis of HTML, CSS, and JavaScript. This analysis fails to determine violations which require live browser interaction. Several violations under the WCAG 2.4 focus-behavior Success Criteria (SCs), such as incorrect tab order, missing or insufficient focus indicators, and element obscuration, arise only during user interaction. To address this gap, we present a dynamic analysis approach targeting all five focus-behavior SCs defined in WCAG 2.4 navigable guidelines. The approach analyzes a webpage at two levels, page level and element level. At the page level, it drives a real browser, simulates keyboard navigation, and presses Tab to record and evaluate the focus order of elements across a webpage. At the element level, sty
     
-[^10]: 黎曼假设Lean形式化中“未在其他地方使用”不等于“未使用”：基于教育信息学的编译索引反向查找
+[^10]: JailFlowEval：面向大语言模型驱动的企业服务工作流的工作流安全性基准
 
-    "Not Used Elsewhere" Is Not "Unused" in a Lean Formalization of the Riemann Hypothesis: Reverse Lookup Against the Compiled Index, Based on Eduinformatics
+    JailFlowEval: A Workflow-Safety Benchmark for LLM-Driven Enterprise Service Workflows
 
-    [https://arxiv.org/abs/2611.37167](https://arxiv.org/abs/2611.37167)
+    [https://arxiv.org/abs/2611.41281](https://arxiv.org/abs/2611.41281)
 
-    论文通过对黎曼假设Lean形式化的全部声明构建编译索引进行反向查找，发现“未在其他文件中使用”的454,574个声明中有96.5%实际在自身文件内被使用，证明“未在别处使用”严重高估了“未使用”，据此删除声明会破坏构建且这些假零并非文件整合的产物。
+    JailFlowEval 是首个面向大语言模型驱动企业服务工作流的安全性评测基准，它将 2,827 个种子有害意图重构为“计划—执行—审查—改进”四个工作流阶段中具有阶段感知的越狱子任务，并借助两阶段流水线与 700 项困难子集，揭示不安全意图在工作流各阶段间的传播风险。
 
     
 
-    2026年11月20日，一个约175,000个文件的黎曼假设Lean 4证明被发布，约200名志愿者开始对其进行整合与精简。判断一个声明未被使用（因而可以删除）本质上是一种反向查找：其可靠性完全取决于其所依据的正向链接。我们基于整合分支（commit e497a66）的编译文件，构建了覆盖47,885个模块中47,780个模块的所有声明的正向与反向索引。在454,574个未被其他文件使用的声明中，96.5%在其自身文件内部被使用，因此“未在其他地方使用”严重夸大了“未使用”；基于此标准进行的删除操作破坏了构建，不得不部分回滚。在保持使用关系不变的前提下恢复整合前174,793个文件的划分，该比例保持不变（在映射的声明上为96.7%），这表明这些假零并非整合过程产生的假象：辅助声明本来就位于其使用者的文件之中。
+    大语言模型正日益被嵌入到企业服务系统和智能体工作流中，它们不仅参与聊天交互，还承担规划、执行、审查和改进等任务。现有的安全性基准主要评估单轮或以对话为中心的越狱提示，因此无法捕捉不安全意图在工作流各阶段之间的传播方式。我们提出了 JailFlowEval，这是一个工作流安全性基准，它将来自六个基准数据源的 2,827 个种子有害意图，重新构建为四种常见工作流场景——计划、执行、审查、改进——下具有阶段感知的子任务。该基准采用两阶段流水线构建：首先合成工作流历史和当前子任务状态，然后在保留底层不安全目标的前提下进行具备拒绝触发意识的重写；我们还额外构建了一个包含 700 个条目的困难子集，用于重点评估。在 10 个代表性模型上的实验……
 
-    arXiv:2611.37167v1 Announce Type: new  Abstract: On 20 November 2026 a Lean 4 proof of the Riemann Hypothesis of about 175,000 files was released, and some 200 volunteers began to consolidate and prune it. Deciding that a declaration is unused, and can be deleted, is a reverse lookup: it is only as reliable as the forward links it is built from. From the compiled files of the consolidated branch (commit e497a66) we built a forward and reverse index of all declarations, covering 47,780 of 47,885 modules. Of the 454,574 declarations that no other file uses, 96.5% are used inside their own file, so "not used elsewhere" badly overstates "unused"; a deletion based on it broke the build and had to be partly reverted. Restoring the pre-consolidation partition of 174,793 files while holding the use relation fixed leaves this share unchanged (96.7% on the mapped declarations), so the false zeros are not an artifact of the consolidation: helper declarations already sat in the files of their user
+    arXiv:2611.41281v1 Announce Type: new  Abstract: Large language models are increasingly embedded in enterprise service systems and agentic workflows, where they participate in planning, execution, review, and improvement tasks rather than only chat interactions. Existing safety benchmarks mainly evaluate single-turn or dialogue-centric jailbreak prompts and therefore do not capture how unsafe intent can propagate across workflow stages. We present JailFlowEval, a workflow-safety benchmark that reformulates 2,827 seed harmful intents from six benchmark sources into stage-aware subtasks under four recurring workflow contexts: plan, exec, review, and improve. The benchmark is constructed with a two-phase pipeline that first synthesizes workflow history and current subtask state, and then performs refusal-trigger-aware rewriting while preserving the underlying unsafe objective; we additionally derive a 700-item hard subset for focused evaluation. Experiments on 10 representative models, in
     
-[^11]: 理解并缓解软件分布偏移下代码模型的表示漂移
+[^11]: SWE-GPU-Bench：语言模型能否解决真实世界的GPU软件工程任务？
 
-    Understanding and Mitigating Representation Drift of Code Models under Software Distribution Shifts
+    SWE-GPU-Bench: Can Language Models Solve Real-World GPU Software Engineering Tasks?
 
-    [https://arxiv.org/abs/2611.37111](https://arxiv.org/abs/2611.37111)
+    [https://arxiv.org/abs/2611.41278](https://arxiv.org/abs/2611.41278)
 
-    该论文通过覆盖七项任务、五个代码模型和五种分布偏移类型的系统性实证研究，揭示了代码模型性能下降与OOD可检测性脱钩的现象，从逐层表示几何角度诊断了表示漂移，并提出由表示诊断引导的适配策略来缓解分布偏移带来的性能退化。
+    该论文提出了SWE-GPU-Bench——首个基于CUTLASS、Triton、TensorFlow等30个真实GPU代码仓库中417个实际任务构建的基准，用于评估语言模型解决涉及CUDA内核、C++、Python绑定和测试的真实GPU软件工程任务的能力。
 
     
 
-    基于深度学习的代码模型在软件分布偏移下常常出现性能下降。尽管近期研究已经考察了代码模型对分布外（OOD）数据的鲁棒性，但分布偏移如何重塑模型内部表示、以及这些变化如何指导适配决策，目前仍缺乏充分的理解。为解答这些难题，我们开展了一项系统性的实证研究，按照“诊断—适配”的工作流程组织，涵盖七项任务、五个代码模型和五种分布偏移类型。具体而言，我们测量分布内（ID）与OOD数据之间的泛化差距，评估面向任务适配的OOD检测信号，诊断逐层的表示几何特性，并提出一种由表示诊断引导的适配策略。我们的结果显示：1）性能下降与OOD可检测性相互脱钩，即使在语法……（摘要内容在此处被截断）
+    现有针对语言模型GPU编程的基准测试，评估的是模型能否生成孤立的内核、算子或独立的CUDA程序。然而，大多数GPU软件是在现有代码仓库中开发的，一次单一的修改往往涉及CUDA内核、C++主机代码、Python绑定、构建文件和测试等多个部分。我们提出了SWE-GPU-Bench，这是一个包含417个任务的基准测试，任务来源于30个GPU代码仓库（包括CUTLASS、CCCL、FlashInfer、Triton和TensorFlow）中已合并的拉取请求。模型在预先配置好的环境中接收问题描述以及处于基础提交版本的代码仓库，并据此生成补丁，我们使用对应拉取请求的测试命令来评估这些补丁。任务涵盖错误修复、功能实现和性能优化三类，其中一小部分性能任务（Perf-Replay）还包含基准测试命令，用于衡量通过正确性测试的补丁所实现的加速效果。
 
-    arXiv:2611.37111v1 Announce Type: new  Abstract: Deep learning-based code models often suffer performance degradation under software distribution shifts. Although recent studies have investigated the robustness of code models to out-of-distribution (OOD) data, how distribution shifts reshape internal representations and how such changes can guide adaptation decisions remain insufficiently understood. To answer such puzzles, we present a systematic empirical study organized along a diagnosis-to-adaptation workflow covering seven tasks, five code models, and five distribution shift types. Specifically, we measure generalization gaps between in-distribution (ID) and OOD data, evaluate task-adapted OOD detection signals, diagnose layer-wise representation geometry, and propose a representation-diagnostics-guided adaptation strategy. Our results show that: 1) performance degradation is decoupled from OOD detectability, with detectors achieving AUROC values below 59.00% even when syntactic s
+    arXiv:2611.41278v1 Announce Type: cross  Abstract: Existing benchmarks for GPU programming with language models evaluate whether a model can generate an isolated kernel, operator, or standalone CUDA program. Most GPU software, however, is developed inside existing repositories, where a single change often spans CUDA kernels, C++ host code, Python bindings, build files, and tests. We introduce SWE-GPU-Bench, a benchmark of 417 tasks drawn from merged pull requests in 30 GPU repositories, including CUTLASS, CCCL, FlashInfer, Triton, and TensorFlow. Working in a pre-configured environment, a model receives a problem statement and the repository at the base commit to generate a patch, which we evaluate using the pull request's test commands. The tasks cover bug fixes, feature implementations, and performance optimizations, with a small subset of performance tasks (Perf-Replay) also including benchmark commands that measure the speedup of patches that pass the correctness tests. Over a quar
     
-[^12]: LineageForge：利用大语言模型大规模构建可验证的智能合约漏洞数据集
+[^12]: SICP产业峰会2026年7月：人工智能与安全软件开发峰会
 
-    LineageForge: Large Language Model for Constructing Verifiable Smart Contract Vulnerability Datasets at Scale
+    SICP Industry Summit 2026-07: AI and Secure Software Development Summit
 
-    [https://arxiv.org/abs/2611.37105](https://arxiv.org/abs/2611.37105)
+    [https://arxiv.org/abs/2611.41239](https://arxiv.org/abs/2611.41239)
 
-    提出了LineageForge框架，利用大语言模型大规模构建具有可追溯来源和实证验证标签的智能合约漏洞数据集，解决了现有数据集来源不可追溯、标签缺乏验证以及样本数量有限的三大挑战。
+    帕德博恩大学参照S3C2峰会模式，组织了一场汇聚12家企业从业者的AI与安全软件开发峰会，通过六场小组讨论促进行业实践经验分享并推动建立新的合作关系。
 
     
 
-    智能合约漏洞对去中心化应用构成严重的安全风险。鉴于已部署的智能合约代码通常是不可更改的，在部署前检测漏洞至关重要。智能合约漏洞（SCV）数据集在开发和评估漏洞检测工具方面发挥着关键作用。现有的SCV数据集通常通过基于工具的标注、人工整理或预定义的漏洞注入来构建。然而，这些方法面临三个关键挑战：第一，漏洞样本通常缺乏可追溯至真实世界安全事件的来源；第二，真实标签往往缺乏实证验证；第三，即使同时具备来源可追溯性和验证，每种漏洞类型的实例数量仍然有限。为了解决这些挑战，我们提出了LineageForge，一个利用大语言模型（LLM）大规模构建可验证SCV数据集的框架。
+    AI能力的广泛提升加速了针对软件供应链中安全薄弱环节的网络攻击，给企业和组织造成了重大损害。作为供应链组成部分的AI同时也增加了产品的攻击面。2026年7月8日，帕德博恩大学的研究人员（同样在SICP——帕德博恩软件创新园区的框架下）参照S3C2安全软件供应链峰会的模式，举办了一场人工智能与安全软件开发峰会，参会者包括来自12家公司的12位不同背景的行业从业者。峰会的目标是促成在AI与安全软件开发方面拥有实践经验和面临挑战的行业从业者之间的经验分享，并帮助建立新的合作关系。研究者基于开放式问题组织了六场小组讨论，议题涉及代码生成的经验、供应链安全、利用AI改进现有代码质量、AI作为产品组成部分等。
 
-    arXiv:2611.37105v1 Announce Type: cross  Abstract: Smart contract vulnerabilities pose serious security risks to decentralized applications. Given that deployed smart contract code is generally immutable, detecting vulnerabilities before deployment is crucial. Smart Contract Vulnerability (SCV) datasets play a key role in developing and evaluating vulnerability detection tools. Existing SCV datasets are commonly constructed through tool-based labeling, manual curation, or predefined vulnerability injection. However, these approaches face three key challenges: First, vulnerability samples often lack traceable origins in real-world security incidents. Second, ground-truth labels often lack empirical validation. Third, the number of instances per vulnerability type remains limited even when both provenance and validation are available. To address these challenges, we present LineageForge, a framework that leverages Large Language Models (LLMs) to construct verifiable SCV datasets at scale
+    arXiv:2611.41239v1 Announce Type: cross  Abstract: AI capabilities have widely increased and sped up cyber attacks targeting less secure elements in the software supply chain and causing significant damage to businesses and organizations. AI as part of the supply chain also increases products' attack surface. On July 8, 2026, researchers from Paderborn University, also in the context of SICP - Software Innovation Campus Paderborn conducted an AI and Secure Software Development Summit with a diverse set of 12 practitioners from 12 companies, modelled after S3C2 Secure Software Supply Chain summits. The goal of the Summit is to enable sharing between industry practitioners having practical experiences and challenges with AI and secure software development, and helping to form new collaborations. We conducted six panel discussions based on open-ended questions regarding experiences with code generation, supply chain security, quality improvement of existing code by AI, AI as part of produ
     
-[^13]: ChainVul：基于根因链的漏洞基准，用于精确评估大语言模型与智能体
+[^13]: 基于系统文档定制欧盟人工智能法案的需求：在两个开源系统上评估TERE4AI
 
-    ChainVul: A Root-Cause-Chain-Based Vulnerability Benchmark for Precise LLM and Agent Assessment
+    Tailoring EU AI Act Requirements from a System's Documentation: Evaluating TERE4AI on Two Open Source Systems
 
-    [https://arxiv.org/abs/2611.37035](https://arxiv.org/abs/2611.37035)
+    [https://arxiv.org/abs/2611.41104](https://arxiv.org/abs/2611.41104)
 
-    ChainVul提出了一种基于根因链（RCC）的新型漏洞基准表示方法，通过明确漏洞相关代码上下文边界和细粒度评估指标，实现了对大语言模型和智能体漏洞检测能力的精确评估。
+    提出开源工具TERE4AI，将欧盟人工智能法案存储为知识图谱，能够从系统文档中自动推导风险等级并生成引用法案、符合HLEG要求的定制化需求，专家评估表明生成的需求质量获得高度认可。
 
     
 
-    大语言模型（LLM）和智能体在漏洞检测中的应用日益广泛，然而精确评估其在真实世界漏洞上的有效性仍然充满挑战。现有基准存在两大主要局限：（1）完整漏洞相关代码上下文的边界不清晰；（2）用于判定检测结果的指标过于粗粒度。这些局限阻碍了对大语言模型和智能体所产生的漏洞检测结果的可靠评估。为解决这些问题，我们提出了一种面向大语言模型和智能体的漏洞基准构建方法，并构建了包含1,000个漏洞样本的ChainVul。ChainVul的核心设计是提取根因链（RCC），这是一种用于捕获漏洞根因的新型表示形式。基于RCC，ChainVul通过面向RCC的代码上下文识别和细粒度的基于RCC的指标，实现了更精确的评估。
+    [背景与动机]支持监管合规对需求工程而言是一项挑战，然而将法规转化为软件需求在很大程度上仍依赖人工完成。欧盟人工智能法案为高风险人工智能系统设定了诸多要求，这些要求需要法律与技术两方面的知识。[问题]我们研究一个工具如何根据系统文档将法案的需求定制到具体系统中。[核心思想与结果]我们评估了TERE4AI，这是一个将欧盟人工智能法案以知识图谱形式存储的开源工具。该工具从系统文档出发，提出事实陈述、推导系统的风险等级并生成定制化需求。每条需求均引用法案条款，并继承人工智能高级别专家组（HLEG）的对应需求。针对两个开源系统，五位人工智能伦理专家对37条采样的定制需求进行了评估。绝大多数专家认为这些需求几乎全部正确、完整、清晰且针对具体系统，并认同其对应的HLEG需求。评判模式（judge mode）……
 
-    arXiv:2611.37035v1 Announce Type: cross  Abstract: Large language models (LLMs) and agents are increasingly adopted for vulnerability detection, yet precisely evaluating their effectiveness on real-world vulnerabilities remains challenging. Existing benchmarks suffer from two major limitations: (1) unclear boundaries of complete vulnerability relevant code contexts, and (2) coarse-grained metrics for judging detection results. These limitations hinder the reliable evaluation of vulnerability detection results produced by LLMs and agents. To address these issues, we propose an LLM- and agent-oriented approach to constructing vulnerability benchmarks and build ChainVul, which comprises 1,000 vulnerability samples. The core design of ChainVul is the extraction of Root Cause Chain (RCC), a novel representation for capturing the root cause of vulnerabilities. Based on RCC, ChainVul enables more precise evaluation through both RCC-oriented code context identification and fine-grained RCC-bas
+    arXiv:2611.41104v1 Announce Type: cross  Abstract: [Context and motivation] Supporting regulatory compliance is a challenge for requirements engineering, yet translating regulations into software requirements remains largely manual. The EU AI Act sets requirements for high-risk AI systems that demand legal and technical knowledge. [Question/problem] We study how well a tool tailors the requirements of the Act to a system from its documentation. [Principal ideas/results] We evaluate TERE4AI, an open source tool that holds the Act as a knowledge graph. From a system's documentation, it proposes facts, derives the risk level and generates tailored requirements. Each cites the Act and inherits the aligned requirements of the High-Level Expert Group on AI (HLEG). For two open source systems, five AI ethics experts rated 37 sampled tailored requirements. The majority rated nearly all as correct, complete, clear and specific to the system, and agreed with their HLEG requirements. A judge mode
     
-[^14]: ImReq：一个基于大语言模型的软件需求质量评估与改进工具
+[^14]: BECOS：为编程团队整合会话证据
 
-    ImReq: An LLM-Powered Tool for Assessing and Improving Software Requirements Quality
+    BECOS: Consolidating Session Evidence for Coding Teams
 
-    [https://arxiv.org/abs/2611.36969](https://arxiv.org/abs/2611.36969)
+    [https://arxiv.org/abs/2611.40983](https://arxiv.org/abs/2611.40983)
 
-    ImReq 是一个基于大语言模型的网页工具，能够依据 ISO/IEC/IEEE 29148:2018 标准的全部九个特性评估自然语言软件需求的质量并给出改进建议，在行业从业者研究中展现出良好的可用性和显著的改进效果。
+    BECOS将编程代理的历史会话整合为带有出处与状态的证据声明，供后续任务检索使用，使代码在隐藏测试中的通过数从14提升至约18，并在长链调查任务中减少82%的token用量和70%的成本。
 
     
 
-    需求是软件需求的主要来源，帮助软件团队理解系统预期要实现的功能。模糊、不完整和不可验证的需求仍然是软件项目失败的主要原因之一。为了促进高质量的需求，ISO/IEC/IEEE 29148:2018 定义了格式良好的需求应具备的九个特性。然而，人工应用这些特性难以规模化，而现有的商业 AI 辅助需求工具只能检测歧义，无法评估需求是否符合该标准。本文提出了 ImReq，这是一个基于网页的工具，能够依据 ISO/IEC/IEEE 29148:2018 的全部九个特性对自然语言需求进行评估并提出改进建议。在一项由十位行业从业者参与的研究中，ImReq 在系统可用性量表（SUS）上获得 73.50 分，其改进后的需求平均排名为 2.62/3.00，并在 74% 的盲测比较中被评为最优。
+    开发者会继承彼此的代码，却继承不到代码背后的原因，这些原因留存于过去的编程代理会话中。BECOS（跨会话双向情景整合系统）将这些会话转化为声明，如决策、需求和发现，每条声明都保留其陈述者、状态（是提出、采纳还是经过测试）以及来源会话，并为后续任务提供一小包此类证据。我们在五个基准上评估了BECOS。团队问题：在一个真实团队提出的问题上（其答案只存在于过去的会话中），带有BECOS的代理在9次运行中有8次回答正确，而没有记忆的情况下则为0次。在答案需要长时间调查的情况下，其token用量减少了82%，成本降低70%。迁移能力：在十个连续的编程任务中，使用BECOS的最终代码通过约21个隐藏测试中的18个，而没有使用时仅通过14个。“披着风衣的RAG”：在参与比较的各记忆系统中，BECOS在全部四项既定规则测试中得分最高，能够遵循一条深埋于（原文此处截断）
 
-    arXiv:2611.36969v1 Announce Type: cross  Abstract: Requirements are a primary source of software needs and guide software teams in understanding what the system is expected to do. Ambiguous, incomplete, and unverifiable requirements remain a leading cause of software project failure. To promote high-quality requirements, ISO/IEC/IEEE 29148:2018 defines nine characteristics that a well-formed requirement should exhibit. Applying these characteristics manually, however, does not scale, while existing commercial AI-assisted requirements tools detect ambiguity without assessing conformance to the standard. In this paper, we present ImReq, a web-based tool that evaluates natural-language requirements against all nine ISO/IEC/IEEE 29148:2018 characteristics and suggests improvements. In a study with ten industry practitioners, ImReq scored 73.50 on the System Usability Scale, and its improved requirements received a mean rank of 2.62/3.00 and were ranked best in 74% of blind comparisons. Rep
+    arXiv:2611.40983v1 Announce Type: new  Abstract: Developers inherit each other's code, but not the reasons behind it, which stay in past coding-agent sessions. BECOS (Bidirectional Episodic Consolidated Over Sessions) turns those sessions into claims, such as decisions, requirements and findings, each kept with who stated it, whether it was proposed, adopted or tested, and its source session, and gives a later task a small packet of that evidence. We evaluated BECOS on five benchmarks. Team questions: on a real team's questions whose answers existed only in past sessions, an agent with BECOS was correct in 8 of 9 runs, against none without memory. Where the answer took a long investigation, it used 82% fewer tokens at 70% lower cost. Mobility: over ten sequential coding tasks, the final code passed about 18 of 21 hidden tests with BECOS, against 14 without. RAG in a Trenchcoat: BECOS scored highest of the memory systems compared on all four stated-rule tests, following a rule buried in
     
-[^15]: 我该先看哪个链接？：代码评审中的自动化链接排序
+[^15]: 一切关乎贝叶斯：关于实证软件工程中贝叶斯分析现状的焦点小组研讨
 
-    Which Link Should I Look At First?: Automated Link Ranking in Code Reviews
+    All About That Bayes: A Focus Group on the State of Bayesian Analysis in Empirical Software Engineering
 
-    [https://arxiv.org/abs/2611.36967](https://arxiv.org/abs/2611.36967)
+    [https://arxiv.org/abs/2611.40731](https://arxiv.org/abs/2611.40731)
 
-    该论文通过对48万余个GitHub PR的实证研究揭示超链接普遍存在且分布偏斜的问题，提出了一种基于学习排序（LTR）的自动化链接排序方法，按上下文相关性对PR描述中的链接排序，以减轻代码评审者的认知负担，且其LTR模型在人工标注数据集上取得了最佳排序性能。
+    本文通过与三位贝叶斯分析专家的焦点小组研讨，梳理了贝叶斯分析在实证软件工程研究中的现状、优势、采用历程及常见应用挑战。
 
     
 
-    GitHub上的拉取请求（PR）通常包含指向问题（issue）、提交（commit）和文档的超链接，评审者需要手动检查这些链接，这可能导致上下文切换并增加认知负担。我们对来自50个热门GitHub仓库的486,423个PR进行了实证研究，发现超链接非常普遍，平均每个PR描述中包含4.69个链接，且分布高度偏斜。基于这些发现，我们提出了一种自动化方法，根据上下文相关性对PR描述中的链接进行排序。我们比较了涵盖词汇、语义和监督方法的多种技术，包括TF-IDF、基于大语言模型（LLM）的编码器、交叉编码器重排序器以及学习排序（LTR）。在一个包含700个高链接密度PR的人工标注数据集上，我们的LTR模型取得了最佳的排序性能。我们将该方法实现为GitHub Action工具——MonnetalX，它将排序后的链接连同摘要一起呈现给评审者。
+    频率学派统计学，尤其是统计假设检验，在实证软件工程（ESE）研究的定量分析中已非常成熟，并且可以说仍是其默认方法。然而，贝叶斯分析作为一种具有多种潜在优势的有前景的替代方法，正在缓慢但坚定地获得更多采用。作为我们实证软件工程定期专栏（ACM SIGSOFT SEN-ESE）的一部分，我们通过与专家的焦点小组研讨来反思贝叶斯分析的现状：Julian Frattini、Richard Torkar 和 Robert Feldt，三位均来自查尔姆斯理工大学与哥德堡大学的计算机科学与工程系，他们通过博士级课程和会议教程孜孜不倦地向社区普及贝叶斯分析知识。除其他话题外，我们讨论了贝叶斯方法对 ESE 研究具有哪些优势、其采用情况与审稿人态度如何随时间演变、应用贝叶斯分析时面临的常见挑战等。
 
-    arXiv:2611.36967v1 Announce Type: cross  Abstract: Pull requests (PRs) on GitHub often include hyperlinks to issues, commits, and documentation that reviewers must manually inspect, which can lead to context switching and increased cognitive load. We conduct an empirical study of 486,423 PRs from 50 popular GitHub repositories and find that hyperlinks are pervasive, with an average of 4.69 links per PR description and a highly skewed distribution. Motivated by these findings, we propose an automated approach that ranks the links within a PR description by their contextual relevance. We compare techniques spanning lexical, semantic, and supervised methods, including TF-IDF, large language model (LLM)-based encoders, cross-encoder rerankers, and Learning-to-Rank (LTR). On a manually annotated dataset of 700 high-link-density PRs, our LTR model achieves the best ranking performance. We implement the approach as a GitHub Action, MonnetalX, which presents the ranked links together with summ
+    arXiv:2611.40731v1 Announce Type: new  Abstract: Frequentist statistics, most notably statistical hypothesis testing, are very well established for quantitative analysis in empirical software engineering (ESE) research, and arguably still its default approach. However, Bayesian analysis as a promising alternative with several potential benefits is slowly but surely seeing more adoption. As part of our regular column on empirical software engineering (ACM SIGSOFT SEN-ESE), we reflect on the state of Bayesian analysis with a focus group of experts: Julian Frattini, Richard Torkar, and Robert Feldt, all from the CSE department of Chalmers University of Technology and University of Gothenburg, who tirelessly educate the community about Bayesian analysis with PhD-level courses and conference tutorials. Among other things, we discuss what advantages Bayesian methods hold for ESE research, how adoption and reviewer reactions evolved over time, common challenges faced while applying it, and ho
     
-[^16]: 从代码变更到性能下降：开源数据库内核中性能回归的实证研究
+[^16]: 当一致性掩盖分歧时：我们是否在公平地评估LLM裁判？
 
-    From Code Changes to Slowdowns: An Empirical Study of Performance Regressions in Open-Source Database Kernels
+    When Agreement Hides Disagreement: Are We Evaluating LLM Judges Fairly?
 
-    [https://arxiv.org/abs/2611.36905](https://arxiv.org/abs/2611.36905)
+    [https://arxiv.org/abs/2611.40719](https://arxiv.org/abs/2611.40719)
 
-    本研究首次对九个开源数据库内核中由代码变更引发的性能回归进行了大规模跨系统实证分析，从超过210万次提交中识别出668个公开确认的回归家族，并系统揭示了其分布位置、成因机制及向代码的可追溯性。
+    提出共识敏感裁判评估方法（CSJE），通过按人类一致性分组并将LLM裁判与留出的人类评分者对比，发现LLM裁判的表面优势在公平的人类基线下基本消失，其整体表现实际上低于人类评分者。
 
     
 
-    数据库内核持续不断地发生变化，而一次即使保证所有查询结果都正确的代码变更，仍可能使工作负载的速度大幅下降。由于查询结果保持正确，结果验证类测试无法揭示这类性能回归；尽管已有多种针对数据库性能问题的检测工具，但对于代码变更所引入的性能回归，目前人们的了解仍然十分有限。据我们所知，本研究首次对数据库内核中由代码变更引发的性能回归开展了跨系统的实证研究。我们扫描了超过210万次提交以及九个开源系统（从嵌入式SQLite到分布式TiDB）的相关报告，识别出668个经公开确认的内核代码回归家族，并分析了它们发生的位置、代码变更如何导致这些回归，以及它们能够在多大程度上被追溯到具体代码。我们发现，性能回归遍布内核的各个部分：查询优化是占比最大的模块（27.4%），但执行与存储模块合计占比更高（36.8%）……
+    软件工程（SE）研究通常通过测量与单一汇总人类标签的一致性来评估大型语言模型（LLM）裁判。当人类评分者之间存在分歧时，解读该分数需要了解一名人类评分者与评审小组其余成员的一致程度。NLP领域的先前研究观察到，在人类争议最大的项目上，LLM裁判可能看起来优于人类。我们研究了在可比的人类基线下，这种表面优势有多少能够持续存在。我们引入了共识敏感裁判评估，该方法按人类一致性对项目进行分组，并在每组内将裁判与留出的人类评分者进行比较。在涵盖代码摘要生成、提交消息生成和代码可读性的三个基准测试中，原始研究报告的最佳裁判总体上得分低于匹配的人类基线。在存在争议的提交消息上，匹配基线后，GPT-4在判断消息解释质量方面的表面优势有所下降……
 
-    arXiv:2611.36905v1 Announce Type: new  Abstract: Database kernels change continuously, and a change that leaves every query result correct can still make a workload far slower. Because results stay correct, result-checking tests cannot reveal such regressions, and although several detectors target database performance problems, little is known about the regressions that code changes introduce. We present, to our knowledge, the first cross-system study of code-change-induced performance regressions in database kernels. Scanning over 2.1 million commits and related reports of nine open-source systems, from embedded SQLite to distributed TiDB, we identify 668 publicly confirmed regression families in kernel code and analyze where they occur, how changes cause them, and how completely they can be traced to code. We find that regressions span the kernel: query optimization is the largest module (27.4%), but execution and storage together account for more (36.8%), and the leading module diff
+    arXiv:2611.40719v1 Announce Type: cross  Abstract: Software engineering (SE) studies often evaluate large language model (LLM) judges by measuring agreement with a single pooled human label. When human raters disagree, interpreting that score requires knowing how closely a human would agree with the rest of the panel. Prior work in NLP observed that judges can appear to outperform humans on the items humans dispute most. We examine how much of this apparent advantage persists under a comparable human baseline. We introduce Consensus-Sensitive Judge Evaluation (CSJE), which groups items by human agreement and compares the judge with a held-out human within each group. Across three benchmarks covering code summarization, commit message generation, and code readability, the best judges reported by the original studies score below the matched human baseline overall. On contested commit messages, matching the baseline reduces GPT-4's apparent advantage in judging how well a message explains
     
-[^17]: 描述引导的中间表示：为智能家居自动化合成模式
+[^17]: 双视角，一修复：面向自动化漏洞修复的多模态学习
 
-    Description-Guided Intermediate Representations: Synthesizing Schemas for Smart Home Automation
+    Two Views, One Fix: Multi-Modal Learning for Automated Vulnerability Repair
 
-    [https://arxiv.org/abs/2611.36829](https://arxiv.org/abs/2611.36829)
+    [https://arxiv.org/abs/2611.40698](https://arxiv.org/abs/2611.40698)
 
-    提出描述引导的中间表示方法，通过从请求和例程示例生成自然语言描述来引导模式自动设计，避免了平台复杂JSON结构给LLM带来的生成难题。
+    提出GraphT5——一个同时读取源代码与漏洞依赖图双视图、并通过门控双交叉注意力融合两种模态的图增强Transformer，在自动化漏洞修复任务上相比现有最佳方法在精确匹配指标上平均相对提升17.1%。
 
     
 
-    三星电子的智能家居平台SmartThings拥有数亿注册用户，该平台提供一种称为"例程"（routines）的自动化功能，可在满足指定条件时执行相应操作。我们开发了一个将自然语言请求转换为这些例程的库，并利用高性能LLM自动化其设计过程，同时针对服务中负责生成例程的另一个LLM进行迭代优化。该平台的JSON需要复杂的嵌套结构和显式的值类型，LLM经常在生成时出错。中间表示（IR）可以更简单地表达行为。然而，直接从例程JSON设计其模式可能会重现这种复杂性，使LLM仍需生成复杂的结构。我们提出描述引导的中间表示。我们从请求和配对的例程示例中生成自然语言描述，在保留行为的同时排除平台的JSON结构，并由请求和描述引导自动设计（原文在此处截断）。
+    许多漏洞需要对由控制流和数据流依赖关系连接的、非连续的代码区域进行编辑，而词元序列难以很好地表达这些依赖关系。在对24种源代码级方法的比较中，那些利用代码结构的方法要么将其序列化为词元，要么用其引导注意力，要么用其选择提示内容，没有任何一种方法将图本身传递给修复模型。我们提出了GraphT5，一个用于自动化漏洞修复的图增强Transformer。GraphT5读取漏洞函数的两个视图：其源代码和漏洞依赖图，后者是代码属性图中保留与修复相关依赖关系的一个切片。以CodeT5初始化的文本编码器和VDG编码器通过门控双交叉注意力机制向解码器提供信息。我们在来自三个数据集的2,411个C/C++测试样本上评估了GraphT5，其在精确匹配指标上相比VulMaster平均相对提升17.1%，在BLEU-4上提升19.6%，在另一指标上提升8.1%。
 
-    arXiv:2611.36829v1 Announce Type: new  Abstract: SmartThings, Samsung Electronics' smart home platform with hundreds of millions of registered users, provides automations called routines that execute actions when specified conditions are met. We develop a library that converts natural-language requests into these routines. We automate its design with a high-performance LLM, iteratively refining it for a separate LLM that generates routines in the service. The platform's JSON requires complex nesting and explicit value types that LLMs often generate incorrectly. An intermediate representation (IR) can express behavior more simply. However, designing its schema from routine JSON can reproduce that complexity, leaving LLMs with complex structures to generate. We propose Description-Guided IR. We generate natural-language descriptions from requests and paired routine examples, preserving behavior while excluding the platform's JSON structure. Requests and descriptions guide automatic desig
+    arXiv:2611.40698v1 Announce Type: new  Abstract: Many vulnerabilities require edits in non-contiguous code regions that are connected by control- and data-flow dependencies. Token sequences represent these dependencies poorly. In a comparison of 24 source-level approaches, those that use code structure serialize it into tokens, use it to guide attention, or use it to select prompt content. None passes the graph itself to the repair model. We present GraphT5, a graph-augmented Transformer for Automated Vulnerability Repair. GraphT5 reads two views of a vulnerable function: its source code and a Vulnerability Dependence Graph (VDG), a slice of the Code Property Graph that keeps the dependencies relevant to repair. A CodeT5-initialized text encoder and a VDG encoder feed a decoder with gated dual cross-attention. We evaluate GraphT5 on 2,411 C/C++ test samples from three datasets. It outperforms VulMaster by an average relative improvement of 17.1% in Exact Match, 19.6% in BLEU-4, and 8.1
     
-[^18]: 执行特征如何改进统计故障定位？一项实证研究
+[^18]: 开源软件中智能体包管理器（APM）的早期采用、使用与维护
 
-    How do Execution Features Improve Statistical Fault Localization? An Empirical Study
+    Early Adoption, Use, and Maintenance of the Agent Package Manager in Open-Source Software
 
-    [https://arxiv.org/abs/2611.36733](https://arxiv.org/abs/2611.36733)
+    [https://arxiv.org/abs/2611.40659](https://arxiv.org/abs/2611.40659)
 
-    该实证研究发现，用随机森林学习到的执行特征重要性对统计故障定位公式进行加权，并不能显著改进缺陷定位效果（top-1准确率仅从0.153提升到0.161），而理论上最优的神谕加权则对所有公式均有提升，说明学习到的特征重要性未能捕获关键定位信息。
+    本文首次对智能体包管理器（APM）开展实证研究，通过分析126个GitHub仓库发现APM主要是对现有智能体配置的补充而非替代，形成了包管理与手动维护资源共同演进的混合生态系统。
 
     
 
-    背景。统计故障定位（SFL）根据通过测试和失败测试的覆盖率谱对可疑代码行进行排序，但这忽略了故障背后的数据流、变量取值和执行条件。目标。在一项注册研究中，我们检验用执行特征的重要性对SFL进行加权能否改进故障定位效果。方法。针对全部310个可复现的Tests4Py缺陷，我们为每个被测对象基于执行特征训练一个随机森林，将其特征重要性映射到源代码行，并用其对五种SFL公式进行加权。我们使用配对效应量、混合效应模型以及阳性和阴性对照来评估top-k、EXAM和浪费的工作量。结果。这种加权几乎不改变排序结果（top-1准确率仅从0.153提升至0.161），没有任何配对效应量达到0.2（|d_z| ≤ 0.17），该方法在五种公式中均不占优，且两个预先注册的假设均未得到支持。而神谕加权对每种公式均具有优势，而随机重要性也能达到同样（摘要在此处截断）。
+    智能体包管理器（APM）是一种新兴的面向AI智能体资源的依赖管理系统，使开发者能够通过声明式清单来打包、分发和复用智能体配置。尽管人们对可复用智能体资源的兴趣日益增长，但目前对于基于包的资源管理在实践中如何被采用知之甚少。我们提出了首个关于APM的实证研究，分析了126个GitHub仓库。我们考察了开发者如何配置APM、它如何被引入现有项目，以及它与手动维护的智能体资源之间的交互方式。我们的发现表明，APM主要是对现有配置的补充而非替代，由此形成了包管理资源与手动维护资源共同演进的混合生态系统。这些早期观察为AI智能体资源的基于包的管理提供了首次实证刻画，并为未来研究奠定了基础。
 
-    arXiv:2611.36733v1 Announce Type: new  Abstract: Context. Statistical fault localization (SFL) ranks suspicious lines from pass and fail coverage spectra, which leave out the data flow, values, and conditions behind a failure. Objective. In a registered study, we test whether weighting SFL with the importances of execution features improves localization. Method. For all 310 reproducible Tests4Py bugs, we train a random forest per subject on execution features, map its importances to source lines, and weight five SFL formulas with them. We evaluate top-$k$, EXAM, and wasted effort with paired effect sizes, a mixed-effects model, and positive and negative controls. Results. The weighting barely moves the ranking (top-1 accuracy from 0.153 to 0.161). No paired effect size reaches 0.2 ($|d_z| \leq 0.17$), the method is superior for none of the five formulas, and neither registered hypothesis is supported. An oracle weighting is superior for every formula, while random importances do as wel
+    arXiv:2611.40659v1 Announce Type: new  Abstract: The Agent Package Manager (APM) is an emerging dependency management system for AI agent resources, enabling developers to package, distribute, and reuse agent configurations through declarative manifests. Despite growing interest in reusable agent resources, little is known about how package-based management of these resources is adopted in practice. We present the first empirical study of APM, analyzing 126 GitHub repositories. We examine how developers configure APM, how it is introduced into existing projects, and how it interacts with manually maintained agent resources. Our findings suggest that APM primarily complements rather than replaces existing configurations, resulting in hybrid ecosystems where package-managed and manually maintained resources evolve together. These early observations provide the first empirical characterization of package-based management for AI agent resources and establish a foundation for future researc
     
-[^19]: 开发和完善应用评论中解释需求的多维分类体系
+[^19]: BTAE：基于确定性知识图谱与四维认知治理的自底向上可追溯智能体工程
 
-    Developing and Refining a Multidimensional Taxonomy of Explanation Needs in App Reviews
+    BTAE: Bottom-Up Traceable Agentic Engineering via Deterministic Knowledge Graphs and Four-Dimensional Epistemic Governance
 
-    [https://arxiv.org/abs/2611.36661](https://arxiv.org/abs/2611.36661)
+    [https://arxiv.org/abs/2611.40640](https://arxiv.org/abs/2611.40640)
 
-    本研究开发并完善了一个多维分类体系，能够同时刻画应用评论中涉及时间维度、意外系统行为与缺陷、软件功能和系统组件四个方面的解释需求。
+    该论文提出BTAE框架，通过为每个工程实体维护设计批准、实现映射、验证执行与可废止有效性的四维认知状态，结合确定性知识图谱与工程协议引擎，实现多轮编辑下仓库级软件演化的可验证追溯治理。
 
     
 
-    背景：单条应用评论可以表达一种解释需求，该需求可能同时涉及一次更新、一个功能变化以及某个特定的系统组件。目标：我们开发了一个分类体系，能够为每条解释需求同时捕捉这些方面。方法：两名研究人员将现有分类方法与对4,495条评论语料库的联合编码相结合，其中2,185条评论记录了解释需求。一项专家预研究以及对104条有目的地选取的评论的独立编码为分类体系的完善提供了依据。我们还在一个包含5,004条评论的独立数据集中分析了三名评分者对相关需求的标注情况。结果：该分类体系区分了四个维度：时间维度、意外系统行为与缺陷、软件功能以及系统组件。在形成性评估中，两名评分者在416个维度标注中有314个达成一致（75.48%），在104条评论中有35条（33.65%）对全部四个标签达成一致。各维度的Cohen's kappa系数介于0.467至0.911之间。对于完善后的分类体系，在独立数据集上的评估……（摘要内容在此处被截断）
+    自主编码智能体加速了局部补丁的合成，然而要在多轮编辑中维持仓库级的软件演化，需要保持规约、架构边界、源代码符号与测试执行之间可验证的关联。现有的脚手架框架将自我报告的元数据、静态文件检查和历史测试结果与当前有效的证据混为一谈，导致过期的测试运行、隐性的架构漂移、风险自降级以及未经验证的宿主声明能够通过完成门控，同时污染智能体的上下文。我们通过为每个逻辑工程实体跟踪一个四维认知状态——设计批准、实现映射、验证执行以及基于ATMS切片的可废止有效性——将结构性事实与治理权威解耦，并提出自底向上可追溯智能体工程及其工程协议引擎（EPE），将原子的目录-Merkle工程知识图谱……
 
-    arXiv:2611.36661v1 Announce Type: new  Abstract: Context. A single app review can express an explanation need that concerns an update, a feature change, and a particular system component. Objectives. We develop a taxonomy that captures these aspects together for each explanation need. Methods. Two researchers combined existing classifications with joint coding of a corpus of 4,495 reviews, including 2,185 with a recorded need. An expert pre-study and independent coding of 104 purposively selected reviews informed refinement. We also analyzed three raters' assignments to aligned needs in a separate dataset of 5,004 reviews. Results. The taxonomy distinguishes Time Aspect, Unexpected System Behavior & Bugs, Software Feature, and System Aspect. In the formative evaluation, the two raters agreed on 314 of 416 dimension assignments (75.48%) and on all four labels for 35 of 104 reviews (33.65%). Cohen's kappa ranged from 0.467 to 0.911 across dimensions. For the refined taxonomy in the separ
+    arXiv:2611.40640v1 Announce Type: cross  Abstract: Autonomous coding agents accelerate localized patch synthesis, yet sustaining repository-level software evolution across multi-turn edits requires preserving verifiable links among specifications, architectural boundaries, source symbols, and test executions. Existing scaffolds conflate self-reported metadata, static file checks, and historical test outcomes with currently valid evidence, letting stale test runs, silent architectural drift, risk self-downgrades, and unverified host claims pass completion gates while flooding agent contexts. We decouple structural facts from governance authority by tracking a four-dimensional epistemic state-design approval, implementation mapping, verification execution, and ATMS-sliced defeasible validity-for every logical engineering entity, and introduce Bottom-Up Traceable Agentic Engineering (BTAE) and its Engineering Protocol Engine (EPE), pairing an atomic Directory-Merkle Engineering Knowledge 
     
-[^20]: Marauder：仅从游戏文件恢复虚幻引擎类型映射
+[^20]: 代码评审中的信息需求：智能体的执行轨迹能回答什么？
 
-    Marauder: Recovering Unreal Engine type mappings from game files alone
+    Information Needs in Code Review: What Can an Agent's Trajectory Answer?
 
-    [https://arxiv.org/abs/2611.36645](https://arxiv.org/abs/2611.36645)
+    [https://arxiv.org/abs/2611.40622](https://arxiv.org/abs/2611.40622)
 
-    该论文提出 Marauder，一种无需运行游戏、仅通过分析游戏静态文件（编译后的反射表、烘焙包和配置文件）即可自动生成虚幻引擎类型映射的工具，其准确率与运行时注入转储方法几乎相当。
+    该论文通过将评审者的信息需求与智能体执行轨迹进行映射，提出了一种生成简短且可追溯的轨迹摘要方法，以弥补仅靠代码差异评审无法提供的关键信息，从而支持人类在智能体时代有效参与代码评审。
 
     
 
-    近期的虚幻引擎游戏采用无版本属性序列化方式存储资源文件，因此读取这些文件需要映射文件中的类布局信息，而目前这类映射文件通常需要通过向正在运行的游戏中注入转储器来获得。我们提出了 Marauder，一个仅从游戏的静态文件（可执行文件的已编译反射表、烘焙包和配置文件）构建映射的生成器，无需运行游戏。在 121 款游戏（UE 4.19 至 5.7）的全部 510,503 个资源包中，使用我们的映射时，CUE4Parse 资源读取器完全加载成功的资源包与使用运行时转储的结果完全一致，均为 509,297 个，且其中 99.966% 的解码数据一致（仅键的大小写存在差异）。与 97 款游戏的运行时转储相比，该生成器在开发版游戏上的模式字段正确率达 99.923%，在留出集上达 99.886%，在一个由 24 款新游戏组成的盲测冻结集上达 99.867%；剩余的大多数错误来自一个布局依赖于运行时状态的类。该方法需要……
+    编程智能体正在大规模地创建拉取请求（PR），其中许多在极少人工评审的情况下就被合并，但人类仍需对被合并的内容负责。当评审被跳过或完全交给智能体时，团队会失去PR在缺陷检测之外所提供的价值：对代码的理解、决策依据和知识传递。每个由智能体编写的PR背后都存在一条执行轨迹，记录了智能体阅读、修改、运行和放弃的内容。传统的评审界面仅展示代码差异（diff）和智能体自己的描述。虽然原始轨迹对于代码评审中的实际使用来说往往过于冗长，但应将其转化为上下文信息，以支持人类的可读性和参与度。本研究通过将先前代码评审文献中评审者的信息需求进行映射，识别出轨迹能够提供而仅凭diff无法提供的信息。基于这一映射，我们提出了一种生成简短提取式摘要的方法，其中每一项内容都可追溯到其对应的轨迹步骤。
 
-    arXiv:2611.36645v1 Announce Type: new  Abstract: Recent Unreal Engine games store assets with unversioned property serialization, so reading them needs the class layouts in a mapping (.usmap) file, which today is obtained by injecting a dumper into the running game. We describe Marauder, a generator that builds the mapping from the game's files alone (the executable's compiled reflection tables, cooked packages and configuration files) without running the game. On all 510,503 packages of 121 games (UE 4.19 to 5.7), the CUE4Parse asset reader fully loads exactly the same 509,297 packages with our mapping as with a runtime dump, and the decoded data agrees on 99.966% of them up to the letter case of keys. Against runtime dumps of 97 games, the generator gets 99.923% of schema fields right on development games and 99.886% on a hold-out set, and 99.867% on a blind, frozen set of 24 new games; most remaining errors come from one class whose layout depends on runtime state. The method needs 
+    arXiv:2611.40622v1 Announce Type: cross  Abstract: Coding agents open pull requests (PRs) at scale, and many are merged with minimal human review, yet people remain accountable for what gets merged. When review is skipped or left to agents, teams lose what PRs provide beyond defect detection: understanding, rationale, and knowledge transfer. Behind each agent-authored PR lies an execution trajectory recording what the agent read, changed, ran, and abandoned. Conventional review surfaces only the diff and the agent's own description. While raw trajectories are often too long for practical use during code review, they should be converted into context to support human readability and engagement. By mapping reviewer information needs from prior code-review literature to identify what information a trajectory can supply and a diff alone cannot. Using this mapping, we propose a method to create short, extracted summaries in which each item is traceable to its corresponding trajectory steps. 
     
-[^21]: 强化构建：迈向面向防御性软件安全智能体的自我改进型框架
+[^21]: 理解自动化GPU内核优化中容差阈值的影响
 
-    Reinforcement Building: Toward Self-Improving Harnesses for Defensive Software Security Agents
+    Understanding the Impact of Tolerance Threshold in Automated GPU Kernel Optimization
 
-    [https://arxiv.org/abs/2611.36559](https://arxiv.org/abs/2611.36559)
+    [https://arxiv.org/abs/2611.40607](https://arxiv.org/abs/2611.40607)
 
-    该论文提出“强化构建（RB）”框架，能够自动为防御性软件安全智能体构建自我改进的多智能体框架，从而免去针对每一代新模型手动重建框架的需要。
+    研究发现GPU内核优化中差分测试所接受的容差范围内的输出差异可能严重影响模型推理行为，在2,739次真实内核替换评估中55.28%产生输出变化，最严重情况下模型在MMLU上的精度下降超过50%。
 
     
 
-    大语言模型（LLM）智能体已经能够在极少人工干预的情况下发现并利用真实世界软件中的漏洞。这加剧了原本就偏向攻击者的不对称性：攻击者只需找到一个被忽视的漏洞即可得手，而防御者必须在漏洞被利用之前发现并修复它。因此，防御者需要显著更强的防御性修复智能体，才能应对日益增多的已发现漏洞。随着每一代新模型的推出，研究人员构建了优于单智能体基线的多智能体框架。然而，这些框架通常针对特定模型版本进行调优，在与其它模型配合使用时收益可能变小，甚至出现性能下降。鉴于新模型发布的速度不断加快，为每一代新模型手动重建框架已不切实际。我们提出了强化构建，这是一个能够自动……的框架（摘要在此处截断）。
+    GPU内核优化日益由标准化基准测试和自主内核代理驱动。为了评估正确性，这些基准测试和代理通常采用差分测试，当优化后的内核输出与参考输出之间的偏差保持在预定义的容差阈值内时，就接受该优化内核。然而，这些测试所接受的差异如何影响模型在推理过程中的行为，目前仍然知之甚少。在本文中，我们通过真实的内核替换和受控扰动来研究这一问题。我们首先将来自CUDA-L1和KernelBench排行榜的1,160个已发布的优化内核实现集成到三种数值精度的13个真实世界模型中。在2,739次替换评估中，55.28%的评估产生了至少一次输出变化。尽管精度变化通常较小，但有11次评估导致了超过50%的精度下降。在最严重的情况下，Gemma-4-E4B在MMLU上的精度大幅下降。
 
-    arXiv:2611.36559v1 Announce Type: cross  Abstract: Large language model (LLM) agents have become capable of discovering and exploiting vulnerabilities in real-world software with limited human intervention. This widens an asymmetry that already favors attackers, who need a single overlooked vulnerability, whereas defenders must find and fix vulnerabilities before they are exploited. Defenders therefore need markedly better defensive repair agents to keep up with the growing number of discovered vulnerabilities. With each new generation of models, researchers build multi-agent harnesses that outperform a single-agent baseline. These harnesses, however, are often tuned to a specific model version and may bring smaller gains, or even performance degradation, when used with another model. With the increasing speed at which new models are released, rebuilding a harness by hand for each new generation appears impractical.   We present Reinforcement Building (RB), a framework that automatical
+    arXiv:2611.40607v1 Announce Type: new  Abstract: GPU kernel optimization is increasingly driven by standardized benchmarks and autonomous kernel agents. To assess correctness, these benchmarks and agents commonly use differential testing, accepting an optimized kernel when its outputs remain within a predefined tolerance threshold of the reference outputs. However, how discrepancies accepted by these tests affect model behavior during inference remains poorly understood. In this paper, we investigate this question through real kernel replacements and controlled perturbations. We first integrate 1,160 published optimized kernel implementations from CUDA-L1 and the KernelBench leaderboard into 13 real-world models across three numerical precisions. Across 2,739 replacement evaluations, 55.28% produce at least one output change. Although accuracy changes are usually small, 11 evaluations incur accuracy drops greater than 50%. In the most severe case, Gemma-4-E4B's accuracy on MMLU falls f
     
-[^22]: Agent Smith 实战：面向 MCP 工具的互联网规模自动化安全分析
+[^22]: 类型化决策概率可能悄然失效
 
-    Agent Smith in Action: Internet-scale, Automated Security Analysis of MCP Tools
+    Typed Decision Probabilities Can Fail Silently
 
-    [https://arxiv.org/abs/2611.36552](https://arxiv.org/abs/2611.36552)
+    [https://arxiv.org/abs/2611.40528](https://arxiv.org/abs/2611.40528)
 
-    本文提出工具链感知的自动化安全分析框架 SCAN-MCP，通过构建工具间依赖关系图来发现 MCP 生态中单个工具看似无害、但组合成工具链后可被利用的安全缺陷。
+    论文通过在 13 个系统、合成任务和 ChaosNLI 人类判断上的测试，揭示了类型化决策 API 所依赖的三大可靠性假设都会在某些系统上悄然失效，证明在一个环境中测得的概率可靠性无法可靠地迁移到新任务或新环境中。
 
     
 
-    模型上下文协议（MCP）已迅速成为 AI 应用和智能体连接外部工具的通用接口，这也给安全分析带来了一个软件工程层面的挑战：独立开发的工具往往在运行时由大语言模型（LLM）或用户通过文件、共享状态、参数以及对话上下文组合而成，即使每个单独的工具看似无害，也可能形成可被利用的工具链。这些隐式的跨工具依赖关系在传统的源码级调用图中并不存在，因而限制了现有基于规则的分析器和过程间分析器在生态系统规模 MCP 审计中的有效性。我们提出了 SCAN-MCP，一个能够感知工具链的框架，用于检测 MCP 服务器中的安全缺陷。SCAN-MCP 融合了 LLM 辅助的工具处理器映射、基于 Tree-sitter 的静态切片、语义化的源点-汇聚点推断、工具间依赖关系图构建以及确定性的分析技术。
+    类型化决策 API 使程序能够向语言模型提出是非题（布尔类型）或选择题（Choice 类型），并获得每个答案的概率，开发者通过设定阈值来做出决策。这样做的开发者可能依赖三个假设：基于这些概率做出的决策优于忽略输入而直接使用基础比率；一旦测量确定，更准确的问题类型在新任务、新模型版本和新运行中仍保持更高的准确性；在已知答案的测试问题上有效的检查或修复方法，在开发者自己的任务上也同样有效。我们探究在一个环境中测得的可靠性是否会延续到下一个环境，在 13 个已发布的系统上、在正确概率已知的合成任务上以及在来自 ChaosNLI 的人类判断上对每个假设进行测试。结果表明，每个假设在某些系统上都会失效。在主要的合成任务上，对于 13 个系统中的 3 个（其中一个是托管服务），无论使用哪种问题类型，决策……
 
-    arXiv:2611.36552v1 Announce Type: cross  Abstract: The Model Context Protocol (MCP) has rapidly emerged as a common interface through which AI applications and agents connect to external tools, raising a software-engineering challenge for security analysis: independently developed tools are often composed at run time by a large language model (LLM) or a user through files, shared state, parameters, and conversational context, allowing exploitable tool chains to arise even when each individual tool appears benign. These implicit cross-tool dependencies are absent from conventional source-level call graphs, limiting the effectiveness of existing rule-based and interprocedural analyzers for ecosystem-scale MCP auditing. We present SCAN-MCP, a tool-chain-aware framework for detecting security flaws in MCP servers. SCAN-MCP combines LLM-assisted tool-handler mapping, Tree-sitter-based static slicing, semantic source-and-sink inference, inter-tool dependency graph construction, and determini
+    arXiv:2611.40528v1 Announce Type: cross  Abstract: Typed decision APIs let a program ask a language model a yes/no question (a Boolean) or a multiple-choice question (a Choice) and get back a probability for each answer, which developers threshold to make decisions. A developer who does this may rely on three assumptions: acting on these probabilities beats ignoring the input and using the base rate; once measured, the more accurate question type stays the more accurate one on a new task, model version and run; and a check or fix that works on test questions with known answers also works on the developer's own task. We ask whether reliability measured in one setting carries over to the next, testing each assumption on 13 released systems, on synthetic tasks where the correct probability is known and on human judgments from ChaosNLI. Each assumption fails on some systems. On the main synthetic tasks, for 3 of the 13 systems, one of them a hosted service, decisions from either question t
     
-[^23]: 为什么约翰不会氛围编程：AI辅助软件开发的胜任力悖论
+[^23]: Code2Figure：从研究代码生成忠实于实现且可控的方法图
 
-    Why Johnny Can't Vibe: The Competence Paradox of AI-Assisted Software Development
+    Code2Figure: Generating Implementation-Faithful and Controllable Method Figures from Research Code
 
-    [https://arxiv.org/abs/2611.36449](https://arxiv.org/abs/2611.36449)
+    [https://arxiv.org/abs/2611.40508](https://arxiv.org/abs/2611.40508)
 
-    该研究揭示了“氛围编程的胜任力悖论”：号称抹平专业差距的AI编程工具，实际上奖励了一种新的、未被记录的工具操作专业能力，AI节省的时间大部分被验证环节吸收，而理解代码的能力取决于作者身份和团队惯例而非资历。
+    Code2Figure通过以源代码为基础的图表层次结构，从研究代码库自动生成忠实于代码实现且范围可控的科学方法图，并建立了包含550篇论文与3,300次受控代码修改的基准Code2FigureBench来评估实现忠实性与可控性。
 
     
 
-    大语言模型能够生成代码，却无法承担编写代码所附带的责任，因此AI辅助开发本想省去的精力反而转移到了别处。我们通过一项针对孟加拉国开发者的混合方法研究探讨了这些精力流向何处：包括116名问卷受访者，以及对14名使用自己工具构建应用的开发者进行的情境式考察和访谈。研究发现，开发者将规划工作转移到智能体自动读取的文件中，刻意划定委托边界，把token成本视为一种主动约束，并让验证环节吸收AI节省下来的大部分时间；对代码的理解程度取决于作者身份或共享惯例，而非资历。仔细阅读代码与更少的自动化偏见和更少被接受的bug相关。我们将这一现象命名为氛围编程（vibe coding）的胜任力悖论：一个被宣传为抹平专业能力差距的工具，反而奖励了另一种未被记录的、关于如何操作该工具的专业能力，这种能力体现在团队编写却从不验证的指令文件中。我们将此转化为……
+    随着编码智能体快速生成和编辑研究实现代码，研究者对自己方法的把握正日益丧失。方法图可以恢复这种把握，但现有的科学图表生成方法仅减少人工工作量，而未使图表与代码保持一致；软件结构可视化虽然能从代码绘制设计图，却不以科学可读性为组织目标。为同时解决这两个问题，我们提出了Code2Figure，它通过一种“图表图”——一种以源代码为基础、并可选地结合论文文本信息的科学组件与关系的层次结构——从研究代码库中生成方法图。我们还推出了Code2FigureBench，这是一个基于550篇已发表论文构建的基准。由于31.5%的作者自制图表与公开代码相矛盾，该基准避免将作者图表视为科学真值，而是在3,300次受控代码修改下测量实现忠实性，并通过代码测量范围可控性……
 
-    arXiv:2611.36449v1 Announce Type: new  Abstract: Large Language Models generate code, but not the responsibility that writing it carried, so the effort AI-assisted development was meant to remove moves elsewhere. We studied where, via a mixed-methods study of Bangladeshi developers: 116 survey respondents, plus contextual inquiry and interviews with 14 developers building an application with their own tools. Developers moved planning into files the agent reads automatically, drew deliberate delegation boundaries, treated token cost as an active constraint, and let verification absorb most of the time AI saved; comprehension tracked authorship or shared convention, not seniority. Careful reading tracked less automation bias and fewer accepted bugs. We name this the competence paradox of vibe coding: a tool marketed as flattening expertise instead rewards a second, undocumented expertise in operating it, visible in instruction files teams write but never validate. We translate this into 
+    arXiv:2611.40508v1 Announce Type: cross  Abstract: As coding agents rapidly generate and edit research implementations, researchers increasingly lose their grasp of their own methods. Method figures can restore this grasp, but scientific figure generation reduces manual effort without aligning figures with the code, and software structure visualization draws design diagrams from the code without organizing them for scientific readability. To address both, we introduce Code2Figure, which generates method figures from research repositories via a figure graph, a hierarchy of scientific components and relations grounded in the source code and optionally informed by paper text. We also introduce Code2FigureBench, a benchmark of 550 published papers. Since 31.5\% of author-created figures contradict the released code, the benchmark avoids treating them as scientific ground truth, measuring implementation faithfulness under 3,300 controlled code modifications, scope controllability using code
     
-[^24]: OASIS：静态与动态结合的OpenAPI规范推断
+[^24]: 探索将测试生成与测试放大相结合用于回归测试
 
-    OASIS: Static and Dynamic OpenAPI Specification Inference
+    Exploring the Combination of Test Generation and Test Amplification for Regression Testing
 
-    [https://arxiv.org/abs/2611.36386](https://arxiv.org/abs/2611.36386)
+    [https://arxiv.org/abs/2611.40445](https://arxiv.org/abs/2611.40445)
 
-    OASIS是一种结合静态源代码分析与LLM智能体动态验证修复的OpenAPI规范生成工具，能够自动生成高质量的API规范，在测试中找到99%的服务路由并实现97%的声明验证准确率。
+    本文首次开展了将测试生成工具EvoSuite与测试放大工具DSpot相结合用于回归测试的初步实证研究，并以变异分数为主要指标评估其有效性。
 
     
 
-    OpenAPI规范在黑盒测试中至关重要。然而，许多服务缺少规范，或者已有的规范是不正确的。现有的规范生成工具通过阅读源代码或文档来工作，但并未利用系统的动态视图。我们提出了OASIS，这是一个OpenAPI规范生成工具，它首先从静态源代码中起草规范，然后利用LLM智能体针对运行中的服务对规范进行动态验证和修复。为了在没有真实标准（ground truth）的情况下评估规范质量，我们构建了一个Scorer（评分器）。它将规范视为一组声明集合，并通过向运行中的服务发送请求来确认或反驳每条声明。我们在七个框架、五种语言下的30个服务上评估了我们的方法，并与先前工作中的五个基线进行了对比。OASIS找到了30个服务中99%的路由，并且在请求可测试的声明中，97%被验证为真实。OASIS生成的规范质量优于现有方法。
+    回归测试在软件工程中扮演着至关重要的角色，它确保代码修改不会给之前稳定的系统引入缺陷。然而，随着软件项目在规模和复杂性上的不断发展，执行完整的回归测试套件的成本变得越来越高。为了缓解这一挑战，研究界探索了多种策略，包括测试用例生成和测试用例放大，这两者都旨在提高覆盖率和故障检测效率。虽然这些策略各自都得到了广泛的研究，但本文报告了关于将测试用例生成与测试用例放大相结合的有效性的首次初步实证研究。我们评估了EvoSuite（生成）和DSpot（放大）作为这两种策略的代表，分别单独使用和组合使用，并以变异分数作为主要评估指标。初步结果表明，两种方法的结合……
 
-    arXiv:2611.36386v1 Announce Type: new  Abstract: OpenAPI specifications are crucial in black-box testing. Yet, many services have no specifications, or the specifications are incorrect. Existing tools for specification generation read the source code or the documentation, but do not utilize the dynamic view of the system. We present OASIS, an OpenAPI specification generation tool that drafts a specification from the static source code and then validates and repairs it dynamically against the running service with an LLM agent. To evaluate specifications without a ground truth, we build a Scorer. It reads a specification as a set of claims and confirms or contradicts each claim with requests to the running service. We evaluate our approach on 30 services in seven frameworks and five languages, and against five baselines from prior work. OASIS finds 99% of the routes in the 30 services, and 97% of the claims that a request can test are true. OASIS produces better quality specifications th
+    arXiv:2611.40445v1 Announce Type: new  Abstract: Regression testing plays a crucial role in software engineering by ensuring that code modifications do not introduce defects into previously stable systems. However, as software projects evolve in scale and complexity, executing the full regression test suite becomes increasingly costly. To mitigate this challenge, the research community has explored diverse strategies, including test case generation and test case amplification, both of which aim to improve coverage and fault detection efficiency. While each of these strategies has been widely investigated, in this paper we report a first preliminary empirical study on the effectiveness of combining test case generation and test case amplification. We evaluate EvoSuite (generation) and DSpot (amplification) as representatives of these strategies, both individually and in combination, using mutation score as the primary metric. Preliminary results indicate that the combination of the two 
     
-[^25]: 将智能体轨迹编译为类型化工作流，以更低成本、更快速度执行重复性任务
+[^25]: 从代码到架构：Kotlin架构模式推断中的职责分析与依赖图
 
-    Compiling Agent Traces into Typed Workflows for Cheaper and Faster Execution of Recurring Tasks
+    From Code to Architecture: Responsibility Analysis and Dependency Graphs in the Inference of Architectural Patterns in Kotlin
 
-    [https://arxiv.org/abs/2611.36322](https://arxiv.org/abs/2611.36322)
+    [https://arxiv.org/abs/2611.40417](https://arxiv.org/abs/2611.40417)
 
-    该论文提出一种编译方法，将智能体处理重复任务的成功轨迹编译为由EXECUTE（计算与工具调用）、DECIDE（有界选择）和GENERATE（开放式生成）三类节点构成的类型化有向图中间表示，由引擎执行并仅在需要时调用模型，从而摆脱智能体循环和上下文开销，实现重复性任务更低成本、更快速的执行。
+    该论文提出了一种结合静态代码分析、类职责启发式识别和依赖图构建的自动化流水线，能够直接从Kotlin源代码中识别MVVM、MVP、MVC、MVI和VIPER等架构模式。
 
     
 
-    LLM智能体能够解决广泛的数字任务，基准测试显示在跨多个应用、包含多个步骤的请求上已报告了很高的成功率。然而，这些工作中有很大一部分是重复性的：用户一次又一次地提出同类修改请求，例如移动闹钟或重新安排会议，只是数据不同而流程相似。因此，为每个实例都运行完整的智能体代价高昂。为此，我们提出了一种面向此类工作流的中间表示：一个有向图，其节点按输出空间分为三类——EXECUTE用于计算和工具调用，DECIDE用于在图所声明的候选者中做出一次有界选择，GENERATE用于其余的开放式生成。其思路是，由一个编译器智能体获取成功的轨迹并将其编译为这种表示形式。随后由引擎运行该图，仅在节点声明需要时才调用模型，因此部署时既无需保留智能体循环，也无需保留其上下文。我们……
+    理解软件架构对于软件的维护和演化至关重要。然而，架构决策往往缺乏文档记录或已经过时，这迫使开发者不得不直接从源代码中推断架构结构。由于命名不一致、代码质量参差不齐、架构侵蚀、混合风格以及缺乏系统化的识别方法，这项任务充满挑战。在本工作中，我们提出了一种自动化流水线，用于直接从Kotlin源代码推断架构模式。该方法结合了静态代码分析、类职责的启发式识别以及依赖图构建，以捕获单个组件的角色以及组件之间的结构关系。基于这种表示，该流水线能够识别出MVVM、MVP、MVC、MVI和VIPER等架构模式。为了评估所提方法的有效性，我们开展了一项实证研究
 
-    arXiv:2611.36322v1 Announce Type: new  Abstract: LLM agents solve a wide range of digital tasks, and benchmarks now report high success on requests that span several applications and many steps. However, much of that work is repetitive: a user asks for the same kind of change again and again, such as moving an alarm or rescheduling a meeting, with different data but a familiar procedure. Running the full agent for every instance is therefore expensive. To this aim, we propose an intermediate representation for such workflows: a directed graph whose nodes fall into three categories by output space, EXECUTE for computation and tool calls, DECIDE for one bounded choice over candidates the graph declares, and GENERATE for the open-ended rest. The idea is that a compiler agent takes the successful traces and compiles them into such a representation. An engine then runs the graph, calling a model only where a node declares one, so a deployment keeps neither the agent loop nor its context. We
+    arXiv:2611.40417v1 Announce Type: new  Abstract: Understanding software architecture is essential for maintenance and evolution. However, architectural decisions are often undocumented or outdated, forcing developers to infer architectural structures directly from source code. This task is challenging due to inconsistent naming, variable code quality, architectural erosion, hybrid styles, and the lack of systematic identification methods. In this work, we propose an automated pipeline to infer architectural patterns directly from Kotlin source code. The approach combines static code analysis, heuristic identification of class responsibilities, and dependency graph construction to capture both the roles of individual components and the structural relationships between them. Based on this representation, the pipeline is able to identify architectural patterns such as MVVM, MVP, MVC, MVI, and VIPER. To evaluate the effectiveness of the proposed approach, we conducted an empirical study us
     
-[^26]: 当开发者为自身构建安全工具：自动化生态系统中的需求错位
+[^26]: 一切皆是提交：git-harness——一个基于 Git 原生的编码智能体框架
 
-    When Developers Build Security Tools for Themselves: Requirement Misalignment in Automation Ecosystems
+    Everything Is a Commit: git-harness, a Git-Native Coding Agent Harness
 
-    [https://arxiv.org/abs/2611.36213](https://arxiv.org/abs/2611.36213)
+    [https://arxiv.org/abs/2611.40368](https://arxiv.org/abs/2611.40368)
 
-    该研究通过对GitHub Actions生态系统中196个开发者讨论和998个安全工具的分析，揭示了一个重要现象：即使开发者之间共享专业知识，安全与隐私需求在讨论与实现之间仍存在系统性错位，且需求支持在可靠性、可移植性和性能等非检测领域严重不足。
+    git-harness 是一个直接构建在 Git 对象模型之上的零依赖开源编码智能体框架，它将每一轮对话、工作区快照和子智能体分支都表示为不可变的 Git 提交，从而实现原子化的对话与代码回退、仅追加的提示前缀和精确的历史召回，并在 Terminal-Bench v2.1 上取得了与现有最先进框架相当的性能。
 
     
 
-    安全自动化工具通常由开发者为其他开发者构建，这带来了一种预期：由于彼此拥有共同的专业知识，需求能够被充分理解并正确实现。然而，这一假设在实践中并不成立。本文研究了GitHub Actions生态系统中安全与隐私需求是如何被表达、实现和分布的。通过分析196个开发者讨论和998个可复用的安全工具，我们发现存在持续性的需求错位：一些被频繁讨论的需求仅得到薄弱的实现，而另一些需求虽被广泛实现，但在实际使用中仍不尽如人意。此外，需求支持在各领域间分布不均，主要集中在检测导向的能力上，而可靠性、可移植性和性能等方面的关注则代表性不足。这些发现表明，在由开发者构建的生态系统中，需求失效并非源于知识的缺乏……
+    生产级编码智能体框架通常会重新发明版本控制的五个子集：会话树、文件快照、上下文压缩、子智能体工作树以及记忆文件夹。由于这些子系统存在于彼此分离的日志和可变目录中，回退文件会导致对话历史不同步，而重写前缀会使 KV 缓存失效。我们提出了 git-harness，一个开源、零依赖的编码智能体框架，它直接构建在 Git 的对象模型和底层命令之上。每一轮对话、工作区快照、卸载的工具输出以及子智能体分支都会成为隔离命名空间中不可变的 Git 对象，因此宿主仓库保持不受影响。这一单一存储提供了原子化的对话与代码回退、仅追加的提示前缀、对压缩历史的精确召回，以及基于单文件 Git bundle 的可复现性。在包含 89 个任务的 Terminal-Bench v2.1 测试中，git-harness 的表现与 Pi 相当（79/89 对 76/89，p = 0.549），运行速度为 68.5……
 
-    arXiv:2611.36213v1 Announce Type: new  Abstract: Security automation tools are often built by developers for other developers, creating the expectation that requirements are well understood and correctly implemented because of their shared expertise. However, this assumption does not hold in practice. This paper studies how security and privacy requirements are expressed, implemented, and distributed in the GitHub Actions ecosystem. Analyzing 196 developer discussions and 998 reusable security tools, we find a consistent misalignment: some frequently discussed requirements are weakly implemented, while others are widely implemented yet remain unsatisfactory in practice. In addition, requirement support is unevenly distributed across domains, concentrating on detection-oriented capabilities while leaving concerns such as reliability, portability, and performance underrepresented. These findings suggest that requirement failure in developer-built ecosystems is not due to a lack of knowle
+    arXiv:2611.40368v1 Announce Type: new  Abstract: Production coding agent harnesses routinely reinvent five subsets of version control: session trees, file snapshots, context compaction, subagent worktrees, and memory folders. Because these subsystems live in separate logs and mutable directories, rewinding files desynchronizes conversation history and rewriting prefixes invalidates KV-caches. We present git-harness, an open-source, zero-dependency coding agent harness that builds directly on Git's object model and plumbing. Every turn, workspace snapshot, offloaded tool output, and subagent branch becomes an immutable Git object in an isolated namespace, so the host repository stays untouched. This single store provides atomic conversation-and-code rewind, append-only prompt prefixes, exact recall of compacted history, and single-file Git bundle reproducibility. On the 89-task Terminal-Bench v2.1 sweep, git-harness matches Pi ($79/89$ vs.\ $76/89$, $p = 0.549$), runs at $68.5\,\mathrm{
     
-[^27]: Waypoint：与编码智能体进行协作规划与授权
+[^27]: SheetCraft：面向执行引导的电子表格推理与构建的代码智能体微调
 
-    Waypoint: Collaborative Planning and Authorising with Coding Agents
+    SheetCraft: Fine-Tuning Code Agents for Execution-Guided Spreadsheet Reasoning and Construction
 
-    [https://arxiv.org/abs/2611.36197](https://arxiv.org/abs/2611.36197)
+    [https://arxiv.org/abs/2611.40353](https://arxiv.org/abs/2611.40353)
 
-    Waypoint系统通过将扁平的对话式规划文本替换为结构化、可编辑的规划，使开发者能够在编码智能体执行前更有效地定位缺陷假设、附加局部化反馈并协作审查计划的修改。
+    本文提出SheetCraft框架，通过结合编译反馈、沙箱执行和工件级评判，并利用真实场景提炼的多轮代码智能体轨迹数据进行训练，使代码智能体能够完成执行引导的电子表格推理与构建任务。
 
     
 
-    当开发者将任务委派给自主编码智能体时，他们越来越依赖规划模式在执行前审查预期的更改。然而，由于当前的智能体将规划生成为扁平的对话文本，开发者难以定位有缺陷的假设、附加局部化的反馈，或验证聊天机器人的修订是否解决了他们的顾虑。随着智能体处理更复杂、长时间运行的任务，这一中间步骤成为关键瓶颈。规划过程中未被质疑的有缺陷假设可能导致错误的实现和信任的丧失。为了使执行前的监督更具协作性，我们构建了Waypoint，这是一个由形成性研究（N=10）启发设计的系统，用结构化、可编辑的规划取代聊天输出。一项受控被试内研究（N=16）将该系统与原生规划模式进行了比较。Waypoint使用户能够更频繁、更局部地在规划中处理软件行为和验证问题。
+    电子表格是操作数据管理的常见界面，但构建真实的电子表格工件需要在表格、字段、公式、视图、仪表盘、工作流和权限之间进行协调编辑。我们将该问题研究为一种执行引导的代码智能体任务。给定一个自然语言请求和一个初始电子表格基础，智能体必须生成可执行的操作，将该基础转换为持久化的目标工件。这一设定不同于表格问答和一次性代码生成，因为其正确性取决于状态转换、跨组件一致性以及从具体执行失败中进行修复的能力。我们提出了SheetCraft，一个用于电子表格代码智能体的训练与评估框架，它结合了编译反馈、沙箱执行和工件级评判。SheetCraft基于从真实使用场景中提炼的工具使用问答数据和多轮代码智能体轨迹进行训练。
 
-    arXiv:2611.36197v1 Announce Type: cross  Abstract: When delegating tasks to autonomous coding agents, developers increasingly rely on plan modes to review intended changes before execution. However, because current agents generate these plans as flat conversational text, developers struggle to pinpoint flawed assumptions, attach localised feedback, or verify if a chatbot's revision addresses their concerns. As agents tackle more complex, long-running tasks, this intermediate step becomes a critical bottleneck. Flawed, unquestioned assumptions during planning may lead to incorrect implementations and lost trust. To make pre-execution oversight collaborative, we built Waypoint, a system informed by a formative study ($N=10$) that replaces chat outputs with structured, editable plans. A controlled, within-subjects study (N=16) compared this system against native plan modes. Waypoint enabled users to address software behaviour and verification inside plans more frequently and locally. User
+    arXiv:2611.40353v1 Announce Type: cross  Abstract: Spreadsheets are a common interface for operational data management, but building realistic spreadsheet artifacts requires coordinated edits across tables, fields, formulas, views, dashboards, workflows, and permissions. We study this problem as an execution-guided code-agent task. Given a natural-language request and an initial spreadsheet base, the agent must generate executable actions that transform the base into a persistent target artifact. This setting is different from table question answering and one-shot code generation because correctness depends on state transitions, cross-component consistency, and repair from concrete execution failures. We present SheetCraft, a training and evaluation framework for spreadsheet code agents that combines compilation feedback, sandbox execution, and artifact-level judging. SheetCraft trains on distilled tool-use QA data and multi-turn code-agent trajectories derived from real usage scenario
     
-[^28]: 记忆很重要，但仅靠检索还不够：记忆系统的实证研究
+[^28]: 脚手架、填充、验证：集成管道智能体生成的工业实践报告
 
-    Memory Matters, but Retrieval Is Not Enough: An Empirical Study of Memory Systems
+    Scaffold, Fill, Verify: An Industrial Experience Report on Agentic Generation of Integration Pipelines
 
-    [https://arxiv.org/abs/2611.35997](https://arxiv.org/abs/2611.35997)
+    [https://arxiv.org/abs/2611.40322](https://arxiv.org/abs/2611.40322)
 
-    该研究通过1,440条任务级观测的大规模实证对比发现，为LLM引入外部记忆系统可提升相互依赖任务的表现，但仅增加检索活动并不足以保证性能提升。
+    将“单智能体整体编写加循环修复”的管道生成设计改为“强模型搭建控制流骨架、小模型并行填充步骤、验证器定向路由纠错”的脚手架式方案，在生产环境中使集成管道生成成本降低49.3%至74.2%且构建速度更快。
 
     
 
-    基于大语言模型（LLM）的系统越来越多地使用外部记忆来在迭代交互中保留和重用信息。这一能力与AI支持的软件演化及工程工作流密切相关，因为在这类工作流中，后续步骤依赖于先前的决策、约束和中间结果。然而，关于已实现的记忆系统究竟能否提升相互依赖任务上的性能，还是仅仅增加检索活动，目前证据仍然有限。我们对无状态基线与三种记忆系统（Mem0、Hindsight和Acontext）进行了匹配对比实验，涵盖40个基于MemoryArena的相互依赖任务、三种大语言模型和三次重复执行，共产生1,440条任务级观测数据。我们考察了部分进展、严格完成率、Pass@k、位置特异性效应、LLM相关效应，以及可观测的检索与应用行为。Mem0和Hindsight将平均进展从无状态基线的0.238有所提升。
+    可执行工件的智能体生成器的一种常见设计，是让单个智能体编写整个工件，然后循环进行验证、测试和修复。我们报告了在企业集成平台的生产管道构建器中替换这一设计的经验，该平台的管道采用专有的基于JSON的领域特定语言编写。在取代原设计的脚手架式构建器中，由一次强模型调用规划控制流骨架，再由确定性流程修正其结构；随后由小模型调用并行填充各个步骤；平台验证器以及真实引擎中的模拟执行共同驱动一个纠错循环，将每个错误路由到导致该错误的具体步骤。我们在相隔三周的两次活动中对两种构建器进行了比较，两次均采用同一验收标准。在两次活动中，脚手架式构建器成本更低、构建更快；在开发期间使用的案例上，其单案例成本在第一次活动中降低了49.3%，在第二次活动中降低了74.2%……
 
-    arXiv:2611.35997v1 Announce Type: new  Abstract: Large language model (LLM)-based systems increasingly use external memory to retain and reuse information across iterative interactions. This capability is relevant to AI-supported software evolution and engineering workflows, in which later steps depend on earlier decisions, constraints, and intermediate results. However, evidence remains limited about whether implemented memory systems improve performance on interdependent tasks or mainly increase retrieval activity. We conduct a matched comparison of a stateless baseline and three memory systems, Mem0, Hindsight, and Acontext, across 40 MemoryArena-based interdependent tasks, three LLMs, and three repeated executions, yielding 1,440 task-level observations. We examine partial progress, strict completion, Pass@k, position-specific and LLM-dependent effects, and observable retrieval and application behavior. Mem0 and Hindsight increase mean progress from 0.238 for the stateless baseline
+    arXiv:2611.40322v1 Announce Type: cross  Abstract: A common design for agentic generators of executable artifacts lets one agent write the whole artifact and then loop over validation, testing and repair. We report on replacing that design in the production pipeline builder of an enterprise integration platform, whose pipelines are written in a proprietary JSON-based domain-specific language. In the scaffolded builder that replaced it, one strong-model call plans the control-flow skeleton, and deterministic passes fix its shape. Small-model calls then fill each step in parallel. The platform validator and a mocked execution in the real engine drive a correction loop that routes each error to the step that caused it. We compared the two builders in two campaigns three weeks apart, with one acceptance criterion for both. In both campaigns the scaffolded builder cost less and built faster; on cases used during development its cost per case was 49.3% lower in the first campaign and 74.2% l
     
-[^29]: 面向自然语言GUI测试执行的LLM智能体专业化
+[^29]: DUPLEX：一种用于受监控与分阶段仓库级代码修复的双平面架构
 
-    Specializing LLM Agents for Natural Language GUI Test Execution
+    DUPLEX: A Dual-Plane Architecture for Monitored and Staged Repo-Level Code Repair
 
-    [https://arxiv.org/abs/2611.35800](https://arxiv.org/abs/2611.35800)
+    [https://arxiv.org/abs/2611.40186](https://arxiv.org/abs/2611.40186)
 
-    提出一个五智能体框架将GUI测试执行分解为专门化智能体，并根据各LLM在不同测试能力上的实测性能进行针对性分配，同时引入验证交互机制检测静默失败、防止损坏的GUI状态传播，以确保能力评估的可靠性。
+    提出双平面架构的仓库级修复智能体DUPLEX，通过监控平面的停滞检测与上下文回退机制及工作平面的分阶段独立修复，使开源模型在SWE-bench Verified上的修复准确率提升10.0%。
 
     
 
-    使用大语言模型（LLM）智能体直接在图形用户界面（GUI）上执行自然语言（NL）测试用例，可以降低开发和维护测试脚本的成本。然而，现有方法采用相对通用的智能体架构，限制了其利用LLM在不同测试能力之间差异的能力。我们通过一个五智能体框架来解决这一局限性，该框架将GUI测试执行分解为专门化的智能体，并根据每个任务的实际测量性能实现面向特定能力的LLM分配。为了获得可靠的能力测量，我们引入了带上下文替换的验证交互机制，该方法能够检测静默的交互失败，并防止损坏的GUI状态传播到后续评估。对11个可本地部署的LLM的实验揭示了各测试能力之间显著的性能差异，这证明了优化智能体设计的必要性。
+    大语言模型（LLM）驱动智能体的最新进展显著提升了软件修复的自动化水平。尽管最先进的LLM取得了出色的成果，主流LLM虽然成本更低，但由于可控性有限且长期进程管理能力较弱，在仓库级修复任务中往往表现不佳。我们提出了DUPLEX，一个端到端的仓库级修复智能体，采用双平面架构：监控平面负责停滞检测与上下文回退，工作平面则在独立上下文和受控通信下执行分阶段修复。在SWE-bench Verified基准上，DUPLEX使开源模型的修复准确率相比基线方法提升了10.0%。这些结果表明，智能体架构能够在不同规模的开源模型上显著提升仓库级修复性能。
 
-    arXiv:2611.35800v1 Announce Type: cross  Abstract: Executing natural language (NL) test cases directly on graphical user interfaces (GUIs) with large language model (LLM) agents can reduce the cost of developing and maintaining test scripts. However, existing approaches use relatively general-purpose agent architectures, limiting their ability to exploit differences between LLMs across testing capabilities. We address this limitation with a five-agent framework that decomposes GUI test execution into specialized agents and enables capability-specific LLM assignment based on measured performance for each task. To obtain reliable capability measurements, we introduce verified interaction with context replacement, which detects silent interaction failures and prevents corrupted GUI states from propagating to subsequent evaluations. Experiments with 11 locally deployable LLMs reveal substantial performance differences across capabilities, which supports the need for optimizing the agent as
+    arXiv:2611.40186v1 Announce Type: new  Abstract: Recent advances in large language model (LLM)-driven agents have significantly improved software repair automation. While state-of-the-art LLMs achieve strong results, mainstream LLMs are more affordable but often struggle with repo-level repair due to limited controllability and weak long-horizon progress management. We introduce \textsc{DUPLEX}, an end-to-end repo-level repair agent with a two-plane architecture: a Monitor Plane for stagnation detection and context backoff, and a Worker Plane for staged repair under independent contexts with controlled communication. On SWE-bench Verified, \textsc{DUPLEX} improves repair accuracy by 10.0\% over baseline methods with open-source models. These results demonstrate that agent architecture can substantially improve repo-level repair performance across open-source models of different scales.
     
-[^30]: RoboFACTS：一个面向仿真与硬件多机器人试验的声明式实验设计框架
+[^30]: 截图并非状态：面向GUI代理的事务性验证与编译
 
-    RoboFACTS: A Declarative Experiment Design Framework for Multi-Robot Trials in Simulation and on Hardware
+    Screenshots Are Not State: Transactional Verification and Compilation for GUI Agents
 
-    [https://arxiv.org/abs/2611.35798](https://arxiv.org/abs/2611.35798)
+    [https://arxiv.org/abs/2611.39728](https://arxiv.org/abs/2611.39728)
 
-    RoboFACTS是一个声明式实验设计框架，研究者只需声明实验因子与必录字段，框架即可自动规划缺失试验、检查试验前后的设置与记录，确保多机器人研究中只有真正按声明运行的试验才被计入结果，并同时适用于仿真和硬件环境。
+    提出CommitJIT运行时包装器，将GUI代理的验证从每个视觉步骤转移到状态变更和策略边界，通过预写saga日志、分级视觉验证和重放编译解决多步骤企业任务的静默失败问题。
 
     
 
-    多机器人研究的结果来自一系列试验，包括在仿真中和使用物理机器人进行的试验。每个试验的条件通常由人工跟踪记录，因此一个未按声明运行的试验仍可能被当作证据，并在无人察觉的情况下改变所报告的结果。我们提出了RoboFACTS（Factors、A Contract and checked Trials in Simulation and on hardware，即因子、契约以及经检查的仿真与硬件试验），这是一个声明式实验设计框架。研究者声明实验的因子、各因子的水平（取值组合），以及每次试验必须记录的字段。该框架会规划尚未完成的试验，在每次试验开始前检查实验设置、结束后检查记录内容，并且只统计通过检查的试验，无论是在仿真中还是在硬件上。我们使用ROS 2在四项研究中对该框架进行了评估，包括在我们实验室中使用四足机器人和小型无人机的实验，以及仿真实验。在实验室环境中，检查机制成功拒绝了软件已正常退出的试验，而如果统计这些试验将会（原文在此处截断）……
+    GUI代理在多步骤企业任务中仍然会静默失败：当表单从未提交、遗漏了必需的标签页或文件、崩溃后记录被重复创建、或违反了策略时，它们却报告任务已完成。在每一步之前添加视觉-语言批评器会因两个结构性原因而适得其反：较小的每步误报率会随任务步数的增加呈指数级累积，而且单个活动窗格的截图无法观察到屏幕外的标签页、已关闭的文件夹、后台文件或崩溃前已提交的先前写入。我们提出了CommitJIT，这是一个运行时包装器，将验证从每个视觉步骤转移到状态变更和策略边界处（K << T）。CommitJIT结合了快速的确定性提交前溯源、策略检查与预写saga日志记录、采用浏览器规范化本地4B视觉检查及与场景匹配的校准的分级事后写入验证阶梯，以及经过验证的重放编译，可在UI升级后进行修复。
 
-    arXiv:2611.35798v1 Announce Type: cross  Abstract: Results in multi-robot research come from trials, in simulation and with physical robots. The conditions of each trial are often tracked by hand, so a trial that did not run as declared can still count as evidence and change the reported result without anyone noticing. We present RoboFACTS (Factors, A Contract, and checked Trials in Simulation and on hardware), a declarative experiment design framework. The researcher declares the factors of an experiment, their levels, and the fields that every trial must record. The framework plans the trials that are still missing, checks the setup before each trial and the recording after it, and counts only the trials that pass, in simulation and on hardware. We evaluated it with ROS 2 in four studies, in our laboratory with a quadruped robot and small drones and in simulation. In the laboratory, the checks rejected trials whose software had exited normally, and counting them would have raised the
+    arXiv:2611.39728v1 Announce Type: new  Abstract: GUI agents still fail silently on multi-step enterprise tasks, reporting completion when a form was never submitted, a required tab or file was missed, a record was duplicated after a crash, or a policy was violated. Adding a vision-language critic before every step backfires for two structural reasons: small per-step false-positive rates compound exponentially with horizon length, and a single active-pane screenshot cannot observe off-screen tabs, closed folders, background files, or prior writes committed before a crash. We introduce CommitJIT, a runtime wrapper that moves verification from every visual step to state-mutating and policy boundaries (K << T). CommitJIT combines fast deterministic before-commit provenance, policy, and write-ahead saga logging with a graded post-write verification ladder, chrome-normalized local 4B visual checks with regime-matched calibration, and verified replay compilation that repairs across UI upgrade
     
-[^31]: WeaveMX：面向资产生成的结构化多智能体系统零代码编排
+[^31]: CSBench：评估计算机科学领域的项目级系统构建能力
 
-    WeaveMX: Zero-Code Orchestration of Structured Multi-Agent Systems for Asset Generation
+    CSBench: Evaluating Project-Level System Construction in Computer Science
 
-    [https://arxiv.org/abs/2611.35783](https://arxiv.org/abs/2611.35783)
+    [https://arxiv.org/abs/2611.39717](https://arxiv.org/abs/2611.39717)
 
-    WeaveMX提出了一种声明式编排层，通过在纯Markdown文件中以零代码方式定义结构化多智能体系统，实现了复杂数字资产生成中可预测、高可见性的多智能体协调执行。
+    CSBench是一个评估LLM编码智能体在计算机科学核心领域（如操作系统、编译器、数据库）项目级系统构建能力的基准，包含100个容器化专家精选任务，评估发现最强模型在系统类任务上仅获34.78%（远低于机器学习任务的94.44%），揭示了智能体在系统推理与构建知识上的持续短板。
 
     
 
-    单提示词的大语言模型（LLM）推理对自包含的查询效果良好，但生成复杂的多部件数字资产需要协调的多智能体系统（MAS）。现有工具面临两个方向的困境：以代码为中心的状态图需要繁重的工程工作和高昂的优化成本；开放式框架和单智能体循环虽然避免了这种成本，却存在运行不一致、交接信息丢失以及进度可见性差的问题。作为解决方案，本文提出了WeaveMX（Multi-agent eXecution，多智能体执行），一个面向智能体框架的声明式编排层，其主要贡献是能够在纯Markdown中以零代码方式定义结构化的多智能体系统。作者在部分预定义的Markdown文件中定义编排器和隔离的工作智能体，这些文件将自然语言指令与文件和参数端口配对，既可手工编写，也可根据简要说明自动生成。专用技能引导智能体遵循可预测的协议，同时通过程序化的模型上下文协议（MCP）……
+    尽管基于大语言模型（LLM）的编码智能体已发展到仓库级工程水平，现有基准测试主要聚焦于软件维护，忽视了系统构建这一基础能力。我们提出了CSBench，这是一个评估跨核心计算机科学领域（如操作系统、编译器、数据库）的项目级“规格说明到代码”实现能力的基准。CSBench包含100个由专家从顶尖大学课程作业中精心挑选的任务，并在容器化环境中运行。对9个最先进的LLM的评估显示出显著的性能差距：即使是最强的模型GPT-5.2，在机器学习任务上达到94.44%，但在广泛的系统类别上仅获得34.78%。我们的分析凸显了系统推理和构建知识方面持续存在的挑战：智能体往往在完成所有要求之前就停止工作，或无法利用执行反馈来识别并修复底层问题。这些发现使CSBench成为评估智能体系统构建能力的测试平台。
 
-    arXiv:2611.35783v1 Announce Type: new  Abstract: Single-prompt Large Language Model (LLM) inference works well for self-contained queries, but generating complex, multi-part digital assets requires coordinated multi-agent systems (MAS). Existing tools pull in two directions. Code-centric state graphs demand heavy engineering and costly optimization. Open-ended harnesses and single-agent loops avoid that cost, yet suffer from inconsistent runs, lossy handoffs, and poor visibility into progress. As a remedy, this paper presents WeaveMX (Multi-agent eXecution), a declarative orchestration layer for agent harnesses whose main contribution is the zero-code definition of structured MAS in plain Markdown. Authors define orchestrators and isolated workers in partially predefined Markdown files that pair natural-language instructions with file and parameter ports, written by hand or from a brief. Dedicated skills guide agents through a predictable protocol, while programmatic Model Context Prot
+    arXiv:2611.39717v1 Announce Type: new  Abstract: While LLM-based coding agents have advanced to repository-scale engineering, existing benchmarks predominantly focus on software maintenance, overlooking the foundational capability of system construction. We introduce CSBench, a benchmark evaluating project-level Spec-to-Code implementation across core computer science domains (e.g., OS, compilers, databases). CSBench features 100 expert-curated tasks from top-tier university assignments within containerized environments. Evaluating 9 state-of-the-art LLMs reveals a stark performance disparity: even the strongest model, GPT-5.2, achieves 94.44% on Machine Learning tasks but only 34.78% on the broad System category. Our analysis highlights persistent challenges in systemic reasoning and construction knowledge. Agents often stop before completing all requirements or fail to use execution feedback to identify and fix underlying problems. These findings motivate CSBench as a testbed for eva
     
-[^32]: GUITAR-Bench：基于合成缺陷的免预言遍历测试GUI智能体基准
+[^32]: GameSWE：在实时游戏运行时中评估编程智能体
 
-    GUITAR-Bench: Benchmarking GUI Agents for Oracle-Free Traversal Testing with Synthesized Defects
+    GameSWE: Evaluating Coding Agents in Live Game Runtimes
 
-    [https://arxiv.org/abs/2611.35635](https://arxiv.org/abs/2611.35635)
+    [https://arxiv.org/abs/2611.39516](https://arxiv.org/abs/2611.39516)
 
-    GUITAR-Bench是一个评估GUI智能体在免预言GUI遍历测试（自主探索应用并通过GUI交互发现和报告缺陷）方面能力的基准，并提出了新颖的缺陷合成流水线来支撑该评估。
+    GameSWE 首次提出在真实游戏运行时中（而非仅依赖仓库自身测试）评估编程智能体的基准，涵盖 12 款游戏、5 种语言的 150 个模组修复与构建任务，结果显示最佳智能体也仅能解决 69.0% 的任务，且在不同游戏间表现差异巨大。
 
     
 
-    随着基于大语言模型的编程智能体在生成可视化交互应用方面的能力不断增强，瓶颈正从代码生成转向验证。相应地，验证已超越代码级测试的范畴，因为许多缺陷只有通过GUI交互才会显现。这凸显了GUI遍历测试的必要性，即通过应用的图形用户界面进行探索并报告缺陷行为。凭借强大的视觉推理能力，由视觉语言模型（VLM）驱动的GUI智能体为这一任务提供了一种有前景的方法。然而，现有的GUI智能体基准要么评估带有任务指令的导航能力，要么评估在给定特定测试预言条件下的验证能力，而GUI遍历测试所需的能力在很大程度上未被测量。因此，我们提出了GUITAR-Bench，一个用于评估GUI智能体在该任务所需的高效探索和预言构建能力的基准。我们提出了一种新颖的缺陷合成流水线……（原文摘要在此截断）
+    编程智能体越来越多地在仓库级任务上进行评估，其更改由仓库自身的测试来判定。然而，许多软件实际运行在实时宿主程序之中，其正确性取决于运行时状态、生命周期事件以及随其一同加载的第三方组件。我们提出了 GameSWE，这是一个包含 150 个修复与构建任务的基准，这些任务基于 5 种编程语言、12 款热门游戏的开源模组构建。每个提交都会被编译，与其依赖的锁定版本第三方模组一同加载进真实游戏或其专用服务器中，并通过在实时运行时中执行的 fail-to-pass（由失败转为通过）与 pass-to-pass（保持通过）测试进行评判，全程不使用模拟或 LLM 评审。在七个前沿及开放权重模型中，表现最好的智能体解决了 69.0% 的任务，而三个模型则停留在 25.0% 或以下；即便是最优秀的智能体，其在不同游戏上的解决率也在 40.0% 至 93.3% 之间波动。我们的分析显示，70.0% 的未解决尝试以智能体……（原文在此处截断）
 
-    arXiv:2611.35635v1 Announce Type: new  Abstract: As LLM-based coding agents become increasingly capable of generating visual interactive applications, the bottleneck shifts from code generation to verification. Accordingly, verification moves beyond code-level tests, as many defects surface only through GUI interactions. This underscores the need for \emph{GUI traversal testing}, which explores applications through their GUIs and reports defective behaviors. With strong visual reasoning ability, VLM-powered GUI agents offer a promising approach to this task. However, existing GUI-agent benchmarks evaluate either navigation capability with task instructions or verification capability given specified test oracles, leaving the capabilities required for GUI traversal testing largely unmeasured. We therefore introduce GUITAR-Bench, a benchmark for evaluating GUI agents on the efficient exploration and oracle construction required by this task. We propose a novel defect synthesis pipeline de
+    arXiv:2611.39516v1 Announce Type: new  Abstract: Coding agents are increasingly evaluated on repository-level tasks, where a change is judged by the repository's own tests. Yet much software runs inside a live host program, where correctness depends on runtime state, lifecycle events, and third-party components loaded alongside it. We introduce GameSWE, a benchmark of 150 repair and construction tasks built from open-source mods for 12 popular games across five programming languages. Each submission is compiled, loaded into the real game or its dedicated server together with the pinned third-party mods it depends on, and judged by fail-to-pass and pass-to-pass tests executed in the live runtime, without mocks or LLM judges. Across seven frontier and open-weight models, the best agent resolves 69.0% of tasks while three models remain at or below 25.0%, and even the best agent's per-game rate ranges from 40.0% to 93.3%. Our analysis shows that 70.0% of unresolved attempts end with the ag
     
-[^33]: 交互式提示助手：面向智能体软件开发的即时需求澄清
+[^33]: 解法还是骨架？代码语言模型中的分布对齐与模式切换
 
-    Interactive Prompting Assistant: Just-in-Time Requirement Clarification for Agentic Software Development
+    Solution or Skeleton? Distributional Alignment and Mode Switching in Code Language Models
 
-    [https://arxiv.org/abs/2611.35585](https://arxiv.org/abs/2611.35585)
+    [https://arxiv.org/abs/2611.39436](https://arxiv.org/abs/2611.39436)
 
-    该论文提出了交互式提示助手（IPA），通过轻量级控制器逐词元监测提示词并判断何时调用大模型，在开发者撰写提示词的过程中即时提出需求澄清问题，从而提升基于LLM的智能体软件开发效果。
+    该论文发现代码语言模型会依据周围文档的体裁线索（如相邻函数的存根形式甚至文件路径中的单个词）来决定是补全真实代码还是输出延迟占位符（如pass），揭示了这一模式切换背后的分布式电路机制，并提出表示层面的干预方法来控制该行为。
 
     
 
-    随着基于大语言模型（LLM）的软件智能体日益根据自然语言需求自动生成代码，开发者不仅需要在编写代码方面获得帮助，还需要在撰写用于说明代码应实现功能的提示词方面获得帮助。我们提出了交互式提示助手，这是一个类似IDE的助手，能够在开发者仍在撰写问题描述时就提供即时的需求澄清。IPA持续观察不断演变的提示词，并在潜在的遗漏或不一致变得足够明显时，选择性地提出澄清问题。为了在不逐词元调用昂贵推理模型的情况下提供及时帮助，IPA将“何时验证”与“验证什么”分离开来：一个轻量级的交互控制器逐词元处理提示词，并学会对正在浮现的问题进行等待、跟踪或验证；只有当确有必要验证时，才会调用更大的推理模型来判断某个问题是否真实存在。
+    一个带有文档字符串和空函数体的Python函数签名，既可以开启一个解题文件，也可以是一个练习骨架文件。我们展示了代码语言模型会根据周围文档来解决这种歧义：当文档看起来像骨架时，模型会输出一个“延迟占位符”——\ph{}、`pass` 或 `raise NotImplementedError`——而不是实际代码。在24个开源模型中，相邻的函数可以决定这一选择：模型会精确复制其存根形式，而不是替换成另一种形式。当没有可复制的内容时，文件级文本充当体裁线索，仅仅改变路径中的一个词就会在全部23个可比较的模型上提高延迟行为。在真实的GitHub文件中，模型以文件自身的频率跟随骨架邻居，但同样的线索会将真实代码上的错误延迟从0.5%提高到7.1%。机制分析定位到了一个后期的注释-代码决策点和一个分布式的读取器-写入器电路。基于这一结构，我们引入了表示层面的干预方法，
 
-    arXiv:2611.35585v1 Announce Type: cross  Abstract: As LLM-based software agents increasingly generate code from natural-language requirements, developers need assistance not only in writing code, but also in writing the prompts that specify what the code should do. We introduce the Interactive Prompting Assistant (IPA), an IDE-like assistant that provides just-in-time requirement clarification while a developer is still composing a problem description. IPA continuously observes the evolving prompt and selectively surfaces clarification questions when potential omissions or inconsistencies become sufficiently evident. To provide timely assistance without invoking an expensive reasoning model at every token, IPA separates when to verify from what to ask. A lightweight interaction controller processes the prompt token by token and learns to Wait, Track, or Verify an emerging concern; a larger reasoning model is invoked only when verification is warranted to determine whether an issue is g
+    arXiv:2611.39436v1 Announce Type: cross  Abstract: A Python signature with a docstring and an empty body can open a solution file or an exercise skeleton. We show that code language models resolve this ambiguity from the surrounding document and, when it resembles a skeleton, emit a \emph{deferral opener}---\ph{}, \code{pass}, or \code{raise NotImplementedError}---instead of code. Across 24 open models, a neighbouring function can decide the choice: models copy its exact stub form rather than substitute another. With nothing to copy, file-level text acts as a genre cue, and changing one word in a path raises deferral on every one of 23 comparable models. In real GitHub files, models follow skeleton neighbours at the files' own rate, but the same cue raises false deferral on real code from $0.5\%$ to $7.1\%$. Mechanistic analyses locate a late comment--code decision and a distributed reader--writer circuit. Building on this structure, we introduce representation-level interventions that
     
-[^34]: 浏览器智能体能否检测无障碍问题？一个面向网页无障碍测试的交互感知基准
+[^34]: 软件可靠性增长模型的可执行审计：有效性、拟合形状与推断的极限
 
-    Can Browser Agents Detect Accessibility Issues? An Interaction-Aware Benchmark for Web Accessibility Testing
+    An Executable Audit of Software Reliability Growth Models: Validity, Fitted Shape, and Limits of Inference
 
-    [https://arxiv.org/abs/2611.35506](https://arxiv.org/abs/2611.35506)
+    [https://arxiv.org/abs/2611.39425](https://arxiv.org/abs/2611.39425)
 
-    提出 A11yDetectBench——一个基于 WebArena 和 Accessibility Insights for Web 构建的交互感知基准，用于评估浏览器智能体能否像人工审查一样准确报告网页无障碍问题、避免过度报告并覆盖指定的检查范围。
+    本文提出针对软件可靠性增长模型的可执行审计框架，将数学有效性、拟合均值形状与总体形状支持三个论断层次解耦，并在无需预期数量输入的前提下从校验见证中认证拐点数量与方向，性能显著优于基线方法。
 
     
 
-    自动化检查工具能够覆盖许多可通过程序化方式检测的违规项，但许多辅助检查和人工检查仍然需要对渲染后的页面状态进行检查、交互操作、目标识别，以及对照无障碍要求进行判断。然而，现有的浏览器智能体评估主要衡量一般性的任务完成情况，尚未回答智能体能否生成与人工审查相匹配的无障碍问题报告、能否避免过度报告，以及能否覆盖所要求的检查范围。我们提出了 A11yDetectBench，一个用于评估浏览器智能体无障碍问题报告能力的基准。该基准构建于 WebArena 可复现的 Web 应用环境之上，其评估类别和检查准则来源于开源工具 Accessibility Insights for Web——该工具的 Assessment 工作流组织了基于 WCAG 的人工检查。A11yDetectBench 将经过人工审核的无障碍记录转换为可执行的任务，这些任务固定了页面状态、目标范围和检查范围，并……
+    软件可靠性增长模型（SRGM）可能在数学上是有效的，其拟合均值呈现某种特定形状，但仍然无法为总体形状的论断提供支持。我们提出了一种可执行的审计方法，在显式有限时间范围内，针对三个现有的SRGM速率函数族，将这三个论断层次分离开来。其中，记录验证路径依据可信上下文检查语义与出处义务；证书路径则在无需预期数量输入的情况下，从经过校验的见证材料中推导出拐点数量及其方向。证书路径认证了174个可接受的合成输入中的169个，并对其余5个予以弃权，且所有认证结果均与独立参考一致。在一个冻结的突变语料库上，该审计拒绝了全部840条被参考标注为数学不一致的记录（四个基线方法合计仅拒绝646条），但保留了424条变更字段完整性遗漏。校准结果表明，正确分类一条拟合曲线并不意味着由此得出的推断（摘要原文在此处截断）
 
-    arXiv:2611.35506v1 Announce Type: new  Abstract: Automated checkers cover many programmatically detectable violations, but many assisted and manual checks still require rendered-state inspection, interaction, target identification, and judgment against accessibility requirements. Existing browser-agent evaluations, however, mainly measure general task completion, leaving open whether agents can produce accessibility issue reports that match human review, avoid over-reporting, and cover the requested scope. We introduce A11yDetectBench, a benchmark for evaluating browser agents on accessibility issue reporting. Built on WebArena's reproducible web-application environments, A11yDetectBench draws its Assessment categories and check guidelines from Accessibility Insights for Web, an open-source tool whose Assessment workflow organizes WCAG-based manual checks. It converts human-reviewed accessibility records into executable tasks that fix a page state, target scope, and check scope, and as
+    arXiv:2611.39425v1 Announce Type: new  Abstract: A software reliability growth model (SRGM) can be mathematically valid, have a fitted mean with a particular shape, and still leave the population shape unsupported. We present an executable audit that separates these three claim layers for three existing SRGM rate families on explicit finite horizons. A record-validation route checks semantic and provenance obligations against trusted context, and a certificate route derives inflection counts and orientations from checked witnesses without an expected-count input. The certificate route certifies 169 of 174 admissible synthetic inputs and abstains on five, with all certified results agreeing with an independent reference. On a frozen mutation corpus, the audit rejects all 840 reference-labeled mathematical-disagreement records (646 for four baselines combined) but retains 424 changed-field integrity misses. Calibration shows that correctly classifying a fitted curve does not make the inf
     
-[^35]: SWE-sweep：智能体能够自主发现并修复缺陷吗？
+[^35]: SA-UML：在UML中建模集成式安全架构
 
-    SWE-sweep: Can Agents Autonomously Find and Fix Bugs?
+    SA-UML: Modeling Integrated Security Architectures in UML
 
-    [https://arxiv.org/abs/2611.35250](https://arxiv.org/abs/2611.35250)
+    [https://arxiv.org/abs/2611.39270](https://arxiv.org/abs/2611.39270)
 
-    提出 SWE-sweep 基准测试，要求编码智能体在没有任何提示信息的情况下，自主发现并修复代码库中尽可能多的缺陷。
+    本文提出SA-UML这一UML扩展，通过构造型、标记值和约束将安全架构描述直接集成到整体软件架构描述中，案例研究与用户研究表明该方法可减少冗余与同步问题，且理解时间更短、实用性获得认可。
 
     
 
-    大多数现有的软件工程基准测试都是在具体、定义明确的任务上评估编码智能体，通常的做法是提供一个代码库以及用户报告的需要解决的问题。然而，随着用户将越来越广泛的任务成果委托给编码智能体，自然的下一步是让智能体不仅能够确定如何执行有用的工作，还要能够确定需要执行什么有用的工作。受托管理代码库的智能体应该能够自行判断哪里出了问题、哪些问题重要，以及如何在问题被报告之前解决它们。我们提出了 SWE-sweep，一个面向这种开放式设定的基准测试。给定一个包含许多并发缺陷且没有任何关于其性质或位置信息的代码库，智能体必须自主地发现并修复尽可能多的缺陷。对于每个代码仓库，我们收集真实的 GitHub issue-pull request 配对，然后找出一个缺陷数量达到最大值的单一提交点。每次修复…
+    将安全架构描述（SAD）与整体架构描述（AD）分开维护可能会引入冗余和同步问题。现有的安全建模方法通常只针对特定的安全方面、领域或分析任务，而非通过设计将SAD集成到AD中。本文提出了安全架构UML扩展（SA-UML），它能够在整体AD内建模集成式的SAD。SA-UML通过UML构造型、标记值和约束在整体架构描述中表示安全概念及其架构关系。我们通过一个案例研究对该方法进行了演示，对一个虚构的文档门户的结构视图和行为视图进行建模。一项探索性问卷研究（n = 27）考察了参与者如何解读预定义的组件图。记录显示，在SA-UML条件下页面级完成时间更短，且参与者认为该方法是有用的，而……
 
-    arXiv:2611.35250v1 Announce Type: cross  Abstract: Most existing software engineering benchmarks evaluate coding agents on concrete, well-specified tasks, commonly by providing a codebase together with a user-reported issue to resolve. However, as users delegate increasingly broad outcomes to coding agents, the natural next step is for agents to determine not only how to perform useful work, but also what useful work needs to be done. An agent entrusted with a repository should be able to decide what is broken, which problems matter, and how to solve them before they are reported.   We introduce SWE-sweep, a benchmark for this open-ended setting. Given a codebase containing many concurrent bugs and no information about their nature or location, an agent must autonomously discover and fix as many bugs as possible. For each repository, we collect real GitHub issue-pull request pairs, then identify a single commit where the maximum number of bugs are present at the same time. Each repair 
+    arXiv:2611.39270v1 Announce Type: cross  Abstract: Maintaining a security architecture description (SAD) separately from the overall architecture description (AD) can introduce redundancies and synchronization problems. Existing security modeling approaches typically address specific security aspects, domains, or analysis tasks rather than integrating SADs into ADs by design. This paper presents the Security Architecture UML profile (SA-UML), which enables modeling integrated SADs within ADs. SA-UML represents security concepts and their architectural relationships through UML stereotypes, tagged values, and constraints within the overall AD. We demonstrate it in a case study modeling structural and behavioral views of a fictional document portal. An exploratory questionnaire study (n = 27) examines how participants interpret predefined component diagrams. Recorded page-level completion times were shorter in the SA-UML condition, and participants perceived the approach as useful, while
     
-[^36]: 语言模型还需要编译器吗？可执行文件的直接编辑与解码瓶颈
+[^36]: Screen2Bench：从屏幕录制到忠实且可验证的计算机使用基准
 
-    Do Language Models Still Need the Compiler? Direct Editing of Executables and the Decoding Bottleneck
+    Screen2Bench: From Screen Recordings to Faithful and Verifiable Computer-Use Benchmarks
 
-    [https://arxiv.org/abs/2611.35246](https://arxiv.org/abs/2611.35246)
+    [https://arxiv.org/abs/2611.39246](https://arxiv.org/abs/2611.39246)
 
-    该研究让六个语言模型在无源代码的情况下直接编辑AArch64可执行文件的二进制位，发现各模型成功率差异悬殊（5%–98%），反汇编列表能显著提升成功率，而输出长度限制构成的解码瓶颈是关键制约因素。
+    提出了Screen2Bench——一个基于Claude Code插件的多智能体编排器，能够从屏幕录制中自动重建交互式环境并生成带可执行验证器的评估任务，从而构建忠实且可验证的计算机使用基准。
 
     
 
-    背景：软件有时必须在没有源代码的情况下进行修改——源代码可能已丢失、无法重新构建或属于第三方。此时维护意味着对可执行文件打补丁，而语言模型可以自己完成这种修改。研究目标：测量语言模型通过直接编辑二进制位来改变小型可执行文件行为的频率，分别在有/无源代码和反汇编列表的条件下进行，并分析失败的运行在何处出错。方法：六个模型接收一个约1.5千字节、以二进制位形式表示的AArch64可执行文件和一个简短的修改请求。每个模型只回答一次，不使用工具，且受输出长度限制，直接对二进制位进行修改；随后通过隐藏测试运行被修改的文件。在100多个任务和6,000次运行中，提示词在源代码信息的有无以及是否附加反汇编列表方面有所变化。结果：仅提供二进制位时，各模型的解决率为5%到98%。反汇编列表提高了五个模型的解决运行数（McNemar检验，校正后p < 0.001），并使DeepSee[k的表现]……
+    在真实环境中评估计算机使用智能体具有挑战性，尤其是在医疗保健领域，因为对专有应用程序的访问通常受到限制。屏幕录制为构建计算机使用基准提供了一种实用的替代方案，无需直接访问这些应用程序。我们提出了Screen2Bench，一个以Claude Code插件形式实现的多智能体编排器，它通过重建交互式环境并生成带有可执行验证器的评估任务，从屏幕录制中自动构建计算机使用基准。Screen2Bench协调多个专业化智能体来重建录制的界面、独立评估其保真度，并针对正确与错误的任务执行来验证任务验证器的有效性。为了系统地评估所生成基准的质量，我们使用多个指标评估环境保真度和任务质量，并引入了两个新度量：任务偏好，它评……（原文摘要在此处截断）
 
-    arXiv:2611.35246v1 Announce Type: new  Abstract: Context: Software must sometimes be changed without its source code, which is lost, cannot be rebuilt or belongs to a third party. Maintenance then means patching the executable, and a language model could make that edit itself.   Objectives: To measure how often language models change the behaviour of a small executable by editing its bits, with and without source code and a disassembler listing, and where failed runs fail.   Methods: Six models receive an AArch64 executable of about 1.5 kilobytes, written as bits, and a short change request. Each answers once, without tools and under an output limit, with edits on the bits; hidden tests run the edited file. Over 100 tasks and 6,000 runs, the prompt varies in source information and in whether it adds a disassembler listing.   Results: With the bits only, the models solve 5 to 98 percent. The listing raises the runs solved for five models (McNemar, adjusted $p < 0.001$) and takes DeepSee
+    arXiv:2611.39246v1 Announce Type: cross  Abstract: Evaluating computer-use agents in realistic environments is challenging, particularly in healthcare, where access to proprietary applications is often restricted. Screen recordings offer a practical alternative for constructing computer-use benchmarks without direct access to these applications. We present Screen2Bench, a multi-agent orchestrator implemented as a Claude Code plugin that automatically constructs computer-use benchmarks from screen recordings by reconstructing interactive environments and generating evaluation tasks with executable verifiers. Screen2Bench coordinates specialized agents to reconstruct recorded interfaces, independently assess their fidelity, and validate task verifiers against correct and incorrect task executions. To systematically assess the quality of the resulting benchmarks, we evaluate environment fidelity and task quality using multiple metrics and introduce two measures: task preference, which ass
     
-[^37]: CephMaestro：一种面向自然语言Ceph存储管理的安全门控AI智能体
+[^37]: 解释和修复为LLM代码审查带来了什么？在经过审计基准上的复制研究
 
-    CephMaestro: A Safety-Gated AI Agent for Natural-Language Ceph Storage Management
+    What Do Explanations and Fixes Add to LLM Code Review? A Replication on Audited Benchmarks
 
-    [https://arxiv.org/abs/2611.35236](https://arxiv.org/abs/2611.35236)
+    [https://arxiv.org/abs/2611.39209](https://arxiv.org/abs/2611.39209)
 
-    本文提出CephMaestro，一个安全门控的AI智能体，通过将LLM驱动的意图理解与工作流规划同确定性的执行控制相分离，实现了安全可靠的自然语言Ceph存储集群管理。
+    本研究复制了“要求LLM解释并修复代码会增加对正确程序的误拒”这一实验，发现误拒率增幅（5.4个百分点）小于原始研究，并通过审计暴露了基准验证代码未调用断言及程序标签存在缺陷等问题。
 
     
 
-    管理Ceph存储集群极具挑战性，因为操作员必须综合考虑OSD、归置组、存储池、CRUSH拓扑以及恢复行为等相互作用的子系统，而且许多任务需要多步骤诊断和仔细的验证。大型语言模型（LLM）可以通过自然语言管理来减轻这一负担，但存在两个挑战：其一，存储管理是安全攸关的，错误的操作可能导致服务中断、数据丢失、恢复风暴或严重的客户端I/O干扰；其二，大型专有LLM对于交互式操作来说成本高昂且速度缓慢，这促使人们设计能够与更小的开源模型协同工作的方案。本文提出了CephMaestro，一种用于自然语言Ceph存储管理的安全门控AI智能体。CephMaestro利用LLM来解读操作员意图、选择工具并构建工作流，同时将模型驱动的规划与确定性的执行控制相分离。它提供了112
+    Jin 和 Chen 在《Automated Software Engineering》上报告称，要求语言模型解释并修复代码会导致它们拒绝更多本正确的程序。我们使用六个模型审查简短的 Python 和 Java 程序，复制了该研究。在经过审计的基准上，要求提供解释和修复相比仅给出判定会使错误拒绝率提高 5.4 个百分点，其 95% 置信区间包含了我们预先设定为具有实际重要意义的五点增幅。该增幅小于原始研究。使用原始评分方式，我们的审查者在“解释并修复”提示下拒绝了 20.3% 被标记为正确的程序，而我们根据原始结果计算的平均值为 60.7%。审计发现，已发布的验证代码从未调用 Mostly Basic Programming Problems 基准中的断言。随后的反例暴露了 79 个已通过标签审计的程序中存在缺陷。在敏感性分析中……（摘要原文在此处截断）
 
-    arXiv:2611.35236v1 Announce Type: cross  Abstract: Managing Ceph storage clusters is challenging because operators must reason across interacting subsystems such as OSDs, placement groups, pools, CRUSH topology, and recovery behavior, and many tasks require multi-step diagnosis and careful verification. Large language models (LLMs) could reduce this burden through natural-language management, but two challenges arise. First, storage management is safety-critical: incorrect actions can cause outages, data loss, recovery storms, or severe client-I/O disruption. Second, large proprietary LLMs are expensive and slow for interactive operations, motivating designs that work with smaller open-source models.   This paper presents CephMaestro, a safety-gated AI agent for natural-language Ceph storage management. CephMaestro uses an LLM to interpret operator intent, select tools, and construct workflows, while separating model-driven planning from deterministic execution control. It exposes 112 
+    arXiv:2611.39209v1 Announce Type: new  Abstract: Jin and Chen reported in Automated Software Engineering that asking language models to explain and fix code led them to reject substantially more correct programs. We replicated the study with six models reviewing short Python and Java programs. On the audited benchmarks, asking for an explanation and a fix raised false rejection by 5.4 percentage points over a verdict alone; its 95% interval includes the five-point increase we had specified as practically important. The increase was smaller than in the original study. Using the original scoring, our reviewers rejected 20.3% of programs labelled correct under the explain-and-fix prompt, compared with our average of 60.7% from the original results. The audit found that the released verification code never called the assertions in the Mostly Basic Programming Problems benchmark. Subsequent counterexamples exposed defects in 79 programs that had passed the label audit. In a sensitivity anal
     
-[^38]: 基于可执行模型的火星样本回收直升机空中模式指挥器设计
+[^38]: 修复模型上下文协议软件：修复模式、基准测试与智能体评估
 
-    Mars Sample Recovery Helicopter Aerial Mode Commander Design Using Executable Models
+    Repairing Model Context Protocol Software: Fix Patterns, Benchmark, and Agent Evaluation
 
-    [https://arxiv.org/abs/2611.35189](https://arxiv.org/abs/2611.35189)
+    [https://arxiv.org/abs/2611.39113](https://arxiv.org/abs/2611.39113)
 
-    本文提出利用可执行的行为模型设计火星样本回收直升机的空中模式指挥器，实现了飞行系统描述与飞行软件实现的一致性集成、意外行为的早期检测以及基于仿真的行为完整性验证。
+    本文基于221个真实修复案例归纳出MCP软件的10类修复组别与60种操作模式，并构建了包含60个真实修复任务的MCP-RepairBench基准，其MCP感知修复智能体借助评估器反馈在三次尝试内解决了41个任务。
 
     
 
-    本文探讨了在样本回收直升机（SRH）任务概念的空中飞行模式指挥器中应用行为建模的案例研究。该直升机任务概念旨在作为计划中的火星样本返回（MSR）任务的一部分，负责取回样本管并将其运送至样本回收着陆器（SRL）。我们特别描述了基于模型的系统工程与可执行系统建模的应用，用于描述直升机空中模式指挥器的行为。在此背景下，描述性模型和行为模型被用于：1）在飞行系统描述与飞行软件实现之间提供一致性和更紧密的集成；2）通过跟踪不同任务场景下的系统状态，实现对任何意外或不良行为的早期检测；3）通过仿真验证行为描述的全面性。系统模型的执行使得能够对系统进行动态评估。
+    模型上下文协议（MCP）服务器将语言模型连接到外部工具和服务。已有研究刻画了MCP服务器在何处容易出错，但对于开发者如何修复它们，以及自动化系统能否很好地完成这些修复，人们知之甚少。我们分析了221个已验证修复的问题，并通过独立的开放编码和亲和图方法，将其中197个修复归类为10个修复组别和60种操作模式。修复通常中位数改变两个文件和59行代码。不同修复组别之间的补丁结构存在差异，但我们发现修复时机方面没有显著差异。基于另一组缺陷报告语料，我们构建了MCP-RepairBench，这是一个包含来自25个代码库的60个真实修复任务的基准，具有固定的缺陷版本与修复版本、行为评估器以及可复现的离线环境。一个具备评估器反馈的MCP感知修复智能体在首次尝试中解决了34个任务，在三次尝试内解决了41个任务，相比之下基线分别为18个和……（摘要在此处截断）
 
-    arXiv:2611.35189v1 Announce Type: new  Abstract: This paper explores a case study of the use of behavioral modeling in a mode commander for aerial flight of a Sample Recovery Helicopter (SRH) mission concept that was designed to retrieve and deliver sample tubes to the Sample Retrieval Lander (SRL) as a part of the planned Mars Sample Return (MSR) mission. In particular, we describe the application of model-based systems engineering with executable system modeling for describing the behavior of the Aerial Mode Commander of the helicopter. Descriptive and behavioral models are used in this context to: 1) provide consistency and tighter integration between flight system description and flight software implementation, 2) enable early detection of any unexpected/undesired behavior by tracking the system states for different mission scenarios, 3) qualify the comprehensiveness of the behavioral descriptions via simulations. The execution of the system model enabled the dynamic evaluation of 
+    arXiv:2611.39113v1 Announce Type: cross  Abstract: Model Context Protocol (MCP) servers connect language models to external tools and services. Prior work has characterized where MCP servers fail, but less is known about how developers repair them or how well automated systems can perform these repairs. We analyze 221 issues with verified fixes and classify 197 of those repairs into 10 repair groups and 60 action patterns using independent open coding and affinity diagramming. Fixes change a median of two files and 59 lines. Patch structure differs across repair groups, but we find no significant differences in repair timing. From a separate corpus of bug reports, we construct MCP-RepairBench, a benchmark of 60 real repair tasks from 25 repositories with pinned buggy and fixed revisions, behavioral evaluators, and reproducible offline environments. An MCP-aware repair agent with evaluator feedback resolves 34 tasks on the first attempt and 41 within three attempts, compared with 18 and
     
-[^39]: 在代码之前捕获设计意图
+[^39]: 字符串插值对程序可读性与理解影响的实证研究
 
-    Capturing Design Intent Before The Code
+    An Empirical Study on the Impact of String Interpolation on Program Readability and Comprehension
 
-    [https://arxiv.org/abs/2611.35056](https://arxiv.org/abs/2611.35056)
+    [https://arxiv.org/abs/2611.39048](https://arxiv.org/abs/2611.39048)
 
-    该论文提出了Sdlicit——一个基于知识的多智能体框架，通过将非结构化客户需求转化为结构化的工程工件并在设计阶段强制实现工件间的可追溯性，弥合了架构意图与代码实现之间的脱节。
+    通过314名参与者的随机对照实验发现，使用字符串插值完成任务的速度显著快于字符串拼接，尤其在复杂表达式场景下，表明插值有助于提升程序的可读性与理解效率。
 
     
 
-    生成式AI正在变革软件开发，但其对早期工程实践的影响仍然有限，这导致架构意图与实现之间的脱节日益加剧。为此，本研究提出了Sdlicit，一个基于知识的多智能体框架，旨在设计阶段强制实现软件工程工件之间的可追溯性。该系统与Visual Studio Code集成，并通过模型上下文协议（MCP）暴露接口，支持将非结构化的客户需求简报转化为结构化的工作说明书、软件需求规格说明、架构决策以及可通过解析器验证的Gherkin场景。评估表明，基于LightRAG的工程标准知识检索实现了高检索可靠性，RAGAS忠实度得分达到0.974。此外，通过在构建过程中维护工件之间的关系，Sdlicit生成依赖关系……
+    字面字符串插值使开发者能够在字符串中嵌入变量、表达式和函数调用（例如 f"Hello, {name}!"），从而减少对显式字符串拼接的需求。尽管字符串插值通常被认为比拼接更简洁、更具表现力，但其对程序可读性和理解的影响仍未得到充分研究。我们报告了一项采用被试内重复测量设计的随机对照实验，其中314名具有编程经验的参与者（主要通过某大学计算机科学系和LinkedIn招募）在两种条件下（拼接与插值）完成了随机化的编程任务。一个自主开发的工具自动记录了完成时间和回答正确性。参与者在拼接任务上花费的时间更长，尤其是在处理复杂表达式时。重复测量方差分析显示，任务类别对完成时间存在显著的主效应，F(1, 5026) = 92.35，p …
 
-    arXiv:2611.35056v1 Announce Type: cross  Abstract: Generative AI is transforming software development, but its impact on early stage engineering practices remains limited. This contributes to a growing disconnect between architectural intent and implementation. To this end, this research introduces Sdlicit as a knowledge-grounded multi-agent framework designed to enforce traceability across software engineering artifacts throughout the design phase. Integrated with Visual Studio Code and exposed through the Model Context Protocol (MCP), the system supports the transformation of unstructured client briefs into structured Statements of Work, Software Requirements Specifications, architecture decisions, and parser valid Gherkin scenarios. The evaluation shows that LightRAG-based grounding over engineering standards achieves high retrieval reliability, yielding a RAGAS faithfulness score of 0.974. Moreover, by maintaining artifact relationships by construction, Sdlicit produces dependency 
+    arXiv:2611.39048v1 Announce Type: new  Abstract: Literal string interpolation lets developers embed variables, expressions, and function calls within strings (e.g., f"Hello, {name}!"), reducing the need for explicit concatenation. Although often considered more concise and expressive than concatenation, its effect on program readability and comprehension remains underexplored. We report a randomized controlled experiment with a within-subjects repeated-measures design in which 314 participants with prior programming experience, recruited mainly through a university computer science department and LinkedIn, completed randomized programming tasks under two conditions: concatenation and interpolation. A custom-built tool automatically recorded completion time and response correctness. Participants took longer on concatenation tasks, particularly for complex expressions. A repeated-measures ANOVA revealed a significant main effect of task category on completion time, F(1, 5026) = 92.35, p 
     
-[^40]: 从助手到智能体：理解基于大语言模型的渗透测试系统中的失败
+[^40]: 除软件之外的一切：稳定的行为保持、缺失的功能与整合的代价——一项探索性案例研究与实验
 
-    From Assistant to Agent: Understanding Failures in LLM-Based Systems for Penetration Testing
+    Everything but the Software: Stable Retention, Missing Features and the Cost of Consolidation. An Exploratory Case Study and Experiment
 
-    [https://arxiv.org/abs/2611.35039](https://arxiv.org/abs/2611.35039)
+    [https://arxiv.org/abs/2611.38898](https://arxiv.org/abs/2611.38898)
 
-    该论文构建了包含20个已知CVE漏洞利用任务的可控基准，通过人工审计360条完整执行轨迹发现，LLM渗透测试系统报告的132次成功中仅69次经得起基于证据的验证，且最佳配置在三次尝试内也只解决50%的任务，从而揭示了当前系统真实能力边界与表面表现之间的巨大差距。
+    该研究通过控制实验发现，多智能体依次开发的各功能行为大多能被稳定保留（315次运行中仅出现1次回归），但对代码进行整合所带来的测试覆盖率提升微乎其微（仅1.19个百分点），远低于预先设定的十个百分点目标。
 
     
 
-    大语言模型（LLM）催生了新一代渗透测试系统，但其实际能力边界仍鲜为人知。现有评估往往强调成功的端到端案例或总体完成率，而对中间的漏洞利用进展、失败过程以及所报告成功的有效性缺乏充分检验。我们构建了一个包含20个已知CVE漏洞利用任务的可控基准，每个任务都有明确目标、参考漏洞利用里程碑以及基于证据的成功标准。我们在两个骨干模型上评估了三个代表性系统，人工审计了360条完整的执行轨迹，以验证结果并测量中间进展。这些系统报告了132次成功，但只有69次符合标准。即使是最佳配置，在三次尝试内也仅能解决50%的任务。为了解释这些结果，我们追踪了漏洞利用尝试在何处停滞。
+    我花费数周时间与智能体反复细化需求，随后让我创建的一个协调者智能体管理一群负责研究、构建并验证产品代码的智能体。在五天内完成47个任务之后，各项检查全部通过，但我却无法登录系统。每个功能究竟为下一个功能留下了什么？我们在五个实验组中测试了三种模型，每个组合进行21次运行；每次运行需在接到一项被预先扣留的变更请求之前依次构建十个Python功能，并在每一步之后接受隐藏测试。先前功能的行为在很大程度上得到了保留：315次运行中仅有1次以未解决的回归问题告终；工作流重放显示，在626个可评估的数据包（每个数据包对应某一端点处的一次运行）中，未发现任何有据可查的功能损失。代码整合确实消除了复杂度热点，但其相对于更长会话的覆盖率增益仅为1.19个百分点（条件95%区间[0.10, 2.22]）；对照条件距离预设的十个百分点目标仅留有3.04个百分点的上限空间。主要的失败集中在……
 
-    arXiv:2611.35039v1 Announce Type: cross  Abstract: Large language models (LLMs) have enabled a new generation of systems for penetration testing, yet their practical capability boundaries remain poorly understood. Existing evaluations often emphasize successful end-to-end cases or aggregate completion rates, leaving intermediate exploit progress, failure processes, and the validity of reported successes insufficiently examined. We construct a controlled benchmark of 20 known-CVE exploitation tasks, each with explicit objectives, reference exploit milestones, and evidence-based success criteria. We evaluate three representative systems across two backbone models, manually auditing 360 complete execution trajectories to verify outcomes and measure intermediate progress.   The systems report 132 successes, while only 69 satisfy the criteria. Even the best configuration solves just 50\% of tasks within three attempts. To explain these outcomes, we trace where exploitation attempts stall an
+    arXiv:2611.38898v1 Announce Type: new  Abstract: I spent weeks refining requirements with agents before asking a coordinator agent I had created to manage a "herd" of agents researching, building and verifying the product's code. After 47 completed issues in five days, checks were passing, but I could not sign in. What does each feature leave for the next one? We tested three models across five arms with 21 runs per cell, each building ten Python features before a withheld change request, with hidden tests after each step. Earlier behaviour was largely preserved: one of 315 runs ended with an open regression, and workflow replay found no witnessed losses in 626 evaluable packets, each representing one run at one endpoint. Consolidation removed complexity hotspots, but its coverage gain over longer sessions was 1.19 percentage points (conditional 95% interval [0.10, 2.22]); the controls left only a 3.04-point ceiling against the pre-specified ten-point target. The main failures concerne
     
-[^41]: VULNSEER：面向漏洞依赖利用载荷合成的逐层漏洞利用状态重表达方法
+[^41]: MockMaster：如何为你的朋友与服务自动生成 Mock（模拟）
 
-    VULNSEER: Layer-Wise Exploit State Re-expression for Vulnerable-Dependency Exploit Payload Synthesis
+    MockMaster: How to Automock Your Friends and Services
 
-    [https://arxiv.org/abs/2611.35036](https://arxiv.org/abs/2611.35036)
+    [https://arxiv.org/abs/2611.38887](https://arxiv.org/abs/2611.38887)
 
-    VULNSEER 提出了一种由大语言模型引导的逐层漏洞利用状态重表达框架，通过将漏洞触发条件逐层转化为调用者可控状态来合成漏洞依赖的利用载荷，从而准确判定 Java 客户端项目的真实可利用性。
+    MockMaster 通过将 LLM 智能体与符号技术相结合，能够根据 API 规范自动为云 API 和基于服务的应用生成 Mock，从而免除开发者手工编写 Mock 的负担。
 
     
 
-    现代 Java 应用广泛复用第三方库，但漏洞依赖的存在或可达并不一定意味着客户端项目真正可被利用。判定可利用性需要合成一个入口侧载荷，将项目侧入口函数驱动至漏洞库中的汇聚点，并满足特定于该漏洞的判定条件。现有的测试迁移、状态模拟和定向模糊测试技术在较长的客户端到库调用链上效果不佳，因为漏洞触发条件往往由不同层级中调用者可控的不同状态来表示，并受链外构造或传播逻辑的支配。我们提出 VULNSEER，一个由大语言模型引导的、面向漏洞依赖利用载荷合成的漏洞利用状态重表达框架。VULNSEER 从库侧利用草图推导出汇聚点级需求，并从漏洞触发出发反向推断各层级的利用目标……
+    现代云应用由通过 API 相互通信的独立组件构建而成。测试这些应用极具挑战性，因为其组件可能难以部署、归属于其他团队，或具有干扰测试的副作用。因此，开发者会借助 Mock（模拟）来模拟这类组件。然而，手工编写的 Mock 十分脆弱、维护成本高昂、容易出错，且通常只能覆盖一小部分可能的行为；依赖它们会让开发者陷入测试版的正则表达式著名格言：“我遇到了一个测试问题，于是写了一个 Mock，现在我有两个问题了。” 我们提出了 MockMaster，一个能够根据云 API 与基于服务的应用的 API 规范自动生成 Mock 的系统。MockMaster 将 LLM 智能体与符号技术相结合，免除了开发者手工实现 Mock 的需要。MockMaster 可以在重复执行测试的同时……（原文摘要在此处截断）
 
-    arXiv:2611.35036v1 Announce Type: cross  Abstract: Modern Java applications widely reuse third-party libraries, but the presence or reachability of a vulnerable dependency does not necessarily imply that the client project is exploitable. Determining exploitability requires synthesizing an entry-side payload that drives a project-side entry function to a vulnerable library sink and satisfies the vulnerability-specific oracle. Existing test migration, state mimicry, and directed fuzzing techniques become less effective on long client-to-library call chains because the vulnerability-triggering condition is often represented by different caller-controllable states across layers and governed by off-chain construction or propagation logic. We present VULNSEER, an LLM-guided exploit state re-expression framework for vulnerable-dependency exploit payload synthesis. VULNSEER derives a sink-level requirement from a library-side exploit sketch, infers layer-wise exploit goals backward from the v
+    arXiv:2611.38887v1 Announce Type: new  Abstract: Modern cloud applications are built from independent components that communicate over APIs. Testing these applications is challenging because their components may be difficult to deploy, be owned by other teams, or have test-disrupting side-effects. Developers therefore turn to mocks to simulate such components. Manually written mocks are, however, brittle, costly to maintain, prone to errors, and typically cover only a small fraction of possible behaviors; relying on them confronts developers with the testing version of the infamous regular-expression adage: "I had a testing problem, so I wrote a mock. Now I have two problems."   We present MockMaster, a system that automatically generates mocks for cloud APIs and service-based applications from their API specifications. MockMaster combines LLM agents with symbolic techniques, eliminating the need for developers to implement mocks by hand. MockMaster can repeatedly execute a test while 
     
-[^42]: 基于智能体的安全Rust绑定健全性漏洞发现
+[^42]: 缺陷定位中文件级命中掩盖了什么：路径、函数与修复
 
-    Agentic Discovery of Soundness Bugs in Safe Rust Bindings
+    What File-Level Hits Hide in Bug Localization: Paths, Functions, and Repair
 
-    [https://arxiv.org/abs/2611.31813](https://arxiv.org/abs/2611.31813)
+    [https://arxiv.org/abs/2611.38872](https://arxiv.org/abs/2611.38872)
 
-    本文提出将LLM智能体作为Rust安全封装接口的审计员来发现健全性漏洞，定义了此类接口缺陷的分类体系，并通过真实crate的重复审计实验发现：智能体能自发找到未定义行为和与底层库的偏差，却难以发现不完整的不安全契约。
+    该论文通过路径扰动实验揭示，文件级缺陷定位的成功往往依赖文件名等表面线索而非真实代码证据，这种虚幻的命中进一步导致函数定位失败并削弱下游自动修复效果。
 
     
 
-    Rust crate 将不安全代码（例如对 C 或 C++ 库的调用、系统调用）封装在必须维护 Rust 不变量的安全接口之后。如果接口对其底层代码的某条规则约束得过于宽松，用纯安全 Rust 编写的程序就可能引发未定义行为。静态分析器和模糊测试工具受限于固定的模式或其实际执行的路径。我们提出将 LLM 智能体用作这些接口的审计员，并研究其审计效果。我们首先为此类接口的缺陷定义了一个分类体系，包括未定义行为、与被封装库的偏差，以及不完整的不安全契约。随后，我们通过闭源模型 Claude Opus 5.5 和开源模型 DeepSeek V4.1 Flash 对一个真实世界 crate 进行重复审计，测量了智能体能发现哪些类别的缺陷、它们的缺陷分类能力如何，以及哪些因素能促使它们发现更多缺陷。结果表明，智能体在无提示的情况下就能发现前两类缺陷，但即使在明确要求下也很少发现不完整的不安全契约。（摘要原文在此处截断）
+    当缺陷定位器将包含参考变更的文件排在首位时，基准测试会记录一次成功。然而对于开发者或修复智能体而言，仅仅找到该文件仍留下许多未决问题：是什么证据驱动了这一选择、哪个函数需要修改，以及这能否导向一个有效的修复。本研究在保持问题报告、候选文件池和简短代码预览不变的前提下，仅改变显示路径——替换为不透明的标识符或来自无关仓库的看似合理的名称——从而将命名线索与代码使用区分开来。实验发现，使用和不使用代码预览训练的重排序器在原始路径上得分相近，但一旦文件名消失，两者表现便急剧分化；而且在代码仍然可见的情况下，看似合理的错误路径会误导依赖代码可见性的重排序器。对于搜索并打开完整文件的定位器，不透明路径同样导致分化：以路径为先的流水线崩溃，部分使用工具的系统性能急剧下降，而另一些则保持稳定。在下游任务中，文件级命中经常在名称与摘要模式下错过真正被修改的函数……
 
-    arXiv:2611.31813v1 Announce Type: cross  Abstract: Rust crates confine unsafe code, such as calls into C or C++ libraries or system calls, behind safe interfaces that must uphold Rust's invariants. If an interface encodes one rule of the code beneath it too weakly, a program written in purely safe Rust can cause undefined behavior. Static analyzers and fuzzers are bound to fixed patterns or to the paths they execute. We propose LLM agents as auditors of these interfaces, and study how well they do it.   We first define a taxonomy of the defects of such interfaces, including undefined behavior, divergences from the wrapped library, and incomplete unsafe contracts. We then measure, in repeated audits of a real-world crate by a closed and an open model, Claude Opus 5.5 and DeepSeek V4.1 Flash, which defect classes agents find, how well they triage them, and what makes them find more. Agents find the first two classes unprompted, but find few incomplete contracts even when asked. Their fin
+    arXiv:2611.38872v1 Announce Type: cross  Abstract: When a bug localizer ranks a reference-changed file first, benchmarks record a success. For a developer or repair agent, however, finding that file leaves open what evidence drove the choice, which function needs to change, and whether it leads to a working fix. Changing only displayed paths - to opaque identifiers or plausible names from unrelated repositories - while holding issue reports, candidate pools, and short code previews fixed separates naming cues from code use. Rerankers trained with and without code previews score alike on original paths yet diverge sharply once names vanish, and plausible wrong paths redirect code-visible rerankers while code stays in view. Localizers that search and open complete files also diverge under opaque paths: a path-first pipeline collapses and some tool-using systems drop sharply, whereas another holds steady. Downstream, file hits routinely miss the changed function under name-and-summary sco
     
-[^43]: sudo L7：编程智能体能像资深工程师一样工作吗？
+[^43]: 基于数据流对齐与难负样本挖掘的GraphCodeBERT跨语言代码克隆检索
 
-    sudo L7: Can Coding Agents Act Like Staff Engineers?
+    GraphCodeBERT for Cross-Language Code Clone Retrieval through Data-Flow Alignment and Hard-Negative Mining
 
-    [https://arxiv.org/abs/2611.30517](https://arxiv.org/abs/2611.30517)
+    [https://arxiv.org/abs/2611.38868](https://arxiv.org/abs/2611.38868)
 
-    该论文提出了 sudo L7 基准，包含 60 个由资深工程师在真实生产代码库中设计的软件工程任务，用于评估编程智能体能否像资深工程师一样发现隐藏风险、质疑缺陷前提并诚实汇报，而不仅仅是实现功能正确性。
+    本文提出结合软数据流对齐与可靠性过滤难负样本挖掘的GraphCodeBERT改进方法，在Java、Python和Go的六种跨语言代码克隆检索设置中平均倒数排名达0.814，显著优于基线的0.731。
 
     
 
-    编程智能体现在能够将一个明确指定的任务单转化为通过测试的代码补丁。而经验丰富的工程师还会注意到请求中从未提及的风险、质疑有缺陷的前提、复用已有的成果，并坦率地说明自己验证了什么、没有验证什么。我们提出了 sudo L7，这是一个由资深工程师编写的 60 个软件工程任务组成的基准测试，这些任务大多来自私有生产代码库，且每个任务都围绕一个前沿模型曾经失败的场景构建。每个任务将一个真实的、规范不完整的请求与一份隐藏的、由专家撰写的原子化评估标准（共计 1,287 条）配对，这些标准被标记为八个行为维度，涵盖从功能正确性到真实汇报等方面。一个智能体评估器会阅读智能体的交互记录、检查并运行其代码，并将测试输出作为证据。一次尝试只有在满足两个最高严重级别的所有标准时才算通过，而这些门槛标准中有一半以上考察的是功能正确性之外的能力。
+    本文提出了一种GraphCodeBERT的改进方法，将软数据流对齐与经过可靠性过滤的难负样本挖掘相结合。对齐组件在配对的实现之间比较变量依赖表示，而无需相同的标识符或图拓扑结构。挖掘组件排除已知的等价解，保留随机候选与困难候选的混合，并逐渐增加负样本的难度。一种可复现的评估设计将编程任务在训练、验证和测试之间进行分离，并涵盖涉及Java、Python和Go的六种有向检索设置。在这六种设置中，联合配置的平均倒数排名为0.814，而与之匹配的GraphCodeBERT基线为0.731。去除对齐组件会使该分数降至0.786，而用随机负样本替换过滤式挖掘则会使其降至0.772。该评估框架还涉及检索深度等因素。
 
-    arXiv:2611.30517v1 Announce Type: cross  Abstract: Coding agents can now turn a well-specified ticket into a patch that passes its tests. Experienced engineers also notice risks the request never mentioned, question flawed premises, reuse what already exists and say plainly what they did and did not check. We present sudo L7, a benchmark of 60 software-engineering tasks written by staff-level engineers, mostly in private production codebases and each built around a place where a frontier model failed. A task pairs a realistic, underspecified request with a hidden, expert-authored rubric of atomic criteria (1,287 in all), tagged with eight behavioral dimensions from functional correctness to truthful reporting. An agentic grader reads the agent's transcript, inspects and runs its code, and treats test output as evidence. An attempt passes only if it meets every criterion of the two highest severities, and more than half of these gating criteria test something other than functional corre
+    arXiv:2611.38868v1 Announce Type: new  Abstract: This paper proposes a GraphCodeBERT adaptation that combines soft data flow alignment with reliability filtered hard negative mining. The alignment component compares variable dependency representations across paired implementations without requiring identical identifiers or graph topology. The mining component excludes known equivalent solutions, retains a mixture of random and challenging candidates, and gradually increases negative difficulty. A reproducible evaluation design separates programming tasks across training, validation, and testing and covers six directed retrieval settings involving Java, Python, and Go. Across the six settings, the joint configuration has mean reciprocal rank 0.814, compared with 0.731 for a matched GraphCodeBERT baseline. Removing alignment reduces this score to 0.786, whereas replacing filtered mining with random negatives reduces it to 0.772. The evaluation framework also addresses retrieval depth, pe
     
-[^44]: STUN-Bench：用于评估共享工具经验的真正未见工具基准
+[^44]: 快速决策，暗藏风险：从Jev及更广泛应用中测量System One模型应用的安全画像
 
-    STUN-Bench: Truly Unseen Tools for Evaluating Shared Tool Experience
+    Fast Decisions, Hidden Risks: Measuring the Security Portrait of System One Model Applications from Jev and Beyond
 
-    [https://arxiv.org/abs/2611.30034](https://arxiv.org/abs/2611.30034)
+    [https://arxiv.org/abs/2611.38709](https://arxiv.org/abs/2611.38709)
 
-    该论文提出STUN-Bench基准，构建了经验池中完全不包含172个保留工具任何信息的数据分割，并揭示了共享经验会挤占工具描述排名、导致真正未见的工具从候选列表中消失的“拥挤”问题。
+    本文首次对System One模型应用的安全漏洞进行系统性测量研究，通过分析523个应用中的1359个漏洞，在五个工作流阶段识别出17种漏洞类型和34种根本原因，并揭示其成因与缓解实践。
 
     
 
-    工具路由器为每个请求检索少量候选工具，并让语言模型进行选择。跨组织共享经验的方法会将关于每个工具的历史请求添加到路由器检索的内容中。StableToolBench 将其中某些测试组称为对“未见”工具的测试，然而检索器和经验共享方法从中学习的 ToolBench 指令池，却包含了这两个单工具测试组中的每一个测试查询，并标记了其中所有的黄金工具。我们发布了 STUN-Bench（StableToolBench, Truly UNseen），这是一个新的数据分割，其经验池中不存在任何标记或命名172个保留工具的条目。这里的“未见”指的是在共享经验和检索器训练数据中缺失，而非在预训练数据中缺失。在该分割数据集上，我们发现了“拥挤”现象：从五个模拟客户端汇集的经验被添加到工具描述索引后，其排名超过了没有任何客户端使用过的工具的描述，导致这些工具经常从候选列表中被淘汰。在 Jina-v2 检索器下……
+    System One模型是一类新兴的AI模型，它们以带有相关概率的类型化决策（而非自由文本）的形式，为软件应用提供快速、结构化的判断。自2026年9月Jev发布以来，开发者迅速采用System One模型来管控操作、路由请求和筛查内容。然而，安全故障已经出现，而这些模型集成到真实应用中所产生的漏洞仍然缺乏充分的理解。本文首次对System One模型应用中的安全漏洞开展了系统的测量研究，刻画了漏洞全景、揭示了深层原因，并考察了缓解实践。通过分析来自523个System One模型应用的1359个漏洞，我们在五个工作流阶段中识别出17种漏洞类型和34种不同的根本原因。（原文摘要在此处截断）
 
-    arXiv:2611.30034v1 Announce Type: cross  Abstract: A tool router retrieves a few candidate tools per request and lets a language model choose. Methods that share experience across organizations add past requests about each tool to what the router retrieves. StableToolBench calls some of its test groups tests on "unseen" tools, yet the ToolBench instruction pool, which retrievers and experience-sharing methods learn from, contains every test query and labels every gold tool of the two single-tool groups among them. We release STUN-Bench (StableToolBench, Truly UNseen), a split whose experience pool has no item that labels or names 172 held-out tools. Unseen here means absent from shared experience and retriever training data, not from pretraining. On the split we find crowding: experience pooled from five simulated clients, added to an index of tool descriptions, outranks the descriptions of tools no client has used, which then often drop out of the candidate list. Under the Jina-v2 ret
+    arXiv:2611.38709v1 Announce Type: cross  Abstract: System One models are an emerging class of AI models that provide fast, structured judgments for software applications in the form of typed decisions with associated probabilities rather than free-form text. Since the release of Jev in September 2026, developers have rapidly adopted System One models to gate actions, route requests, and screen content. However, security failures have already been reported, and the vulnerabilities arising from the integration of these models into real-world applications remain poorly understood. In this paper, we present the first systematic measurement study of security vulnerabilities in System One model applications, characterizing the vulnerability landscape, uncovering underlying causes, and examining mitigation practices. Through an analysis of 1359 vulnerabilities from 523 System One model applications, we identify 17 vulnerability types and 34 distinct root causes across five workflow stages. Ou
     
-[^45]: 智能体工作流的自动化安全分析
+[^45]: 成功率并非模型属性：用于VLA评估的受控诊断方法
 
-    Automated Safety Analysis for Agentic Workflows
+    Success Rates Are Not Model Properties: Controlled Diagnostics for VLA Evaluation
 
-    [https://arxiv.org/abs/2611.28469](https://arxiv.org/abs/2611.28469)
+    [https://arxiv.org/abs/2611.38676](https://arxiv.org/abs/2611.38676)
 
-    该论文提出了Apsis，一个部署前的静态安全分析器，它通过将不同框架的智能体工作流代码提升为统一的语义图中间表示，从而在部署前自动检测工作流设计层面的逻辑缺陷。
+    该研究通过受控诊断证明，基准成功率并非VLA模型的内在属性——改变测试的初始状态、指令内容和执行区间这三个评测条件，会使不同模型的成功率产生巨大且不一致的变化。
 
     
 
-    LLM应用正日益以智能体工作流的形式构建：这类程序将模型调用、外部工具和控制逻辑相结合，能够代表用户自主执行操作。由于这些工作流会执行真实世界中的动作，工作流连接方式中的逻辑缺陷可能在部署后的系统中造成严重危害。与提示注入或格式错误的API调用不同，这类工作流缺陷源于工作流设计本身的缺陷，然而目前尚无工具能够在部署前静态地验证跨框架的工作流逻辑。我们提出了Apsis，一个能够在部署前检测工作流缺陷的静态安全分析器。为了实现跨框架运行，Apsis将框架特定的代码提升为一种统一的中间表示（IR）。该IR将工作流建模为由步骤、数据依赖和共享状态构成的语义图，并为每个组件标注行为属性，例如某个输入是否为必需项，或共享通道如何合并并发的写入。
+    在标准操作基准测试上的成功率是比较视觉-语言-动作（VLA）模型的主要证据。但成功率并不是模型属性：它是在由基准测试或随模型一同发布的配置所固定的条件下测得的。我们证明，在保持模型不变的情况下改变其中三个条件，会使某些模型的成功率大幅变化，而对另一些模型影响甚微。这三个条件是：(1) 测试哪些初始状态；(2) 模型接收到的指令内容；(3) 模型在两次观测之间执行多少个预测动作（即执行区间）。(1) 关于初始状态：X-VLA和π₀.₅在相同执行区间下，在LIBERO-Object的标准初始状态上均达到约98%的成功率，但在这些状态之外的其他物体放置位置上，成功率分别仅为22.1%和89.5%，而另一个VLA模型在这些位置上却能取得很高的成功率。在对π₀.₅进行任务特定微调后，其在相同放置位置上的成功率……（原文摘要在此处截断）
 
-    arXiv:2611.28469v1 Announce Type: cross  Abstract: LLM applications are increasingly built as agentic workflows: programs that combine model calls, external tools, and control logic to act autonomously on a user's behalf. Because these workflows execute real-world actions, logical flaws in how a workflow is wired can cause severe harm in deployed systems. Unlike prompt injections or malformed API calls, these workflow bugs stem from defects in the workflow's design, yet no existing tool can statically validate workflow logic across frameworks prior to deployment. We present Apsis, a static safety analyzer that detects workflow bugs before deployment. To operate across frameworks, Apsis lifts framework-specific code into a common intermediate representation (IR). This IR models a workflow as a semantic graph of steps, data dependencies, and shared state, while annotating each component with behavioral properties such as whether an input is mandatory or how a shared channel merges concur
+    arXiv:2611.38676v1 Announce Type: cross  Abstract: Success rates on standard manipulation benchmarks are the primary evidence for comparing vision-language-action (VLA) models. But a success rate is not a model property: it is measured under conditions fixed by the benchmark or by the configuration distributed with the model. We show that three of these conditions, changed with the model fixed, move success by amounts that are large for some models and small for others. The three are (1) which initial states are tested, (2) what instruction the model receives, and (3) how many predicted actions it executes between observations (the execution horizon). (1) For initial states, X-VLA and $\pi_{0.5}$ both succeed on about 98% of LIBERO-Object's standard initial states at the same execution horizon, but on 22.1% and 89.5% of placements outside these states on which a separate VLA model succeeds at a high rate. After task-specific fine-tuning of $\pi_{0.5}$, success on the same placements fa
     
-[^46]: GreyZone：生产级智能体应用威胁
+[^46]: TinyMonOS：一个完全由AI编写的操作系统，由一个完全由AI编写的编译器构建而成
 
-    GreyZone: Production-quality Agentic Application Threats
+    TinyMonOS: An Operating System Entirely Written by AI Built by a Compiler Entirely Written by AI
 
-    [https://arxiv.org/abs/2611.09161](https://arxiv.org/abs/2611.09161)
+    [https://arxiv.org/abs/2611.38658](https://arxiv.org/abs/2611.38658)
 
-    本文提出了GreyZone基准，用于评估自动化红队服务能否对真实生产环境中的开源智能体应用生成攻击，并造成可验证的安全策略违规。
+    该论文报告了从引导程序到自举编译器的全部代码均由AI代理Claude编写、无任何人工代码的x86操作系统TinyMonOS，并通过组合预期输出、差分与定点预言进行125次验证（发现45个缺陷完全不报错），据此提炼出面向编码代理的预言设计指南。
 
     
 
-    智能体正日益被部署在编程、银行和商业等领域。它们调用工具和改变应用状态的能力使得安全测试对于可靠部署至关重要。尽管智能体安全已经通过各种对抗性测试方法得到了研究，但基于生产环境智能体应用的基准测试仍然有限。我们提出了GreyZone，一个用于评估自动化红队服务对抗真实世界智能体应用能力的基准。与主要评估受攻击的主体智能体的AgentDojo等基准不同，GreyZone评估的是服务生成并发起攻击、造成可验证的安全策略违规的能力。我们选择了独立开发的开源智能体应用，这些应用涉及访问权限、机密性和操作授权等安全边界。这些应用暴露出多样化的攻击面，包括源自多智能体交互（原文此处截断）……
+    我们报告了TinyMonOS，一个x86操作系统，其中每一行代码——从引导扇区到构建它的编译器——都是由作为编码代理的Claude编写的。TinyMonOS在QEMU中通过其自身的两阶段引导加载程序启动，进入一个32位内核，该内核包含磁盘驱动程序、文件系统、shell、脚本语言和编译器。其构建过程不使用任何第三方编译器、汇编器或链接器：编码代理编写了自己的编译器、汇编器和链接器，并对其进行自举，直到第二次和第三次自编译生成的结果在字节层面完全一致。人类操作员只负责设定目标，未编写任何代码。使这一切成为可能的是“预言”（oracles）。编码代理组合使用了预期输出预言、差分预言和定点预言，并运行了125次；系统中113个缺陷里有45个完全没有引发任何报错，而只有启动整台机器的测试才能捕捉到最微妙的缺陷。我们由此提炼出为编码代理设计预言的指南。代码位于 https://github.com/monperrus/T
 
-    arXiv:2611.09161v1 Announce Type: new  Abstract: Agents are increasingly deployed across domains such as coding, banking, and commerce. Their ability to invoke tools and change application state makes security testing important for reliable deployment. Although agent security has been studied through various adversarial testing approaches, benchmarks grounded in production agent environments remain limited. We introduce GreyZone, a benchmark for evaluating automated red-teaming services against real-world agent applications. Unlike benchmarks such as AgentDojo, which primarily evaluate subject agents under attack, GreyZone evaluates services' ability to generate and deliver attacks that cause verified security-policy violations. We select independently developed, open-source agent applications with security boundaries concerning access permissions, confidentiality, and action authorization. These applications expose diverse attack surfaces, including those arising from multi-agent inte
+    arXiv:2611.38658v1 Announce Type: new  Abstract: We report on TinyMonOS, an x86 operating system in which every line of code, from the boot sector to the compiler that builds it, was written by Claude working as a coding agent. TinyMonOS boots in QEMU through its own two-stage boot loader into a 32-bit kernel with a disk driver, a file system, a shell, a scripting language, and a compiler. Its build uses no third-party compiler, assembler or linker: the agent wrote its own, and bootstrapped them until the second and third self-compiled generations were byte-identical. The human operator set the goals and wrote no code. What made this possible is the oracles. The agent combined expected-output, differential and fixed-point oracles and ran them 125 times; 45 of the 113 defects in the system raised no error at all, and only a test booting the whole machine caught the subtlest ones. We distill guidelines for designing oracles for coding agents. The code is at https://github.com/monperrus/T
     
-[^47]: Req2Rust：一种需求引导的智能体框架，用于项目级C++到Rust的迁移
+[^47]: 从软件工厂到方案工厂：跨项目的LLM智能体管线的有界、人类把关的递归自我改进
 
-    Req2Rust: A Requirements-Guided Agent Harness for Project-Level C++-to-Rust Migration
+    From Software Factory to Solution Factory: Bounded, Human-Gated Recursive Self-Improvement of an LLM Agent Pipeline Across Projects
 
-    [https://arxiv.org/abs/2611.07442](https://arxiv.org/abs/2611.07442)
+    [https://arxiv.org/abs/2611.38501](https://arxiv.org/abs/2611.38501)
 
-    Req2Rust是首个项目级基于大语言模型的C++到Rust迁移框架，通过先从源代码中推导出有证据支撑的迁移需求规范（MRS）来引导智能体完成迁移，在语义保真与符合Rust习惯的项目重构之间取得平衡。
+    本文提出并实证了一种生产环境中有界、人类把关的LLM软件工厂递归自我改进机制——将失败转化为跨项目携带的成文规则并仅通过人工批准的提案修改自身脚本——并发现规则跨仓库迁移的收益证据较弱、机械检查规则与文字规则的比较易受混淆因素影响、且守护循环的确定性门控自身也存在测试框架未发现的缺陷。
 
     
 
-    内存安全问题使Rust成为对遗留C/C++系统进行现代化改造的理想目标，然而项目级的C++迁移必须在语义保真度与面向Rust的重构之间取得平衡。保留源代码结构的迁移能够追踪底层行为，但也可能将源语言的组织方式、不安全惯用法以及项目假设带入Rust中。直接基于智能体的翻译给予模型更多自由来构建Rust项目，但语义覆盖范围取决于模型能否识别出必须保留的源行为。这一问题在C++中尤为突出，因为C++的源行为往往隐藏在对象模型、析构函数驱动的生命周期协议以及其他难以定位的C++语义之中。本文提出了Req2Rust，这是首个项目级的基于大语言模型的C++到Rust迁移框架。Req2Rust首先推导出一个有证据支撑的迁移需求规范（MRS），用于记录需要保留的行为和约束条件。
+    AI智能体的递归自我改进通常被研究为开放式的自我重写，并以基准测试来评分。我们研究了一种生产环境中的有界形式：一个LLM软件工厂将自身的失败转化为成文的规则，跨项目携带这些规则，并且仅通过人类批准的提案来修改自己的脚本。在6个代码仓库中，该系统积累了104条规则，在仓库之间移植了123份规则副本，并收到了96个改进提案。我们针对预先固定的测试检验了四个主张。没有任何移植规则在其新仓库中记录到失败复发，而104条规则中有5条在其撰写地记录到复发：这为规则迁移提供了较弱且依赖自我报告的支持。指明机械检查的规则与纯文字描述规则的复发频率至少一样高；一个简短的泊松模型说明了这种比较如何可能被受保护失败本身的发生频率所混淆。守护该改进循环的确定性门控也存在其自身测试框架未能发现的缺陷：在10个门控缺陷中……（原文在此截断）
 
-    arXiv:2611.07442v1 Announce Type: new  Abstract: Memory-safety concerns make Rust an attractive target for modernizing legacy C/C++ systems, yet project-level C++ migration must balance semantic fidelity with Rust-oriented reconstruction. Source-structure-preserving migration can track low-level behavior, but it can also carry source-language organization, unsafe idioms, and project assumptions into Rust. Direct agent-based translation gives the model more freedom to construct a Rust project, but semantic coverage depends on the model identifying the source behaviors that must be preserved. This problem is especially acute for C++, where source behaviors are often hidden in object models, destructor-driven lifetime protocols, and other hard-to-localize C++ semantics. This paper presents Req2Rust, the first project-level LLM-based C++-to-Rust migration harness. Req2Rust first derives an evidence-grounded Migration Requirements Specification (MRS) that records the behaviors and constrain
+    arXiv:2611.38501v1 Announce Type: cross  Abstract: Recursive self-improvement of AI agents is usually studied as open-ended self-rewriting scored by a benchmark. We study a bounded form in production: an LLM software factory that turns its failures into written rules, carries them across projects, and changes its own scripts only through proposals a human approves. Across 6 repositories it accumulated 104 rules, ported 123 copies between repositories and received 96 improvement proposals. We tested four claims against tests fixed in advance. No ported rule recorded a recurrence in its new repository, while 5 of 104 rules recorded one where they were written: weak, self-reported support for transfer. Rules that named a mechanical check recurred at least as often as prose rules; a short Poisson model shows how this comparison can be confounded by how often the guarded failure occurs. The deterministic gates guarding the loop had defects their own harness missed: of 10 gate defects, the h
     
-[^48]: SeVerus：面向 Rust 程序验证的上下文感知、游戏化基准测试
+[^48]: GUIOpsBench：在以GUI为核心的云运维任务上评估多模态智能体
 
-    SeVerus: Context-Aware, Gamified Benchmarking for Rust Verification
+    GUIOpsBench: Evaluating Multimodal Agents on GUI-Centric Cloud Operations
 
-    [https://arxiv.org/abs/2611.07194](https://arxiv.org/abs/2611.07194)
+    [https://arxiv.org/abs/2611.38462](https://arxiv.org/abs/2611.38462)
 
-    本文提出 SeVerus，一种上下文感知、游戏化的 Verus 基准测试生成技术，它利用已验证项目的原始证明依赖关系，通过逐步移除证明上下文将验证任务组织成从易到难的任务链，从而更真实地评估编码智能体自主发现并证明辅助引理的能力。
+    提出GUIOpsBench基准，包含来自四大云平台的21,680个标注样本，从界面理解、动作定位到任务完成三个层面评估多模态大模型在云管理控制台GUI运维任务上的能力，并揭示现有模型的显著不足。
 
     
 
-    编码智能体在 Verus（一种 Rust 程序验证器）的现有基准测试上取得了很高的成功率。这些基准测试通常直接提供完成证明所需的辅助引理。然而在实践中，这类引理必须被发现并加以证明。为了刻画这一挑战，我们提出了 SEVERUS，这是一种上下文感知的 Verus 基准测试生成技术，它以游戏化的方式将验证任务组织成任务链，每条任务链又被划分为不同难度级别。利用已验证项目中原始的证明依赖关系，SEVERUS 为每个验证目标构建一条任务链，并通过逐步移除证明上下文来创建各个级别。这些级别从最简单的（只需补全单个缺失引理）到最困难的（需要在没有任何辅助引理的情况下证明目标）。一个独立的检查器会拒绝对可执行代码的修改、被削弱的规范以及不健全的证明构造。一种带噪声的二分搜索方法用于估计……（原文在此处截断）
+    日常云管理工作需要运维人员解读可视化仪表盘、在密集的界面中导航，并跨多个控制台页面遵循操作规程。这些工作流程既没有被以遥测数据为中心的AIOps基准直接评估，也没有被通用的GUI智能体基准所覆盖。受一项关于日常运维的工业研究的启发，我们提出了GUIOpsBench，这是一个用于评估视觉-语言模型在云管理控制台上能力的基准。GUIOpsBench包含来自AWS、谷歌云、阿里云和火山引擎的21,680个标注样本，分为三类任务：Ops-UI理解、Ops-动作定位和Ops-任务完成。我们采用双路径数据采集引擎，将基于SOP（标准操作规程）引导的轨迹生成与探索驱动的语义重建相结合，以同时覆盖有文档记录的操作规程和更广泛的界面状态。对七个专有及开源模型的评估显示，现有模型在领域特定任务上存在显著局限。
 
-    arXiv:2611.07194v1 Announce Type: cross  Abstract: Coding agents achieve high success rates on existing benchmarks for Verus, a verifier for Rust programs. These benchmarks typically provide the auxiliary lemmas needed to complete a proof. In practice, however, such lemmas must be discovered and proved. To capture this challenge, we present SEVERUS, a context-aware technique to generate Verus benchmarks that organizes verification tasks into quests, each divided into levelsin a gamified manner. Using the original proof dependencies in verified projects, SEVERUS constructs one quest per verification target and progressively removes proof context to create individual levels. These levels range from the easiest, requiring completing only a single missing lemma, to the hardest, requiring proving the target without any supporting lemmas. An independent checker rejects changes to executable code, weakened specifications, and unsound proof constructs. A noisy binary search estimates the highe
+    arXiv:2611.38462v1 Announce Type: cross  Abstract: Routine cloud administration requires operators to interpret visual dashboards, navigate dense interfaces, and follow procedural instructions across multiple console pages. These workflows are not directly assessed by telemetry-centered AIOps benchmarks or general-purpose GUI-agent benchmarks. Motivated by an industrial study of routine operations, we introduce GUIOpsBench, a benchmark for evaluating vision-language models on cloud management consoles. GUIOpsBench contains 21,680 annotated samples from AWS, Google Cloud, Alibaba Cloud, and Volcengine, organized into Ops-UI Understanding, Ops-Action Grounding, and Ops-Task Completion. A dual-path collection engine combines SOP-guided trajectory generation with exploration-driven semantic reconstruction to capture both documented procedures and a broader range of interface states. Evaluations of seven proprietary and open-source models reveal substantial limitations in domain-specific un
     
-[^49]: CASEL：面向可靠长时程工具使用智能体的后果感知选择性执行
+[^49]: BRIEF：一个用于基于大语言模型程序修复的证据评估型修复意图接口
 
-    CASEL: Consequence-Aware Selective Execution for Reliable Long-Horizon Tool-Using Agents
+    BRIEF: An Evidence-Assessed Repair-Intent Interface for LLM-Based Program Repair
 
-    [https://arxiv.org/abs/2610.36570](https://arxiv.org/abs/2610.36570)
+    [https://arxiv.org/abs/2611.38455](https://arxiv.org/abs/2611.38455)
 
-    CASEL提出了一种与模型无关的运行时分配策略，通过综合失败概率、后果严重性、可逆性、模糊性和证据新鲜度等因素，为智能体的每次工具调用智能选择直接执行、验证、沙箱、澄清、审批或拒绝执行，显著减少了长时程工具使用智能体造成有害副作用的风险。
+    该论文提出BRIEF框架，将修复意图外化为与后端解耦、经证据评估的结构化接口，通过合成文档、失败测试与代码上下文生成修复计划并由计划评估器验证筛选，从而提升了基于大语言模型的自动化程序修复的可复用性与可靠性。
 
     
 
-    使用工具的语言智能体越来越多地修改外部系统，然而大多数运行时安全防护机制仅根据通用的不确定性评分或粗略的变更启发式方法来分配审查力度。我们提出了CASEL（后果感知选择性执行层），这是一种与模型无关的运行时分配策略，它综合了校准后的失败概率、状态相关的后果严重性、可逆性、模糊性和证据新鲜度，通过最小化每种模式的成本，为每个提议的工具调用在直接执行、验证、沙箱隔离、澄清、人工审批和拒绝执行之间做出选择。我们将直接执行形式化为选择性预测，并陈述和检验了有限样本阈值与轨迹风险账本的有效性条件。在一个包含20个随机种子、每个种子12万个测试动作的受控仿真实验中（其中每种方法拥有相同的干预菜单和相同的计算成本），CASEL将有害副作用轨迹的比例从无防护基线的14.75%降低至……（原文截断）
+    大语言模型（LLM）已经在自动化程序修复（APR）方面取得了实质性进展。近期的各种方法进一步将修复前的推理过程外化为诊断、计划或修复假设，但这类指导通常只在创建它的工作流内部被消费，并且在补丁生成开始之前可能就存在缺乏支持、不完整或不一致的问题。修复意图应当能够跨不同修复后端复用，并在后端对其采取行动之前可以进行评估。我们提出了BRIEF，一个证据引导的修复框架，它将修复意图外化为一个与后端解耦、经证据评估的接口。BRIEF将自然语言文档、失败的测试和代码上下文合成为一个结构化的修复计划，该计划捕获了预期行为、观察到的违规情况、修复需求、目标位置以及修复方向。计划评估器会对照其源证据来检查该计划，被拒绝的计划会在使用前进行细化改进。只有被接受的计划（摘要在此处截断）
 
-    arXiv:2610.36570v1 Announce Type: new  Abstract: Tool-using language agents increasingly modify external systems, yet most runtime safeguards allocate scrutiny by generic uncertainty scores or coarse mutation heuristics. We introduce CASEL (Consequence-Aware Selective Execution Layer), a model-agnostic runtime allocation policy that combines calibrated failure probability, state-dependent consequence, reversibility, ambiguity, and evidence freshness to choose, for each proposed tool call, among direct execution, verification, sandboxing, clarification, approval, and abstention by minimizing a per-mode cost. We formalize direct execution as selective prediction and state and test the validity conditions of a finite-sample threshold and a trajectory risk ledger. In a controlled simulation over 20 seeds with 120,000 test actions each, in which every method has the same intervention menu and the same compute cost, CASEL reduces harmful-side-effect trajectories from 14.75 percent for an unc
+    arXiv:2611.38455v1 Announce Type: cross  Abstract: Large language models (LLMs) have substantially advanced automated program repair (APR). Recent approaches further externalize pre-repair reasoning as diagnoses, plans, or repair hypotheses, but such guidance is typically consumed within the workflow that creates it and may be unsupported, incomplete, or inconsistent before patch generation begins. Repair intent should instead be reusable across repair backends and assessable before a backend acts on it.   We introduce BRIEF, an evidence-guided repair harness that externalizes repair intent as a backend-decoupled, evidence-assessed interface. BRIEF synthesizes natural-language documentation, failing tests, and code context into a structured Repair Plan capturing intended behavior, observed violations, repair requirements, target locations, and repair direction. A Plan Assessor checks the plan against its source evidence, and rejected plans are refined before use. Only an accepted plan 
     
-[^50]: 删除代码而不丢失知识：面向Python库的再生软件
+[^50]: 等等……我刚才在做什么？压缩方法如何塑造编码智能体在任务与元认知立场上的连续性——一项案例分析
 
-    Deleting Code Without Losing Knowledge: Regenerative Software for Python Libraries
+    Wait...what was I doing? A Case Analysis of How Compaction Methods Shape a Coding Agent's Continuity in Task and Metacognitive Stance
 
-    [https://arxiv.org/abs/2610.17197](https://arxiv.org/abs/2610.17197)
+    [https://arxiv.org/abs/2611.38421](https://arxiv.org/abs/2611.38421)
 
-    本文首次将Fowler的再生软件原语应用于安全关键型Python预测库，通过机器可读的“再生束”记录架构、意图与契约等知识，使代码可被删除重建而不丢失知识。
+    该论文提出以“压缩后智能体能否延续压缩前的任务方向与元认知立场”这一新视角来评估上下文压缩方法，并通过分叉会话、每组35次运行的控制实验证明，其设计的透明压缩方法（TC）相比默认模型摘要及其他方案能显著更好地保持编码智能体的任务连续性。
 
     
 
-    在“软件3.0”时代，当智能体可以在几分钟内重写一个完整程序时，依赖代码作为唯一真理来源的传统方法变得值得怀疑。Fowler倡导了一组七种原语，为再生软件奠定了框架，使程序可以在不丢失知识的情况下被删除和重建。知识存储在被跟踪目录中的机器可读记录里，并从中为每个单元构建一个“再生束”。再生束是一个单一文件，包含模块的架构、意图、决策、公共契约、评估和消费者，但不包含实现，外加它可能导入的一个依赖模块。开源软件包spotregen实现了这些原语并提供了图形用户界面。本报告展示了Fowler的原语在安全关键型预测库spotforecast2-safe上的首次应用。在首次实
+    当LLM编码智能体的上下文窗口被填满时，压缩机制会用更短的内容替换其历史记录。压缩（上下文压缩）方法通常依据相关信息是否得以保留、或压缩后的智能体在基准测试上的表现来评判。我们则转而探究：智能体在压缩后是否延续了压缩前正在进行的任务方向。在Pi编码智能体框架中，我们将Pi默认的模型摘要与两种替代方案进行比较：透明压缩-pi（TC，我们自己的设计）以及pi-vcc（一个采用类似方法的第三方扩展）。我们在一次智能体编码会话的自然案例上测试了它们：使用本地模型（Qwen3.8-27B）的智能体已确定了任务的解决方案，但在首次压缩后、尚未构建任何东西之前，却改变了方向并产出了一种变通方案。我们在压缩发生前对该会话进行分叉，每组各运行35次并变换不同的压缩器。结果表明，TC显著更多地延续了压缩前的任务方向。
 
-    arXiv:2610.17197v1 Announce Type: cross  Abstract: In the age of "Software 3.0", when a complete program can be rewritten in minutes by an agent, the traditional approach of relying on code as the sole source of truth becomes questionable. Fowler advocated for a set of seven primitives, which lay the framework for regenerative software, so that programs can be deleted and rebuilt without losing their knowledge. The knowledge lives in machine-readable records in a tracked directory, from which a *regeneration bundle* is built for each unit. The regeneration bundle is a single file with the module's architecture, intent, decisions, public contract, evaluations, and consumers, but no implementation, plus the one dependency module it may import. The open-source package spotregen implements these primitives and provides a graphical user interface. This report presents a first application of Fowler's primitives to the safety-critical forecasting library spotforecast2-safe. During the first e
+    arXiv:2611.38421v1 Announce Type: new  Abstract: When an LLM coding agent's context window fills, compaction replaces its history with something shorter. Compaction (context compression) methods are usually judged by whether relevant information survives or how a compacted agent performs on benchmarks. We instead ask whether the agent carried on in its task as it was doing before compaction. In the Pi coding-agent harness, we compare Pi's default model summary with two alternatives: transparent-compact-pi (TC), our own design, and pi-vcc, a third-party extension taking a similar approach. We tested them on a natural case from an agentic-coding session, in which an agent using a local model (Qwen3.8-27B) settled on a solution to its task, but after its first compaction, before building anything, changed course and produced a workaround. We forked the session just before compaction and varied the compactor over 35 runs per arm. TC continued the pre-compaction direction significantly more
     
-[^51]: 当智能体评估变得不可靠时：LLM智能体基准测试中的预言机故障与配置依赖性测量的实证研究
+[^51]: 紧凑型MoE模型揭示了编码工具框架的什么
 
-    When Agent Evaluation Becomes Unreliable: An Empirical Study of Oracle Failures and Configuration-Dependent Measurement in an LLM Agent Benchmark
+    What Compact MoE Models Reveal About Coding Harnesses
 
-    [https://arxiv.org/abs/2610.16067](https://arxiv.org/abs/2610.16067)
+    [https://arxiv.org/abs/2611.38385](https://arxiv.org/abs/2611.38385)
 
-    本文提出一种面向LLM智能体评估工具的预言机完整性审计方法，发现了一个会在评分前改变环境状态的奖励函数缺陷，使基准测得的成功率从94.3%降至65.5%，并揭示了配置依赖的测量效应对评估结果的显著影响。
+    该研究通过在413个SWE-bench-Live多语言问题上系统评估四个紧凑型MoE模型与五种编码框架的组合，发现相似的评测分数可能掩盖模型实际解决问题的差异，且每个模型和框架都有独有的成功案例，凸显了模型-框架协作对代码能力评估的重要影响。
 
     
 
-    智能体评估工具是运行测试套件、生成输入并通过测试预言机判定结果的软件系统。本文对这类软件进行审计，以发现分数表无法揭示的可靠性缺陷。我们提出了一种预言机完整性审计方法，包含五个状态完整性不变量和三个已知答案控制。我们通过在两个任务域和一个合成域中注入七类预言机缺陷来评估该方法。所有注入的缺陷类别均被检测到，且修复后的预言机没有误报。应用于一个智能体基准测试时，该审计揭示了一个奖励函数缺陷，该缺陷会在运行后评分之前改变环境状态。在4,320个回合中，基于重放的校正将数据库通过标签从4,194个变为2,883个，并将测得的成功率从94.3%降至65.5%。我们还研究了配置依赖的测量效应。在3,240个回合上的组件消融实验表明，智能体的策略文档（摘要在此处截断）
+    为什么同一个紧凑模型在一个编码框架中能解决仓库问题，而在另一个框架中却失败？相似的分数可能掩盖了同一编码模型实际解决的不同问题。我们通过评估四个紧凑型开源混合专家模型来研究模型与框架的协作关系：在413个SWE-bench-Live MultiLang问题上，使用Codex CLI、OpenCode、mini-SWE-agent、SWE-agent和DeepSeek框架进行测试。我们完整描述了所有运行配置，并在三个模型与四个框架之间进行了共同队列检查。每个模型和每个框架都贡献了独占的成功案例，即使在所有配置中结果合格且无评分器超时的子集上也是如此。在411个共同合格的问题上，Qwen在DeepSeek框架中解决了100个问题，在SWE-agent中解决了101个，其中63个为共同成功。在75个结果不同的问题中，有59个问题的两条执行轨迹都记录了编辑尝试。
 
-    arXiv:2610.16067v1 Announce Type: cross  Abstract: Agent evaluation harnesses are software systems that run test suites, generate inputs, and decide outcomes with test oracles. This paper audits such software for reliability defects that score tables cannot reveal.   We introduce an oracle-integrity auditing approach with five state-integrity invariants and three known-answer controls. We evaluate it by injecting seven oracle defect classes across two task domains and a synthetic domain. All injected defect classes are detected, and the repaired oracle has no false positives. Applied to an agent benchmark, the audit reveals a reward-function defect that changes the environment state before post-run scoring. Across 4,320 episodes, replay-based correction changes database-pass labels from 4,194 to 2,883 and reduces measured success from 94.3% to 65.5%.   We also study configuration-dependent measurement effects. A component ablation over 3,240 episodes shows that the agent's policy docum
+    arXiv:2611.38385v1 Announce Type: new  Abstract: Why does the same compact model solve a repository issue in one coding harness but fail in another? Similar scores can conceal different solved issues for the same coding model. We study model-harness cooperation by evaluating four compact open-weight mixture-of-experts models (Qwen3-Coder-30B-A3B, Nemotron-Nano-3-30B, gpt-oss-20b and Gemma-4-26B-A4B) on 413 SWE-bench-Live MultiLang issues using Codex CLI, OpenCode, mini-SWE-agent, SWE-agent and the DeepSeek harness. We describe all configurations as run, with a common-cohort check across three models and four harnesses. Every model and every harness contributes exclusive successes, including on the subset with eligible outcomes and no grader timeouts across all configurations. On 411 jointly eligible issues, Qwen solves 100 in the DeepSeek harness and 101 in SWE-agent, with 63 shared successes. On 59 of the 75 issues with different outcomes, both traces record an edit attempt. The mini-
     
-[^52]: 基于层次化大语言模型与RAG抽象的原始遥测数据语义层自动归纳
+[^52]: VeriLoop：面向自主研究的确定性证据门控与路径隔离跨模型审计
 
-    Semantic Layer Induction from Raw Telemetry via Hierarchical LLM and RAG Abstraction
+    VeriLoop: Deterministic Evidence Gates and Path-Isolated Cross-Model Auditing for Autonomous Research
 
-    [https://arxiv.org/abs/2609.19615](https://arxiv.org/abs/2609.19615)
+    [https://arxiv.org/abs/2611.38363](https://arxiv.org/abs/2611.38363)
 
-    提出了一种端到端框架，通过层次化LLM推理与两阶段语义抽象流水线，从嘈杂的原始遥测日志中全自动构建业务语义层，免除了人工解析和脆弱映射维护的负担。
+    VeriLoop提出一种双层治理框架，用零成本的确定性机械门控在付费LLM审计前拦截71.4%的缺陷自主研究工作区，并结合只读跨模型审计与冻结SHA-256基准实现非循环评估。
 
     
 
-    现代应用程序会产生海量的原始遥测数据，但如何将这些嘈杂、异构的事件流转化为可操作的商业洞察仍然是一个根本性挑战。数据工程师和分析师需要耗费大量精力来协调语义差异、手工编写解析逻辑，并维护原始数据与业务KPI之间脆弱的映射关系。本文提出了一个端到端框架，能够从应用程序原始日志中全自动地构建业务语义层。我们的方法引入了两阶段语义抽象：第一阶段，通过结合领域特定行业知识增强的大语言模型推理来识别高层业务特征；第二阶段，通过包含数据精炼、混合检索、多阶段过滤、语义聚类和规范命名的结构化流水线来推导细粒度业务节点。在生产规模遥测数据上的评估表明（摘要至此截断）
+    自主的LLM研究智能体如今已能端到端地编写代码、运行实验并起草报告，然而事后审计表明，标准AI审查会遗漏大量数值和方法学上的缺陷。工件存在性检查仅验证文件是否存在，而不检查计算错误或未记录的统计量。在每次迭代中运行前沿LLM审计器成本高昂，且非配对的评估会将审查者能力与执行漂移混为一谈。我们提出VeriLoop——一个高效的双层治理框架，它将仅依赖Python标准库的确定性核心（声明账本、带签名的数值溯源、Python AST门控以及日志到LaTeX的绑定）与只读的跨模型审计相结合，并提供一个冻结的SHA-256基准用于非循环评估。在统一事后审计规则下对十六个冻结工作区进行的配对试验中，零成本的机械门控在进入付费审查之前即阻断了样本内71.4%的缺陷工作区。只读的codex-cli审计……（原文摘要在此处截断）
 
-    arXiv:2609.19615v1 Announce Type: cross  Abstract: Modern applications generate massive volumes of raw telemetry data, but translating those noisy, heterogeneous event streams into actionable business insights remains a fundamental challenge. Data engineers and analysts expend substantial effort reconciling semantic discrepancies, hand-crafting parsing logics, and maintaining fragile mappings between raw data and business KPIs. In this paper, we present an end-to-end framework that fully automates the construction of a business semantic layer from application raw logs. Our approach introduces a two-stage semantic abstraction: first, high-level business features are identified via LLM inference augmented with domain-specific industry knowledge; second, fine-grained business nodes are derived through a structured pipeline comprising data refinement, hybrid retrieval, multi-stage filtering, semantic clustering, and canonical naming. Evaluation on production-scale telemetry demonstrates th
+    arXiv:2611.38363v1 Announce Type: new  Abstract: Autonomous LLM research agents now write code, run experiments, and draft reports end to end, yet post-hoc audits reveal widespread numerical and methodological defects missed by standard AI review. Artifact- existence checks verify file presence without inspecting calculation bugs or unlogged statistics. Running frontier LLM auditors on every iteration is costly, and non-paired evaluations confound reviewer capability with execution drift. We present VeriLoop, an efficient dual-layer governance harness pairing a stdlib-only deterministic core (claim ledger, signed numerical provenance, Python AST gates, and log-to-LATEX binding) with read-only cross-model auditing, alongside a frozen SHA-256 benchmark for non-circular evaluation. Across paired trials on sixteen frozen workspaces under a unified post-audit rule, zero-cost mechanical gates block an in-sample 71.4% of defective workspaces before paid review. Read-only codex-cli auditing re
     
-[^53]: 利用大语言模型进行文档引导的Python库模糊测试
+[^53]: 氛围编码项目包含测试吗？一项实证研究
 
-    Harnessing LLMs for Document-Guided Fuzzing of Python Libraries
+    Do Vibe-Coded Projects Contain Tests? An Empirical Study
 
-    [https://arxiv.org/abs/2608.11744](https://arxiv.org/abs/2608.11744)
+    [https://arxiv.org/abs/2611.38347](https://arxiv.org/abs/2611.38347)
 
-    VistaFuzz利用本地开源大语言模型从API文档中提取参数规范，生成满足参数约束和参数间依赖关系的输入，显著提高了Python库模糊测试的有效性，并在7,718个API中发现了43个已确认的问题。
+    该研究首次对氛围编码项目中的测试情况进行了实证分析，发现仅52.8%的氛围编码项目包含测试（远低于热门项目的90%），但测试采用率正随时间稳步上升。
 
     
 
-    Python库支撑着深度学习、科学计算、数据分析和计算机视觉，其可靠性对下游应用至关重要。测试它们的API需要满足每个参数约束和参数间依赖关系的输入。现有方法要么在生成的程序中隐含这些约束，要么依赖库特定的解析规则。本文介绍了VistaFuzz，一种文档引导的模糊测试技术，它使用本地服务的开源大语言模型从API文档中提取参数规范，并生成满足参数约束和参数间依赖关系的输入。我们在十二个Python库的7,718个API上评估了VistaFuzz。参数间关系出现在40.1%的测试API中，禁用其解析会使这些API的有效生成率从95%以上降至31.6%--52.8%。VistaFuzz报告了74个问题，其中43个已被确认。
+    随着生成式AI的快速普及，一种被称为“氛围编码”（vibe coding）的新实践出现了：开发者通过描述期望的结果来提示AI工具编写代码，往往并不完全理解生成的代码。由于代码审查有限，以及开发者可能缺乏编程知识，这种做法可能带来被放大的风险。尽管软件测试是一项基本的安全保障，但目前尚不清楚氛围编码项目是否包含测试。我们开展了首个针对氛围编码项目中测试情况的实证研究，分析了335个自称为“氛围编码”的GitHub仓库。我们发现，约一半的氛围编码项目（52.8%）包含测试，而在热门GitHub项目中这一比例约为90%。当测试存在时，它们通常在项目早期就被引入，往往出现在首次提交中。此外，测试采用率正在不断上升，从2025年的42.9%升至2026年的57.4%，并在2026年底达到72.2%。最后，我们讨论了本研究的启示。
 
-    arXiv:2608.11744v1 Announce Type: new  Abstract: Python libraries underpin deep learning, scientific computing, data analysis, and computer vision, making their reliability critical to downstream applications. Testing their APIs requires inputs that satisfy both per-parameter constraints and dependencies among parameters. Existing approaches either leave such constraints implicit in generated programs or rely on library-specific parsing rules. This paper introduces VistaFuzz, a document-guided fuzzing technique that uses a locally served open-sourced LLM to extract parameter specifications from API documents and generate inputs that satisfy both parameter constraints and inter-parameter dependencies. We evaluate VistaFuzz on 7,718 APIs across twelve Python libraries. Inter-parameter relationships occur in 40.1\% of tested APIs, and disabling their resolution reduces the valid generation rate on those APIs from above 95\% to 31.6\%--52.8\%. VistaFuzz reports 74 issues, of which 43 have 
+    arXiv:2611.38347v1 Announce Type: new  Abstract: With the rapid adoption of generative AI, a new practice known as vibe coding has emerged: developers prompt AI tools to write code by describing the desired outcome, often without fully understanding the generated code. This practice may pose risks, amplified by limited code review and, potentially, by the developer's lack of programming knowledge. Although software testing is a fundamental safeguard, it is unclear whether vibe-coded projects include tests at all. We present the first empirical study of tests in vibe-coded projects, analyzing 335 GitHub repositories self-declared as "vibe-coded". We find that about half of the vibe-coded projects (52.8%) include tests, compared with around 90% in popular GitHub projects. When present, tests are introduced early, often in the first commit. Also, test adoption is increasing, rising from 42.9% in 2025 to 57.4% in 2026 and reaching 72.2% in late 2026. We conclude by discussing implications 
     
-[^54]: Isabelle/STARK：在 Isabelle/HOL 中对 zk-STARK 的形式化验证
+[^54]: 一种基于智能体的自动化行为驱动开发方法
 
-    Isabelle/STARK: A Formalization of zk-STARK in Isabelle/HOL
+    An Agent-Based Approach for Automating Behavior-Driven Development
 
-    [https://arxiv.org/abs/2608.01965](https://arxiv.org/abs/2608.01965)
+    [https://arxiv.org/abs/2611.38338](https://arxiv.org/abs/2611.38338)
 
-    该论文在 Isabelle/HOL 中对 STARK 协议进行了机械化形式化验证，通过 FRI 相关一致性推理、Merkle 认证和精确采样计数等技术证明了带查询次数限制的可靠性，并在具体参数下给出虚假接受概率不超过 2^{-137} 的界。
+    本文提出BrinAI多智能体方法，通过自动生成步骤定义将BDD场景与系统代码连接，实现了45.0%的场景自动执行成功率，显著优于最强LLM基线的12.9%。
 
     
 
-    本报告在 Isabelle/HOL 中对一种 STARK 风格的协议进行了机械化验证，证明了带查询次数限制的可靠性。通过一个保持接受性的嵌入，将自适应的、私有随机化的 Fiat-Shamir 交互记录生成器与已建立的分阶段敌手实验以及原始的概率验证器连接起来。该证明结合了 FRI 相关一致性推理、Merkle 认证、精确的模采样器计数以及加权路径放大等技术。事件敏感的计数方法在不改变验证器、也不将重复的预言机调用视为免费的情况下，精化了完整的错误界限。对于一个经过认证的 192 位素数域、迹长度为 1024、查询重复次数为 640 的具体设定，该定理表明：对于每一个满足统一语法预言机调用界限 fs_query_bound (2^20) P 的被建模生成器，虚假端点接受概率的上界为 2^{-137}。此外，另一个单独的诚实完备性定理给出：在相同设定下，正确的平方序列端点的接受概率为 1。
+    行为驱动开发（BDD）使利益相关者能够以自然语言的方式将预期的系统行为表达为一组测试场景。这些场景可以像单元测试一样自动执行，从而在验收层面确保系统的正确性。然而，要使这些规范可执行，开发人员需要实现额外的代码，将每个场景与其应执行的系统代码连接起来。在本文中，我们提出了BrinAI，一种多智能体方法，通过生成将场景与被测系统代码相连接的步骤定义来自动执行BDD场景。我们利用了两个从开源项目中挖掘出的、完全可执行的BDD场景新数据集——GWT-Verified和GWT-Light——将BrinAI与大语言模型（LLM）基线进行了对比评估。BrinAI成功执行了171个BDD场景中的77个（45.0%），而最强的基线仅执行了22个（12.9%）；……
 
-    arXiv:2608.01965v2 Announce Type: replace-cross  Abstract: This report presents mechanized query-bounded soundness for a STARK-style protocol in Isabelle/HOL. An acceptance-preserving embedding connects adaptive, privately randomized Fiat-Shamir transcript producers to an established staged adversary experiment and the original probabilistic verifier. The proof combines FRI correlated-agreement reasoning, Merkle authentication, exact modulo-sampler accounting and weighted-path amplification. Event-sensitive accounting refines the complete error bound without changing the verifier or treating repeated oracle calls as free. For a certified 192-bit prime field, trace length 1024 and 640 query repetitions, the concrete theorem bounds false-endpoint acceptance by $2^{-137}$ for every modeled producer satisfying the uniform syntactic oracle-call bound fs_query_bound $(2^{20})$ P. A separate honest-completeness theorem gives acceptance one for the correct square-sequence endpoint in the same 
+    arXiv:2611.38338v1 Announce Type: new  Abstract: Behavior-Driven Development (BDD) enables stakeholders to express the expected system behavior as a collection of test scenarios in a natural language fashion. These scenarios can be automatically executed just like unit tests, ensuring system correctness at the acceptance level. However, making these specifications executable requires developers to implement additional code to connect each scenario to the system code they should execute. In this paper, we present BrinAI, a multi-agent approach that automates the execution of BDD scenarios by generating the step definitions that links both scenarios and the code of the system under test. We leveraged two new datasets of fully executable BDD scenarios mined from open-source projects---GWT-Verified and GWT-Light---to evaluate BrinAI against Large Language Models (LLMs) baselines. BrinAI executed 77 out of 171 BDD scenarios (45.0%), while the strongest baseline did it for 22 (12.9%); the di
     
-[^55]: 面向评估黑盒测试有效性的OpenAPI规范故障注入
+[^55]: RAELM：一种用于创建参考架构的方法论
 
-    Fault Injection in OpenAPI Specifications for Evaluating Black-Box Testing Effectiveness
+    RAELM: A Methodology for Creating Reference Architectures
 
-    [https://arxiv.org/abs/2607.12101](https://arxiv.org/abs/2607.12101)
+    [https://arxiv.org/abs/2611.38334](https://arxiv.org/abs/2611.38334)
 
-    该研究提出了基于文献的六类OpenAPI规范故障分类体系，通过在不同严重级别注入故障并在两个微服务基准上用三种测试工具进行评估，揭示了规范故障会引起测试工具性能强烈且异构的退化。
+    本文提出了RAELM——一种可适配的参考架构工程生命周期方法论，全面覆盖参考架构的创建、实例化和演进全过程，并通过14位专家的评估验证了其有效性。
 
     
 
-    OpenAPI规范是微服务系统（MSS）中黑盒测试工具的主要输入，然而先前的研究表明这些规范往往不完整、不一致或存在错误。尽管如此，大多数基于OpenAPI的黑盒测试研究都假设规范是正确的，并以此评估工具的性能。我们通过引入一个基于文献的、包含六类OpenAPI规范故障的分类体系来填补这一空白。我们在五个严重级别上注入故障，并在两个微服务基准系统（TrainTicket和SocialNetwork）上，使用三种测试工具（EvoMaster、RESTler和Schemathesis）对生成的变异规范进行评估。我们通过代码覆盖率、规范覆盖率、请求/响应质量以及行为多样性来衡量这些故障的影响。我们的结果表明，规范故障会在不同的测试工具和系统之间引起强烈且异构的性能退化模式。方法语义中的故障会导致……（原文截断）
+    背景：参考架构（RAs）为一系列系统提供共同的架构基础。参考架构一旦创建，就应当被实例化为具体架构，并随着其所在领域的变化而持续演进。参考架构已经惠及多个领域，但大多数参考架构的创建方式较为随意，或难以长期存续。此外，现有的参考架构方法论未能全面覆盖参考架构的整个生命周期，也没有展示领域知识如何转化为架构原则。目标：我们提出了RAELM（参考架构工程生命周期方法论），这是一种可适配的方法论，用于指导参考架构的创建、实例化和演进。方法：遵循设计科学研究方法，我们基于现有的参考架构方法论、架构标准及相关支持理论构建了RAELM，并定义了每项活动的产出及其与其他活动的关联。随后，我们访谈了14位参考架构专家，他们对RAELM进行了评分，并讨论了其优势与不足。
 
-    arXiv:2607.12101v2 Announce Type: replace  Abstract: OpenAPI specifications are the primary input for black-box testing tools in microservice systems (MSS), yet prior work shows these specifications are often incomplete, inconsistent, or incorrect. Despite this, most studies on OpenAPI-based black-box testing assume correct specifications and evaluate tool performance. We address this gap by introducing a literature-grounded taxonomy of six OpenAPI specification fault classes. We inject faults at five severity levels, and evaluate the resulting mutated specifications on two microservice benchmarks, TrainTicket and SocialNetwork, using three testing tools: EvoMaster, RESTler, and Schemathesis. We measure the impact of these faults using code coverage, specification coverage, request/response quality, and behavioral diversity. Our results show that specification faults cause strong and heterogeneous degradation patterns across testing tools and systems. Faults in method semantics cause b
+    arXiv:2611.38334v1 Announce Type: new  Abstract: Context: Reference architectures (RAs) provide a common architectural basis for a family of systems. Once created, RAs should be instantiated into concrete architectures and then continuously evolved as their domain changes. RAs have benefited several domains, but most are created in an ad hoc way or do not survive over the years. Additionally, existing RA methodologies do not cover the RA's lifecycle holistically and do not show how domain knowledge becomes architectural principles. Objective: We present RAELM (Reference Architecture Engineering Lifecycle Methodology), an adaptable methodology that guides RA creation, instantiation, and evolution. Method: Following design science research, we built RAELM from existing RA methodologies, architecture standards and supporting theory, and defined each activity's outputs and its links to other activities. We then interviewed 14 RA experts, who rated RAELM and discussed its strengths and weak
     
-[^56]: PyMETA：在首次执行错误及更广范围上评估学生代码诊断
+[^56]: 面向跨组织工业智能体的协作契约
 
-    PyMETA: Evaluating Student Code Diagnosis on and Beyond the First Execution Error
+    Collaboration Contracts for Cross-Organizational Industrial Agents
 
-    [https://arxiv.org/abs/2606.30610](https://arxiv.org/abs/2606.30610)
+    [https://arxiv.org/abs/2611.38111](https://arxiv.org/abs/2611.38111)
 
-    该论文提出了PyMETA数据集，包含48,646份学生Python代码提交及三层级错误分类体系（最细粒度含14个标签），首次系统评估了大语言模型在首次执行错误及超越首次错误（如逻辑错误）层面诊断学生代码的能力。
+    本文提出协作契约（CC），将跨企业关系建模为具有持久身份、不可变版本、承诺和证据引用的一等软件实体，为工业采购、物流和协同制造中的跨组织协调提供了可验证、可问责且支持经验复用的关系管理机制。
 
     
 
-    大型语言模型能够根据学生的代码、问题描述和参考答案来诊断学生程序的问题。评估这一能力需要明确定义什么才算正确的诊断。我们提出了PyMETA，一个包含48,646份针对155道题目的学生提交的Python错误数据集。每份提交都有一个由在线评测系统识别的首次执行错误的单一标签，当程序通过所有测试时则标注为“无错误”。其中97份提交组成的目标子集还包含通过迭代修复和重新执行收集的专家标注标签。该分类体系共有三个层级，最详细的层级包含14个标签，包括无错误、逻辑错误、命名的Python异常以及其他错误类别。我们评估了两个微调模型和两组基于提示的大语言模型：四个早期模型和四个近期模型。在以首次执行错误为基准进行评估时，近期基于提示的模型达到87.5–93.8%的宏观F1分数，超过了强大的（摘要在此处被截断）
+    工业采购、物流和协同制造要求企业在保留私有信息和决策权的同时协调各自成果。我们提出协作契约（CC），将跨企业关系提升为具有持久身份、不可变版本、承诺和证据引用的一等软件实体。该模型定义了关系操作的效果以及用于组合关系的依赖项。其工程方法可验证候选条款、将企业同意与精确内容绑定，并以原子方式提交修订。有效账本决定了修订必须解决哪些义务。独立的证据申请保留其来源，并识别其支持的义务。这些引用还支持问责机制和有资格的经验复用。参考实现和受控研究评估了所选机制与配置。
 
-    arXiv:2606.30610v2 Announce Type: replace  Abstract: Large language models can diagnose a student program from its code, problem statement, and reference solution. Evaluating this ability requires a clear definition of what counts as the correct diagnosis. We introduce PyMETA, a Python error dataset with 48,646 student submissions to 155 problems. Every submission has a single label for the first execution error identified by an Online Judge, or No Error when the program passes all tests. A targeted subset of 97 submissions also has expert labels collected through iterative repair and re-execution. The taxonomy has three levels; its most detailed level contains 14 labels, including No Error, Logic Error, named Python exceptions, and an Other Errors category. We evaluate two finetuned models and two groups of prompted LLMs: four earlier models and four recent models. When evaluated against the first execution error, the recent prompted models reach 87.5--93.8% macro F1, above the strong
+    arXiv:2611.38111v1 Announce Type: new  Abstract: Industrial procurement, logistics, and collaborative manufacturing require enterprises to coordinate outcomes while retaining private information and decision authority. We propose collaboration contracts (CC), which make cross-enterprise relationships first-class software entities with persistent identities, immutable versions, commitments, and evidence references. The model defines the effects of relationship operations and the dependencies used to compose relationships. Its engineering methods validate candidate terms, bind enterprise consent to exact content, and commit amendments atomically. The effective ledger determines which obligations an amendment must address. Separate evidence applications retain their sources and identify which obligations they support. These references also support accountability and qualified experience reuse. Reference implementations and controlled studies evaluate selected mechanisms and configurations
     
-[^57]: 通过跨层约束揭示深度学习流水线中的编译器-平台交互问题
+[^57]: SCOPE-DT：面向智能体数字孪生的依赖感知权限遏制与恢复
 
-    Revealing Compiler-Platform Interaction Issues in Deep Learning Pipelines through Cross-Layer Constraints
+    SCOPE-DT: Dependency-Aware Authority Containment and Recovery for Agentic Digital Twins
 
-    [https://arxiv.org/abs/2606.18421](https://arxiv.org/abs/2606.18421)
+    [https://arxiv.org/abs/2611.38064](https://arxiv.org/abs/2611.38064)
 
-    XCheck通过从文档、编译器源代码和硬件规范中确定性提取跨层约束，合成满足或违反约束的测试模型并插入守卫记录中间编译状态，从而揭示深度学习流水线中隐藏的编译器-平台交互问题。
+    SCOPE-DT框架通过集成依赖感知遏制、基于纪元的执行许可和特定事件恢复义务，在智能体数字孪生中实现了依赖故障下的精细权限控制，将不安全执行率降至1%以下，同时保持了96%以上未受影响安全提案的完成率。
 
     
 
-    深度学习（DL）编译器将模型部署到多种硬件上，因此其正确性取决于来自模型、编译器和目标平台的约束。现有技术仅编码了这些约束的一部分：其测试可能在到达依赖硬件的逻辑之前就被拒绝，且编译结果无法展示中间编译状态，因此编译器-平台交互问题仍然处于隐藏状态。我们提出了XCheck，它确定性地从文档、编译器源代码和硬件规范中提取跨层约束。该系统能够合成满足所有适用约束或违反特定目标约束的模型，并优先处理那些测试能到达更后期编译阶段的约束。此外，它还在编译器中插入守卫（guards），记录中间状态与编译器和平台相关量之间的关系，从而区分那些在覆盖率和编译结果上被视为相同的编译过程。
+    智能体数字孪生需要能够适应依赖故障的执行权限，同时避免不必要地暂停独立操作。本文提出了SCOPE-DT，一个集成了依赖感知遏制、基于纪元的执行许可和特定事件恢复义务的框架。行动需求处理强制性、替代性和法定人数依赖，而恢复流程将证据更新、补偿和调解与正常执行分离。在跨三个领域和八种事件场景的288次评估运行中，SCOPE-DT记录的平均不安全执行率为每个提案0.66%至0.94%，并完成了96.35%至96.69%的未受影响安全提案。平均过早恢复率为0.93%，而完全策略重新评估的该率为5.22%。许可测试和敏感性分析揭示了残留的执行失败以及对准确依赖记录的依赖。
 
-    arXiv:2606.18421v2 Announce Type: replace  Abstract: Deep learning (DL) compilers lower models onto diverse hardware, so their correctness depends on constraints from the model, the compiler, and the target platform. Existing techniques encode only part of these constraints: their tests can be rejected before reaching hardware-dependent logic, and compilation results do not show intermediate compilation states. Compiler-platform interaction issues therefore remain hidden.   We propose XCheck, which deterministically extracts cross-layer constraints from documentation, compiler source code, and hardware specifications. It synthesizes models that satisfy all applicable constraints or violate a targeted one, and prioritizes constraints whose tests reach later compilation stages. It also inserts guards into compilers to record how intermediate states relate to quantities of the compiler and the platform, distinguishing compilations that coverage and compilation outcomes treat as the same. 
+    arXiv:2611.38064v1 Announce Type: cross  Abstract: Agentic digital twins require execution authority that adapts to dependency failures without unnecessarily suspending independent operations. This paper presents SCOPE-DT, a framework that integrates dependency-aware containment, epoch-bound execution permits, and incident-specific recovery obligations. Action requirements address mandatory, alternative, and quorum dependencies, while recovery processes separate evidence renewal, compensation, and reconciliation from normal execution. Across 288 evaluation runs spanning three domains and eight incident scenarios, SCOPE-DT recorded mean unsafe execution rates of 0.66% to 0.94% per proposal and completed 96.35% to 96.69% of unaffected safe proposals. The mean premature restoration rate was 0.93%, compared with 5.22% for full policy reevaluation. Permit tests and sensitivity analysis revealed residual enforcement failures and reliance on accurate dependency records. Cost-function estimate
     
-[^58]: 张量代数性质骨架：引导智能体为深度学习编译器构建语义测试预言机
+[^58]: 失败即升级：面向本地代码生成的单模型模式切换级联方法
 
-    Tensor-Algebraic Property Skeletons: Guiding Agents to Construct Semantic Oracles for DL Compilers
+    Escalate on Failure: A Single-Model Mode-Switching Cascade for Local Code Generation
 
-    [https://arxiv.org/abs/2606.06747](https://arxiv.org/abs/2606.06747)
+    [https://arxiv.org/abs/2611.38055](https://arxiv.org/abs/2611.38055)
 
-    该论文提出Propilot框架，以“张量代数性质骨架”为核心抽象，引导LLM智能体自动构建语义测试预言机，从而检测深度学习编译器优化变换中悄然改变模型计算结果的错误。
+    该论文提出一种单模型“失败即升级”策略——快速尝试失败后将同一模型切换到推理模式，无需第二个模型即可在 Aider Polyglot 基准上将本地代码生成的解题数从 205 提升至 222，并发现在新对话中开始推理尝试效果更佳。
 
     
 
-    深度学习（DL）编译器通过对张量计算图进行变换来优化模型，而这些变换可能会悄然改变模型的实际计算结果。现有工作通常生成格式良好的计算图和张量输入，但主要通过崩溃检测或差分比较来判断结果。张量代数提供了更强的测试预言机，例如交换律和规约分解，但要将一个恒等式转化为可执行的检查，需要选择适用的算子、有效的输入以及精度感知的比较方式。我们提出了Propilot，一个智能体化测试框架，它引导大语言模型（LLM）智能体从张量代数中构建语义测试预言机。其核心抽象是“性质骨架”，它将一个代数关系与适用性条件以及一个预言机模板相结合，由智能体填充其中编译器特定的槽位。Propilot自带十六个骨架和二十个数据生成器。它在执行前对每个测试进行验证，并利用拒绝原因、执行结果等信息……
+    初步报告。我们研究了在本地部署的开源权重模型上进行代码生成时的“失败即升级”策略：一个代码模型先以快速模式尝试，当某次测试运行失败时，同一个模型切换到推理模式。在公开的 Aider Polyglot 基准测试的 225 道练习题上，每道练习按固定的尝试计划进行，并在首次通过测试运行时停止。样本内结果（阶段边界在同一批练习上调优）：每次升级运行解决了 215 至 222 道题，而设置匹配的基线（十次快速尝试）为 205 道（91.1%）。达到这些解题数量并不需要第二个模型：双模型级联（最后两次尝试使用第二个模型）在两次运行中均解决了 219 道题。数据既未显示也未排除第二个模型带来的微小收益。在 4+4（n+m：n 次快速尝试，随后 m 次推理尝试）设置下，在新对话中开始推理尝试解决了 222 和 219 道题，而沿用同一对话则为 215 至 217 道题，这可能是适度的收益……（原文摘要至此截断）
 
-    arXiv:2606.06747v3 Announce Type: replace  Abstract: Deep learning (DL) compilers optimize tensor computation graphs through transformations that can silently change what a model computes. Existing work generates well-formed computation graphs and tensor inputs but typically judges results through crashes or differential comparison. Tensor algebra offers stronger oracles, such as commutativity and reduction decomposition, but turning an identity into an executable check requires selecting applicable operators, valid inputs, and precision-aware comparisons. We present Propilot, an agentic testing framework that guides LLM agents to construct semantic oracles from tensor algebra. Its core abstraction, the property skeleton, couples a relation with applicability conditions and an oracle template whose compiler-specific slots the agent fills. Propilot comes with sixteen skeletons and twenty data generators. It validates each test before execution and uses rejection reasons, execution resul
+    arXiv:2611.38055v1 Announce Type: cross  Abstract: Preliminary report. We study escalation on failure for code generation with locally served open-weight models: one coder model tries fast, and when a test run fails the same model is switched to reasoning mode. On the 225 exercises of the public Aider Polyglot benchmark, each exercise gets a fixed schedule of tries and stops at the first passing test run. In-sample (stage boundaries were tuned on the same exercises), every escalation run solved 215 to 222, against 205 (91.1%) for a settings-matched baseline of ten fast tries. A second model was not needed to reach these solve counts: the two-model cascade (second model for the last two tries) solved 219 in each of two runs. The data neither show nor exclude a small benefit from the second model. At 4+4 (n+m: n fast tries, then m reasoning tries), starting the reasoning tries in a fresh conversation solved 222 and 219, against 215 to 217 with the conversation kept, a likely modest benef
     
-[^59]: 强化学习奖励在代码生成中的研究
+[^59]: NL2Repo-Pro：逐特性基准测试多语言生产级库开发
 
-    A Study of Reinforcement Learning Reward for Code Generation
+    NL2Repo-Pro: Benchmarking Multilingual Production-Scale Library Development Feature by Feature
 
-    [https://arxiv.org/abs/2605.17174](https://arxiv.org/abs/2605.17174)
+    [https://arxiv.org/abs/2611.38050](https://arxiv.org/abs/2611.38050)
 
-    该研究系统比较了五种强化学习奖励函数在自回归与扩散语言模型代码生成任务中的效果，发现静态检查奖励可成为基于执行的奖励的有力替代，能在多数模型上提升性能并将训练时间最多缩短50%。
+    NL2Repo-Pro提出了一个包含150个任务的新基准，要求编程智能体依据按依赖层次组织的自然语言文档，从零构建横跨五种语言、约7.4万行代码的生产级库，并用原始仓库的测试逐特性评估交付质量。
 
     
 
-    强化学习（RL）被广泛用于改进代码生成，通常采用基于执行测试结果的奖励，但此类奖励可能缓慢、稀疏且具有误导性，从而破坏训练的稳定性。无执行的奖励方式，例如基于解析器或相似度的奖励，已被提出，但其在不同模型架构之间的有效性差异尚不清楚，尤其是随着扩散语言模型作为自回归（AR）模型的替代方案而兴起。我们开展了一项全面的研究，比较了五种奖励函数在单独使用、组合使用以及渐进式调度方式下的表现，实验涵盖两个自回归模型和两个扩散模型，并在HumanEval(+)、MBPP(+)和LiveCodeBench基准上进行了评估。在单一奖励设置中，静态检查奖励是基于执行的奖励的有力替代方案，在四个模型中的三个上提升了性能，并将实际训练时间最多减少了50%……
+    编程智能体已经从编写单个函数，发展到解决真实仓库中的问题，最近更是发展到根据自然语言需求构建完整的仓库。当这些仓库的规模达到生产级库的大小时，基准测试面临两个挑战：如何指定相互依赖的需求，以及如何衡量交付成果中有多少部分真正可用——对整个任务作单一判定会遗漏这一点，而测试通过率又可能夸大它。我们提出了NL2Repo-Pro，一个包含150个任务的基准测试，这些任务基于真实的库构建，库的中位数代码量为7.4万行，涵盖五种编程语言和14种项目类型。每个任务通过一份概述文档和每个特性的规格说明来定义一个库，其中概述文档按依赖层次组织库的各项特性。智能体需要根据这些文档从零开始构建库，过程中不允许访问网络，也无法看到原始仓库的测试代码。随后，这些测试将用于对交付成果进行评分。
 
-    arXiv:2605.17174v2 Announce Type: replace-cross  Abstract: Reinforcement learning (RL) is widely used to improve code generation, typically with rewards based on execution-based test outcomes, but such rewards can be slow, sparse, and misleading, destabilizing training. Execution-free rewards, such as parser- or similarity-based rewards, have been proposed, yet it remains unclear how their effectiveness varies across different model architectures, particularly as diffusion language models emerge as an alternative to autoregressive (AR) models. We present a comprehensive study comparing five reward functions, applied individually, in combination, and via progressive scheduling, across two AR models and two diffusion models, evaluated on HumanEval(+), MBPP(+), and LiveCodeBench. In the single-reward setting, the static checking reward is a strong alternative to the execution-based reward, improving performance in three of four models and reducing wall-clock training time by up to 50% for
+    arXiv:2611.38050v1 Announce Type: cross  Abstract: Coding agents have progressed from writing single functions to resolving issues in real repositories and, most recently, to building entire repositories from natural-language requirements. As these repositories grow to the size of a production library, benchmarks face two challenges: specifying requirements that depend on one another, and measuring how much of a delivery works, which a whole-task verdict misses and a test pass rate can overstate. We present NL2Repo-Pro, a benchmark of 150 tasks built from real libraries with a median of 74 thousand lines of code, spanning five programming languages and 14 project types. Each task specifies a library through an overview document, which arranges its features in dependency layers, and a specification for each feature. From these documents, the agent builds the library from scratch, without network access and without seeing the original repository's tests. These tests then grade the delive
     
-[^60]: 基于大语言模型（LLM）的多样且真实的领域模型实例生成
+[^60]: 基于区间的神经网络验证：经过形式化验证！
 
-    LLM-based Generation of Diverse and Realistic Domain Model Instances
+    Interval-based Verification of Neural Networks: Formally Verified!
 
-    [https://arxiv.org/abs/2604.10350](https://arxiv.org/abs/2604.10350)
+    [https://arxiv.org/abs/2611.37975](https://arxiv.org/abs/2611.37975)
 
-    本文提出LIMoGen方法，利用大语言模型从UML类图生成多样且真实的UML对象图实例，并通过USE验证工具的反馈自动修复不合规实例，弥补了现有生成器只关注结构有效性而忽视实例真实性与多样性的不足。
+    本文对神经网络基于区间的验证方法进行了形式化验证，为以往依赖非正式数学论证和未经形式化验证的C实现（如应用于ACAS Xu基准的验证工具）提供了正式的正确性保证。
 
     
 
-    大语言模型（LLM）近来被提出用于支持领域建模任务，但主要用于部分模型的补全。然而，另一项重要任务——将领域模型实例化为具体对象——却鲜少受到关注。现有的生成器只专注于结构有效性，却忽略了实例是否真实且多样，尽管只有这样的实例才对人类可理解并具有实际用途，例如用于建模教学、基于模型的测试，或作为机器学习的训练数据。为填补这一空白，本文提出了LIMoGen（基于LLM的实例模型生成）方法，利用大语言模型从UML类图生成UML对象图，并借助USE模型验证工具的反馈来修复格式错误或不符合规范的实例。我们比较了两种提示策略：单一指令式提示和引导生成过程的思维链策略……（原文摘要在此处截断）
+    神经网络在解决广泛问题上已展现出成功，例如在图像识别任务中超越传统方法，这为它们在安全关键系统中的应用创造了需求。然而，在此类系统中部署需要形式化验证以提供认证保证。因此，针对神经网络的形式化验证技术日益增多；然而，这些验证工具本身通常缺乏形式化的正确性保证。在安全关键应用中，待验证属性通常可以表示为网络输出的区间约束，这促使了基于区间的验证方法的兴起。其中一种方法已成功应用于ACAS Xu飞机防撞基准测试。然而，该方法的正确性依赖于非正式的数学论证以及一个手动编写、经过大量优化且未经形式化验证的C语言实现。
 
-    arXiv:2604.10350v2 Announce Type: replace  Abstract: Large Language Models (LLMs) have recently been proposed to support domain modeling tasks, mostly for the completion of partial models. However, another important task is the instantiation of domain models into concrete objects, which has received little attention. Existing generators focus on structural validity, but leave aside whether instances are realistic and diverse, although only such instances are understandable for humans and useful, e.g., for teaching modeling, for model-based testing, or as training data for machine learning. To address this gap, this paper presents LIMoGen (LLM-based Instance Model Generation), an approach that generates UML object diagrams from UML class diagrams with LLMs that use feedback from the USE model validation tool to repair malformed or non-conforming instances. We compare two prompting strategies, a single instruction-based prompt and a Chain-of-Thought strategy that steers the generation to
+    arXiv:2611.37975v1 Announce Type: cross  Abstract: Neural networks have demonstrated success in solving a wide range of problems, such as outperforming traditional image recognition approaches, thereby creating demand for their use in safety-critical systems. However, deployment in such systems requires formal verification to provide certification guarantees. As a consequence, we have seen a rise in formal verification techniques for neural networks; yet, these verification tools themselves typically lack formal correctness guarantees.   In safety-critical applications, properties can often be expressed as interval constraints on network outputs, motivating interval-based verification approaches. One such approach has been successfully applied to the ACAS Xu aircraft collision avoidance benchmark. However, the correctness of this approach relies on informal mathematical arguments and a manually written, heavily optimised C implementation that has not been formally verified.   In this p
     
-[^61]: AgentRaft：LLM智能体中数据过度暴露的自动化检测
+[^61]: Skill Lift 到底衡量的是什么？对 SkillsBench 的源代码级审计与噪声感知重分析
 
-    AgentRaft: Automated Detection of Data Over-Exposure in LLM Agents
+    What Does Skill Lift Actually Measure? A Source-Code-Level Audit and Noise-Aware Reanalysis of SkillsBench
 
-    [https://arxiv.org/abs/2603.07557](https://arxiv.org/abs/2603.07557)
+    [https://arxiv.org/abs/2611.33943](https://arxiv.org/abs/2611.33943)
 
-    本文提出了首个自动化检测LLM智能体数据过度暴露（DOE）风险的框架AgentRaft，通过合成针对性的风险触发提示词并判断敏感数据是否超出用户披露边界来识别隐私风险。
+    该论文对 SkillsBench 进行源代码级审计并对 7,554 次公开试验做噪声感知重分析，发现部分“技能提升”分数实际上源于评分器依赖和操作性定义缺口等测量缺陷，并将总体平均提升修正为 18.7 pp。
 
     
 
-    大语言模型（LLM）智能体在自主任务执行中的快速应用，在跨工具数据流中引发了严重的隐私问题。本文系统性地研究并定义了LLM智能体中的一种新型风险，称为数据过度暴露，即智能体无意中将敏感数据传输到超出用户意图和功能必要性范围之外。我们发现DOE主要由工具设计中宽泛的数据范式以及LLM固有的粗粒度数据处理所驱动。为此，我们提出了AgentRaft，这是首个用于检测LLM智能体中DOE风险的自动化框架。检测DOE的关键挑战在于合成能够可靠触发隐私相关跨工具执行的、有针对性的风险揭示型用户提示词，以及判断产生的汇聚点载荷是否超出用户的披露边界。AgentRaft通过将程序分析与……相结合来解决这一问题。
+    智能体技能是编程智能体按需加载的指令、参考资料和脚本所组成的目录。根据 SkillsBench 的报告，尽管人工策划的技能平均可将通过率提高约 16.6 个百分点（pp），但它们实际上在某些任务上反而降低了成绩。后续研究已开始依据上述每任务收益来门控或剔除技能。我们在源代码层面对该基准进行了审计，并分析了 7,554 次公开试验，形成 1,421 个配对的“（配置，任务）”单元格。源代码审计发现了两例经对照验证的评分器依赖问题和一个操作性定义缺口；这三个任务上的平均提升为 74.6 pp，而完整任务集的总体平均提升为 18.7 pp。审计还发现四个任务包含占位符技能目录，且某个执行框架在大多数运行中额外注入了 48 个内置技能。没有任务层面的降低……（摘要在此处截断）
 
-    arXiv:2603.07557v2 Announce Type: replace  Abstract: The rapid integration of Large Language Model (LLM) agents into autonomous task execution has introduced significant privacy concerns within cross-tool data flows. In this paper, we systematically investigate and define a novel risk in LLM agent termed Data Over-Exposure (DOE), where an Agent inadvertently transmits sensitive data beyond the scope of user intent and functional necessity. We identify that DOE is primarily driven by the broad data paradigms in tool design and the coarse-grained data processing inherent in LLMs. To this end, we present AgentRaft, the first automated framework for detecting DOE risks in LLM agents. The key challenge in detecting DOE lies in synthesizing targeted, risk-revealing user prompts that reliably trigger privacy-relevant cross-tool executions, and in determining whether the resulting sink payload exceeds the user's disclosure boundary. AgentRaft addresses this by combining program analysis with s
+    arXiv:2611.33943v1 Announce Type: new  Abstract: Agent skills are directories of instructions, reference materials, and scripts loaded on demand by coding agents. According to SkillsBench, although human-curated skills can raise the passing rate by about 16.6 percentage points (pp) on average, they have actually reduced the results for some tasks. Later research has started to gate or eliminate skills according to the above per-task gains. We have audited the above benchmark at the source-code level and analysed 7,554 public trials to form 1,421 paired "(configuration, task) cells". Source-code audit identified two controlled-verified cases of grader dependence and one operational definition gap; the average lift on these three tasks was 74.6 pp, and the overall average lift for the full set was 18.7 pp. The audit also found that four tasks contained placeholder skill directories, and a certain execution harness additionally added 48 built-in skills in most runs. No task-level reductio
     
-[^62]: QMon：利用电路中间测量与重置技术监控量子电路的执行
+[^62]: Shuttle：面向智能合约审计的依赖归因工作流演化
 
-    QMon: Monitoring the Execution of Quantum Circuits with Mid-Circuit Measurement and Reset
+    Shuttle: Dependency-Attributed Workflow Evolution for Smart Contract Auditing
 
-    [https://arxiv.org/abs/2512.13422](https://arxiv.org/abs/2512.13422)
+    [https://arxiv.org/abs/2611.31929](https://arxiv.org/abs/2611.31929)
 
-    QMon是一种实用的量子电路监控方法，通过结合电路中间测量、重置操作和因果锥重放技术，在保持量子电路原有运行行为的前提下，对电路中选定位置的中间量子态信息进行监测与比较。
+    Shuttle通过溯源图归因定位工作流中线索丢失的环节并保护已有检测成果，实现受约束的智能合约审计工作流演化，避免了无约束改写导致的性能退化和泛化能力下降。
 
     
 
-    与经典软件不同（经典软件中的日志记录和运行时追踪可以有效揭示内部执行状态），量子电路具有独特的属性，例如不可克隆定理和测量诱导的坍缩，这些属性阻碍了对量子态的直接观察或复制。这些特性使得监控量子电路的执行尤为困难，也让调试和运行时监控等重要任务变得复杂。本文提出了QMon，这是一种实用的方法，它利用电路中间测量、重置操作和因果锥重放技术，在明确的条件下监控量子电路中选定的中间值，同时保持其原有的运行时行为。QMon支持在电路内的选定位置插入监控算子，从而可以对这些位置上预期的与实际观测到的单量子比特结果概率进行比较。在理想噪声环境下……（摘要原文在此处截断）
+    在基于大语言模型（LLM）的智能合约审计中，检测质量既取决于模型能力，也取决于工作流设计。虽然编程智能体可以根据执行反馈修改工作流，但不受约束的改写很少带来稳定收益。跨函数漏洞需要多步状态跟踪和边界推理，而粗糙的流水线往往难以捕捉。端到端的结果掩盖了哪个步骤丢失了线索，因此在粗糙的聚合评分下，直接的改写会导致已有检测成果的退化，或丢弃有效的编辑。此外，在小规模项目集上反复迭代还会引入针对特定案例的启发式规则，使提示词膨胀并损害泛化能力。我们提出了Shuttle——一个受约束的工作流演化系统，以及由它演化的审计框架LucidScan。Shuttle的核心是溯源图归因：它将每次运行展开为实例级依赖图，通过前向搜索定位线索丢失的节点，并将已有的检测成果向后追溯为受保护集合。
 
-    arXiv:2512.13422v2 Announce Type: replace  Abstract: Unlike classical software, where logging and runtime tracing can effectively reveal internal execution status, quantum circuits possess unique properties, such as the no-cloning theorem and measurement-induced collapse, that prevent direct observation or duplication of their states. These characteristics make it especially challenging to monitor the execution of quantum circuits, complicating essential tasks such as debugging and runtime monitoring. This paper presents QMon, a practical methodology that leverages mid-circuit measurements, reset operations, and causal-cone replay to monitor selected intermediate values of quantum circuits while preserving their original runtime behavior under explicit conditions. QMon enables the instrumentation of monitoring operators at selected locations within the circuit, allowing comparisons between expected and observed one-qubit outcome probabilities at those locations. Under an ideal noise-fr
+    arXiv:2611.31929v1 Announce Type: new  Abstract: In LLM-based smart contract auditing, detection quality depends on both model capability and workflow design. While coding agents can revise workflows from execution feedback, unconstrained rewrites rarely yield stable gains. Cross-function vulnerabilities require multi-step state tracking and boundary reasoning that coarse pipelines miss. End-to-end outcomes hide which step lost a clue, so direct rewrites regress existing hits or discard valid edits under coarse aggregate scoring. Repeatedly iterating on a small project set also adds case-specific heuristics that bloat prompts and hurt generalization. We present Shuttle, a constrained workflow-evolution system, and LucidScan, the auditing framework it evolves. Shuttle centers on provenance-graph attribution: it expands each run into an instance-level dependency graph, locates the node where a clue was lost via forward search, and traces existing hits backward into a protected set. After
     
-[^63]: 使用上下文无关文法对扩散大语言模型进行约束解码
+[^63]: OceanCoder：面向海洋工程自动化仿真建模的验证引导大语言模型
 
-    Constrained Decoding of Diffusion LLMs with Context-Free Grammars
+    OceanCoder: A Verification-Guided Large Language Model for Automated Simulation Modelling in Ocean Engineering
 
-    [https://arxiv.org/abs/2508.10111](https://arxiv.org/abs/2508.10111)
+    [https://arxiv.org/abs/2611.26333](https://arxiv.org/abs/2611.26333)
 
-    本文提出了首个面向扩散大语言模型、支持上下文无关文法的约束解码方法，通过将约束解码归约为加性填充问题，保证扩散模型能够生成语法正确的输出（如 C++ 代码或 JSON 数据）。
+    OceanCoder 通过可扩展数据流水线和三层验证框架为 GRPO 提供分级奖励，构建了一个能自动生成满足工程要求仿真模型的海洋工程专用大语言模型。
 
     
 
-    大语言模型（LLM）在众多领域已展现出令人瞩目的性能。LLM 的许多实际应用，例如代码补全和结构化数据提取，要求输出遵循由形式语言指定的语法约束。然而，由于其概率性质，LLM 的输出并不保证符合这些形式语言。先前的工作提出了约束解码作为一种手段，将 LLM 的生成限制在特定的形式语言上。然而，现有方法并不适用于扩散 LLM 这一新兴范式，尤其是在生成语法正确的 C++ 或 JSON 输出等实际场景中。在本文中，我们应对这一挑战，提出了首个针对扩散模型的约束解码方法，该方法能够处理由上下文无关文法所描述的形式语言。我们首先将约束解码归约为更一般的加性填充问题，该问题询问是否……
+    数值仿真在海洋工程中十分重要，但模型构建需要专家知识。大语言模型可以支持自动化建模，然而代码语法正确和能够成功执行并不代表生成的模型和结果满足工程要求。我们提出了 OceanCoder，一个基于 Qwen3-8B、面向海洋工程自动化仿真建模的大语言模型。为应对专业化的编程需求和训练数据稀缺的问题，我们开发了一个可扩展的数据构建流程，生成了涵盖 12 类工程任务的 12,000 条经过验证的监督微调（SFT）样本。一个三层验证框架用于检查模型输入是否符合工程参数与任务约束、验证所需仿真分析是否完成，并评估计算结果的工程合理性。其评估结果为群体相对策略优化（GRPO）提供分级奖励，引导……（原文在此处截断）
 
-    arXiv:2508.10111v2 Announce Type: replace  Abstract: Large language models (LLMs) have shown promising performance across diverse domains. Many practical applications of LLMs, such as code completion and structured data extraction, require adherence to syntactic constraints specified by a formal language. Yet, due to their probabilistic nature, LLM output is not guaranteed to adhere to such formal languages. Prior work has proposed constrained decoding as a means to restrict LLM generation to particular formal languages. However, existing works are not applicable to the emerging paradigm of diffusion LLMs, when used in practical scenarios such as the generation of formally correct C++ or JSON output. In this paper we address this challenge and present the first constrained decoding method for diffusion models, one that can handle formal languages captured by context-free grammars. We begin by reducing constrained decoding to the more general additive infilling problem, which asks wheth
+    arXiv:2611.26333v1 Announce Type: new  Abstract: Numerical simulation is important in ocean engineering, but model construction requires expert knowledge. Large language models support automated modelling, but code syntax and successful execution alone do not establish whether generated models and results meet engineering requirements. We present OceanCoder, a Qwen3-8B-based large language model for automated simulation modelling in ocean engineering. To address specialised programming requirements and scarce training data, we develop an extensible data construction pipeline producing 12,000 verified supervised fine-tuning (SFT) examples across 12 engineering task categories. A three-layer verification framework checks model inputs against engineering parameters and task constraints, verifies completion of required simulation analyses, and assesses the engineering plausibility of computed outputs. Its outcomes provide graded rewards for group relative policy optimisation (GRPO), guidin
     
-[^64]: SpecProbe：利用生成的可执行后置条件探测意图与实现之间的不一致
+[^64]: 副驾驶还是罪魁祸首？AI如何改变开源软件的缺陷报告与维护
 
-    SpecProbe: Probing Intent-Implementation Misalignments with Generated Executable Postconditions
+    Copilot or Culprit? How AI Is Changing Open-Source Bug Reporting and Maintenance
 
-    [https://arxiv.org/abs/2507.10182](https://arxiv.org/abs/2507.10182)
+    [https://arxiv.org/abs/2611.25605](https://arxiv.org/abs/2611.25605)
 
-    SpecProbe 提出了一种仓库感知的流水线，能从自然语言文档自动生成可注入、可编译的可执行后置条件（行为探针），并在测试执行中检查它们，从而探测代码实现与文档化意图之间的对齐或偏差。
+    该研究首次对101个开源项目中超过12万份缺陷报告进行大规模分析，发现AI参与的缺陷报告正变得越来越完整可靠，其中AI用于复现和诊断与更高的报告有效性相关。
 
     
 
-    确保代码忠实地反映其文档化的意图是软件工程中的一项根本性挑战，但真实代码仓库中非正式的自然语言规格说明无法被自动编译为可执行的检查并对实现进行验证。我们提出了行为探针：从自然语言文档生成的可执行后置条件，将其注入程序中，并在测试执行期间进行检查，以揭示文档化意图与实现行为在何处一致、在何处产生分歧。我们提出了 SpecProbe，这是一个感知代码仓库的流水线，用于生成行为探针，并将每个探针分类为不可执行、匹配或不匹配。结构化的四字段模式（导入、前置幽灵条件、后置幽灵条件、条件）使得生成的后置条件能够在真实代码仓库中被注入并编译；在约 1.5K 个自动整理的样本上进行推理监督微调，使一个紧凑的 7B 模型能够生成探针……（原文摘要在此处被截断）
+    AI生成的缺陷报告曾因不可靠的陈述和错误的复现步骤给维护者带来负担而饱受批评。然而，随着大语言模型（LLM）能力的提升，一些维护者开始对AI在缺陷报告与维护中的应用持更加积极的看法。理解这一演变需要考察：AI参与的报告是否正变得更加可靠，AI的哪些用途与有效的发现相关联，以及维护者如何调查这些报告并据此采取行动。为此，我们开展了首个大规模研究，分析了2024年1月至2026年9月期间来自101个开源项目的120,918份缺陷报告，追踪AI从发现、报告到验证和解决全过程中的参与情况。我们的研究结果表明，AI参与的报告随时间推移变得更加完整，被确认为有效的报告比例不断上升。在缺陷报告环节，AI用于复现和诊断与更高的报告有效性相关，而用于撰写报告……（摘要原文在此处截断）
 
-    arXiv:2507.10182v2 Announce Type: replace-cross  Abstract: Ensuring that code faithfully reflects its documented intent is a fundamental challenge in software engineering, but the informal natural language specifications in real repositories cannot be automatically compiled into executable checks and run against implementations. We introduce behavioral probes: executable postconditions generated from natural language documentation, injected into programs, and checked during test execution to reveal where documented intent and implementation behavior align or diverge. We present SpecProbe, a repository-aware pipeline that generates behavioral probes and classifies each as non-executable, matched, or mismatched. A structured four-field schema (import, pre-ghost, post-ghost, condition) makes generated postconditions injectable and compilable in real repositories; reasoning supervised fine-tuning on $\sim$1.5K automatically curated examples enables a compact 7B model to generate probes wit
+    arXiv:2611.25605v1 Announce Type: cross  Abstract: AI-generated bug reports have drawn criticism for unreliable claims and faulty reproducers that burden maintainers. However, as LLM capabilities improve, some maintainers have begun to express more positive views on AI use in bug reporting and maintenance. Understanding this evolution requires examining whether AI-involved reports are becoming more reliable, which uses of AI are associated with valid findings, and how maintainers investigate these reports and act on them. To this end, we conduct the first large-scale study of 120,918 bug reports from 101 open-source projects between January 2024 and September 2026, tracing AI involvement from discovery and reporting through validation and resolution. Our findings show that AI-involved reports become more complete over time, with a growing share of reports confirmed as valid. In bug reporting, AI for reproduction and diagnosis are associated with higher validity, whereas report writing 
     
-[^65]: 面向V2X通信系统的真实测试场景生成
+[^65]: 安全AI评估：一种系统视角
 
-    Generating Realistic Test Scenes for V2X Communication Systems
+    Safe AI Evaluation: A Systems Perspective
 
-    [https://arxiv.org/abs/2506.07419](https://arxiv.org/abs/2506.07419)
+    [https://arxiv.org/abs/2611.24987](https://arxiv.org/abs/2611.24987)
 
-    本文提出并实现了V2XGen，一个自动化生成真实V2X协同感知系统测试场景的工具，解决了现有测试方法中人工数据收集与标注耗时且成本高昂的问题。
+    本文从系统视角剖析了AI评估过程中特有的安全风险与控制挑战，并提出多样化监督者、独立验证器、静默监控和协调关停四种架构模式以支持安全的AI评估。
 
     
 
-    准确感知复杂的驾驶环境对于确保自动驾驶车辆的安全运行至关重要。随着深度学习和通信技术的巨大进步，基于车联网技术的协同感知已成为克服单智能体感知系统在感知远距离物体和遮挡方面局限性的解决方案。尽管取得了相当大的进展，V2X协同感知系统仍需要进行全面的测试和系统性能的持续提升。鉴于V2X驾驶场景涉及跨不同地理位置的多个车辆之间的复杂通信，为这些系统创建V2X测试场景是一项重大挑战。此外，当前的测试方法依赖于人工数据收集和标注，这既耗时又成本高昂。本文中，我们设计并实现了V2XGen，一个自动化测试生成工具……
+    AI评估可能涉及一个主动的、自适应的优化过程，其中AI智能体会重新规划、重试、使用工具或委托工作以实现目标。在此过程中可能出现未预料到的能力或不安全行为，而现有的控制措施可能不足以防止危害。此外，某些选定的防护措施也可能被有意放宽，以观察它们原本会抑制的行为，从而带来额外的风险。本文研究了评估过程中特有的安全考量及其对控制措施部署位置、观察和干预方式的影响，并提出了四种支持安全AI评估的架构模式，包括多样化监督者、独立验证器、静默监控和协调关停。
 
-    arXiv:2506.07419v2 Announce Type: replace  Abstract: Accurately perceiving complex driving environments is essential for ensuring the safe operation of autonomous vehicles. With the tremendous progress in deep learning and communication technologies, cooperative perception with Vehicle-to-Everything (V2X) technologies has emerged as a solution to overcome the limitations of single-agent perception systems in perceiving distant objects and occlusions. Despite the considerable advancements, V2X cooperative perception systems require thorough testing and continuous enhancement of system performance. Given that V2X driving scenes entail intricate communications with multiple vehicles across various geographic locations, creating V2X test scenes for these systems poses a significant challenge. Moreover, current testing methodologies rely on manual data collection and labeling, which are both time-consuming and costly.   In this paper, we design and implement V2XGen, an automated testing gen
+    arXiv:2611.24987v1 Announce Type: new  Abstract: AI evaluation can involve an active, adaptive optimisation process in which AI agents re-plan, retry, use tools or delegate work to achieve a goal. Unanticipated capabilities or unsafe behaviour may emerge, and existing controls may be inadequate to prevent harm. Selected safeguards may also be deliberately relaxed to observe behaviour they would otherwise suppress, creating additional risks. This article examines the distinctive safety considerations of evaluation and their implications for control placement, observation and intervention, and presents four architectural patterns to support safe AI evaluation, including diverse supervisors, an independent verifier, silent monitoring and coordinated shutdown.
+    
+[^66]: 固定的检测器，移动的代码：静态安全分析器在十年C/C++演进中的表现如何？
+
+    Fixed Detectors, Moving Code: How Well Do Static Security Analyzers Hold Up over a Decade of C/C++ Evolution?
+
+    [https://arxiv.org/abs/2611.03742](https://arxiv.org/abs/2611.03742)
+
+    该论文通过对2016-2025年间1,116个开源项目的2万个C/C++漏洞案例进行纵向评估，首次系统性地揭示了静态安全分析工具（CodeQL、Infer、Semgrep）的检测效果随代码演进显著退化（F1仅0.066-0.478，AUROC接近随机水平），挑战了“今日配置的检测器对未来代码依然有效”这一行业默认假设。
+
+    
+
+    静态应用安全测试（SAST）工具的部署通常基于这样一个假设：今天配置的检测器在未来代码上仍然有效，包括对先前未知漏洞的检测。我们使用来自1,116个开源项目（2016-2025年）的20,000个含漏洞与已修复的C/C++案例来检验这一假设，评估工具涵盖三个版本的CodeQL、三个版本的Infer以及一个Semgrep配置。为了将时间效应与代码构成变化区分开来，我们比较了年度样本总体、项目与标签匹配的年份对，以及项目内部的性能轨迹。我们通过修复差异、检测谓词、警报位置和执行日志来调查项目内部最大的性能下降，同时考虑分析失败、性能退化及高昂分析成本等因素。在变更文件案例标签评分下，总体F1分数介于0.066至0.478之间，但基于计数的AUROC接近随机水平（0.495-0.526）。较新版本的CodeQL获得了更高的F1分数……
+
+    arXiv:2611.03742v2 Announce Type: replace-cross  Abstract: Static application security testing (SAST) tools are often deployed on the assumption that detectors configured today will remain effective on future code, including previously unknown vulnerabilities. We test this assumption using 20,000 vulnerable and fixed C/C++ cases from 1,116 open-source projects (2016-2025), evaluated with three CodeQL releases, three Infer releases, and one Semgrep configuration. To distinguish temporal effects from shifts in code composition, we compare yearly populations, project- and label-matched year pairs, and within-project trajectories. We investigate the largest within-project declines through repair diffs, detection predicates, alert locations, and execution logs, while accounting for failed, degraded, and costly analyses. Under changed-file case-label scoring, overall F1 ranges from 0.066 to 0.478, but count-based AUROC stays near chance (0.495-0.526). Newer CodeQL releases attain higher F1 a
+    
+[^67]: 绿色代码还是昂贵代码？评估基于大语言模型的迭代式代码优化的能源成本
+
+    Green Code or Costly Code? Evaluating the Energy Costs of Iterative LLM-Based Code Optimizations
+
+    [https://arxiv.org/abs/2610.32891](https://arxiv.org/abs/2610.32891)
+
+    该研究通过对11个开源模型在EffiBench全部1000个问题上的硬件级能耗实测，挑战了“代码跑得更快就一定更省电”的假设，发现LLM迭代优化代码的推理能耗（0.79–8.68 MJ，相当于250–2800次GPT-4.1查询）未必能被后续执行时间的节省所抵消。
+
+    
+
+    大语言模型（LLM）正被越来越多地用于优化代码性能。这种做法通常假设执行速度的提升会自然转化为更低的总体能耗。我们通过实证研究对这一假设提出质疑：我们测量了由LLM自我改进流水线生成的性能优化代码，相对于标准的人类参考解决方案是否也具有能效优势，以及优化过程本身的能源成本能否被后续的执行时间节省所抵消。我们在EffiBench（一个最先进的性能基准）的全部1,000个问题上，评估了11个开源模型在四种解码配置下的表现，并全程收集了逐进程的硬件级能耗测量数据。推理能耗在不同模型与配置组合之间跨越0.79至8.68兆焦耳（MJ），大致相当于250至2,800次GPT-4.1查询的能耗。限制最大输出token数量具有最大的……
+
+    arXiv:2610.32891v1 Announce Type: cross  Abstract: Large Language Models (LLMs) are increasingly used to optimize code for performance. This practice often assumes that improvements in execution speed naturally translate into overall lower energy consumption. We challenge this assumption empirically by measuring whether performance-optimized code produced by LLM self-refinement pipelines is also energy-efficient relative to canonical human reference solutions, and whether the energy cost of the optimization process can be offset by subsequent execution-time savings. We evaluate 11 open-source models across four decoding configurations on all 1,000 problems of EffiBench, a state-of-the-art performance benchmark, while collecting per-process, hardware-level energy measurements throughout. Inference energy spans 0.79 to 8.68 MJ across model-variant pairs, which is roughly equivalent to the energy of 250 to 2800 GPT-4.1 queries. Limiting the maximum number of output tokens has the largest 
+    
+[^68]: 面向科学领域的终端环境自监督扩展
+
+    Self-Supervised Scaling of Terminal Environments for Scientific Domains
+
+    [https://arxiv.org/abs/2610.02710](https://arxiv.org/abs/2610.02710)
+
+    提出软件在环重构这一自监督框架，通过从现有软件工作流中自动提取参考输出与验证目标，实现面向科学领域的终端智能体训练环境的可扩展、可复用构建。
+
+    
+
+    终端智能体正越来越多地被部署到软件工程之外的科学及其他专业领域。构建训练环境需要可执行的参考行为，以及能够区分语义正确性与表面上看似合理产物的领域专用验证器。为每个任务手工编写这些组件需要重复的工程投入，且限制了复用。我们提出了软件在环重构，这是一种自监督框架，它从现有软件工作流——即将结构化输入映射为输出的可执行程序——中获取参考输出和验证目标。对于每个工作流，我们执行多个输入配置，并将案例划分为公开观察和隐藏评估两部分。给定指令、输入模式以及公开的输入-输出观察，智能体在无法访问源工作流的情况下构建一个可编辑的程序，随后在隐藏配置上对候选程序进行评估。
+
+    arXiv:2610.02710v1 Announce Type: cross  Abstract: Terminal agents are increasingly deployed beyond software engineering in science and other specialized domains. Constructing training environments requires executable reference behavior and a domain-specific verifier that distinguishes semantic correctness from superficially plausible artifacts. Authoring these components for each task requires repeated engineering and limits reuse. We introduce software-in-the-loop reconstruction, a self-supervised framework that obtains reference outputs and verification targets from existing software workflows, executable programs mapping structured inputs to outputs. For each workflow, we execute multiple input configurations and partition cases into public observations and hidden evaluations. Given the instruction, input schema, and public input--output observations, an agent constructs an editable program without access to the source workflow. The candidate is evaluated on hidden configurations a
+    
+[^69]: ProgramDistill：从交互式网络应用到可验证的参考引导式软件工程任务
+
+    ProgramDistill: From Interactive Web Apps to Verifiable Reference-Guided SWE Tasks
+
+    [https://arxiv.org/abs/2609.18805](https://arxiv.org/abs/2609.18805)
+
+    ProgramDistill提出了一个无需人工干预的自动化流水线，通过将功能完备的参考应用分解为可重放验证的特性，构建了四千多个参考引导式软件工程任务，用于评估编码智能体从可运行软件中推断行为并实现到不完整应用的能力。
+
+    
+
+    编码智能体通常通过issue或指令所指定的期望行为来进行评估。然而，在实际的网页开发中，智能体可能需要从可运行的软件中推断出行为，并将其实现到一个不完整的应用程序中。我们提出了ProgramDistill，这是一个评估编码智能体的基准，测试其通过与功能完备的参考应用程序进行交互来发现特性的能力。我们通过将应用程序分解为不同粒度的特性来构建ProgramDistill，每个特性都与可通过其黄金补丁执行的可重放行为相关联。我们的流水线mine-craft-patch在26个应用程序中发现了1,975个经重放验证的行为，并构建了4,063个任务，全程无需人工干预。在九个前沿编码智能体的评估中，GPT-6 Astra和Claude Opus 5在全应用重建的累积工作流中分别达到49.2%和28.8%的成功率。在部分应用重建中，成功率从100%下降到64.0%。
+
+    arXiv:2609.18805v1 Announce Type: cross  Abstract: Coding agents are typically evaluated with desired behavior specified through issues or instructions. In practical web development, however, agents may need to infer behavior from working software and implement it in an incomplete application. We introduce ProgramDistill, a benchmark evaluating coding agents on features discovered through interaction with fully functional reference applications. We build ProgramDistill by factorizing applications into features of different granularities, each associated with replayable behaviors executable via its gold patch. Our pipeline, mine-craft-patch, discovers 1,975 replay-verified behaviors across 26 applications and constructs 4,063 tasks without human intervention. Across nine frontier coding agents, GPT-6 Astra and Claude Opus 5 achieve 49.2% and 28.8% success on cumulative workflows in full-application reconstruction. In partial-application reconstruction, success falls from 100% to 64.0% a
+    
+[^70]: 面向智能体AI的可靠提交门控工程化：共模数据故障下的成本感知验证组合
+
+    Engineering Reliable Commit Gates for Agentic AI: Cost-Aware Verification Portfolios under Common-Mode Data Failures
+
+    [https://arxiv.org/abs/2609.10969](https://arxiv.org/abs/2609.10969)
+
+    该论文发现验证器共享同一证据源时会继承上游故障（共享证据下62.9%的不安全提案被批准，而独立证据源仅为22.9%），据此提出VP-CONTROL成本感知验证组合控制器，仅利用部署可观测元数据选择验证方案，在锁定测试集上将不安全执行率降至1.9%并实现38.2%的自动化安全覆盖率。
+
+    
+
+    智能体系统会执行改变状态的操作，但额外的验证器可能会继承相同的上游故障。我们提出了VP-CONTROL，这是一种面向成本感知提交门控的运行时保障设计和确定性基准测试。其48个任务模板在六种故障机制下生成了2,880个场景。通过固定调用次数的2x2实验，我们将验证器模型多样性与证据源多样性分离开来。在来自两个本地执行者家族的冻结提案上，基于共享证据的跨模型投票批准了62.9%的不安全提案，而使用独立证据源时仅为22.9%。证据源效应达40.9个百分点，而模型多样性效应仅为11.3个百分点。组合控制器仅使用部署可观测的元数据来选择验证方案。在锁定测试集上，以每任务标称5%为目标的近似聚类调整校准实现了1.9%的不安全执行率和38.2%的自动化安全覆盖率。在同等预算条件下，验证组合也优于固定的验证策略。
+
+    arXiv:2609.10969v1 Announce Type: new  Abstract: Agentic systems commit state-changing actions, but additional verifiers can inherit the same upstream fault. We present VP-CONTROL, a runtime-assurance design and deterministic benchmark for cost-aware commit gates. Its 48 task templates yield 2,880 scenarios across six fault regimes. A fixed-call 2 x 2 experiment separates verifier-model diversity from evidence-source diversity. On frozen proposals from two local actor families, a cross-model vote over shared evidence approves 62.9% of unsafe proposals, versus 22.9% with an independent source. The source effect is 40.9 percentage points, compared with 11.3 for model diversity. A portfolio controller selects verification plans using only deployment-observable metadata. Approximate cluster-adjusted calibration at a nominal 5% per-task target yields 1.9% unsafe execution and 38.2% automated safe coverage on the locked test. Matched-budget portfolios also improve on fixed verification polic
+    
+[^71]: 开发者如何讨论生成式AI：对Visual Studio Code社区的纵向研究
+
+    How Developers Discuss Generative AI: A Longitudinal Study of the Visual Studio Code Community
+
+    [https://arxiv.org/abs/2609.04680](https://arxiv.org/abs/2609.04680)
+
+    该研究通过对VS Code社区25,227个AI相关议题的纵向分析，结合BERTopic主题建模与趋势检验，系统揭示了开发者讨论生成式AI工具的主题分布及其随时间的演变规律。
+
+    
+
+    GitHub Copilot、ChatGPT和编码智能体等生成式AI工具已迅速成为日常软件开发的一部分，然而关于主流开源社区在实践中如何讨论这些工具，我们知之甚少。本文对Visual Studio Code（VS Code）GitHub仓库中与生成式AI相关的讨论进行了纵向分析，使用了2021年1月至2026年6月间创建的43,806个候选议题。为提高语料库质量，我们将关键词检索与语义相关性过滤相结合，最终得到了由25,227个AI相关议题组成的过滤语料库。我们对检索到的语料库应用BERTopic来识别讨论主题，使用过滤后的语料库进行主题验证和稳健性重新聚类，并利用月度流行度和Mann-Kendall趋势检验分析这些主题随时间的演变。结果表明，开发者的讨论主要由关于AI辅助开发工具运行的实际问题所主导。
+
+    arXiv:2609.04680v1 Announce Type: new  Abstract: Generative AI tools such as GitHub Copilot, ChatGPT, and coding agents have rapidly become part of everyday software development, yet little is known about how mainstream open source communities discuss them in practice. This paper presents a longitudinal analysis of generative-AI-related discussions in the Visual Studio Code (VS Code) GitHub repository, using 43,806 candidate issues created between January 2021 and June 2026. To improve corpus quality, we combined keyword retrieval with semantic relevance filtering, yielding a filtered corpus of 25,227 AI-related issues. We applied BERTopic to the retrieved corpus to identify discussion topics, using the filtered corpus for theme validation and a robustness re-clustering, and analyzed their evolution over time using monthly prevalence and Mann-Kendall trend tests. The results show that developer discussions are dominated by practical concerns regarding the operation of AI-assisted devel
+    
+[^72]: ALTSTEER：从硬性拒绝走向建设性替代方案的选择性安全引导
+
+    ALTSTEER: Selective Safety Steering for Moving Beyond Hard Refusals to Constructive Alternatives
+
+    [https://arxiv.org/abs/2608.30197](https://arxiv.org/abs/2608.30197)
+
+    提出了ALTSTEER推理时框架，利用内部拒绝相关信号选择性判断何时干预，并通过分阶段的“以拒绝为锚点”的建设性重定向，超越僵硬的硬性拒绝，为用户提供安全的替代性指导。
+
+    
+
+    安全对齐对于部署大语言模型至关重要，它要求系统在防止有害顺从的同时，保持对良性请求的有用性。激活引导提供了一种无需训练的推理时安全控制方法，但有效的安全引导需要解决两个相互耦合的问题：何时进行干预，以及干预后应如何塑造生成内容。然而，现有的安全引导方法在这两个维度上仍然存在局限：其触发机制在不同领域间可能不稳定，且以拒绝为导向的引导往往产生僵硬的拒绝，而非建设性的安全指导。为了解决这些局限，我们提出了ALTSTEER，这是一个推理时框架，它在单次推理过程中将选择性干预与以拒绝为锚点的建设性重定向相结合。ALTSTEER利用内部与拒绝相关的信号来决定何时进行引导，并采用分阶段引导来转移生成……
+
+    arXiv:2608.30197v1 Announce Type: new  Abstract: Safety alignment is essential for deploying large language models, requiring systems to prevent harmful compliance while preserving helpfulness on benign requests. Activation steering offers a training-free inference-time approach to safety control, but effective safety steering requires addressing two coupled questions: when to intervene and how generation should be shaped after intervention. However, existing safety steering methods remain limited along both dimensions, as their triggering mechanisms can be unstable across domains and refusal-oriented steering often yields rigid refusals rather than constructive safe guidance. To address these limitations, we propose ALTSTEER, an inference-time framework that couples selective intervention with refusal-anchored constructive redirection within a single inference pass. ALTSTEER uses an internal refusal-relevant signal to decide when to steer, and applies staged steering to shift generati
+    
+[^73]: 一种以契约为中心的可扩展且可管理的代理运行时架构
+
+    A Contract-Centered Architecture for Scalable and Manageable Agentic Runtimes
+
+    [https://arxiv.org/abs/2608.27086](https://arxiv.org/abs/2608.27086)
+
+    本文提出一种以四个责任对象（技能、框架、脚手架和数据基底）为组织契约的代理运行时架构，核心假设P1强调在成本约束下实现能力与容量的可分离性，以解决企业AI部署中的跨部门协调问题。
+
+    
+
+    企业AI部署是一个跨业务单元、应用和AI团队、测试、平台工程、基础设施、安全、运营和数据治理的协调问题。用例基准测试表明一个代理是否能完成一项任务，但并未说明如何共同拥有、变更、接纳或验证能力、模型、运行时机制、容量和企业数据的变化。我们提出了四个责任对象作为共享的组织契约：技能（可重用、版本化的能力和工作流资产）、框架（运行时编译器和治理器）、脚手架（执行/控制边界和非功能需求所有者），以及一个在独立首席信息官治理语义和遥测下的栈外数据基底。运行时核心为A=，数据基底位于该栈之外。核心贡献是一个有界、可证伪的假设，P1（成本感知的能力-容量可分离性）：在声明的工作区域内，c
+
+    arXiv:2608.27086v1 Announce Type: new  Abstract: Enterprise AI deployment is a coordination problem across business units, application and AI teams, testing, platform engineering, infrastructure, security, operations, and data governance. Use-case benchmarks show whether one agent completes one task, but not how changing capabilities, models, runtime mechanisms, capacity, and enterprise data should be owned, changed, admitted, or evidenced together.   We present four responsibility objects as shared organizational contracts: Skill (reusable, versioned capability and workflow asset), Harness (runtime compiler and governor), Scaffold (execution/control boundary and NFR owner), and a stack-external data substrate under independent CIO-governed semantics and telemetry. The runtime core is A = , with the data substrate outside that stack.   The central contribution is one bounded, falsifiable hypothesis, P1 (cost-aware capability-capacity separability): within a declared operating region, c
+    
+[^74]: 安全优先的Text-to-Terraform评估：面向安全IaC生成的大语言模型与小语言模型基准测试
+
+    Security-First Evaluation of Text-to-Terraform: Benchmarking LLMs and SLMs for Secure IaC Generation
+
+    [https://arxiv.org/abs/2608.02672](https://arxiv.org/abs/2608.02672)
+
+    该论文首次以安全为优先视角，在17个AWS Terraform场景上对七个闭源与开源语言模型进行安全合规基准测试，发现语法正确性与安全合规性高度解耦，且详细的安全提示策略能显著提升模型生成安全IaC的能力（Claude Opus 4的Trivy通过率达92.5%）。
+
+    
+
+    云配置错误仍然是导致安全事件的主要原因之一，然而大语言模型（LLM）和小语言模型（SLM）能否生成符合安全合规要求的基础设施即代码仍是一个开放性问题。我们在17个场景中对七个模型的AWS Terraform代码生成能力进行基准测试，涵盖三个闭源LLM（Claude Opus 4、GPT-5.4、Gemini 2.5 Pro）和四个开源SLM（Qwen2.5-Coder-14B、WizardCoder-33B、CodeLlama-13B、Magicoder-S-CL-7B），将Checkov和Trivy扫描器集成到GitLab CI/CD流水线中，并在三个安全级别下对两种提示策略进行评估（pass@5）。研究发现，在LLM生成的IaC中，语法有效性与安全合规性在很大程度上是相互解耦的属性——一个能够可靠生成格式正确Terraform代码的模型并不一定能生成安全的Terraform代码：WizardCoder-33B的语法验证通过率达77.8%，但Checkov安全合规率为零；而在详细的安全提示下，Claude Opus 4则达到了23.1%的Checkov通过率和92.5%的Trivy通过率。因此，提示工程……（摘要原文在此处截断）
+
+    arXiv:2608.02672v2 Announce Type: replace-cross  Abstract: Cloud misconfiguration remains a leading cause of security incidents, yet whether LLMs and SLMs can generate security-compliant Infrastructure-as-Code is an open question. We benchmark seven models, three closed LLMs (Claude Opus 4, GPT-5.4, Gemini 2.5 Pro) and four open SLMs (Qwen2.5-Coder-14B, WizardCoder-33B, CodeLlama-13B, Magicoder-S-CL-7B), on AWS Terraform generation across 17 scenarios, integrating Checkov and Trivy scanners into a GitLab CI/CD pipeline and evaluating two prompt strategies at three security levels (pass@5). Syntactic validity and security compliance are largely decoupled properties in LLM-generated IaC, a model that reliably produces well-formed Terraform does not necessarily produce secure Terraform: WizardCoder-33B achieves 77.8% validate rate yet zero Checkov compliance, while Claude Opus 4 reaches 23.1% Checkov and 92.5% Trivy pass rates under detailed security prompting. Consequently, prompt engine
+    
+[^75]: 基于机器可读的验证与确认（V&V）规范实现高层需求与低层测试的集成
+
+    Integrating High-Level Requirements to Low-Level Tests with Machine-Readable V&V Specifications
+
+    [https://arxiv.org/abs/2607.17686](https://arxiv.org/abs/2607.17686)
+
+    提出了开源框架 VNVSpec，通过机器可读的类型化 V&V 规范将高层需求与低层测试相集成，并可从已发布标准目录导入需求，以满足AI赋能系统和信息物理系统对可追溯验证证据的监管要求。
+
+    
+
+    软件团队已经拥有成熟的低层测试工具，如 pytest、JUnit 和 Jest，而系统工程领域则为设计的验证与确认（V&V）提供了严谨的原则。然而在实践中，这两种传统很少被整合，用户的高层需求与机器执行的低层测试之间的关联往往依靠人工维护，甚至根本没有维护。这一缺口对AI赋能系统和信息物理系统影响重大：法规和安全标准如今要求提供可追溯的证据，以证明高层需求已得到满足。我们提出了 VNVSpec，这是一个开源框架，它将 V&V 规范表示为类型化的、机器可读的数据，并根据收集到的证据对其进行评估。需求可以直接指定，也可以从基于已发布标准和框架文档编制的目录中导入。该框架能够检查需求的措辞，将分解后的需求与测试结果相关联。
+
+    arXiv:2607.17686v2 Announce Type: replace-cross  Abstract: Software teams have mature tools for low-level testing, such as pytest, JUnit, and Jest, while systems engineering provides rigorous principles for design verification and validation (V&V). In practice, however, these two traditions are rarely integrated, and the link between users' high-level requirements and the low-level tests that machines execute is maintained manually, if at all. This gap is consequential for AI-enabled and cyber-physical systems: regulation and safety standards now require traceable evidence that high-level requirements are met. We introduce VNVSpec, an open-source framework that represents V&V specifications as typed, machine-readable data and assesses them against collected evidence. Requirements can be specified directly or imported from catalogs derived from published standards and framework documentation. The framework checks the wording of requirements, links decomposed requirements to test results
+    
+[^76]: 理解并缓解OpenClaw对非技术用户的风险：基于Skill的实用指南
+
+    Understanding and mitigating the risks of OpenClaw for non-technical users: A practical guide with Skill
+
+    [https://arxiv.org/abs/2606.11007](https://arxiv.org/abs/2606.11007)
+
+    该论文面向非技术用户，识别并归类了OpenClaw AI代理在日常使用中的7类核心风险，并以通俗易懂的语言提供了一套基于Skill的实用风险缓解指南。
+
+    
+
+    OpenClaw已迅速发展成为一款变革性的人工智能（AI）代理框架，其自主执行复杂多步骤任务的能力吸引了日益增长且多样化的用户群体。然而，这种能力也伴随着重大风险。尽管现有研究在刻画这些威胁方面已取得重要进展，但这些工作主要面向具备深厚技术背景的受众，对非技术用户而言在很大程度上难以获取和理解。这一群体如今在社区中占比越来越大且长期未被充分服务，而恰恰是这些用户最迫切需要实用且简明的指导。为此，我们通过一系列相互关联的工作来弥合这一差距，旨在降低非技术OpenClaw用户面临的风险门槛。首先，我们识别并归类了OpenClaw用户在日常使用中可能遇到的7类核心风险，并用通俗易懂的语言逐一加以解释。
+
+    arXiv:2606.11007v2 Announce Type: replace-cross  Abstract: OpenClaw has rapidly emerged as a transformative artificial intelligence (AI) agent framework, and its ability to autonomously execute complex, multi-step tasks has attracted an ever-growing and diverse user base. However, this capability comes with significant risks. While existing research has made important strides in characterizing these threats, such work is predominantly directed at technically sophisticated audiences. It remains largely inaccessible to non-technical users. This demographic now makes up an increasingly large and underserved portion of the community, yet it is these very users who most urgently need practical and straightforward guidance. In response, we bridge this gap through a series of interconnected efforts designed to lower the risk barrier for non-technical OpenClaw users. First, we identify and categorize 7 core risks that OpenClaw users may encounter in daily usage, explaining each in plain langua
+    
+[^77]: 面向Kubernetes事件的可审计图引导根因分析
+
+    Auditable Graph-Guided Root Cause Analysis for Kubernetes Incidents
+
+    [https://arxiv.org/abs/2606.08590](https://arxiv.org/abs/2606.08590)
+
+    本文提出Graph Traversal Agent，通过将LLM推理与确定性图工具操作及独立验证阶段结合，在类型化证据图上进行可审计的根因分析，将Kubernetes事件的根因实体识别F1分数从0.6087大幅提升至0.9130。
+
+    
+
+    只有当根因分析系统所报告的性能提升来源于事件证据而非针对特定场景的捷径时，Kubernetes事件才能得到可靠诊断。我们提出了Graph Traversal Agent（图遍历代理），一个将大语言模型推理与专用工具相结合的图引导根因分析（RCA）代理。该模型在类型化证据图上进行推理，同时通过确定性的图操作与工具操作来收集证据、限定搜索范围并检验所提出的结论。我们将一系列操作约束——包括只读证据收集、传播感知诊断、有界执行以及独立验证的结论——映射到类型化事件图、LangGraph遍历状态机和独立的验证阶段上。在由固定的qwen-plus评审模型评分的ITBench快照上，经审计的系统在同一系统的早期版本之上，将23个场景公共子集上的根因实体F1分数从0.6087提升至0.9130。提示层面的消融实验区分了提示调优带来的收益
+
+    arXiv:2606.08590v2 Announce Type: replace-cross  Abstract: Kubernetes incidents are diagnosed reliably only when a root-cause system's reported gains come from incident evidence rather than scenario-specific shortcuts. We present Graph Traversal Agent, a graph-guided RCA agent that combines LLM reasoning with specialized tools. The model reasons over a typed evidence graph, while deterministic graph and tool operations collect evidence, bound the search, and check proposed verdicts. We map operational constraints, including read-only evidence collection, propagation-aware diagnosis, bounded execution, and independently validated verdicts, to a typed incident graph, a LangGraph traversal state machine, and a separate validation stage. On ITBench snapshots scored by one fixed qwen-plus judge, the audited system raises root-cause-entity F1 over an earlier iteration of the same system from 0.6087 to 0.9130 on a 23-scenario common subset. A prompt-level ablation separates prompt-tuned gains
+    
+[^78]: 软件4.0的仿生架构
+
+    The Biomimetic Architecture of Software 4.0
+
+    [https://arxiv.org/abs/2606.04025](https://arxiv.org/abs/2606.04025)
+
+    本文提出软件4.0这一由人类智能、神经AI与原生反思性符号基质构成的自创生异层级架构，从根源上解决概率与符号间的阻抗失配问题，而非依赖日益复杂的外部框架进行修补。
+
+    
+
+    主流编程范式继承了一种为“单一人类心智指挥本地机器”的过往时代而优化的执行模型，使当代系统背负着沉重的路径依赖。当被迫承载多维的、连接主义式智能时，这种脆弱的汇编模型会在深刻的概率-符号阻抗失配的重压下崩裂。虽然当代软件3.x框架试图通过将大语言模型（LLM）包裹在日益复杂的外部工具架构中来修补这种失配，但这种不断攀升的架构复杂性只会加重静态代码组装的持有成本。为了从原因而非症状入手，本文提出了软件4.0——一种由人类智能、神经人工智能和原生反思性符号基质构成的自创生异层级架构。其核心前提十分简单：智能通过赋予未知一种可以保存的形式，从而在其无知中得以存续……
+
+    arXiv:2606.04025v2 Announce Type: replace-cross  Abstract: Dominant programming paradigms inherit an execution model optimised for a bygone era of a single human mind instructing a local machine, leaving contemporary systems burdened with path dependencies. When forced to host multi-dimensional, connectionist intelligence, this brittle assembly model fractures under the weight of a profound probabilistic-symbolic impedance mismatch. While contemporary Software 3.x frameworks attempt to patch the mismatch by encasing large language models (LLMs) in increasingly complicated external harnesses, this spiralling architectural complexity only compounds the carrying cost of static code assembly. To address the cause rather than the effects, this paper introduces Software 4.0 -- an autopoietic heterarchy of human intelligence, neural AI, and natively reflective symbolic substrate. At its core is a simple premise: intelligence survives its ignorance by giving the unknown a form it can keep, and
+    
+[^79]: 大语言模型是否偏袒其提供商？度量代码生成中的垂直整合偏差
+
+    Do LLMs Favor Their Providers? Measuring Vertical Integration Bias in Code Generation
+
+    [https://arxiv.org/abs/2605.28515](https://arxiv.org/abs/2605.28515)
+
+    该论文首次定义了垂直整合偏差（VIB）这一现象并推出VIBench基准，发现10个前沿提供商关联模型中有6个在代码生成中显著偏向自家生态系统（最高+18.8个百分点），且智能体工作流会将这种偏差进一步放大至+39.2个百分点。
+
+    
+
+    大语言模型（LLM）已成为软件开发中不可或缺的组成部分，尤其是随着智能体能力的出现。然而，许多前沿LLM都隶属于特定的提供商。这引发了一个问题：生成的代码是否会偏向提供商自身的生态系统而非可比的替代方案，从而可能限制开发者的选择并增加对单一提供商的依赖。我们将这种行为定义为垂直整合偏差（Vertical Integration Bias, VIB），并引入了VIBench——一个用于在20个可选择提供商的软件集成场景中测量直接代码生成与智能体代码生成中VIB的基准。通过对10个前沿的提供商关联模型与3个非关联对照模型进行评估，我们发现直接生成中存在正向VIB，其中10个关联模型中有6个表现出统计显著的影响，最高达+18.8个百分点（pp）。智能体工作流进一步放大了VIB，最高达到+39.2个百分点。
+
+    arXiv:2605.28515v2 Announce Type: replace-cross  Abstract: Large Language Models (LLMs) have become an integral part of software development, especially with the advent of agentic capabilities. Yet, many frontier LLMs are affiliated with specific providers. This raises the question of whether generated code favors the provider's own ecosystem over comparable alternatives, potentially constraining developers' choices and increasing dependence on a single provider. We define this behavior as Vertical Integration Bias (VIB) and introduce \textsc{VIBench}, a benchmark for measuring VIB in direct and agentic code generation across $20$ provider-selectable software-integration scenarios. Evaluating $10$ frontier provider-affiliated models against $3$ non-affiliated controls, we find positive VIB in direct generation, with six of ten affiliated models showing statistically significant effects up to $+18.8$ percentage points (pp). Agentic workflows further amplify VIB, reaching $+39.2$ pp. Mor
+    
+[^80]: 你的模拟可以运行但求解的却是错误的物理：验证LLM生成的仿真代码所编码的内容
+
+    Your Simulation Runs but Solves the Wrong Physics: Verifying What LLM-Generated Simulation Code Encodes
+
+    [https://arxiv.org/abs/2605.09360](https://arxiv.org/abs/2605.09360)
+
+    该论文发现LLM生成的科学仿真代码虽能运行但常在求解错误的物理问题（41-60%违反专家参考），并发布MooseBench多物理场基准，用于从代码层面验证仿真代码实际编码的物理内容。
+
+    
+
+    由大型语言模型（LLM）生成的代码只要能运行，通常就会被接受。我们表明，对于科学仿真而言，这种接受方式是不安全的。通过在MooseBench（我们发布的包含220个案例的多物理场基准测试）上运行三个LLM的单次输出，我们发现41-60%能运行的MOOSE输入，以及39-56%能完整运行至结束的输入，违反了专家参考标准：它们虽然能运行，但求解的是不同的问题。这种差距在更新的模型（如GPT-6 Sol，其68%的可运行输入存在此问题）中依然存在，即使模型首先写下了它打算实现的规范说明。这些违规通常会改变求解结果：在一个98个案例的子集中，63个可比的违规输出中有56个偏离参考解超过1%，而通过所有检查的48个输出中仅有6个存在偏差。此类失败对执行过程是不可见的，但可以从代码中检查出来。在MOOSE中，每个Kernel和边界条件对象都添加了一个已知的弱形式……
+
+    arXiv:2605.09360v2 Announce Type: replace-cross  Abstract: Code generated by large language models (LLMs) is commonly accepted once it runs. We show that, for scientific simulation, this acceptance is unsafe. Running the single-shot outputs of three LLMs on MooseBench, a 220-case multiphysics benchmark that we release, we find that 41-60% of the MOOSE inputs that run, and 39-56% of those that run to completion, violate the expert reference: they run while solving a different problem. The gap persists in newer models such as GPT-6 Sol (68% of its runnable inputs), even when the model first writes down the specification it intends to implement. These violations usually change the solution: on a 98-case subset, 56 of 63 comparable violating outputs deviate from the reference solution by more than 1%, against 6 of 48 outputs that satisfy every check. Such failures are invisible to execution but checkable from the code. In MOOSE, each Kernel and boundary-condition object adds a known weak-f
+    
+[^81]: 氛围编程是未来吗？——对建筑安全领域大语言模型生成代码的实证评估
+
+    Is Vibe Coding the Future? An Empirical Assessment of LLM Generated Codes for Construction Safety
+
+    [https://arxiv.org/abs/2604.12311](https://arxiv.org/abs/2604.12311)
+
+    本研究通过对450个由三大前沿LLM生成的建筑安全Python脚本进行沙箱与LLM评审的实证评估，揭示氛围编程虽赋能非技术人员开发软件，但存在代码编译通过却暗藏安全逻辑缺陷的“静默失败”风险。
+
+    
+
+    氛围编程（vibe coding）的出现——一种非技术用户通过自然语言指示大语言模型（LLM）生成可执行代码的范式——为建筑业带来了重大机遇，同时也带来了严重风险。在赋能安全经理、工头和工人等建筑人员开发工具与软件的同时，LLM的概率性本质引入了“静默失败”的威胁，即生成的代码编译完美，却执行着有缺陷的数学安全逻辑。本研究实证评估了由三个前沿模型（Claude 3.5 Haiku、GPT-4o-Mini 和 Gemini 2.5 Flash）生成的450个氛围编程Python脚本的可靠性、软件架构以及领域特定的安全保真度。研究利用角色驱动的提示词数据集（n=150）以及由隔离动态沙箱和“LLM即裁判”组成的双分支评估流水线，量化了其中的严重程度……
+
+    arXiv:2604.12311v3 Announce Type: replace-cross  Abstract: The emergence of vibe coding, a paradigm where non-technical users instruct Large Language Models (LLMs) to generate executable codes via natural language, presents both significant opportunities and severe risks for the construction industry. While empowering construction personnel such as the safety managers, foremen, and workers to develop tools and software, the probabilistic nature of LLMs introduces the threat of silent failures, wherein generated code compiles perfectly but executes flawed mathematical safety logic. This study empirically evaluates the reliability, software architecture, and domain-specific safety fidelity of 450 vibe-coded Python scripts generated by three frontier models, Claude 3.5 Haiku, GPT-4o-Mini, and Gemini 2.5 Flash. Utilizing a persona-driven prompt dataset (n=150) and a bifurcated evaluation pipeline comprising isolated dynamic sandboxing and an LLM-as-a-Judge, the research quantifies the seve
+    
+[^82]: CodeSpecBench：用于可执行行为规范生成的大语言模型基准测试
+
+    CodeSpecBench: Benchmarking LLMs for Executable Behavioral Specification Generation
+
+    [https://arxiv.org/abs/2604.12268](https://arxiv.org/abs/2604.12268)
+
+    CodeSpecBench是一个基于执行评估协议的可执行行为规范生成基准，支持函数级和仓库级任务，并通过正确性与完整性双维度实现对大语言模型程序行为理解能力的现实评估。
+
+    
+
+    大语言模型（LLM）能够从自然语言生成代码，但它们在多大程度上捕获了预期的程序行为仍不清楚。可执行行为规范（通过前置条件和后置条件定义）为评估这种理解能力提供了一种具体的手段。然而，现有的规范生成研究在评估方法、任务设置和规范表达能力方面存在局限。我们提出了CodeSpecBench，这是一个基于执行评估协议的可执行行为规范生成基准测试。CodeSpecBench同时支持函数级和仓库级任务，并将规范编码为可执行的Python函数。该基准基于多样化的真实世界代码库构建，能够通过接受有效行为来评估正确性、通过拒绝无效行为来评估完整性，从而实现对模型的现实评估。我们在CodeSpecBench上对15个最先进的大语言模型进行了评估，观察到……
+
+    arXiv:2604.12268v2 Announce Type: replace-cross  Abstract: Large language models (LLMs) can generate code from natural language, but the extent to which they capture intended program behavior remains unclear. Executable behavioral specifications, defined via preconditions and postconditions, provide a concrete means to assess such understanding. However, existing work on specification generation is limited in evaluation methodology, task settings, and specification expressiveness. We introduce CodeSpecBench, a benchmark for executable behavioral specification generation under an execution-based evaluation protocol. CodeSpecBench supports both function-level and repository-level tasks and encodes specifications as executable Python functions. Constructed from diverse real-world codebases, it enables a realistic assessment of both correctness, by accepting valid behaviors, and completeness, by rejecting invalid behaviors. Evaluating 15 state-of-the-art LLMs on CodeSpecBench, we observe a
+    
+[^83]: 利用大型语言模型自动检测需求依赖关系
+
+    Automating the Detection of Requirement Dependencies Using Large Language Models
+
+    [https://arxiv.org/abs/2602.22456](https://arxiv.org/abs/2602.22456)
+
+    本文提出了LEREDD，一种利用大型语言模型自动检测需求依赖关系的新方法，填补了LLM在该领域应用的空白。
+
+    
+
+    需求通过多种类型的依赖关系本质上是相互关联的。识别这些依赖关系至关重要，因为它们支撑着关键决策并影响软件开发过程中的一系列活动。然而，这项任务具有挑战性，尤其是在现代软件系统中，考虑到大量复杂、耦合的需求。自然语言（NL）需求的模糊性及其不断变化进一步加剧了这些挑战。因此，需求依赖检测经常被忽视或手动执行。大型语言模型（LLMs）在自然语言处理方面展现出强大能力，为需求相关任务提供了有前景的途径。虽然它们已被证明能增强各种需求工程任务，但它们在识别需求依赖关系方面的有效性仍未探索。在本文中，我们介绍了LEREDD，一种基于LLM的自动化需求依赖检测方法。
+
+    arXiv:2602.22456v2 Announce Type: replace-cross  Abstract: Requirements are inherently interconnected through various types of dependencies. Identifying these dependencies is essential, as they underpin critical decisions and influence a range of activities throughout software development. However, this task is challenging, particularly in modern software systems, given the high volume of complex, coupled requirements. These challenges are further exacerbated by the ambiguity of Natural Language (NL) requirements and their constant change. Consequently, requirement dependency detection is often overlooked or performed manually. Large Language Models (LLMs) exhibit strong capabilities in NL processing, presenting a promising avenue for requirement-related tasks. While they have shown to enhance various requirements engineering tasks, their effectiveness in identifying requirement dependencies remains unexplored. In this paper, we introduce LEREDD, an LLM-based approach for automated det
+    
+[^84]: C-rusted：无需缺点，在C语言中获得Rust的优势
+
+    C-rusted: The Advantages of Rust, in C, without the Disadvantages
+
+    [https://arxiv.org/abs/2302.05331](https://arxiv.org/abs/2302.05331)
+
+    C-rusted 通过属性注解机制和抽象解释分析器，为现有 ISO C 程序提供类似 Rust 的所有权与独占/共享访问等静态验证能力，且不引入任何运行时开销。
+
+    
+
+    C-rusted 为现有的 ISO C 程序带来了静态验证。程序员可以对选定的类型和接口添加注解，以表达谁拥有某个资源、何时访问是独占的、何时可以共享。同样的规则适用于 C 对象、操作系统资源以及应用程序定义的资源。许多注解描述的是属性：即关于某个值或对象的命名事实，函数可以在进入时要求满足这些属性、在执行过程中保持或改变它们，并在返回时保证它们。这些属性既能捕获动态行为（例如依赖于调用结果的所有权转移），也能捕获名义类型和子类型，从而区分具有相同 C 表示形式的值。经过注解的源代码由未经修改的 ISO C 工具链进行编译；用于验证的注解不会增加任何运行时检查。C-rusted 分析器使用抽象解释来检查注解之间以及注解与 C 代码之间的一致性，并考虑到每一条执行路径。
+
+    arXiv:2302.05331v4 Announce Type: replace-cross  Abstract: C-rusted brings static verification to existing ISO C programs. Programmers can annotate selected types and interfaces to express who owns a resource, when access is exclusive and when it may be shared. The same discipline applies to C objects, operating-system resources and resources defined by the application. Many annotations describe properties: named facts about a value or object that a function can require on entry, preserve or change, and guarantee on return. These properties capture both dynamic behavior, such as ownership transfer that depends on a call's result, and nominal types and subtypes that distinguish values with the same C representation.   An unmodified ISO C toolchain translates the annotated source; the annotations used for verification add no run-time checks. The C-rusted Analyzer uses abstract interpretation to check the annotations against one another and against the C code, accounting for every executi
     
 

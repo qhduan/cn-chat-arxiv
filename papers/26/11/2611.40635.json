@@ -1,0 +1,12 @@
+{
+    "title": "On integral equations in the ruin theory with risky investments",
+    "abstract": "arXiv:2611.40635v1 Announce Type: cross  Abstract: We consider the ruin problem for an insurance company investing in a risky asset with the price given by a geometric Brownian motion and with the business process evolving as a L\\'evy process with one-sided jumps and having trajectories of bounded variation. We consider the cases of non-life insurance and annuity payments and find, under rather mild assumptions on the L\\'evy measure, the exact asymptotics of the ruin probabilities when the initial capital tends to infinity. Our note is complementary to the recent papers by Promyslov and Antipov--Kabanov, where the business processes were modeled by compound Poisson processes with drift. The arguments use the approach based on a verification theorem.",
+    "link": "https://arxiv.org/abs/2611.40635",
+    "context": "Title: On integral equations in the ruin theory with risky investments\nAbstract: arXiv:2611.40635v1 Announce Type: cross  Abstract: We consider the ruin problem for an insurance company investing in a risky asset with the price given by a geometric Brownian motion and with the business process evolving as a L\\'evy process with one-sided jumps and having trajectories of bounded variation. We consider the cases of non-life insurance and annuity payments and find, under rather mild assumptions on the L\\'evy measure, the exact asymptotics of the ruin probabilities when the initial capital tends to infinity. Our note is complementary to the recent papers by Promyslov and Antipov--Kabanov, where the business processes were modeled by compound Poisson processes with drift. The arguments use the approach based on a verification theorem.",
+    "path": "papers/26/11/2611.40635.json",
+    "total_tokens": 995,
+    "translated_title": "关于具有风险投资的破产理论中的积分方程",
+    "translated_abstract": "我们考虑一家投资于风险资产的保险公司的破产问题，该风险资产的价格由几何布朗运动描述，而业务过程则以具有单侧跳跃且轨迹为有界变差的Lévy过程演化。我们考虑了非人寿保险和年金支付两种情形，并在对Lévy测度相当温和的假设下，求得当初始资本趋于无穷时破产概率的精确渐近性。本注记是对Promyslov以及Antipov–Kabanov近期论文的补充，在那些论文中业务过程是用带漂移的复合泊松过程建模的。论证采用基于验证定理的方法。",
+    "tldr": "本文研究投资于几何布朗运动风险资产、业务过程为具有单侧跳跃的Lévy过程的保险公司破产问题，并在对Lévy测度的温和假设下求得了初始资本趋于无穷时破产概率的精确渐近性。",
+    "en_tdlr": "This paper studies the ruin problem for an insurance company investing in a risky asset driven by geometric Brownian motion with a Lévy business process, deriving exact asymptotics of ruin probabilities as initial capital tends to infinity under mild assumptions on the Lévy measure."
+}

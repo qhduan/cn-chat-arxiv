@@ -1,0 +1,12 @@
+{
+    "title": "Ex-Post Clock Auction",
+    "abstract": "arXiv:2611.39070v1 Announce Type: new  Abstract: We introduce an ex-post clock auction where the auctioneer gets to observe the value (or tail quantile in case of atomic distribution) of all but the highest bidder and use such information to price in an ex-postly optimal manner. The ex-post clock auction can guarantee approximately 0.682156 fraction of the revenue of the optimal auction, and it can have revenue to be unboundedly multiplicatively bigger than that of the vanilla ascending clock auction.",
+    "link": "https://arxiv.org/abs/2611.39070",
+    "context": "Title: Ex-Post Clock Auction\nAbstract: arXiv:2611.39070v1 Announce Type: new  Abstract: We introduce an ex-post clock auction where the auctioneer gets to observe the value (or tail quantile in case of atomic distribution) of all but the highest bidder and use such information to price in an ex-postly optimal manner. The ex-post clock auction can guarantee approximately 0.682156 fraction of the revenue of the optimal auction, and it can have revenue to be unboundedly multiplicatively bigger than that of the vanilla ascending clock auction.",
+    "path": "papers/26/11/2611.39070.json",
+    "total_tokens": 816,
+    "translated_title": "事后时钟拍卖",
+    "translated_abstract": "我们提出了一种事后时钟拍卖，其中拍卖师可以观察到除最高出价者之外所有竞拍者的估值（在原子分布的情况下为尾部分位数），并利用这些信息以事后最优的方式进行定价。该事后时钟拍卖可以保证获得最优拍卖收入的约0.682156比例，且其收入可以无界地（在乘法意义上）高于普通升价时钟拍卖的收入。",
+    "tldr": "该论文提出了一种事后时钟拍卖机制，拍卖师通过观察除最高出价者外所有竞拍者的估值进行事后最优定价，可保证获得最优拍卖约68.2%的收入，且收益可无界地超越普通升价时钟拍卖。",
+    "en_tdlr": "This paper introduces an ex-post clock auction where the auctioneer observes the values of all but the highest bidder to price ex-post optimally, guaranteeing approximately 0.682156 fraction of the optimal auction revenue and unboundedly outperforming the vanilla ascending clock auction."
+}

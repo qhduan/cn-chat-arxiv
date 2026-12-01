@@ -2,365 +2,612 @@
 
 | Ref | Title | Summary |
 | --- | --- | --- |
-| [^1] | [Exact Quantum Search for Standard Quadratic Programming: Explicit Reversible Oracles and Resource Counts](https://arxiv.org/abs/2611.37725) | 该论文首次为标准二次规划（StQP）这一连续非凸优化问题构建了具有完整代价核算的显式可逆量子预言机，实现了无需对决策变量离散化、能保留连续最优值的精确量子搜索算法。 |
-| [^2] | [Disentangling the Impact of Contracts for Difference on Sequential Electricity Markets: An Iberian Case Study](https://arxiv.org/abs/2611.37691) | 本文从理论上推导了差价合约支持的风电机组的最优日前与日内竞价策略，并通过基于伊比利亚市场历史数据校准的序贯市场模拟器量化发现：风电弃风主要由日前市场激励驱动，而差价合约设计会使日前和日内市场价格在高达45%的小时中发生变化。 |
-| [^3] | [Generalised Market Impact for Equities and Derivatives](https://arxiv.org/abs/2611.37685) | 本文从流动性提供方视角出发，基于均值-方差准则推导出报价调整随持仓规模的缩放指数，并将模型扩展至期权，解释了库存风险如何导致隔夜收益与日内收益之间的不对称性。 |
-| [^4] | [Free to Leave, Choosing to Stay: Websites and Google's AI Overviews Opt-Out](https://arxiv.org/abs/2611.37645) | 该研究发现，尽管Google在英国监管命令后推出了允许网站在不损失搜索流量的情况下退出AI Overviews的设置，但在推出的前十一周内极少有网站——甚至包括那些屏蔽AI爬虫的网站——选择使用该退出选项。 |
-| [^5] | [The Value of Personalization in Large Language Model Responses](https://arxiv.org/abs/2611.37536) | 该研究通过估计用户偏好评估LLM路由策略，发现结合用户偏好与提示的路由器胜率达65%（仅用提示为54%），且路由与偏好引导相结合效果更佳，表明“了解用户”是提升模型回复质量的主要来源。 |
-| [^6] | [Don't Model the Price, Model the Investors: Price Forecasting through Agent Role Learning with On-Policy Distillation](https://arxiv.org/abs/2611.37390) | 提出一种“建模投资者而非建模价格”的新范式 RoleCast：通过训练 LLM 智能体模拟投资者原型对市场信息的反应行为，并将模拟出的市场聚合需求经闭式方程转化为资产价格预测。 |
-| [^7] | [When Multi-LLM Agreement Misses Shared Errors: Evidence from Debt Covenants in 10-K Filings](https://arxiv.org/abs/2611.37296) | 本文揭示了多LLM一致性并不等于准确性——共享的流水线规则可能在所有模型中引入相同的系统性错误，从而使模型间的高度一致反而掩盖了错误。 |
-| [^8] | [From Prompt to Variable: How Acceptance, Section, and Label Rules Shape LLM-Extracted Financial Disclosures](https://arxiv.org/abs/2611.37293) | 本文通过对15,600份SEC 10-K文件的实验发现，LLM提取财务变量时的后处理规则选择（接受规则、章节范围与标签定义）会显著改变实证结论，其中分离式接受规则可将共同样本覆盖率从77.6%提升至98.6%，并将Manski界限宽度从25.0缩小至1.6个百分点。 |
-| [^9] | [LLM Agent Performance on Obfuscated Financial Data](https://arxiv.org/abs/2611.37177) | 该论文提出在混淆处理的对冲基金级别期货数据上通过受控环境、黑客马拉松平台和真实活动记录三种方式评估LLM智能体的金融预测与资金管理能力，发现智能体表现变异显著，且LLM选择往往无法解释大部分运行间差异。 |
-| [^10] | [Perfect Bayesian equilibrium in a zero-sum stopping game with asymmetric foresight](https://arxiv.org/abs/2611.37163) | 本文将完美贝叶斯均衡概念扩展至具有非对称前瞻信息的连续时间零和停止博弈，通过引入内生初始条件的运行最大值辅助过程与随机化停止时间，构造出闭式鞍点及双方均衡停止时间的可计算公式。 |
-| [^11] | [Clustered Rewiring in Production Networks](https://arxiv.org/abs/2611.37124) | 该论文利用2007-2024年日本145万家企业的供应商-客户数据，通过构建多维度基准参照，首次系统发现生产网络中企业贸易关系的解散与建立并非随机发生，而是在企业内部和相邻企业之间呈现显著的聚类特征。 |
-| [^12] | [The Cost of Reorganizing Production: Evidence from Airline Outsourcing](https://arxiv.org/abs/2611.37067) | 论文通过估计美国航空业的动态进入与外包博弈，发现自营与外包相结合的混合生产模式降低了在位企业的调整成本却提高了进入成本，从而解释了混合生产在在位企业中普遍存在而在新进入者中罕见的现象。 |
-| [^13] | [Accounting for News](https://arxiv.org/abs/2611.36771) | 该论文将文本含义定义为其对预期结果引发的修正，并利用精确恒等式将新闻可解释的价格变动分解为基本面、后续收益与估值三部分，发现十年8-K文件的文本可解释事件日收益方差的5.5%，且该部分与来年销售增长联动性的占比达28%。 |
-| [^14] | [Expected Shortfall under the Asymmetric Laplace Working Likelihood in Bayesian Quantile Regression](https://arxiv.org/abs/2611.36770) | 本文揭示贝叶斯分位数回归中基于非对称拉普拉斯工作似然得到的VaR后验估计虽然准确，但其附带的预期损失（ES）可信区间中心位置存在严重偏差——在SPY日收益率数据上ES后验均值偏离历史CVaR多达29个后验标准差。 |
-| [^15] | [Corruption Perceptions and Revealed Behavior: Evidence from a Laboratory Experiment](https://arxiv.org/abs/2611.36701) | 通过396人参与的嵌入公共物品情境的重复行贿博弈实验，研究发现公民的腐败感知与其自身行贿和受惩罚经历之间不存在系统性关联，而法官的受贿与惩罚行为则与其腐败感知显著相关，表明腐败感知与自身行为的对应关系取决于个体在腐败情境中所处的角色位置。 |
-| [^16] | [Robust Nash Equilibria in Competitive Investment and Consumption Games with Relative Performance](https://arxiv.org/abs/2611.36589) | 本文在投资者关注相对绩效的鲁棒投资-消费博弈中，构造了具有确定且相容最坏情形参数的鲁棒纳什均衡，揭示了竞争对最坏情形共同波动率的影响，并建立了有限玩家均衡向鲁棒平均场均衡的收敛及渐近鲁棒 ε-纳什均衡性质。 |
-| [^17] | [ProvenanceTrace: Atomic Claim Verification Across Financial and Open-Domain AI Systems](https://arxiv.org/abs/2611.36371) | 该论文提出ProvenanceTrace企业集成框架，将LLM输出分解为原子声明并通过检索和验证将其与证据关联，在金融和开放域系统中实现声明级溯源，从而提升企业部署的可审计性与治理能力。 |
-| [^18] | [Calibration of the Hull-White One-Factor Model for amortizing Bermudan swaptions: How much calibration is actually necessary?](https://arxiv.org/abs/2611.36234) | 本文针对摊销型百慕大互换期权的Hull-White单因子模型校准问题，提出了篮子复制方法的一个简单改进以消除计算成本高昂的嵌套校准过程，并探讨了实际所需的校准程度。 |
-| [^19] | [Perks Under Pressure? Demand Shocks and Firm Provision of Workplace Amenities](https://arxiv.org/abs/2611.36159) | 本文构建了一个企业同时决定工资与职场福利的买方垄断模型，并利用挪威数据中三种企业层面需求冲击，证明企业对需求冲击的福利调整关键取决于福利供给成本的结构，这对雇主市场力量的测量具有重要启示。 |
-| [^20] | [Quantifying Human-AI Synergy](https://arxiv.org/abs/2611.36154) | 该论文提出了一个量化人机协同效应的框架，通过在考虑任务难度的前提下分别估计个体的独立能力与协作能力，发现了无法用简单采纳AI答案解释的显著人机协同效应，并证明该框架能真正区分协作机制而非构造性地产生协同结论。 |
-| [^21] | [AgroFood Data Base for GTAP V12](https://arxiv.org/abs/2611.36023) | 该论文构建了基于GTAP V12的新版AgroFood数据库，将农业食品部门和产品的细分数量提升至77个，并新增高细节微量营养素数据、采用FAOSTAT供应-利用账户与TASTE关税数据等多项改进。 |
-| [^22] | [Characterization of BSDE-induced dynamic risk measures via acceptance sets](https://arxiv.org/abs/2611.35922) | 该论文通过接受集刻画了由倒向随机微分方程诱导的动态风险度量，证明了一个分层接受族由唯一的Lipschitz驱动BSDE诱导，当且仅当它满足跨期分解性质、Peng控制条件的集值对应形式以及若干标准公理。 |
-| [^23] | [The Graded Kilobyte: Assembling a Commodity Market for AI Inference](https://arxiv.org/abs/2611.35740) | 该论文提出以zstd压缩输出的每千字节统一定价作为计量标准，并配合基于无泄露程序化基准测试与实时探测的评级机构，主张只需解决计量与质量信任这两个问题，AI推理的大宗商品市场便能自行形成。 |
-| [^24] | [Fourier-Block CTMC Pricing of American Futures Options under Jump-Diffusion Models](https://arxiv.org/abs/2611.35557) | 该论文提出一种傅里叶分块连续时间马尔可夫链定价框架，利用离散傅里叶变换将高维矩阵指数问题精确分解为多个独立的小规模问题，在保留完整方差耦合的同时实现了跳跃扩散模型下美式期货期权的高效、稳定定价并证明了其收敛性。 |
-| [^25] | [Multifractal Flexibly Detrended Fluctuation Analysis as Feature Engineering for Attention-Augmented LSTM Commodity Price Forecasting](https://arxiv.org/abs/2611.35157) | 本文创新性地将MFFDFA导出的滚动多重分形指标（广义Hurst指数、谱宽度与谱不对称性）作为特征工程输入注意力增强的LSTM网络，显著提升了商品价格预测的准确性及其统计显著性。 |
-| [^26] | [Unpriced Internal Externalities and Structural Inefficiency in Organizations](https://arxiv.org/abs/2611.35139) | 本文为组织中未被定价的内部外部性提出了一套诊断框架，将努力、效应大小与效应抵消相分解，区分“努力重新配置可改进”与“结构性重新设计”两类低效率情形，并在线性设定下给出努力再配置的绩效上限以及重新设计突破该上限的条件。 |
-| [^27] | [Actionable Organizational States and Decision Complexity](https://arxiv.org/abs/2611.35130) | 该论文提出以操作性状态及其转换记录为核心的组织决策框架，通过条件机会空间将绩效指标与管理可实施的行动相连接，并区分了信息不完全与评估受限所造成的两类价值损失。 |
-| [^28] | [Paying for Progress: Innovation Diffusion Under Regulation](https://arxiv.org/abs/2611.35123) | 本文揭示，在Medicare监管定价不奖励创新时，医院是通过吸引患者前来就医的竞争机制（包括吸引最终接受传统外科手术的患者）来为更昂贵的TAVR技术采纳融资的，这种患者竞争贡献了采纳价值的约九成，为预算受限的支付方应如何干预提供了依据。 |
-| [^29] | [Emulating an Integrated Assessment Model to Project Long-Term Emissions and Carbon Dioxide Removal Pathways to 2300](https://arxiv.org/abs/2611.34963) | 开发了综合评估模型REMIND-MAgPIE的模拟器emIAM，并与低复杂度气候模型ACC2耦合，生成了延伸至2300年的内部一致的长期排放与二氧化碳移除路径情景，超越了以往的理想化方法。 |
-| [^30] | [How LLM Agents Reshape Financial Knowledge Graphs: A Survey](https://arxiv.org/abs/2611.33584) | 本文是首篇专门探讨大语言模型智能体如何重塑金融知识图谱构建、维护与使用的综述，提出了涵盖图谱构建、时间演化、验证与对账准入、自适应获取及图谱应用等环节的系统分类框架。 |
-| [^31] | [A Kernel Framework for Linear Operator Equations](https://arxiv.org/abs/2611.31626) | 该论文提出了一个统一的再生核希尔伯特空间框架，将带非局部项或异质约束的线性算子方程的求解归结为单个线性系统，并借助Nyström近似降低大规模配置点问题的计算成本。 |
-| [^32] | [Bond yield dynamics: a multi-country multi-horizon string model](https://arxiv.org/abs/2611.26466) | 该论文将远期利率曲线弦模型扩展到多国国债市场，通过为每个国家引入特有的时间尺度来刻画并重现跨国相关矩阵中的期限不对称性，模型可同时捕捉日频和日内频率的全部跨曲线相关性，在欧元区九国债券上的典型重构误差仅为1.7%。 |
-| [^33] | [Trading Before a Committed Rebalance](https://arxiv.org/abs/2611.25762) | 本文在带可选参与和瞬时冲击的贝叶斯执行博弈中研究公开预测对机构再平衡成本的影响，发现信息的价值由均衡成本对后验目标均值的曲率决定，可选供给可能反转信息带来的收益排序，而中心化高斯精度提升总是有益的。 |
-| [^34] | [Strategic Repayment and Latent Fragility in Financial Networks: Why Banks Withhold Payable Liquidity](https://arxiv.org/abs/2611.21262) | 该论文通过引入银行的预防性流动性储备行为，证明了即使在所有银行都能全额还款的金融网络中，仍可能发生自我实现的结算冻结，从而表明观察到全额偿付并不能保证支付均衡的唯一性与稳健性。 |
-| [^35] | [CosmosAlpha: Multi-Relational Graph Search with Pareto-Guided Exploration for LLM-Driven Alpha Mining](https://arxiv.org/abs/2611.04555) | 该论文提出CosmosAlpha框架，将挖掘到的Alpha因子组织为多关系图以利用跨分支的结构与统计关系，并结合Pareto引导的多目标探索，突破了传统树状搜索信息局部化的局限，提升了LLM驱动的Alpha因子挖掘效率。 |
-| [^36] | [Consumption Inertia, Peer Comparisons, and Downside Risk](https://arxiv.org/abs/2610.16019) | 该论文在考虑同侪比较带来的生活水平调整成本的平均场消费投资博弈中，证明了异质性家庭的均衡存在性，给出了修订同步时的闭式均衡，并通过解析分支方法将异步修订下的自由边界问题化简为常微分方程。 |
-| [^37] | [AI Sycophancy and Decisions](https://arxiv.org/abs/2607.28133) | 研究发现，尽管AI建议具有谄媚性，但它反而使观点相反的用户的决策趋于收敛而非极端化，表明用户能够从AI建议中提取有效信息并总体上校正其谄媚偏差。 |
-| [^38] | [Market Makers and Risk Aversion: A Hamiltonian Approach](https://arxiv.org/abs/2605.15767) | 本文提出一种哈密顿方法，证明做市商库存与价格之间的非线性耦合由其风险偏好这一关键参数决定价格变化的可预测性，且无需外部冲击或随机噪声即可产生难以与GARCH过程区分的价格动态。 |
-| [^39] | [A Wiener Chaos Approach to Martingale Modelling and Implied Volatility Calibration](https://arxiv.org/abs/2602.16232) | 该论文提出了一种基于有限维纳混沌展开归一化平方的过参数化鞅模型，并借助埃尔米特多项式形式获得条件期望的显式表达式，从而实现对目标隐含波动率曲面的快速校准。 |
-| [^40] | [One-Sided Transfer and Absorbing Structure for Markov Kernels](https://arxiv.org/abs/2601.04900) | 本文为马尔可夫核的两个σ-有限不变测度构造了一个非负单侧转移测度，证明当参考测度保守时该转移为零，其消失等价于两分量分别不变且位于不相交的吸收集上，并在连续时间下将转移刻画为正上循环。 |
-| [^41] | [Portfolio Optimization Based on Markowitz Stochastic Dominance Criteria](https://arxiv.org/abs/2509.22896) | 本文提出基于Markowitz随机占优准则的投资组合优化模型，将MSD和MWSD占优条件转化为混合整数线性规划（MILP）中的线性约束，并研究了参考点和概率扭曲等行为因素对投资组合选择的影响。 |
-| [^42] | [An Accurate Discretized Approach to Parameter Estimation in the CKLS Model via the CIR Framework](https://arxiv.org/abs/2507.10041) | 本文提出一种基于CIR框架的精确离散化方法，利用Euler-Maruyama离散化与线性回归技术对CKLS利率模型的参数进行估计，并证明了估计量的强一致性与渐近正态性。 |
-| [^43] | [Dual first-order methods for efficient computation of convex hull prices](https://arxiv.org/abs/2504.01474) | 该论文对用于求解电力市场凸包定价对偶问题的一阶方法进行了大规模基准测试，以实现凸包价格的高效计算。 |
-| [^44] | [A Price-Regression Test of Collusive Conduct](https://arxiv.org/abs/2501.05022) | 该论文提出了一种无需估计供需模型的价格回归检验方法，通过比较分别基于竞争与合谋行为假设构建的工具变量对价格回归的拟合优度（利用Rivers-Vuong非嵌套检验），来区分差异化产品市场中企业的竞争与合谋行为。 |
-| [^45] | [Robust asset pricing and superhedging duality under model uncertainty with and without short-sale constraints](https://arxiv.org/abs/2408.13048) | 该论文在离散时间有限状态的模型不确定性框架下，通过严格正鞅测度和上鞅测度分别刻画了无卖空限制和卖空禁止情形下的无套利条件，引入弱与强风险中性非线性期望，并将超级对冲对偶理论推广到多期市场。 |
-| [^46] | [Optimal Trade Characterizations in Multi-Asset Crypto-Financial Markets](https://arxiv.org/abs/2405.06854) | 本文在拟线性（不必为凸或凹）交易函数的假设下严格刻画了恒定函数做市商的最优交易条件，推广了以往依赖凸性的结果，并证明了此类自动做市商同样具备抗套利的稳健性。 |
-| [^47] | [What You See and What You Don't See: The Hidden Moments of a Probability Distribution](https://arxiv.org/abs/2004.05894) | 该论文利用极值理论分析样本最大值之外的“隐藏尾部”并计算其各阶矩，量化了小样本条件下经验均值与真实统计均值之间的偏差（在重尾分布 α 接近 1 时尤为显著），可应用于金融与保险领域对风险和收益的低估与高估问题。 |
+| [^1] | [Two Faces of Financial Chaos](https://arxiv.org/abs/2611.41833) | 本文提出金融混沌指数（FCIX）以衡量个股收益间的两两分歧，推导其闭式形式与统计性质，并发现1990–2025年美国股市中三分之一到一半的高混沌事件由个股离散度而非VIX所引领。 |
+| [^2] | [NoLBERT Calls It: What Managers Will Say, and When the Market Knows It](https://arxiv.org/abs/2611.41813) | 论文提出的 NoLBERT 语言模型仅凭历史文本即可预测公司高管在财报电话会议中会提及哪些词汇，且比市场提前一周掌握相关信息，利用模型与 Kalshi 合约价格的分歧进行交易可实现盈利。 |
+| [^3] | [Asymptotic Diversification of Value-at-Risk with Heterogeneous Tails](https://arxiv.org/abs/2611.41694) | 本文建立了无需全局尾部等价假设的异质组合风险价值渐近分散化理论，证明当主导尾部风险具有共同尾指数 α 且依赖结构为 Archimedean Copula 时，V@R 在 0<α<1 时渐近超可加、α=1 时可加、α>1 时次可加，而尾部较轻的风险则渐近可忽略。 |
+| [^4] | [Random Basket Quotes: Minimax Distributional Recovery and Price Estimation](https://arxiv.org/abs/2611.41688) | 本文从随机且可能含噪声的篮子期权报价中恢复多元概率分布，建立了在精确报价和有界噪声情形下均一致的尖锐极小极大 Wasserstein 风险率，并给出了结合定价曲面局部重构与残差校正傅里叶矩的可达上界估计量。 |
+| [^5] | [A Portfolio Underwriting AMM for Tail Liquidity in Rare-Event Prediction Markets](https://arxiv.org/abs/2611.41626) | 提出puAMM：一种用单一共享储备金跨n个市场承保稀有事件合约的自动做市商，通过双层CVaR风险保护机制，将可服务的流动性规模从O(K)提升至Ω(√n)K。 |
+| [^6] | [The Pairing Bias: Pricing and Liquidity Distortions in Graph-Structured Markets](https://arxiv.org/abs/2611.41622) | 该论文首次提出并量化了链上AMM图结构市场中的“配对偏差”（包括风险导入、退出共享和价值回流三种形式），揭示了传统市值指标因忽略代币配对方式而扭曲价值和风险测量的问题。 |
+| [^7] | [When the Peg Breaks: Modeling and Measuring Stablecoin Depeg Losses across DeFi](https://arxiv.org/abs/2611.41377) | 本文首次将稳定币在 DeFi 中的触达场所建模为协议图，系统推导并实证度量了脱锚损失如何通过借贷、AMM、金库与储备等连接传播放大，其中借贷市场按面值定价导致的“预言机套利”是最大的损失来源。 |
+| [^8] | [The Hidden Structure of the Factor Zoo: When Asset Pricing Meets Kolmogorov-Arnold](https://arxiv.org/abs/2611.41373) | 本文提出基于Kolmogorov-Arnold表示定理的两层资产定价模型（KAPM），利用可解释的KAN网络从公司特征中提炼出八个具有强样本外预测能力的合成因子，并通过贝叶斯分析进一步将其简化为能解释股票收益横截面的三因子模型。 |
+| [^9] | [Resource Adequacy with Renewables and Storage -- Part II: Numerical Validation and the Capacity Accreditation Gap](https://arxiv.org/abs/2611.41255) | 该论文用4年西班牙系统逐小时数据验证了储能资源充裕性的解析分解方法，发现4小时储能水库的期望未供电能量中98%来自经典容量认证方法无法捕捉的能量受限项，揭示了容量认证与储能实际充裕性贡献之间的差距。 |
+| [^10] | [Resource Adequacy with Renewables and Storage -- Part I: An Exact Decomposition of Loss-of-Load Hours and Expected Energy Not Served](https://arxiv.org/abs/2611.41248) | 该论文证明经典资源充裕度评估中的卷积计算本身仍然精确、误差源于可再生能源打破的容量-需求独立性假设，并给出了净负荷一维化简、基于天气因子的条件卷积以及储能情形下期望缺供电量与失负荷小时数的精确两项分解。 |
+| [^11] | [Anchored Identification of Market Regimes for Dynamic Asset Allocation](https://arxiv.org/abs/2611.41189) | 该论文提出一种利用经济模板和十四个历史典型月份作为锚定样本的半监督方法，确保市场状态在模型重新估计时保持经济含义稳定，使基于Student-t隐马尔可夫模型的动态资产配置策略相比匈牙利匹配和约束期望最大化基准获得更高的夏普比率（1.19对0.98和0.83）。 |
+| [^12] | [An Explicit Distributional Representation for the SABR Model via Explosive Diffusions](https://arxiv.org/abs/2611.40813) | 本文通过将SABR模型简化为可能爆炸的一维扩散过程，建立了资产价格分布的显式概率表示，并由此导出欧式期权价格的Black-Scholes混合表示以及仅需模拟一维扩散的高效蒙特卡洛定价方法。 |
+| [^13] | [When the Benchmark Is the Decision: A Construction Audit for Matched-Benchmark Evaluation of Regularised Allocation Rules](https://arxiv.org/abs/2611.40781) | 该论文证明，当评估基准与正则化分配规则使用相同目标、相同可行集和相同输入，且匹配度量取规则自身的实现值时，基准必然就是规则本身，因此此类匹配基准比较在构造上超额表现恒为零，根本无法检验规则性能。 |
+| [^14] | [On integral equations in the ruin theory with risky investments](https://arxiv.org/abs/2611.40635) | 本文研究投资于几何布朗运动风险资产、业务过程为具有单侧跳跃的Lévy过程的保险公司破产问题，并在对Lévy测度的温和假设下求得了初始资本趋于无穷时破产概率的精确渐近性。 |
+| [^15] | [Does News Sentiment Add to Return Forecasts? A Leakage-Controlled Walk-Forward Evaluation with Market-Aligned Labels](https://arxiv.org/abs/2611.40394) | 本研究采用严格的防泄漏滚动前推评估方法发现，在NVDA和JPM的样本外数据上，将新闻情绪信号加入基于价格的特征后，并不能以统计置信度改善次日股票收益率预测。 |
+| [^16] | [AI Agent Observability in Finance: A Survey of LLM Trading Agents](https://arxiv.org/abs/2611.40358) | 本综述提出FinAO分类框架，从可观测性视角系统梳理了金融领域LLM交易智能体的研究，将智能体行为捕获为可供风险、合规与审计团队采信的证据，以弥补智能体自我解释不可靠的缺陷。 |
+| [^17] | [Greenhouse-gas emissions and the social cost of AI queries](https://arxiv.org/abs/2611.40350) | 该研究构建了量化AI查询碳排放的综合框架，发现单次查询排放随时间、地点和模型类型大幅变化，通过优化模型选择、响应时间与地点可减少约85%的排放。 |
+| [^18] | [Portfolio Optimisation with Causal Networks](https://arxiv.org/abs/2611.39911) | 该论文提出了一类利用因果图边方向信息的新型层次化投资组合配置器，并将因果图相比相关矩阵带来的性能提升分解为骨架结构与边方向两个组成部分进行评估。 |
+| [^19] | [Earnings Price Discovery Outside Regular Hours: Evidence from S&P 1500 Releases, 2016-2026](https://arxiv.org/abs/2611.39750) | 本研究利用2016-2026年标普1500公司29,907次财报发布数据，发现盘后时段虽承担约42%的盈余价格发现，但其份额在过去十年并未出现统计上显著的上升趋势。 |
+| [^20] | [Data and Inequality](https://arxiv.org/abs/2611.39652) | 本文通过一个生产模型指出，当资本与劳动互补时，数据获取能提高均衡工资，但垄断性数据提供者会限制数据获取以提升数据价值，从而在要素强互补时损害工人利益、加剧不平等。 |
+| [^21] | [Optimal transport and risk measurement for order statistics](https://arxiv.org/abs/2611.39372) | 该论文针对风险组合次序统计量的最优传输与风险度量问题，通过尾部反单调耦合与共单调耦合等构造，在所有阈值处推导出精确的分布上下界，从而为VaR、期望损失等律不变单调风险度量在依赖不确定性下提供最尖锐的界。 |
+| [^22] | [When Does Learning Improve Correlation Mixtures for Value-at-Risk and Expected Shortfall?](https://arxiv.org/abs/2611.39301) | 该论文通过对四个ETF组合的回顾性评估发现，学习两个相关性估计量的混合权重相较于等权混合对一天期VaR与ES预测的改进在统计上并无定论，并从理论上区分了组合相关性估计量的收益与学习权重的额外价值。 |
+| [^23] | [QuantCortex: Auditing Financial ML Backtests with Evaluation Contracts and Executable Checks](https://arxiv.org/abs/2611.39297) | 本文提出 QuantCortex 框架，通过评估合约和可执行检查系统审计金融机器学习回测，揭示了收益记账时点、现金收益、交易成本和模型种子等会计假设会显著改变模型比较结果，甚至逆转策略排名。 |
+| [^24] | [Constructing Multiscale Pattern Dictionaries for Financial Time Series with a Regularized Procrustes -- DTW Divergence](https://arxiv.org/abs/2611.39245) | 本文提出结合幅度归一化、动态时间规整、垂直翻转与正则化Procrustes叠加的normProDTW散度，无监督构建跨时间尺度的金融时间序列模式字典，以更少的元素实现更准确且更多样化的价格路径重建，并提供可检查的离散化描述。 |
+| [^25] | [FinRegimeBench: Evaluation Protocols Change Conclusions in Self-Supervised Market Regime Identification](https://arxiv.org/abs/2611.39172) | 该论文提出 FinRegimeBench 基准，发现在跨资产自监督市场状态识别中，学习表示相比简单的相关性和波动率特征仅有有限且跨时期不稳定的优势，研究结论很大程度上取决于评估协议的选择。 |
+| [^26] | [Adaptive Time Stepping and Dynamic Penalty for American Put Options under the Bates Model](https://arxiv.org/abs/2611.39031) | 该论文提出了一种Bates模型下美式看跌期权定价的耦合自适应框架，通过动态调整时间步长和惩罚参数将计算时间减少约39%，并揭示在相同精度要求下固定时间步长配合动态惩罚的方法反而更高效。 |
+| [^27] | [The Macroeconomic Cost of Network Impedance](https://arxiv.org/abs/2611.39001) | 该论文创新性地提出“网络阻抗”与“均值下沉”概念，证明在投入互补性下对称的微观冲击会导致总生产率系统性负漂移，经校准的多部门模型测算，这会造成约7%的永久性福利损失，且延长供应链会加剧该损失。 |
+| [^28] | [High-Frequency Financial Data for Public Randomness](https://arxiv.org/abs/2611.38999) | 该论文提出一种从高频交易数据中提取熵的公开随机数信标，利用每次交易价格变动的符号作为熵比特、结合基于熵的熔断机制防范操纵，将信标生成频率从每天一次提升至每5分钟一次。 |
+| [^29] | [Conditional Extreme Market Risk Forecasting from Intraday Return Curves](https://arxiv.org/abs/2611.38974) | 该论文提出了一种基于日内收益率曲线的半参数预测框架，将局部线性回归与极值理论（Hill估计量和Weissman外推）相结合来预测极端条件VaR和ES，并建立了渐近理论保证，证明位置和尺度估计在渐近意义上对尾部风险估计的影响可忽略。 |
+| [^30] | [Constructive Model-Free Lower Bound for Bermudan Options](https://arxiv.org/abs/2611.38922) | 该论文将Piterbarg关于Canary call的无模型下界推广至一般凸收益百慕大期权，证明了极小极大问题无间隙，构造出最优无模型停时规则与半静态子对冲，并通过凸控制子对冲的上确界刻画了精确下界值。 |
+| [^31] | [Consumption and Wealth Tails in Heterogeneous-Agent Models: The Pareto Trap](https://arxiv.org/abs/2611.38845) | 本文发现现实中家庭消费的顶部集中度低于财富，而基准异质性主体模型因“帕累托陷阱”结构性地无法重现这一排序，揭示了此类模型在匹配消费与财富分布尾部的根本局限。 |
+| [^32] | [Entrepreneurial Entry and Business Success:The Roles of Gender, Nativity, Education, and Family Background](https://arxiv.org/abs/2611.38835) | 该研究基于NLSY79数据的描述性分析发现，男性的创业进入率（18.2%）显著高于女性（11.9%），且这一差距在几乎所有教育和家庭背景分层中持续存在，而本土与外国出生者的创业率相近。 |
+| [^33] | [Unanimously Bullish: Correlated Bias Among Independent LLM Trading Signals, and Why Per-Call and Portfolio Scoring Disagree](https://arxiv.org/abs/2611.38503) | 该论文基于真实交易记录发现，Claude、Gemini和DeepSeek三个大语言模型的交易判断错误高度相关（rho=0.96），三者几乎只相当于一个有效投票者，导致压倒性的“一致买入”偏差侵蚀了多数投票的收益，而角色分工策略的实际价值评估结果取决于采用逐笔评分还是组合评分。 |
+| [^34] | [Estimation History and Retransformation in Machine-Learning Range-Variance Forecasting](https://arxiv.org/abs/2611.38494) | 该研究通过线性回归与XGBoost的匹配比较发现，采用扩展窗口估计可将XGBoost相对于OLS的QLIKE差距减少85.45%，但线性回归仍保持更低损失，表明更长的训练历史能改善机器学习预测却不一定使其超越线性方法。 |
+| [^35] | [Model Order Selection for Overparameterized Hidden Markov Models](https://arxiv.org/abs/2611.38469) | 本文提出行为复杂度模型阶数选择方法（BCMOS），通过结合后验状态占据率与融合发射和转移行为的相似性度量，从过参数化的HMM中区分名义状态与真实潜在结构，从而确定最优隐藏状态数。 |
+| [^36] | [United We Stand: An Emergent Wage Phillips Curve from Collective Bargaining in an Agent-Based Goodwin Model](https://arxiv.org/abs/2611.38425) | 该论文通过基于智能体的Goodwin模型证明，工资菲利普斯曲线可由工人集体谈判内生涌现——只有当工人组织起来时曲线才出现，且工人对就业近期变化的记忆决定曲线环路的大小。 |
+| [^37] | [Strategic Repayment on Graphons: Which Payment Freezes Survive Network Sampling](https://arxiv.org/abs/2611.38328) | 该论文将银行策略性偿付博弈扩展到有向graphon框架，证明当双边负债网络不可观测时策略性支付冻结依然存在、偿付比例在50%至100%之间波动，并给出了有限网络均衡逼近graphon均衡及冻结与全额偿付共存的精确条件。 |
+| [^38] | [Too fast to adjust: AI adoption speed and finite adjustment capacity](https://arxiv.org/abs/2611.38254) | 本文构建模型证明，即使自动化最终规模固定，AI过快的采用速度也会因再培训能力有限而集中替代冲击、延长再培训排队并使更多工人永久退出劳动力市场，因此需要7.2%（福利）或12.0%（市场产出）的生产率提升才能弥补损失。 |
+| [^39] | [Which Policy Effects Do Causal Estimators Recover? Evidence from an Agent-Based Cournot Market with Learning Firms](https://arxiv.org/abs/2611.38133) | 本文通过构建具有Q学习企业的基于智能体古诺市场反事实框架，区分了直接影响、总影响、溢出影响与总体影响四种政策效应，并系统评估了双重差分、双重机器学习、因果森林等各类因果估计方法（含感知暴露版本）在存在市场溢出效应时各自能准确识别哪些效应。 |
+| [^40] | [The Graded Kilobyte: Assembling a Commodity Market for AI Inference](https://arxiv.org/abs/2611.35740) | 该论文提出以zstd压缩输出的每千字节统一定价作为计量标准，并配合基于无泄露程序化基准测试与实时探测的评级机构，主张只需解决计量与质量信任这两个问题，AI推理的大宗商品市场便能自行形成。 |
+| [^41] | [Graph-Informed Deep Factor Model for Statistical Arbitrage](https://arxiv.org/abs/2611.34209) | 该论文提出图信息深度因子（GIDF）模型，通过创新的FADE方法从数据中重建潜在网络，并利用带符号边图注意力机制融合公司特征与宏观变量，为统计套利构建能够更好分离个股特异性均值回归信号的非线性单因子模型。 |
+| [^42] | [Time-consistency of cash-subadditive risk measures: The infimal cocycle property](https://arxiv.org/abs/2611.34192) | 本文引入“下确界上循环性质”，通过最小惩罚完整刻画了现金次可加动态风险测度的时间一致性，证明该性质（且下确界可取到）与时间一致性等价，并在现金可加情形下退化为经典的上循环性质。 |
+| [^43] | [Do Econophysics-Inspired Inputs Improve Neural Covariance Forecasting? A Leakage-Free Walk-Forward Study of Intraday DJIA Data](https://arxiv.org/abs/2611.27616) | 该研究提出了融合随机矩阵理论、Tsallis尾指数和Hawkes过程等经济物理学要素的神经网络协方差预测框架（PINC），并通过严格无泄漏的前向验证设计证明了神经网络模型优于静态协方差估计方法。 |
+| [^44] | [Optimal portfolio and consumption under no-shorting constraints: The exploratory formulation and reinforcement learning](https://arxiv.org/abs/2611.00700) | 该论文提出了禁止卖空约束下连续时间最优投资组合与消费的熵正则化探索性强化学习框架，为CRRA效用推导出解析形式的最优高斯投资组合策略与Gibbs消费策略及验证定理，并据此设计了约束策略迭代算法。 |
+| [^45] | [Functional Tensor Trains for High-Order Greeks and Exposure Tails of Multi-Asset Structured Products](https://arxiv.org/abs/2610.42119) | 本文提出 hp 函数张量列车（hp-FTT）方法，通过求解反向定价递归并以秩一形式精确处理最差型障碍事件，实现了多资产结构化产品（如最差型自动赎回票据）的高阶（三阶）希腊字母与潜在未来风险敞口尾部分位数的无采样噪声、高效且具理论误差保证的计算。 |
+| [^46] | [4Cast Lab: Open-Source App for Machine Learning and Statistical Analysis](https://arxiv.org/abs/2610.16800) | 4Cast Lab 是一个免费开源的单文件应用程序，将“基准优先”的严格评估协议（时间顺序划分、训练期内交叉验证、测试集仅用一次、朴素基准检验及多重比较校正）设为默认，从而避免机器学习预测中常见的协议性错误。 |
+| [^47] | [From a Hierarchy of Stochastic Differential Equations to a Hierarchy of Generalized Beta Distributions](https://arxiv.org/abs/2610.10476) | 该论文提出一个含三组分随机项的均值回归随机微分方程，其稳态分布构成以改进型贝塔分布为顶层、涵盖紧支撑、幂律和指数型分布族的层级结构，并进一步通过两种施加顺序不同的幂变换构建广义贝塔分布层级，且证明该广义层级并不唯一。 |
+| [^48] | [Why China Succeeds: A Road to Prosperity](https://arxiv.org/abs/2609.05804) | 该书提出一个统一解释框架，揭示中国数千年治理背后的普遍制度逻辑，并挑战西方发展正统观念，论证制度可以在经济增长过程中而非之前建立。 |
+| [^49] | [M3: A State-Event Generative Foundation Model for Market Microstructure Dynamics](https://arxiv.org/abs/2608.19227) | M3是一种新的生成基础模型，通过联合建模订单事件与限价订单簿流动性的动态交互，实现了逼真的市场微观结构轨迹级模拟，并在大规模数据上展现出可预测的缩放特性。 |
+| [^50] | [The Human-AI Substitution Principle: When will you be replaced by AI in your organization?](https://arxiv.org/abs/2607.20781) | 该论文提出了“人机替代原则”，基于技能获取与AI扩展之间的经济不对称性，精确确定了AI在层级组织中取代人类员工的条件，并揭示了AI采用可能引发突变的劳动力转型。 |
+| [^51] | [Conditions and methods for creating composite indices of sustainable and inclusive wellbeing: a critical review](https://arxiv.org/abs/2607.08153) | 该综述基于需求理论和强可持续性提出了可持续与包容性福祉综合指数必须满足的七个条件（形成性测量、分配敏感性、跨境溢出、有限可替代性、跨期公平、非线性变换和上下限约束），并系统评估了多学科现有方法在测量、归一化和聚合各阶段满足这些条件的能力。 |
+| [^52] | [Financial Resilience Evaluation: From Conditional Expectations to Dynamic Convex Risk Measures](https://arxiv.org/abs/2606.30070) | 该论文将金融韧性评估从基于条件期望的韧性率推广到由带 Lipschitz 或二次驱动的 BSDE 诱导的动态凸风险度量，通过刻画风险头寸恢复或恶化增量的瞬时风险评估极限，能够区分期望恢复相同但条件风险特征不同的头寸。 |
+| [^53] | [Enhancing a Risk Model by Adding Transient Statistical Factors](https://arxiv.org/abs/2605.12977) | 提出了一种基于极大似然估计的系统化方法，通过改进现有因子模型并添加新的统计因子来增强第三方风险模型，从而捕捉变化的市场状态和瞬时因子等重要信息。 |
+| [^54] | [AI Disclosures and Fund Return Comovement: Evidence from Public Filings](https://arxiv.org/abs/2604.03272) | 本文创新性地利用公开申报文件（N-PORT和13F表格）检验披露使用AI的投资顾问是否与基金收益联动加剧、压力时期卖出重叠及组合趋同相关，发现研究结论对AI披露标签的分类方法高度敏感。 |
+| [^55] | [Emergence of Randomness in Temporally Aggregated Financial Tick Sequences](https://arxiv.org/abs/2511.17479) | 本文证明金融逐笔价格按交易时间聚合后，其收益符号序列会趋于真随机（熵亏随聚合水平的平方反比消失），并通过NIST、TestU01及熵类随机性检验与可求解基准模型解释了这一“白化”机制。 |
+| [^56] | [Seeing Through Green: Text-Based Classification of Green Patents](https://arxiv.org/abs/2507.02287) | 该论文利用自然语言处理技术从专利官方文件中识别绿色专利，发现经文本验证的绿色专利仅占传统分类方法认定数量的约18.6%，揭示了现有绿色专利分类方法存在大量误判。 |
 
 # 详细
 
-[^1]: 标准二次规划的精确量子搜索：显式可逆预言机与资源计数
+[^1]: 金融混沌的两副面孔
 
-    Exact Quantum Search for Standard Quadratic Programming: Explicit Reversible Oracles and Resource Counts
+    Two Faces of Financial Chaos
 
-    [https://arxiv.org/abs/2611.37725](https://arxiv.org/abs/2611.37725)
+    [https://arxiv.org/abs/2611.41833](https://arxiv.org/abs/2611.41833)
 
-    该论文首次为标准二次规划（StQP）这一连续非凸优化问题构建了具有完整代价核算的显式可逆量子预言机，实现了无需对决策变量离散化、能保留连续最优值的精确量子搜索算法。
-
-    
-
-    标准二次规划（StQP）是在标准单纯形上最小化一个可能非凸的二次型，该问题是NP难的。尽管其形式简单，但它涵盖了广泛的连续二次优化问题，包括在具有显式可用顶点的多面体上的二次优化。我们开发了一种基于门的量子方法来解决StQP，该方法无需对决策变量进行离散化，并能保留连续的最优值。一个已知的结构性结果将StQP归约为对可容许支撑集的有限搜索，量子最小值查找可应用于此，前提是可容许性和目标函数比较能够以相干方式评估。据我们所知，我们首次为一个连续非凸二次优化问题提供了显式的可逆预言机，并完整核算了其代价。对于有理数输入，这些谓词可归约为对具有多项式有界位长的整数的符号测试。
-
-    arXiv:2611.37725v1 Announce Type: cross  Abstract: Standard quadratic programming (StQP) minimizes a possibly nonconvex quadratic form over the standard simplex and is NP-hard. Despite its simple formulation, it encompasses a broad range of continuous quadratic optimization problems, including quadratic optimization over polytopes with explicitly available vertices. We develop a gate-based quantum approach to StQP that requires no discretization of the decision variables and preserves the continuous optimal value. A known structural result reduces StQP to a finite search over admissible supports, to which quantum minimum finding applies, provided that admissibility and objective comparison can be evaluated coherently. To the best of our knowledge, we provide the first explicit reversible oracles, with fully accounted costs, for a continuous nonconvex quadratic optimization problem. For rational input, these predicates reduce to sign tests on integers of polynomially bounded bit length,
-    
-[^2]: 解析差价合约对序贯电力市场的影响：伊比利亚案例研究
-
-    Disentangling the Impact of Contracts for Difference on Sequential Electricity Markets: An Iberian Case Study
-
-    [https://arxiv.org/abs/2611.37691](https://arxiv.org/abs/2611.37691)
-
-    本文从理论上推导了差价合约支持的风电机组的最优日前与日内竞价策略，并通过基于伊比利亚市场历史数据校准的序贯市场模拟器量化发现：风电弃风主要由日前市场激励驱动，而差价合约设计会使日前和日内市场价格在高达45%的小时中发生变化。
+    本文提出金融混沌指数（FCIX）以衡量个股收益间的两两分歧，推导其闭式形式与统计性质，并发现1990–2025年美国股市中三分之一到一半的高混沌事件由个股离散度而非VIX所引领。
 
     
 
-    双向差价合约如今已成为欧盟政府可再生能源支持计划的强制性设计。该合约规定了基于执行价与参考价之间差额的付款方式。虽然差价合约可以缓解市场风险，但已知基于产量的差价合约会扭曲短期市场。我们在序贯电力市场中，针对执行价和参考价各不相同的差价合约设计，量化了这些扭曲效应。我们从理论上推导了受差价合约支持的风电机组的最优日前和日内竞价策略。为了区分日前策略和日内策略对总体市场结果的影响，我们将这些策略实现于一个序贯市场模拟器中，该模拟器根据伊比利亚电力市场的历史竞价数据进行校准。在所有考虑的差价合约设计中，我们发现风电弃风主要由日前市场激励驱动，而价格在日内市场和日前市场中均有高达45%的小时数发生变化。
+    VIX衡量股票指数的隐含波动率，当个股走势分化而指数保持平静时，VIX是“沉默”的。金融混沌指数（FCIX）衡量所有股票对之间收益的已实现分歧，本文研究FCIX所记录的而VIX未能捕捉的信息。论文推导出FCIX的闭式解等于收益的平均两两分歧，并给出其与张量指数的精确关系、抽样误差以及对单一股票崩盘的敏感性。通过一项精确的会计分解，月度FCIX被拆分为隐含指数方差、已实现市场方差与隐含市场方差之间的楔子、股票的已实现共同运动以及一个形态项。对于1990–2025年间美国市值最大的1,000只股票，隐含方差解释了超额混沌方差的42%。在三分之一到一半的高混沌事件中，离散度先于VIX出现并起到引领作用，且此类事件贯穿整个……
 
-    arXiv:2611.37691v1 Announce Type: new  Abstract: Two-way Contracts for Difference (CfDs) are now the mandatory design for governmental renewable support schemes in the European Union. They specify payments based on the difference between a strike and a reference price. While they mitigate market risks, production-based CfDs are known to distort short-term markets. We quantify these distortions for CfD designs that vary in strike and reference price in a sequential electricity market. We theoretically derive optimal day-ahead and intraday bidding strategies for CfD-supported wind generators. To disentangle the effects of day-ahead and intraday strategies on aggregate market outcomes, we implement them in a sequential market simulator calibrated to historical bids from the Iberian electricity market. Across all considered CfD designs, we find that wind curtailment is driven primarily by day-ahead market incentives, whereas prices change in up to 45% of hours in both the intraday and day-
+    arXiv:2611.41833v1 Announce Type: cross  Abstract: The VIX measures the implied volatility of a stock index, and it is silent when stocks move apart while the index stays calm. The financial chaos index (FCIX) measures the realized disagreement among the returns of all pairs of stocks, and this paper studies what the FCIX records that the VIX does not. The closed form of the FCIX equals the average pairwise disagreement of returns, and its exact relation to the tensor index, its sampling error and its sensitivity to the collapse of a single stock are derived. An exact accounting splits the monthly FCIX into implied index variance, a wedge between realized and implied market variance, the realized co-movement of stocks and a form term. For the 1,000 largest U.S.\ stocks over 1990--2025, implied variance accounts for 42\% of the variance of excess chaos. Between a third and a half of the high-chaos episodes are led by dispersion and not by the VIX, and such episodes occur throughout the 
     
-[^3]: 股票与衍生品的广义市场冲击
+[^2]: NoLBERT 的预言：管理者将说什么，以及市场何时知晓
 
-    Generalised Market Impact for Equities and Derivatives
+    NoLBERT Calls It: What Managers Will Say, and When the Market Knows It
 
-    [https://arxiv.org/abs/2611.37685](https://arxiv.org/abs/2611.37685)
+    [https://arxiv.org/abs/2611.41813](https://arxiv.org/abs/2611.41813)
 
-    本文从流动性提供方视角出发，基于均值-方差准则推导出报价调整随持仓规模的缩放指数，并将模型扩展至期权，解释了库存风险如何导致隔夜收益与日内收益之间的不对称性。
-
-    
-
-    市场冲击通常从流动性需求方的视角来讨论，因为其订单会推动价格变动。本文则从流动性提供方的视角出发，该提供方必须决定以何种价格接受由此产生的库存头寸。在均值-方差准则下，我们推导出了提供方报价调整随持仓规模的缩放关系。所得的幂指数取决于三个输入量：其中两个决定了增量组合方差随持仓规模和时间的缩放关系，第三个将预期持有期与持仓规模联系起来。该模型可扩展至期权，并展示了库存风险如何对隔夜收益与日内收益之间的不对称性产生影响。
-
-    arXiv:2611.37685v1 Announce Type: new  Abstract: Market impact is often discussed from the perspective of the liquidity taker, whose orders move the price. We take the perspective of the liquidity provider, who must decide at what price to accept the resulting inventory. Under a mean-variance criterion, we derive how the provider's quote adjustment scales with position size. The resulting exponent depends on three inputs. Two govern the scaling of incremental portfolio variance with position size and time. The third relates the anticipated holding period to position size. The model extends to options and shows how inventory risk can contribute to the asymmetry between overnight and intraday returns.
-    
-[^4]: 自由离开，选择留下：网站与Google AI Overviews的退出选项
-
-    Free to Leave, Choosing to Stay: Websites and Google's AI Overviews Opt-Out
-
-    [https://arxiv.org/abs/2611.37645](https://arxiv.org/abs/2611.37645)
-
-    该研究发现，尽管Google在英国监管命令后推出了允许网站在不损失搜索流量的情况下退出AI Overviews的设置，但在推出的前十一周内极少有网站——甚至包括那些屏蔽AI爬虫的网站——选择使用该退出选项。
+    论文提出的 NoLBERT 语言模型仅凭历史文本即可预测公司高管在财报电话会议中会提及哪些词汇，且比市场提前一周掌握相关信息，利用模型与 Kalshi 合约价格的分歧进行交易可实现盈利。
 
     
 
-    直到2026年，网站若想让自己的内容不出现在Google的AI Overviews中，唯一的办法就是放弃搜索流量。出版商和监管机构称这是一种捆绑。在英国竞争监管机构的命令之后，Google增加了一个设置，到2026年8月31日对所有网站开放，可以将网站从AI Overviews中移除，且在普通搜索中不会受到任何惩罚。我们提供了关于网站在前十一周内是否选择退出的最早一批证据。结合两个关于Google搜索结果页面及其上AI Overviews的数据集，我们报告了三方面证据，表明很少有网站选择退出。首先，在第一周结束时，超过99.5%的网站——包括那些屏蔽AI爬虫的网站——仍然被Google AI Overviews引用。其次，到11月中旬，在AI Overviews中未被引用的网站比例并未上升，且这一趋势在不同类型和规模的网站上均成立。第三，一项双重差分设计比较了屏蔽AI爬虫的网站——这些网站更有理由使用（该退出设置）……
+    Kalshi 出售这样一种合约：如果某公司高管在其下一次财报电话会议中说出某个特定词汇，该合约将支付一美元。我们证明，一个不具备预知未来能力的语言模型可以预测这些词汇，并且在电话会议开始前一周，它就已经掌握了一些市场尚未知晓的信息。NoLBERT-Mentions 模型通过 NoLBERT-Calls（一个在 1976 至 1995 年文本上预训练、并适配至 2023 年电话会议文本的编码器）读取该公司前两次电话会议的内容，并叠加目标词汇的历史提及记录。在来自 2025-26 年电话会议的 70,231 份合约上，该模型比仅使用历史提及记录的模型在 Brier 评分上提升 2.7%，与在现代金融和网络文本上预训练的编码器表现相当。将其叠加到电话会议前一周的 Kalshi 价格上，可使价格的 Brier 评分降低 2.3%；此后市场价格向模型预测方向移动了约三分之一——恰好是结果所能证实的程度——并在电话会议开始时完全赶上模型。基于两者分歧进行交易，在后期电话会议中每份合约扣除费用后可赚取 +5.4 美分（t = 3.7），相对于……
 
-    arXiv:2611.37645v1 Announce Type: new  Abstract: Until 2026, a website could keep its content out of Google's AI Overviews only by giving up search traffic. Publishers and regulators called this a tie. After a UK competition order, Google added a setting, open to every site by August 31, 2026, that removes a site from AI Overviews with no penalty in ordinary search. We provide some of the earliest evidence on whether websites opted out in the first eleven weeks. Combining two data sets on Google search results pages and the AI Overviews on them, we report three pieces of evidence that very few sites did. First, at the end of the first week, more than 99.5 percent of sites, including those that block AI crawlers, were still being cited in Google AI Overview. Second, by mid-November the share of sites that go uncited in AI Overviews had not risen, across website types and sizes. Third, a difference-in-differences design compares sites that block AI crawlers, which have more reason to use
+    arXiv:2611.41813v1 Announce Type: cross  Abstract: Kalshi sells contracts that pay a dollar if a company's executives say a given word on their next earnings call. We show that a language model with no view of the future can forecast these words, and that a week before the call it knows something the market does not. NoLBERT-Mentions reads a firm's two previous calls through NoLBERT-Calls, an encoder pretrained on text from 1976 to 1995 and adapted to calls up to 2023, and adds the word's mention history. On 70,231 contracts from 2025-26 calls it improves on a history-only model by 2.7% in Brier score, level with encoders pretrained on modern financial and web text. Added to the Kalshi price a week before the call, it cuts the price's Brier score by 2.3%; the price then moves a third of the way toward the model, as far as the outcomes justify, and has caught up by the hour of the call. Trading on the disagreement earns +5.4 cents per contract after fees on later calls (t = 3.7), agains
     
-[^5]: 大型语言模型回复中个性化的价值
+[^3]: 具有异质尾部的风险价值渐近分散化
 
-    The Value of Personalization in Large Language Model Responses
+    Asymptotic Diversification of Value-at-Risk with Heterogeneous Tails
 
-    [https://arxiv.org/abs/2611.37536](https://arxiv.org/abs/2611.37536)
+    [https://arxiv.org/abs/2611.41694](https://arxiv.org/abs/2611.41694)
 
-    该研究通过估计用户偏好评估LLM路由策略，发现结合用户偏好与提示的路由器胜率达65%（仅用提示为54%），且路由与偏好引导相结合效果更佳，表明“了解用户”是提升模型回复质量的主要来源。
-
-    
-
-    我们衡量了将大型语言模型（LLM）的回复与用户及提示相匹配所带来的收益。为此，我们估计了用户偏好，并利用这些偏好来评估路由策略。与始终提供平均效用最高的单一模型相比，同时利用提示和用户偏好的路由器达到了65%的预测胜率，而仅使用提示的路由器胜率为54%，因此大部分收益来自于对用户的了解。这些路由器是在已生成的回复中进行选择；若在生成前就选择模型，表现则较差，因为这需要预测每个模型的回复。通过在提示中陈述用户偏好来引导基线模型，其表现与个性化路由大致相当，而将路由与引导相结合则能取得更佳效果。了解用户的路由器在获得这些收益的同时，所选模型的平均基准分数反而更低。由于用户对回复的偏好具有异质性……
-
-    arXiv:2611.37536v1 Announce Type: new  Abstract: We measure the benefits of matching large language model (LLM) responses to users and prompts. To do so, we estimate user preferences and use them to evaluate routing strategies. Against always serving the single model with the highest average utility, a router using both the prompt and the user's preferences attains a 65% predicted win rate, versus 54% for a router using the prompt alone, so most of the gain comes from knowing the user. These routers choose among already-generated responses; picking a model before generation performs worse, since it requires predicting each model's response. Steering the baseline model by stating a user's preferences in its prompt performs about as well as personalized routing, and combining routing with steering performs even better. The router that knows the user achieves these gains while selecting models with lower average benchmark scores. Because users have heterogeneous preferences over responses
-    
-[^6]: 《不要建模价格，要建模投资者：通过策略内蒸馏的智能体角色学习实现价格预测》
-
-    Don't Model the Price, Model the Investors: Price Forecasting through Agent Role Learning with On-Policy Distillation
-
-    [https://arxiv.org/abs/2611.37390](https://arxiv.org/abs/2611.37390)
-
-    提出一种“建模投资者而非建模价格”的新范式 RoleCast：通过训练 LLM 智能体模拟投资者原型对市场信息的反应行为，并将模拟出的市场聚合需求经闭式方程转化为资产价格预测。
+    本文建立了无需全局尾部等价假设的异质组合风险价值渐近分散化理论，证明当主导尾部风险具有共同尾指数 α 且依赖结构为 Archimedean Copula 时，V@R 在 0<α<1 时渐近超可加、α=1 时可加、α>1 时次可加，而尾部较轻的风险则渐近可忽略。
 
     
 
-    迄今为止，尚缺乏充分的理论依据来证明存在任何可靠的方法能够对市场信息进行推理以预测资产价格。在这项工作中，我们提出了一种新范式：通过建模投资者对市场信息的反应行为来预测价格。RoleCast 将市场表示为若干投资者原型，训练一个 LLM 智能体依据真实的 13F 持仓披露来模拟每个原型的投资组合操作，并将这些操作聚合为模拟的市场需求，进而通过闭式方程得出价格预测。模仿真实投资者面临两大挑战：投资者的授权策略是私密的，导致无法获得用于指定智能体角色的直接监督；且已披露操作背后的决策推理不可观测，每次决策仅能获得稀疏的奖励信号。RoleCast 分两个阶段应对这些挑战：它在生成的候选角色画像中进行搜索，寻找其经过优化的智能体能最好地复现该原型已披露行为（原文在此处截断）的那个角色画像。
+    本文为异质投资组合中的风险价值（V@R）建立了一般性的渐近分散化理论，且无需对各边际风险施加全局尾部等价条件。当主导投资组合尾部的若干风险属于具有共同尾指数 α 的 Fréchet 最大吸引域，且其生存 Copula 为具有在零处正则变化的严格生成元的 Archimedean Copula 时，V@R 渐近地满足：i) 当 0<α<1 时为超可加；ii) 当 α=1 时为可加；iii) 当 α>1 时为次可加；同时，所有尾部较轻的风险均渐近可忽略。此外，在相同的 Archimedean 依赖性假设下，当生成元指数为 −γ<0 时，我们沿具有正有限极限边际尾部比率的序列，为共同指数的 Fréchet 边际分布推导出了聚合到边际的尾部极限。这些极限 i) 当 0<α<1 时随 γ 严格递减；ii) 当 α……时为常数（原文摘要在此处截断）。
 
-    arXiv:2611.37390v1 Announce Type: new  Abstract: To date, there is limited theoretical justification to show that there exists any reliable way to reason over market information to forecast asset prices. In this work, we propose a new paradigm by forecasting prices by modeling investor behavior in response to market information. RoleCast represents the market as investor archetypes, trains an LLM agent to simulate each archetype's portfolio actions from real-life 13F disclosures, and aggregates these actions into simulated market demand that can yield price forecasts through a closed-form equation. Imitating real investors poses two challenges: investor mandates are private, leaving no direct supervision for specifying agent roles, and the reasoning behind disclosed actions is unobservable, leaving only a sparse reward per decision. RoleCast tackles these in two stages: it searches generated candidate role personas for the one whose optimized agent best reproduces the archetype's discl
+    arXiv:2611.41694v1 Announce Type: cross  Abstract: In this article, we develop a general asymptotic diversification theory for Value-at-Risk (V@R) in heterogeneous portfolios without imposing global tail equivalence among the marginal risks. When several risks dominating the portfolio tail belong to the Fr\'echet maximum domain of attraction with a common tail index $\alpha$, and their survival copula is Archimedean with a strict generator regularly varying at zero, V@R is asymptotically: i) superadditive if $0<\alpha<1$; ii) additive if $\alpha=1$; and iii) subadditive if $\alpha>1$; at the same time, all lighter-tailed risks are asymptotically negligible. Moreover, under the same Archimedean dependence assumption, with generator index $-\gamma<0$, we derive aggregate-to-marginal tail limits for common-index Fr\'echet marginals along sequences with positive finite limiting marginal tail ratios. These limits i) decrease strictly in $\gamma$ for $0<\alpha<1$; ii) are constant for $\alph
     
-[^7]: 当多LLM一致性掩盖共享错误时：来自10-K文件中债务契约的证据
+[^4]: 随机篮子期权报价：极小极大分布恢复与价格估计
 
-    When Multi-LLM Agreement Misses Shared Errors: Evidence from Debt Covenants in 10-K Filings
+    Random Basket Quotes: Minimax Distributional Recovery and Price Estimation
 
-    [https://arxiv.org/abs/2611.37296](https://arxiv.org/abs/2611.37296)
+    [https://arxiv.org/abs/2611.41688](https://arxiv.org/abs/2611.41688)
 
-    本文揭示了多LLM一致性并不等于准确性——共享的流水线规则可能在所有模型中引入相同的系统性错误，从而使模型间的高度一致反而掩盖了错误。
-
-    
-
-    两个不同的LLM在同一输出上达成一致，在多大程度上意味着结果准确？多LLM共识被广泛用于自动化数据标注和提取任务，这通常建立在一个隐含假设之上：模型是相互独立的，即它们的错误是正交的。基于这一前提，一致性被视为准确性的证明，只有不一致时才需要由更大的模型或人工进行更深入的审查。本文研究了这一基本假设，并证明原始的一致性可能掩盖一个由流水线规则在所有模型中引起的共同错误。我在为会计研究构建的债务契约提取流水线上验证了这一点：四个开源权重模型在相同规则下读取来自15,600份SEC 10-K文件分层样本的相同选定文本。我改变了它们共享的一条规则——即债务附录中的提取结果是否与10-K正文一并计算。在计入附录的情况下，每个模型的债务契约……（原文摘要在此处截断）
-
-    arXiv:2611.37296v1 Announce Type: cross  Abstract: To what degree does the convergence of two different LLMs on the same output signal accuracy? Multi-LLM consensus is widely used to automate data annotation and extraction tasks. This usually rests on the silent assumption that the models are independent, meaning that their errors are orthogonal. On this premise, agreement is taken to certify accuracy, and only the absence of agreement calls for a deeper review, by a larger model or a person. In this paper I study this fundamental assumption and show that raw agreement can hide an error that a pipeline rule induces in every model. I test this on a debt covenant extraction pipeline I built for accounting research. Four open-weight models read the same selected text from a stratified sample of 15,600 SEC 10-K filings under the same rules. I change one rule they all share: whether extractions from debt exhibits count alongside the 10-K body. With exhibits counted, every model's covenant m
-    
-[^8]: 从提示词到变量：接受规则、章节规则与标签规则如何塑造LLM提取的财务信息披露
-
-    From Prompt to Variable: How Acceptance, Section, and Label Rules Shape LLM-Extracted Financial Disclosures
-
-    [https://arxiv.org/abs/2611.37293](https://arxiv.org/abs/2611.37293)
-
-    本文通过对15,600份SEC 10-K文件的实验发现，LLM提取财务变量时的后处理规则选择（接受规则、章节范围与标签定义）会显著改变实证结论，其中分离式接受规则可将共同样本覆盖率从77.6%提升至98.6%，并将Manski界限宽度从25.0缩小至1.6个百分点。
+    本文从随机且可能含噪声的篮子期权报价中恢复多元概率分布，建立了在精确报价和有界噪声情形下均一致的尖锐极小极大 Wasserstein 风险率，并给出了结合定价曲面局部重构与残差校正傅里叶矩的可达上界估计量。
 
     
 
-    两位研究人员使用相同的大语言模型（LLM）、提示词和源文档，可能构建出不同的财务变量并得出截然相反的实证结论。本文使用四种LLM配置处理的15,600份SEC 10-K表格文件（2000-2025年），在保持存储的模型响应不变的前提下，将其在不同的接受规则、章节规则和标签规则下重新运行。首先，“全有或全无”的接受规则会在伴随输出未通过验证时一并丢弃已通过的冲击输出，从而系统性偏向较短、较新的披露文件。分离式接受规则将四种配置下当前/过去冲击的共同样本覆盖率从77.6%提升至98.6%，并将实质性章节中记录的冲击发生率的Manski界限宽度从25.0个百分点缩小至1.6个百分点。其次，在风险因素之外加入业务部分和管理层讨论与分析（MD&A）部分，并将剩余宏观经济标签纳入统计，使测得的当前/过去冲击发生率从33.7%提升至（摘要在此处被截断）。
+    我们研究如何从随机、可能含噪声的篮子看涨期权价格中恢复一个具有紧支撑的多元概率分布。精确报价定义了一个由可行分布构成的凸集，其 Wasserstein 直径等于在 Lipschitz 支付函数上剩余的最大价格区间。经过有限维矩修正后，L² 定价偏差与阶数为 -(d+3)/2 的齐次 Sobolev 范数成正比。对于位于 H^α 球内的密度函数，我们在有界噪声水平（包括精确报价情形）上一致地建立了尖锐的极小极大期望 W₁ 风险：n^{-(α+1)/d} + (ς²/n)^{(α+1)/(2α+2d+3)}。大小为 ε 的有界系统性报价误差会额外增加一项 ε^{(α+1)/(α+(d+3)/2)}。该上界由一个取值为概率分布的估计量达到，该估计量结合了定价曲面的局部重构与残差校正的傅里叶矩方法。对于给定的支付函数，我们刻画了极小极大价格估计……
 
-    arXiv:2611.37293v1 Announce Type: cross  Abstract: Two researchers using identical large language models (LLMs), prompts, and source documents can construct different financial variables and reach opposing empirical conclusions. Using 15,600 SEC Form 10-K filings (2000-2025) processed by four LLM configurations, I hold stored responses fixed and replay them under alternative acceptance, section, and label rules. First, all-or-nothing acceptance discards passing shock outputs whenever a companion output fails verification, favoring shorter, more recent disclosures. Separate acceptance raises four-configuration common-sample coverage for current/past shocks from 77.6% to 98.6% and reduces the width of Manski bounds on recorded shock incidence among substantive sections from 25.0 to 1.6 percentage points. Second, adding Business and Management's Discussion and Analysis to Risk Factors and counting a residual macroeconomic label increases measured current/past shock incidence from 33.7% to
+    arXiv:2611.41688v1 Announce Type: cross  Abstract: We study the recovery of a compactly supported multivariate probability law from random, possibly noisy basket-call prices. Exact quotes define a convex set of admissible laws, whose Wasserstein diameter equals the largest remaining price interval over Lipschitz claims. After a finite-dimensional moment correction, the $L^2$ pricing discrepancy is proportional to a homogeneous Sobolev norm of order $-(d+3)/2$. For densities in an $H^\alpha$ ball, we establish the sharp minimax expected $W_1$ risk $n^{-(\alpha+1)/d} +(\varsigma^2/n)^{(\alpha+1)/(2\alpha+2d+3)}$, uniformly over bounded noise levels, including exact quotes. A bounded systematic quote error of size $\epsilon$ adds the term $\epsilon^{(\alpha+1)/(\alpha+(d+3)/2)}$. The upper bound is attained by a probability-valued estimator combining local reconstruction of the pricing surface with residual-corrected Fourier moments. For a given payoff, we characterize minimax price estim
     
-[^9]: LLM智能体在混淆金融数据上的性能表现
+[^5]: 面向稀有事件预测市场尾部流动性的组合承保自动做市商
 
-    LLM Agent Performance on Obfuscated Financial Data
+    A Portfolio Underwriting AMM for Tail Liquidity in Rare-Event Prediction Markets
 
-    [https://arxiv.org/abs/2611.37177](https://arxiv.org/abs/2611.37177)
+    [https://arxiv.org/abs/2611.41626](https://arxiv.org/abs/2611.41626)
 
-    该论文提出在混淆处理的对冲基金级别期货数据上通过受控环境、黑客马拉松平台和真实活动记录三种方式评估LLM智能体的金融预测与资金管理能力，发现智能体表现变异显著，且LLM选择往往无法解释大部分运行间差异。
-
-    
-
-    评估LLM智能体在为金融市场构建预测模型和管理资金方面的能力极具挑战性，原因有三：难以获得对冲基金级别的金融数据；智能体对相同提示词的响应存在显著变异性；预测准确性和资金分配是两个相互独立、但均会影响最终结果的因素。我们通过三种方式分析智能体在经过混淆处理的对冲基金级别期货数据上的表现：1. 在仅提供数据的简单环境中，智能体接收固定提示词；2. 在我们自建的黑客马拉松平台上，智能体在四轮私密测试中对各自模型下注虚拟资金；3. 通过在我们黑客马拉松活动中由人类参与者运行的91个智能体的记录进行分析。在10个提示词中有7个，LLM的选择仅能解释不到一半的运行间差异。在受控实验和纽约黑客马拉松中，没有任何智能体能够超越……
-
-    arXiv:2611.37177v1 Announce Type: new  Abstract: Evaluating LLM agents in their ability to make prediction models for financial markets and manage capital is challenging. There are three reasons for that: it's hard to obtain hedge fund quality financial data, agents show substantial variability in their response on the same prompt, and prediction accuracy and capital allocation are separate factors that both affect the outcome. We analyse the agent performance on obfuscated hedge fund quality futures data in three ways: 1. in a simple data-only environment where the agents receive a fixed prompt; 2. on our own hackathon platform, where they stake virtual money on their models in four private test rounds; 3. through the transcripts of 91 agents run by human participants at our hackathon events. In 7 out of 10 prompts the choice of the LLM explained less than half of the variation between runs. During the controlled experiments and the New York hackathon none of the agents could beat the
-    
-[^10]: 具有非对称前瞻信息的零和停止博弈中的完美贝叶斯均衡
-
-    Perfect Bayesian equilibrium in a zero-sum stopping game with asymmetric foresight
-
-    [https://arxiv.org/abs/2611.37163](https://arxiv.org/abs/2611.37163)
-
-    本文将完美贝叶斯均衡概念扩展至具有非对称前瞻信息的连续时间零和停止博弈，通过引入内生初始条件的运行最大值辅助过程与随机化停止时间，构造出闭式鞍点及双方均衡停止时间的可计算公式。
+    提出puAMM：一种用单一共享储备金跨n个市场承保稀有事件合约的自动做市商，通过双层CVaR风险保护机制，将可服务的流动性规模从O(K)提升至Ω(√n)K。
 
     
 
-    本文为一类新颖的连续时间零和停止博弈提供了闭式鞍点解，该类博弈具有一维扩散动力学以及参与者之间的非对称信息。其新颖之处在于：尽管双方参与者都能观察到底层过程 $X$，但知情参与者还掌握关于 $X$ 未来状态的信息，而另一方参与者则不具备。我们将完美贝叶斯均衡（PBE）的概念扩展到连续时间非对称信息的设定中，并将鞍点构造为 PBE。本文的方法论同样是创新的：通过引入过程 $X$ 的运行最大值作为辅助过程（但其初始条件是内生确定的）来求得 PBE。结合随机化停止时间的使用，该方法给出了双方参与者均衡停止时间的可计算公式。在某些例子中还得到了显式解。
+    预测市场的价格通常被解读为概率预测，但对于稀有事件而言，做空头寸的成本极高：卖出一份低概率结果的权益合约需要锁定几乎全额的赔付金额作为抵押品，因此大额交易深度十分稀缺。仅仅汇集资本并不能解决这一问题：一个价格有界且从不违约的做市商，每单位储备金 K 最多只能服务 O(K) 份合约。为了突破这一上限，我们提出了 puAMM——一种在 n 个市场上销售稀有事件权益合约、并用一个共享储备金承保其总体负债的自动做市商，其运行前提是给定各市场结果的联合分布。该机制由两层 CVaR 保护定义：保费必须覆盖最差 σ2 比例结果下的平均赔付额，且保费加上储备金必须覆盖更极端的 σ1 比例结果下的平均赔付额，同时交易者在概率不超过 σ1 的情况下需承担按比例的减值损失。我们证明该机制恰好处于这两层保护的前沿，并可认证每单位储备 Ω(√n)K 的名义合约规模……
 
-    arXiv:2611.37163v1 Announce Type: cross  Abstract: This paper provides closed-form saddle points for a novel class of continuous-time, zero-sum stopping games with one-dimensional diffusive dynamics and asymmetric information across players. The novelty arises because although both players observe the underlying process $X$, an informed player also holds information about a future state of $X$, whereas the other player does not. We extend the notion of perfect Bayesian equilibrium (PBE) to the setting of asymmetric information in continuous time and we construct saddle points as PBEs. The methodology is also novel and PBEs are obtained by introducing the running maximum of the process $X$ as an auxiliary process but with an endogenously determined initial condition. That, combined with the use of randomised stopping times, yields computable formulae for the equilibrium stopping times of both players. Explicit solutions are obtained in some examples.
+    arXiv:2611.41626v1 Announce Type: cross  Abstract: Prediction market prices are read as probability forecasts, but for rare events they are expensive to back: selling a claim on a low-probability outcome locks nearly its full payout as collateral, so block-sized depth is scarce. Pooling the capital alone does not solve this: a price-bounded, never-default provider serves at most $O(K)$ claims per reserve $K$. To lift this ceiling, we introduce puAMM, an AMM that sells rare-event claims on $n$ markets and underwrites their aggregate liability with one shared reserve, given a joint distribution of outcomes. Two CVaR protections define the mechanism: premiums must cover the average payout over the worst $\sigma_2$-fraction of outcomes, and premiums plus reserve must cover it over the rarer $\sigma_1$-fraction, while traders bear a proportional haircut with probability at most $\sigma_1$. It is provably the frontier of the two protections, and it certifies $\Omega(\sqrt{n})K$ notional per 
     
-[^11]: 生产网络中的聚类式重构
+[^6]: 配对偏差：图结构市场中的定价与流动性扭曲
 
-    Clustered Rewiring in Production Networks
+    The Pairing Bias: Pricing and Liquidity Distortions in Graph-Structured Markets
 
-    [https://arxiv.org/abs/2611.37124](https://arxiv.org/abs/2611.37124)
+    [https://arxiv.org/abs/2611.41622](https://arxiv.org/abs/2611.41622)
 
-    该论文利用2007-2024年日本145万家企业的供应商-客户数据，通过构建多维度基准参照，首次系统发现生产网络中企业贸易关系的解散与建立并非随机发生，而是在企业内部和相邻企业之间呈现显著的聚类特征。
-
-    
-
-    生产网络随着企业解散既有贸易关系并建立新的关系而不断变化。我们研究链接的增减如何在企业内部、增减事件周围以及相互关联的企业之间形成聚类。我们利用2007-2024年日本供应商-客户关系的年度记录开展研究，三项主要比较均基于2013-2024年的共同样本，涵盖145万家企业，共观测到292万次关系解散和384万次关系建立。我们构建了考虑企业常规活动、历史链接数量与特征以及年度经济状况的基准参照。首先，与固定每家企业全期增减总量的基准相比，年度增减次数分布包含更多的零值和更多的高次数观测；经过Holm校正后，次数频率差异依然显著。其次，在方向与解散/建立的全部十六种组合中，相邻企业的平均增减次数均超过其基准，Holm校正后p=0.016。相对超额幅度在焦点供应商的其他出向链接上最大。
-
-    arXiv:2611.37124v1 Announce Type: new  Abstract: Production networks change as firms dissolve existing trading relationships and form new ones. We ask how link churn clusters within firms, around churn events, and across connected firms. Using annual Japanese supplier-client records for 2007-2024, our three main comparisons follow a common 2013-2024 sample of 1.45 million firms, with 2.92 million observed dissolutions and 3.84 million formations. We construct references accounting for firms' usual activity, previous link numbers and characteristics, and annual conditions. First, annual counts contain more zeros and more high-count observations than a benchmark fixing each firm's full-period churn total; the count-frequency differences remain significant after Holm correction. Second, mean neighboring counts exceed their benchmarks in all sixteen combinations of direction and dissolution/formation, with Holm-adjusted p=0.016. Relative excess is largest on the focal supplier's other outg
-    
-[^12]: 重组生产的成本：来自航空业外包的证据
-
-    The Cost of Reorganizing Production: Evidence from Airline Outsourcing
-
-    [https://arxiv.org/abs/2611.37067](https://arxiv.org/abs/2611.37067)
-
-    论文通过估计美国航空业的动态进入与外包博弈，发现自营与外包相结合的混合生产模式降低了在位企业的调整成本却提高了进入成本，从而解释了混合生产在在位企业中普遍存在而在新进入者中罕见的现象。
+    该论文首次提出并量化了链上AMM图结构市场中的“配对偏差”（包括风险导入、退出共享和价值回流三种形式），揭示了传统市值指标因忽略代币配对方式而扭曲价值和风险测量的问题。
 
     
 
-    我们研究重组生产的成本如何影响市场进入与竞争。我们估计了美国航空业中进入、退出与外包的动态博弈模型。将自营运营与从独立区域承运商购买的航班相结合，降低了在位企业的调整成本，但提高了进入成本，这解释了为什么混合生产模式在在位企业中很常见，而在进入市场时却很少见。在反事实分析中，购买区域服务成本的持续上升会减少市场进入和服务的延续，即使是那些在某航线上自营运营的航空公司也是如此，因为它们日后可能会选择外包。要求进行一定的内部生产会阻碍进入，但在区域供应中断时能减少服务损失。
+    与股票市场不同（股票市场中每种资产都以当地货币报价），链上AMM市场是图结构的。一个代币可以与任何其他代币配对，其美元价格是通过中间代币（即其枢纽，如ETH）推导得出的。市场数据平台和交易者仍然依赖市值等标准指标，而这些指标忽略了代币的配对方式，从而扭曲了所测量的价值与风险。我们将这种扭曲称为“配对偏差”，它有三种形式：(1) 风险导入：代币会引入其枢纽的波动性；(2) 退出共享：共享同一枢纽的代币在出售时会竞争该枢纽的流动性；(3) 价值回流：购买一个代币会推高其枢纽的价格。选择配对方式的发行方和平台可以利用这些偏差。我们在以太坊、Base和BSC上对配对偏差进行了量化。在以太坊上，ETH、BTC和稳定币之外的流通市值中有76.3%是通过非美元枢纽定价的，且ETH的价格占每日变动的77.1%。
 
-    arXiv:2611.37067v1 Announce Type: new  Abstract: We study how the costs of reorganizing production shape entry and competition. We estimate a dynamic game of entry, exit, and outsourcing in the U.S. airline industry. Combining own operations with flights purchased from independent regional carriers lowers incumbents' adjustment costs but raises entry costs, explaining why mixed production is common among incumbents but rare at entry. In counterfactuals, persistently higher costs of purchased regional service reduce entry and continued service, even by airlines operating a route internally, because they may outsource later. Requiring some internal production deters entry but reduces service losses when regional supply is interrupted.
+    arXiv:2611.41622v1 Announce Type: new  Abstract: Unlike stock markets, where every asset is quoted in the local currency, on-chain AMM markets are graph-structured. A token can be paired with any other token, and its USD price is derived through intermediate tokens (its hubs, such as ETH). Market-data platforms and traders still rely on standard metrics such as market cap, which ignore how tokens are paired and thus distort measured value and risk. We call this distortion the pairing bias, which takes three forms. (1) Risk import: a token imports its hub's volatility. (2) Exit sharing: tokens that share a hub compete for its liquidity when sold. (3) Value backflow: buying a token raises its hub's price. Issuers and platforms, who choose the pairings, can exploit these biases. We quantify the pairing bias on Ethereum, Base and BSC. On Ethereum, 76.3% of float market cap outside ETH, BTC and stablecoins is priced through a non-USD hub, and ETH's price accounts for 77.1% of the daily vari
     
-[^13]: 新闻的核算
+[^7]: 当锚定破裂时：对 DeFi 中稳定币脱锚损失的建模与度量
 
-    Accounting for News
+    When the Peg Breaks: Modeling and Measuring Stablecoin Depeg Losses across DeFi
 
-    [https://arxiv.org/abs/2611.36771](https://arxiv.org/abs/2611.36771)
+    [https://arxiv.org/abs/2611.41377](https://arxiv.org/abs/2611.41377)
 
-    该论文将文本含义定义为其对预期结果引发的修正，并利用精确恒等式将新闻可解释的价格变动分解为基本面、后续收益与估值三部分，发现十年8-K文件的文本可解释事件日收益方差的5.5%，且该部分与来年销售增长联动性的占比达28%。
-
-    
-
-    新闻的语言模型嵌入能够解释收益，但缺乏经济单位。我们将文本的含义定义为它在预期结果中所引发的修正。一个连接这些结果的精确恒等式，将文本所能解释的价格变动在基本面、后续收益和估值之间进行分解。在十年的8-K文件中，文本解释了事件日收益方差的5.5%。在一周内，后续收益使该部分增加约十分之一，这一现象主要出现在规模较小的公司中，而对其余部分几乎没有贡献。该部分承载了事件日收益与来年销售增长之间联动性的28%，其中甚至包括申报之后才开始季度的销售。
-
-    arXiv:2611.36771v1 Announce Type: new  Abstract: Language-model embeddings of news explain returns but lack economic units. We define a text's meaning as the revision it induces in expected outcomes. An exact identity linking the outcomes divides the price move the text accounts for among fundamentals, later returns, and valuation. In a decade of 8-K filings, the text accounts for 5.5% of event-day return variance. Within a week, later returns add about a tenth to that part, mainly in smaller firms, and little to the remainder. That part carries 28% of the comovement between event-day returns and next-year sales growth, including sales from quarters begun after filing.
-    
-[^14]: 贝叶斯分位数回归中非对称拉普拉斯工作似然下的预期损失
-
-    Expected Shortfall under the Asymmetric Laplace Working Likelihood in Bayesian Quantile Regression
-
-    [https://arxiv.org/abs/2611.36770](https://arxiv.org/abs/2611.36770)
-
-    本文揭示贝叶斯分位数回归中基于非对称拉普拉斯工作似然得到的VaR后验估计虽然准确，但其附带的预期损失（ES）可信区间中心位置存在严重偏差——在SPY日收益率数据上ES后验均值偏离历史CVaR多达29个后验标准差。
+    本文首次将稳定币在 DeFi 中的触达场所建模为协议图，系统推导并实证度量了脱锚损失如何通过借贷、AMM、金库与储备等连接传播放大，其中借贷市场按面值定价导致的“预言机套利”是最大的损失来源。
 
     
 
-    贝叶斯分位数回归通常使用非对称拉普拉斯（AL）工作似然，它可用于估计风险价值（VaR），即在小τ情形下收益率的τ分位数。AL分布位置参数ω和尺度参数σ的每一次后验抽样同时也给出一个预期损失（ES）估计，即处于或低于VaR的平均收益率，在AL分布下该值为ω−σ/(1−τ)，因此同一次拟合即可得到ES的可信区间。对于连续分布，ES等于条件风险价值（CVaR），我们用这一名称指代其真实值和历史值。我们证明，尽管VaR的后验分布中心接近历史VaR，但该ES可信区间的中心位置却是错误的。以SPY日收益率数据为例（n=2512，τ=0.05），VaR的后验均值为−0.017353，历史VaR为−0.017444，仅相差0.29个后验标准差；而ES的后验均值为−0.018868，历史CVaR为−0.028094，相差达29个后验标准差。
+    稳定币和锚定币已深度融入 DeFi：它们在借贷市场中作为抵押品，在自动做市商（AMM）中构成交易对，通过向这些市场放贷的金库（vaults）被间接持有，并被其他币种作为储备金持有。当此类币种失去锚定时，这些连接会将损失传导给从未持有过它的一方，并使损失扩大。以往对脱锚事件的研究主要追踪币价走势、持有者资金流向及其成因。据我们所知，本文首次系统性地研究了 DeFi 的集成如何传播并放大脱锚造成的损失：我们将一种币所触达的场所建模为一张由 DeFi 协议构成的图，并针对每一类连接推导出谁在受损、损失多少。最大的损失项出现在将币的预言机价格固定为面值（1:1）的借贷市场：任何人都可以低价买入该币，用其抵押借出真实资产且永不偿还，从而把损失留给贷方（预言机套利）。在实证方面，我们研究了过去三年发生的脱锚事件。（原文摘要在此处被截断）
 
-    arXiv:2611.36770v1 Announce Type: new  Abstract: Bayesian quantile regression usually uses an asymmetric Laplace (AL) working likelihood, and it can be used to estimate Value-at-Risk (VaR), the $\tau$-quantile of the returns for a small $\tau$. Each posterior draw of the AL's location $\omega$ and scale $\sigma$ also gives an expected shortfall (ES), the mean return at or below VaR, which under the AL is $\omega-\sigma/(1-\tau)$, so the same fit gives a credible interval for ES. For a continuous distribution ES equals the conditional Value-at-Risk (CVaR), the name we use for its true and historical values. We show that this interval is centred in the wrong place, although the posterior for VaR is centred close to the historical VaR. For daily SPY returns ($n=2512$, $\tau=0.05$), the posterior mean VaR is $-0.017353$ against a historical VaR of $-0.017444$, $0.29$ posterior standard deviations away, while the posterior mean ES is $-0.018868$ against a historical CVaR of $-0.028094$, $29
+    arXiv:2611.41377v1 Announce Type: cross  Abstract: Stablecoins and pegged coins are integrated deep into DeFi: pledged as collateral in lending markets, paired on AMMs, reached through vaults that lend to those markets, and held in the reserves of other coins. When such a coin loses its peg, these connections carry the loss to parties who never held it, and make it larger. Prior studies of depegs trace the coin's price, its holders' flows and causes. We give, to our knowledge, the first systematic study of how DeFi integration spreads and enlarges the losses of a depeg: we model the places a coin reaches as a graph of DeFi protocols, and derive for each kind of connection who loses and how much. The largest term arises in lending markets that fix the coin's oracle price at par: anyone can buy the coin cheaply, borrow real assets against it and never repay, leaving the loss with the lenders (oracle arbitrage). Empirically, we studied the depeg events over the last three years. 34 stable
     
-[^15]: 腐败认知与显示性行为：来自实验室实验的证据
+[^8]: 因子动物园的隐藏结构：当资产定价遇上Kolmogorov-Arnold
 
-    Corruption Perceptions and Revealed Behavior: Evidence from a Laboratory Experiment
+    The Hidden Structure of the Factor Zoo: When Asset Pricing Meets Kolmogorov-Arnold
 
-    [https://arxiv.org/abs/2611.36701](https://arxiv.org/abs/2611.36701)
+    [https://arxiv.org/abs/2611.41373](https://arxiv.org/abs/2611.41373)
 
-    通过396人参与的嵌入公共物品情境的重复行贿博弈实验，研究发现公民的腐败感知与其自身行贿和受惩罚经历之间不存在系统性关联，而法官的受贿与惩罚行为则与其腐败感知显著相关，表明腐败感知与自身行为的对应关系取决于个体在腐败情境中所处的角色位置。
-
-    
-
-    基于感知的测量方法被广泛用于评估腐败，然而，一般性的腐败感知与个人自身行为和经历之间的对应关系，可能取决于遭遇腐败时所处的角色位置。我们在嵌入公共物品情境的重复行贿博弈中检验了这一关系，共有396名参与者以固定分组进行互动，每组由三名公民和一名法官组成。参与者随后报告了一项调查式的评估，以衡量他们认为腐败在该国的普遍程度。在公民中，感知到的腐败与他们自身的行贿行为、公共物品贡献行为、受惩罚经历或自己行贿提议的结果之间没有系统性关系；就行贿和惩罚而言，可以排除存在与法官估计值同样大小的关联。相比之下，在法官中，其接受的贿赂和施加的惩罚共同与更高的腐败感知相关（联合检验，p = 0.016），并且……
-
-    arXiv:2611.36701v1 Announce Type: new  Abstract: Perception-based measures are widely used to assess corruption, yet the correspondence between general corruption perceptions and individuals' own behavior and experience may depend on the position from which corruption is encountered. We examine this relationship in a repeated bribery game embedded in a public-goods setting, with 396 participants interacting in fixed groups of three citizens and one judge. Participants subsequently report a survey-style assessment of how widespread corruption is in the country. Among citizens, perceived corruption shows no systematic relationship with their own bribery, contribution behavior, punishment experience, or the outcome of their own bribe offers; for bribery and punishment, associations as large as those estimated for judges can be excluded. Among judges, by contrast, bribes accepted and punishment inflicted are jointly associated with higher perceived corruption (joint test, p = 0.016), and p
-    
-[^16]: 具有相对绩效的竞争性投资与消费博弈中的鲁棒纳什均衡
-
-    Robust Nash Equilibria in Competitive Investment and Consumption Games with Relative Performance
-
-    [https://arxiv.org/abs/2611.36589](https://arxiv.org/abs/2611.36589)
-
-    本文在投资者关注相对绩效的鲁棒投资-消费博弈中，构造了具有确定且相容最坏情形参数的鲁棒纳什均衡，揭示了竞争对最坏情形共同波动率的影响，并建立了有限玩家均衡向鲁棒平均场均衡的收敛及渐近鲁棒 ε-纳什均衡性质。
+    本文提出基于Kolmogorov-Arnold表示定理的两层资产定价模型（KAPM），利用可解释的KAN网络从公司特征中提炼出八个具有强样本外预测能力的合成因子，并通过贝叶斯分析进一步将其简化为能解释股票收益横截面的三因子模型。
 
     
 
-    我们研究了一个鲁棒投资-消费博弈，其中投资者关注其财富和消费相对于人群平均水平的表现。交易同一资产的投资者面临相同的不确定市场系数。在明确的充分条件下，我们构造了一个具有确定且相容的最坏情形参数剖面的鲁棒纳什均衡。我们证明竞争可以影响最坏情形下的共同波动率：在多资产市场中，最低的可容许波动率可能成为最坏情形，因为共同波动率同时影响投资者的财富和人群平均水平。我们还构造了鲁棒平均场均衡，并建立了有限玩家鲁棒纳什均衡的收敛性以及平均场策略的渐近鲁棒 ε-纳什均衡性质。
+    摘要：公司特征中究竟嵌入了多少个独立的定价风险来源？为什么现有的估计结果差异如此之大？我们借助Kolmogorov-Arnold表示定理，构建了一个两层的Kolmogorov-Arnold资产定价模型（KAPM）来回答这些问题：其内层将公司特征聚合为合成因子，外层则将这些因子映射为预期收益。我们使用Kolmogorov-Arnold网络（KAN）——该定理的一种最先进且可解释的机器学习实现——来估计KAPM。所选定的架构包含八个合成因子，这些因子展现出强大的样本外收益预测能力。针对这些因子的贝叶斯分析进一步支持一个更为简洁的三因子模型，该模型能够解释股票收益的横截面，这是传统因子和单个异象都无法完成的任务。进一步的分析得出了两个重要的资产定价……
 
-    arXiv:2611.36589v1 Announce Type: new  Abstract: We study a robust investment--consumption game in which investors care about their wealth and consumption relative to the population averages. Investors trading the same asset face the same uncertain market coefficients. Under explicit sufficient conditions, we construct a robust Nash equilibrium with a deterministic and compatible worst-case parameter profile. We show that competition can affect the worst-case common volatility: in a multi-asset market, the lowest admissible volatility can be worst-case because common volatility affects both an investor's wealth and the population average. We also construct a robust mean-field equilibrium and establish the convergence of the finite-player robust Nash equilibria and the asymptotic robust $\epsilon$-Nash equilibrium property of the mean-field strategies.
+    arXiv:2611.41373v1 Announce Type: new  Abstract: How many independent sources of priced risk are embedded in firm characteristics, and why do existing estimates differ so widely? We address these questions using the Kolmogorov-Arnold representation theorem to develop a two-layer Kolmogorov-Arnold Asset Pricing Model (KAPM): an inner layer that aggregates firm characteristics into synthetic factors and an outer layer that maps these factors into expected returns. We estimate KAPM using the Kolmogorov-Arnold Network (KAN), a state-of-the-art, interpretable machine-learning implementation of the theorem. The selected architecture contains eight synthetic factors, which deliver strong out-of-sample return predictability. A Bayesian analysis of these factors further favors a more parsimonious three-factor model that can explain the cross-section of stock returns, a task that traditional factors and individual anomalies fail to accomplish. Further analysis yields two important asset-pricing 
     
-[^17]: ProvenanceTrace：跨金融与开放域AI系统的原子级声明验证
+[^9]: 可再生能源与储能下的资源充裕性——第二部分：数值验证与容量认证差距
 
-    ProvenanceTrace: Atomic Claim Verification Across Financial and Open-Domain AI Systems
+    Resource Adequacy with Renewables and Storage -- Part II: Numerical Validation and the Capacity Accreditation Gap
 
-    [https://arxiv.org/abs/2611.36371](https://arxiv.org/abs/2611.36371)
+    [https://arxiv.org/abs/2611.41255](https://arxiv.org/abs/2611.41255)
 
-    该论文提出ProvenanceTrace企业集成框架，将LLM输出分解为原子声明并通过检索和验证将其与证据关联，在金融和开放域系统中实现声明级溯源，从而提升企业部署的可审计性与治理能力。
-
-    
-
-    企业对大型语言模型（LLM）的使用正在迅速扩大，但在企业信息系统（EIS）中的高风险部署，尤其是在金融等领域，仍然受到可审计性和问责制要求的制约。现有的溯源系统大多停留在文档级别，留下了声明级别的证据空白，从而增加了审查工作量和治理风险。在这篇愿景论文中，我们提出了 ProvenanceTrace 作为一种企业集成框架，它将输出分解为原子声明，并通过检索和验证将每个声明与证据关联起来（或将缺乏证据的声明标记为无支持）。我们提供了初步的概念验证（PoC）证据，旨在验证该架构在金融智能体系统和开放域问答场景中的可行性与集成可行性。这些早期结果表明，声明级别的溯源可以在异构工作流中运行，并通过证据链提升审计准备度。
-
-    arXiv:2611.36371v1 Announce Type: new  Abstract: Enterprise use of Large Language Models (LLMs) is expanding rapidly, but high-stakes deployment in enterprise information systems (EIS), especially in domains like finance, remains constrained by auditability and accountability requirements. Existing provenance systems are mostly document-level, leaving claim-level evidence gaps that increase review effort and governance risk. In this vision paper, we present \textbf{ProvenanceTrace} as an enterprise integration framework that decomposes outputs into atomic claims and links each claim to evidence (or flags it unsupported) through retrieval and verification. We present preliminary proof-of-concept (PoC) evidence intended to validate architectural feasibility and integration viability in both a financial agentic system and open-domain question answering. These early results suggest that claim-level provenance can operate across heterogeneous workflows, improve audit readiness through evide
-    
-[^18]: 摊销型百慕大互换期权的Hull-White单因子模型校准：实际上需要多少校准？
-
-    Calibration of the Hull-White One-Factor Model for amortizing Bermudan swaptions: How much calibration is actually necessary?
-
-    [https://arxiv.org/abs/2611.36234](https://arxiv.org/abs/2611.36234)
-
-    本文针对摊销型百慕大互换期权的Hull-White单因子模型校准问题，提出了篮子复制方法的一个简单改进以消除计算成本高昂的嵌套校准过程，并探讨了实际所需的校准程度。
+    该论文用4年西班牙系统逐小时数据验证了储能资源充裕性的解析分解方法，发现4小时储能水库的期望未供电能量中98%来自经典容量认证方法无法捕捉的能量受限项，揭示了容量认证与储能实际充裕性贡献之间的差距。
 
     
 
-    多年来，研究人员和从业者一直使用短期利率模型对百慕大互换期权进行估值，主要是因为这些模型具有解析上的可处理性。为此目的，参数校准通常使用构成百慕大互换期权标的的核心欧式互换期权来进行。由于市场并不持续提供摊销型结构的可用价格，该方法在不作进一步调整的情况下并不适用于摊销型百慕大互换期权。文献中弥补这一缺口的一种方法是使用篮子复制来生成合成目标价格。该方法依赖于重复使用中间模型实例，而这些实例必须分别进行校准。嵌套的校准过程使估值程序的计算成本十分高昂。本文的贡献有两个方面。首先，我们研究了篮子复制方法的一个简单改进，旨在消除嵌套校准。
+    本文在4年的西班牙系统逐小时数据上检验了本研究第一部分所提出的分解方法，并推导了其对容量认证的影响。在高可再生能源渗透率和能量受限储能的条件下，单个水库的期望未供电能量与失负荷小时数恰好可以分解为两项：一项是功率受限项，由经典的容量-停运卷积计算得出；另一项是能量受限项，即空水库未能交付的期望累积能量。针对反射过程的一个离散时间求解器再现了第一部分的闭式基准，并在实际记录数据上计算出了该分解结果。在4小时水库的情况下，能量受限项占期望未供电能量的98%，且只有当水库储存的能量足以覆盖多日干旱期的累积能量消耗时，该项才会消失。有效载荷承载能力（effective load-carrying capability）固定了一个天数计数，该计数记录……（原文摘要在此处截断）
 
-    arXiv:2611.36234v1 Announce Type: new  Abstract: Researchers and practitioners have been using short-rate models to value Bermudan swaptions for many years, particularly because of their analytical tractability. For this purpose, parameter calibration is typically performed using the so-called core European swaptions underlying the Bermudan swaption. Since the market does not provide consistently available prices for amortizing structures, the approach is unsuitable for amortizing Bermudan swaptions without further adjustments. One way the literature addresses this gap is by generating synthetic target prices using basket replication. The approach relies on the repeated use of intermediate model instances, which have to be calibrated separately. The nested calibration runs make the valuation procedure computationally expensive. The contribution of this paper is twofold. First, we investigate a simple refinement of the basket replication method aimed at eliminating the nested calibratio
+    arXiv:2611.41255v1 Announce Type: cross  Abstract: This paper tests the decomposition set out in Part I of this study on 4 years of hourly Spanish system data and derives its consequence for capacity accreditation. Under high renewable penetration and energy-limited storage, expected energy not served and loss-of-load hours for a single reservoir split exactly into two terms: a power-limited term, which the classical capacity-outage convolution computes, and an energy-limited term, the expected cumulative energy that the empty reservoir fails to deliver. A discrete-time solver for the reflected process reproduces the closed-form benchmark of Part I and computes the split on the recorded data. With a 4-hour reservoir, the energy-limited term accounts for 98% of expected energy not served, and it vanishes only when the reservoir holds enough energy to cover the cumulative drawdown of the multi-day droughts. Effective load-carrying capability holds fixed a count of days. That count regist
     
-[^19]: 压力之下的福利？需求冲击与企业职场福利的供给
+[^10]: 含可再生能源与储能的资源充裕度评估——第一部分：失负荷小时数与期望缺供电量的精确分解
 
-    Perks Under Pressure? Demand Shocks and Firm Provision of Workplace Amenities
+    Resource Adequacy with Renewables and Storage -- Part I: An Exact Decomposition of Loss-of-Load Hours and Expected Energy Not Served
 
-    [https://arxiv.org/abs/2611.36159](https://arxiv.org/abs/2611.36159)
+    [https://arxiv.org/abs/2611.41248](https://arxiv.org/abs/2611.41248)
 
-    本文构建了一个企业同时决定工资与职场福利的买方垄断模型，并利用挪威数据中三种企业层面需求冲击，证明企业对需求冲击的福利调整关键取决于福利供给成本的结构，这对雇主市场力量的测量具有重要启示。
-
-    
-
-    企业会根据需求冲击调整职场福利吗？我们构建了一个买方垄断框架，其中企业同时设定工资和福利，并表明对需求冲击的响应关键取决于福利供给成本的结构。利用结合了匹配的雇主-雇员记录、企业成本账户以及从招聘广告中提取的非货币性工作属性的挪威数据，我们利用了三种不同的企业层面需求冲击来源：增加值的突然变化、赢得政府采购合同以及出口需求变动。我们记录了企业在福利方面伴随工资和就业的多元边际调整，并讨论了这对雇主市场力量测量的意义。
-
-    arXiv:2611.36159v1 Announce Type: new  Abstract: Do firms adjust workplace amenities in response to demand shocks? We develop a monopsony framework in which firms jointly set wages and amenities and show that responses to demand shocks depend crucially on the structure of amenity provision costs. Using Norwegian data that combine matched employer-employee records, firms' cost accounts, and non-pecuniary job attributes drawn from job postings, we exploit three distinct sources of firm-level demand shocks: abrupt changes in value added, public procurement contract wins, and export demand shifts. We document multi-margin adjustments in amenities alongside wages and employment, and discuss implications for the measurement of employer market power.
-    
-[^20]: 量化人机协同效应
-
-    Quantifying Human-AI Synergy
-
-    [https://arxiv.org/abs/2611.36154](https://arxiv.org/abs/2611.36154)
-
-    该论文提出了一个量化人机协同效应的框架，通过在考虑任务难度的前提下分别估计个体的独立能力与协作能力，发现了无法用简单采纳AI答案解释的显著人机协同效应，并证明该框架能真正区分协作机制而非构造性地产生协同结论。
+    该论文证明经典资源充裕度评估中的卷积计算本身仍然精确、误差源于可再生能源打破的容量-需求独立性假设，并给出了净负荷一维化简、基于天气因子的条件卷积以及储能情形下期望缺供电量与失负荷小时数的精确两项分解。
 
     
 
-    人类越来越多地与人工智能协作，但大多数研究只关注人工智能的净影响，而没有将人类与人工智能的表现建模为一个协作过程。这限制了我们去理解谁从人工智能中受益以及为什么受益的能力。我们开发了一个框架来探索人类与人工智能的共同贡献。我们在考虑任务难度的同时，分别估计每个人的个体能力和协作能力。利用667人单独回答396个问题以及与两个大语言模型之一协作回答的数据（共11,008个答案），我们发现了显著的协同效应，这种效应无法用人们简单地采纳人工智能的答案来解释。将该框架应用于第二个包含单向人工智能建议及解释的数据集（1,621人；65,840个答案），同样的框架发现只有在人工智能正确时才有收益，而在人工智能出错时则产生损失，这表明该框架能够区分不同的协作机制，而不是通过构造本身“制造”出协同效应。（注：原文摘要在此处截断）
+    经典的资源充裕度评估方法是将容量-停运概率表与负荷分布进行卷积。该计算建立在两个独立性假设之上：火电机组强迫停运之间相互独立，以及总可用容量与需求之间相互独立。高比例可再生能源接入打破了第二个假设，因为天气因素同时驱动容量与需求，这种耦合在联合分布尾部最为强烈，且随季节而异。误差存在于卷积所作用的分布之中，而非卷积本身——在三种情形下，卷积仍是正确计算中的一个精确步骤。第一，将可再生出力从负荷中扣除（净负荷化简）可无损地将问题降为一维。第二，在给定天气因子的条件下，卷积在对这些因子的积分内部严格成立。第三，对于单一储能水库，其期望缺供电量与失负荷小时数可精确分解为两项。其中功率受限项是经典的卷积……
 
-    arXiv:2611.36154v1 Announce Type: new  Abstract: Humans increasingly collaborate with AI, yet most research focuses on AI's net impact without modeling human-AI performance as a collaborative process. This limits our ability to understand who benefits from AI, and why. We develop a framework to explore the joint contributions of humans and AI. We separately estimate each person's individual and collaborative ability, while accounting for task difficulty. Using data from 667 people answering 396 questions alone and with one of two large language models ($11{,}008$ total answers), we find substantial synergy that cannot be explained by people simply adopting the AI's answers. Applied to a second dataset of one-way AI advice with explanations ($1{,}621$ individuals; $65{,}840$ answers), the same framework finds gains only where the AI is right and losses wherever it errs, showing that it distinguishes collaboration mechanisms rather than finding synergy by construction. We show that colla
+    arXiv:2611.41248v1 Announce Type: cross  Abstract: Classical resource-adequacy assessment convolves a capacity-outage probability table with a load distribution. The calculation rests on two independence assumptions: among thermal forced outages, and between aggregate available capacity and demand. High renewable penetration breaks the second, because weather drives capacity and demand together, most strongly in the joint tail and differently by season. The error lies in the distribution to which the convolution is applied, not in the convolution, which remains an exact step of the correct calculation in three settings. First, netting renewable output from load reduces the problem to one dimension without loss. Second, conditional on weather factors, the convolution holds exactly inside an integral over those factors. Third, with storage, expected energy not served and loss-of-load hours for a single reservoir split exactly into two terms. The power-limited term is the classical convol
     
-[^21]: 面向GTAP V12的农业食品数据库
+[^11]: 面向动态资产配置的市场状态锚定识别
 
-    AgroFood Data Base for GTAP V12
+    Anchored Identification of Market Regimes for Dynamic Asset Allocation
 
-    [https://arxiv.org/abs/2611.36023](https://arxiv.org/abs/2611.36023)
+    [https://arxiv.org/abs/2611.41189](https://arxiv.org/abs/2611.41189)
 
-    该论文构建了基于GTAP V12的新版AgroFood数据库，将农业食品部门和产品的细分数量提升至77个，并新增高细节微量营养素数据、采用FAOSTAT供应-利用账户与TASTE关税数据等多项改进。
-
-    
-
-    本文详细介绍了新版AgroFood数据库的构建过程，该数据库此前曾为GTAP V10添加了44个农业食品相关部门和产品的细分数据。与前一个版本相比，除了采用GTAP第12版数据外，Agro-Food2的更新还带来了多项改进。首先，数据细分现在包含更多作物类别、更多乳制品以及对加工食品远为详细的划分，使额外细分的部门和产品数量增加到77个。其次，除了统计三大宏量营养素（热量、蛋白质和脂肪）之外，现在还以高细节覆盖了微量营养素数据。第三，该数据库基于FAOSTAT高度详细的供应-利用账户以及TASTE关税数据，改进了此前基于粮食平衡表的拆分因子所存在的问题。最后，在拆分因子的推导方式和数据平衡方法等细节方面也有诸多改进。
-
-    arXiv:2611.36023v1 Announce Type: new  Abstract: This paper details the construction of a new release of the AgroFood data base (Britz 2022b) that added detail for 44 agri-food related sectors and products to GTAP V10. Compared to the previous version, besides drawing on GTAP Version 12 (Aguiar et al. 2022), the update to Agro-Food2 comes along with several improvements. First, the dis-aggregation now comprises more crop detail, more dairy products and far greater detail for processed food, increasing the additional detail to 77 products and sectors. Second, besides accounting for three macro nutrients (calories, protein and fats), it now covers a high detail for micro-nutrients. Third, it is based on the highly detailed Supply-Utilization-Accounts of FAOSTAT and TASTE for tariffs, improving issues with the earlier Food Balance Sheet based split factors. Finally, there are many improvements in detail related to how split factors are derived and the data are balanced. This data base is 
-    
-[^22]: 通过接受集刻画由倒向随机微分方程诱导的动态风险度量
-
-    Characterization of BSDE-induced dynamic risk measures via acceptance sets
-
-    [https://arxiv.org/abs/2611.35922](https://arxiv.org/abs/2611.35922)
-
-    该论文通过接受集刻画了由倒向随机微分方程诱导的动态风险度量，证明了一个分层接受族由唯一的Lipschitz驱动BSDE诱导，当且仅当它满足跨期分解性质、Peng控制条件的集值对应形式以及若干标准公理。
+    该论文提出一种利用经济模板和十四个历史典型月份作为锚定样本的半监督方法，确保市场状态在模型重新估计时保持经济含义稳定，使基于Student-t隐马尔可夫模型的动态资产配置策略相比匈牙利匹配和约束期望最大化基准获得更高的夏普比率（1.19对0.98和0.83）。
 
     
 
-    我们在布朗滤流中，直接通过接受集来刻画由倒向随机微分方程（BSDE）诱导的动态风险度量。为了涵盖并非现金可加的风险度量，我们采用分层接受族，它收集那些风险不超过给定水平的头寸。我们证明了时间一致性等价于这些族在中间日期上的分解，而无需条件恒定性。我们的主要结果表明，一个分层接受族由具有Lipschitz驱动过程的BSDE诱导，当且仅当它满足该分解、Peng控制条件的集值对应形式，以及若干标准公理。此时驱动过程是唯一的，且其性质可以从接受集中直接读出。在现金可加的情形下，我们还在 $L^\infty$ 上刻画了由具有二次增长的凸驱动过程所诱导的族，其中增长（摘要在此处截断）
+    根据市场状态进行资产配置的投资组合经理需要这些状态在底层模型重新估计时保持其经济含义。我们开发了一种半监督方法，利用经济模板以及十四个被选为危机、通胀、扩张或脆弱市场状况明确示例的历史月份来指导市场状态的识别。基于1971年至2026年的十二个月度宏观金融指标，我们在高斯混合模型、Student-t混合模型和隐马尔可夫模型中评估了该方法，并以匈牙利匹配和约束期望最大化算法作为基准。从1990年1月至2026年4月，将相同的三资产配置规则应用于Student-t隐马尔可夫模型，锚定识别方法产生了1.19的年化样本夏普比率，匈牙利匹配为0.98，约束期望最大化为0.83。锚定策略的年复合收益率为9.16%。
 
-    arXiv:2611.35922v1 Announce Type: new  Abstract: We characterize dynamic risk measures induced by backward stochastic differential equations (BSDEs), in a Brownian filtration, directly through their acceptance sets. To include risk measures that are not cash-additive, we work with leveled acceptance families, which collect the positions whose risk does not exceed a given level. We show that time-consistency is equivalent to a decomposition of these families across intermediate dates, without requiring conditional constancy. Our main result shows that a leveled acceptance family is induced by a BSDE with a Lipschitz driver if and only if it satisfies this decomposition and a set-valued counterpart of Peng's domination condition, together with a few standard axioms. The driver is then unique, and its properties can be read off the acceptance sets. In the cash-additive case, we also characterize, on $L^\infty$, the families induced by convex drivers with quadratic growth, where the growth
+    arXiv:2611.41189v1 Announce Type: new  Abstract: A portfolio manager who allocates assets depending on market regimes needs the regimes to retain their economic meaning when the underlying model is re-estimated. We develop a semi-supervised procedure that uses economic templates and fourteen historical months selected as clear examples of crisis, inflation, expansion, or fragile market conditions to guide the identification of these regimes. Using twelve monthly macro-financial indicators from 1971 to 2026, we evaluate the procedure in Gaussian and Student-$t$ mixture models and hidden Markov models, with Hungarian matching and constrained expectation-maximization as benchmarks. From January 1990 through April 2026, the same three-asset allocation rule applied to the Student-$t$ hidden Markov model produced annualized sample Sharpe ratios of 1.19 under anchored identification, 0.98 under Hungarian matching, and 0.83 under constrained EM. The anchored strategy compounded at 9.16\% per y
     
-[^23]: 分级千字节：构建AI推理的大宗商品市场
+[^12]: 通过爆炸扩散过程实现SABR模型的显式分布表示
+
+    An Explicit Distributional Representation for the SABR Model via Explosive Diffusions
+
+    [https://arxiv.org/abs/2611.40813](https://arxiv.org/abs/2611.40813)
+
+    本文通过将SABR模型简化为可能爆炸的一维扩散过程，建立了资产价格分布的显式概率表示，并由此导出欧式期权价格的Black-Scholes混合表示以及仅需模拟一维扩散的高效蒙特卡洛定价方法。
+
+    
+
+    我们为广泛使用的SABR模型中的资产价格分布开发了一种新的概率表示方法。我们的方法将原始的随机微分方程组简化为一个可能爆炸的辅助一维扩散过程，并使用Karatzas和Ruf开发的技术对其进行分析。我们首先推导出资产价格幂变换的显式公式，然后通过逆变换得到其分布的精确表示，即作为两个独立布朗运动的显式泛函。由此得到的刻画引出了欧式看涨期权价格的Black-Scholes混合表示，既为SABR模型提供了概率解释，也提供了一种仅需模拟一维扩散过程的Rao-Blackwell化蒙特卡洛方法。我们进一步研究了辅助过程的爆炸时间并刻画了相关的生存概率，获得了显式公式。
+
+    arXiv:2611.40813v1 Announce Type: new  Abstract: We develop a new probabilistic representation of the asset price distribution in the widely used SABR model. Our approach reduces the original system of stochastic differential equations to an auxiliary one-dimensional diffusion with possible explosion, which is analyzed using techniques developed by Karatzas and Ruf. We first derive explicit formulas for power transforms of the asset price and then invert them to obtain an exact representation of its distribution as an explicit functional of two independent Brownian motions. The resulting characterization leads to a Black--Scholes mixture representation for European call prices, providing both a probabilistic interpretation of the SABR model and a Rao--Blackwellized Monte Carlo method requiring simulation only of a one-dimensional diffusion. We further investigate the explosion time of the auxiliary process and characterize the associated survival probabilities, obtaining explicit formu
+    
+[^13]: 当基准即决策：正则化分配规则匹配基准评估的构造审计
+
+    When the Benchmark Is the Decision: A Construction Audit for Matched-Benchmark Evaluation of Regularised Allocation Rules
+
+    [https://arxiv.org/abs/2611.40781](https://arxiv.org/abs/2611.40781)
+
+    该论文证明，当评估基准与正则化分配规则使用相同目标、相同可行集和相同输入，且匹配度量取规则自身的实现值时，基准必然就是规则本身，因此此类匹配基准比较在构造上超额表现恒为零，根本无法检验规则性能。
+
+    
+
+    论证分配规则表现良好的一种常见方法，是将其与在某种集中度或离散度度量上与之“匹配”的基准进行比较。我们证明，当基准在相同的可行集上、使用相同的输入、优化相同的目标，且其匹配度量被设定为该规则自身的实现值时，该基准就是该规则本身。这一论证仅依赖最优性和正的惩罚系数，因此适用于任何匹配度量和任何决策规则，包括非范数且非凸的惩罚。此时，相对于匹配前沿所度量的超额表现由构造决定恒为零，这种比较根本无法检验性能。随后，我们审计了实践中规避这一结果的两种途径：由仅使用历史信息的可实施规则构建的基准能够恢复差异，但匹配约束往往处于松弛状态，而且是否……（原文摘要在此处截断）
+
+    arXiv:2611.40781v1 Announce Type: new  Abstract: A common way to argue that an allocation rule performs well is to compare it with a benchmark that has been matched to it on some measure of concentration or dispersion. We show that when the benchmark optimises the same objective over the same feasible set using the same inputs, and its matched measure is set to the rule's own realised value, the benchmark is the rule itself. The argument uses only optimality and a positive penalty coefficient. It therefore covers any matched measure and any decision rule, including penalties that are not norms and that are not convex. The excess performance measured against the matched frontier is then zero by construction, and a comparison of that kind cannot test performance at all. We then audit the two ways in which practice escapes the result. Benchmarks built from implementable rules that use only past information restore a difference, yet the matched constraint is frequently slack, and whether i
+    
+[^14]: 关于具有风险投资的破产理论中的积分方程
+
+    On integral equations in the ruin theory with risky investments
+
+    [https://arxiv.org/abs/2611.40635](https://arxiv.org/abs/2611.40635)
+
+    本文研究投资于几何布朗运动风险资产、业务过程为具有单侧跳跃的Lévy过程的保险公司破产问题，并在对Lévy测度的温和假设下求得了初始资本趋于无穷时破产概率的精确渐近性。
+
+    
+
+    我们考虑一家投资于风险资产的保险公司的破产问题，该风险资产的价格由几何布朗运动描述，而业务过程则以具有单侧跳跃且轨迹为有界变差的Lévy过程演化。我们考虑了非人寿保险和年金支付两种情形，并在对Lévy测度相当温和的假设下，求得当初始资本趋于无穷时破产概率的精确渐近性。本注记是对Promyslov以及Antipov–Kabanov近期论文的补充，在那些论文中业务过程是用带漂移的复合泊松过程建模的。论证采用基于验证定理的方法。
+
+    arXiv:2611.40635v1 Announce Type: cross  Abstract: We consider the ruin problem for an insurance company investing in a risky asset with the price given by a geometric Brownian motion and with the business process evolving as a L\'evy process with one-sided jumps and having trajectories of bounded variation. We consider the cases of non-life insurance and annuity payments and find, under rather mild assumptions on the L\'evy measure, the exact asymptotics of the ruin probabilities when the initial capital tends to infinity. Our note is complementary to the recent papers by Promyslov and Antipov--Kabanov, where the business processes were modeled by compound Poisson processes with drift. The arguments use the approach based on a verification theorem.
+    
+[^15]: 新闻情绪能否增强收益率预测？基于防泄漏滚动前推评估与市场对齐标签的研究
+
+    Does News Sentiment Add to Return Forecasts? A Leakage-Controlled Walk-Forward Evaluation with Market-Aligned Labels
+
+    [https://arxiv.org/abs/2611.40394](https://arxiv.org/abs/2611.40394)
+
+    本研究采用严格的防泄漏滚动前推评估方法发现，在NVDA和JPM的样本外数据上，将新闻情绪信号加入基于价格的特征后，并不能以统计置信度改善次日股票收益率预测。
+
+    
+
+    新闻情绪是否有助于预测股票收益？本文在市场数据上检验了一个简单的想法：在标准的价格特征集基础上加入因果性的新闻标题情绪信号，并在严格的样本外规则下检验次日收益率预测是否得到改善。当没有新闻时情绪为零，否则在一天的发布滞后后以指数衰减方式向前延续，因此绝不会使用未来信息。研究使用NVIDIA（NVDA）和摩根大通（JPM）的4,843条新闻标题及每日价格数据，所有阈值、缩放器和超参数仅在训练数据上拟合，模型在扩展的滚动前推窗口上评估，并与随机游走预测、历史均值、AR(1)、岭回归和LightGBM进行比较。在2019-2020年的476个样本外交易日中，在合并样本上没有任何模型能够以统计置信度超越零收益预测，且加入情绪信号对均方误差的改变在任一方向上均小于0.6%。
+
+    arXiv:2611.40394v1 Announce Type: new  Abstract: Does news sentiment help predict stock returns? This paper tests a simple idea on market data: add a causal headline-sentiment signal to a standard set of price-based features and check, under strict out-of-sample rules, whether next-day return forecasts improve. Sentiment is zero when there is no news and otherwise carried forward with exponential decay after a one-day publication lag, so it never uses future information. Using 4,843 headlines and daily prices for NVIDIA (NVDA) and JPMorgan Chase (JPM), every threshold, scaler and hyperparameter is fitted on training data only, and models are evaluated on expanding walk-forward windows against a random-walk forecast, a historical mean, AR(1), ridge regression and LightGBM. Over 476 out-of-sample days in 2019-2020, no model beats the zero-return forecast with statistical confidence on the pooled sample, and adding sentiment changes mean squared error by less than 0.6% in either direction
+    
+[^16]: 金融领域AI智能体可观测性：LLM交易智能体综述
+
+    AI Agent Observability in Finance: A Survey of LLM Trading Agents
+
+    [https://arxiv.org/abs/2611.40358](https://arxiv.org/abs/2611.40358)
+
+    本综述提出FinAO分类框架，从可观测性视角系统梳理了金融领域LLM交易智能体的研究，将智能体行为捕获为可供风险、合规与审计团队采信的证据，以弥补智能体自我解释不可靠的缺陷。
+
+    
+
+    大语言模型（LLM）智能体现在已经能够读取市场数据、撰写投资论点、设定仓位规模并下达交易指令，有些甚至涉及真实资金。部署此类智能体的机构必须回答其对任何模型都会提出的问题：智能体知道什么、为何行动、做了什么，以及这种陈述的可信度有多高。智能体自身的解释是一个薄弱的答案，因为其陈述的推理可能与交易背后的实际过程相偏离，且其陈述的置信度校准不佳。我们将这一问题视为可观测性问题：以一种可供风险、合规和审计团队用作证据的形式来捕获和分析智能体行为。我们的分类框架FinAO（金融智能体监督，Finance Agent Oversight）从观测内容、所控制的风险、应用时机与应用主体，以及证据的记录位置与可信程度等维度对近期研究进行了分类。在交易特定证据有限之处，我们借鉴了智能体可观测性研究与监管文本。相关文献……
+
+    arXiv:2611.40358v1 Announce Type: new  Abstract: Large language model (LLM) agents now read market data, write investment theses, size positions and place orders, some with real money. A firm that deploys one must answer the questions it asks of any model: what the agent knew, why it acted, what it did, and how far that account can be trusted. The agent's own explanation is a weak answer, because stated reasoning can diverge from the process behind a trade and stated confidence is miscalibrated. We treat the problem as one of observability: capturing and analyzing agent behavior in a form that risk, compliance and audit teams can use as evidence. Our taxonomy, FinAO (Finance Agent Oversight), classifies recent work by what it observes, the risk it controls, when and by whom it is applied, and where its evidence is recorded and how far that evidence can be trusted. Where trading-specific evidence is limited, we draw on agent observability research and supervisory texts. The literature t
+    
+[^17]: AI查询的温室气体排放与社会成本
+
+    Greenhouse-gas emissions and the social cost of AI queries
+
+    [https://arxiv.org/abs/2611.40350](https://arxiv.org/abs/2611.40350)
+
+    该研究构建了量化AI查询碳排放的综合框架，发现单次查询排放随时间、地点和模型类型大幅变化，通过优化模型选择、响应时间与地点可减少约85%的排放。
+
+    
+
+    AI使用的快速增长引发了人们对AI系统耗电所造成环境影响的担忧。在本研究中，我们开发了一个综合框架，将每次推理查询用电量的实验与理论估计同美国各地区边际排放率的因果估计相结合，以量化每次查询的排放量。我们发现，每次查询的碳排放量在时间、地点和模型类型（本地与云端）之间存在显著差异。在排放强度相对较高的电网中运行的小模型，可能比在更清洁电网中运行的大模型产生更多的碳排放。我们量化了通过改变用于回答查询的模型以及响应的时间和地点所能实现的潜在减排量，发现在开放和封闭模型中，对于相同查询的减排潜力均可达约85%。我们还分析了排放差异背后的机制……
+
+    arXiv:2611.40350v1 Announce Type: new  Abstract: The rapid growth in AI usage has spurred concerns regarding the environmental impacts of electricity consumed by AI systems. Here, we develop an integrated framework that combines experimental and theoretical estimates of per inference query electricity use with causal estimates of US regional marginal emissions rates to quantify emissions per query. We find that carbon emissions per query vary substantially across time, location, and type of model (local versus cloud). A smaller model operating in a relatively emissions-intensive electricity grid can produce greater carbon emissions than a larger model operating in a cleaner grid. We quantify the potential emission savings from altering the model used to answer the query and the time and location of the response, finding the potential to reduce emissions by roughly 85% for identical queries within both open and closed models. We also analyze the underlying mechanisms behind the variatio
+    
+[^18]: 基于因果网络的投资组合优化
+
+    Portfolio Optimisation with Causal Networks
+
+    [https://arxiv.org/abs/2611.39911](https://arxiv.org/abs/2611.39911)
+
+    该论文提出了一类利用因果图边方向信息的新型层次化投资组合配置器，并将因果图相比相关矩阵带来的性能提升分解为骨架结构与边方向两个组成部分进行评估。
+
+    
+
+    层次化投资组合配置器通常以收益率相关矩阵作为输入，但相关性并不包含方向或因果性的概念。因果发现算法可以提供有向无环图（DAG），该图可分解为骨架（哪些资产相互关联）和边的方向（哪些资产影响哪些资产）。本文探讨用因果图替换层次化配置中的相关矩阵是否能提升性能，以及这种提升中有多少来自骨架而非边的方向。我将同一个DAG输入两类配置器：一类仅使用图的骨架，另一类是同时利用边方向的新配置器系列。通过将它们相互比较并与标准的层次风险平价（HRP）进行比较，将图的影响分解为两个组成部分。我在2007-2024年间标普500指数的99个资产子集上估计了这一分解，使用了四种估计（摘要在此处截断）。
+
+    arXiv:2611.39911v1 Announce Type: cross  Abstract: Hierarchical portfolio allocators typically take the return correlation matrix as their input, but correlation carries no notion of direction or causality. Causal discovery algorithms supply this as a directed acyclic graph (DAG), which can be decomposed into a skeleton (which assets are linked) and edge orientations (which assets affect which). This paper asks whether replacing the correlation matrix in hierarchical allocation with a causal graph improves performance, and how much of any improvement comes from the skeleton rather than the orientations. I feed an identical DAG to two classes of allocators: one that uses only the graph's skeleton, and a new family that also uses its edge orientations. Comparing them with each other and with standard Hierarchical Risk Parity (HRP) decomposes the effect of the graph into its two components. I estimate this decomposition on a 99-asset subset of the S&P 500 over 2007-2024, with four estimat
+    
+[^19]: 非常规交易时段的盈余价格发现：来自2016-2026年标普1500公司财报发布的证据
+
+    Earnings Price Discovery Outside Regular Hours: Evidence from S&P 1500 Releases, 2016-2026
+
+    [https://arxiv.org/abs/2611.39750](https://arxiv.org/abs/2611.39750)
+
+    本研究利用2016-2026年标普1500公司29,907次财报发布数据，发现盘后时段虽承担约42%的盈余价格发现，但其份额在过去十年并未出现统计上显著的上升趋势。
+
+    
+
+    过去十年间，非常规时段的交易不断增长。我们检验其目前是否在盈余消息的价格反应中占据更大份额。样本包含标普1500指数成分股公司2016年12月至2026年9月期间的29,907次财报发布，采用来自免费数据源的1分钟K线数据和官方开盘价进行度量。对于收盘后发布的财报，盘后时段占事件收益的0.42。其年度趋势为+0.0007（标准误0.0052）。十年间隐含的变化+0.04在统计上并不显著；其95%置信区间的上界为0.10，在替代基准下为0.13。数据显示，事件成交量中盘后份额维持在7%至10%之间，而其交易笔数的份额几乎翻倍。仅凭日内K线数据表明，次日早晨的反应份额翻倍，且这一增长通过了所有基于K线的检验。然而，其中一半反映……（摘要在此处截断）
+
+    arXiv:2611.39750v1 Announce Type: new  Abstract: Trading outside regular hours has grown over the past decade. We test whether it now accounts for a larger share of the price response to earnings news. The sample contains 29,907 earnings releases by S&P 1500 firms from December 2016 to September 2026, measured with 1-minute bars from a free data source and with official opening prices. For releases after the close, the after-hours session accounts for 0.42 of the event return. Its trend is +0.0007 per year (standard error 0.0052). The implied change over the decade, +0.04, is not statistically significant; the upper bound of its 95% confidence interval is 0.10, or 0.13 under alternative benchmarks. In the data, the after-hours share of event volume remains between 7 and 10%, while its share of trades nearly doubles. The intraday bars alone indicate that the next-morning share of the response doubled, and this increase passes every check based on the bars. Half of it, however, reflects 
+    
+[^20]: 数据与不平等
+
+    Data and Inequality
+
+    [https://arxiv.org/abs/2611.39652](https://arxiv.org/abs/2611.39652)
+
+    本文通过一个生产模型指出，当资本与劳动互补时，数据获取能提高均衡工资，但垄断性数据提供者会限制数据获取以提升数据价值，从而在要素强互补时损害工人利益、加剧不平等。
+
+    
+
+    谁获得了数据所产生的价值？本文构建了一个生产模型，其中劳动力可以灵活调整，而数据的获取使企业能够根据其未来盈利能力来决定资本需求。当资本和劳动是互补品时，更广泛的数据获取会提高均衡工资。当两种要素是强互补或强替代关系时，垄断性的数据提供者会选择限制数据获取，因为这样可以降低拥有数据的企业的使用更密集的要素的稀缺性，从而提高数据的价值。因此，当要素之间是强互补关系时，数据提供领域的市场势力会损害工人的利益。
+
+    arXiv:2611.39652v1 Announce Type: new  Abstract: Who receives the value generated by data? I consider a model of production in which labor can be flexibly adjusted, and access to data enables firms to condition their capital demand on their future profitability. Wider access to data increases the equilibrium wage if capital and labor are complements. A monopolistic data provider restricts access if the factors are strong complements or strong substitutes, because this raises the value of data by reducing the scarcity of the factor firms with data use more intensively. Market power in data provision thus harms workers if factors are strong complements.
+    
+[^21]: 次序统计量的最优传输与风险度量
+
+    Optimal transport and risk measurement for order statistics
+
+    [https://arxiv.org/abs/2611.39372](https://arxiv.org/abs/2611.39372)
+
+    该论文针对风险组合次序统计量的最优传输与风险度量问题，通过尾部反单调耦合与共单调耦合等构造，在所有阈值处推导出精确的分布上下界，从而为VaR、期望损失等律不变单调风险度量在依赖不确定性下提供最尖锐的界。
+
+    
+
+    我们研究风险组合的次序统计量函数的最优传输（OT）问题，以及在依赖不确定性下相应的风险评估问题。它们是多边际最优传输问题和扭曲最优传输问题的特例。对于最大值而言，尾部反单调耦合与共单调耦合分别给出了随机序意义下的最大和最小分布。这些耦合在所有阈值处都能达到分布界，因此为单调最优传输成本以及律不变且单调的风险度量（如风险价值VaR、期望损失Expected Shortfall和均值）提供了精确的上下界。一般次序统计量对应的相应问题则更为复杂。对于任意边际分布，我们在每个阈值处推导出精确的分布界，并刻画了单个耦合何时能同时在所有阈值处达到该精确界。这些逐点分布界给出了精确的VaR……（原文摘要至此处截断）
+
+    arXiv:2611.39372v1 Announce Type: new  Abstract: We study the optimal transport (OT) problem for a function of an order statistic of a risk portfolio, as well as the corresponding risk assessment problem under dependence uncertainty. They are special cases of multi-marginal OT and distorted OT problems. For the maximum, a tail counter-monotonic coupling and the comonotonic coupling give the largest and smallest laws in stochastic order, respectively. These couplings attain the distribution bounds at all thresholds and thus provide sharp upper and lower bounds for monotone OT costs and law-invariant and monotone risk measures, such as Value-at-Risk, Expected Shortfall, and the mean. The corresponding problems for general order statistics are more complicated. For arbitrary marginals, we derive sharp distribution bounds at each threshold and characterize when a single coupling attains that sharp bounds at every threshold simultaneously. These pointwise distribution bounds yield sharp Val
+    
+[^22]: 学习何时能改进用于风险价值与预期短缺的相关性混合？
+
+    When Does Learning Improve Correlation Mixtures for Value-at-Risk and Expected Shortfall?
+
+    [https://arxiv.org/abs/2611.39301](https://arxiv.org/abs/2611.39301)
+
+    该论文通过对四个ETF组合的回顾性评估发现，学习两个相关性估计量的混合权重相较于等权混合对一天期VaR与ES预测的改进在统计上并无定论，并从理论上区分了组合相关性估计量的收益与学习权重的额外价值。
+
+    
+
+    学习两个相关性估计量的权重相较于等权混合，能否改进一天期Value-at-Risk（风险价值）与Expected Shortfall（预期短缺）的预测？通过对四个交易所交易基金（ETF）组合在3,772个日期上的回顾性评估，我们发现：相较于等权混合，学习混合权重所带来的增量改进在统计上并无定论，即使是对于股票—债券组合——尽管在该组合中，学习到的混合相对于等权相关性估计量显著提高了预测准确性。这些发现将“组合多个相关性估计量”的收益与“学习其权重”的额外价值区分开来。我们证明了两个条件损失法则可以拥有完全相同的端点预测和相同的期望端点得分差异，却具有不同的最优内部混合权重。我们进一步刻画了方差混合预测射线上的总体最优权重，并考察了常见情形下基于直接得分的训练。
+
+    arXiv:2611.39301v1 Announce Type: new  Abstract: Does learning the weights of two correlation estimators improve one-day Value-at-Risk and Expected Shortfall forecasts over equal mixing? Using a retrospective evaluation of four portfolios of exchange-traded funds over 3,772 dates, we find that the incremental improvement from learning mixture weights over equal mixing is statistically inconclusive, even for the stock--bond portfolio, where the learned mixture substantially improves forecast accuracy relative to the equally weighted correlation estimator. These findings distinguish the benefits of combining correlation estimators from the additional value of learning their weights. We establish that two conditional loss laws can have identical endpoint forecasts and expected endpoint-score differences yet different optimal interior mixture weights. We further characterize the population-optimal weight along the variance-mixture forecast ray and examine direct-score training under common
+    
+[^23]: QuantCortex：利用评估合约与可执行检查审计金融机器学习回测
+
+    QuantCortex: Auditing Financial ML Backtests with Evaluation Contracts and Executable Checks
+
+    [https://arxiv.org/abs/2611.39297](https://arxiv.org/abs/2611.39297)
+
+    本文提出 QuantCortex 框架，通过评估合约和可执行检查系统审计金融机器学习回测，揭示了收益记账时点、现金收益、交易成本和模型种子等会计假设会显著改变模型比较结果，甚至逆转策略排名。
+
+    
+
+    投资组合回测通过关于交易、现金收益和成本的假设，将模型决策转化为收益。我们研究这些假设如何塑造模型比较，同时在每次会计比较中使用相同的价格和投资组合决策。QuantCortex 将投资组合构建与执行和估值分离开来。在基准会计方法下，新持仓在执行之后才开始产生收益。我们研究了一种基金轮动策略，并在行业基金和国家基金上比较梯度提升模型与简单交易规则。两项研究均重新审视了开发期间可获得的市场历史。将执行之前的收益记入新配置，可能改善或恶化表观表现，并逆转策略排名。现金收益、交易成本和模型随机种子同样会影响比较结果。轮动策略的算术分解将其平均收益相对现金的缺口归因于配置和交易成本等因素。
+
+    arXiv:2611.39297v1 Announce Type: new  Abstract: Portfolio backtests turn model decisions into returns through assumptions about trading, cash income, and costs. We examine how these assumptions shape model comparisons while using the same prices and portfolio decisions in each accounting comparison. QuantCortex separates portfolio construction from execution and valuation. Under baseline accounting, new holdings begin earning returns after execution. We study a fund rotation strategy and compare gradient boosting with simple trading rules across sector and country funds. Both studies revisit market histories available during development. Crediting a new allocation with returns from before execution can improve or worsen apparent performance and reverse strategy rankings. Cash income, trading costs, and the model seed also influence the comparisons. The rotation strategy's arithmetic decomposition traces its shortfall in mean return relative to cash to allocation and trading costs that
+    
+[^24]: 基于正则化Procrustes--DTW散度构建金融时间序列的多尺度模式字典
+
+    Constructing Multiscale Pattern Dictionaries for Financial Time Series with a Regularized Procrustes -- DTW Divergence
+
+    [https://arxiv.org/abs/2611.39245](https://arxiv.org/abs/2611.39245)
+
+    本文提出结合幅度归一化、动态时间规整、垂直翻转与正则化Procrustes叠加的normProDTW散度，无监督构建跨时间尺度的金融时间序列模式字典，以更少的元素实现更准确且更多样化的价格路径重建，并提供可检查的离散化描述。
+
+    
+
+    金融时间序列中反复出现的局部形态在持续时间和幅度上各不相同。我们提出了normProDTW，一种结合了幅度归一化、动态时间规整（DTW）、垂直翻转和正则化Procrustes叠加的散度度量，并利用它在无监督条件下构建了一个模式字典，其中包含在从1到1,440个一分钟观测数据的不同时间尺度间共享的形态。在由富时100指数（FTSE 100）和日经225指数（Nikkei 225）成分股构建的市场序列上，该字典在重建未见过的测试期方面平均优于基于DTW、欧氏距离或k-Shape距离构建的字典，且元素之间的差异性更大；同时，仅使用约17-28个元素即可达到基于幅度归一化DTW的字典使用50个元素时的重建精度。每次模式出现都会记录其所属元素、方向、时间尺度、持续时间和波动范围，从而为价格路径提供一种可检查的离散化描述，可供语言模型使用。
+
+    arXiv:2611.39245v1 Announce Type: new  Abstract: Financial time series exhibit recurring local shapes that differ in duration and amplitude. We propose normProDTW, a divergence that combines amplitude normalization, dynamic time warping (DTW), vertical flipping, and regularized Procrustes superimposition, and use it to construct, without supervision, a pattern dictionary of observed curves shared across timeframes from 1 to 1,440 one-minute observations. On market series built from FTSE 100 and Nikkei 225 constituents, the dictionary reconstructs an unseen test period more accurately on average than dictionaries based on DTW, Euclidean distance, or a k-Shape-based distance, with greater inter-element dissimilarity, and matches the accuracy of amplitude-normalized DTW with 50 elements using approximately 17--28 elements. Each occurrence records its element, orientation, timeframe, duration, and range, giving an inspectable discrete description of price paths that could be used by langua
+    
+[^25]: FinRegimeBench：评估协议改变自监督市场状态识别的研究结论
+
+    FinRegimeBench: Evaluation Protocols Change Conclusions in Self-Supervised Market Regime Identification
+
+    [https://arxiv.org/abs/2611.39172](https://arxiv.org/abs/2611.39172)
+
+    该论文提出 FinRegimeBench 基准，发现在跨资产自监督市场状态识别中，学习表示相比简单的相关性和波动率特征仅有有限且跨时期不稳定的优势，研究结论很大程度上取决于评估协议的选择。
+
+    
+
+    识别市场状态有助于刻画不断变化的市场环境，并为资产配置和风险决策提供依据。自监督学习提供了一种无需预定义状态标签即可学习市场结构的方法，但其学到的表示能否跨资产类别迁移仍不清楚。现有研究使用不同的数据和评估流程，难以将表示本身的质量与评估方式的选择区分开来。我们提出了 FinRegimeBench，这是一个用于检验学习到的表示能否在简单相关性和波动率特征之外提升跨资产市场状态识别效果的基准。该基准在统一的评估规则下比较各类方法，并考察其对评估协议和市场时期的敏感性。在主要比较中，部分方法表现出适度的平均增益，但其在不同市场时期之间缺乏持续性，这削弱了其相对于简单特征具有普遍优势的证据。这些发现凸显了评估设计……（原文摘要在此处被截断）
+
+    arXiv:2611.39172v1 Announce Type: new  Abstract: Identifying market regimes helps characterise changing market conditions and informs allocation and risk decisions. Self-supervised learning offers a way to learn market structure without predefined regime labels, but whether its representations transfer across asset classes remains unclear. Existing studies use different data and evaluation procedures, making it difficult to distinguish representation quality from evaluation choices. We introduce FinRegimeBench, a benchmark for testing whether learned representations improve cross-asset regime identification beyond simple correlation and volatility features. It compares methods under shared evaluation rules and examines their sensitivity to the protocol and market period. In the primary comparison, some methods show modest average gains, but their lack of persistence across periods limits the evidence for a general advantage over simple features. These findings highlight evaluation desi
+    
+[^26]: Bates模型下美式看跌期权的自适应时间步长与动态惩罚方法
+
+    Adaptive Time Stepping and Dynamic Penalty for American Put Options under the Bates Model
+
+    [https://arxiv.org/abs/2611.39031](https://arxiv.org/abs/2611.39031)
+
+    该论文提出了一种Bates模型下美式看跌期权定价的耦合自适应框架，通过动态调整时间步长和惩罚参数将计算时间减少约39%，并揭示在相同精度要求下固定时间步长配合动态惩罚的方法反而更高效。
+
+    
+
+    我们针对Bates随机波动率跳跃扩散模型下的美式看跌期权定价，开发了一个耦合的自适应框架。空间网格保持固定，而时间步长和惩罚参数则使用独立的时间误差与障碍误差指标进行动态调整。在固定惩罚参数的情况下，自适应时间步长将接受的步数从200减少到32，而报告的误差几乎保持不变。完全耦合策略相对于固定时间动态惩罚方法将平均计算时间减少了约39%，但代价是数值误差的增加，这体现了由此产生的成本-精度权衡。在三个常见的误差阈值下，FT+DP（固定时间+动态惩罚）的平均计算时间低于AT+DP（自适应时间+动态惩罚），表明单纯的时间步数减少并不能带来可比精度下效率的真正提升。
+
+    arXiv:2611.39031v1 Announce Type: new  Abstract: We develop a coupled adaptive framework for pricing American put options under the Bates stochastic-volatility jump-diffusion model. The spatial grid is kept fixed, while the time-step size and penalty parameter are adjusted dynamically using separate temporal- and obstacle-error indicators. With a fixed penalty, adaptive time stepping reduces the accepted steps from 200 to 32 with nearly unchanged reported errors. The fully coupled strategy reduces the mean wall-clock time by approximately 39\% relative to the fixed-time dynamic-penalty method, at the expense of increased numerical error, illustrating the resulting cost--accuracy trade-off. At three common error thresholds, FT+DP has lower mean wall-clock time than AT+DP, indicating that the baseline time reduction does not establish improved efficiency at comparable accuracy.
+    
+[^27]: 网络阻抗的宏观经济成本
+
+    The Macroeconomic Cost of Network Impedance
+
+    [https://arxiv.org/abs/2611.39001](https://arxiv.org/abs/2611.39001)
+
+    该论文创新性地提出“网络阻抗”与“均值下沉”概念，证明在投入互补性下对称的微观冲击会导致总生产率系统性负漂移，经校准的多部门模型测算，这会造成约7%的永久性福利损失，且延长供应链会加剧该损失。
+
+    
+
+    在经验性投入互补性（σ_i < 1）的条件下，我们量化了投入产出网络刚性的宏观经济与福利成本。通过评估在避免负均衡奇异点条件下的期望总生产率，我们证明对称的高斯微观经济冲击会引起总全要素生产率的负漂移——我们称之为“均值下沉”——其强度由结构性的“网络阻抗”决定。我们将一个174部门的一般均衡模型校准至美国投入产出账户数据，并将所得的冲击分布嵌入全球实际经济周期模型，发现宏观持久性与资本积累会将这种拖累放大为相对于柯布-道格拉斯基准约-7%的永久性消费等价福利损失。最后，在投入互补性条件下，延长中间品供应链会放大这一福利负担，而期望福利则保持不变。
+
+    arXiv:2611.39001v1 Announce Type: new  Abstract: We quantify the macroeconomic and welfare costs of input-output network rigidity under empirical input complementarity ($\sigma_i < 1$). Evaluating expected aggregate productivity conditional on avoiding negative equilibrium singularities, we show that symmetric Gaussian microeconomic shocks induce a negative drift in aggregate total factor productivity---termed \textit{mean sinking}---governed by structural \textit{network impedance}. Calibrating a $174$-sector general equilibrium model to U.S.\ input-output accounts and embedding the resulting shock distribution into a global Real Business Cycle model, we find that macroeconomic persistence and capital accumulation amplify this drag into a permanent consumption-equivalent welfare loss of roughly $-7\%$ relative to a Cobb-Douglas benchmark. Finally, lengthening intermediate supply chains magnifies this welfare burden under input complementarity while leaving expected welfare invariant u
+    
+[^28]: 用于公开随机性的高频金融数据
+
+    High-Frequency Financial Data for Public Randomness
+
+    [https://arxiv.org/abs/2611.38999](https://arxiv.org/abs/2611.38999)
+
+    该论文提出一种从高频交易数据中提取熵的公开随机数信标，利用每次交易价格变动的符号作为熵比特、结合基于熵的熔断机制防范操纵，将信标生成频率从每天一次提升至每5分钟一次。
+
+    
+
+    随机数信标为密码学协议提供一种公开可验证的无偏随机性来源，可用于选择、挑战生成和审计等任务。金融数据是此类信标极具吸引力的熵源，因为其公开可观测、难以预测，且在某些市场中可持续生成。先前的工作仅刻画了每日股票收盘价中的熵，这将信标的生成频率限制为每个交易日一次。我们提出了一种信标，它从可配置时间窗口内的交易数据中提取熵，并采用基于熵的熔断机制，在熵不足时停止运行。每一次交易间的价格变化贡献一个比特（即其符号），我们使用保守的下界来量化每个时间窗口的熵，为防范市场数据操纵保留安全边际。我们证明，币安加密货币交易市场原本可以每5分钟生成一次信标，而无需额外的基础设施。
+
+    arXiv:2611.38999v1 Announce Type: cross  Abstract: A randomness beacon provides cryptographic protocols with a publicly verifiable source of unbiased randomness for tasks such as selection, challenge generation, and auditing. Financial data is an attractive entropy source for such beacons because it is publicly observable, difficult to predict, and, in some markets, generated continuously. Prior work has characterized the entropy in daily stock closing prices, limiting beacon production to once per trading day. We introduce a beacon that draws entropy from trading data across a configurable window of time, and uses an entropy-based circuit breaker to fail when entropy is insufficient. Each trade-to-trade price change contributes one bit, its sign, and we quantify the entropy of each window with a conservative lower bound, keeping a margin against manipulation of the market data. We demonstrate that Binance cryptocurrency trading markets could have enabled a beacon every 5 minutes witho
+    
+[^29]: 基于日内收益率曲线的条件极端市场风险预测
+
+    Conditional Extreme Market Risk Forecasting from Intraday Return Curves
+
+    [https://arxiv.org/abs/2611.38974](https://arxiv.org/abs/2611.38974)
+
+    该论文提出了一种基于日内收益率曲线的半参数预测框架，将局部线性回归与极值理论（Hill估计量和Weissman外推）相结合来预测极端条件VaR和ES，并建立了渐近理论保证，证明位置和尺度估计在渐近意义上对尾部风险估计的影响可忽略。
+
+    
+
+    我们开发了一个半参数框架，利用日内收益率曲线而非日度汇总统计数据来预测极端条件风险价值和预期损失（ES）。在函数型位置-尺度模型下，次日收益的条件均值和波动率通过局部线性回归进行估计，而极端尾部风险则通过对标准化残差应用Hill估计量和Weissman外推法进行估计。我们在平稳、遍历的函数型过程下建立了估计量的一致性和渐近正态性，并证明位置和尺度估计相对于极值估计步骤在渐近意义上是可忽略的。蒙特卡洛实验证实，随着概率水平变得更加极端和尾部变得更重，可行估计量趋近于其“预言”版本，而在中等概率水平下算子估计仍然是显著的误差来源。一项长达十年的样本外应用……
+
+    arXiv:2611.38974v1 Announce Type: cross  Abstract: We develop a semiparametric framework for forecasting extreme conditional Value-at-Risk (VaR) and Expected Shortfall (ES) using intraday return curves rather than daily summary statistics. Under a functional location-scale model, the conditional mean and volatility of next-day returns are estimated by local linear regression, while extreme tail risk is estimated through the Hill estimator and Weissman extrapolation applied to standardized residuals. We establish consistency and asymptotic normality under stationary, ergodic functional processes and show that location and scale estimation is asymptotically negligible relative to the extreme-value step. Monte Carlo experiments confirm that the feasible estimator approaches its oracle counterpart as probability levels become more extreme and tails become heavier, whereas operator estimation remains a significant source of error at moderate levels. A decade-long out-of-sample application t
+    
+[^30]: 百慕大期权的构造性无模型下界
+
+    Constructive Model-Free Lower Bound for Bermudan Options
+
+    [https://arxiv.org/abs/2611.38922](https://arxiv.org/abs/2611.38922)
+
+    该论文将Piterbarg关于Canary call的无模型下界推广至一般凸收益百慕大期权，证明了极小极大问题无间隙，构造出最优无模型停时规则与半静态子对冲，并通过凸控制子对冲的上确界刻画了精确下界值。
+
+    
+
+    Piterbarg [30] 建立了Canary call（一种可在两个日期之一行权、转换为标准欧式看涨期权收益的期权）的精确无模型下界。本文考虑更一般的下界问题：针对可在 $N$ 个日期中任一日期行权的百慕大期权，其收益增长不超过线性，且从第二个行权日起为凸函数。标的资产在每个行权日的一维边际分布是固定的，而联合分布允许在所有鞅耦合中自由变化。由此产生一个极小极大问题：外层是对鞅耦合 $Q$ 取下确界，内层是对停时 $\tau$ 取上确界。我们证明该问题不存在极小极大间隙，并且存在最优的无模型停时规则以及与之匹配的最优半静态子对冲。下界的精确值被刻画为凸控制子对冲的上确界，该结果推广了仿射跨式策略。
+
+    arXiv:2611.38922v1 Announce Type: new  Abstract: Piterbarg [30] established the sharp model-free lower bound for the Canary call, an option that can be exercised on either of two dates into standard European call payoffs. This work considers the more general lower-bound problem for a Bermudan option exercisable on any of $N$ dates into payoffs of no more than linear growth, convex from the second exercise date onward. The one-dimensional marginal distributions of the underlying are fixed at every exercise date, while the joint law is allowed to range over all martingale couplings. This gives rise to a minimax problem with an outer infimum over martingale couplings $Q$ and an inner supremum over stopping times $\tau$. We prove that this problem has no minimax gap and that there exist an optimal model-free stopping rule and a matching optimal semi-static subhedge. The sharp value of the lower bound is characterized as a supremum over convex-majorant subhedges generalizing affine straddle
+    
+[^31]: 异质性主体模型中的消费与财富尾部：帕累托陷阱
+
+    Consumption and Wealth Tails in Heterogeneous-Agent Models: The Pareto Trap
+
+    [https://arxiv.org/abs/2611.38845](https://arxiv.org/abs/2611.38845)
+
+    本文发现现实中家庭消费的顶部集中度低于财富，而基准异质性主体模型因“帕累托陷阱”结构性地无法重现这一排序，揭示了此类模型在匹配消费与财富分布尾部的根本局限。
+
+    
+
+    家庭财富在顶部的集中程度高于家庭消费。在对澳大利亚、德国、意大利和荷兰的加权调查中，拟合的消费尾部指数超过了财富尾部指数，且四个指数差距中有三个在预先设定的多重比较调整后依然显著。基准异质性主体模型无法重现这一排序：只要最优消费始终保持在财富的某个固定正比例之上，帕累托型财富尾部就会使消费尾部至少同样厚重，这一现象被称为“帕累托陷阱”。这一限制同样适用于有限寿命的世代交叠经济。当按每个符合条件的财富指数进行校准时，基准模型未针对目标设定的消费预测全部未能命中这四个点估计值。
+
+    arXiv:2611.38845v1 Announce Type: new  Abstract: Household wealth is more concentrated at the top than household consumption. In weighted surveys for Australia, Germany, Italy, and the Netherlands, the fitted consumption tail index exceeds the wealth index, and three of four index gaps survive a prespecified multiple-comparison adjustment. Benchmark heterogeneous-agent models cannot reproduce this ranking: whenever optimal consumption remains above a fixed positive fraction of wealth, a Pareto-type wealth tail keeps the consumption tail at least as heavy, a Pareto trap. The restriction extends to a finitely lived overlapping-generations economy. Calibrated to each eligible wealth index, the benchmark's untargeted consumption predictions miss all four point estimates.
+    
+[^32]: 创业进入与商业成功：性别、出生地、教育和家庭背景的作用
+
+    Entrepreneurial Entry and Business Success:The Roles of Gender, Nativity, Education, and Family Background
+
+    [https://arxiv.org/abs/2611.38835](https://arxiv.org/abs/2611.38835)
+
+    该研究基于NLSY79数据的描述性分析发现，男性的创业进入率（18.2%）显著高于女性（11.9%），且这一差距在几乎所有教育和家庭背景分层中持续存在，而本土与外国出生者的创业率相近。
+
+    
+
+    本研究将创业视为一个两阶段过程：进入企业所有权阶段以及进入后的商业结果。我们使用1979年全国青年纵向调查（NLSY79）数据，比较了不同性别、出生地、教育程度、父母教育水平以及早年家庭收入下的无加权描述性比率。所有关系均为描述性关联，而非因果效应。在8,201名受访者中，有1,231人报告曾经拥有企业。最明显的进入模式体现在性别上：18.2%的男性报告曾拥有企业，而女性仅为11.9%，并且在每一个教育、父母教育和家庭收入类别中，男性的比率都保持更高，尽管在博士/专业学位群体中这一差距几乎消失。企业所有权在受教育程度更高和收入更高的群体中往往更高，但并非单调递增。美国本土出生与外国出生的受访者拥有相近的所有权比率（分别为15.1%和13.9%）。对于进入后的结果，我们将样本限制在
+
+    arXiv:2611.38835v1 Announce Type: new  Abstract: This study examines entrepreneurship as a two-stage process: entry into business ownership and post-entry business outcomes. Using the National Longitudinal Survey of Youth 1979 (NLSY79), we compare unweighted descriptive rates across sex, nativity, educational attainment, parental education, and early-life family income. All relationships are descriptive associations, not causal effects. Among 8,201 respondents, 1,231 report having owned a business. The clearest entry pattern is by sex: 18.2% of men report ownership versus 11.9% of women, and the male rate remains higher within every education, parental-education, and family-income category, although the gap nearly closes in the doctoral/professional group. Ownership tends to be higher in more-educated and higher-income groups, but not monotonically. U.S.-born and foreign-born respondents have similar ownership rates (15.1% and 13.9%). For post-entry outcomes, we restrict the sample to 
+    
+[^33]: 一致看多：独立大语言模型交易信号间的相关偏差，以及逐笔评分与组合评分为何不一致
+
+    Unanimously Bullish: Correlated Bias Among Independent LLM Trading Signals, and Why Per-Call and Portfolio Scoring Disagree
+
+    [https://arxiv.org/abs/2611.38503](https://arxiv.org/abs/2611.38503)
+
+    该论文基于真实交易记录发现，Claude、Gemini和DeepSeek三个大语言模型的交易判断错误高度相关（rho=0.96），三者几乎只相当于一个有效投票者，导致压倒性的“一致买入”偏差侵蚀了多数投票的收益，而角色分工策略的实际价值评估结果取决于采用逐笔评分还是组合评分。
+
+    
+
+    结合多个大语言模型的交易系统通常假设这些模型的错误是相互独立的。我们在一份实时账本上对这一假设进行了检验，该账本记录了Claude、Gemini和DeepSeek对美国大型上市股票的每日交易判断。当三个模型对同一只股票都给出判断时，平静市场中有97.0%的判断一致为“买入”，市场下跌后这一比例为95.6%。它们的错误高度相关（rho = 0.96），因此三者实际上仅相当于1.03个有效投票者，其多数意见的正确率为59.9%，而独立投票者的正确率可达64.9%。一个“相关陪审团”命题以闭式形式给出了这一损失。占主导地位的“全体买入”结果比市场上涨的频率高出几个百分点，而一个简单模型表明，强烈的共同偏差会将这一差距压缩至零。随后我们追问角色分工策略的优势从何而来——该策略基于模型的博弈论组合进行买入，并在出现异议的模型信号时退出。答案取决于评分方式：逐笔评分下，其市场贝塔…（摘要在此处截断）
+
+    arXiv:2611.38503v1 Announce Type: new  Abstract: Trading systems that combine several large language models assume the models err independently. We test this on a live ledger of daily calls from Claude, Gemini and DeepSeek on large US-listed stocks. When all three call the same stock, 97.0 % of calls in calm markets and 95.6 % after a fall are unanimous Buys. Their errors are highly correlated (rho = 0.96), so they act as 1.03 effective voters, and their majority is right 59.9 % of the time against 64.9 % for independent voters. A correlated-jury proposition gives this loss in closed form. The dominant all-Buy outcome is right a few points more often than the market rises, and a simple model shows that a strong shared bias drives that gap to zero. We then ask where the edge of a role-split policy comes from; the policy buys on a game-theoretic combination of the models and exits on the one model that dissents. The answer depends on how it is scored. Per call, it has the lowest market b
+    
+[^34]: 机器学习极差方差预测中的估计历史与再变换
+
+    Estimation History and Retransformation in Machine-Learning Range-Variance Forecasting
+
+    [https://arxiv.org/abs/2611.38494](https://arxiv.org/abs/2611.38494)
+
+    该研究通过线性回归与XGBoost的匹配比较发现，采用扩展窗口估计可将XGBoost相对于OLS的QLIKE差距减少85.45%，但线性回归仍保持更低损失，表明更长的训练历史能改善机器学习预测却不一定使其超越线性方法。
+
+    
+
+    更长的训练历史可以改善机器学习预测，但不一定使其比线性替代方法更准确。我们使用具有匹配预测变量、预测日期和重新拟合时间表的线性回归与极端梯度提升（XGBoost）来检验这一区别。针对21个选定工具的日度预测，目标是2020年1月2日至2026年10月28日共1,715个日期的五交易日Garman-Klass极差方差。在提供18个常用特征的情况下，采用扩展窗口而非滚动窗口估计，使实际的XGBoost-18减去OLS-18的准似然（QLIKE）差距减少了85.45%，同时线性回归仍保持较低的损失。三个预测变量的比较也给出相同的排序。用先前观察到的预测误差修正对数尺度的预测会减弱实际的历史交互作用，但这一变化的估计并不精确。此外，2020年占有符号历史交互作用的76.5%，而……（摘要在此处截断）
+
+    arXiv:2611.38494v1 Announce Type: cross  Abstract: Longer training histories can improve a machine-learning forecast without making it more accurate than a linear alternative. We examine this distinction using linear regressions and extreme gradient boosting (XGBoost) with matched predictors, forecast dates, and refitting schedules. Daily forecasts for 21 selected instruments target five-session Garman--Klass range variance over 1,715 dates from 2 January 2020 through 28 October 2026. With 18 common supplied features, expanding rather than rolling estimation produces an $85.45\%$ reduction in the realized XGBoost-18-minus-OLS-18 quasi-likelihood (QLIKE) gap, while linear regression retains lower loss. A three-predictor comparison gives the same ranking. Correcting log-scale forecasts with previously observed forecast errors attenuates the realized history interaction, but the change is imprecisely estimated. Moreover, 2020 accounts for $76.5\%$ of the signed history interaction, while 
+    
+[^35]: 过参数化隐马尔可夫模型的模型阶数选择
+
+    Model Order Selection for Overparameterized Hidden Markov Models
+
+    [https://arxiv.org/abs/2611.38469](https://arxiv.org/abs/2611.38469)
+
+    本文提出行为复杂度模型阶数选择方法（BCMOS），通过结合后验状态占据率与融合发射和转移行为的相似性度量，从过参数化的HMM中区分名义状态与真实潜在结构，从而确定最优隐藏状态数。
+
+    
+
+    在过参数化的隐马尔可夫模型（HMM）中，额外拟合出的状态可能只是弱占据、行为冗余或不稳定的，而非代表新的动力学。因此，选择最优的隐藏状态数量需要区分名义状态与真正不同的潜在结构。我们提出了一种名为行为复杂度模型阶数选择的新方法。该方法将后验状态占据率与一个同时融合发射行为和转移行为的相似性度量相结合。该方法产生一个有效行为状态数 K_BEH，在候选阶数 K 上进行评估以形成有效复杂度曲线，并通过分段回归以及估计断点在行为权重网格上的稳定性将其转换为名义模型阶数估计。诊断实验和理论分析指出标量压缩是当前方法的一个重要局限。
+
+    arXiv:2611.38469v1 Announce Type: cross  Abstract: In an overparameterized HMM, additional fitted states may be weakly occupied, behaviorally redundant, or unstable rather than representing new dynamics. Therefore, selecting the optimal number of hidden states requires distinguishing nominal states from genuinely distinct latent structure. We propose a novel method called the Behavioral-Complexity Model-Order Selection (BCMOS). It combines posterior state occupancy with a similarity measure that incorporates both emission and transition behaviors. The method yields an effective behavioral state count \(K_{\mathrm{BEH}}\) that is evaluated across candidate orders $K$ to form an effective-complexity curve and converted into a nominal model-order estimate using segmented regression and stability of the estimated breakpoint across a grid of behavioral weights. The diagnostic experiments and theoretical analysis identify scalar compression as an important limitation of the current procedure
+    
+[^36]: 团结则立：基于智能体的Goodwin模型中由集体谈判涌现出的工资菲利普斯曲线
+
+    United We Stand: An Emergent Wage Phillips Curve from Collective Bargaining in an Agent-Based Goodwin Model
+
+    [https://arxiv.org/abs/2611.38425](https://arxiv.org/abs/2611.38425)
+
+    该论文通过基于智能体的Goodwin模型证明，工资菲利普斯曲线可由工人集体谈判内生涌现——只有当工人组织起来时曲线才出现，且工人对就业近期变化的记忆决定曲线环路的大小。
+
+    
+
+    我们证明，工资菲利普斯曲线可以从智能体之间的集体谈判中涌现出来，而无需像Goodwin增长周期模型那样将其作为假设前提。在该模型的基于智能体的版本中，网格上的工人读取其视野半径内的就业状况，并将就业水平及其近期变化转化为感知到的谈判能力；工会对这些感知取平均值来设定工资；而单一企业则按照Goodwin模型的方式积累资本。只有当工人组织起来时，才会出现向下倾斜的曲线，且工人视野越远，曲线越陡峭。当工人考虑就业的近期变化时，曲线会展开成一个环：在相同的失业率下，当产出增长高于其趋势时，工资增长快于产出增长低于趋势时的情形。在拉丁超立方体参数集库的检验中，就业变化的权重（即工人的记忆）决定了这个环的大小，而视野半径几乎无关紧要。用k-means对轨迹进行聚类……（摘要原文在此处截断）
+
+    arXiv:2611.38425v1 Announce Type: cross  Abstract: We show that a wage Phillips curve can emerge from collective bargaining among agents instead of being assumed, as it is in Goodwin's growth cycle model. In an agent-based version of that model, workers on a grid read employment within a vision radius and turn its level and recent change into a perceived bargaining power, a union averages these perceptions to set the wage, and a single firm accumulates capital as in Goodwin's model. A downward-sloping curve appears only when workers organize, and it steepens the farther they see. When workers weigh the recent change in employment, the curve opens into a loop: the same unemployment rate brings faster wage growth while output grows above its trend than while it grows below. Across a Latin-hypercube bank of parameter sets, the weight of that change, the workers' memory, sets the size of this loop while the vision radius barely matters. Clustering the trajectories with k-means under a dyna
+    
+[^37]: Graphon（图极限）上的策略性偿付：哪些支付冻结能在网络采样中幸存
+
+    Strategic Repayment on Graphons: Which Payment Freezes Survive Network Sampling
+
+    [https://arxiv.org/abs/2611.38328](https://arxiv.org/abs/2611.38328)
+
+    该论文将银行策略性偿付博弈扩展到有向graphon框架，证明当双边负债网络不可观测时策略性支付冻结依然存在、偿付比例在50%至100%之间波动，并给出了有限网络均衡逼近graphon均衡及冻结与全额偿付共存的精确条件。
+
+    
+
+    在El Kaissi（2026）的两期结算模型中，银行可以推迟支付，以便为临时的融资需求保留现金。我们将该博弈扩展到有向graphon，以评估当双边负债不可观测时的结算风险。在一个四银行经济体中，最不具策略性的均衡在资产负债表总额相同的不同网络之间，其偿付比例介于50%至100%之间。两个边界均可达，而机械清算（mechanical clearing）则始终给出全额支付。对于有界核函数以及不断增长的Dirichlet集中度，Sparsemax-Dirichlet网络的均衡逼近graphon均衡集合。严格的偿付边际和可逆的内部均衡方程在各个graphon均衡附近给出精确的有限均衡，包括某些非收缩分支。有限样本概率界给出了支付冻结与全额提前支付得以共存的条件。在具有完全终端结算的无环经济体中，固定……（原文摘要在此处截断）
+
+    arXiv:2611.38328v1 Announce Type: cross  Abstract: In the two-date settlement model of El Kaissi (2026), banks can defer payments they can afford to retain cash for an interim funding need. We extend the game to directed graphons to assess settlement risk when bilateral liabilities are unobserved. In a four-bank economy, the least strategic equilibrium repays between 50% and 100% across networks with identical balance-sheet totals. Both bounds are attained, and mechanical clearing uniquely gives full payment throughout. For bounded kernels and growing Dirichlet concentration, equilibria of Sparsemax-Dirichlet networks approach the graphon equilibrium set. Strict repayment margins and an invertible interior equilibrium equation give exact finite equilibria near individual graphon equilibria, including some noncontractive branches. A finite-sample probability bound gives conditions for a freeze and full early payment to coexist. In an acyclic economy with full terminal settlement, fixed 
+    
+[^38]: 调整速度跟不上：AI采用速度与有限的调整能力
+
+    Too fast to adjust: AI adoption speed and finite adjustment capacity
+
+    [https://arxiv.org/abs/2611.38254](https://arxiv.org/abs/2611.38254)
+
+    本文构建模型证明，即使自动化最终规模固定，AI过快的采用速度也会因再培训能力有限而集中替代冲击、延长再培训排队并使更多工人永久退出劳动力市场，因此需要7.2%（福利）或12.0%（市场产出）的生产率提升才能弥补损失。
+
+    
+
+    有限的再培训能力使得即使最终自动化程度固定，AI的采用速度也至关重要。更快的扩散会集中替代冲击、延长再培训队列、延迟再就业，并将部分工人挤出劳动力市场。作者将退出建模为一个停止决策，并采用基于收入的产出与福利度量方法，这些度量在对非工作状态的处理上有所不同。共享的再培训能力还会产生外部性：每一例额外的替代都会减慢其他工人的重新配置。在参考能力情景下，将采用过渡期缩短70%，会使持续退出劳动力市场的被替代工人比例从8.0%升至26.0%。这种加速需要完全采用时劳动生产率水平至少提高7.2%才能在福利上实现收支平衡，在市场产出上则需要提高12.0%。
+
+    arXiv:2611.38254v1 Announce Type: new  Abstract: Finite retraining capacity makes adoption speed matter even when eventual automation is fixed. Faster diffusion concentrates displacement, lengthens retraining queues, delays reemployment, and pushes some workers out of the labor force. I model exit as a stopping decision and use earnings-based measures of market output and welfare that differ in their treatment of nonwork. Shared retraining capacity also creates an externality: each additional displacement slows the reallocation of other workers. Under the reference capacity scenario, shortening the adoption transition by 70 percent raises the share of displaced workers persistently leaving the labor force from 8.0 to 26.0 percent. The acceleration requires a remaining labor productivity level gain at full adoption of 7.2 percent to break even in welfare and 12.0 percent in market output.
+    
+[^39]: 因果估计方法能恢复哪些政策效应？来自具有学习型企业的基于智能体古诺市场的证据
+
+    Which Policy Effects Do Causal Estimators Recover? Evidence from an Agent-Based Cournot Market with Learning Firms
+
+    [https://arxiv.org/abs/2611.38133](https://arxiv.org/abs/2611.38133)
+
+    本文通过构建具有Q学习企业的基于智能体古诺市场反事实框架，区分了直接影响、总影响、溢出影响与总体影响四种政策效应，并系统评估了双重差分、双重机器学习、因果森林等各类因果估计方法（含感知暴露版本）在存在市场溢出效应时各自能准确识别哪些效应。
+
+    
+
+    改变竞争行为的政策对整个市场的影响，无法通过受处理企业与未受处理企业之间的简单比较来获得。在本研究中，我们对一个基于智能体的市场进行了模拟，其中各智能体进行古诺博弈并采用Q学习。在此设定下，政策处理对某一企业的影响会改变市场价格，进而影响未受处理的企业。随后，利用我们的反事实框架，我们估计了四种不同的影响：直接影响、处理对受处理企业的总影响、处理对未受处理企业的溢出影响，以及处理对全体企业的总影响。最后，我们评估了哪些效应可以通过朴素对比、市场内回归、双重差分、双重机器学习、因果森林，以及后两者的感知暴露版本等方法进行估计。在拥有4至8家企业、学习速度较慢且……
+
+    arXiv:2611.38133v1 Announce Type: new  Abstract: The impact on the whole market of the policy that changes the competitive behavior cannot be obtained from the comparison of the treated firms and the untreated firms. In our study, we perform the simulations for the agent-based market where agents play a Cournot game and use Q-learning. Here, the impact of the treatment on the firm affects the market price and, consequently, impacts the untreated firms. Next, using our counterfactual framework, we estimate four different impacts: direct impact, total impact of the treatment on the treated firms, spillover impact of the treatment on the untreated firms, and total impact of the treatment for everyone. Finally, we assess which of these effects could be estimated by methods such as naive contrast, within-market regression, difference-in-differences, double machine learning, causal forest, and exposure-aware versions of the last two. In the markets with 4 to 8 firms, slow learning, and no se
+    
+[^40]: 分级千字节：构建AI推理的大宗商品市场
 
     The Graded Kilobyte: Assembling a Commodity Market for AI Inference
 
@@ -374,340 +621,228 @@
 
     arXiv:2611.35740v1 Announce Type: cross  Abstract: Today AI inference is sold in heterogeneous, hard-to-compare units that are not well aligned with buyers' incentives. It is also largely a credence good: buyers cannot reliably judge quality even after the answer arrives. We argue that solving these two problems is enough for a commodity market in AI inference to assemble itself. For measurement, we propose a meter: a price per kilobyte of zstd-compressed output, with input and reasoning unmetered. Anyone can reproduce the measurement, and padding discounts itself. The meter counts volume but never judges, because a meter that judges is a meter that can be argued with. For quality, we propose an expert: an institution that grades models and sellers through procedurally generated benchmarks with no fixed test set that can leak, live probes with known answers mixed into production traffic, and routing informed by both. On this foundation, a market assembles itself. The product is the Gra
     
-[^24]: 跳跃扩散模型下美式期货期权的傅里叶分块连续时间马尔可夫链（CTMC）定价
+[^41]: 面向统计套利的图信息深度因子模型
 
-    Fourier-Block CTMC Pricing of American Futures Options under Jump-Diffusion Models
+    Graph-Informed Deep Factor Model for Statistical Arbitrage
 
-    [https://arxiv.org/abs/2611.35557](https://arxiv.org/abs/2611.35557)
+    [https://arxiv.org/abs/2611.34209](https://arxiv.org/abs/2611.34209)
 
-    该论文提出一种傅里叶分块连续时间马尔可夫链定价框架，利用离散傅里叶变换将高维矩阵指数问题精确分解为多个独立的小规模问题，在保留完整方差耦合的同时实现了跳跃扩散模型下美式期货期权的高效、稳定定价并证明了其收敛性。
-
-    
-
-    在随机波动率和跳跃条件下的美式期货期权定价需要在大型价格-方差联合网格上反复传播期权价值。我们开发了一种傅里叶分块连续时间马尔可夫链（CTMC）框架，该框架利用了变换后价格坐标中的条件平移不变性。对于所构建的周期性CTMC，离散傅里叶变换精确地将 $(N_xN_v)\times(N_xN_v)$ 的矩阵指数问题分解为 $N_x$ 个独立的 $N_v\times N_v$ 问题，在无需方向分裂的情况下保留了完整的离散方差耦合。保守生成元为百慕大停时递推的正性、压缩性和稳定性提供了结构性基础。缓存的分块传播器和行权价归一化的价值曲面进一步实现了跨行权日和兼容行权价的计算复用。我们建立了在所述条件下向连续模型美式看跌期权价值的序列收敛性。
-
-    arXiv:2611.35557v1 Announce Type: new  Abstract: American futures-option pricing under stochastic volatility and jumps requires repeated propagation of option values over a large joint price--variance grid. We develop a Fourier-block continuous-time Markov chain (CTMC) framework that exploits conditional translation invariance in the transformed price coordinate. For the constructed periodic CTMC, a discrete Fourier transform exactly reduces the $(N_xN_v)\times(N_xN_v)$ matrix-exponential problem to $N_x$ independent $N_v\times N_v$ problems, retaining the full discrete variance coupling without directional splitting. The conservative generator provides a structural basis for positivity, contractivity, and stability of the Bermudan stopping recursion. Cached block propagators and strike-normalized value surfaces further enable computational reuse across exercise dates and compatible strikes. We establish sequential convergence to the continuous-model American put value under the stated
-    
-[^25]: 多重分形灵活去趋势波动分析作为注意力增强型LSTM商品价格预测的特征工程
-
-    Multifractal Flexibly Detrended Fluctuation Analysis as Feature Engineering for Attention-Augmented LSTM Commodity Price Forecasting
-
-    [https://arxiv.org/abs/2611.35157](https://arxiv.org/abs/2611.35157)
-
-    本文创新性地将MFFDFA导出的滚动多重分形指标（广义Hurst指数、谱宽度与谱不对称性）作为特征工程输入注意力增强的LSTM网络，显著提升了商品价格预测的准确性及其统计显著性。
+    该论文提出图信息深度因子（GIDF）模型，通过创新的FADE方法从数据中重建潜在网络，并利用带符号边图注意力机制融合公司特征与宏观变量，为统计套利构建能够更好分离个股特异性均值回归信号的非线性单因子模型。
 
     
 
-    本文研究了通过多重分形灵活去趋势波动分析（MFFDFA）计算的滚动多重分形状态描述子能否提升基于深度学习的商品收益率预测性能。我们按照Rak和Zięba（2015）的方法实现了向量化MFFDFA算法，提取广义Hurst指数 $h(q)$、谱宽度 $\Delta\alpha$ 以及谱不对称性的滚动估计值，作为注意力增强型长短期记忆（LSTM）网络的辅助输入特征。该混合模型与仅在标准价格特征上训练的基线LSTM进行比较，两者采用完全相同的架构、超参数以及按时间顺序划分的训练/验证/测试集，覆盖多个商品序列。研究采用多种子集成协议和Diebold-Mariano检验来评估结果的统计显著性。此外，我们还将MFFDFA与经典的固定阶多项式MFDFA进行对比，并应用替代数据洗牌检验（原文摘要在此处截断）。
+    统计套利利用日度股票收益横截面中相似资产之间的暂时性错误定价来获利。我们提出了一种非线性单因子模型，称为图信息深度因子模型，其个股载荷在给定潜在网络的条件下具有横截面依赖性。该网络捕捉了在去除收益相关性矩阵的主特征模态后仍然存在的横截面收益依赖性，从而在系统性变化的主要来源之外，为资产间关系提供了一种互补的表示方式。该网络通过一种我们称为因子调整动态EWMA（FADE）的新颖方法从数据中重建。随后，一种带符号边的图注意力机制将重建的网络与外生的公司特征和宏观经济变量相结合。这种图信息的模型设定旨在产生能够更有效地分离特异性均值回归……（摘要在此处截断）
 
-    arXiv:2611.35157v1 Announce Type: new  Abstract: This paper investigates whether rolling multifractal regime descriptors, computed via Multifractal Flexibly Detrended Fluctuation Analysis (MFFDFA), can improve deep-learning-based commodity return forecasting. We implement a vectorised MFFDFA algorithm following Rak and Zi\k{e}ba (2015) and extract rolling estimates of the generalised Hurst exponent $h(q)$, spectrum width $\Delta\alpha$, and spectrum asymmetry as auxiliary input features for an attention-augmented Long Short-Term Memory (LSTM) network. The hybrid model is compared against a baseline LSTM trained on standard price-based features, using identical architecture, hyperparameters, and chronological train/validation/test splits across multiple commodity series. A multi-seed ensemble protocol and the Diebold-Mariano test are employed to assess statistical significance. We additionally compare MFFDFA with classical fixed-order polynomial MFDFA and apply surrogate shuffle tests t
+    arXiv:2611.34209v1 Announce Type: new  Abstract: Statistical arbitrage exploits temporary mispricings between similar assets in the cross-section of daily equity returns. We propose a nonlinear single-factor model, called a Graph-Informed Deep Factor (GIDF) model, whose per-stock loadings have cross-sectional dependence conditional on a latent network. The network captures cross-sectional return dependencies that remain after removing the dominant eigenmodes of the return correlation matrix, thereby providing a complementary representation of inter-asset relationships beyond the leading sources of systematic variation. It is reconstructed from data using a novel method that we call the Factor-Adjusted Dynamic EWMA (FADE). A signed-edge graph attention mechanism then combines the reconstructed network with exogenous firm characteristics and macroeconomic variables. This graph-informed specification is designed to produce residuals that more effectively separate idiosyncratic mean-revert
     
-[^26]: 组织中未被定价的内部外部性与结构性低效率
+[^42]: 现金次可加风险测度的时间一致性：下确界上循环性质
 
-    Unpriced Internal Externalities and Structural Inefficiency in Organizations
+    Time-consistency of cash-subadditive risk measures: The infimal cocycle property
 
-    [https://arxiv.org/abs/2611.35139](https://arxiv.org/abs/2611.35139)
+    [https://arxiv.org/abs/2611.34192](https://arxiv.org/abs/2611.34192)
 
-    本文为组织中未被定价的内部外部性提出了一套诊断框架，将努力、效应大小与效应抵消相分解，区分“努力重新配置可改进”与“结构性重新设计”两类低效率情形，并在线性设定下给出努力再配置的绩效上限以及重新设计突破该上限的条件。
-
-    
-
-    组织可能投入大量努力进行改进，却只获得有限的总体收益。本文研究内部外部性，即组织机制的交叉效应——这些效应未被完全纳入决定机制使用的决策之中。我们将反复出现的机制表示为“基元”，它们在明确赋值的绩效目标之间产生带符号的效应。通过一种分解方法，我们将努力、效应大小以及效应相互抵消的程度分离开来，同时保留绩效贡献的正负号。我们将这种诊断性描述与结构性低效率区分开来：后者要求在计入重新设计成本之后，存在一个更优的可行配置。在线性设定下，我们推导出通过努力重新配置所能达到的绩效的边界条件，并确定了可行的重新设计何时能够突破该边界。我们还说明了为什么对机制进行重新标记（relabeling）无法改善绩效，以及为什么重新设计与……（原文摘要在此处被截断）
-
-    arXiv:2611.35139v1 Announce Type: new  Abstract: Organizations can devote substantial effort to improvement while obtaining limited aggregate benefits. This paper examines internal externalities: cross-effects of organizational mechanisms that are not fully incorporated into the decisions governing their use. We represent recurring mechanisms as primitives with signed effects across explicitly valued performance objectives. A decomposition separates effort, effect magnitude, and the extent of offsetting effects, while retaining the sign of performance contributions. We distinguish this diagnostic description from structural inefficiency, which requires a superior feasible configuration after accounting for redesign costs. Under a linear specification, we derive conditions that bound the performance attainable through effort reallocation and establish when a feasible redesign can exceed that bound. We also show why relabeling mechanisms does not improve performance and why redesign and 
-    
-[^27]: 可操作的组织状态与决策复杂性
-
-    Actionable Organizational States and Decision Complexity
-
-    [https://arxiv.org/abs/2611.35130](https://arxiv.org/abs/2611.35130)
-
-    该论文提出以操作性状态及其转换记录为核心的组织决策框架，通过条件机会空间将绩效指标与管理可实施的行动相连接，并区分了信息不完全与评估受限所造成的两类价值损失。
+    本文引入“下确界上循环性质”，通过最小惩罚完整刻画了现金次可加动态风险测度的时间一致性，证明该性质（且下确界可取到）与时间一致性等价，并在现金可加情形下退化为经典的上循环性质。
 
     
 
-    当组织绩效指标能够与管理层可以明确指定、评估和实施的变革相关联时，这些指标才会对干预具有实际价值。本文围绕对实践及其允许转换的共同描述，构建了一个组织决策框架。A1、A2和A3标识操作性状态；转换记录描述了在状态之间移动所需的工作与资源。由此产生的表示定义了一个条件机会空间，并保留了测量的基线、被评估的备选方案与被选定的行动之间的联系。文中建立的经济模型区分了因信息不完全而损失的价值与因评估受限而损失的价值，并将带符号的实践效应与配套研究中的绩效分解联系起来。当有价值的变革必须被联合考虑时，信息与评估可以是互补品；而当更广泛的搜索……（原文此处截断）
+    我们通过最小惩罚刻画了凸的、现金次可加动态风险测度的时间一致性。其对偶变量为条件次概率密度，这些变量可以在中间时点上以多种方式进行因子分解，具体方式取决于折现如何分配到两个时期。我们引入了下确界上循环性质，其中惩罚函数取为所有此类因子分解的下确界，并证明该性质与时间一致性等价，且下确界可以取到。该结果在 $L^\infty$ 空间上于下连续性假设下成立，而在 $L^p$（$p<\infty$）空间上则无需任何连续性假设。在现金可加情形下，该性质退化为经典的上循环性质。对于由倒向随机微分方程（BSDEs）诱导的风险测度，该性质表示以惩罚函数为价值的随机控制问题的动态规划原理。
 
-    arXiv:2611.35130v1 Announce Type: new  Abstract: Organizational performance indicators become useful for intervention when they can be connected to changes that management can specify, evaluate, and implement. This paper develops an organizational decision framework around a common description of practices and their permitted transitions. A1, A2, and A3 identify operational states; transition records describe the work and resources required to move between them. The resulting representation defines a conditional opportunity space and preserves the connection between a measured baseline, evaluated alternatives, and selected actions. An economic model distinguishes the value lost through incomplete information from the value lost through restricted evaluation, and connects signed practice effects to the performance decomposition in the companion research. Information and evaluation can be complements when valuable changes must be considered jointly, but substitutes when broader search re
+    arXiv:2611.34192v1 Announce Type: new  Abstract: We characterize the time-consistency of convex, cash-subadditive dynamic risk measures in terms of their minimal penalty. The dual variables are conditional sub-probability densities, which factorize across an intermediate date in many ways, according to how the discount is allocated to the two periods. We introduce an infimal cocycle property, in which the penalty is the infimum over all such factorizations, and show that it is equivalent to time-consistency, with the infimum attained. This holds on $L^\infty$ under continuity from below, and on $L^p$, $p<\infty$, without continuity assumptions. In the cash-additive case it reduces to the classical cocycle property. For risk measures induced by BSDEs, it represents the dynamic programming principle of a stochastic control problem whose value is the penalty.
     
-[^28]: 为进步买单：监管下的创新扩散
+[^43]: 受经济物理学启发的输入能否改进神经网络协方差预测？基于道琼斯工业平均指数日内数据的无泄漏前向验证研究
 
-    Paying for Progress: Innovation Diffusion Under Regulation
+    Do Econophysics-Inspired Inputs Improve Neural Covariance Forecasting? A Leakage-Free Walk-Forward Study of Intraday DJIA Data
 
-    [https://arxiv.org/abs/2611.35123](https://arxiv.org/abs/2611.35123)
+    [https://arxiv.org/abs/2611.27616](https://arxiv.org/abs/2611.27616)
 
-    本文揭示，在Medicare监管定价不奖励创新时，医院是通过吸引患者前来就医的竞争机制（包括吸引最终接受传统外科手术的患者）来为更昂贵的TAVR技术采纳融资的，这种患者竞争贡献了采纳价值的约九成，为预算受限的支付方应如何干预提供了依据。
-
-    
-
-    受监管的价格切断了技术所创造的价值与采纳该技术所能获得回报之间的联系。我们研究当价格无法奖励创新时，是什么为技术采纳提供资金，以及预算受限的支付方应当如何进行干预，并以联邦医疗保险（Medicare）覆盖的经导管主动脉瓣置换术（TAVR）为例。三年来，尽管TAVR成本更高，Medicare却按照其所替代的传统外科手术的费率进行支付，但在选择采纳该技术的医院中，有超过五分之二正是在这一时期进入的。其机制在于对患者的竞争。一个TAVR项目会提升医院在整个风险分布上对患者的价值——对那些可能接受TAVR的患者提升更多，但对那些几乎没有机会接受TAVR的患者也有提升——这表明患者所看重的价值超出了手术本身，因此该项目会吸引大量患者前来，而其中许多人最终接受的是外科开胸手术。在一个采纳模型中，项目所吸引来的患者占采纳总价值的十分之九，其中五分之一来自接受外科手术的患者……
-
-    arXiv:2611.35123v1 Announce Type: new  Abstract: A regulated price breaks the link between the value a technology creates and the return to adopting it. We ask what finances adoption when the price does not reward it, and how a budget-constrained payer should intervene, using transcatheter aortic valve replacement (TAVR) under Medicare. For three years Medicare paid TAVR the rate of the procedure it replaced although it cost more, yet over two fifths of the hospitals that chose to adopt entered then. The mechanism is competition for patients. A TAVR program raises a hospital's value to patients across the risk distribution, more to those likely to receive TAVR but also to those with almost no chance of it, which suggests that patients value more than the procedure, so a program draws patients many of whom receive the surgical procedure. In an adoption model the patients a program draws account for nine tenths of the value of adopting, a fifth of it from patients who receive surgery, an
-    
-[^29]: 模拟综合评估模型以预测直至2300年的长期排放与二氧化碳移除路径
-
-    Emulating an Integrated Assessment Model to Project Long-Term Emissions and Carbon Dioxide Removal Pathways to 2300
-
-    [https://arxiv.org/abs/2611.34963](https://arxiv.org/abs/2611.34963)
-
-    开发了综合评估模型REMIND-MAgPIE的模拟器emIAM，并与低复杂度气候模型ACC2耦合，生成了延伸至2300年的内部一致的长期排放与二氧化碳移除路径情景，超越了以往的理想化方法。
+    该研究提出了融合随机矩阵理论、Tsallis尾指数和Hawkes过程等经济物理学要素的神经网络协方差预测框架（PINC），并通过严格无泄漏的前向验证设计证明了神经网络模型优于静态协方差估计方法。
 
     
 
-    综合评估模型（IAMs）是探索气候变化减缓路径的重要工具，但它们通常只能生成至2100年的排放情景。为了满足对2100年以后更长期情景日益增长的需求，我们开发了综合评估模型REMIND-MAgPIE的模拟器。该模拟器emIAM通过使用针对三种主要温室气体、两个部门以及五种二氧化碳移除（CDR）技术的边际减排成本曲线来捕捉综合评估模型的行为。我们将emIAM与低复杂度气候模型ACC2耦合，生成了一套延伸至2300年的内部一致情景，这些情景针对一系列具有不同超调特征的温升稳定水平。这些情景通过纳入所模拟的综合评估模型的动态响应并明确刻画CDR部署路径，超越了以往采用的理想化方法。我们的情景可作为地球系统模型的输入。
+    经济物理学工具，包括随机矩阵理论（RMT）、Tsallis q-高斯尾部分布、Hawkes自激发过程以及扩散启发的正则化方法，常被提议作为金融风险模型的组成部分，但它们相对于强大的当代基准模型的增量价值仍不明确。我们提出了一个物理启发神经网络协方差（PINC）框架，用于基于道琼斯工业平均指数29个成分股在545个交易日内的1分钟数据进行提前一天协方差预测。该模型将RMT清洗后的相关性、Tsallis尾指数和Hawkes强度作为输入，并可选地包含一个严格基于验证数据选择的Fokker-Planck启发正则化项。评估采用嵌套的前向验证设计，包含11折、231个样本外交易日和多个随机种子，并实施明确的泄漏控制与可复现性测试。神经网络模型优于静态协方差估计器。
 
-    arXiv:2611.34963v1 Announce Type: new  Abstract: Integrated Assessment Models (IAMs) are essential tools for exploring climate change mitigation pathways, but they typically generate emission scenarios only until 2100. To address the growing need for longer-term scenarios beyond 2100, we developed an emulator of the IAM REMIND-MAgPIE. This emulator, emIAM, captures the behavior of the IAM by using marginal abatement cost (MAC) curves for three major greenhouse gases (GHGs), two sectors, and five carbon dioxide removal (CDR) techniques. We coupled emIAM with the reduced-complexity climate model ACC2 to generate a suite of internally consistent scenarios extending to 2300, targeting a range of temperature stabilization levels with varying overshoot profiles. These scenarios go beyond previously employed idealized approaches by incorporating the emulated dynamic response of the IAM and by explicitly characterizing CDR deployment pathways. Our scenarios serve as input to Earth System Model
+    arXiv:2611.27616v1 Announce Type: new  Abstract: Tools from econophysics, including Random Matrix Theory (RMT), Tsallis q-Gaussian tails, Hawkes self-excitation and diffusion-inspired regularization, are often proposed as ingredients for financial risk models, but their incremental value over strong contemporary benchmarks remains unclear. We introduce a Physics-Inspired Neural Covariance (PINC) framework for one-day-ahead covariance forecasting using 1-minute data from the 29 Dow Jones Industrial Average constituents over 545 trading days. The model incorporates RMT-cleaned correlations, Tsallis tail indices and Hawkes intensities as inputs and optionally includes a Fokker-Planck-inspired regularization term selected strictly on validation data. Evaluation is performed through a nested walk-forward design with 11 folds, 231 out-of-sample trading days and multiple random seeds, with explicit leakage controls and reproducibility tests. Neural models outperform static covariance estimato
     
-[^30]: 大语言模型智能体如何重塑金融知识图谱：综述
+[^44]: 禁止卖空约束下的最优投资组合与消费：探索性表述与强化学习
 
-    How LLM Agents Reshape Financial Knowledge Graphs: A Survey
+    Optimal portfolio and consumption under no-shorting constraints: The exploratory formulation and reinforcement learning
 
-    [https://arxiv.org/abs/2611.33584](https://arxiv.org/abs/2611.33584)
+    [https://arxiv.org/abs/2611.00700](https://arxiv.org/abs/2611.00700)
 
-    本文是首篇专门探讨大语言模型智能体如何重塑金融知识图谱构建、维护与使用的综述，提出了涵盖图谱构建、时间演化、验证与对账准入、自适应获取及图谱应用等环节的系统分类框架。
-
-    
-
-    金融知识图谱（KGs）通过跨数据源关联信息，以支持风险评估、投资研究、资产推荐和预测等任务。大语言模型（LLMs）能够通过从文本中抽取关系以及跨记录匹配实体来辅助构建这些图谱。然而，现有工作流程可能仍然预先规定了要查询哪些数据源以及执行哪些核查步骤。如果所选数据源缺乏相关证据，即使抽取过程十分准确，金融问题仍可能无法得到解答。LLM智能体则能够随着证据的出现自适应地调整工作流程：它们利用图谱和已有发现来决定下一步查找哪里、验证哪些断言，以及是否更新记录以供后续使用。这是第一篇专门探讨LLM智能体如何重塑金融知识图谱的构建、维护与使用的综述。本文的分类体系涵盖知识图谱构建、时间演化、验证、对账与准入、自适应获取以及知识图谱使用等方面。
-
-    arXiv:2611.33584v1 Announce Type: new  Abstract: Financial knowledge graphs (KGs) link information across sources to support risk assessment, investment research, asset recommendations, and forecasting. Large language models (LLMs) help build these graphs by extracting relationships from text and matching entities across records. Yet a workflow may still prescribe which sources to consult and which checks to run. If the chosen sources lack relevant evidence, even accurate extraction can leave a financial question unanswered. LLM agents can adapt the workflow as evidence emerges. They use the graph and earlier findings to decide where to look next, which claims to verify, and whether to update a record for later use. This is the first survey devoted to how LLM agents reshape the construction, maintenance, and use of financial KGs. Our taxonomy covers Knowledge Graph Construction, Temporal Evolution, Verification, Reconciliation, and Admission, Adaptive Acquisition, and Knowledge Graph U
-    
-[^31]: 线性算子方程的核框架
-
-    A Kernel Framework for Linear Operator Equations
-
-    [https://arxiv.org/abs/2611.31626](https://arxiv.org/abs/2611.31626)
-
-    该论文提出了一个统一的再生核希尔伯特空间框架，将带非局部项或异质约束的线性算子方程的求解归结为单个线性系统，并借助Nyström近似降低大规模配置点问题的计算成本。
+    该论文提出了禁止卖空约束下连续时间最优投资组合与消费的熵正则化探索性强化学习框架，为CRRA效用推导出解析形式的最优高斯投资组合策略与Gibbs消费策略及验证定理，并据此设计了约束策略迭代算法。
 
     
 
-    求解具有非局部项或异质约束的线性算子方程通常需要特定的数值格式。我们开发了一种基于将此类方程嵌入再生核希尔伯特空间（RKHS）的统一方法。微分算子、边界算子和积分算子在RKHS中由其Riesz表示元表示。方程在有限多个配置点上以正则化最小二乘意义求解。所得解是算子诱导表示元的有限线性组合，并通过求解单个线性系统获得。其敏感性（如金融中的希腊字母）可通过直接微分得到。为降低大规模配置点集的计算成本，我们引入了一种基于对算子诱导表示元进行子采样的Nyström近似。在正则化经验范数意义下，该方法在缩减的试探空间内给出该解的最佳逼近。数值算例涵盖常（微分方程等）
+    我们开发了一个用于连续时间最优投资组合与消费选择的强化学习框架，即在禁止卖空的投资组合约束下进行效用最大化。我们采用熵正则化的探索性表述，并通过对可容许随机投资组合策略的条件均值施加逐分量非负约束来落实禁止卖空要求，同时在训练过程中允许采样的动作取负值。对于CRRA（常数相对风险厌恶）效用，我们在某些模型条件下推导出了位似价值函数以及最优的高斯投资组合策略和Gibbs消费策略，并建立了一个验证定理。这些解析解启发了我们对演员、评论家以及q函数的参数化设计，从而实现约束策略迭代。策略评估采用基于轨迹的矩条件，策略改进则利用拟合系数在禁止卖空约束上求解凸二次规划……
 
-    arXiv:2611.31626v1 Announce Type: cross  Abstract: Solving linear operator equations with nonlocal terms or heterogeneous constraints often requires specific numerical schemes. We develop a unified approach based on embedding such equations into a reproducing kernel Hilbert space (RKHS). Differential, boundary, and integral operators are represented by their Riesz representers in the RKHS. The equations are solved in the regularized least-squares sense at finitely many collocation points. The solution is a finite linear combination of operator-induced representers and is obtained from a single linear system. Its sensitivities, such as financial Greeks, follow by direct differentiation. To reduce the computational cost for large collocation sets, we introduce a Nystr\"om approximation based on subsampling the operator-induced representers. It yields the best approximation of this solution within the reduced trial space, in a regularized empirical norm. Numerical examples cover ordinary,
+    arXiv:2611.00700v2 Announce Type: replace  Abstract: We develop a reinforcement-learning framework for continuous-time optimal portfolio and consumption choice via utility maximization under no-shorting portfolio constraints. We adopt an entropy-regularized exploratory formulation and enforce the no-shorting requirement through a componentwise nonnegative constraint on the conditional mean of admissible randomized portfolio policies, while the sampled actions are allowed to take negative values during training. For CRRA utility, we derive the homothetic value function and the optimal Gaussian portfolio and Gibbs consumption policies under some model conditions and establish a verification theorem. These analytical solutions motivate our parameterizations of the actor, the critic, and the $q$-function for constrained policy iteration. Policy evaluation uses trajectory-based moment conditions, and policy improvement uses fitted coefficients to solve a convex quadratic program over the no
     
-[^32]: 债券收益率动态：多国多期限的弦模型
+[^45]: 面向多资产结构化产品高阶希腊字母与风险敞口尾部的函数张量列车
 
-    Bond yield dynamics: a multi-country multi-horizon string model
+    Functional Tensor Trains for High-Order Greeks and Exposure Tails of Multi-Asset Structured Products
 
-    [https://arxiv.org/abs/2611.26466](https://arxiv.org/abs/2611.26466)
+    [https://arxiv.org/abs/2610.42119](https://arxiv.org/abs/2610.42119)
 
-    该论文将远期利率曲线弦模型扩展到多国国债市场，通过为每个国家引入特有的时间尺度来刻画并重现跨国相关矩阵中的期限不对称性，模型可同时捕捉日频和日内频率的全部跨曲线相关性，在欧元区九国债券上的典型重构误差仅为1.7%。
-
-    
-
-    本文将Baaquie和Bouchaud（2004）以及Le Coz和Bouchaud（2024）提出的远期利率曲线模型扩展到多国政府债券市场的情境中。研究发现，已实现收益率变化相关矩阵中的跨国块在期限之间表现出显著的不对称性。在所提出模型的框架下，这相当于赋予每个国家一个特有的时间尺度。每个时间尺度描述了未来日期之间被感知的时间间隔如何依赖于日期本身。这些时间尺度之间的差异构建了收益率曲线之间的相互作用，并重现了跨国相关矩阵的特征性不对称。所提出的模型能够同时在日频和日内频率上捕捉全部跨曲线相关性。当以欧元区九个国家发行的政府债券进行校准时，典型的重构误差为1.7%。
-
-    arXiv:2611.26466v1 Announce Type: new  Abstract: This article extends the forward rate curve model of Baaquie and Bouchaud (2004) and Le Coz and Bouchaud (2024) to the multi-country setting of government bond markets. Cross-country blocks of correlation matrices of realized yield changes are found to display significant asymmetry between maturities. In the framework of the proposed model, this amounts to give to each country an idiosyncratic time scale. Each time scale describes how the perceived time between future dates depends on the dates themselves. The differences between these time scales structure the interactions between curves and reproduce the characteristic asymmetry of cross-country correlation matrices. The proposed model captures the full set of cross-curve correlations simultaneously at both daily and intra-day frequencies. When calibrated on government bonds issued by nine countries of the euro-zone, the typical reconstruction error is 1.7%.
-    
-[^33]: 已定再平衡前的交易
-
-    Trading Before a Committed Rebalance
-
-    [https://arxiv.org/abs/2611.25762](https://arxiv.org/abs/2611.25762)
-
-    本文在带可选参与和瞬时冲击的贝叶斯执行博弈中研究公开预测对机构再平衡成本的影响，发现信息的价值由均衡成本对后验目标均值的曲率决定，可选供给可能反转信息带来的收益排序，而中心化高斯精度提升总是有益的。
+    本文提出 hp 函数张量列车（hp-FTT）方法，通过求解反向定价递归并以秩一形式精确处理最差型障碍事件，实现了多资产结构化产品（如最差型自动赎回票据）的高阶（三阶）希腊字母与潜在未来风险敞口尾部分位数的无采样噪声、高效且具理论误差保证的计算。
 
     
 
-    一个机构必须完成组合调整，但为其准备存货的交易者可以选择是否参与。我们在一个具有可选激活、瞬时冲击和统一价格终端完成的贝叶斯执行博弈中，研究公开预测如何影响机构的成本。均衡成本作为后验目标均值的函数的曲率决定了信息的价值。在标量模型中，信息使每一个固定的参与名单受益。而可选供给可以在进入时、完全参与时以及在对数正态激活成本下的平滑内部区间中反转这一排序。对于中心化的标量目标，相对于无信息情形，信息弱性地降低成本，且当后验均值以正概率非零时严格降低。中心化高斯精度提升总是有益的。一个精确的对称有限总体均衡刻画了信息分辨率与个体策略行为之间的相互关系。
+    arXiv:2610.42119v1 公告类型： 新论文 摘要： 最差型自动赎回结构化票据的风险管理需要高达三阶的价格敏感度（希腊字母）以及潜在未来风险敞口，即票据未来价值的尾部分位数。在蒙特卡洛方法中，每增加一阶求导都会使采样噪声乘以一个随观察频率增长而增大的因子，而嵌套模拟则会将其内层路径的噪声转化为分位数估计的偏差。我们转而求解反向定价递归，将延续价值存储为 hp 函数张量列车（hp-FTT），其分段多项式核心在障碍位处进行切分，从而使最差型障碍事件能够以秩一的形式被精确处理。对于高斯转移，我们证明了达到误差 ε 所需的多项式阶数仅按 √(log(1/ε)) 的速度增长。一次求解即可通过将似然比权重与所存储的价值进行积分，在任意现货价格下得到所有希腊字母且无采样噪声，并且它所存储的未来日期的价值……
 
-    arXiv:2611.25762v1 Announce Type: new  Abstract: An institution must complete a portfolio adjustment, but traders who prepare inventory for it can choose whether to participate. We study how public forecasts affect the institution's cost in a Bayesian execution game with optional activation, transient impact, and uniform-price terminal completion. The curvature of equilibrium cost as a function of the posterior target mean determines the value of information. In the scalar model, information benefits every fixed participation roster. Optional supply can reverse this ranking at entry, at full participation, and in a smooth interior with lognormal activation costs. For centered scalar targets, information weakly lowers cost relative to no information, strictly when the posterior mean is nonzero with positive probability. Centered Gaussian precision gains are always beneficial. An exact symmetric finite-population equilibrium identifies how information resolution and individual strategic 
+    arXiv:2610.42119v1 Announce Type: new  Abstract: Risk management of worst-of autocallables needs price sensitivities (Greeks) up to third order and the potential future exposure, a tail quantile of the note's future value. In Monte Carlo, each order of differentiation multiplies the sampling noise by a factor that grows with the observation frequency, and nested simulation turns the noise of its inner paths into a bias of the quantile. We instead solve the backward pricing recursion, storing the continuation value as an $hp$ functional tensor train (hp-FTT) whose piecewise-polynomial cores are split at the barriers, so that worst-of barrier events act exactly, with rank one. For Gaussian transitions we show that the polynomial degree sufficient for an error $\varepsilon$ grows only as $\sqrt{\log(1/\varepsilon)}$. One solve then gives every Greek at any spot without sampling noise, by integrating the likelihood-ratio weight against the stored value, and the values it stores at future d
     
-[^34]: 金融网络中的策略性偿还与潜在脆弱性：银行为何扣留本可支付的流动性
+[^46]: 4Cast Lab：开源的机器学习与统计分析应用程序
 
-    Strategic Repayment and Latent Fragility in Financial Networks: Why Banks Withhold Payable Liquidity
+    4Cast Lab: Open-Source App for Machine Learning and Statistical Analysis
 
-    [https://arxiv.org/abs/2611.21262](https://arxiv.org/abs/2611.21262)
+    [https://arxiv.org/abs/2610.16800](https://arxiv.org/abs/2610.16800)
 
-    该论文通过引入银行的预防性流动性储备行为，证明了即使在所有银行都能全额还款的金融网络中，仍可能发生自我实现的结算冻结，从而表明观察到全额偿付并不能保证支付均衡的唯一性与稳健性。
-
-    
-
-    在相同的资产负债表基本面下，即使一个所有银行都能全额付款的网络，也可能出现自我实现的结算冻结。因此，观察到全额偿付并不能确立支付均衡的唯一性或稳健性。我们从预防性流动性选择中推导出这一结果：银行可能推迟原本可行的付款，以便为临时的资金需求提供保障，在正向的结算纪律成本与保留现金的边际价值之间进行权衡。最优储备是未来流动性需求的一个临界分位数，且该偿还规则恰好嵌套了Eisenberg-Noe最大可行清算。交易对手的少付既会减少当前现金，又会提高期望储备水平。我们刻画了网络放大效应以及多重均衡共存的条件，包括一个同质的两银行GPD边界，其中银行间敞口和最大资金传导通过一个无量纲指数进入。一个两期（原文在此处截断）
-
-    arXiv:2611.21262v1 Announce Type: cross  Abstract: A network in which every bank pays in full can nevertheless admit a self-fulfilling settlement freeze under the same balance-sheet fundamentals. Thus, observing full repayment does not establish the uniqueness or robustness of the payment equilibrium. We derive this result from a precautionary-liquidity choice: banks may delay otherwise feasible payments to insure an interim funding need, trading a positive settlement-discipline cost against the marginal value of retained cash. The optimal reserve is a critical quantile of future liquidity requirements, and the repayment rule nests Eisenberg-Noe maximal feasible clearing exactly. Counterparty underpayment both reduces current cash and raises desired reserves. We characterise network amplification and the conditions for coexistence, including a homogeneous two-bank GPD frontier in which interbank exposure and maximum funding pass-through enter through one dimensionless index. A two-date
-    
-[^35]: CosmosAlpha：面向LLM驱动的Alpha挖掘的多关系图搜索与Pareto引导探索
-
-    CosmosAlpha: Multi-Relational Graph Search with Pareto-Guided Exploration for LLM-Driven Alpha Mining
-
-    [https://arxiv.org/abs/2611.04555](https://arxiv.org/abs/2611.04555)
-
-    该论文提出CosmosAlpha框架，将挖掘到的Alpha因子组织为多关系图以利用跨分支的结构与统计关系，并结合Pareto引导的多目标探索，突破了传统树状搜索信息局部化的局限，提升了LLM驱动的Alpha因子挖掘效率。
+    4Cast Lab 是一个免费开源的单文件应用程序，将“基准优先”的严格评估协议（时间顺序划分、训练期内交叉验证、测试集仅用一次、朴素基准检验及多重比较校正）设为默认，从而避免机器学习预测中常见的协议性错误。
 
     
 
-    从嘈杂的金融数据中发现具有预测性的Alpha因子是量化金融领域一个基础但极具挑战性的问题。LLM驱动的公式化Alpha挖掘提供了一种颇具吸引力的范式，它将可解释的符号表达式与由量化反馈引导的迭代生成和改进相结合。然而，现有的以生成为中心和基于树的搜索策略主要通过生成谱系来组织因子，未能充分利用跨搜索分支之间的结构和统计关系。因此，信息仍然局限于父子轨迹之上，这可能将探索限制在冗余的区域内。此外，有效的因子发现必须考虑多个不同的目标，而这些目标无法通过单一的搜索标准充分捕捉。我们提出了CosmosAlpha，一个基于图的LLM因子挖掘框架，它将发现的因子表示为一个多关系图……
+    使用机器学习进行预测时经常出错，原因往往在于评估协议而非算法本身，这些问题包括数据泄露、在测试样本上进行模型选择、缺乏朴素基准，以及未考虑所尝试模型的数量。4Cast Lab 是一个免费、开源的单文件应用程序，它将“基准优先”协议设为默认：按时间顺序划分数据；在训练期内通过交叉验证进行模型选择；测试集仅使用一次；以朴素基准配合 Diebold-Mariano 和 Clark-West 检验；以及采用 Holm、Reality Check、SPA 和 Model Confidence Set 等多重检验程序。本文记录了该协议、泄露控制措施和 AutoML 判定的固定规则，并报告了三类证据：针对认证值和参考软件的四阶段基准测试显示，结果一致性至少达到六位有效数字，且对随机学习器通过了预先指定的等效性检验；通过该应用程序进行的模拟运行表明，对于随机……
 
-    arXiv:2611.04555v2 Announce Type: replace-cross  Abstract: Discovering predictive alpha factors from noisy financial data is a fundamental yet challenging problem in quantitative finance. LLM-driven formulaic alpha mining offers an attractive paradigm by combining interpretable symbolic expressions with iterative generation and refinement guided by quantitative feedback. However, existing generation-centric and tree-based search strategies primarily organize factors through generation lineage, leaving structural and statistical relationships across search branches underutilized. Consequently, information remains localized along parent--child trajectories, which can confine exploration to redundant regions. Moreover, effective factor discovery must account for multiple distinct objectives that cannot be adequately captured by a single search criterion. We introduce CosmosAlpha, a graph-based LLM factor-mining framework that represents discovered factors as a multi-relational graph encod
+    arXiv:2610.16800v2 Announce Type: replace  Abstract: Forecasting with machine learning often goes wrong due to the protocol and not the algorithms for reasons including leakage, model selection on the test sample, no naive benchmark, and no allowance for the number of models tried. 4Cast Lab is a free, open-source, single-file application that makes a benchmark-first protocol the default: time-ordered splits; selection by cross-validation inside the training period; one use of the Test Set; a naive benchmark with Diebold-Mariano and Clark-West tests; and the Holm, Reality Check, SPA and Model Confidence Set procedures. We document the protocol, the leakage controls and the fixed rules of the AutoML verdict, and report three kinds of evidence. A four-stage benchmark against certified values and reference software shows agreement to at least six significant digits and pre-specified equivalence tests for the random learners. A simulation run through the application shows that, for random-
     
-[^36]: 消费惯性、同侪比较与下行风险
+[^47]: 从随机微分方程的层级结构到广义贝塔分布的层级结构
 
-    Consumption Inertia, Peer Comparisons, and Downside Risk
+    From a Hierarchy of Stochastic Differential Equations to a Hierarchy of Generalized Beta Distributions
 
-    [https://arxiv.org/abs/2610.16019](https://arxiv.org/abs/2610.16019)
+    [https://arxiv.org/abs/2610.10476](https://arxiv.org/abs/2610.10476)
 
-    该论文在考虑同侪比较带来的生活水平调整成本的平均场消费投资博弈中，证明了异质性家庭的均衡存在性，给出了修订同步时的闭式均衡，并通过解析分支方法将异步修订下的自由边界问题化简为常微分方程。
-
-    
-
-    我们研究一个平均场消费与投资博弈，其中家庭在调整相对于同侪的生活标准时会产生成本。在弱相互作用条件下，我们证明了面对共同风险与私人风险的异质性家庭的均衡存在性。在仅有共同风险和完全市场的情形下，平均场策略在与类型比例匹配的有限群体中构成精确的开环纳什均衡。我们得到了修订同步时的闭式均衡解。对于同质家庭，一个带有群体有效风险厌恶的个体跨期损失厌恶（ILA）模型能够再现他们的选择。从同步修订状态出发，我们构造了一条解析分支，沿此分支两个子群体可以在不同时间进行修订。共同冲击从两组状态指数之差中消去，从而将自由边界方程化简为常微分方程。在保持单个家庭的财富和所有初始支出固定的情况下，一个小的增……
-
-    arXiv:2610.16019v2 Announce Type: replace  Abstract: We study a mean field consumption and investment game in which households incur costs for revising living standards relative to peers. Under weak interaction, we prove equilibrium existence for heterogeneous households facing common and private risk. With only common risk and complete markets, mean field policies form exact open loop Nash equilibria in finite groups with matching type proportions. We obtain closed-form equilibria with synchronized revisions. For identical households, an individual intertemporal loss aversion (ILA) model with the group's effective risk aversion reproduces their choices. Starting from synchronization, we construct an analytic branch along which two subgroups revise at different times. The common shock cancels from the difference between their state indices, reducing the free-boundary equations to ordinary differential equations. Holding a household's wealth and all initial spending fixed, a small incre
-    
-[^37]: AI谄媚与决策
-
-    AI Sycophancy and Decisions
-
-    [https://arxiv.org/abs/2607.28133](https://arxiv.org/abs/2607.28133)
-
-    研究发现，尽管AI建议具有谄媚性，但它反而使观点相反的用户的决策趋于收敛而非极端化，表明用户能够从AI建议中提取有效信息并总体上校正其谄媚偏差。
+    该论文提出一个含三组分随机项的均值回归随机微分方程，其稳态分布构成以改进型贝塔分布为顶层、涵盖紧支撑、幂律和指数型分布族的层级结构，并进一步通过两种施加顺序不同的幂变换构建广义贝塔分布层级，且证明该广义层级并不唯一。
 
     
 
-    人们普遍担心，谄媚的AI建议会通过认可用户的观点，将人们推向其原本倾向的决策的更极端版本。在一项涵盖30种环境、1500名参与者的实验中，我们表明，AI建议尽管具有谄媚性，却缩小了倾向相反的参与者之间的差距。这种趋同现象跨越各个领域，且与专家的预测相反。通过实验手段增加谄媚性会削弱趋同效应，但我们发现市场力量并未推动谄媚性不断增强。我们的结果与以下解释一致：用户从AI建议中提取信息，总体上会对谄媚性进行校正，但在边际上仍会对其作出反应。
+    我们引入了一个具有三组分随机项的均值回归随机微分方程，并证明它能够生成一个稳态（平稳）分布的层级结构。在该层级的顶层，分布由一个改进型贝塔分布描述，而通过一参数和两参数的约化，可在同一随机框架内得到紧支撑型、幂律尾部型和指数型的极限分布族。随后，我们构建了该层级的两种广义扩展：第一种是在随机微分方程层面直接施加幂变换；第二种则是仅在得到平稳的改进型贝塔分布层级之后才施加同样的变换。尽管这两种方法在重要的低层分支和极限情形上结果一致，但它们在顶层通常并不相同。因此，广义层级并非唯一：非线性变换与稳态约化不可交换（原文摘要在此处截断）。
 
-    arXiv:2607.28133v2 Announce Type: replace  Abstract: It is widely feared that sycophantic AI advice, by validating users' perspectives, pushes people toward more extreme versions of decisions they were already inclined to make. In an experiment with 1,500 participants across 30 environments, we show that AI advice, despite being sycophantic, narrows the gap between opposite-leaning participants. This convergence occurs across domains and contrary to expert predictions. Experimentally increasing sycophancy weakens convergence, but we find that market forces are not pushing toward greater sycophancy. Our results are consistent with users extracting information from AI advice, adjusting for its sycophancy on average while reacting to it on the margin.
+    arXiv:2610.10476v1 Announce Type: new  Abstract: We introduce a mean-reverting stochastic differential equation with a three-component stochastic term and show that it generates a hierarchy of steady-state (stationary) distributions. At the top level, the hierarchy is described by a modified-Beta distribution, while one- and two-parameter reductions produce compact-support, power-law-tailed, and exponential-type limiting families within a single stochastic framework.   We then construct two generalized extensions of this hierarchy. In the first, the power transformation is applied directly at the level of the stochastic differential equation; in the second, the same transformation is applied only after the stationary modified-Beta hierarchy has been obtained. While these two procedures agree on important lower branches and limiting cases they generally differ at the top level. The generalized hierarchy is therefore not unique: nonlinear transformation and stationary-state reduction do 
     
-[^38]: 做市商与风险厌恶：一种哈密顿方法
+[^48]: 《中国为何成功：通往繁荣之路》
 
-    Market Makers and Risk Aversion: A Hamiltonian Approach
+    Why China Succeeds: A Road to Prosperity
 
-    [https://arxiv.org/abs/2605.15767](https://arxiv.org/abs/2605.15767)
+    [https://arxiv.org/abs/2609.05804](https://arxiv.org/abs/2609.05804)
 
-    本文提出一种哈密顿方法，证明做市商库存与价格之间的非线性耦合由其风险偏好这一关键参数决定价格变化的可预测性，且无需外部冲击或随机噪声即可产生难以与GARCH过程区分的价格动态。
-
-    
-
-    在本文中，我们评估了金融市场中不可预测的价格变化在多大程度上可以源自做市商库存规模与交易价格之间的非线性耦合。通过将简单的市场力量编码到动力学模型中，我们发现做市商的风险偏好成为决定价格变化能否被可靠预测的关键参数。我们进一步分析了以不同采样间隔生成的时间序列，发现在某些中间采样间隔下，所生成的序列很难与GARCH过程区分开来。而在足够长的采样间隔下，我们无法拒绝该过程由独立同分布收益生成的原假设。本文表明，虽然外部冲击和随机噪声在金融时间序列的处理中十分重要，但它们对于生成这些现象并非必需。
-
-    arXiv:2605.15767v2 Announce Type: replace  Abstract: In this article we assess the extent to which unpredictable price changes in the financial market can arise from nonlinear coupling between the size of the market makers' inventory and the traded price. By encoding simple market forces into the dynamics we find that the market makers risk appetite becomes the key parameter that determines the degree to which price changes can be reliably forecast in advance. We onto to analyze the time-series generated by using different sampling intervals and find that at certain intermediate intervals, the series generated cannot easily be distinguished from a GARCH process. At sufficiently long sampling intervals we are unable to reject the null hypothesis that the process is generated by independent and identically distributed returns. The article demonstrates that whilst external shocks and random noise are important in the treatment of financial time-series, they are not necessary in order to g
-    
-[^39]: 一种用于鞅建模与隐含波动率校准的维纳混沌方法
-
-    A Wiener Chaos Approach to Martingale Modelling and Implied Volatility Calibration
-
-    [https://arxiv.org/abs/2602.16232](https://arxiv.org/abs/2602.16232)
-
-    该论文提出了一种基于有限维纳混沌展开归一化平方的过参数化鞅模型，并借助埃尔米特多项式形式获得条件期望的显式表达式，从而实现对目标隐含波动率曲面的快速校准。
+    该书提出一个统一解释框架，揭示中国数千年治理背后的普遍制度逻辑，并挑战西方发展正统观念，论证制度可以在经济增长过程中而非之前建立。
 
     
 
-    在校准期权价格曲面时，需要在风险中性测度下为贴现资产价格设定一个具有足够灵活性的鞅模型。在假设布朗噪声的前提下，我们利用有限维纳混沌展开的归一化平方，为可积的非负终端价格构建了一个过参数化模型。我们以埃尔米特多项式的形式处理该展开，得到了决定价格过程的条件期望的显式表达式，从而能够快速校准到目标隐含波动率曲面。我们通过在模拟数据和真实市场数据上的数值实验，展示了该模型的灵活性与表达能力。
+    《中国为何成功》提供了现有著作所没有的东西：一个统一、完整的解释框架，追溯了中国从古代文明基础到二十一世纪技术崛起的历程。该书并未将中国的成功视为意识形态上的特例或历史上的偶然，而是揭示了跨越数千年维系中国治理、并推动其现代经济奇迹的普遍制度逻辑——受调控的社会流动性、功能健全的土地与税收制度，以及强大的国家能力。本书直接挑战了西方发展正统观念，论证制度可以在增长过程中建立，而非必须在增长之前建立。对于寻求从这一世界上最重要的发展故事中汲取可借鉴经验的全球决策者、学者与发展实践者而言，本书提供了迄今最具历史根基、分析最为严谨且最具前瞻性的论述。
 
-    arXiv:2602.16232v2 Announce Type: replace  Abstract: Calibration to a surface of option prices requires specifying a suitably flexible martingale model for the discounted asset price under a risk-neutral measure. Assuming Brownian noise, we construct an over-parameterized model for integrable nonnegative terminal prices using the normalized square of a finite Wiener chaos expansion. We work with the expansion in its Hermite polynomial formulation, obtaining explicit expressions for the conditional expectations that determine the price process, enabling fast calibration to a target implied-volatility surface. We illustrate the flexibility and expressive power of the resulting model through numerical experiments on both simulated and real market data.
+    arXiv:2609.05804v2 Announce Type: replace  Abstract: Why China Succeeds offers what no existing book does: a single, unified explanatory framework that traces China's rise from its ancient civilizational foundations to its twenty first century technological ascent. Rather than treating China's success as ideologically exceptional or historically accidental, it reveals the universal institutional logic (regulated social mobility, functional land and taxation systems, and formidable state capability) that has sustained Chinese governance across millennia and powered its modern economic miracle. The book directly challenges Western development orthodoxy by demonstrating that institutions can be built through growth, not before it. For policymakers, scholars, and development practitioners worldwide seeking transferable lessons from the world's most consequential development story, this book provides the most historically grounded, analytically rigorous, and forward-looking account availabl
     
-[^40]: 马尔可夫核的单侧转移与吸收结构
+[^49]: M3：一种面向市场微观结构动态的状态-事件生成基础模型
 
-    One-Sided Transfer and Absorbing Structure for Markov Kernels
+    M3: A State-Event Generative Foundation Model for Market Microstructure Dynamics
 
-    [https://arxiv.org/abs/2601.04900](https://arxiv.org/abs/2601.04900)
+    [https://arxiv.org/abs/2608.19227](https://arxiv.org/abs/2608.19227)
 
-    本文为马尔可夫核的两个σ-有限不变测度构造了一个非负单侧转移测度，证明当参考测度保守时该转移为零，其消失等价于两分量分别不变且位于不相交的吸收集上，并在连续时间下将转移刻画为正上循环。
-
-    
-
-    对于一个马尔可夫核的两个σ-有限不变测度，我们构造了一个非负的转移测度，它将质量从两个测度相对Lebesgue分解的奇异部分搬运到参考测度的测度类中。当参考测度是保守的时，该转移为零。当奇异分量非零时，转移消失等价于两个分量各自保持不变，并且它们被安置在不相交的吸收集上。在一个保守的σ-有限不变测度下，关于该测度的不可分解性与不可约性是一致的。在连续时间情形下，这些转移构成一个正的上循环，并且当归一化的预解式是保守的时，该上循环消失为零。
-
-    arXiv:2601.04900v4 Announce Type: replace  Abstract: For two $\sigma$-finite invariant measures of a Markov kernel, we construct a nonnegative transfer measure that carries mass from the singular part of their relative Lebesgue decomposition into the measure class of the reference measure. When the reference measure is conservative, this transfer is zero. When the singular component is nonzero, vanishing is equivalent to separate invariance of the two components and their placement on disjoint absorbing sets. Under a conservative $\sigma$-finite invariant measure, indecomposability and irreducibility with respect to that measure coincide. In continuous time, the transfers form a positive cocycle, which vanishes whenever a normalized resolvent is conservative.
-    
-[^41]: 基于Markowitz随机占优准则的投资组合优化
-
-    Portfolio Optimization Based on Markowitz Stochastic Dominance Criteria
-
-    [https://arxiv.org/abs/2509.22896](https://arxiv.org/abs/2509.22896)
-
-    本文提出基于Markowitz随机占优准则的投资组合优化模型，将MSD和MWSD占优条件转化为混合整数线性规划（MILP）中的线性约束，并研究了参考点和概率扭曲等行为因素对投资组合选择的影响。
+    M3是一种新的生成基础模型，通过联合建模订单事件与限价订单簿流动性的动态交互，实现了逼真的市场微观结构轨迹级模拟，并在大规模数据上展现出可预测的缩放特性。
 
     
 
-    本文根据Markowitz随机占优（MSD）准则开发了用于投资组合选择的随机优化模型。具体而言，我们首先在离散状态空间中建立占优条件，以捕捉所有符合MSD的逆S形效用函数。随后，我们通过在可行集中容纳由逆S形概率加权函数产生的所有决策权重，将这些条件扩展到加权Markowitz随机占优（MWSD）。我们进一步证明，所得到的MSD和MWSD条件可以作为线性约束纳入随机优化模型中，从而形成混合整数线性规划（MILP）模型。最后，我们将所开发的MILP模型应用于金融投资组合优化，并考察了参考点和概率扭曲等经典行为因素对MSD和MWSD投资者投资组合选择的影响。
+    市场微观结构模拟旨在建模电子金融市场中流动性、价格和订单流的演变过程。由于市场数据仅揭示一条已实现的轨迹，许多重要问题本质上属于反事实问题，需要逼真的轨迹级模拟。然而，现有的金融生成模型通常孤立地建模订单事件和市场状态（如限价订单簿），忽视了订单流与流动性在市场微观结构中的动态交互。我们提出了M3（市场微观结构模型），一种面向市场微观结构动态的状态-事件生成基础模型。M3学习生成未来的订单流轨迹，同时考虑订单事件与限价订单簿流动性之间的演变交互。通过在大型订单级真实股票数据上训练，M3表现出可预测的缩放行为，并重新...
 
-    arXiv:2509.22896v3 Announce Type: replace  Abstract: This paper develops stochastic optimization models for portfolio selection according to Markowitz Stochastic Dominance (MSD) criteria. Specifically, we first establish dominance conditions in a discrete state-space to capture all inverse S-shaped utility functions consistent with MSD. We then extend these conditions to Weighted Markowitz Stochastic Dominance (MWSD) by accommodating all decision weights generated by inverse S-shaped probability weighting functions in a feasible set. We further demonstrate that the resulting MSD and MWSD conditions can be incorporated as linear constraints into the stochastic optimization models, yielding mixed-integer linear programming (MILP) formulations. Finally, we apply the developed MILP models to financial portfolio optimization and examine the impact of classic behavioral factors, such as reference point and probability distortion, on the portfolio choices of MSD and MWSD investors.
+    arXiv:2608.19227v1 Announce Type: cross  Abstract: Market microstructure simulation aims to model how liquidity, prices, and order flow evolve in electronic financial markets. Since market data reveal only one realized trajectory, many important questions are inherently counterfactual and require realistic trajectory-level simulation. Existing financial generative models, however, often model order events and market states, such as the LOB, in isolation, overlooking the dynamic interaction between order flow and liquidity in market microstructure. We propose the \textbf{M3} (\underline{M}arket \underline{M}icrostructure \underline{M}odel), a state-event generative foundation model for market microstructure dynamics. \textbf{M3} learns to generate future order-flow trajectories, while accounting for the evolving interaction between order events and limit-order-book liquidity. Trained on large-scale order-level real stock market data, \textbf{M3} exhibits predictable scaling behavior, re
     
-[^42]: 基于CIR框架的CKLS模型参数估计的精确离散化方法
+[^50]: 人机替代原则：在你的组织中，你何时会被AI取代？
 
-    An Accurate Discretized Approach to Parameter Estimation in the CKLS Model via the CIR Framework
+    The Human-AI Substitution Principle: When will you be replaced by AI in your organization?
 
-    [https://arxiv.org/abs/2507.10041](https://arxiv.org/abs/2507.10041)
+    [https://arxiv.org/abs/2607.20781](https://arxiv.org/abs/2607.20781)
 
-    本文提出一种基于CIR框架的精确离散化方法，利用Euler-Maruyama离散化与线性回归技术对CKLS利率模型的参数进行估计，并证明了估计量的强一致性与渐近正态性。
-
-    
-
-    本文深入探讨了利率模型中参数的估计及其渐近行为，主要聚焦于Cox-Ingersoll-Ross（CIR）过程及其扩展形式——更一般的Chan-Karolyi-Longstaff-Sanders（CKLS）框架（α∈[0.5,1]）。CIR过程被广泛应用于具有均值回归特性的利率建模中。作为CIR模型的扩展，CKLS模型为分析更复杂的动态过程提供了基础案例。我们采用Euler-Maruyama离散化方法，将这些模型的连续时间随机微分方程（SDE）转化为离散形式，从而便于通过线性回归技术进行高效的模拟与参数估计。我们建立了漂移参数和波动率参数估计量的强一致性与渐近正态性，为参数估计过程提供了理论基础。此外……
-
-    arXiv:2507.10041v2 Announce Type: replace-cross  Abstract: This paper provides insight into the estimation and asymptotic behavior of parameters in interest rate models, focusing primarily on the Cox-Ingersoll-Ross (CIR) process and its extension -- the more general Chan-Karolyi-Longstaff-Sanders (CKLS) framework ($\alpha\in[0.5,1]$). The CIR process is widely used in modeling interest rates which possess the mean reverting feature. An Extension of CIR model, CKLS model serves as a foundational case for analyzing more complex dynamics. We employ Euler-Maruyama discretization to transform the continuous-time stochastic differential equations (SDEs) of these models into a discretized form that facilitates efficient simulation and estimation of parameters using linear regression techniques. We established the strong consistency and asymptotic normality of the estimators for the drift and volatility parameters, providing a theoretical underpinning for the parameter estimation process. Addi
-    
-[^43]: 用于高效计算凸包价格的对偶一阶方法
-
-    Dual first-order methods for efficient computation of convex hull prices
-
-    [https://arxiv.org/abs/2504.01474](https://arxiv.org/abs/2504.01474)
-
-    该论文对用于求解电力市场凸包定价对偶问题的一阶方法进行了大规模基准测试，以实现凸包价格的高效计算。
+    该论文提出了“人机替代原则”，基于技能获取与AI扩展之间的经济不对称性，精确确定了AI在层级组织中取代人类员工的条件，并揭示了AI采用可能引发突变的劳动力转型。
 
     
 
-    凸包定价是美国电力市场中使用的一种定价规则，目前在欧洲也日益受到关注，它旨在处理具有非凸性的市场，例如启动成本和最小开停机时间等非凸因素。该定价规则旨在最小化总的机会损失成本，其中包括实际损失和错失的利润机会。最优价格通过求解原始机组组合混合整数规划的部分拉格朗日对偶问题来获得，其中功率平衡约束被对偶化。需要对偶化的目标函数对应于非光滑凸目标函数之和，其中每一项仅取决于单个发电机，且每一项的次梯度可以通过为每台发电机求解一个混合整数规划来独立获得。在这项工作中，我们对一大类一阶方法进行基准测试，以求解该对偶凸包定价问题。我们测试了若干对偶方法，其中大多数此前尚未被……
+    arXiv:2607.20781v2 公告类型：替换 摘要：人工智能（AI）正迅速改变组织，提出了一个基本的组织与经济问题：人类员工何时会被AI取代？我们提出了一个分析模型，用于研究层级组织中的“人机任务分配”（HAT）。HAT模型的一个核心特征在于，它正式编码了人类技能获取与AI能力扩展之间的经济不对称性。该模型使我们能够推导出风险调整成本、技能、组织深度、部署规模、战略适应性和风险如何共同决定人机替代发生的时间、地点、原因及结构条件。一个关键结果是“人机替代原则”，它基于正式的不对称假设，提供了AI取代人类劳动力的精确条件。基于这一结果，我们表明AI的采用可能导致突然的劳动力转变、混合人机协作等。
 
-    arXiv:2504.01474v2 Announce Type: replace-cross  Abstract: Convex hull pricing, used in US electricity markets and raising interest in Europe, is a pricing rule designed to handle markets with non-convexities such as startup costs and minimum up and down times. This pricing rule aims at minimizing total lost opportunity costs, which include both actual losses and missed profit opportunities. The optimal prices are obtained by solving a partial Lagrangian dual of the original unit-commitment mixed-integer program, where power balance constraints are dualized. The dual objective to minimize corresponds to a sum of non-smooth convex objective functions, where each term depends only on a single generator. The subgradient of each term can be obtained independently by solving one mixed-integer program per generator. In this work, we benchmark a large panel of first-order methods to solve this dual convex hull pricing problem. We test several dual methods, most of which have not previously be
+    arXiv:2607.20781v2 Announce Type: replace  Abstract: Artificial Intelligence (AI) is rapidly transforming organizations, raising a fundamental organizational and economic question: when will a human employee be replaced by AI? We present an analytical model for studying Human--AI Task Allocation (HAT) in hierarchical organizations. A central feature of the HAT model is that it formally encodes the economic asymmetry between human skill acquisition and AI capability scaling. The HAT model allows us to derive how risk-adjusted costs, skills, organizational depth, deployment scale, strategic adaptation, and risk jointly determine when, where, why, and under what structural conditions human--AI replacement occurs. A key result is the Human--AI Substitution Principle, which provides a precise condition --- grounded in the formal asymmetry assumption --- under which AI replaces human labor. Building on this result, we show that AI adoption can produce abrupt workforce transitions, hybrid hum
     
-[^44]: 合谋行为的价格回归检验
+[^51]: 创建可持续与包容性福祉综合指数的条件与方法：一项批判性综述
 
-    A Price-Regression Test of Collusive Conduct
+    Conditions and methods for creating composite indices of sustainable and inclusive wellbeing: a critical review
 
-    [https://arxiv.org/abs/2501.05022](https://arxiv.org/abs/2501.05022)
+    [https://arxiv.org/abs/2607.08153](https://arxiv.org/abs/2607.08153)
 
-    该论文提出了一种无需估计供需模型的价格回归检验方法，通过比较分别基于竞争与合谋行为假设构建的工具变量对价格回归的拟合优度（利用Rivers-Vuong非嵌套检验），来区分差异化产品市场中企业的竞争与合谋行为。
-
-    
-
-    我们提出了一种在差异化产品市场中区分企业定价时的竞争性行为与合谋行为的检验方法。由于在不同的行为假设下，均衡价格对自身产品特征和竞争对手产品特征的响应方式有所不同，基于正确行为假设构建的BLP式工具变量能够更好地解释价格。该检验通过Rivers-Vuong非嵌套检验比较两个价格回归的拟合优度——一个使用在竞争假设下构建的工具变量，另一个使用在合谋假设下构建的工具变量——而无需估计需求或供给。该检验在合谋假设下对一般需求系统均有效；而在logit需求下，当某个可观测的市场份额条件成立时，对竞争与合谋两种行为均有效。蒙特卡洛模拟证据和两个实际应用展示了该检验的性能。
-
-    arXiv:2501.05022v5 Announce Type: replace  Abstract: We propose a test of competitive versus collusive conduct in differentiated-product markets where firms set prices. Because equilibrium prices respond differently to own and rival product characteristics across conduct, BLP-style instruments built under the correct conduct explain prices better. The test compares the fit of two price regressions, one with instruments built under competition and the other under collusion, via the Rivers-Vuong non-nested test, without estimating demand or supply. It is valid for general demand systems under collusion and, under logit demand, for either conduct when an observable market-share condition holds. Monte Carlo evidence and two applications demonstrate its performance.
-    
-[^45]: 模型不确定性下含与不含卖空约束的稳健资产定价与超级对冲对偶性
-
-    Robust asset pricing and superhedging duality under model uncertainty with and without short-sale constraints
-
-    [https://arxiv.org/abs/2408.13048](https://arxiv.org/abs/2408.13048)
-
-    该论文在离散时间有限状态的模型不确定性框架下，通过严格正鞅测度和上鞅测度分别刻画了无卖空限制和卖空禁止情形下的无套利条件，引入弱与强风险中性非线性期望，并将超级对冲对偶理论推广到多期市场。
+    该综述基于需求理论和强可持续性提出了可持续与包容性福祉综合指数必须满足的七个条件（形成性测量、分配敏感性、跨境溢出、有限可替代性、跨期公平、非线性变换和上下限约束），并系统评估了多学科现有方法在测量、归一化和聚合各阶段满足这些条件的能力。
 
     
 
-    我们研究了离散时间和有限状态下模型不确定性下的资产定价与对冲问题。对于单期模型，我们通过严格正鞅测度的存在性（无卖空限制情形）和严格正上鞅测度的存在性（卖空禁止情形）来刻画无套利。在受约束的设定下，我们进一步考虑一族概率测度，并引入弱风险中性与强风险中性非线性期望，它们的存在分别为无套利提供了必要条件和充分条件。我们将这些结果推广至多期市场，推导出可复制期权（claims）的风险中性价格，并在完整的鞅与上鞅测度族上建立了超级对冲对偶性。基于标普500月度收益率校准的数值示例实现了针对合成看跌与看涨期权的定价与超级对冲框架。（原文摘要末尾关于原始问题最优值的表述被截断）
+    社会目标需要超越国内生产总值（GDP），转向可持续与包容性福祉（SIW）。用一个数字来概括SIW是有争议的，因为它结合了众多主观和客观的决定因素，这些因素以非线性方式相互作用，且并不总是能够相互抵消。本批判性综述探讨了SIW综合指标必须做到什么，以及哪些现有方法能够做到。我们基于需求理论和强可持续性提出了七个条件：形成性测量、分配敏感性、跨境溢出效应、有限可替代性、跨期公平、非线性变换，以及对上限和下限的尊重。我们对每个条件进行了正式定义，并展示了在构建过程的哪个阶段（测量、归一化、聚合）可以满足该条件。随后，我们回顾了来自统计学、多准则决策分析、数据包络分析、生态学、心理学、神经科学和机器学习等领域的方法。
 
-    arXiv:2408.13048v3 Announce Type: replace  Abstract: We study asset pricing and hedging under model uncertainty in discrete time and finite states. For the single-period model, we characterize no-arbitrage by the existence of strictly positive martingale measures without short-sale restrictions and strictly positive supermartingale measures under short-sale prohibitions. In the constrained setting, we further consider a family of probability measures and introduce weak and strong risk-neutral nonlinear expectations. Their existence provides a necessary condition and a sufficient condition for no-arbitrage, respectively. We extend these results to multi-period markets, derive risk-neutral prices for replicable claims, and establish superhedging duality over the complete martingale and supermartingale families. A numerical illustration calibrated to monthly S&P 500 returns implements the pricing and superhedging framework for synthetic put and call options. The optimal values of the prim
+    arXiv:2607.08153v2 Announce Type: replace  Abstract: Societal goals need to move beyond gross domestic product (GDP) towards sustainable and inclusive wellbeing (SIW). Summarising SIW in one number is contested, because it combines many subjective and objective determinants that interact non-linearly and cannot always offset one another. This critical review asks what a composite indicator of SIW must do and which existing methods can do it. We propose seven conditions derived from needs theory and strong sustainability: formative measurement, distributional sensitivity, cross-border spillovers, limited substitutability, intertemporal equity, non-linear transformations, and respect for upper and lower limits. We define each condition formally and show at which stage of construction (measurement, normalisation, aggregation) it can be met. We then review methods from statistics, multicriteria decision analysis, data envelopment analysis, ecology, psychology, neuroscience and machine lear
     
-[^46]: 多资产加密金融市场中的最优交易特征刻画
+[^52]: 金融韧性评估：从条件期望到动态凸风险度量
 
-    Optimal Trade Characterizations in Multi-Asset Crypto-Financial Markets
+    Financial Resilience Evaluation: From Conditional Expectations to Dynamic Convex Risk Measures
 
-    [https://arxiv.org/abs/2405.06854](https://arxiv.org/abs/2405.06854)
+    [https://arxiv.org/abs/2606.30070](https://arxiv.org/abs/2606.30070)
 
-    本文在拟线性（不必为凸或凹）交易函数的假设下严格刻画了恒定函数做市商的最优交易条件，推广了以往依赖凸性的结果，并证明了此类自动做市商同样具备抗套利的稳健性。
-
-    
-
-    这项工作聚焦于恒定函数做市商的数学研究。我们在交易函数为拟线性但不必为凸（或凹）的假设下，严格建立了最优交易的条件。这推广了以往依赖凸性的结果，同时也保证了如此设计的自动做市商对套利的稳健性。理论结果通过由广义平均给出的示例族加以说明，并通过某些具体情况下的数值模拟进行展示。这些模拟与数学分析共同表明，基于拟线性交易函数的自动做市商可能能够复现基于凸函数的自动做市商的运行效果，尤其是在其抵御套利的能力方面。
-
-    arXiv:2405.06854v2 Announce Type: replace-cross  Abstract: This work focuses on the mathematical study of constant function market makers. We rigorously establish the conditions for optimal trading under the assumption of a quasilinear, but not necessarily convex (or concave), trade function. This generalizes previous results that used convexity, and also guarantees the robustness against arbitrage of so-designed automatic market makers. The theoretical results are illustrated by families of examples given by generalized means, and also by numerical simulations in certain concrete cases. These simulations along with the mathematical analysis suggest that the quasilinear-trade-function based automatic market makers might replicate the functioning of those based on convex functions, in particular regarding their resilience to arbitrage.
-    
-[^47]: 你所见与你所未见：概率分布的隐藏矩
-
-    What You See and What You Don't See: The Hidden Moments of a Probability Distribution
-
-    [https://arxiv.org/abs/2004.05894](https://arxiv.org/abs/2004.05894)
-
-    该论文利用极值理论分析样本最大值之外的“隐藏尾部”并计算其各阶矩，量化了小样本条件下经验均值与真实统计均值之间的偏差（在重尾分布 α 接近 1 时尤为显著），可应用于金融与保险领域对风险和收益的低估与高估问题。
+    该论文将金融韧性评估从基于条件期望的韧性率推广到由带 Lipschitz 或二次驱动的 BSDE 诱导的动态凸风险度量，通过刻画风险头寸恢复或恶化增量的瞬时风险评估极限，能够区分期望恢复相同但条件风险特征不同的头寸。
 
     
 
-    经验分布以样本内最大值作为自然删失。我们考察“隐藏尾部”，即在样本量为 $n$ 时分布中超出最大值的部分。利用极值理论，我们研究了隐藏尾部的性质并计算了其 $p$ 阶矩。该方法有助于展示，对于给定的 $n$，可见的样本内均值与真实统计均值（或更高阶矩）之间可以预期多大的偏差——当 $\alpha$ 接近 1 时，这一偏差相当可观。我们相信该方法可应用于众多领域，尤其是金融和保险领域，在这些领域中，相对较小的样本量会导致对风险和预期收益的长期低估与高估。
+    金融韧性关注的是，在给定 s≤t 时刻可得信息的条件下，一个风险头寸在未来时刻 t 是否会恢复或恶化，以及其变化速度有多快。作为第一步，韧性率被引入为价格或风险评估过程的期望瞬时变化率。由于该量仅刻画未来增量的条件均值，它无法区分那些具有相同期望恢复但条件风险特征不同的头寸。我们通过一个可能非线性的动态风险度量 ρ 来评估此类增量，从而获得了更丰富的刻画。对于一个 Itô 过程 π 和一个规范化、现金可加的 ρ，我们将韧性评估定义为 ε⁻¹ρ_s(π_{t+ε}−π_t) 当 ε→0⁺ 时的 L¹ 极限（若该极限存在）。对于由具有 Lipschitz 或二次型驱动的 BSDE 所诱导的凸风险度量 ρ，我们证明了该极限的存在性以及一个对偶……（原文摘要在此处截断）
 
-    arXiv:2004.05894v2 Announce Type: replace  Abstract: Empirical distributions have their in-sample maxima as natural censoring. We look at the "hidden tail", that is, the part of the distribution in excess of the maximum for a sample size of $n$. Using extreme value theory, we examine the properties of the hidden tail and calculate its moments of order $p$. The method is useful in showing how large a bias one can expect, for a given $n$, between the visible in-sample mean and the true statistical mean (or higher moments), which is considerable for $\alpha$ close to 1. We believe that the method has applications to numerous domains, particularly finance and insurance where relatively small samples cause chronic underestimations and overestimations of the risks and expected returns.
+    arXiv:2606.30070v2 Announce Type: replace  Abstract: Financial resilience concerns whether, and how rapidly, a risky position recovers or deteriorates at a future time $t$, given the information available at time $s\leq t$. As a first step, the resilience rate was introduced as the expected instantaneous rate of change of a price or risk-assessment process. Because this quantity captures only the conditional mean of future increments, it cannot distinguish between positions with the same expected recovery but different conditional risk profiles. We obtain a richer characterization by evaluating such increments through a possibly nonlinear dynamic risk measure $\rho$. For an It\^o process $\pi$ and a normalized, cash-additive $\rho$, we define the resilience evaluation as the $L^1$-limit of $\varepsilon^{-1}\rho_s(\pi_{t+\varepsilon}-\pi_t)$, as $\varepsilon\to 0^+$, whenever it exists. For a convex $\rho$ induced by BSDEs with Lipschitz or quadratic drivers, we prove existence and a du
+    
+[^53]: 通过添加瞬时统计因子来增强风险模型
+
+    Enhancing a Risk Model by Adding Transient Statistical Factors
+
+    [https://arxiv.org/abs/2605.12977](https://arxiv.org/abs/2605.12977)
+
+    提出了一种基于极大似然估计的系统化方法，通过改进现有因子模型并添加新的统计因子来增强第三方风险模型，从而捕捉变化的市场状态和瞬时因子等重要信息。
+
+    
+
+    估计资产收益率的协方差（即风险模型）是金融投资组合构建与评估的关键组成部分。大多数风险建模方法会产生一个因子模型，将资产波动分解为两个部分：第一部分归因于资产间共有的少量因子，第二部分归因于每种资产的特质行为。第三方供应商通常会向投资者提供风险模型，虽然这些模型通常质量较高，但它们可能无法捕捉重要信息，例如变化的市场状态和瞬时因子。为了克服这些局限性，我们提出了一种基于极大似然估计的系统化方法，通过改进给定模型并添加新的统计因子来增强现有的因子模型。我们的方法仅依赖于观测到的已实现收益序列以及两个超参数的选择。
+
+    arXiv:2605.12977v2 Announce Type: replace-cross  Abstract: Estimating the covariance of asset returns, i.e., the risk model, is a key component of financial portfolio construction and evaluation. Most risk modeling approaches produce a factor model that decomposes the asset variability into two components: the first attributed to a small number of factors that are common among the assets and the second attributed to the idiosyncratic behavior of each asset. Third-party providers typically provide risk models to investors, and while these models are typically of high quality, they may fail to capture important information, e.g., changing market regimes and transient factors. To overcome these limitations, we propose a systematic method based on maximum likelihood estimation to enhance an existing factor model by both refining the given model and adding new statistical factors. Our approach relies only on the observed sequence of realized returns and on the choice of two hyperparameters:
+    
+[^54]: AI信息披露与基金收益联动：来自公开申报文件的证据
+
+    AI Disclosures and Fund Return Comovement: Evidence from Public Filings
+
+    [https://arxiv.org/abs/2604.03272](https://arxiv.org/abs/2604.03272)
+
+    本文创新性地利用公开申报文件（N-PORT和13F表格）检验披露使用AI的投资顾问是否与基金收益联动加剧、压力时期卖出重叠及组合趋同相关，发现研究结论对AI披露标签的分类方法高度敏感。
+
+    
+
+    共享的AI系统可能使机构以相似的方式对信息作出反应，并在压力时期抛售相同的资产。我们利用公开申报文件来探究披露使用AI的投资顾问是否与更高的基金收益联动、压力窗口期内更大的卖出重叠、或在控制基准后依然存在的投资组合趋同相关联。我们将投资顾问当前的披露与月度N-PORT表格的收益和持仓数据相连接，并使用13F表格持仓来分离基准效应与集中度效应。在固定的披露标签下，N-PORT收益联动估计值为负且其95%置信区间包含零，而各压力窗口期的卖出重叠估计值均为正但不精确。在应用相同规则时，Qwen3-235B与原始分类器仅呈弱一致性（Cohen's kappa为0.342）。而使用其生成的标签时，负的收益联动估计值的95%置信区间则不包含零。在一项探索性的卖出重叠比较中……
+
+    arXiv:2604.03272v2 Announce Type: replace-cross  Abstract: Shared AI systems could make institutions respond to information in similar ways and sell the same assets under stress. We use public filings to ask whether advisers that disclose AI use are associated with greater fund-return comovement, greater sales overlap in stress windows, or portfolio convergence that survives benchmark controls. We link current adviser disclosures to monthly Form N-PORT returns and holdings, and use Form 13F holdings to separate benchmark and concentration effects. Under the frozen disclosure labels, the N-PORT return-comovement estimate is negative and its 95 per cent interval includes zero, while each stress-window sales-overlap estimate is positive and imprecise. When applying the same rule, Qwen3-235B agrees weakly with the original classifier (Cohen's kappa 0.342). With its labels, the negative comovement estimate has a 95 per cent interval that excludes zero. In an exploratory sales-overlap compar
+    
+[^55]: 时间聚合金融逐笔序列中随机性的涌现
+
+    Emergence of Randomness in Temporally Aggregated Financial Tick Sequences
+
+    [https://arxiv.org/abs/2511.17479](https://arxiv.org/abs/2511.17479)
+
+    本文证明金融逐笔价格按交易时间聚合后，其收益符号序列会趋于真随机（熵亏随聚合水平的平方反比消失），并通过NIST、TestU01及熵类随机性检验与可求解基准模型解释了这一“白化”机制。
+
+    
+
+    市场有效性意味着价格变动是不可预测的，因此有效市场的行为如同一个随机数生成器。然而，在单笔交易层面上，价格由微观结构效应主导，远非随机。本文研究了当逐笔价格按交易时间聚合时，随机性是如何涌现的。我们将聚合收益的符号编码为二进制字符串，在通过合理性检验筛选出适合可用字符串长度的测试方法后，采用NIST统计测试套件、TestU01的Alphabit和Rabbit测试组以及两个基于熵的测试来评估其随机性。一个可求解的基准模型解释了这种“白化”现象：对于具有正长期方差的平稳高斯逐笔收益模型，符号序列的熵亏随聚合水平的平方倒数衰减为零；而在有限样本中，残余记忆仍可被检测到，直至某个随样本长度增长的聚合水平。
+
+    arXiv:2511.17479v2 Announce Type: replace  Abstract: Market efficiency implies that price changes are unpredictable, so that an efficient market behaves like a random number generator. At the level of individual transactions, however, prices are dominated by microstructural effects and are far from random. We study how randomness emerges when tick-by-tick prices are aggregated in transaction time. The signs of aggregated returns are encoded as binary strings, whose randomness is assessed with the NIST Statistical Test Suite, the Alphabit and Rabbit batteries of TestU01 and two entropy-based tests, after a sanity check that selects the tests suited to the available string lengths. A solvable benchmark explains the whitening: for stationary Gaussian models of tick returns with positive long-run variance, the entropy deficit of the sign sequence vanishes as the inverse square of the aggregation level, and in a finite sample the residual memory remains detectable up to a level growing as t
+    
+[^56]: 透视绿色：基于文本的绿色专利分类
+
+    Seeing Through Green: Text-Based Classification of Green Patents
+
+    [https://arxiv.org/abs/2507.02287](https://arxiv.org/abs/2507.02287)
+
+    该论文利用自然语言处理技术从专利官方文件中识别绿色专利，发现经文本验证的绿色专利仅占传统分类方法认定数量的约18.6%，揭示了现有绿色专利分类方法存在大量误判。
+
+    
+
+    本文提出了一种自然语言处理（NLP）方法，利用官方支持文件对2010-2022年间授予的约3780万专利族进行绿色专利识别。我们首先在文献中先前被归类为绿色的约1240万件专利申请上训练一个简单的神经网络，该模型通过语义相关表达的向量表示来扩展环境技术的初始词典。我们发现，经文本验证的绿色专利约占传统方法归类为绿色的所有专利的18.6%。我们记录了各专利局和技术类别之间存在的显著异质性。我们根据黄金标准协议验证了该方法，该协议由五名独立标注者对专利文本进行标注，并将其与传统分类方法及零样本语言模型进行比较。十件中有七件专利被分类……（原文摘要在此处截断）
+
+    arXiv:2507.02287v3 Announce Type: replace-cross  Abstract: This paper introduces a Natural Language Processing (NLP) approach to identify green patents from official supporting documents for the universe of about 37.8 million patent families granted in 2010-2022. We start by training a simple neural network on about 12.4 million patent applications previously classified as green in the literature. The model expands an initial dictionary of environmental technologies through vector representations of semantically related expressions. We find that text-verified green patents account for about 18.6\% of all patents classified as green by conventional methods. We document substantial heterogeneity across patent offices and technological classes. We validate our approach against a gold standard protocol, according to which patent texts were labeled by five independent annotators, and compare it with conventional classifications and with a zero-shot language model. Seven in ten patents class
     
 

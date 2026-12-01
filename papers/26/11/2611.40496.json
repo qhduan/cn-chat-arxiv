@@ -1,0 +1,12 @@
+{
+    "title": "Exact theory of next-token prediction",
+    "abstract": "arXiv:2611.40496v1 Announce Type: cross  Abstract: The next-token prediction ability of self-attention-based transformer is studied by using statistical mechanics and random matrix theory. Our study constructs an exact theory of free energy, state equation, and test-error scaling behavior in both finite and infinite context-length settings. In particular, a double descent phenomenon is revealed for zero-temperature learning, suggesting that the data load and the context length are coupled. In the presence of infinite context length, the errors are exactly those of deterministic ridge shrinkage. Theory predicts all single-instance learning of finite but large token dimension.",
+    "link": "https://arxiv.org/abs/2611.40496",
+    "context": "Title: Exact theory of next-token prediction\nAbstract: arXiv:2611.40496v1 Announce Type: cross  Abstract: The next-token prediction ability of self-attention-based transformer is studied by using statistical mechanics and random matrix theory. Our study constructs an exact theory of free energy, state equation, and test-error scaling behavior in both finite and infinite context-length settings. In particular, a double descent phenomenon is revealed for zero-temperature learning, suggesting that the data load and the context length are coupled. In the presence of infinite context length, the errors are exactly those of deterministic ridge shrinkage. Theory predicts all single-instance learning of finite but large token dimension.",
+    "path": "papers/26/11/2611.40496.json",
+    "total_tokens": 741,
+    "translated_title": "下一词预测的精确理论",
+    "translated_abstract": "本文通过统计力学和随机矩阵理论研究了基于自注意力机制的transformer的下一词预测能力。我们的研究构建了在有限和无限上下文长度设置下自由能、状态方程以及测试误差标度行为的精确理论。特别是，研究揭示了零温度学习中的双下降现象，表明数据负载与上下文长度是相互耦合的。在无限上下文长度的情况下，误差恰好等同于确定性岭收缩（ridge shrinkage）所产生的误差。该理论预测了token维度有限但较大时的所有单实例学习行为。",
+    "tldr": "本文利用统计力学和随机矩阵理论，为自注意力transformer的下一词预测构建了精确的自由能、状态方程和测试误差标度理论，并揭示了数据负载与上下文长度相互耦合的双下降现象。",
+    "en_tdlr": "This paper constructs an exact theory of free energy, state equations, and test-error scaling for next-token prediction in self-attention transformers using statistical mechanics and random matrix theory, revealing a double descent phenomenon where data load and context length are coupled."
+}
