@@ -1,0 +1,12 @@
+{
+    "title": "Pathwise Nonuniqueness in the Rough Heston Model",
+    "abstract": "arXiv:2612.02277v1 Announce Type: cross  Abstract: We consider the square-root Volterra equation for the variance in the rough Heston model. We construct two nonnegative continuous solutions driven by the same Brownian motion. They start from the same initial variance and differ with positive probability. The construction uses a decomposition into immigrant processes and a change of measure that favors the growth of one immigrant. A conditional estimate at the zero boundary controls the effect of this change of measure on the competing solution. We obtain the estimate from the singular limit of the fractional Riccati equation.",
+    "link": "https://arxiv.org/abs/2612.02277",
+    "context": "Title: Pathwise Nonuniqueness in the Rough Heston Model\nAbstract: arXiv:2612.02277v1 Announce Type: cross  Abstract: We consider the square-root Volterra equation for the variance in the rough Heston model. We construct two nonnegative continuous solutions driven by the same Brownian motion. They start from the same initial variance and differ with positive probability. The construction uses a decomposition into immigrant processes and a change of measure that favors the growth of one immigrant. A conditional estimate at the zero boundary controls the effect of this change of measure on the competing solution. We obtain the estimate from the singular limit of the fractional Riccati equation.",
+    "path": "papers/26/12/2612.02277.json",
+    "total_tokens": 934,
+    "translated_title": "粗糙Heston模型中的逐路径非唯一性",
+    "translated_abstract": "我们研究粗糙Heston模型中方差的平方根Volterra方程。我们构造了由同一布朗运动驱动的两个非负连续解。它们从相同的初始方差出发，并以正概率产生差异。该构造使用了分解为移民过程的方法，并借助一种有利于某个移民过程增长的测度变换。零边界处的条件估计控制了这一测度变换对竞争解的影响。该估计来源于分数Riccati方程的奇异极限。",
+    "tldr": "本文证明了粗糙Heston模型中方差方程的解在固定布朗运动路径下不唯一，通过移民过程分解与测度变换构造出由同一布朗运动驱动、从相同初始方差出发但以正概率产生分歧的两个非负连续解。",
+    "en_tdlr": "This paper proves pathwise nonuniqueness of the variance equation in the rough Heston model by constructing two nonnegative continuous solutions driven by the same Brownian motion that start from the same initial variance yet differ with positive probability, using an immigrant process decomposition and a change of measure."
+}

@@ -1,0 +1,13 @@
+{
+    "title": "ReCoVer: Resilient LLM Pre-Training System via Fault-Tolerant Collective and Versatile Workload",
+    "abstract": "arXiv:2605.11215v3 Announce Type: replace-cross  Abstract: Pre-training large language models on massive GPU clusters has made hardware faults routine rather than rare, driving the need for resilient training systems. Yet existing frameworks either focus on specific parallelism schemes or risk drifting away from a failure-free training trajectory. We propose ReCoVer, a resilient LLM pre-training system that upholds a single invariant: each iteration keeps the number of microbatches constant, ensuring per-iteration gradients remain stochastically equivalent to a failure-free run. The framework is organized as three decoupled protocol layers: (1) Fault-tolerant collectives that isolate faults from propagating across replicas; (2) in-step fine-grained recovery that preserves intra-iteration progress and prevents gradient corruption; (3) versatile-workload policy that dynamically redistributes microbatch quotas across the survivors. The design is parallelism-agnostic, integrating directly ",
+    "link": "https://arxiv.org/abs/2605.11215",
+    "context": "Title: ReCoVer: Resilient LLM Pre-Training System via Fault-Tolerant Collective and Versatile Workload\nAbstract: arXiv:2605.11215v3 Announce Type: replace-cross  Abstract: Pre-training large language models on massive GPU clusters has made hardware faults routine rather than rare, driving the need for resilient training systems. Yet existing frameworks either focus on specific parallelism schemes or risk drifting away from a failure-free training trajectory. We propose ReCoVer, a resilient LLM pre-training system that upholds a single invariant: each iteration keeps the number of microbatches constant, ensuring per-iteration gradients remain stochastically equivalent to a failure-free run. The framework is organized as three decoupled protocol layers: (1) Fault-tolerant collectives that isolate faults from propagating across replicas; (2) in-step fine-grained recovery that preserves intra-iteration progress and prevents gradient corruption; (3) versatile-workload policy that dynamically redistributes microbatch quotas across the survivors. The design is parallelism-agnostic, integrating directly ",
+    "path": "papers/26/05/2605.11215.json",
+    "total_tokens": 1359,
+    "translated_title": "ReCoVer：基于容错集合通信与多功能工作负载的弹性大语言模型预训练系统",
+    "pending": [
+        "translated_abstract",
+        "tldr"
+    ]
+}

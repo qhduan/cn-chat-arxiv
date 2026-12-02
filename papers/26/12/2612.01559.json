@@ -1,0 +1,12 @@
+{
+    "title": "The construction premium",
+    "abstract": "arXiv:2612.01559v1 Announce Type: new  Abstract: Factors that sort on the same characteristic earn different alphas, depending on how they are constructed. Across 23,040 specifications of each of 170 characteristics, a Bayesian hierarchical model separates the alpha of a characteristic from the construction premium of each choice. Out of sample, the factors with the largest construction premium earn a CAPM alpha 3.5% per year higher than those with the smallest, with a Sharpe ratio of 1.56. The factors earn this construction premium in microcaps and through frequent trades. Trading costs absorb the premium from microcaps, and the premium from frequent trades when the characteristic changes fast.",
+    "link": "https://arxiv.org/abs/2612.01559",
+    "context": "Title: The construction premium\nAbstract: arXiv:2612.01559v1 Announce Type: new  Abstract: Factors that sort on the same characteristic earn different alphas, depending on how they are constructed. Across 23,040 specifications of each of 170 characteristics, a Bayesian hierarchical model separates the alpha of a characteristic from the construction premium of each choice. Out of sample, the factors with the largest construction premium earn a CAPM alpha 3.5% per year higher than those with the smallest, with a Sharpe ratio of 1.56. The factors earn this construction premium in microcaps and through frequent trades. Trading costs absorb the premium from microcaps, and the premium from frequent trades when the characteristic changes fast.",
+    "path": "papers/26/12/2612.01559.json",
+    "total_tokens": 1007,
+    "translated_title": "构建溢价",
+    "translated_abstract": "基于相同特征进行排序的因子，其获得的alpha会因构建方式的不同而有所差异。通过对170个特征各23,040种设定的分析，贝叶斯层次模型将特征本身的alpha与每个构建选择所带来的构建溢价分离开来。在样本外，构建溢价最大的因子每年获得的CAPM alpha比构建溢价最小的因子高出3.5%，夏普比率达1.56。这些因子在小市值股票中以及通过频繁交易获得这种构建溢价。交易成本会吸收来自小市值股票的溢价，并且当特征变化较快时，也会吸收来自频繁交易的溢价。",
+    "tldr": "本文提出贝叶斯层次模型首次分离出因子的“构建溢价”——即基于相同特征但不同构建方式所产生的alpha差异，发现样本外构建溢价最大的因子每年CAPM alpha高出3.5%，但该溢价会被交易成本吸收。",
+    "en_tdlr": "This paper introduces a Bayesian hierarchical model to isolate a \"construction premium\" — the alpha difference arising from how factors built on the same characteristic are constructed — showing that out-of-sample factors with the largest premium earn 3.5% higher annual CAPM alpha, though trading costs absorb much of it."
+}

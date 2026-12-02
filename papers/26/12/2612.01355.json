@@ -1,0 +1,12 @@
+{
+    "title": "Betweenness-based comparability and dictatorship: Two-agent case",
+    "abstract": "arXiv:2612.01355v1 Announce Type: new  Abstract: We study preference aggregation when agents compare social orderings based on betweenness (Grandmont, 1978). Our main theorem establishes that a comparability condition combined with unanimity implies dictatorship when the number of agents is two.",
+    "link": "https://arxiv.org/abs/2612.01355",
+    "context": "Title: Betweenness-based comparability and dictatorship: Two-agent case\nAbstract: arXiv:2612.01355v1 Announce Type: new  Abstract: We study preference aggregation when agents compare social orderings based on betweenness (Grandmont, 1978). Our main theorem establishes that a comparability condition combined with unanimity implies dictatorship when the number of agents is two.",
+    "path": "papers/26/12/2612.01355.json",
+    "total_tokens": 558,
+    "translated_title": "基于中间性的可比性与独裁：双主体情形",
+    "translated_abstract": "我们研究当主体基于中间性（Grandmont, 1978）来比较社会排序时的偏好聚合问题。我们的主要定理表明，当主体数量为两个时，可比性条件与一致性相结合会推出独裁性。",
+    "tldr": "该论文证明了在只有两个主体的情形下，基于中间性的可比性条件与一致性原则相结合必然导致独裁。",
+    "en_tdlr": "This paper proves that in the two-agent case, a betweenness-based comparability condition combined with unanimity implies dictatorship."
+}

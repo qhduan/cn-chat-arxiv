@@ -1,0 +1,13 @@
+{
+    "title": "Yuanbao-Reranker v1.5: Joint Pruning of FFN Width, Attention Heads, and Layer",
+    "abstract": "arXiv:2612.01429v1 Announce Type: new  Abstract: Decoder-based rerankers are accurate but costly per candidate. Yuanbao-Reranker v1.5 combines activation--weight FFN-channel selection, optional grouped-query-attention (GQA) group pruning, and ranking-aware recovery before truncating a decoder suffix. The exported models remain dense and retain the native scoring interface. Two checkpoints are released with 0.410B and 2.370B parameters, reaching five-panel mean nDCG@10 ($\\times100$) of 69.50 and 71.59. A 2.527B intermediate variant reaches 72.14, compared with 73.63 for the published v1 baseline, at 37.15\\% fewer parameters. Across ten joint targets from six source checkpoints spanning Qwen3, Qwen2, and Gemma, parameters decrease by 31.16--41.07\\% and analytical decoder FLOPs at 2,048 tokens by 39.35--49.25\\%, with Avg. decreases no greater than 2.06 points relative to the published baselines. These results assess pruning together with recovery training. Single-accelerator measurements ",
+    "link": "https://arxiv.org/abs/2612.01429",
+    "context": "Title: Yuanbao-Reranker v1.5: Joint Pruning of FFN Width, Attention Heads, and Layer\nAbstract: arXiv:2612.01429v1 Announce Type: new  Abstract: Decoder-based rerankers are accurate but costly per candidate. Yuanbao-Reranker v1.5 combines activation--weight FFN-channel selection, optional grouped-query-attention (GQA) group pruning, and ranking-aware recovery before truncating a decoder suffix. The exported models remain dense and retain the native scoring interface. Two checkpoints are released with 0.410B and 2.370B parameters, reaching five-panel mean nDCG@10 ($\\times100$) of 69.50 and 71.59. A 2.527B intermediate variant reaches 72.14, compared with 73.63 for the published v1 baseline, at 37.15\\% fewer parameters. Across ten joint targets from six source checkpoints spanning Qwen3, Qwen2, and Gemma, parameters decrease by 31.16--41.07\\% and analytical decoder FLOPs at 2,048 tokens by 39.35--49.25\\%, with Avg. decreases no greater than 2.06 points relative to the published baselines. These results assess pruning together with recovery training. Single-accelerator measurements ",
+    "path": "papers/26/12/2612.01429.json",
+    "total_tokens": 1950,
+    "translated_title": "Yuanbao-Reranker v1.5：FFN宽度、注意力头与层的联合剪枝",
+    "pending": [
+        "translated_abstract",
+        "tldr"
+    ]
+}

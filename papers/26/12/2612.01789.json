@@ -1,0 +1,12 @@
+{
+    "title": "Optimal Demand-Driven Budgets",
+    "abstract": "arXiv:2612.01789v1 Announce Type: new  Abstract: Non-market resources, such as grants and cash transfers, are often allocated via costly ordeals and noisy evaluation. The demand for such resources, i.e. the number of applicants bearing the ordeal, may be informative about the underlying economic state. We study how the available budget is optimally driven by demand. If the state is public, optimal budgets allow more lenient evaluation when the applicant population is more favorable. If the state is hidden, optimal budgets screen agents via their heterogeneous beliefs about the endogenous demand. In both cases, optimal budgets are super-proportional, i.e. the budget-per-applicant increases in aggregate demand.",
+    "link": "https://arxiv.org/abs/2612.01789",
+    "context": "Title: Optimal Demand-Driven Budgets\nAbstract: arXiv:2612.01789v1 Announce Type: new  Abstract: Non-market resources, such as grants and cash transfers, are often allocated via costly ordeals and noisy evaluation. The demand for such resources, i.e. the number of applicants bearing the ordeal, may be informative about the underlying economic state. We study how the available budget is optimally driven by demand. If the state is public, optimal budgets allow more lenient evaluation when the applicant population is more favorable. If the state is hidden, optimal budgets screen agents via their heterogeneous beliefs about the endogenous demand. In both cases, optimal budgets are super-proportional, i.e. the budget-per-applicant increases in aggregate demand.",
+    "path": "papers/26/12/2612.01789.json",
+    "total_tokens": 1262,
+    "translated_title": "最优的需求驱动预算",
+    "translated_abstract": "非市场资源（如补助金和现金转移支付）通常通过代价高昂的考验和带有噪声的评估来分配。对此类资源的需求——即承受考验的申请者数量——可能包含关于潜在经济状态的信息。我们研究可用预算如何被需求最优地驱动。当状态为公开时，若申请者群体状况更为有利，最优预算允许更宽松的评估。当状态为隐藏时，最优预算通过个体对内生需求的异质信念来筛选申请者。在两种情形下，最优预算均为超比例的，即人均预算随总需求的增加而增加。",
+    "tldr": "本文研究非市场资源预算的最优分配，证明最优预算是超比例的——人均预算随总需求增加而上升，并在状态公开时随申请者群体状况调整评估宽松度，在状态隐藏时利用申请人对内生需求的异质信念进行筛选。",
+    "en_tdlr": "This paper shows that optimal demand-driven budgets for non-market resources are super-proportional—budget-per-applicant increases with aggregate demand—using more lenient evaluation when the applicant pool is favorable (public state) and screening applicants via their heterogeneous beliefs about endogenous demand (hidden state)."
+}

@@ -1,0 +1,12 @@
+{
+    "title": "Vertical Assignment with Costly Verification",
+    "abstract": "arXiv:2612.01204v1 Announce Type: new  Abstract: A principal assigns items of different qualities to agents whose values are private and costly to verify. We characterize optimal assignment and checking rules using agent-specific mean-preserving scores. With heterogeneous qualities, optimality can require a lottery between agents with different reports, and requiring ex post incentive compatibility (EPIC) can reduce welfare relative to Bayesian incentives (BIC). For i.i.d. binary values and a common checking cost, we give an explicit optimal mechanism for every quality vector. Improving basic quality can raise or lower expected checks, and expanding basic coverage can first raise and then lower them.",
+    "link": "https://arxiv.org/abs/2612.01204",
+    "context": "Title: Vertical Assignment with Costly Verification\nAbstract: arXiv:2612.01204v1 Announce Type: new  Abstract: A principal assigns items of different qualities to agents whose values are private and costly to verify. We characterize optimal assignment and checking rules using agent-specific mean-preserving scores. With heterogeneous qualities, optimality can require a lottery between agents with different reports, and requiring ex post incentive compatibility (EPIC) can reduce welfare relative to Bayesian incentives (BIC). For i.i.d. binary values and a common checking cost, we give an explicit optimal mechanism for every quality vector. Improving basic quality can raise or lower expected checks, and expanding basic coverage can first raise and then lower them.",
+    "path": "papers/26/12/2612.01204.json",
+    "total_tokens": 1072,
+    "translated_title": "带有昂贵验证的纵向分配",
+    "translated_abstract": "委托人将不同质量的物品分配给价值为私人信息且验证成本高昂的代理人。我们利用针对特定代理人的保均值评分来刻画最优分配与核查规则。在质量异质的情形下，最优机制可能要求在提交不同报告的代理人之间进行随机抽奖（彩票式分配），并且相对于贝叶斯激励兼容（BIC），要求事后激励兼容（EPIC）可能会降低福利。对于独立同分布的二元取值以及共同的核查成本，我们针对每一个质量向量都给出了显式的最优机制。提高基础质量可能增加或减少期望核查次数，而扩大基础覆盖范围则可能先增加后减少期望核查次数。",
+    "tldr": "本文刻画了验证成本高昂时委托人向代理人分配不同质量物品的最优分配与核查规则，发现最优机制可能需要在不同报告的代理人之间进行随机抽奖，且事后激励兼容（EPIC）要求相较于贝叶斯激励兼容（BIC）可能降低福利。",
+    "en_tdlr": "This paper characterizes optimal assignment and checking rules for allocating items of different qualities when verification is costly, showing that lotteries between agents with different reports can be optimal and that requiring ex post incentive compatibility may reduce welfare relative to Bayesian incentive compatibility."
+}

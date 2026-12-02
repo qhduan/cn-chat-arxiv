@@ -1,0 +1,12 @@
+{
+    "title": "The Economic Depreciation of Artificial Intelligence Capital",
+    "abstract": "arXiv:2601.12339v2 Announce Type: replace  Abstract: A trained model does not wear out, yet its revenue share collapses within months. With weekly data on every model version sold on a major inference marketplace, we measure the depreciation of AI model capital. A frontier version's revenue share halves within twelve weeks, 96 percent a year, newer rival versions take four fifths of the lost share, and the estimated demand system predicts its rate. Developers retire versions after sixteen months, when little value remains, so schedules based on service lives or hardware lives understate depreciation several-fold. Net investment in versions is a seventh to a quarter of gross investment.",
+    "link": "https://arxiv.org/abs/2601.12339",
+    "context": "Title: The Economic Depreciation of Artificial Intelligence Capital\nAbstract: arXiv:2601.12339v2 Announce Type: replace  Abstract: A trained model does not wear out, yet its revenue share collapses within months. With weekly data on every model version sold on a major inference marketplace, we measure the depreciation of AI model capital. A frontier version's revenue share halves within twelve weeks, 96 percent a year, newer rival versions take four fifths of the lost share, and the estimated demand system predicts its rate. Developers retire versions after sixteen months, when little value remains, so schedules based on service lives or hardware lives understate depreciation several-fold. Net investment in versions is a seventh to a quarter of gross investment.",
+    "path": "papers/26/01/2601.12339.json",
+    "total_tokens": 959,
+    "translated_title": "人工智能资本的经济折旧",
+    "translated_abstract": "一个训练好的模型并不会磨损，但其收入份额却在数月内崩塌。利用某大型推理市场上每个在售模型版本的周度数据，我们测算了AI模型资本的折旧。一个前沿版本的收入份额在十二周内减半，一年内下降96%，其中五分之四的损失份额被更新的竞争版本夺走，且估计出的需求系统能够预测这一折旧速度。开发者在十六个月后将版本退役，届时其价值已所剩无几，因此基于使用寿命或硬件寿命的折旧表会低估折旧率数倍。模型版本的净投资仅为总投资的七分之一到四分之一。",
+    "tldr": "该研究首次利用推理市场的周度数据测算出AI模型资本的经济折旧速度极快——前沿模型收入份额一年内缩水96%——表明基于传统使用寿命或硬件寿命的折旧方法会低估AI资本贬值速度数倍。",
+    "en_tdlr": "Using weekly data from a major inference marketplace, this paper measures the extraordinarily rapid economic depreciation of AI model capital—frontier versions' revenue shares halve within twelve weeks and fall 96% a year—showing that conventional depreciation schedules understate AI capital's decline several-fold."
+}

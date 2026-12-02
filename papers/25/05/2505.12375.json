@@ -1,0 +1,12 @@
+{
+    "title": "Trustworthy Image Super-Resolution via Generative Pseudoinverse",
+    "abstract": "arXiv:2505.12375v2 Announce Type: replace-cross  Abstract: We consider the problem of trustworthy image restoration, taking the form of constrained sampling from the prior density. To this end, we develop generative models for the task of image super-resolution that respect the degradation process and that can be made asymptotically consistent with the low-resolution measurements, outperforming existing methods by a large margin in that respect.",
+    "link": "https://arxiv.org/abs/2505.12375",
+    "context": "Title: Trustworthy Image Super-Resolution via Generative Pseudoinverse\nAbstract: arXiv:2505.12375v2 Announce Type: replace-cross  Abstract: We consider the problem of trustworthy image restoration, taking the form of constrained sampling from the prior density. To this end, we develop generative models for the task of image super-resolution that respect the degradation process and that can be made asymptotically consistent with the low-resolution measurements, outperforming existing methods by a large margin in that respect.",
+    "path": "papers/25/05/2505.12375.json",
+    "total_tokens": 749,
+    "translated_title": "基于生成式伪逆的可信图像超分辨率",
+    "translated_abstract": "我们研究可信图像恢复问题，该问题可以表述为从先验密度中进行约束采样的形式。为此，我们针对图像超分辨率任务开发了生成模型，这些模型遵循图像退化过程，并且能够实现与低分辨率测量的渐近一致性，在这方面大幅超越了现有方法。",
+    "tldr": "该论文提出基于生成式伪逆的可信图像超分辨率方法，将图像恢复建模为从先验密度的约束采样，其生成模型遵循退化过程并与低分辨率测量渐近一致，在此方面大幅超越现有方法。",
+    "en_tdlr": "This paper proposes a trustworthy image super-resolution method via generative pseudoinverse, formulating image restoration as constrained sampling from the prior density, with generative models that respect the degradation process and achieve asymptotic consistency with low-resolution measurements, significantly outperforming existing methods."
+}

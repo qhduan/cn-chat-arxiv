@@ -4,6 +4,9 @@
     "link": "http://arxiv.org/abs/2306.03934",
     "context": "Title: Accurate Fine-Grained Segmentation of Human Anatomy in Radiographs via Volumetric Pseudo-Labeling. (arXiv:2306.03934v1 [eess.IV])\nAbstract: Purpose: Interpreting chest radiographs (CXR) remains challenging due to the ambiguity of overlapping structures such as the lungs, heart, and bones. To address this issue, we propose a novel method for extracting fine-grained anatomical structures in CXR using pseudo-labeling of three-dimensional computed tomography (CT) scans.  Methods: We created a large-scale dataset of 10,021 thoracic CTs with 157 labels and applied an ensemble of 3D anatomy segmentation models to extract anatomical pseudo-labels. These labels were projected onto a two-dimensional plane, similar to the CXR, allowing the training of detailed semantic segmentation models for CXR without any manual annotation effort.  Results: Our resulting segmentation models demonstrated remarkable performance on CXR, with a high average model-annotator agreement between two radiologists with mIoU scores of 0.93 and 0.85 for frontal and lateral anatomy, while inter-annotator agreement remained at 0.95 and 0.83 mIoU. Our anatomical ",
     "path": "papers/23/06/2306.03934.json",
-    "total_tokens": 1039,
-    "tldr": "本文提出了一种新方法，使用三维计算机断层扫描的伪标注提取 CXR 中精细解剖结构，训练详细的语义分割模型，从而解决了 CXR 解读中的挑战性问题。"
+    "total_tokens": 1270,
+    "tldr": "通过对10,021例胸部CT进行3D分割并将所得伪标签投影到二维平面，实现了无需任何人工标注的高精度胸片细粒度解剖结构分割。",
+    "translated_title": "通过体积伪标签实现X光影像中人体解剖结构的精确细粒度分割",
+    "translated_abstract": "目的：由于肺部、心脏和骨骼等重叠结构的模糊性，解读胸片（CXR）仍然具有挑战性。为解决这一问题，我们提出了一种新方法，利用三维计算机断层扫描（CT）的伪标注来提取胸片中的细粒度解剖结构。方法：我们创建了一个包含10,021例胸部CT、157个标签的大规模数据集，并应用3D解剖分割模型集成来提取解剖伪标签。这些标签被投影到与胸片类似的二维平面上，从而无需任何人工标注即可训练详细的胸片语义分割模型。结果：所得的分割模型在胸片上表现出色，与两位放射科医生的平均模型-标注者一致性很高，正位和侧位解剖结构的mIoU分数分别为0.93和0.85，而标注者之间的一致性保持在0.95和0.83 mIoU。",
+    "en_tdlr": "Achieving accurate fine-grained segmentation of human anatomy in chest radiographs without any manual annotation by projecting pseudo-labels generated from 3D segmentation of 10,021 thoracic CT scans onto 2D X-ray images."
 }

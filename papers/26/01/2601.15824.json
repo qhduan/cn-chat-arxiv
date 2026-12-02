@@ -1,0 +1,12 @@
+{
+    "title": "Introducing the Generative Application Firewall (GAF)",
+    "abstract": "arXiv:2601.15824v3 Announce Type: replace-cross  Abstract: This paper introduces the Generative Application Firewall (GAF), a new architectural layer for securing LLM applications. Existing defenses -- prompt filters, guardrails, and data-masking -- remain fragmented; GAF unifies them into a single enforcement point, much like a WAF coordinates defenses for web traffic, while also covering autonomous agents and their tool interactions.",
+    "link": "https://arxiv.org/abs/2601.15824",
+    "context": "Title: Introducing the Generative Application Firewall (GAF)\nAbstract: arXiv:2601.15824v3 Announce Type: replace-cross  Abstract: This paper introduces the Generative Application Firewall (GAF), a new architectural layer for securing LLM applications. Existing defenses -- prompt filters, guardrails, and data-masking -- remain fragmented; GAF unifies them into a single enforcement point, much like a WAF coordinates defenses for web traffic, while also covering autonomous agents and their tool interactions.",
+    "path": "papers/26/01/2601.15824.json",
+    "total_tokens": 779,
+    "translated_title": "生成式应用防火墙（GAF）简介",
+    "translated_abstract": "本文介绍了生成式应用防火墙（GAF），这是一种用于保护大语言模型（LLM）应用安全的新型架构层。现有的防御手段——提示词过滤器、护栏机制和数据脱敏——仍然各自分散；GAF 将这些手段统一到单一执行点，就像 WAF（Web应用防火墙）为网页流量协调防御一样，同时还覆盖了自主智能体及其工具交互的安全防护。",
+    "tldr": "本文提出生成式应用防火墙（GAF），将分散的 LLM 安全防御手段统一到单一执行点，如同 WAF 保护网页流量一样保护 LLM 应用及自主智能体的工具交互。",
+    "en_tdlr": "This paper introduces the Generative Application Firewall (GAF), a new architectural layer that unifies fragmented LLM defenses into a single enforcement point, analogous to a WAF for web traffic, while also securing autonomous agents and their tool interactions."
+}

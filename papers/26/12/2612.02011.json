@@ -1,0 +1,12 @@
+{
+    "title": "Where Modal Logic Meets Machine Learning: Graph Neural Networks",
+    "abstract": "arXiv:2612.02011v1 Announce Type: new  Abstract: Graph neural networks (GNNs) are a popular graph learning model whose expressive power is closely linked to that of modal logic. In this survey, we provide an overview of the known connections between GNNs and modal logic. We cover expressive power, static analysis, verification, explanation, graph transformers, as well as expressive extensions that take GNNs beyond the Weisfeiler-Leman barrier.",
+    "link": "https://arxiv.org/abs/2612.02011",
+    "context": "Title: Where Modal Logic Meets Machine Learning: Graph Neural Networks\nAbstract: arXiv:2612.02011v1 Announce Type: new  Abstract: Graph neural networks (GNNs) are a popular graph learning model whose expressive power is closely linked to that of modal logic. In this survey, we provide an overview of the known connections between GNNs and modal logic. We cover expressive power, static analysis, verification, explanation, graph transformers, as well as expressive extensions that take GNNs beyond the Weisfeiler-Leman barrier.",
+    "path": "papers/26/12/2612.02011.json",
+    "total_tokens": 825,
+    "translated_title": "当模态逻辑遇上机器学习：图神经网络",
+    "translated_abstract": "图神经网络（GNNs）是一类流行的图学习模型，其表达能力与模态逻辑的表达能力密切相关。在本综述中，我们概述了图神经网络与模态逻辑之间已知的多项关联，涵盖表达能力、静态分析、验证、解释、图Transformer，以及使图神经网络突破Weisfeiler-Leman界限的表达能力扩展。",
+    "tldr": "本综述系统梳理了图神经网络与模态逻辑之间的已知关联，涵盖表达能力、静态分析、验证、解释、图Transformer，以及突破Weisfeiler-Leman界限的扩展方法。",
+    "en_tdlr": "This survey provides a comprehensive overview of the known connections between graph neural networks and modal logic, covering expressive power, static analysis, verification, explanation, graph transformers, and extensions beyond the Weisfeiler-Leman barrier."
+}

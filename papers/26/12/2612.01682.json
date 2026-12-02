@@ -1,0 +1,12 @@
+{
+    "title": "A Hands-On Introduction to Modern Decoder-Only Transformers",
+    "abstract": "arXiv:2612.01682v1 Announce Type: new  Abstract: We follow one message through a modern decoder-only Transformer, from byte-level subword tokenization to autoregressive generation and next-token training. Equations and tensor shapes connect learned embeddings, causal self-attention with pre-normalization and rotary position embeddings (RoPE), SwiGLU feed-forward networks, and a tied vocabulary head to a single-file PyTorch implementation. The 370,848-parameter model can be trained on a CPU. Tests check individual operations, and a small synthetic corpus exercises the full training-to-generation path. We compare the miniature model with documented architectures and explain how caching, batching, and attention kernels affect computation and memory.",
+    "link": "https://arxiv.org/abs/2612.01682",
+    "context": "Title: A Hands-On Introduction to Modern Decoder-Only Transformers\nAbstract: arXiv:2612.01682v1 Announce Type: new  Abstract: We follow one message through a modern decoder-only Transformer, from byte-level subword tokenization to autoregressive generation and next-token training. Equations and tensor shapes connect learned embeddings, causal self-attention with pre-normalization and rotary position embeddings (RoPE), SwiGLU feed-forward networks, and a tied vocabulary head to a single-file PyTorch implementation. The 370,848-parameter model can be trained on a CPU. Tests check individual operations, and a small synthetic corpus exercises the full training-to-generation path. We compare the miniature model with documented architectures and explain how caching, batching, and attention kernels affect computation and memory.",
+    "path": "papers/26/12/2612.01682.json",
+    "total_tokens": 993,
+    "translated_title": "现代仅解码器Transformer的动手实践入门",
+    "translated_abstract": "我们跟随一条消息穿越现代仅解码器Transformer的完整处理流程，从字节级子词分词到自回归生成和下一词元训练。论文通过方程和张量形状，将可学习嵌入、带预归一化和旋转位置嵌入的因果自注意力、SwiGLU前馈网络以及共享权重词汇表头部，与一个单文件PyTorch实现联系起来。这个370,848参数的微型模型可以在CPU上训练。测试用于验证各个独立操作，小型合成语料库则演练了完整的从训练到生成的路径。我们将该微型模型与已有的文档化架构进行了比较，并解释了缓存、批处理和注意力核如何影响计算与内存。",
+    "tldr": "本文通过追踪一条消息在现代仅解码器Transformer中的完整流程，结合方程、张量形状和可在CPU上训练的37万参数单文件PyTorch实现，提供了对现代大语言模型核心组件的实践入门讲解。",
+    "en_tdlr": "This paper offers a hands-on introduction to modern decoder-only Transformers by tracing one message through the full pipeline, connecting equations and tensor shapes to a single-file PyTorch implementation with a 370,848-parameter model trainable on CPU."
+}

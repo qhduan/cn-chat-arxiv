@@ -1,0 +1,11 @@
+{
+    "title": "Jointly Exchangeable Collective Risk Models: Interaction, Structure, and Limit Theorems",
+    "abstract": "arXiv:2504.06287v3 Announce Type: replace  Abstract: We introduce a framework for systemic risk modeling in insurance portfolios using jointly exchangeable arrays, extending classical collective risk models to account for interactions. The Aldous-Hoover-Kallenberg representation characterizes joint exchangeability, a more general probabilistic symmetry than de Finetti's exchangeability. We establish central limit theorems that asymptotically capture total portfolio losses, providing a theoretical foundation for approximations in large portfolios and over long time horizons. These approximations are validated through simulation-based numerical experiments. Additionally, we analyze the impact of dependence on portfolio loss distributions, with a particular focus on tail behavior.",
+    "link": "https://arxiv.org/abs/2504.06287",
+    "context": "Title: Jointly Exchangeable Collective Risk Models: Interaction, Structure, and Limit Theorems\nAbstract: arXiv:2504.06287v3 Announce Type: replace  Abstract: We introduce a framework for systemic risk modeling in insurance portfolios using jointly exchangeable arrays, extending classical collective risk models to account for interactions. The Aldous-Hoover-Kallenberg representation characterizes joint exchangeability, a more general probabilistic symmetry than de Finetti's exchangeability. We establish central limit theorems that asymptotically capture total portfolio losses, providing a theoretical foundation for approximations in large portfolios and over long time horizons. These approximations are validated through simulation-based numerical experiments. Additionally, we analyze the impact of dependence on portfolio loss distributions, with a particular focus on tail behavior.",
+    "path": "papers/25/04/2504.06287.json",
+    "total_tokens": 950,
+    "translated_title": "联合可交换集体风险模型：交互、结构与极限定理",
+    "translated_abstract": "我们引入了一个基于联合可交换阵列的保险组合系统性风险建模框架，将经典的集体风险模型扩展以考虑交互作用。Aldous-Hoover-Kallenberg表示定理刻画了联合可交换性，这是一种比de Finetti可交换性更一般的概率对称性。我们建立了渐近刻画组合总损失的中心极限定理，为大型组合和长时间范围内的近似提供了理论基础。这些近似方法通过基于模拟的数值实验得到验证。此外，我们分析了相依性对组合损失分布的影响，并特别关注尾部行为。",
+    "tldr": "本文提出基于联合可交换阵列的保险组合系统性风险建模新框架，通过中心极限定理刻画组合总损失的渐近行为，并揭示相依性对损失分布尾部的影响。"
+}

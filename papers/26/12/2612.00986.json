@@ -1,0 +1,12 @@
+{
+    "title": "The instance-dependent price of certified Lipschitz optimization",
+    "abstract": "arXiv:2612.00986v1 Announce Type: cross  Abstract: We determine, instance by instance, how many evaluations are needed to certify an $\\varepsilon$-maximizer of a function $f$ on $[0,1]^d$ with a known Lipschitz bound $L$. Without noise and with $\\mathrm{Lip}(f)2$, the value $T^\\ast_\\varepsilon(f)$ of a sampling game; $T^\\ast_\\varepsilon(f)\\asymp\\sigma^2L^dJ_\\varepsilon$ if $\\mathrm{Lip}(f)(\\sigma^2L^dJ_\\varepsilon)\\to(d+1)(d+2)/2^d$ as $\\varepsilon\\to0$ when $f$ is continuously differentiable near its maximizers and these are interior. For small $\\varepsilon$, the condition $\\mathrm{Lip}(f)",
+    "link": "https://arxiv.org/abs/2612.00986",
+    "context": "Title: The instance-dependent price of certified Lipschitz optimization\nAbstract: arXiv:2612.00986v1 Announce Type: cross  Abstract: We determine, instance by instance, how many evaluations are needed to certify an $\\varepsilon$-maximizer of a function $f$ on $[0,1]^d$ with a known Lipschitz bound $L$. Without noise and with $\\mathrm{Lip}(f)2$, the value $T^\\ast_\\varepsilon(f)$ of a sampling game; $T^\\ast_\\varepsilon(f)\\asymp\\sigma^2L^dJ_\\varepsilon$ if $\\mathrm{Lip}(f)(\\sigma^2L^dJ_\\varepsilon)\\to(d+1)(d+2)/2^d$ as $\\varepsilon\\to0$ when $f$ is continuously differentiable near its maximizers and these are interior. For small $\\varepsilon$, the condition $\\mathrm{Lip}(f)",
+    "path": "papers/26/12/2612.00986.json",
+    "total_tokens": 1852,
+    "translated_title": "认证式Lipschitz优化的逐实例代价",
+    "translated_abstract": "我们逐实例地确定：对于一个定义在 $[0,1]^d$ 上、具有已知 Lipschitz 界 $L$ 的函数 $f$，需要多少次函数求值才能认证其一个 $\\varepsilon$-最大化器。在无噪声且 $\\mathrm{Lip}(f)\\le L$ 的情形下，我们刻画了采样博弈的值 $T^\\ast_\\varepsilon(f)$；当 $\\mathrm{Lip}(f)\\le L$ 时，$T^\\ast_\\varepsilon(f)\\asymp\\sigma^2L^dJ_\\varepsilon$；当 $f$ 在其最大化子附近连续可微且这些最大化子为内点时，随着 $\\varepsilon\\to0$，相关比值趋于 $(d+1)(d+2)/2^d$。对于小的 $\\varepsilon$，条件 $\\mathrm{Lip}(f)\\le L$……（摘要原文在此处截断）",
+    "tldr": "该论文逐实例地精确刻画了在已知Lipschitz界下认证函数$\\varepsilon$-最大化子所需的最少采样次数，给出了无噪声与含噪声情形下采样博弈的值及其随$\\varepsilon\\to0$的渐近常数。",
+    "en_tdlr": "This paper precisely characterizes, instance by instance, the minimum number of function evaluations needed to certify an ε-maximizer of a Lipschitz function, providing the exact sampling game values and their asymptotic constants as ε→0 in both noiseless and noisy settings."
+}
