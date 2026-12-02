@@ -4,10 +4,9 @@
     "link": "https://arxiv.org/abs/2605.11215",
     "context": "Title: ReCoVer: Resilient LLM Pre-Training System via Fault-Tolerant Collective and Versatile Workload\nAbstract: arXiv:2605.11215v3 Announce Type: replace-cross  Abstract: Pre-training large language models on massive GPU clusters has made hardware faults routine rather than rare, driving the need for resilient training systems. Yet existing frameworks either focus on specific parallelism schemes or risk drifting away from a failure-free training trajectory. We propose ReCoVer, a resilient LLM pre-training system that upholds a single invariant: each iteration keeps the number of microbatches constant, ensuring per-iteration gradients remain stochastically equivalent to a failure-free run. The framework is organized as three decoupled protocol layers: (1) Fault-tolerant collectives that isolate faults from propagating across replicas; (2) in-step fine-grained recovery that preserves intra-iteration progress and prevents gradient corruption; (3) versatile-workload policy that dynamically redistributes microbatch quotas across the survivors. The design is parallelism-agnostic, integrating directly ",
     "path": "papers/26/05/2605.11215.json",
-    "total_tokens": 1359,
-    "translated_title": "ReCoVer：基于容错集合通信与多功能工作负载的弹性大语言模型预训练系统",
-    "pending": [
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1249,
+    "translated_title": "ReCoVer：基于容错集合通信与灵活工作负载的弹性大语言模型预训练系统",
+    "translated_abstract": "在大规模GPU集群上预训练大语言模型已使硬件故障成为常态而非罕见事件，这催生了对弹性训练系统的需求。然而，现有框架要么只针对特定的并行方案，要么存在偏离无故障训练轨迹的风险。我们提出ReCoVer，一个弹性大语言模型预训练系统，它维持单一不变量：每次迭代保持微批次数量恒定，从而确保每次迭代的梯度在随机意义上与无故障运行等价。该框架由三个解耦的协议层组成：（1）容错集合通信，隔离故障以防止其在副本间传播；（2）步内细粒度恢复，保留迭代内的进度并防止梯度损坏；（3）灵活工作负载策略，在幸存节点之间动态重新分配微批次配额。该设计与并行方式无关，可直接集成……",
+    "tldr": "ReCoVer通过保持每次迭代微批次数恒定这一不变量，并结合容错集合通信、步内细粒度恢复与动态工作负载再分配三层解耦协议，实现了与并行方式无关的弹性大语言模型预训练，保证训练结果与无故障运行随机等价。",
+    "en_tdlr": "ReCoVer is a parallelism-agnostic resilient LLM pre-training system that keeps per-iteration gradients stochastically equivalent to failure-free runs via a single invariant—constant microbatch counts—through three decoupled layers: fault-tolerant collectives, in-step fine-grained recovery, and versatile workload redistribution."
 }

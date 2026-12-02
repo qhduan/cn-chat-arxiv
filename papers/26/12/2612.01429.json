@@ -4,10 +4,9 @@
     "link": "https://arxiv.org/abs/2612.01429",
     "context": "Title: Yuanbao-Reranker v1.5: Joint Pruning of FFN Width, Attention Heads, and Layer\nAbstract: arXiv:2612.01429v1 Announce Type: new  Abstract: Decoder-based rerankers are accurate but costly per candidate. Yuanbao-Reranker v1.5 combines activation--weight FFN-channel selection, optional grouped-query-attention (GQA) group pruning, and ranking-aware recovery before truncating a decoder suffix. The exported models remain dense and retain the native scoring interface. Two checkpoints are released with 0.410B and 2.370B parameters, reaching five-panel mean nDCG@10 ($\\times100$) of 69.50 and 71.59. A 2.527B intermediate variant reaches 72.14, compared with 73.63 for the published v1 baseline, at 37.15\\% fewer parameters. Across ten joint targets from six source checkpoints spanning Qwen3, Qwen2, and Gemma, parameters decrease by 31.16--41.07\\% and analytical decoder FLOPs at 2,048 tokens by 39.35--49.25\\%, with Avg. decreases no greater than 2.06 points relative to the published baselines. These results assess pruning together with recovery training. Single-accelerator measurements ",
     "path": "papers/26/12/2612.01429.json",
-    "total_tokens": 1950,
+    "total_tokens": 1603,
     "translated_title": "Yuanbao-Reranker v1.5：FFN宽度、注意力头与层的联合剪枝",
-    "pending": [
-        "translated_abstract",
-        "tldr"
-    ]
+    "translated_abstract": "基于解码器的重排序模型虽然精度高，但每个候选项的计算成本很高。Yuanbao-Reranker v1.5 在截断解码器后缀之前，结合了激活-权重FFN通道选择、可选的分组查询注意力（GQA）组剪枝以及排序感知的恢复训练。导出的模型保持稠密结构，并保留原生的打分接口。本次发布了两个参数量分别为0.410B和2.370B的检查点，五面板平均nDCG@10（×100）分别达到69.50和71.59。一个2.527B的中间版本达到72.14，而已发布的v1基线为73.63，但参数量减少了37.15%。在跨越Qwen3、Qwen2和Gemma三个系列的六个源检查点的十个联合剪枝目标上，参数量减少31.16–41.07%，在2,048个token下的解析解码器FLOPs减少39.35–49.25%，相对于已发布基线，平均指标下降不超过2.06点。这些结果将剪枝与恢复训练相结合进行了评估。单加速器实测",
+    "tldr": "该论文提出Yuanbao-Reranker v1.5，通过联合剪枝FFN通道宽度、注意力头（含GQA组）与解码器层，并结合排序感知的恢复训练，在保持重排序精度几乎不变的前提下，将参数量减少31–41%、解码器FLOPs减少39–49%。",
+    "en_tdlr": "Yuanbao-Reranker v1.5 jointly prunes FFN channels, attention heads/GQA groups, and decoder layers with ranking-aware recovery training, cutting parameters by 31-41% and decoder FLOPs by 39-49% while keeping ranking accuracy within 2.06 points of the published baselines."
 }
