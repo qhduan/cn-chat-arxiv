@@ -1,0 +1,12 @@
+{
+    "title": "Augmenting Fisher's decision tree",
+    "abstract": "arXiv:2612.02905v1 Announce Type: cross  Abstract: Fisher's decision tree is altered to explicitly handle singular matrices by using a least squares direction and its residual. Numerical testing shows a statistically significant improvement. An extension to multiple classes is proposed and shown   to be effective.",
+    "link": "https://arxiv.org/abs/2612.02905",
+    "context": "Title: Augmenting Fisher's decision tree\nAbstract: arXiv:2612.02905v1 Announce Type: cross  Abstract: Fisher's decision tree is altered to explicitly handle singular matrices by using a least squares direction and its residual. Numerical testing shows a statistically significant improvement. An extension to multiple classes is proposed and shown   to be effective.",
+    "path": "papers/26/12/2612.02905.json",
+    "total_tokens": 588,
+    "translated_title": "增强费希尔决策树",
+    "translated_abstract": "通过使用最小二乘方向及其残差，对费希尔决策树进行了改进，使其能够显式地处理奇异矩阵。数值测试表明该改进具有统计学显著的效果提升。此外，论文还提出了向多类别问题的扩展方法，并证明了其有效性。",
+    "tldr": "通过最小二乘方向及其残差改进费希尔决策树以显式处理奇异矩阵，取得了统计学显著的效果提升，并将该方法扩展至多类别问题。",
+    "en_tdlr": "This paper modifies Fisher's decision tree to explicitly handle singular matrices using a least squares direction and its residual, achieving statistically significant improvements, and extends the method to multi-class problems."
+}

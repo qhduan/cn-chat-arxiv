@@ -1,0 +1,12 @@
+{
+    "title": "Factor loadings are linear in the rank",
+    "abstract": "arXiv:2612.04009v1 Announce Type: new  Abstract: Factor portfolios are often built with weights that are linear in the rank of the stocks according to a characteristic. This is a convention, adopted for its robustness to outliers. We recall a measurement showing that it is also an empirical law. For large US stocks, the loadings on the factor associated with a characteristic are measured, with no assumption on their shape, by principal component analysis under constraint. For nine of fourteen characteristics, including all the strongest but one, they are linear in the rank. We propose an interpretation based on investors who sort stocks with no preferred quantile",
+    "link": "https://arxiv.org/abs/2612.04009",
+    "context": "Title: Factor loadings are linear in the rank\nAbstract: arXiv:2612.04009v1 Announce Type: new  Abstract: Factor portfolios are often built with weights that are linear in the rank of the stocks according to a characteristic. This is a convention, adopted for its robustness to outliers. We recall a measurement showing that it is also an empirical law. For large US stocks, the loadings on the factor associated with a characteristic are measured, with no assumption on their shape, by principal component analysis under constraint. For nine of fourteen characteristics, including all the strongest but one, they are linear in the rank. We propose an interpretation based on investors who sort stocks with no preferred quantile",
+    "path": "papers/26/12/2612.04009.json",
+    "total_tokens": 994,
+    "translated_title": "因子载荷在排序上呈线性",
+    "translated_abstract": "因子组合通常采用按股票特征排序呈线性关系的权重来构建。这是一种惯例，因其对异常值的稳健性而被采纳。我们回顾了一项测量，表明这同时也是一条经验规律。针对美国大型股票，通过带约束的主成分分析，在与某特征相关的因子上的载荷得以测量，且对其形状不做任何假设。在十四个特征中，有九个特征的因子载荷在排序上呈线性，其中包括除一个之外的所有最强特征。我们提出了一种基于投资者对股票排序时不偏好特定分位数的解释。",
+    "tldr": "论文发现按特征排序线性构建因子组合的惯例实际上是一条经验规律——对美股大市值股票，无形状假设的约束主成分分析测得十四个特征中有九个（包括几乎所有最强特征）的因子载荷在排序上呈线性，并提出可由投资者不偏好特定分位数的排序行为来解释。",
+    "en_tdlr": "This paper shows that building factor portfolios with rank-linear weights is not merely a robust convention but an empirical law: constrained PCA on large US stocks reveals that factor loadings are linear in the rank for nine of fourteen characteristics (including nearly all the strongest), explained by investors sorting stocks without a preferred quantile."
+}

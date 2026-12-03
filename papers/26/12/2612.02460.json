@@ -1,0 +1,12 @@
+{
+    "title": "Linked flows - accelerating flow matching using instantaneous transformations",
+    "abstract": "arXiv:2612.02460v1 Announce Type: new  Abstract: Flow matching boasts many advantages over traditional normalizing flows, but still requires expensive evaluations of differential equations for sample generation. We propose a novel framework called linked flow, which after an initial pre-training setup allows for fast and accurate one-step generation of new samples distributed like the original data, as well as density estimation. This is enabled by directly linking data and latent samples by solving a straightforward optimal transport problem. We present an implementation of the linked flow, showing that it outperforms traditional flow matching approaches both in speed and accuracy by at least an order of magnitude.",
+    "link": "https://arxiv.org/abs/2612.02460",
+    "context": "Title: Linked flows - accelerating flow matching using instantaneous transformations\nAbstract: arXiv:2612.02460v1 Announce Type: new  Abstract: Flow matching boasts many advantages over traditional normalizing flows, but still requires expensive evaluations of differential equations for sample generation. We propose a novel framework called linked flow, which after an initial pre-training setup allows for fast and accurate one-step generation of new samples distributed like the original data, as well as density estimation. This is enabled by directly linking data and latent samples by solving a straightforward optimal transport problem. We present an implementation of the linked flow, showing that it outperforms traditional flow matching approaches both in speed and accuracy by at least an order of magnitude.",
+    "path": "papers/26/12/2612.02460.json",
+    "total_tokens": 917,
+    "translated_title": "链接流——使用瞬时变换加速流匹配",
+    "translated_abstract": "流匹配相较于传统归一化流具有诸多优势，但在样本生成时仍需要对微分方程进行昂贵的求值。我们提出了一种名为“链接流”的新颖框架，在完成初始预训练设置后，该框架能够实现快速且准确的一步生成新样本，其分布与原始数据一致，同时还能进行密度估计。这是通过求解一个直接的最优传输问题，将数据样本与潜在样本直接链接起来实现的。我们展示了链接流的一种实现方式，结果表明其在速度和精度上均比传统流匹配方法至少提升一个数量级。",
+    "tldr": "提出链接流框架，通过求解直接的最优传输问题将数据与潜在样本直接链接，实现一步快速生成与密度估计，速度和精度均比传统流匹配方法至少提升一个数量级。",
+    "en_tdlr": "Proposes the linked flow framework, which directly links data and latent samples by solving a straightforward optimal transport problem, enabling fast and accurate one-step generation and density estimation that outperform traditional flow matching by at least an order of magnitude in both speed and accuracy."
+}

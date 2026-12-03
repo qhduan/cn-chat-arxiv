@@ -1,0 +1,12 @@
+{
+    "title": "Cross-modal Image Recommendation for News Articles by Multimodal Foundation Models-based Retrieval-Reranking",
+    "abstract": "arXiv:2612.03476v1 Announce Type: cross  Abstract: Retrieving relevant images for a given news article is challenging and can be considered a special version of the cross-modal retrieval problem. This notebook paper presents our solution for the MediaEval NewsImages 2025 benchmarking task. We propose a retrieval-reranking solution based on multimodal foundation models such as VLMs and multimodal LLMs, and utilizing multiple levels of textual granularity. We report the official results of our submitted runs and additional experiments we conducted internally to evaluate our runs.",
+    "link": "https://arxiv.org/abs/2612.03476",
+    "context": "Title: Cross-modal Image Recommendation for News Articles by Multimodal Foundation Models-based Retrieval-Reranking\nAbstract: arXiv:2612.03476v1 Announce Type: cross  Abstract: Retrieving relevant images for a given news article is challenging and can be considered a special version of the cross-modal retrieval problem. This notebook paper presents our solution for the MediaEval NewsImages 2025 benchmarking task. We propose a retrieval-reranking solution based on multimodal foundation models such as VLMs and multimodal LLMs, and utilizing multiple levels of textual granularity. We report the official results of our submitted runs and additional experiments we conducted internally to evaluate our runs.",
+    "path": "papers/26/12/2612.03476.json",
+    "total_tokens": 878,
+    "translated_title": "基于多模态基础模型的检索-重排序方法实现新闻文章的跨模态图像推荐",
+    "translated_abstract": "为给定的新闻文章检索相关图像是一项具有挑战性的任务，可以被视为跨模态检索问题的一种特殊形式。本 notebook 论文介绍了我们在 MediaEval NewsImages 2025 基准测试任务中的解决方案。我们提出了一种基于多模态基础模型（如视觉语言模型 VLM 和多模态大语言模型）的检索-重排序解决方案，并利用了多个层次的文本粒度。我们报告了所提交方案的官方评测结果，以及我们在内部开展的用于评估方案效果的额外实验。",
+    "tldr": "该论文针对新闻文章图像推荐任务，提出了一种基于视觉语言模型和多模态大语言模型等基础模型、并结合多层次文本粒度的检索-重排序方法。",
+    "en_tdlr": "This paper proposes a retrieval-reranking approach based on multimodal foundation models (VLMs and multimodal LLMs) with multiple levels of textual granularity for the task of image recommendation for news articles."
+}

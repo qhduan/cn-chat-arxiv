@@ -1,0 +1,12 @@
+{
+    "title": "Convolutional Neural Network-Driven Item Response Theory: Mechanisms for Accuracy Improvement in Computerized Adaptive Testing",
+    "abstract": "arXiv:2612.02461v1 Announce Type: new  Abstract: To address the limitations of traditional Item Response Theory (IRT) in Computerized Adaptive Testing (CAT), such as insufficient parameter estimation accuracy, poor adaptability to small-sample data, and lagging response to dynamic assessment, this study proposes a novel fusion framework integrating Convolutional Neural Networks (CNN) with IRT. This framework innovatively couples the powerful feature extraction capability of CNN with the psychometric theoretical advantages of IRT.",
+    "link": "https://arxiv.org/abs/2612.02461",
+    "context": "Title: Convolutional Neural Network-Driven Item Response Theory: Mechanisms for Accuracy Improvement in Computerized Adaptive Testing\nAbstract: arXiv:2612.02461v1 Announce Type: new  Abstract: To address the limitations of traditional Item Response Theory (IRT) in Computerized Adaptive Testing (CAT), such as insufficient parameter estimation accuracy, poor adaptability to small-sample data, and lagging response to dynamic assessment, this study proposes a novel fusion framework integrating Convolutional Neural Networks (CNN) with IRT. This framework innovatively couples the powerful feature extraction capability of CNN with the psychometric theoretical advantages of IRT.",
+    "path": "papers/26/12/2612.02461.json",
+    "total_tokens": 863,
+    "translated_title": "卷积神经网络驱动的项目反应理论：计算机化自适应测试中提升准确性的机制",
+    "translated_abstract": "针对传统项目反应理论（IRT）在计算机化自适应测试（CAT）中存在的局限性，如参数估计精度不足、对小样本数据的适应性差以及对动态评估响应滞后等问题，本研究提出了一种将卷积神经网络（CNN）与IRT相融合的新型框架。该框架创新性地将CNN强大的特征提取能力与IRT的心理测量理论优势相结合。",
+    "tldr": "该论文提出一种将卷积神经网络（CNN）与项目反应理论（IRT）创新融合的新框架，利用CNN强大的特征提取能力弥补传统IRT在参数估计精度、小样本适应性和动态评估响应方面的不足，从而提升计算机化自适应测试的准确性。",
+    "en_tdlr": "This paper proposes a novel fusion framework integrating Convolutional Neural Networks (CNN) with Item Response Theory (IRT), leveraging CNN's powerful feature extraction capability to overcome traditional IRT's limitations in parameter estimation accuracy, small-sample adaptability, and dynamic assessment responsiveness, thereby improving accuracy in Computerized Adaptive Testing."
+}

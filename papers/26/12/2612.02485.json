@@ -1,0 +1,11 @@
+{
+    "title": "The Gelfand Width of the ReLU Atomic Norm Ball in $L^2$",
+    "abstract": "arXiv:2612.02485v1 Announce Type: cross  Abstract: We show that the Gelfand width from the title satisfies $d^m \\lesssim_d m^{-\\left(\\frac 12 + \\frac{3}{2d}\\right)} $. The previous upper bound was $d^m \\lesssim_d \\min\\!\\big\\{ m^{ -\\left(\\frac 14 + \\frac{3}{8d+12}\\right) } \\mathrm{polylog}_d(m) ,\\, m^{-\\frac{3}{2d}} \\big\\}\\! $ and the lower bound was $d^m \\gtrsim_d m^{-\\left(\\frac 12 + \\frac{3}{2d}\\right)} $. Thus, the upper bound proven in this note is optimal, answering a significant open question in the approximation theory of neural networks.",
+    "link": "https://arxiv.org/abs/2612.02485",
+    "context": "Title: The Gelfand Width of the ReLU Atomic Norm Ball in $L^2$\nAbstract: arXiv:2612.02485v1 Announce Type: cross  Abstract: We show that the Gelfand width from the title satisfies $d^m \\lesssim_d m^{-\\left(\\frac 12 + \\frac{3}{2d}\\right)} $. The previous upper bound was $d^m \\lesssim_d \\min\\!\\big\\{ m^{ -\\left(\\frac 14 + \\frac{3}{8d+12}\\right) } \\mathrm{polylog}_d(m) ,\\, m^{-\\frac{3}{2d}} \\big\\}\\! $ and the lower bound was $d^m \\gtrsim_d m^{-\\left(\\frac 12 + \\frac{3}{2d}\\right)} $. Thus, the upper bound proven in this note is optimal, answering a significant open question in the approximation theory of neural networks.",
+    "path": "papers/26/12/2612.02485.json",
+    "total_tokens": 1229,
+    "translated_title": "$L^2$ 空间中 ReLU 原子范数球的 Gelfand 宽度",
+    "translated_abstract": "我们证明了标题中所述的 Gelfand 宽度满足 $d^m \\lesssim_d m^{-\\left(\\frac 12 + \\frac{3}{2d}\\right)}$。此前的上界为 $d^m \\lesssim_d \\min\\!\\big\\{ m^{ -\\left(\\frac 14 + \\frac{3}{8d+12}\\right) } \\mathrm{polylog}_d(m) ,\\, m^{-\\frac{3}{2d}} \\big\\}$，而下界为 $d^m \\gtrsim_d m^{-\\left(\\frac 12 + \\frac{3}{2d}\\right)}$。因此，本文所证明的上界是最优的，回答了神经网络逼近理论中一个重要的公开问题。",
+    "tldr": "本文证明了 $L^2$ 空间中 ReLU 原子范数球 Gelfand 宽度的最优上界 $m^{-\\left(\\frac{1}{2}+\\frac{3}{2d}\\right)}$，从而解决了神经网络逼近理论中一个重要的公开问题。"
+}

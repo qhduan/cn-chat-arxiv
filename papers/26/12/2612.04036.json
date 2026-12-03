@@ -1,0 +1,12 @@
+{
+    "title": "Pessimistic Process Supervision for Medical Reasoning",
+    "abstract": "arXiv:2612.04036v1 Announce Type: new  Abstract: Early errors in medical reasoning may causally propagate to later reasoning steps and should therefore be detected and handled has soon as possible. We propose a pessimistic process reward model (PRM) that distinguishes correct, erroneous steps, and inherited errors, and predicts the source of each inherited error. By tracking these dependencies, the PRM can use later steps to locate earlier errors that were initially undetected and guide revision from their source. We show that revising from predicted error sources improves answer performance over strictly restarting from the first detected error. Our approach improves answer accuracy over binary PRM and naive pessimistic PRM by mimicking a smarter process supervision.",
+    "link": "https://arxiv.org/abs/2612.04036",
+    "context": "Title: Pessimistic Process Supervision for Medical Reasoning\nAbstract: arXiv:2612.04036v1 Announce Type: new  Abstract: Early errors in medical reasoning may causally propagate to later reasoning steps and should therefore be detected and handled has soon as possible. We propose a pessimistic process reward model (PRM) that distinguishes correct, erroneous steps, and inherited errors, and predicts the source of each inherited error. By tracking these dependencies, the PRM can use later steps to locate earlier errors that were initially undetected and guide revision from their source. We show that revising from predicted error sources improves answer performance over strictly restarting from the first detected error. Our approach improves answer accuracy over binary PRM and naive pessimistic PRM by mimicking a smarter process supervision.",
+    "path": "papers/26/12/2612.04036.json",
+    "total_tokens": 928,
+    "translated_title": "医学推理中的悲观过程监督",
+    "translated_abstract": "医学推理中的早期错误可能会因果性地传播到后续的推理步骤，因此应尽早被检测和处理。我们提出了一种悲观过程奖励模型（PRM），它能够区分正确步骤、错误步骤和继承性错误，并预测每个继承性错误的来源。通过追踪这些依赖关系，该PRM可以利用后续步骤来定位最初未被检测到的早期错误，并引导从其源头进行修正。我们证明了从预测的错误源头进行修正，相比严格地从第一个检测到的错误重新开始，能更好地提升答案性能。我们的方法通过模拟更智能的过程监督，相比二元PRM和朴素的悲观PRM提高了答案准确率。",
+    "tldr": "提出一种悲观过程奖励模型，通过区分继承性错误并预测其来源，实现从错误源头进行针对性修正，从而提升医学推理的答案准确率。",
+    "en_tdlr": "We propose a pessimistic process reward model that distinguishes inherited errors and predicts their sources, enabling revision from the origin of errors to improve medical reasoning accuracy."
+}

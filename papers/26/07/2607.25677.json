@@ -1,0 +1,12 @@
+{
+    "title": "Open-ended innovation arm-race in zero-sum games",
+    "abstract": "arXiv:2607.25677v4 Announce Type: replace-cross  Abstract: We discuss zero-sum games with open-ended innovation, whereby each player may introduce new strategies. The innovation process is modelled as a draw of new strategies from a distribution. It is argued that, when the cost of innovation is vanishingly small, this setting can lead to an everlasting innovation arm-race. In particular, the introduction of new technologies of the more advanced player makes it more profitable for the backward player to innovate in its turn, whereas innovation of the backward player discourages the more advanced one to innovate.",
+    "link": "https://arxiv.org/abs/2607.25677",
+    "context": "Title: Open-ended innovation arm-race in zero-sum games\nAbstract: arXiv:2607.25677v4 Announce Type: replace-cross  Abstract: We discuss zero-sum games with open-ended innovation, whereby each player may introduce new strategies. The innovation process is modelled as a draw of new strategies from a distribution. It is argued that, when the cost of innovation is vanishingly small, this setting can lead to an everlasting innovation arm-race. In particular, the introduction of new technologies of the more advanced player makes it more profitable for the backward player to innovate in its turn, whereas innovation of the backward player discourages the more advanced one to innovate.",
+    "path": "papers/26/07/2607.25677.json",
+    "total_tokens": 962,
+    "translated_title": "零和博弈中的开放式创新军备竞赛",
+    "translated_abstract": "我们讨论了具有开放式创新的零和博弈，其中每个参与者都可以引入新的策略。创新过程被建模为从某个分布中抽取新策略。我们论证了，当创新成本趋近于零时，这种设定可能导致一场永无止境的创新军备竞赛。特别是，更先进的参与者引入新技术，使得落后者反过来进行创新变得更有利可图；而落后者的创新则会抑制更先进参与者继续创新。",
+    "tldr": "本文证明在创新成本趋近于零的零和博弈中，先进方的创新会激励落后方跟进创新，而落后方的创新又会抑制先进方继续创新，从而引发一场永无止境的创新军备竞赛。",
+    "en_tdlr": "In zero-sum games with vanishingly small innovation costs, the advanced player's innovation incentivizes the backward player to innovate, while the backward player's innovation discourages further innovation by the advanced player, leading to an everlasting innovation arms race."
+}

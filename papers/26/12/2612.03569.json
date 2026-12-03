@@ -1,0 +1,12 @@
+{
+    "title": "Ad hoc proof automation via Monte Carlo tree search",
+    "abstract": "arXiv:2612.03569v1 Announce Type: new  Abstract: We introduce a framework for the automated construction of proofs of mathematical estimates using Monte Carlo tree search. Proof problems are represented by a preordered state space together with admissible actions corresponding to valid applications of known mathematical lemmata. The method is developed in detail for multiplication estimates in Sobolev spaces and tested on both a basic product estimate and a trilinear form arising in stationary magnetohydrodynamics. As a second illustration, we apply the same framework to Gowers norm estimates obtained through iterated Cauchy--Schwarz inequalities.",
+    "link": "https://arxiv.org/abs/2612.03569",
+    "context": "Title: Ad hoc proof automation via Monte Carlo tree search\nAbstract: arXiv:2612.03569v1 Announce Type: new  Abstract: We introduce a framework for the automated construction of proofs of mathematical estimates using Monte Carlo tree search. Proof problems are represented by a preordered state space together with admissible actions corresponding to valid applications of known mathematical lemmata. The method is developed in detail for multiplication estimates in Sobolev spaces and tested on both a basic product estimate and a trilinear form arising in stationary magnetohydrodynamics. As a second illustration, we apply the same framework to Gowers norm estimates obtained through iterated Cauchy--Schwarz inequalities.",
+    "path": "papers/26/12/2612.03569.json",
+    "total_tokens": 1218,
+    "translated_title": "基于蒙特卡洛树搜索的即席证明自动化",
+    "translated_abstract": "我们提出了一个利用蒙特卡洛树搜索自动构建数学估计证明的框架。证明问题通过一个预序状态空间以及对应于已知数学引理有效应用的容许动作来表示。该方法针对索伯列夫空间中的乘积估计进行了详细展开，并在一个基本乘积估计以及源自稳态磁流体动力学的三线性形式上进行了测试。作为第二个示例，我们将同一框架应用于通过迭代柯西–施瓦茨不等式获得的Gowers范数估计。",
+    "tldr": "本文提出了一种基于蒙特卡洛树搜索的自动化证明框架，将数学估计的证明问题建模为预序状态空间上的容许动作，并成功应用于索伯列夫空间乘积估计、稳态磁流体动力学中的三线性形式以及Gowers范数估计。",
+    "en_tdlr": "This paper introduces a Monte Carlo tree search framework for automating the construction of proofs of mathematical estimates, demonstrated on Sobolev space multiplication estimates, a trilinear form from stationary magnetohydrodynamics, and Gowers norm estimates."
+}

@@ -1,0 +1,12 @@
+{
+    "title": "PolicyPolish: LLM-Guided Weight Editing of Reinforcement Learning Policies for Dynamic RMSA in Elastic Optical Networks",
+    "abstract": "arXiv:2612.02938v1 Announce Type: new  Abstract: We propose PolicyPolish, in which an LLM improves a trained reinforcement-learning RMSA policy by editing its weights, guided by a few simulation runs. On NSFNET and JPN48, it reduces the blocking probability of Graph Transformer policies by up to 43% without retraining.",
+    "link": "https://arxiv.org/abs/2612.02938",
+    "context": "Title: PolicyPolish: LLM-Guided Weight Editing of Reinforcement Learning Policies for Dynamic RMSA in Elastic Optical Networks\nAbstract: arXiv:2612.02938v1 Announce Type: new  Abstract: We propose PolicyPolish, in which an LLM improves a trained reinforcement-learning RMSA policy by editing its weights, guided by a few simulation runs. On NSFNET and JPN48, it reduces the blocking probability of Graph Transformer policies by up to 43% without retraining.",
+    "path": "papers/26/12/2612.02938.json",
+    "total_tokens": 793,
+    "translated_title": "PolicyPolish：基于大语言模型引导的权重编辑方法，用于弹性光网络中动态RMSA的强化学习策略优化",
+    "translated_abstract": "我们提出了PolicyPolish，其中大语言模型（LLM）通过编辑已训练的强化学习RMSA（路由、调制与频谱分配）策略的权重来改进该策略，并以少量仿真运行作为引导。在NSFNET和JPN48网络拓扑上的实验表明，该方法无需重新训练，即可将图Transformer策略的阻塞概率降低最多43%。",
+    "tldr": "PolicyPolish利用大语言模型直接编辑训练好的强化学习策略权重，无需重新训练即可将弹性光网络中动态RMSA的阻塞概率降低最多43%。",
+    "en_tdlr": "PolicyPolish leverages an LLM to directly edit the weights of trained reinforcement learning policies, reducing blocking probability by up to 43% without retraining for dynamic RMSA in elastic optical networks."
+}

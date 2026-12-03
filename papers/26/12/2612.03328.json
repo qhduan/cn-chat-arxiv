@@ -1,0 +1,12 @@
+{
+    "title": "Backtracking Effects for Same Population Individual Replacement",
+    "abstract": "arXiv:2612.03328v1 Announce Type: cross  Abstract: Backtracking direct, indirect and total effects depend on a backtracking conditional distribution that specifies how the exogenous state of an individual changes. We study the mixture of the identity and of a fresh independent draw from the population, with mixing coefficient $s$. We study how $s$ enters each effect, and show that the total and direct effects are associational quantities, whereas the indirect effect additionally involves the counterfactual mediator. We then extend the analysis in two directions: the backtracking population effects, and the treatment of $s$ as a sensitivity parameter.",
+    "link": "https://arxiv.org/abs/2612.03328",
+    "context": "Title: Backtracking Effects for Same Population Individual Replacement\nAbstract: arXiv:2612.03328v1 Announce Type: cross  Abstract: Backtracking direct, indirect and total effects depend on a backtracking conditional distribution that specifies how the exogenous state of an individual changes. We study the mixture of the identity and of a fresh independent draw from the population, with mixing coefficient $s$. We study how $s$ enters each effect, and show that the total and direct effects are associational quantities, whereas the indirect effect additionally involves the counterfactual mediator. We then extend the analysis in two directions: the backtracking population effects, and the treatment of $s$ as a sensitivity parameter.",
+    "path": "papers/26/12/2612.03328.json",
+    "total_tokens": 933,
+    "translated_title": "同一种群个体替换的回溯效应",
+    "translated_abstract": "回溯直接效应、间接效应和总效应依赖于一个回溯条件分布，该分布规定了个体的外生状态如何变化。我们研究了恒等映射与从种群中新鲜独立抽取的混合，其中混合系数为 $s$。我们研究了 $s$ 如何进入每种效应，并证明总效应和直接效应是关联性量，而间接效应还额外涉及反事实中介变量。随后，我们将分析扩展到两个方向：回溯种群效应，以及将 $s$ 作为敏感性参数的处理。",
+    "tldr": "该论文通过混合系数 $s$ 刻画同一种群中个体替换的回溯效应，证明总效应和直接效应是关联性量而间接效应额外涉及反事实中介变量，并将分析扩展至回溯种群效应以及将 $s$ 作为敏感性参数两个方向。",
+    "en_tdlr": "This paper characterizes backtracking effects for same-population individual replacement via a mixing coefficient s, showing that total and direct effects are associational quantities while the indirect effect additionally involves the counterfactual mediator, and extends the analysis to backtracking population effects and the treatment of s as a sensitivity parameter."
+}
