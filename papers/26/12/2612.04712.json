@@ -1,0 +1,12 @@
+{
+    "title": "Learning Faster by Watching Others",
+    "abstract": "arXiv:2612.04712v1 Announce Type: new  Abstract: Observing other agents strictly increases the speed of learning. We establish this result for rational long-lived agents who receive private signals every period and observe others' past actions, with evidence favoring either state matched by equally informative evidence favoring the other. In addition, we establish lower bounds on this improvement that increase with group size. For Gaussian signals, observing even one other agent guarantees at least a 20.8% improvement, approaching 50% as group size increases. The same guarantees hold in the limit of weak binary signals. Finally, our results extend to arbitrary directed networks, with guarantees increasing in the number of observed agents.",
+    "link": "https://arxiv.org/abs/2612.04712",
+    "context": "Title: Learning Faster by Watching Others\nAbstract: arXiv:2612.04712v1 Announce Type: new  Abstract: Observing other agents strictly increases the speed of learning. We establish this result for rational long-lived agents who receive private signals every period and observe others' past actions, with evidence favoring either state matched by equally informative evidence favoring the other. In addition, we establish lower bounds on this improvement that increase with group size. For Gaussian signals, observing even one other agent guarantees at least a 20.8% improvement, approaching 50% as group size increases. The same guarantees hold in the limit of weak binary signals. Finally, our results extend to arbitrary directed networks, with guarantees increasing in the number of observed agents.",
+    "path": "papers/26/12/2612.04712.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

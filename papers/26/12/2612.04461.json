@@ -1,0 +1,12 @@
+{
+    "title": "Data Diversity Matters: How Varied Data Mixtures Lead to Robust Pretrained Language Models for Luxembourgish",
+    "abstract": "arXiv:2612.04461v1 Announce Type: new  Abstract: In Natural Language Processing, linguistic variation is frequently treated as noise to be normalised rather than an inherent characteristic of language. This risks collapsing diversity rather than representing it. To instead intentionally include variation in model pretraining, we explore standard-variety alignment within a single language. Using Luxembourgish as a case study, we examine data including the orthographic standard and the non-standard variety. We pretrain encoder models varying in size and data mixture, and compare tokenisers trained on different mixtures. We analyse word-level alignment in the embedding space and evaluate models on different downstream tasks (standard and non-standard). Our main contribution is the first fine-grained analysis of several pretraining data strategies for Luxembourgish encoders with different amounts of variation. We find that diversity through training on non-parallel data leads to a more ali",
+    "link": "https://arxiv.org/abs/2612.04461",
+    "context": "Title: Data Diversity Matters: How Varied Data Mixtures Lead to Robust Pretrained Language Models for Luxembourgish\nAbstract: arXiv:2612.04461v1 Announce Type: new  Abstract: In Natural Language Processing, linguistic variation is frequently treated as noise to be normalised rather than an inherent characteristic of language. This risks collapsing diversity rather than representing it. To instead intentionally include variation in model pretraining, we explore standard-variety alignment within a single language. Using Luxembourgish as a case study, we examine data including the orthographic standard and the non-standard variety. We pretrain encoder models varying in size and data mixture, and compare tokenisers trained on different mixtures. We analyse word-level alignment in the embedding space and evaluate models on different downstream tasks (standard and non-standard). Our main contribution is the first fine-grained analysis of several pretraining data strategies for Luxembourgish encoders with different amounts of variation. We find that diversity through training on non-parallel data leads to a more ali",
+    "path": "papers/26/12/2612.04461.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

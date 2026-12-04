@@ -1,0 +1,12 @@
+{
+    "title": "Tokenized Avatar Composition in a USD-ECS Runtime for Mixed Reality",
+    "abstract": "arXiv:2612.05985v1 Announce Type: cross  Abstract: Real-time avatars are central to games, social computing, and Mixed Reality (MR), but existing pipelines often resolve modular asset descriptions into monolithic runtime objects, making live customization and generative updates difficult.",
+    "link": "https://arxiv.org/abs/2612.05985",
+    "context": "Title: Tokenized Avatar Composition in a USD-ECS Runtime for Mixed Reality\nAbstract: arXiv:2612.05985v1 Announce Type: cross  Abstract: Real-time avatars are central to games, social computing, and Mixed Reality (MR), but existing pipelines often resolve modular asset descriptions into monolithic runtime objects, making live customization and generative updates difficult.",
+    "path": "papers/26/12/2612.05985.json",
+    "total_tokens": 1239,
+    "translated_title": "面向混合现实的USD-ECS运行时中的令牌化虚拟形象组合",
+    "translated_abstract": "实时虚拟形象是游戏、社交计算和混合现实（MR）的核心，但现有的处理管线通常将模块化的资产描述解析为单一整体式的运行时对象，这使得实时自定义和生成式更新变得困难。",
+    "tldr": "该论文提出在面向混合现实的USD-ECS运行时中对虚拟形象进行令牌化组合，解决了现有管线将模块化资产描述解析为单体式运行时对象的问题，从而支持实时自定义与生成式更新。",
+    "en_tdlr": "This paper proposes tokenized avatar composition within a USD-ECS runtime for mixed reality, addressing the limitation of existing pipelines that resolve modular asset descriptions into monolithic runtime objects, thereby enabling live customization and generative updates."
+}

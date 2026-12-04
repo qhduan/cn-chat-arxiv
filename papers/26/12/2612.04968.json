@@ -1,0 +1,12 @@
+{
+    "title": "The Limits of Stability under Group Strategy-Proofness",
+    "abstract": "arXiv:2612.04968v1 Announce Type: new  Abstract: In two-sided one-to-one matching, group strategy-proofness is incompatible with stability in general. How stable can such mechanisms be? We propose Serial Pair Dictatorship, which lets successive pairs of workers choose their favorites among the remaining firms. It satisfies strong group strategy-proofness and minimizes the worst-case number of blocking pairs even under the weaker requirement that no coalition can strictly benefit all its members by misreporting. Requiring individual rationality raises the minimum worst-case share of all worker-firm pairs that block from at most half to nearly one as both sides grow.",
+    "link": "https://arxiv.org/abs/2612.04968",
+    "context": "Title: The Limits of Stability under Group Strategy-Proofness\nAbstract: arXiv:2612.04968v1 Announce Type: new  Abstract: In two-sided one-to-one matching, group strategy-proofness is incompatible with stability in general. How stable can such mechanisms be? We propose Serial Pair Dictatorship, which lets successive pairs of workers choose their favorites among the remaining firms. It satisfies strong group strategy-proofness and minimizes the worst-case number of blocking pairs even under the weaker requirement that no coalition can strictly benefit all its members by misreporting. Requiring individual rationality raises the minimum worst-case share of all worker-firm pairs that block from at most half to nearly one as both sides grow.",
+    "path": "papers/26/12/2612.04968.json",
+    "total_tokens": 974,
+    "translated_title": "群体策略防操纵下的稳定性极限",
+    "translated_abstract": "在双边一对一匹配中，群体策略防操纵性通常与稳定性不相容。那么这类机制究竟能达到多大的稳定性？我们提出了“序贯配对独裁”机制，让一批批工人依次从剩余企业中选择各自最偏好的对象。该机制满足强群体策略防操纵性，并且在更弱的要求下——即不存在任何联盟能通过虚报偏好使所有成员都严格受益——依然能最小化最坏情形下的阻断对数量。研究还表明，当额外要求个体理性时，随着匹配双方规模的增大，最坏情形下阻断对占全部工人-企业配对的最小份额将从至多一半上升到接近于一。",
+    "tldr": "该论文提出“序贯配对独裁”机制，在群体策略防操纵的约束下将最坏情形的阻断对数量降至最小，并证明若进一步要求个体理性，稳定性极限会随市场规模扩大而从至多一半恶化至几乎全部配对被阻断。",
+    "en_tdlr": "This paper proposes Serial Pair Dictatorship, which is strongly group strategy-proof and minimizes the worst-case number of blocking pairs, and shows that adding individual rationality worsens the stability limit from at most half to nearly all worker-firm pairs being blocked as both sides grow."
+}

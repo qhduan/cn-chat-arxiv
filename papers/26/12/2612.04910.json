@@ -1,0 +1,12 @@
+{
+    "title": "Glance: Visualising Reddit with Topics Over Time",
+    "abstract": "arXiv:2612.04910v1 Announce Type: cross  Abstract: As more and more information is collected on the internet, it gets harder to keep up with all the news, developments and discussions pouring in across a multitude of domains including technology, politics, health, sports, etc. and follow a topic of interest. It is even harder to translate that information into valuable insights. With Glance, our motive is to detect and keep track of emerging topics on Reddit, while extracting more useful and hidden information by leveraging user feedback and other linked content so that individuals or organizations are able to stay on top of trends, plan ahead and make data-informed decisions.",
+    "link": "https://arxiv.org/abs/2612.04910",
+    "context": "Title: Glance: Visualising Reddit with Topics Over Time\nAbstract: arXiv:2612.04910v1 Announce Type: cross  Abstract: As more and more information is collected on the internet, it gets harder to keep up with all the news, developments and discussions pouring in across a multitude of domains including technology, politics, health, sports, etc. and follow a topic of interest. It is even harder to translate that information into valuable insights. With Glance, our motive is to detect and keep track of emerging topics on Reddit, while extracting more useful and hidden information by leveraging user feedback and other linked content so that individuals or organizations are able to stay on top of trends, plan ahead and make data-informed decisions.",
+    "path": "papers/26/12/2612.04910.json",
+    "total_tokens": 892,
+    "translated_title": "Glance：基于时间维度话题的Reddit可视化",
+    "translated_abstract": "随着互联网上收集的信息越来越多，要跟上来自技术、政治、健康、体育等众多领域源源不断的新闻、进展和讨论，并持续追踪感兴趣的话题变得愈发困难，而将这些信息转化为有价值的洞察更是难上加难。通过Glance，我们的目标是检测并追踪Reddit上涌现的新话题，同时利用用户反馈和其他关联内容来提取更多有用且隐藏的信息，使个人或组织能够把握趋势、提前规划并做出基于数据的决策。",
+    "tldr": "该论文提出了Glance系统，通过检测和追踪Reddit上随时间演变的新兴话题，并利用用户反馈与关联内容挖掘隐藏信息，帮助个人和组织把握趋势并做出数据驱动的决策。",
+    "en_tdlr": "This paper presents Glance, a system that detects and tracks emerging topics on Reddit over time while leveraging user feedback and linked content to uncover hidden insights, enabling individuals and organizations to stay on top of trends and make data-informed decisions."
+}

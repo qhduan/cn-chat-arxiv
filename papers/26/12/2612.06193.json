@@ -1,0 +1,12 @@
+{
+    "title": "Existence of Dynamic Equilibria in Continuous-Time Heterogeneous-Agent Economies",
+    "abstract": "arXiv:2612.06193v1 Announce Type: new  Abstract: We present an Aiyagari-Bewley-Huggett framework to study single-asset heterogeneous-agent economies in continuous time. For a general class of models without aggregate uncertainty, we establish the existence of time-dependent equilibria for arbitrary initial cross-sectional distributions over an infinite time horizon. We showcase our existence result in examples that include standard fixed-asset supply, fiscal, and production economies.",
+    "link": "https://arxiv.org/abs/2612.06193",
+    "context": "Title: Existence of Dynamic Equilibria in Continuous-Time Heterogeneous-Agent Economies\nAbstract: arXiv:2612.06193v1 Announce Type: new  Abstract: We present an Aiyagari-Bewley-Huggett framework to study single-asset heterogeneous-agent economies in continuous time. For a general class of models without aggregate uncertainty, we establish the existence of time-dependent equilibria for arbitrary initial cross-sectional distributions over an infinite time horizon. We showcase our existence result in examples that include standard fixed-asset supply, fiscal, and production economies.",
+    "path": "papers/26/12/2612.06193.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "title": "On propagation of (strong-)convexity by real martingale diffusions",
+    "abstract": "arXiv:2612.05905v1 Announce Type: cross  Abstract: Martingale diffusions on the real line propagate convexity: the expected value of a convex function of the process at a given time is a convex function of its starting point. This well-known fact is for instance important in mathematical finance, as it leads to comparison results for option prices and strategies. In this article we recover this propagation of convexity result via an elementary probabilistic approach based on Erlang's method of stages. In fact, for regular functions the same arguments allow us to compute the second derivative of the expected value with respect to the starting point, in turn yielding various propagation of strong convexity results which seem to be novel.",
+    "link": "https://arxiv.org/abs/2612.05905",
+    "context": "Title: On propagation of (strong-)convexity by real martingale diffusions\nAbstract: arXiv:2612.05905v1 Announce Type: cross  Abstract: Martingale diffusions on the real line propagate convexity: the expected value of a convex function of the process at a given time is a convex function of its starting point. This well-known fact is for instance important in mathematical finance, as it leads to comparison results for option prices and strategies. In this article we recover this propagation of convexity result via an elementary probabilistic approach based on Erlang's method of stages. In fact, for regular functions the same arguments allow us to compute the second derivative of the expected value with respect to the starting point, in turn yielding various propagation of strong convexity results which seem to be novel.",
+    "path": "papers/26/12/2612.05905.json",
+    "total_tokens": 1306,
+    "translated_title": "论实值鞅扩散过程对（强）凸性的传播",
+    "translated_abstract": "实直线上的鞅扩散过程能够传播凸性：该过程在给定时刻的某个凸函数的期望值是其初始点的凸函数。这一众所周知的事实例如在数学金融中十分重要，因为它可以导出关于期权价格与策略的比较结果。在本文中，我们通过一种基于 Erlang 阶段法的初等概率方法重新得到了这一凸性传播结果。事实上，对于正则函数，同样的论证使我们能够计算期望值关于初始点的二阶导数，进而得到若干看起来是全新的强凸性传播结果。",
+    "tldr": "本文基于 Erlang 阶段法的初等概率方法重新证明了实值鞅扩散过程的凸性传播性质，并新颖地导出了多种强凸性传播结果。",
+    "en_tdlr": "This paper recovers the propagation of convexity by real martingale diffusions via an elementary probabilistic approach based on Erlang's method of stages, and derives novel results on the propagation of strong convexity."
+}

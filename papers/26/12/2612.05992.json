@@ -1,0 +1,12 @@
+{
+    "title": "RECOON - Research Environment for Cyber Offensive Operations on Networks",
+    "abstract": "arXiv:2612.05992v1 Announce Type: cross  Abstract: Cyber Ranges, usually known as digital twins for Cybersecurity used to learn and practice, are currently in their automation and integration era. The use of safe environments for Pentesting playgrounds is the optimal approach when referring to the Ethical Hacking learning process to avoid damage or interruption of real services. Currently, platforms that allow the creation and management of vulnerable machines and allow Pentesting as software are commercial, or the open-source ones lack scenario-adaptability and scalability. This paper introduces a novel Research Environment for Cyber Offensive Operations on Networks (RECOON), providing a platform for emulating vulnerable targets in an isolated network and a UI platform for Vulnerability Scans and Penetration Testing using a Pentesting Model Context Protocol (MCP). Deployment and usable performance metrics show that RECOON uses less RAM than a usual Kali Linux running in a virtual mach",
+    "link": "https://arxiv.org/abs/2612.05992",
+    "context": "Title: RECOON - Research Environment for Cyber Offensive Operations on Networks\nAbstract: arXiv:2612.05992v1 Announce Type: cross  Abstract: Cyber Ranges, usually known as digital twins for Cybersecurity used to learn and practice, are currently in their automation and integration era. The use of safe environments for Pentesting playgrounds is the optimal approach when referring to the Ethical Hacking learning process to avoid damage or interruption of real services. Currently, platforms that allow the creation and management of vulnerable machines and allow Pentesting as software are commercial, or the open-source ones lack scenario-adaptability and scalability. This paper introduces a novel Research Environment for Cyber Offensive Operations on Networks (RECOON), providing a platform for emulating vulnerable targets in an isolated network and a UI platform for Vulnerability Scans and Penetration Testing using a Pentesting Model Context Protocol (MCP). Deployment and usable performance metrics show that RECOON uses less RAM than a usual Kali Linux running in a virtual mach",
+    "path": "papers/26/12/2612.05992.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

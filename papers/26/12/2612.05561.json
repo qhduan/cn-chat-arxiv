@@ -1,0 +1,12 @@
+{
+    "title": "Insertable Tensor Representations for Trees in PyTorch",
+    "abstract": "arXiv:2612.05561v1 Announce Type: cross  Abstract: We propose InserTable Tensor Representations (ITTR) for Trees, which are a representation of first-order formulas in terms of PyTorch tensors. We take advantage of PyTorch to develop our own API for ITTR objects which avoids the use of pythonic loops. We sketch an application of ITTR to saturation based theorem proving.",
+    "link": "https://arxiv.org/abs/2612.05561",
+    "context": "Title: Insertable Tensor Representations for Trees in PyTorch\nAbstract: arXiv:2612.05561v1 Announce Type: cross  Abstract: We propose InserTable Tensor Representations (ITTR) for Trees, which are a representation of first-order formulas in terms of PyTorch tensors. We take advantage of PyTorch to develop our own API for ITTR objects which avoids the use of pythonic loops. We sketch an application of ITTR to saturation based theorem proving.",
+    "path": "papers/26/12/2612.05561.json",
+    "total_tokens": 717,
+    "translated_title": "PyTorch中树的插入式张量表示",
+    "translated_abstract": "我们提出了面向树的插入式张量表示，这是一种用PyTorch张量来表示一阶公式的方法。我们利用PyTorch的优势为ITTR对象开发了专属API，避免了使用Python循环。我们还概述了ITTR在基于饱和的定理证明中的一种应用。",
+    "tldr": "该论文提出了ITTR——一种用PyTorch张量表示一阶公式（树结构）的方法，开发了无需Python循环的专属API，并展示了其在基于饱和的定理证明中的应用。",
+    "en_tdlr": "This paper proposes Insertable Tensor Representations (ITTR) for Trees, a PyTorch-based representation of first-order formulas with a dedicated API that avoids Python loops, and sketches its application to saturation-based theorem proving."
+}

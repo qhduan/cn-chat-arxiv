@@ -1,0 +1,12 @@
+{
+    "title": "Mathematical AI-Feedback Map: Making Expert Diagnostic Reasoning Visible in Engineering Mathematics Assessment",
+    "abstract": "arXiv:2612.05542v1 Announce Type: new  Abstract: This study introduces Mathematical AI-Feedback Maps, instructor-architected diagnostic flowcharts in which the points of logical divergence are predefined by the instructor and rendered for individual students through a human-in-the-loop (HITL) AI pipeline. We investigate whether supplementing traditional text feedback with these visual logic traces improves students' error localisation and reduces extraneous cognitive load, yields incremental gains in perceived clarity and actionability, and shifts students' causal attribution towards internal, controllable logical failure.",
+    "link": "https://arxiv.org/abs/2612.05542",
+    "context": "Title: Mathematical AI-Feedback Map: Making Expert Diagnostic Reasoning Visible in Engineering Mathematics Assessment\nAbstract: arXiv:2612.05542v1 Announce Type: new  Abstract: This study introduces Mathematical AI-Feedback Maps, instructor-architected diagnostic flowcharts in which the points of logical divergence are predefined by the instructor and rendered for individual students through a human-in-the-loop (HITL) AI pipeline. We investigate whether supplementing traditional text feedback with these visual logic traces improves students' error localisation and reduces extraneous cognitive load, yields incremental gains in perceived clarity and actionability, and shifts students' causal attribution towards internal, controllable logical failure.",
+    "path": "papers/26/12/2612.05542.json",
+    "total_tokens": 716,
+    "translated_title": "数学AI反馈图谱：在工程数学评估中使专家诊断推理可见",
+    "translated_abstract": "本研究提出了“数学AI反馈图谱”，这是一种由教师架构的诊断流程图，其中逻辑分歧点由教师预先定义，并通过人在回路的人工智能流水线为每个学生个性化呈现。我们探究了用这些可视化逻辑轨迹补充传统文本反馈，是否能改善学生的错误定位能力并降低外在认知负荷，在感知清晰度和可操作性方面带来增量收益，并将学生的因果归因转向内部的、可控的逻辑失误。",
+    "tldr": "教师通过人在回路AI流水线生成预定义逻辑分歧点的可视化诊断流程图，帮助工程数学学生更精准定位错误、降低认知负荷并改善归因方式。",
+    "en_tdlr": "This study introduces instructor-architected visual diagnostic flowcharts, rendered via a human-in-the-loop AI pipeline, that improve students' error localization, reduce extraneous cognitive load, and shift attribution toward internal, controllable logical failures."
+}

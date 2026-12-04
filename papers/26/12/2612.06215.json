@@ -1,0 +1,12 @@
+{
+    "title": "On the use and limitations of large language models in historical scholarship",
+    "abstract": "arXiv:2612.06215v1 Announce Type: cross  Abstract: The integration of LLMs into historical research raises methodological and epistemological challenges. This analysis addresses five key issues: (1) hallucinations, (2) chrono-insensitivity, (3) informational presentism and Anglocentrism, (4) human alignment and content moderation, and (5) opacity. Against this backdrop, we demonstrate the potential of LLMs for Named Entity Recognition (NER) through a case study of GDR memory discourse and advocate a critical, use-specific engagement with LLMs.",
+    "link": "https://arxiv.org/abs/2612.06215",
+    "context": "Title: On the use and limitations of large language models in historical scholarship\nAbstract: arXiv:2612.06215v1 Announce Type: cross  Abstract: The integration of LLMs into historical research raises methodological and epistemological challenges. This analysis addresses five key issues: (1) hallucinations, (2) chrono-insensitivity, (3) informational presentism and Anglocentrism, (4) human alignment and content moderation, and (5) opacity. Against this backdrop, we demonstrate the potential of LLMs for Named Entity Recognition (NER) through a case study of GDR memory discourse and advocate a critical, use-specific engagement with LLMs.",
+    "path": "papers/26/12/2612.06215.json",
+    "total_tokens": 972,
+    "translated_title": "论大语言模型在历史研究中的应用与局限",
+    "translated_abstract": "将大语言模型（LLMs）整合到历史研究中带来了方法论和认识论上的挑战。本文分析探讨了五个关键问题：（1）幻觉现象，（2）时间敏感性缺失，（3）信息当代主义与英语中心主义，（4）人类对齐与内容审核，（5）不透明性。在此背景下，我们通过对民主德国（GDR）记忆话语的案例研究，展示了大语言模型在命名实体识别（NER）方面的潜力，并倡导以批判性、针对特定用途的方式使用大语言模型。",
+    "tldr": "本文系统分析了大语言模型应用于历史研究时的五大局限（幻觉、时间敏感性缺失、信息当代主义与英语中心主义、对齐与内容审核、不透明性），并通过民主德国记忆话语的案例研究证明了其在命名实体识别任务上的价值，倡导批判性、分用途审慎使用大语言模型。",
+    "en_tdlr": "This paper analyzes five key limitations of LLMs in historical scholarship—hallucinations, chrono-insensitivity, informational presentism and Anglocentrism, human alignment and content moderation, and opacity—while demonstrating their potential for Named Entity Recognition through a case study of GDR memory discourse, advocating a critical, use-specific engagement with LLMs."
+}

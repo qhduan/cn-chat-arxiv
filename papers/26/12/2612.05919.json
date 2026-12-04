@@ -1,0 +1,11 @@
+{
+    "title": "On the role of Learning Rate in a Mixture-of-Experts ResNets",
+    "abstract": "arXiv:2612.05919v1 Announce Type: cross  Abstract: Increasing the learning rate (LR) tends to improve generalisation and robustness. We investigate the role of step size for Mixture of Experts (MoE) models - an increasingly popular paradigm in modern deep learning. Apart from standard learning dynamics, the MoE layers make explicit, in spectable decision for every input. In this work, we analyze mostly MoE ResNets on CIFAR dataset. We observe that larger LR induces route independence for models with equal training error and load balanced. These are particularly visible at the distribution shift cases. We provide geometry-based rationale supporting this phenomenon. We show that the effect is noticeable across various settings with multiple control experiments offering comprehensive empirical benchmarking.",
+    "link": "https://arxiv.org/abs/2612.05919",
+    "context": "Title: On the role of Learning Rate in a Mixture-of-Experts ResNets\nAbstract: arXiv:2612.05919v1 Announce Type: cross  Abstract: Increasing the learning rate (LR) tends to improve generalisation and robustness. We investigate the role of step size for Mixture of Experts (MoE) models - an increasingly popular paradigm in modern deep learning. Apart from standard learning dynamics, the MoE layers make explicit, in spectable decision for every input. In this work, we analyze mostly MoE ResNets on CIFAR dataset. We observe that larger LR induces route independence for models with equal training error and load balanced. These are particularly visible at the distribution shift cases. We provide geometry-based rationale supporting this phenomenon. We show that the effect is noticeable across various settings with multiple control experiments offering comprehensive empirical benchmarking.",
+    "path": "papers/26/12/2612.05919.json",
+    "total_tokens": 979,
+    "translated_title": "关于学习率在专家混合ResNets中的作用",
+    "translated_abstract": "提高学习率（LR）往往会改善模型的泛化能力和鲁棒性。我们研究了步长在专家混合模型中的作用——专家混合是现代深度学习中日益流行的一种范式。除了标准的学习动力学之外，MoE层还会为每个输入做出显式且可检查的决策。在这项工作中，我们主要分析了CIFAR数据集上的MoE ResNets。我们观察到，对于训练误差相同且负载均衡的模型，较大的学习率会诱导路由独立性。这种现象在分布偏移的情况下尤为明显。我们提供了基于几何视角的理据来支持这一现象。通过多个对照实验，我们证明该效应在各种设置下都很显著，并提供了全面的实证基准测试。",
+    "tldr": "该研究发现较大的学习率能诱导专家混合ResNets模型的路由独立性，从而提升模型的泛化能力与鲁棒性，尤其在分布偏移场景下效果显著。"
+}

@@ -1,0 +1,12 @@
+{
+    "title": "(Non-)Commutative Aggregation",
+    "abstract": "arXiv:2407.14959v2 Announce Type: replace  Abstract: Commutativity is a normative criterion of aggregation and updating stating that the aggregation of expert posteriors should be identical to the update of the aggregated priors. I propose a thought experiment that raises questions about the normative appeal of Commutativity. I propose a weakened version of Commutativity and show how that assumption plays central roles in the characterization of linear belief aggregation, multiple-weight aggregation, and an aggregation rule which can be viewed as the outcome of a game played by \"dual-selves,\" Pessimism and Optimism. Under suitable conditions, I establish equivalences between various relaxations of Commutativity and classic axioms for decision-making under uncertainty, including Independence, C-Independence, and Ambiguity Aversion.",
+    "link": "https://arxiv.org/abs/2407.14959",
+    "context": "Title: (Non-)Commutative Aggregation\nAbstract: arXiv:2407.14959v2 Announce Type: replace  Abstract: Commutativity is a normative criterion of aggregation and updating stating that the aggregation of expert posteriors should be identical to the update of the aggregated priors. I propose a thought experiment that raises questions about the normative appeal of Commutativity. I propose a weakened version of Commutativity and show how that assumption plays central roles in the characterization of linear belief aggregation, multiple-weight aggregation, and an aggregation rule which can be viewed as the outcome of a game played by \"dual-selves,\" Pessimism and Optimism. Under suitable conditions, I establish equivalences between various relaxations of Commutativity and classic axioms for decision-making under uncertainty, including Independence, C-Independence, and Ambiguity Aversion.",
+    "path": "papers/24/07/2407.14959.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

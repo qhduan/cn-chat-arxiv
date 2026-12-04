@@ -1,0 +1,12 @@
+{
+    "title": "The lattice of worker-quasi-stable matchings under strong substitutability for firms",
+    "abstract": "arXiv:2612.05955v1 Announce Type: new  Abstract: We study worker-quasi-stable matchings in many-to-many markets. Under substitutability, this set is known to be a lattice for Blair's order. We show that if firms' preferences are strongly substitutable, while workers' preferences remain substitutable, it is also a lattice for the firms' unanimous order. Its join has a particularly simple form: each firm receives its preferred assignment among the two matchings. We also show that a known Tarski operator for worker-quasi-stable matchings is isotone for the unanimous order and has the stable matchings as its fixed points.",
+    "link": "https://arxiv.org/abs/2612.05955",
+    "context": "Title: The lattice of worker-quasi-stable matchings under strong substitutability for firms\nAbstract: arXiv:2612.05955v1 Announce Type: new  Abstract: We study worker-quasi-stable matchings in many-to-many markets. Under substitutability, this set is known to be a lattice for Blair's order. We show that if firms' preferences are strongly substitutable, while workers' preferences remain substitutable, it is also a lattice for the firms' unanimous order. Its join has a particularly simple form: each firm receives its preferred assignment among the two matchings. We also show that a known Tarski operator for worker-quasi-stable matchings is isotone for the unanimous order and has the stable matchings as its fixed points.",
+    "path": "papers/26/12/2612.05955.json",
+    "total_tokens": 1349,
+    "translated_title": "企业偏好强可替代条件下工人拟稳定匹配的格结构",
+    "translated_abstract": "我们研究多对多市场中的工人拟稳定匹配。在可替代性条件下，已知该集合在Blair序下构成一个格。我们证明，如果企业的偏好是强可替代的，而工人的偏好保持可替代，那么该集合在企业全体一致序下也构成一个格。其并运算具有特别简单的形式：每家企业获得其在两个匹配中最偏好的分配。我们还证明，工人拟稳定匹配的一个已知Tarski算子在全体一致序下是保序的，且以稳定匹配为其不动点。",
+    "tldr": "当企业偏好强可替代且工人偏好可替代时，多对多市场中的工人拟稳定匹配集合在企业全体一致序下也构成格，其并有简单的形式，且已知的Tarski算子在该序下保序并以稳定匹配作为不动点。",
+    "en_tdlr": "Under strong substitutability for firms' preferences, worker-quasi-stable matchings form a lattice under firms' unanimous order with a particularly simple join, and the known Tarski operator is isotone for this order with the stable matchings as its fixed points."
+}

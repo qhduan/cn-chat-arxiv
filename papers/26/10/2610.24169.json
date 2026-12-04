@@ -1,0 +1,12 @@
+{
+    "title": "A Pricing and Hedging Framework for Infinite-Dimensional Financial Markets",
+    "abstract": "arXiv:2610.24169v3 Announce Type: replace  Abstract: In this paper, we provide a comprehensive study of how the classical Black--Scholes-type market framework behaves in an infinite-dimensional setting. The asset prices are modeled by stochastic evolution equations in a separable Hilbert space. The evolution of the risk-free asset and the corresponding discounting operators are governed by a strongly continuous group of operators. Accordingly, we consider contingent claims with Hilbert-space-valued payoffs. The pricing and hedging of such claims are investigated by deriving the corresponding Hilbert-space-valued Black--Scholes equations and establishing exact replication results for both strong and mild solutions. The analysis also covers the special case in which real-valued contingent claims are allowed. Further attention is devoted to no-arbitrage and market completeness. As a particular instance of the general framework, we study geometric Brownian motions in Hilbert spaces. These ",
+    "link": "https://arxiv.org/abs/2610.24169",
+    "context": "Title: A Pricing and Hedging Framework for Infinite-Dimensional Financial Markets\nAbstract: arXiv:2610.24169v3 Announce Type: replace  Abstract: In this paper, we provide a comprehensive study of how the classical Black--Scholes-type market framework behaves in an infinite-dimensional setting. The asset prices are modeled by stochastic evolution equations in a separable Hilbert space. The evolution of the risk-free asset and the corresponding discounting operators are governed by a strongly continuous group of operators. Accordingly, we consider contingent claims with Hilbert-space-valued payoffs. The pricing and hedging of such claims are investigated by deriving the corresponding Hilbert-space-valued Black--Scholes equations and establishing exact replication results for both strong and mild solutions. The analysis also covers the special case in which real-valued contingent claims are allowed. Further attention is devoted to no-arbitrage and market completeness. As a particular instance of the general framework, we study geometric Brownian motions in Hilbert spaces. These ",
+    "path": "papers/26/10/2610.24169.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}
