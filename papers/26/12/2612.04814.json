@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.04814",
     "context": "Title: DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR\nAbstract: arXiv:2612.04814v1 Announce Type: new  Abstract: Long-form generation is increasingly the dominant cost in high-throughput LLM serving and online reinforcement learning with verifiable rewards (RLVR). Speculative decoding increases token progress per target-model invocation by verifying multiple proposals in parallel, but at throughput-oriented batch sizes its effectiveness depends on keeping proposal and state overhead low as concurrency and context grow. Online RLVR adds a distinct challenge: as the target policy changes during training, a drafter calibrated once can become progressively stale. We introduce DStreamer, a lossless speculative decoding framework with a single-pass diffusion-based in-model adapter that reuses the target model's cached KV state and requires no separate draft KV cache. DStreamer warm-starts the adapter with consistency distillation, then optimizes proposal paths with an acceptance-aligned reinforcement-learning objective under autoregressive verification, ",
     "path": "papers/26/12/2612.04814.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1218,
+    "translated_title": "DStreamer：面向高吞吐量服务与在线RLVR的接受度对齐扩散流式解码",
+    "translated_abstract": "长文本生成日益成为高吞吐量LLM服务和可验证奖励在线强化学习（RLVR）中的主要成本。投机解码通过在每次目标模型调用时并行验证多个提议来提升token生成进度，但在面向吞吐量的大批处理规模下，其有效性取决于在并发度和上下文增长时保持提议与状态开销处于较低水平。在线RLVR还带来了一个独特挑战：随着目标策略在训练过程中不断变化，一次性校准的起草器可能逐渐过时失效。我们提出DStreamer，一个无损投机解码框架，它采用单次传递的基于扩散的模型内适配器，重用目标模型已缓存的KV状态，无需单独的起草KV缓存。DStreamer首先通过一致性蒸馏对适配器进行热启动，然后在自回归验证下使用接受度对齐的强化学习目标来优化提议路径。",
+    "tldr": "提出DStreamer，一种无损投机解码框架，利用基于扩散的模型内适配器重用目标模型KV缓存，并通过接受度对齐的强化学习持续优化提议路径，从而支持高吞吐量服务与在线RLVR场景。",
+    "en_tdlr": "DStreamer is a lossless speculative decoding framework using a diffusion-based in-model adapter that reuses the target model's cached KV state and optimizes proposal paths with an acceptance-aligned RL objective for high-throughput serving and online RLVR."
 }

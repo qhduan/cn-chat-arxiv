@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.04770",
     "context": "Title: SpeedForce: Hardware-Aligned Message Passing for Neural Network Interatomic Potentials\nAbstract: arXiv:2612.04770v1 Announce Type: new  Abstract: We introduce SpeedForce, a highly efficient neural network interatomic potential (NNIP) for molecular dynamics that is up to $72.7\\times$ faster at calculating energies and atomic forces than leading NNIPs, with comparable or better accuracy. Molecular dynamics is widely used in chemistry, materials science, and biophysics. Its repeated evaluation of energies and forces makes per-evaluation cost critical. In NNIPs, this cost is dominated by message passing, which often generates large intermediate per-edge tensors. Writing and rereading these tensors in global memory for aggregation can create a major memory bottleneck. SpeedForce addresses this bottleneck by reducing global memory traffic during message passing and differentiation. Its message-passing block performs dense feature projections once per atom, requiring only simple pairwise operations per message. Messages can then be accumulated directly in on-chip registers, avoiding inte",
     "path": "papers/26/12/2612.04770.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1189,
+    "translated_title": "SpeedForce：面向神经网络原子间势的硬件对齐消息传递",
+    "translated_abstract": "我们提出了SpeedForce，一种高效的神经网络原子间势（NNIP），可用于分子动力学模拟，其在计算能量和原子力方面比领先的NNIP快达72.7倍，同时精度相当甚至更优。分子动力学被广泛应用于化学、材料科学和生物物理学领域，其对能量和力的反复计算使得单次计算成本至关重要。在NNIP中，这一成本主要由消息传递主导，而消息传递通常会生成庞大的逐边中间张量。将这些张量写入全局内存并在聚合时重新读取，会造成严重的内存瓶颈。SpeedForce通过减少消息传递和反向微分过程中的全局内存流量来解决这一瓶颈。其消息传递模块对每个原子仅执行一次稠密特征投影，每条消息只需简单的成对运算。随后，消息可以直接在片上寄存器中累加，避免了中间结果的反复读写……",
+    "tldr": "SpeedForce通过硬件对齐的消息传递设计（逐原子稠密投影与片上寄存器累加），将神经网络原子间势的能量和力计算速度提升最高72.7倍，同时保持相当或更优的精度。",
+    "en_tdlr": "SpeedForce achieves up to 72.7× faster energy and force computation with comparable or better accuracy by redesigning message passing in a hardware-aligned manner, using per-atom dense projections and on-chip register accumulation to eliminate global memory bottlenecks."
 }

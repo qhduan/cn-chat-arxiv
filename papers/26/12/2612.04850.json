@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.04850",
     "context": "Title: CHALICE: Hardware-Legal Code and Scale Optimization for FP4 Quantization\nAbstract: arXiv:2612.04850v1 Announce Type: new  Abstract: Post-training quantization (PTQ) compresses large language model weights to 4 bits, sharing one low-precision scale across a small block in MXFP4 and NVFP4: E8M0 for MXFP4, E4M3 plus an FP32 multiplier for NVFP4. That scale cannot be optimized continuously and rounded afterwards, because a new scale moves the boundary that decides the codes and new codes move the best scale. We present \\textbf{CHALICE}, which optimizes the deployable configuration---codes, stored scales, and global multiplier---under one frozen quadratic objective on the layer output, for symmetric and asymmetric calibration alike. Existing PTQ algorithms generate candidates; one criterion accepts them. The global multiplier is solved in closed form per candidate, an incremental verifier scores candidates exactly at a cost quadratic in the move support rather than in the layer, and a coupled sweep over codes and scales returns an $\\varepsilon$-locally optimal configurati",
     "path": "papers/26/12/2612.04850.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1480,
+    "translated_title": "CHALICE：面向FP4量化的硬件合规码字与缩放因子优化",
+    "translated_abstract": "训练后量化（PTQ）将大语言模型权重压缩至4比特，在MXFP4和NVFP4格式中，每个小块共享一个低精度缩放因子：MXFP4采用E8M0，NVFP4采用E4M3外加一个FP32乘数。该缩放因子无法先进行连续优化再事后取整，因为新的缩放因子会移动决定码字的边界，而新的码字又会改变最优缩放因子。我们提出CHALICE，它在同一个固定的层输出二次目标函数下，联合优化可部署配置——码字、存储的缩放因子和全局乘数——并且对对称和非对称校准均适用。现有PTQ算法负责生成候选解；由一个统一的准则来接受这些候选解。全局乘数对每个候选解以闭式形式求解，增量验证器以与移动支持集（而非层规模）成平方关系的代价对候选解进行精确评分，并通过对码字和缩放因子的耦合扫描，最终返回一个ε-局部最优配置。",
+    "tldr": "CHALICE提出了一种在MXFP4/NVFP4硬件格式约束下联合优化码字、存储缩放因子和全局乘数的FP4训练后量化方法，通过闭式求解全局乘数与高效的增量验证器，实现ε-局部最优的可部署配置。",
+    "en_tdlr": "CHALICE jointly optimizes codes, stored scales, and the global multiplier for FP4 post-training quantization under hardware-legal MXFP4/NVFP4 constraints, using a closed-form solution for the global multiplier and an efficient incremental verifier to achieve an ε-locally optimal deployable configuration."
 }
