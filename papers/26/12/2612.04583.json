@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.04583",
     "context": "Title: Deeper in the Tropics: Transferable Neural Scheduling on Switched Max-Plus Models\nAbstract: arXiv:2612.04583v1 Announce Type: new  Abstract: Discrete event systems governed by synchronization and delays are linear in the max-plus algebra, and switched max-plus linear once resource conflicts are resolved. Prior work used this recursion as a reinforcement learning (RL) environment for repetitive job shops with due-date tracking. Its linear dispatching policy beat classical rules, but it trailed a one-round model-predictive controller (MPC-1+) by 13-37% on larger shops unless it sampled and evaluated a hundred schedules per round at decision time. We ask whether a richer policy removes the need for this search. In the same Giffler-Thompson scheme, a neural network with 19 features replaces the linear score, which used 7. A second network learns state-dependent release dates. Both are trained jointly with a PPO update adapted to this hybrid action. Features are normalized per period and scores are computed per operation, so one network runs on shops of any size. We test six setti",
     "path": "papers/26/12/2612.04583.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 2091,
+    "translated_title": "深入热带代数：基于切换Max-Plus模型的可迁移神经调度",
+    "translated_abstract": "由同步与延迟主导的离散事件系统在最大-加代数中是线性的，而在解决资源冲突后则成为切换最大-加线性的。先前的工作将这一递推作为强化学习（RL）环境，用于带交期跟踪的重复性作业车间。其线性派工策略优于经典规则，但在较大规模车间上比一轮模型预测控制器（MPC-1+）落后13-37%，除非在决策时每轮采样并评估一百个调度方案。我们探究一种更丰富的策略是否能免除这种搜索。在相同的Giffler-Thompson框架下，一个包含19个特征的神经网络取代了原先使用7个特征的线性评分；第二个网络学习依赖状态的释放日期。两者通过为此混合动作改造的PPO更新进行联合训练。特征按周期归一化、评分按工序计算，因此同一个网络可运行于任意规模的车间。我们在六种设置上进行测试……",
+    "tldr": "该论文在切换max-plus调度模型中，用逐周期归一化、按工序评分的神经网络替代线性评分并联合学习状态相关的释放日期（采用混合动作PPO训练），从而得到可在任意规模车间间迁移的调度策略，无需决策时对上百个调度方案进行搜索即可大幅缩小与模型预测控制的性能差距。",
+    "en_tdlr": "This paper replaces the linear dispatching score with a per-period normalized, per-operation neural network and jointly learns state-dependent release dates via a hybrid-action PPO update, yielding a scheduling policy transferable to job shops of any size on switched max-plus models without decision-time search over hundreds of schedules."
 }

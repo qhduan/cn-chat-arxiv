@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.04935",
     "context": "Title: PingParty: Real-Time Coordination of Embodied Agent Teams\nAbstract: arXiv:2612.04935v1 Announce Type: new  Abstract: Embodied foundation-model teams are mostly evaluated in worlds that pause while agents think, isolating paused task capability while hiding the physical cost of deliberation and communication. For real-time tasks, teams must act in small time frames while agents still share private observations about the environment, creating a speed-expressiveness tension seldom covered by existing benchmarks. Our work aims to fill this gap. Here we introduce PingParty, a benchmark that tests the behavior for collaborative tasks when the world keeps running while multiple agents decide, where the action of an agent is based on an expired world state due to its own decision latency. In both a 120 Hz 2-4 player puzzle Platformer game and a 1 Hz role-specialized World of Warcraft with 10- and 25-player Raids, we observe moderate clearance and kill rates under a fixed decision-action delay, where the world pauses while agents think and applies actions a fix",
     "path": "papers/26/12/2612.04935.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1236,
+    "translated_title": "PingParty：具身智能体团队的实时协调",
+    "translated_abstract": "具身基础模型团队大多在“世界暂停等待智能体思考”的环境中进行评估，这种做法孤立地衡量了暂停状态下的任务能力，却掩盖了智能体在决策与通信上产生的物理时间成本。对于实时任务而言，团队必须在极短的时间窗口内行动，同时智能体之间仍需共享关于环境的私有观察信息，由此产生了速度与表达能力之间的张力，而现有基准测试很少涉及这一问题。我们的工作旨在填补这一空白。本文提出了 PingParty，这是一个用于测试协作任务行为的基准，其特点是世界在多个智能体进行决策的同时持续运行，智能体执行的动作是基于因自身决策延迟而已经过期的世界状态。在一个 120 Hz 的 2-4 人解谜平台游戏以及一个 1 Hz 的角色专业化《魔兽世界》10人和25人团队副本中，我们观察到在固定的决策-动作延迟设置下（即世界在智能体思考时暂停并施加固定动作），团队取得了中等水平的通关率和击杀率……",
+    "tldr": "本文提出了 PingParty 基准，首次评估具身智能体团队在“世界持续运行、智能体因决策延迟而基于过期世界状态行动”的真实时协作场景下的表现，揭示了现有基准所忽视的决策与通信时间成本问题。",
+    "en_tdlr": "This paper introduces PingParty, a benchmark that, for the first time, evaluates embodied agent teams in truly real-time collaborative settings where the world keeps running while agents deliberate, exposing the decision and communication latency costs that existing pausing-world benchmarks overlook."
 }

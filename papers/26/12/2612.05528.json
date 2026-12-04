@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.05528",
     "context": "Title: Do Fandoms Have a Voice? Tracing Stylistic Conventions Across Fan Communities and Genre Norms\nAbstract: arXiv:2612.05528v1 Announce Type: new  Abstract: In this paper, we employ stylistic and semantic analyses on a corpus of fanfiction to understand the differences in authorial voice across fan communities and genre norms. We compare the writing style of a random sample of fanfiction against five specific fan communities. This allows us to compare the specifics of individual fans' and fan communities' writing styles to map how the writing style of individual fans collectively create the writing style of the community. We measure both the differences between communities as well as the variation within communities over time to assess the degree of stability of communal authorial voices. Additionally, we compare the writing style of four different Maturity Ratings to reproduce findings from previous research that finds genre norms to influence the linguistic style of fanfiction. Based on a factor analysis of 71 measures, we score texts along 10 explainable factors that are then used to comp",
     "path": "papers/26/12/2612.05528.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1428,
+    "translated_title": "粉丝群体有自己的声音吗？追踪同人社区与题材规范之间的文风惯例",
+    "translated_abstract": "本文对同人小说语料库进行风格与语义分析，以理解不同同人社区和题材规范之间“作者声音”的差异。我们将随机抽样的同人小说写作风格与五个特定的同人社区进行比较，从而能够对比个人粉丝与同人社区写作风格的具体特征，描绘个人粉丝的写作风格如何共同塑造社区的整体写作风格。我们测量了社区之间的差异以及社区内部随时间的变化，以评估社区集体作者声音的稳定程度。此外，我们比较了四种不同成熟度分级的写作风格，以重现先前关于题材规范会影响同人小说语言风格的研究发现。基于对71项测量指标的因子分析，我们沿10个可解释的因子对文本进行评分，这些因子随后被用于比较……（原文在此处截断）",
+    "tldr": "该论文通过对同人小说的风格与语义分析，揭示了不同同人社区会形成各自独特且稳定的集体“作者声音”——个人粉丝的写作风格共同塑造了社区文风，且题材规范（如成熟度分级）也会影响同人小说的语言风格。",
+    "en_tdlr": "This paper uses stylistic and semantic analysis of fanfiction corpora to show that fan communities develop distinct and stable collective \"authorial voices,\" shaped by the aggregated writing styles of individual fans and further influenced by genre norms such as maturity ratings."
 }

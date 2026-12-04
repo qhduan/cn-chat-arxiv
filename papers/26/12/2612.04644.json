@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.04644",
     "context": "Title: A Simple Weighted Regression for Private Linear Contextual Bandits\nAbstract: arXiv:2612.04644v1 Announce Type: new  Abstract: We study linear contextual bandits with adversarial contexts under joint differential privacy (JDP), where both contexts and rewards are sensitive. We develop a simple weighted variant of LinUCB that achieves high-probability regret $\\widetilde O(d\\sqrt{T}+d^{5/2}\\sqrt{\\log(2/\\delta)}/\\varepsilon)$ under $(\\varepsilon,\\delta)$-JDP, where $d$ is the feature dimension and $T$ is the horizon. Thus, privacy incurs an additive cost that grows only polylogarithmically with $T$. Inspired by corruption-robust linear bandits, our key idea is to use uncertainty-dependent weights to control the sensitivity of regression statistics in the geometry relevant to prediction error. This allows us to keep the confidence radius at its nonprivate statistical scale and absorb the privacy cost through the regret associated with downweighting. We further develop a private rare-update mechanism that releases noisy regression increments over adaptively chosen di",
     "path": "papers/26/12/2612.04644.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1549,
+    "translated_title": "面向隐私保护线性上下文老虎机的一种简单加权回归方法",
+    "translated_abstract": "我们研究了在联合差分隐私（JDP）下具有对抗性上下文的线性上下文老虎机问题，其中上下文和奖励均属于敏感信息。我们提出了 LinUCB 的一个简单加权变体，在 $(\\varepsilon,\\delta)$-JDP 下实现了高概率遗憾 $\\widetilde O(d\\sqrt{T}+d^{5/2}\\sqrt{\\log(2/\\delta)}/\\varepsilon)$，其中 $d$ 为特征维度，$T$ 为决策总轮数。因此，隐私保护带来的额外代价仅随 $T$ 以多对数级别增长。受抗污染线性老虎机的启发，我们的核心思想是使用与不确定性相关的权重，在与预测误差相关的几何结构中控制回归统计量的敏感度。这使得置信半径能够保持在非隐私情形下的统计尺度，并通过降权所产生的遗憾来吸收隐私代价。我们进一步开发了一种隐私保护的稀疏更新机制，在自适应选择的（轮次）上释放带噪声的回归增量。",
+    "tldr": "本文提出一种基于不确定性相关权重的简单加权 LinUCB 算法，在联合差分隐私下将隐私代价转化为仅随时间多对数级增长的附加遗憾项，同时保持与非隐私情形相同的置信半径尺度。",
+    "en_tdlr": "This paper proposes a simple uncertainty-weighted variant of LinUCB that achieves joint differential privacy by keeping confidence radii at their non-private statistical scale and absorbing the privacy cost as a regret penalty that grows only polylogarithmically with the time horizon."
 }

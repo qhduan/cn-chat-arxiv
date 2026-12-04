@@ -4,9 +4,8 @@
     "link": "https://arxiv.org/abs/2612.05065",
     "context": "Title: EDGAR: Experience- and Graph-Guided Recovery for Agentic Reasoning\nAbstract: arXiv:2612.05065v1 Announce Type: new  Abstract: LLM agents perform web and tool tasks through dependent actions, where an early error can redirect subsequent execution. Recovering requires deciding what to revise, what to retain, and how to continue within the remaining budget. We present EDGAR (Experience- and Graph-guided Agent Recovery), a framework for adaptive recovery with a frozen language model. Successful and failed training episodes guide a verifier in diagnosing the current trajectory and provide reusable approaches for continuation. An execution dependency graph supplies revision candidates and relevant history, while a persistent fact ledger preserves gathered knowledge across recovery attempts. A learned controller combines the diagnosis, remaining budget, and previous recovery outcomes to select guided continuation, rollback, restart, or reflective restart. Alternative recovery branches executed from a common training prefix provide both supervision for scope selection ",
     "path": "papers/26/12/2612.05065.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1193,
+    "translated_title": "EDGAR：基于经验与图引导的智能体推理恢复框架",
+    "translated_abstract": "大语言模型智能体通过相互依赖的动作来执行网页和工具任务，早期的一个错误可能会改变后续的执行方向。恢复过程需要决定修改什么、保留什么，以及如何在剩余预算内继续执行。我们提出了EDGAR（基于经验与图引导的智能体恢复），这是一个在冻结语言模型上实现自适应恢复的框架。成功与失败的训练回合引导验证器诊断当前轨迹，并提供可复用的继续执行方案。执行依赖图提供修订候选和相关历史，而持久化的事实账本在多次恢复尝试中保留已收集的知识。一个学习得到的控制器结合诊断结果、剩余预算和先前恢复结果，来选择引导式继续、回滚、重启或反思性重启。从共同训练前缀出发执行的其他恢复分支为范围选择提供监督（原文在此处截断）。",
+    "tldr": "EDGAR框架通过经验引导的诊断、执行依赖图、持久事实账本以及学习型控制器，让冻结的大语言模型智能体在出错后自适应地选择继续、回滚、重启或反思性重启等恢复策略，从而显著提升智能体推理的容错与自我恢复能力。"
 }

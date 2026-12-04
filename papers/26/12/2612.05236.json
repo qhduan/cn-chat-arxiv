@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.05236",
     "context": "Title: Risk-Aware Decision-Making in LLM Agents: Evaluating Abstention, Verification, and Evidence Freshness\nAbstract: arXiv:2612.05236v1 Announce Type: new  Abstract: Agents based on large language models (LLMs) that utilize tools must make a critical decision before taking any action: whether to act immediately, verify information first, seek clarification from the user, or abstain. This decision becomes more complex when previously verified evidence is no longer valid, requiring the agent to determine its validity through timestamps or event logs. We investigate this issue using two controlled test sets across five simulated tool-use domains. We compare five approaches: direct prompting, cautious prompting, self-review, always-verify, and a \"checklist-and-rule\" method. Five open-weight models were evaluated on both sets: Qwen2.5 (in 3B, 7B, 14B, and 32B-AWQ variants) and Mistral-Nemo 12B. The effectiveness of the checklist approach varies across models. Compared to direct prompting, the checklist leads to a significant increase in unsafe actions for the 3B and 7B models, whereas it results in a decr",
     "path": "papers/26/12/2612.05236.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1618,
+    "translated_title": "基于大语言模型智能体的风险感知决策：评估弃权、验证与证据新鲜度",
+    "translated_abstract": "基于大语言模型（LLM）并使用工具的智能体在采取任何行动之前必须做出一个关键决策：是立即行动、先验证信息、向用户寻求澄清，还是选择弃权。当先前已验证的证据不再有效时，这一决策变得更加复杂，此时智能体需要通过时间戳或事件日志来判断证据是否仍然有效。我们使用五个模拟工具使用领域的两个受控测试集来研究这一问题，并比较了五种方法：直接提示、谨慎提示、自我审查、始终验证以及“检查清单加规则”方法。我们在两个测试集上评估了五个开源权重模型：Qwen2.5（包括3B、7B、14B和32B-AWQ变体）和Mistral-Nemo 12B。研究结果表明，检查清单方法的有效性因模型而异：与直接提示相比，该方法导致3B和7B模型的不安全行为显著增加，而对于更大的模型则使不安全行为有所减少。",
+    "tldr": "该论文在五个模拟工具使用领域上比较了五种决策策略（直接提示、谨慎提示、自我审查、始终验证、检查清单加规则），发现“检查清单加规则”方法的效果因模型规模而异——对小型模型（3B/7B）反而增加不安全行为，对更大模型则有所改善，并强调智能体需通过时间戳或事件日志判断已过期证据的有效性。",
+    "en_tdlr": "This paper compares five decision-making strategies (direct prompting, cautious prompting, self-review, always-verify, and a checklist-and-rule method) across five simulated tool-use domains, showing that the checklist approach's effectiveness depends on model size—increasing unsafe actions for 3B/7B models while reducing them for larger ones—and highlights the need for LLM agents to assess evidence freshness via timestamps or event logs."
 }

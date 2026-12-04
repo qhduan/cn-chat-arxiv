@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.04908",
     "context": "Title: Deterministic and Probabilistic Spatio-Temporal Interaction Order Prediction from Human Mobility\nAbstract: arXiv:2612.04908v1 Announce Type: new  Abstract: Forecasting future interactions among moving agents--who meets whom, where, when, for how long, and in what order--supports epidemic modeling, crowd management, and urban planning. Existing mobility forecasting methods mainly model individual trajectories, while temporal link prediction often omits locations and durations. Moreover, mobility uncertainty allows multiple plausible interaction sequences from the same observations. We study Spatio-Temporal Interaction Order Prediction (ST-IOP) in deterministic and probabilistic settings. For deterministic ST-IOP, we propose InteractDiff, an event-level discrete diffusion framework forecasting location transitions and dwell durations, and deriving interactions and their temporal order from spatio-temporal overlap. For probabilistic ST-IOP, we introduce InteractDiff++, an inference-time extension retaining reachability-constrained mobility paths per agent and sampling joint scenarios to estima",
     "path": "papers/26/12/2612.04908.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1388,
+    "translated_title": "基于人类移动性的确定性与概率性时空交互顺序预测",
+    "translated_abstract": "arXiv:2612.04908v1 公告类型：新论文。摘要：预测移动主体之间的未来交互——谁与谁相遇、在哪里、何时、持续多长时间、以及以何种顺序发生——可为疫情建模、人群管理和城市规划提供支持。现有的移动性预测方法主要建模个体轨迹，而时序链路预测方法通常忽略位置和持续时间信息。此外，由于移动性存在不确定性，同一观测数据可能对应多种合理的交互序列。本文在确定性和概率性两种设定下研究时空交互顺序预测（ST-IOP）问题。针对确定性ST-IOP，我们提出InteractDiff，这是一个事件级离散扩散框架，用于预测位置转移和停留时长，并通过时空重叠关系推导出交互及其时间顺序。针对概率性ST-IOP，我们提出InteractDiff++，这是一个推理阶段的扩展方法，为每个主体保留受可达性约束的移动路径，并通过采样联合场景来估计（不确定性）。*（注：原文摘要在此处被截断）*",
+    "tldr": "本文提出InteractDiff和InteractDiff++两个框架，利用事件级离散扩散模型预测移动主体的位置转移与停留时长，从时空重叠中推导主体间交互及其发生顺序，并分别在确定性和概率性设定下解决时空交互顺序预测（ST-IOP）这一新问题。",
+    "en_tdlr": "This paper proposes InteractDiff and InteractDiff++, which leverage event-level discrete diffusion to forecast location transitions and dwell durations, derive interactions and their temporal order from spatio-temporal overlap, and address the new task of Spatio-Temporal Interaction Order Prediction (ST-IOP) in both deterministic and probabilistic settings."
 }

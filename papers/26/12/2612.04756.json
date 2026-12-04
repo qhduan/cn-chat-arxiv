@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.04756",
     "context": "Title: Shots Are Not Enough: Mask Coverage and Shot Precision in Adversarial Evaluation of Stochastic Quantum Neural Networks\nAbstract: arXiv:2612.04756v1 Announce Type: new  Abstract: Stochastic quantum neural networks (QNNs) couple finite circuit measurements with random gate masks, so adversarial evaluation must resolve both measurement precision and stochastic-support coverage. We study this interaction in a frozen five-seed ideal-circuit evaluation spanning two datasets, two QNN architectures, three budgets ($B\\in\\{128,512,2048\\}$), and three mask--shot allocations. Larger budgets modestly strengthen attacks, whereas fixed-budget reallocations have small, directionally inconsistent effects. Under matched scientific settings, the validation-selected SPSA configuration is weaker than parameter shift in all 18 predeclared strata per dataset; observed physical costs differ by estimator. An exact 512-mask oracle for the one-qubit model and quantitatively certified operational-$K$ references for the two-qubit model separate shot error from incomplete stochastic coverage. At $B2048$, all twelve calibration rows pass the ",
     "path": "papers/26/12/2612.04756.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1867,
+    "translated_title": "测量次数并不足够：随机量子神经网络对抗评估中的掩码覆盖与测量精度",
+    "translated_abstract": "随机量子神经网络将有限的电路测量与随机门掩码相结合，因此对抗评估必须同时解决测量精度与随机支撑覆盖两个问题。我们在一项固定的五随机种子理想电路评估中研究这种交互作用，该评估涵盖两个数据集、两种QNN架构、三种测量预算（B∈{128,512,2048}）以及三种掩码-测量分配方案。更大的预算能适度增强攻击效果，而固定预算下的重新分配只产生微小且方向不一致的影响。在匹配的科学设置下，经验证集选择的SPSA配置在每数据集所有18个预先声明的分层中均弱于参数移位方法；观测到的物理成本则因估计器而异。单量子比特模型的精确512掩码预言机以及双量子比特模型经定量认证的运行K参考值，将测量误差与不完整的随机覆盖区分开来。在B=2048时，所有十二个校准行均通过了……（原文摘要在此处截断）",
+    "tldr": "该论文系统研究了随机量子神经网络对抗评估中测量预算与随机掩码覆盖的交互作用，并通过精确预言机参考将测量误差与随机覆盖不足分离，发现增大测量预算仅适度增强攻击效果，而固定预算下的重新分配影响微小且方向不一致。",
+    "en_tdlr": "This paper systematically examines the interplay between shot budgets and random mask coverage in adversarial evaluation of stochastic quantum neural networks, using exact oracle references to separate shot error from incomplete stochastic coverage, showing that larger budgets only modestly strengthen attacks while fixed-budget reallocations have small and inconsistent effects."
 }

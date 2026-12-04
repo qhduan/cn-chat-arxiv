@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.04775",
     "context": "Title: PsyCogSim: Creating and Evaluating Psychiatry Interview Transcript Generation using Cognitive Model based Synthetic Patient Simulation\nAbstract: arXiv:2612.04775v1 Announce Type: new  Abstract: Large Language Model (LLM) based simulated patients can scale psychiatric interview research and training, but many lack stable psychological mechanisms across turns. We present PsyCogSim, a multi-agent synthetic psychiatric interview system that uses a cognitive behavioral therapy (CBT)-informed cognitive model. The cognitive model guides emotional appraisal, disclosure, avoidance, defensiveness, coping, and interpersonal sensitivity. We generate matched transcripts with and without the cognitive-model (CM) conditioning from identical patient profiles and evaluate them across 11 ordinal dimensions, including relational integration, developmental linkage, embodied affect, and functional specificity using LLM judges. We fit cumulative link mixed models, accounting for patient profile clustering, evaluation temperature, and transcript length. CM conditioning was associated with better ordinal ratings as per our pre-defined evaluation rubri",
     "path": "papers/26/12/2612.04775.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1172,
+    "translated_title": "PsyCogSim：基于认知模型的合成患者模拟创建与评估精神科访谈转录文本生成",
+    "translated_abstract": "基于大语言模型（LLM）的模拟患者可以扩展精神科访谈研究和训练的规模，但许多此类模拟患者在多轮对话中缺乏稳定的心理机制。我们提出了PsyCogSim，一个采用受认知行为疗法（CBT）启发的认知模型的多智能体合成精神科访谈系统。该认知模型指导情绪评估、自我表露、回避、防御、应对和人际敏感性。我们从相同的患者档案生成有和没有认知模型（CM）条件控制的匹配转录文本，并使用LLM评审员在11个有序维度上进行评估，包括关系整合、发展关联、具身情感和功能特异性。我们拟合了累积链接混合模型，并考虑了患者档案聚类、评估温度和转录文本长度等因素。根据预定义的评估标准，认知模型条件控制与更高的有序评分相关联。",
+    "tldr": "论文提出PsyCogSim，一个基于CBT认知模型的多智能体合成精神科访谈系统，通过认知模型条件控制显著提升了模拟患者对话中心理机制的稳定性和访谈转录文本的真实性。",
+    "en_tdlr": "The paper introduces PsyCogSim, a multi-agent synthetic psychiatric interview system with a CBT-informed cognitive model, whose conditioning significantly improves psychological stability and realism of simulated patient interview transcripts."
 }

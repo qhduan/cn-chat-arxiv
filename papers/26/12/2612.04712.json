@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.04712",
     "context": "Title: Learning Faster by Watching Others\nAbstract: arXiv:2612.04712v1 Announce Type: new  Abstract: Observing other agents strictly increases the speed of learning. We establish this result for rational long-lived agents who receive private signals every period and observe others' past actions, with evidence favoring either state matched by equally informative evidence favoring the other. In addition, we establish lower bounds on this improvement that increase with group size. For Gaussian signals, observing even one other agent guarantees at least a 20.8% improvement, approaching 50% as group size increases. The same guarantees hold in the limit of weak binary signals. Finally, our results extend to arbitrary directed networks, with guarantees increasing in the number of observed agents.",
     "path": "papers/26/12/2612.04712.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1014,
+    "translated_title": "观察他人以更快地学习",
+    "translated_abstract": "观察其他智能体能严格提高学习速度。我们针对理性的长期存续智能体建立了这一结果：这些智能体每期接收私人信号并观察他人过去的行为，且支持任一状态的证据总是由信息量相等的、支持另一状态的证据与之相匹配。此外，我们给出了这一学习改进的下界，且该下界随群体规模的增大而增加。对于高斯信号，即使只观察一个其他智能体，也至少能保证20.8%的改进，且随着群体规模增大，该改进接近50%。同样的保证在弱二值信号的极限情形下依然成立。最后，我们的结果可推广至任意有向网络，且保证随被观察智能体数量的增加而提升。",
+    "tldr": "本文证明了观察他人的过去行为能严格加快理性长期学习者的学习速度，并给出随观察人数增加而提升的改进下界——对高斯信号，仅观察一人即可保证至少20.8%的加速，观察人数增多时可接近50%。",
+    "en_tdlr": "This paper proves that observing others' past actions strictly accelerates learning for rational long-lived agents, establishing improvement lower bounds that grow with the number of observed agents—guaranteeing at least a 20.8% speedup from watching even one other agent under Gaussian signals, approaching 50% as the group size increases."
 }

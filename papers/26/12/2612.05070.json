@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.05070",
     "context": "Title: System Prompt Extraction against Vision-Language Models\nAbstract: arXiv:2612.05070v1 Announce Type: new  Abstract: System prompts are a foundational component of deployed vision-language large models (VLLMs), enabling service providers to shape model behavior, enforce usage policies, and embed proprietary business logic through confidential instructions prepended to user inputs at inference time. As these instructions frequently encode competitive advantages and sensitive operational details, they are treated as protected assets by deploying organizations. Prior work has demonstrated that system prompts are susceptible to extraction attacks, wherein adversaries construct malicious queries to coerce a model into disclosing its hidden context. However, existing attacks operate exclusively in the textual modality, leaving the visual channel entirely unexplored as an attack vector. This is a significant oversight: visual tokens are projected into the text embedding space, making the image a co-equal input to the decoder that processes the system prompt, ",
     "path": "papers/26/12/2612.05070.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1019,
+    "translated_title": "针对视觉语言模型的系统提示词提取攻击",
+    "translated_abstract": "系统提示词是已部署视觉语言大模型（VLLMs）的基础组成部分，它使服务提供商能够通过在推理时前置到用户输入的机密指令来塑造模型行为、强制执行使用政策并嵌入专有业务逻辑。由于这些指令通常包含竞争优势和敏感的运营细节，部署组织将其视为受保护的资产。先前的研究已证明系统提示词容易受到提取攻击，即攻击者通过构造恶意查询来迫使模型泄露其隐藏的上下文。然而，现有攻击仅在文本模态下运作，将视觉通道作为攻击向量尚未被探索。这是一个重大的疏忽：视觉标记被投影到文本嵌入空间中，使得图像成为处理系统提示词的解码器的同等输入……",
+    "tldr": "该论文首次提出了针对视觉语言模型的视觉模态系统提示词提取攻击，利用视觉标记被投影到文本嵌入空间的特性，通过图像这一全新的攻击向量迫使模型泄露其隐藏的系统提示词。",
+    "en_tdlr": "This paper presents the first visual-modality system prompt extraction attack against vision-language models, exploiting the fact that visual tokens are projected into the text embedding space to leak hidden system prompts through image-based attack vectors."
 }

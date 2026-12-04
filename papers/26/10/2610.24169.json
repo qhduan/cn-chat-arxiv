@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2610.24169",
     "context": "Title: A Pricing and Hedging Framework for Infinite-Dimensional Financial Markets\nAbstract: arXiv:2610.24169v3 Announce Type: replace  Abstract: In this paper, we provide a comprehensive study of how the classical Black--Scholes-type market framework behaves in an infinite-dimensional setting. The asset prices are modeled by stochastic evolution equations in a separable Hilbert space. The evolution of the risk-free asset and the corresponding discounting operators are governed by a strongly continuous group of operators. Accordingly, we consider contingent claims with Hilbert-space-valued payoffs. The pricing and hedging of such claims are investigated by deriving the corresponding Hilbert-space-valued Black--Scholes equations and establishing exact replication results for both strong and mild solutions. The analysis also covers the special case in which real-valued contingent claims are allowed. Further attention is devoted to no-arbitrage and market completeness. As a particular instance of the general framework, we study geometric Brownian motions in Hilbert spaces. These ",
     "path": "papers/26/10/2610.24169.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1158,
+    "translated_title": "无限维金融市场的定价与对冲框架",
+    "translated_abstract": "本文对经典的Black–Scholes型市场框架在无限维情形下的表现进行了全面研究。资产价格由可分希尔伯特空间中的随机演化方程来建模。无风险资产的演化及相应的贴现算子由一个强连续算子群所支配。据此，我们考虑具有希尔伯特空间值收益的未定权益（或有债权），通过推导相应的希尔伯特空间值Black–Scholes方程，并对强解和温和解建立精确复制结果，来研究此类权益的定价与对冲。分析还涵盖了允许实值未定权益的特殊情形。此外，本文还进一步关注无套利与市场完备性问题。作为一般框架的一个具体实例，我们研究了希尔伯特空间中的几何布朗运动。",
+    "tldr": "本文将经典的Black-Scholes定价与对冲框架推广至可分希尔伯特空间中的无限维金融市场，推导出希尔伯特空间值的Black-Scholes方程，建立了强解与温和解下的精确复制结果，并分析了无套利与市场完备性条件。",
+    "en_tdlr": "This paper extends the classical Black-Scholes pricing and hedging framework to infinite-dimensional financial markets modeled in a separable Hilbert space, deriving Hilbert-space-valued Black-Scholes equations, establishing exact replication results for both strong and mild solutions, and analyzing no-arbitrage and market completeness."
 }

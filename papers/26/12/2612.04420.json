@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.04420",
     "context": "Title: The Impossibility of Universal Alignment: What Must be Sacrificed?\nAbstract: arXiv:2612.04420v1 Announce Type: new  Abstract: AI alignment is commonly framed as a fixed target: an AI system learns what people want and then optimizes for it. This framing breaks down when AI agents serve multiple stakeholders, interact with one another, and influence the preferences they are supposed to learn. We propose instead viewing alignment for general-purpose AI as an ongoing, resource-bounded, multi-stakeholder process of interaction, adaptation, and revision among humans and AI agents. We argue that no alignment process can satisfy all desirable properties simultaneously under the assumptions of the models considered. Impossibility results from social choice and repeated-training models reveal fundamental incompatibilities, making explicit trade-offs unavoidable. The fundamental challenge is therefore not merely to align AI systems, but to determine which properties of the alignment process to preserve, which to sacrifice, and how to govern those choices. Because alignme",
     "path": "papers/26/12/2612.04420.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1705,
+    "translated_title": "普遍对齐的不可能性：必须牺牲什么？",
+    "translated_abstract": "AI对齐通常被框定为一个固定目标：AI系统学习人们想要什么，然后据此进行优化。当AI智能体服务于多个利益相关者、彼此之间相互作用，并影响它们本应学习的偏好时，这种框架便失效了。我们转而提出，应将通用人工智能的对齐视为人类与AI智能体之间一个持续的、资源受限的、多方利益相关者参与的互动、适应与修订过程。我们认为，在所考虑模型的假设下，没有任何对齐过程能够同时满足所有理想属性。来自社会选择理论和重复训练模型的不可能性结果揭示了根本上的不相容性，使得显式权衡不可避免。因此，根本的挑战不仅仅是让AI系统实现对齐，而是要确定应保留对齐过程的哪些属性、应牺牲哪些属性，以及如何治理这些选择。",
+    "tldr": "本文证明当AI服务于多方利益相关者时，不存在能同时满足所有理想属性的对齐过程，应将对齐视为持续的、资源受限的多方权衡过程，其核心挑战在于决定保留哪些属性、牺牲哪些属性以及如何治理这些选择。",
+    "en_tdlr": "This paper proves that no alignment process can satisfy all desirable properties simultaneously when AI serves multiple stakeholders, reframing alignment as an ongoing, resource-bounded multi-stakeholder process whose core challenge is deciding which properties to preserve, which to sacrifice, and how to govern those choices."
 }

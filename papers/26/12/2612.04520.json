@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.04520",
     "context": "Title: Compiling Deterministic and Continuous Programs into Pretrained Transformer Weights\nAbstract: arXiv:2612.04520v1 Announce Type: new  Abstract: Sparse Mixture-of-Experts (MoE) language models leave hundreds of routed experts inactive on calibration prose, creating dormant parameter banks inside pretrained weights. Here we introduce Dominant-Beacon Orthogonal Preemption, a closed-form, zero-gradient compilation method that embeds stateful deterministic and continuous programs exclusively inside calibration-cold experts while keeping every tensor shape, the parameter count, every attention layer, every shared expert, and both vocabulary matrices bit-identical. Triggered by an orthogonal router beacon, these cold-expert circuits execute multi-tenant arithmetic, continuous quantum simulation, in-weight backpropagation, cellular automata, three-dimensional ray casting, and a stateful three-map game engine across distinct MoE architectures. Across three representative compiled builds screened on five capability benchmarks and held-out web text , observed capability changes are small a",
     "path": "papers/26/12/2612.04520.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1196,
+    "translated_title": "将确定性与连续程序编译进预训练Transformer权重",
+    "translated_abstract": "稀疏混合专家语言模型在校准文本上会使数百个被路由的专家处于不活跃状态，从而在预训练权重内部形成休眠的参数库。本文提出“主导信标正交抢占”，这是一种闭式解、零梯度的编译方法，能够将有状态的确定性和连续程序专门嵌入到校准冷专家之中，同时保持所有张量形状、参数数量、每个注意力层、每个共享专家以及两个词表矩阵在比特级上完全一致。由正交路由信标触发，这些冷专家电路可以在不同的MoE架构上执行多租户算术运算、连续量子模拟、权重内反向传播、元胞自动机、三维光线投射以及一个有状态的三地图游戏引擎。在基于五个能力基准和留出网络文本筛选的三个代表性编译构建中，观察到的能力变化很小。",
+    "tldr": "本文提出一种闭式解、零梯度的编译方法“主导信标正交抢占”，可将有状态的确定性和连续程序嵌入MoE模型中休眠的冷专家权重内，且保持原模型所有参数比特级不变、能力几乎无损。",
+    "en_tdlr": "This paper introduces Dominant-Beacon Orthogonal Preemption, a closed-form, zero-gradient compilation method that embeds stateful deterministic and continuous programs into dormant cold experts of MoE models while keeping all original parameters bit-identical with negligible capability loss."
 }

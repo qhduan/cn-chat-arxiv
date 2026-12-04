@@ -19,15 +19,16 @@
 | [^15] | [Augmenting LSTM performance on financial time series forecasting via architecture search](https://arxiv.org/abs/2612.01811) | 该论文提出利用神经架构搜索（NAS）技术自动优化LSTM架构，使单一模型无需人工定制即可处理多种金融时间序列数据，并首次引入“带拒绝的分类”作为评估基准。 |
 | [^16] | [The Information Content of News Embeddings](https://arxiv.org/abs/2611.33458) | 该论文的核心贡献在于将新闻嵌入按内容（事件类别、公司身份、特异成分）和时间（历史水平与当前偏离）进行分解，发现其收益预测能力主要来自事件类别以及早期报道中已有的公司信息，而非真正新的新闻意外信息。 |
 | [^17] | [Social Networks and the Propagation of Household Shocks to Asset Prices](https://arxiv.org/abs/2611.01540) | 该论文在社会网络上构建了一个金融加权的传播算子，证明家庭局部冲击会经由社会网络传播并影响信贷价格（超额债券溢价），且由于不同网络模式下响应衰减速率不同，没有任何单一中心性指标能概括跨期限的风险敞口，并以风暴冲击数据实证验证了这一机制。 |
-| [^18] | [Proper-score observation-driven filters: local geometry, estimation, and continuous-time limits](https://arxiv.org/abs/2608.02828) | 该论文将观测驱动滤波器的更新机制从传统对数得分推广到一般的可微适当评分规则，分离了评分规则、缩放和自回归分量三者的作用，刻画了局部均值回归与更新噪声的几何性质，并证明了高频尺度模型下中心化更新收敛于扩散过程而非中心化更新遵循确定性均值流。 |
-| [^19] | [Randomness in large language models: What researchers need to know (and report)](https://arxiv.org/abs/2607.24372) | 本文系统梳理了大语言模型输出中随机性的多种来源（包括有意的采样、隐式模型更新、数值舍入和专家路由），指出即使将温度设为零或本地运行开放权重模型也难以实现完全复现，并提醒研究者需要了解并在研究中报告这些随机性问题。 |
-| [^20] | [Portfolio Optimization with Interacting Fast and Slow Latent Drift Factors](https://arxiv.org/abs/2607.01705) | 本文利用Kalman-Bucy滤波求解了部分信息下的投资组合优化问题，证明最优短视需求可由价格与滤波自适应MACD信号（价格快慢指数移动平均之差）的因果仿射泛函生成，并刻画了当Kalman增益收敛时短视投资组合的两种极限形式。 |
-| [^21] | [A Hybrid LSMC-PDE Method for Bermudan Option Pricing under the Gatheral Double Mean-Reverting Model](https://arxiv.org/abs/2606.11237) | 本文首次将混合最小二乘蒙特卡洛-偏微分方程框架应用于GDMR随机波动率模型下的百慕大期权定价，通过推导条件高斯表示将定价问题降维为可用傅里叶方法求解的一维问题，并为欧式期权提供了半解析定价表示。 |
-| [^22] | [Joint Exclusivity](https://arxiv.org/abs/2604.17490) | 本文提出了一种新的“联合互斥性”概念，允许非负随机向量中所有分量同时为正被禁止，但保留灵活的边际分布，并给出了存在性准则及构造方法。 |
-| [^23] | [The Dynamic Theory of Economic Complexity](https://arxiv.org/abs/2512.10672) | 该论文提出了一个基于弱连接生产函数与跨活动共享能力积累的经济复杂性动态理论，预测了从无条件收敛到可调节条件收敛的转变以及路径依赖多样化机制，并通过国际贸易数据进行了实证检验。 |
-| [^24] | [Rough SABR Forward Market Model](https://arxiv.org/abs/2509.25975) | 本文通过将粗糙随机波动率引入远期市场模型并建立互换期权隐含波动率的严格渐近展开，弥合了HJM一致的远期期限利率模型与随机波动率远期互换利率模型之间的差距，并在USD SOFR数据校准中展现出更稳定的波动率的波动率估计与良好的波动率微笑拟合效果。 |
-| [^25] | [Dependency Network-Based Portfolio Design: A Theoretical and Empirical Assessment of Pairwise GFEVD](https://arxiv.org/abs/2507.20039) | 本研究从理论和实证两方面系统评估了成对GFEVD网络相较于皮尔逊相关网络在股票组合选择中的价值，建立了最小生成树等价性与稳定性条件，并发现尽管网络结构逐周变化，所选股票组合仍具有较高的稳定性。 |
-| [^26] | [Using the Dual-Privacy Framework to Understand Consumers' Perceived Privacy Violations Under Different Firm Practices in Online Advertising](https://arxiv.org/abs/2403.03612) | 使用双重隐私框架研究在线广告中消费者对不同公司实践下的知觉隐私侵犯，发现不同广告实践中数据流动和消费者跟踪方式的差异会导致不同程度的隐私侵犯感受。 |
+| [^18] | [A Pricing and Hedging Framework for Infinite-Dimensional Financial Markets](https://arxiv.org/abs/2610.24169) | 本文将经典的Black-Scholes定价与对冲框架推广至可分希尔伯特空间中的无限维金融市场，推导出希尔伯特空间值的Black-Scholes方程，建立了强解与温和解下的精确复制结果，并分析了无套利与市场完备性条件。 |
+| [^19] | [Proper-score observation-driven filters: local geometry, estimation, and continuous-time limits](https://arxiv.org/abs/2608.02828) | 该论文将观测驱动滤波器的更新机制从传统对数得分推广到一般的可微适当评分规则，分离了评分规则、缩放和自回归分量三者的作用，刻画了局部均值回归与更新噪声的几何性质，并证明了高频尺度模型下中心化更新收敛于扩散过程而非中心化更新遵循确定性均值流。 |
+| [^20] | [Randomness in large language models: What researchers need to know (and report)](https://arxiv.org/abs/2607.24372) | 本文系统梳理了大语言模型输出中随机性的多种来源（包括有意的采样、隐式模型更新、数值舍入和专家路由），指出即使将温度设为零或本地运行开放权重模型也难以实现完全复现，并提醒研究者需要了解并在研究中报告这些随机性问题。 |
+| [^21] | [Portfolio Optimization with Interacting Fast and Slow Latent Drift Factors](https://arxiv.org/abs/2607.01705) | 本文利用Kalman-Bucy滤波求解了部分信息下的投资组合优化问题，证明最优短视需求可由价格与滤波自适应MACD信号（价格快慢指数移动平均之差）的因果仿射泛函生成，并刻画了当Kalman增益收敛时短视投资组合的两种极限形式。 |
+| [^22] | [A Hybrid LSMC-PDE Method for Bermudan Option Pricing under the Gatheral Double Mean-Reverting Model](https://arxiv.org/abs/2606.11237) | 本文首次将混合最小二乘蒙特卡洛-偏微分方程框架应用于GDMR随机波动率模型下的百慕大期权定价，通过推导条件高斯表示将定价问题降维为可用傅里叶方法求解的一维问题，并为欧式期权提供了半解析定价表示。 |
+| [^23] | [Joint Exclusivity](https://arxiv.org/abs/2604.17490) | 本文提出了一种新的“联合互斥性”概念，允许非负随机向量中所有分量同时为正被禁止，但保留灵活的边际分布，并给出了存在性准则及构造方法。 |
+| [^24] | [The Dynamic Theory of Economic Complexity](https://arxiv.org/abs/2512.10672) | 该论文提出了一个基于弱连接生产函数与跨活动共享能力积累的经济复杂性动态理论，预测了从无条件收敛到可调节条件收敛的转变以及路径依赖多样化机制，并通过国际贸易数据进行了实证检验。 |
+| [^25] | [Rough SABR Forward Market Model](https://arxiv.org/abs/2509.25975) | 本文通过将粗糙随机波动率引入远期市场模型并建立互换期权隐含波动率的严格渐近展开，弥合了HJM一致的远期期限利率模型与随机波动率远期互换利率模型之间的差距，并在USD SOFR数据校准中展现出更稳定的波动率的波动率估计与良好的波动率微笑拟合效果。 |
+| [^26] | [Dependency Network-Based Portfolio Design: A Theoretical and Empirical Assessment of Pairwise GFEVD](https://arxiv.org/abs/2507.20039) | 本研究从理论和实证两方面系统评估了成对GFEVD网络相较于皮尔逊相关网络在股票组合选择中的价值，建立了最小生成树等价性与稳定性条件，并发现尽管网络结构逐周变化，所选股票组合仍具有较高的稳定性。 |
+| [^27] | [Using the Dual-Privacy Framework to Understand Consumers' Perceived Privacy Violations Under Different Firm Practices in Online Advertising](https://arxiv.org/abs/2403.03612) | 使用双重隐私框架研究在线广告中消费者对不同公司实践下的知觉隐私侵犯，发现不同广告实践中数据流动和消费者跟踪方式的差异会导致不同程度的隐私侵犯感受。 |
 
 # 详细
 
@@ -269,7 +270,21 @@
 
     arXiv:2611.01540v1 Announce Type: new  Abstract: When can local household disturbances move credit prices? I develop a financially weighted propagation operator on the social network. In a conditional household-intermediary equilibrium, its projection determines the household-demand component of the excess bond premium. Because responses decay at different rates across network patterns and channels, a location's relative financial importance generically changes with the horizon, so no single centrality measure summarizes exposure across horizons. Household measurements recover this projection exactly when they span independently measured demand sensitivities. Empirically, social exposure to storm-damaged counties is negatively associated with spending weeks later in counties outside the recorded footprints. In simulations on the observed network under the model's diffusion law, the operator predicts the propagated credit-premium component of held-out storms with about 30 percent less e
     
-[^18]: 适当评分观测驱动滤波器：局部几何、估计与连续时间极限
+[^18]: 无限维金融市场的定价与对冲框架
+
+    A Pricing and Hedging Framework for Infinite-Dimensional Financial Markets
+
+    [https://arxiv.org/abs/2610.24169](https://arxiv.org/abs/2610.24169)
+
+    本文将经典的Black-Scholes定价与对冲框架推广至可分希尔伯特空间中的无限维金融市场，推导出希尔伯特空间值的Black-Scholes方程，建立了强解与温和解下的精确复制结果，并分析了无套利与市场完备性条件。
+
+    
+
+    本文对经典的Black–Scholes型市场框架在无限维情形下的表现进行了全面研究。资产价格由可分希尔伯特空间中的随机演化方程来建模。无风险资产的演化及相应的贴现算子由一个强连续算子群所支配。据此，我们考虑具有希尔伯特空间值收益的未定权益（或有债权），通过推导相应的希尔伯特空间值Black–Scholes方程，并对强解和温和解建立精确复制结果，来研究此类权益的定价与对冲。分析还涵盖了允许实值未定权益的特殊情形。此外，本文还进一步关注无套利与市场完备性问题。作为一般框架的一个具体实例，我们研究了希尔伯特空间中的几何布朗运动。
+
+    arXiv:2610.24169v3 Announce Type: replace  Abstract: In this paper, we provide a comprehensive study of how the classical Black--Scholes-type market framework behaves in an infinite-dimensional setting. The asset prices are modeled by stochastic evolution equations in a separable Hilbert space. The evolution of the risk-free asset and the corresponding discounting operators are governed by a strongly continuous group of operators. Accordingly, we consider contingent claims with Hilbert-space-valued payoffs. The pricing and hedging of such claims are investigated by deriving the corresponding Hilbert-space-valued Black--Scholes equations and establishing exact replication results for both strong and mild solutions. The analysis also covers the special case in which real-valued contingent claims are allowed. Further attention is devoted to no-arbitrage and market completeness. As a particular instance of the general framework, we study geometric Brownian motions in Hilbert spaces. These 
+    
+[^19]: 适当评分观测驱动滤波器：局部几何、估计与连续时间极限
 
     Proper-score observation-driven filters: local geometry, estimation, and continuous-time limits
 
@@ -283,7 +298,7 @@
 
     arXiv:2608.02828v2 Announce Type: replace-cross  Abstract: Observation-driven filters usually use the likelihood score, tying their updates to the logarithmic scoring rule. We study recursions driven instead by the negative parameter derivative of a differentiable proper scoring rule, under a declared working family and predictable scaling. This separates three roles: the rule determines the conditional risk projection and tail response; the scaling converts its derivative into the implemented update; and the autoregressive component determines the composite dynamic centre. We characterize local mean reversion and update noise through risk curvature and innovation variance, which coincide for the log score under the information identity but generally differ. For high-frequency scale models, centred updates converge to diffusions, whereas non-centred updates follow deterministic mean flows. When the rule-specific projection moves over time, the local tracking error admits an Ornstein--U
     
-[^19]: 大语言模型中的随机性：研究者需要了解（并报告）的内容
+[^20]: 大语言模型中的随机性：研究者需要了解（并报告）的内容
 
     Randomness in large language models: What researchers need to know (and report)
 
@@ -297,7 +312,7 @@
 
     arXiv:2607.24372v2 Announce Type: replace  Abstract: Large language models (LLMs) are increasingly used to generate data for research. Typical use cases are classifications, annotations, information extraction, and generation of numerical scores. Unlike conventional measurements, LLM outputs can vary across repeated requests even when the prompt and apparent model settings remain unchanged. This variation arises from deliberate sampling, silent model updates, numerical rounding, or expert routing. Setting a dedicated temperature parameter to zero removes deliberate sampling when that option is available, but it does not eliminate the other sources of randomness. Exact reproduction is therefore generally not possible when using proprietary application programming interfaces. Local execution of open-weight models offers greater control, but reproducibility still depends on the complete hardware and software stack. We illustrate these issues through sentiment classifications of corporate 
     
-[^20]: 具有相互作用的快慢潜在漂移因子的投资组合优化
+[^21]: 具有相互作用的快慢潜在漂移因子的投资组合优化
 
     Portfolio Optimization with Interacting Fast and Slow Latent Drift Factors
 
@@ -311,7 +326,7 @@
 
     arXiv:2607.01705v2 Announce Type: replace  Abstract: We consider a class of partial-information portfolio optimization problems where a traded spread exhibits short-run momentum and long-run mean reversion driven by latent Gaussian factors. Using Kalman-Bucy filtering, we derive and verify optimal portfolios under logarithmic, exponential, and power utility over arbitrary finite horizons. In each case, optimal demand decomposes into a myopic bet on expected price changes and, under power and exponential utility, an additional intertemporal hedging component. At finite times, we show that myopic demand is generated by a causal affine functional of current price and a filter adaptive MACD signal, a difference of fast and slow exponential moving averages of price whose loadings follow the Kalman gain. As the gain converges, the myopic portfolio converges to one of two forms. When the separation between the decay rates of the fast and slow estimates dominates the feedback that learning cre
     
-[^21]: Gatheral双均值回归模型下百慕大期权定价的混合LSMC-PDE方法
+[^22]: Gatheral双均值回归模型下百慕大期权定价的混合LSMC-PDE方法
 
     A Hybrid LSMC-PDE Method for Bermudan Option Pricing under the Gatheral Double Mean-Reverting Model
 
@@ -325,7 +340,7 @@
 
     arXiv:2606.11237v2 Announce Type: replace  Abstract: We study Bermudan option pricing under the empirically supported Gatheral Double Mean-Reverting (GDMR) stochastic volatility model. The model features a variance process together with a stochastic long-run mean variance process and allows Constant Elasticity of Variance (CEV)-type exponents in the diffusion coefficients. Given that the pricing of early-exercise derivatives under the GDMR model remains largely unexplored in the literature, we adapt a hybrid least-squares Monte Carlo-partial differential equation (Hybrid LSMC-PDE) framework to this model and provide a detailed model-specific implementation. We derive a conditional Gaussian representation, which also yields a semi-analytical representation for European option pricing under the GDMR model. Conditioning on simulated variance paths, the pricing problem reduces to a one-dimensional problem in the asset price, which is solved by a Fourier-based approach, while the remaining 
     
-[^22]: 联合互斥性
+[^23]: 联合互斥性
 
     Joint Exclusivity
 
@@ -339,7 +354,7 @@
 
     arXiv:2604.17490v2 Announce Type: replace-cross  Abstract: We introduce \emph{joint exclusivity} (JE), a flexible extension of mutual exclusivity for non-negative random vectors that prohibits only the simultaneous positivity of all $n$ components. Unlike mutual exclusivity, JE admits a broad class of marginals while retaining a sharp existence criterion. We prove that a JE random vector with prescribed marginals $F_1,\ldots,F_n$ exists if and only if \[ \sum_{i=1}^n \overline{F}_i(0)\le n-1. \] We also provide a canonical face-based construction with freely specified copulas within each face, and show that the trivariate case can elegantly be reduced to a one-parameter family. Finally, we extend the framework through Wang-type distortions and an $m$-exclusivity hierarchy interpolating between mutual exclusivity and JE.
     
-[^23]: 经济复杂性的动态理论
+[^24]: 经济复杂性的动态理论
 
     The Dynamic Theory of Economic Complexity
 
@@ -353,7 +368,7 @@
 
     arXiv:2512.10672v2 Announce Type: replace  Abstract: Why do some activities grow faster in some economies than others? We develop a dynamic model of economic complexity in which output is determined by a weak-link production function and investment contributes to the accumulation of capabilities shared across activities. We test the model empirically by exploring two of its predictions. First, the model predicts that the capability stock at which the accumulation of a capability is fastest increases with the capability requirements of an activity. This implies a transition from unconditional to conditional convergence and a tunable conditional convergence regime. Second, shared capabilities provide a mechanism for path-dependent diversification (the principle of relatedness), including signs for the expected interaction terms between relatedness and complexity terms in regressions exploring growth by economy and activity. We evaluate these predictions using international trade, and sub
     
-[^24]: 粗糙SABR远期市场模型
+[^25]: 粗糙SABR远期市场模型
 
     Rough SABR Forward Market Model
 
@@ -367,7 +382,7 @@
 
     arXiv:2509.25975v2 Announce Type: replace  Abstract: This paper advances interest rate modeling in the post-LIBOR era by introducing rough stochastic volatility into the Forward Market Model (FMM). We establish a rigorous asymptotic expansion of swaption implied volatility, connecting the FMM to a rough Bergomi-type framework for forward swap rates. This contribution bridges the gap between Heath-Jarrow-Morton (HJM)-consistent forward term rate models and forward swap rate models with stochastic volatility, offering a parsimonious yet precise framework for modeling swaption volatility surfaces. In calibrations to USD SOFR swaption data, the rough specification yields volatility-of-volatility estimates that vary less across option expiries than those obtained under the non-rough specification. When calibrated to short-tenor smiles and at-the-money quotes for longer tenors, the model also reproduces the main features of longer-tenor implied volatility smiles away from the money. The resu
     
-[^25]: 基于依赖网络的投资组合设计：成对广义预测误差方差分解（GFEVD）的理论与实证评估
+[^26]: 基于依赖网络的投资组合设计：成对广义预测误差方差分解（GFEVD）的理论与实证评估
 
     Dependency Network-Based Portfolio Design: A Theoretical and Empirical Assessment of Pairwise GFEVD
 
@@ -381,7 +396,7 @@
 
     arXiv:2507.20039v2 Announce Type: replace-cross  Abstract: This study examines whether pairwise Generalized Forecast Error Variance Decomposition (GFEVD) provides additional information for equity portfolio selection beyond contemporaneous Pearson correlation. We establish the conditions under which pairwise GFEVD and absolute innovation correlation produce equivalent Minimum Spanning Trees (MSTs), and derive sufficient conditions for network and stock selection stability under perturbations in edge costs. We further develop a rolling-window estimation error bound that characterizes the trade-off between sampling error and time variation in dependence relationships. Using 451 U.S. stocks and 293 weekly formation dates, we compare GFEVD networks with absolute and signed Pearson networks under common portfolio construction and trading rules. Although the estimated MSTs change across all 876 adjacent-week comparisons, the selected five-stock sets remain unchanged in 194 cases. Under the p
     
-[^26]: 使用双重隐私框架理解在线广告中消费者对不同公司实践下的知觉隐私侵犯
+[^27]: 使用双重隐私框架理解在线广告中消费者对不同公司实践下的知觉隐私侵犯
 
     Using the Dual-Privacy Framework to Understand Consumers' Perceived Privacy Violations Under Different Firm Practices in Online Advertising
 

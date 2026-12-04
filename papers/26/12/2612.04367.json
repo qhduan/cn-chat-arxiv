@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.04367",
     "context": "Title: Scaling fMRI Foundation Models with Native-Space Data from Heterogeneous Public Studies\nAbstract: arXiv:2612.04367v1 Announce Type: new  Abstract: Preparing fMRI for foundation model training usually involves computationally expensive data cleaning and alignment steps, including nonlinear deformation of brains to a shared anatomical template. We test a minimalist approach that preserves brains' native shape and greatly simplifies the preprocessing pipeline, placing more burden on the foundation model. Our pipeline prepares the median participant's data in less than 16 minutes on one CPU core, enabling us to train the first fMRI foundation model on most of OpenNeuro's eligible data: 22,373 recording hours from 837 studies and approximately 30,000 participants. We evaluate the resulting model on seven classification tasks from the Brainmarks benchmark suite. We hypothesized that native-space pretraining would trail template-space pretraining at matched data scale and that scaling to more data would close the gap. Surprisingly, the two perform roughly on par, and at a fixed training b",
     "path": "papers/26/12/2612.04367.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1274,
+    "translated_title": "利用来自异构公开研究的原生空间数据扩展fMRI基础模型",
+    "translated_abstract": "为基础模型训练准备fMRI数据通常涉及计算代价高昂的数据清洗和对齐步骤，包括将大脑非线性形变到共享的解剖模板。我们测试了一种极简方法：保留大脑的原生形状，大幅简化预处理流程，并将更多负担转移给基础模型本身。该流程在单个CPU核心上仅需不到16分钟即可处理完中位数参与者的数据，使我们能够在OpenNeuro的大部分合格数据上训练首个fMRI基础模型：涵盖837项研究、约30,000名参与者的22,373小时记录数据。我们在Brainmarks基准测试套件的七个分类任务上评估了所得到的模型。我们原本假设在相同数据规模下，原生空间预训练会落后于模板空间预训练，而扩展到更多数据将缩小这一差距。令人惊讶的是，两者的表现大致相当，并且在固定训练预算下（摘要在此处截断）……",
+    "tldr": "该研究提出一种保留大脑原生形状的极简fMRI预处理流程（单CPU核心16分钟内处理一人数据），并首次在OpenNeuro约3万名参与者、2.2万余小时的数据上训练fMRI基础模型，发现原生空间预训练与模板空间预训练表现大致相当。",
+    "en_tdlr": "This work introduces a minimalist native-space fMRI preprocessing pipeline (under 16 minutes per participant on one CPU core) and trains the first fMRI foundation model on ~30,000 participants from OpenNeuro, surprisingly finding native-space pretraining performs roughly on par with template-space pretraining."
 }

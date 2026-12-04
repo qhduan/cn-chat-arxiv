@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2407.14959",
     "context": "Title: (Non-)Commutative Aggregation\nAbstract: arXiv:2407.14959v2 Announce Type: replace  Abstract: Commutativity is a normative criterion of aggregation and updating stating that the aggregation of expert posteriors should be identical to the update of the aggregated priors. I propose a thought experiment that raises questions about the normative appeal of Commutativity. I propose a weakened version of Commutativity and show how that assumption plays central roles in the characterization of linear belief aggregation, multiple-weight aggregation, and an aggregation rule which can be viewed as the outcome of a game played by \"dual-selves,\" Pessimism and Optimism. Under suitable conditions, I establish equivalences between various relaxations of Commutativity and classic axioms for decision-making under uncertainty, including Independence, C-Independence, and Ambiguity Aversion.",
     "path": "papers/24/07/2407.14959.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1456,
+    "translated_title": "（非）可交换聚合",
+    "translated_abstract": "可交换性是聚合与更新的一个规范性准则，它要求专家后验概率的聚合结果应当与先验概率聚合后的更新结果相同。我提出了一个思想实验，对可交换性的规范性吸引力提出质疑。我提出了可交换性的一个弱化版本，并展示了该假设如何在线性信念聚合、多权重聚合，以及一种可视为由“双重自我”——悲观自我与乐观自我——进行博弈所产生的聚合规则的公理化刻画中发挥核心作用。在适当条件下，我建立了可交换性的各种放宽形式与不确定性下决策的经典公理之间的等价关系，包括独立性、C-独立性和模糊厌恶。",
+    "tldr": "本文通过思想实验质疑可交换性这一聚合准则的合理性，提出其弱化版本，并证明可交换性的各种放宽形式与不确定性决策的经典公理（独立性、C-独立性和模糊厌恶）等价，同时在线性信念聚合、多权重聚合及“双重自我”博弈聚合规则的刻画中发挥核心作用。",
+    "en_tdlr": "This paper questions the normative appeal of Commutativity, proposes a weakened version of it, establishes equivalences between its relaxations and classic decision-theoretic axioms (Independence, C-Independence, and Ambiguity Aversion), and demonstrates its central role in characterizing linear, multiple-weight, and \"dual-selves\" belief aggregation rules."
 }

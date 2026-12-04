@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.05214",
     "context": "Title: Global Patterns of English: Accent Variation and Language Relationships in Self-Supervised Speech Representations\nAbstract: arXiv:2612.05214v1 Announce Type: new  Abstract: Self-supervised speech models (S3Ms) have become useful tools for analyzing speech variation, yet their potential for studying global patterns in accented speech remains underexplored. We investigate the structure of second-language (L2) English accents across various first-language (L1) backgrounds as encoded in the latent spaces of S3Ms. Using a controlled dataset of read English speech, we extract and compare layer-wise representations from a pretrained and language identification fine-tuned models. We find that middle transformer layers yield accent representations whose pairwise distances correlate significantly with geographical, human genetic, and lexical distances among the speakers' background languages. Comparison with L1 speech data reveals substantial correspondence between language and accent distance structures. However, the accent representations form more cohesive clusters, potentially because controlling for linguistic c",
     "path": "papers/26/12/2612.05214.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1329,
+    "translated_title": "英语的全球模式：自监督语音表征中的口音变化与语言关系",
+    "translated_abstract": "自监督语音模型（S3Ms）已成为分析语音变化的有用工具，但其在研究口音化语音全球模式方面的潜力仍未得到充分探索。我们研究了不同第一语言（L1）背景下第二语言（L2）英语口音在自监督语音模型潜在空间中所编码的结构。利用一个受控的英语朗读语音数据集，我们从预训练模型和经语言识别微调的模型中提取并比较了逐层表征。我们发现，Transformer的中间层产生的口音表征，其成对距离与说话者背景语言之间的地理距离、人类遗传距离和词汇距离显著相关。与第一语言语音数据的比较显示，语言距离结构与口音距离结构之间存在大量对应关系。然而，口音表征形成了更紧密的聚类，这可能是因为对语言因素进行了控制（摘要在此处被截断）。",
+    "tldr": "该研究发现自监督语音模型中间Transformer层所编码的第二语言英语口音表征，其成对距离与说话者母语之间的地理、遗传和词汇距离显著相关，表明口音变化蕴含着反映全球语言关系结构的模式。",
+    "en_tdlr": "This study finds that accent representations in the middle transformer layers of self-supervised speech models have pairwise distances that significantly correlate with geographical, genetic, and lexical distances between speakers' background languages, revealing global patterns of language relationships encoded in accented speech."
 }

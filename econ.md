@@ -3,32 +3,40 @@
 | Ref | Title | Summary |
 | --- | --- | --- |
 | [^1] | [Multi-View Representation Learning for Regional Opportunity Spaces and Industrial Path Development](https://arxiv.org/abs/2612.06239) | 该论文提出了一个多视图表示学习框架，整合人口流动、生产和企业所有权等异构数据源，利用图扩散捕捉产业间的直接与间接联系，将不同时期的瑞典产业映射到统一潜在空间，从而为区域产业发展机会提供了可操作的度量方法。 |
-| [^2] | [SS-BGD: A Sphere Sieve Batch Gradient Descent Algorithm for Selective-Labels Models](https://arxiv.org/abs/2612.06149) | 本文提出SS-BGD算法，基于一种与其求值方向正交的新型剖面矩，在单位球面上迭代估计选择性标签模型的选择与结果指数系数，利用筛方法近似非参数分量且全程无需优化求解器。 |
-| [^3] | [The lattice of worker-quasi-stable matchings under strong substitutability for firms](https://arxiv.org/abs/2612.05955) | 当企业偏好强可替代且工人偏好可替代时，多对多市场中的工人拟稳定匹配集合在企业全体一致序下也构成格，其并有简单的形式，且已知的Tarski算子在该序下保序并以稳定匹配作为不动点。 |
-| [^4] | [Constrained Equal Awards and Losses Extremize All Schur-Convex Inequality Measures](https://arxiv.org/abs/2612.05925) | 本文证明了一个统一原理——破产问题中约束平等分配与约束平等损失规则的Lorenz极端性蕴含所有对称Schur-凸不平等度量（如差距、方差等）的极端性，并给出验证不平等度量对称Schur-凸性的简单充分条件（对称性加凸性）。 |
-| [^5] | [From National Outcomes to Product-Level Indicators: Debiased Machine Learning with International Trade Data](https://arxiv.org/abs/2612.05850) | 提出了一种基于国际贸易数据的产品层面去偏机器学习方法（P-DML），可在控制高维混杂因素的前提下，从国家层面结果中分离出细粒度产品出口的贡献，并在碳排放验证中显著优于传统加权平均指标。 |
-| [^6] | [Reducing mental-health stigma and encouraging help-seeking: A randomized online intervention in Spain](https://arxiv.org/abs/2612.05688) | 在西班牙年轻人群的随机在线实验中，来自相似个体的亲历者证言是减少心理健康自我污名并促进实际求助行为最有效的干预方式，而单纯提供信息的效果较弱。 |
-| [^7] | [Mixed-Frequency Considerations for Functional VARs](https://arxiv.org/abs/2612.05536) | 该论文通过状态空间方法将函数型向量自回归扩展至混合频率情形，区分了横截面低频采样与时间聚合两类信息损失，发现前者在充分收缩下影响较小但弱收缩下会引发混叠伪周期，而后者在个体特异波动较高时会扭曲分布与脉冲响应的估计。 |
-| [^8] | [Lookahead Bias in Large Language Models: Measurement and Mitigation](https://arxiv.org/abs/2612.05165) | 该论文综述了消除大语言模型在金融研究中前瞻偏差的两种互补策略——通过实体中性化对文本匿名化，以及使用时间一致性语言模型进行训练，并以新闻预测股票回报为例加以说明。 |
-| [^9] | [The Limits of Stability under Group Strategy-Proofness](https://arxiv.org/abs/2612.04968) | 该论文提出“序贯配对独裁”机制，在群体策略防操纵的约束下将最坏情形的阻断对数量降至最小，并证明若进一步要求个体理性，稳定性极限会随市场规模扩大而从至多一半恶化至几乎全部配对被阻断。 |
-| [^10] | [Regional Integration of Landlocked Small Open Economies: Empirical Evidence from Mongolia, Central Asia and Caucasus](https://arxiv.org/abs/2612.04867) | 本研究通过对蒙古与中亚高加索地区的多维度计量分析发现，蒙古与该区域的经济周期协同性并不显著低于区域内成员之间的水平，但其中约一半源于对全球冲击的共同暴露而非真正的区域经济一体化。 |
-| [^11] | [Exposure of Virtual Asset Service Providers to Quantum Cryptanalysis: A Comparative Analysis with the Banking System and Public Blockchains in Brazil and the United](https://arxiv.org/abs/2612.02245) | 本文论证虚拟资产服务提供商在量子计算密码分析风险下的暴露特征更接近银行而非公有区块链，因为它们受审慎监管、可集中决策并协调迁移全部客户资产。 |
-| [^12] | [Revenue-optimal auctions for two additive bidders with two uniformly valued items](https://arxiv.org/abs/2611.38727) | 该论文证明了当两个竞拍者对两件独立均匀分布估值的物品具有加性偏好且参数足够大（c ≥ 约7.936）时，带拆分惩罚和捆绑保留价的确定性混合捆绑拍卖是收入最优机制。 |
-| [^13] | [Majority Voting with Multidimensional Single-Crossing Preferences](https://arxiv.org/abs/2611.38030) | 该论文揭示了多维单交叉偏好下多数投票通常会产生孔多塞循环且常规特别多数配额失效，但证明了正关联性条件配合随维度按 $1-2^{-k}$ 递减的特别多数配额（二维时四分之三为精确值）能够恢复中位背书、无环性和非空核心。 |
-| [^14] | [AMXL-z: Modeling taste heterogeneity in large-scale GPS data with an application to public EV charging](https://arxiv.org/abs/2611.35238) | 提出AMXL-z模型，将智能体偏好分解为总体基线、观测特征解释的系统性差异和从面板数据学习的残余异质性，能高效扩展至大规模GPS数据，并在预测与参数恢复上媲美神经网络方法。 |
-| [^15] | [Social Networks and the Propagation of Household Shocks to Asset Prices](https://arxiv.org/abs/2611.01540) | 该论文在社会网络上构建了一个金融加权的传播算子，证明家庭局部冲击会经由社会网络传播并影响信贷价格（超额债券溢价），且由于不同网络模式下响应衰减速率不同，没有任何单一中心性指标能概括跨期限的风险敞口，并以风暴冲击数据实证验证了这一机制。 |
-| [^16] | [Two-Slope A-GARCH: Quasi Maximum Likelihood Estimation and Empirical Evidence](https://arxiv.org/abs/2610.40047) | 该论文提出TS-AGARCH模型，通过引入估计的非对称阈值和两侧独立斜率统一涵盖GJR与A-GARCH模型，证明了其准极大似然估计量的√n一致性与渐近正态性，并利用标准正态临界值在五个主要股指上进行检验，结果拒绝了全部五个指数的GJR模型和其中三个指数的A-GARCH模型。 |
-| [^17] | [Contracting for Decision-Relevant Beliefs](https://arxiv.org/abs/2609.23285) | 该论文研究了同时引出专家信念与私人利益的合同设计问题，证明了仅基于信念的激励相容会使决策忽略报告，并将最优阈值设计刻画为租金调整的凹化。 |
-| [^18] | [Belief Updating without Complete Trust](https://arxiv.org/abs/2609.04622) | 本文通过放弃贝叶斯更新中的同质性属性，证明不完全信任所接收信息的非贝叶斯代理人可以唯一地表示为对信息结构具有主观不确定性的贝叶斯代理人，该结果借助射影几何基本定理加以证明，并说明各类更新偏差可由信任缺失合理化。 |
-| [^19] | [Characterization of Concave Consumption Functions under Conditional Impatience](https://arxiv.org/abs/2608.29488) | 本文在含随机贴现、收益、收入与借贷约束的有限期最优储蓄问题中刻画了保证消费函数凹性的效用函数条件：在条件不耐性下，当且仅当逆绝对谨慎度为凹函数时消费总是凹的；否则只有HARA效用函数才能保证一致凹性。 |
-| [^20] | [Randomness in large language models: What researchers need to know (and report)](https://arxiv.org/abs/2607.24372) | 本文系统梳理了大语言模型输出中随机性的多种来源（包括有意的采样、隐式模型更新、数值舍入和专家路由），指出即使将温度设为零或本地运行开放权重模型也难以实现完全复现，并提醒研究者需要了解并在研究中报告这些随机性问题。 |
-| [^21] | [Estimation and Inference for the $\tau$-Quantile of Heterogeneous Individual-Specific Coefficient](https://arxiv.org/abs/2605.01923) | 本文提出针对面板数据中异质个体特定系数 τ 分位数的平滑估计量及其方差估计，通过可行的偏差修正放宽样本增长条件以实现渐近正态推断，并证明了当中心与目标分位数偏离不可忽略时学生化误差分布无法被均匀一致估计的不可能性结果，据此构造了保守推断区间。 |
-| [^22] | [Optimal Large-Contest Design](https://arxiv.org/abs/2601.19331) | 本文提出了大型竞赛最优设计的理论框架，证明最优分配规则是至多两级的阶梯函数：噪声较小时应在绩效门槛之上随机分配奖品，噪声较大时则应奖励表现最好的参与者。 |
-| [^23] | [The Dynamic Theory of Economic Complexity](https://arxiv.org/abs/2512.10672) | 该论文提出了一个基于弱连接生产函数与跨活动共享能力积累的经济复杂性动态理论，预测了从无条件收敛到可调节条件收敛的转变以及路径依赖多样化机制，并通过国际贸易数据进行了实证检验。 |
-| [^24] | [Double machine learning for causal inference in a multivariate sample selection model](https://arxiv.org/abs/2511.12640) | 该论文提出了一种针对多元样本选择模型的双重机器学习估计量，能够有效消除因忽视样本选择而导致的因果参数估计偏差，并应用于研究女性教育对配偶对数工资比的影响。 |
-| [^25] | [Using the Dual-Privacy Framework to Understand Consumers' Perceived Privacy Violations Under Different Firm Practices in Online Advertising](https://arxiv.org/abs/2403.03612) | 使用双重隐私框架研究在线广告中消费者对不同公司实践下的知觉隐私侵犯，发现不同广告实践中数据流动和消费者跟踪方式的差异会导致不同程度的隐私侵犯感受。 |
-| [^26] | [Coarse Personalization](https://arxiv.org/abs/2204.05793) | 该论文提出了一种结合异质性处理效应估计的机器学习工具与最优传输方法的两步解决方案，帮助企业在成本约束下通过群体细分与处理方式定位实现高效的粗粒度个性化。 |
-| [^27] | [Group knowledge and individual introspection.](http://arxiv.org/abs/2305.08729) | 本文研究了分布式知识，对不同种类的代理人进行分类，并通过模型表述交流和推理过程，给出了分布式知识的两种特征描述，即知识运算符和可能关系，并揭示了两种显着不同的分布式知识模型。 |
+| [^2] | [Existence of Dynamic Equilibria in Continuous-Time Heterogeneous-Agent Economies](https://arxiv.org/abs/2612.06193) | 该论文在连续时间Aiyagari-Bewley-Huggett框架下，对不含总量不确定性的一般异质性主体经济，首次在无限期限内针对任意初始截面分布证明了时变动态均衡的存在性。 |
+| [^3] | [SS-BGD: A Sphere Sieve Batch Gradient Descent Algorithm for Selective-Labels Models](https://arxiv.org/abs/2612.06149) | 本文提出SS-BGD算法，基于一种与其求值方向正交的新型剖面矩，在单位球面上迭代估计选择性标签模型的选择与结果指数系数，利用筛方法近似非参数分量且全程无需优化求解器。 |
+| [^4] | [When to Stage? Optimal Contracts and Dynamic Project Organization](https://arxiv.org/abs/2612.06077) | 该论文证明在代理人努力不可观察且完成时间不确定的动态委托代理框架下，最优合同在直接路线与分阶段路线之间最多切换两次，从而对中间里程碑的需求在项目生命周期中呈现非单调变化。 |
+| [^5] | [The lattice of worker-quasi-stable matchings under strong substitutability for firms](https://arxiv.org/abs/2612.05955) | 当企业偏好强可替代且工人偏好可替代时，多对多市场中的工人拟稳定匹配集合在企业全体一致序下也构成格，其并有简单的形式，且已知的Tarski算子在该序下保序并以稳定匹配作为不动点。 |
+| [^6] | [Constrained Equal Awards and Losses Extremize All Schur-Convex Inequality Measures](https://arxiv.org/abs/2612.05925) | 本文证明了一个统一原理——破产问题中约束平等分配与约束平等损失规则的Lorenz极端性蕴含所有对称Schur-凸不平等度量（如差距、方差等）的极端性，并给出验证不平等度量对称Schur-凸性的简单充分条件（对称性加凸性）。 |
+| [^7] | [From National Outcomes to Product-Level Indicators: Debiased Machine Learning with International Trade Data](https://arxiv.org/abs/2612.05850) | 提出了一种基于国际贸易数据的产品层面去偏机器学习方法（P-DML），可在控制高维混杂因素的前提下，从国家层面结果中分离出细粒度产品出口的贡献，并在碳排放验证中显著优于传统加权平均指标。 |
+| [^8] | [Reducing mental-health stigma and encouraging help-seeking: A randomized online intervention in Spain](https://arxiv.org/abs/2612.05688) | 在西班牙年轻人群的随机在线实验中，来自相似个体的亲历者证言是减少心理健康自我污名并促进实际求助行为最有效的干预方式，而单纯提供信息的效果较弱。 |
+| [^9] | [Mixed-Frequency Considerations for Functional VARs](https://arxiv.org/abs/2612.05536) | 该论文通过状态空间方法将函数型向量自回归扩展至混合频率情形，区分了横截面低频采样与时间聚合两类信息损失，发现前者在充分收缩下影响较小但弱收缩下会引发混叠伪周期，而后者在个体特异波动较高时会扭曲分布与脉冲响应的估计。 |
+| [^10] | [Lookahead Bias in Large Language Models: Measurement and Mitigation](https://arxiv.org/abs/2612.05165) | 该论文综述了消除大语言模型在金融研究中前瞻偏差的两种互补策略——通过实体中性化对文本匿名化，以及使用时间一致性语言模型进行训练，并以新闻预测股票回报为例加以说明。 |
+| [^11] | [The Limits of Stability under Group Strategy-Proofness](https://arxiv.org/abs/2612.04968) | 该论文提出“序贯配对独裁”机制，在群体策略防操纵的约束下将最坏情形的阻断对数量降至最小，并证明若进一步要求个体理性，稳定性极限会随市场规模扩大而从至多一半恶化至几乎全部配对被阻断。 |
+| [^12] | [Regional Integration of Landlocked Small Open Economies: Empirical Evidence from Mongolia, Central Asia and Caucasus](https://arxiv.org/abs/2612.04867) | 本研究通过对蒙古与中亚高加索地区的多维度计量分析发现，蒙古与该区域的经济周期协同性并不显著低于区域内成员之间的水平，但其中约一半源于对全球冲击的共同暴露而非真正的区域经济一体化。 |
+| [^13] | [Language Model Enhanced Adaptive Designs for Power and Participant Welfare](https://arxiv.org/abs/2612.04836) | 该论文提出LEAP框架，利用大语言模型预测结合回归调整与协变量调整的响应自适应随机化，在保持有效统计推断的同时提高适应性临床试验的统计功效和参与者福利。 |
+| [^14] | [Learning Faster by Watching Others](https://arxiv.org/abs/2612.04712) | 本文证明了观察他人的过去行为能严格加快理性长期学习者的学习速度，并给出随观察人数增加而提升的改进下界——对高斯信号，仅观察一人即可保证至少20.8%的加速，观察人数增多时可接近50%。 |
+| [^15] | [What rivals share decides whether they rise and fall together](https://arxiv.org/abs/2612.04380) | 本文提出一个竞争者动力学模型，证明两个竞争者共同依赖的共享种群会限制其总量并导致彼此交替兴衰，而共同遭受的冲击或共同开采的资源则促使它们同步波动。 |
+| [^16] | [Exposure of Virtual Asset Service Providers to Quantum Cryptanalysis: A Comparative Analysis with the Banking System and Public Blockchains in Brazil and the United](https://arxiv.org/abs/2612.02245) | 本文论证虚拟资产服务提供商在量子计算密码分析风险下的暴露特征更接近银行而非公有区块链，因为它们受审慎监管、可集中决策并协调迁移全部客户资产。 |
+| [^17] | [Revenue-optimal auctions for two additive bidders with two uniformly valued items](https://arxiv.org/abs/2611.38727) | 该论文证明了当两个竞拍者对两件独立均匀分布估值的物品具有加性偏好且参数足够大（c ≥ 约7.936）时，带拆分惩罚和捆绑保留价的确定性混合捆绑拍卖是收入最优机制。 |
+| [^18] | [Majority Voting with Multidimensional Single-Crossing Preferences](https://arxiv.org/abs/2611.38030) | 该论文揭示了多维单交叉偏好下多数投票通常会产生孔多塞循环且常规特别多数配额失效，但证明了正关联性条件配合随维度按 $1-2^{-k}$ 递减的特别多数配额（二维时四分之三为精确值）能够恢复中位背书、无环性和非空核心。 |
+| [^19] | [AMXL-z: Modeling taste heterogeneity in large-scale GPS data with an application to public EV charging](https://arxiv.org/abs/2611.35238) | 提出AMXL-z模型，将智能体偏好分解为总体基线、观测特征解释的系统性差异和从面板数据学习的残余异质性，能高效扩展至大规模GPS数据，并在预测与参数恢复上媲美神经网络方法。 |
+| [^20] | [Social Networks and the Propagation of Household Shocks to Asset Prices](https://arxiv.org/abs/2611.01540) | 该论文在社会网络上构建了一个金融加权的传播算子，证明家庭局部冲击会经由社会网络传播并影响信贷价格（超额债券溢价），且由于不同网络模式下响应衰减速率不同，没有任何单一中心性指标能概括跨期限的风险敞口，并以风暴冲击数据实证验证了这一机制。 |
+| [^21] | [Two-Slope A-GARCH: Quasi Maximum Likelihood Estimation and Empirical Evidence](https://arxiv.org/abs/2610.40047) | 该论文提出TS-AGARCH模型，通过引入估计的非对称阈值和两侧独立斜率统一涵盖GJR与A-GARCH模型，证明了其准极大似然估计量的√n一致性与渐近正态性，并利用标准正态临界值在五个主要股指上进行检验，结果拒绝了全部五个指数的GJR模型和其中三个指数的A-GARCH模型。 |
+| [^22] | [Contracting for Decision-Relevant Beliefs](https://arxiv.org/abs/2609.23285) | 该论文研究了同时引出专家信念与私人利益的合同设计问题，证明了仅基于信念的激励相容会使决策忽略报告，并将最优阈值设计刻画为租金调整的凹化。 |
+| [^23] | [Belief Updating without Complete Trust](https://arxiv.org/abs/2609.04622) | 本文通过放弃贝叶斯更新中的同质性属性，证明不完全信任所接收信息的非贝叶斯代理人可以唯一地表示为对信息结构具有主观不确定性的贝叶斯代理人，该结果借助射影几何基本定理加以证明，并说明各类更新偏差可由信任缺失合理化。 |
+| [^24] | [Characterization of Concave Consumption Functions under Conditional Impatience](https://arxiv.org/abs/2608.29488) | 本文在含随机贴现、收益、收入与借贷约束的有限期最优储蓄问题中刻画了保证消费函数凹性的效用函数条件：在条件不耐性下，当且仅当逆绝对谨慎度为凹函数时消费总是凹的；否则只有HARA效用函数才能保证一致凹性。 |
+| [^25] | [Randomness in large language models: What researchers need to know (and report)](https://arxiv.org/abs/2607.24372) | 本文系统梳理了大语言模型输出中随机性的多种来源（包括有意的采样、隐式模型更新、数值舍入和专家路由），指出即使将温度设为零或本地运行开放权重模型也难以实现完全复现，并提醒研究者需要了解并在研究中报告这些随机性问题。 |
+| [^26] | [From PBS to ePBS: the Microstructure of Block Building](https://arxiv.org/abs/2607.11240) | 该论文将PBS与ePBS建模为同一不完全信息两阶段拍卖博弈的不同限制，揭示了早期出价兼具价格报价与信号传递的双重作用，以及构建者延迟异质性和提议者事后停止与披露权如何重塑以太坊区块构建的微观结构。 |
+| [^27] | [Estimation and Inference for the $\tau$-Quantile of Heterogeneous Individual-Specific Coefficient](https://arxiv.org/abs/2605.01923) | 本文提出针对面板数据中异质个体特定系数 τ 分位数的平滑估计量及其方差估计，通过可行的偏差修正放宽样本增长条件以实现渐近正态推断，并证明了当中心与目标分位数偏离不可忽略时学生化误差分布无法被均匀一致估计的不可能性结果，据此构造了保守推断区间。 |
+| [^28] | [Optimal Large-Contest Design](https://arxiv.org/abs/2601.19331) | 本文提出了大型竞赛最优设计的理论框架，证明最优分配规则是至多两级的阶梯函数：噪声较小时应在绩效门槛之上随机分配奖品，噪声较大时则应奖励表现最好的参与者。 |
+| [^29] | [The Dynamic Theory of Economic Complexity](https://arxiv.org/abs/2512.10672) | 该论文提出了一个基于弱连接生产函数与跨活动共享能力积累的经济复杂性动态理论，预测了从无条件收敛到可调节条件收敛的转变以及路径依赖多样化机制，并通过国际贸易数据进行了实证检验。 |
+| [^30] | [Double machine learning for causal inference in a multivariate sample selection model](https://arxiv.org/abs/2511.12640) | 该论文提出了一种针对多元样本选择模型的双重机器学习估计量，能够有效消除因忽视样本选择而导致的因果参数估计偏差，并应用于研究女性教育对配偶对数工资比的影响。 |
+| [^31] | [Dependency Network-Based Portfolio Design: A Theoretical and Empirical Assessment of Pairwise GFEVD](https://arxiv.org/abs/2507.20039) | 本研究从理论和实证两方面系统评估了成对GFEVD网络相较于皮尔逊相关网络在股票组合选择中的价值，建立了最小生成树等价性与稳定性条件，并发现尽管网络结构逐周变化，所选股票组合仍具有较高的稳定性。 |
+| [^32] | [(Non-)Commutative Aggregation](https://arxiv.org/abs/2407.14959) | 本文通过思想实验质疑可交换性这一聚合准则的合理性，提出其弱化版本，并证明可交换性的各种放宽形式与不确定性决策的经典公理（独立性、C-独立性和模糊厌恶）等价，同时在线性信念聚合、多权重聚合及“双重自我”博弈聚合规则的刻画中发挥核心作用。 |
+| [^33] | [Using the Dual-Privacy Framework to Understand Consumers' Perceived Privacy Violations Under Different Firm Practices in Online Advertising](https://arxiv.org/abs/2403.03612) | 使用双重隐私框架研究在线广告中消费者对不同公司实践下的知觉隐私侵犯，发现不同广告实践中数据流动和消费者跟踪方式的差异会导致不同程度的隐私侵犯感受。 |
+| [^34] | [Coarse Personalization](https://arxiv.org/abs/2204.05793) | 该论文提出了一种结合异质性处理效应估计的机器学习工具与最优传输方法的两步解决方案，帮助企业在成本约束下通过群体细分与处理方式定位实现高效的粗粒度个性化。 |
+| [^35] | [Group knowledge and individual introspection.](http://arxiv.org/abs/2305.08729) | 本文研究了分布式知识，对不同种类的代理人进行分类，并通过模型表述交流和推理过程，给出了分布式知识的两种特征描述，即知识运算符和可能关系，并揭示了两种显着不同的分布式知识模型。 |
 
 # 详细
 
@@ -46,7 +54,21 @@
 
     arXiv:2612.06239v1 Announce Type: new  Abstract: Regional opportunities for industrial development arise when local conditions favor particular economic activities. These conditions depend in part on a region's existing industry profile and on the economic relationships among its activities. Heterogeneous data sources on mobility, production, and firm ownership provide complementary evidence about this underlying industrial structure. We therefore develop a multi-view representation-learning framework for industries that integrates these different sources into a shared latent representation. By using graph diffusion, the framework captures both direct and indirect connections between industries. Applied to Swedish industries over three decades and three classification versions, the learned representation places industries from different classification periods within a common latent space. To evaluate this operationalization of opportunity, we construct an opportunity-density measure by
     
-[^2]: SS-BGD：一种用于选择性标签模型的球面筛分批梯度下降算法
+[^2]: 连续时间异质性主体经济中动态均衡的存在性
+
+    Existence of Dynamic Equilibria in Continuous-Time Heterogeneous-Agent Economies
+
+    [https://arxiv.org/abs/2612.06193](https://arxiv.org/abs/2612.06193)
+
+    该论文在连续时间Aiyagari-Bewley-Huggett框架下，对不含总量不确定性的一般异质性主体经济，首次在无限期限内针对任意初始截面分布证明了时变动态均衡的存在性。
+
+    
+
+    我们提出了一个Aiyagari-Bewley-Huggett框架，用以研究连续时间下的单一资产异质性主体经济。对于一类不含总量不确定性的一般模型，我们在无限时间期限上，针对任意初始截面分布证明了依赖时间的均衡的存在性。我们通过若干例子展示了这一存在性结果，其中包括标准的固定资产供给经济、财政经济和生产经济。
+
+    arXiv:2612.06193v1 Announce Type: new  Abstract: We present an Aiyagari-Bewley-Huggett framework to study single-asset heterogeneous-agent economies in continuous time. For a general class of models without aggregate uncertainty, we establish the existence of time-dependent equilibria for arbitrary initial cross-sectional distributions over an infinite time horizon. We showcase our existence result in examples that include standard fixed-asset supply, fiscal, and production economies.
+    
+[^3]: SS-BGD：一种用于选择性标签模型的球面筛分批梯度下降算法
 
     SS-BGD: A Sphere Sieve Batch Gradient Descent Algorithm for Selective-Labels Models
 
@@ -60,7 +82,21 @@
 
     arXiv:2612.06149v1 Announce Type: new  Abstract: We study semiparametric estimation of selective-labels models, in which a binary outcome is observed only for the individuals selected by an earlier binary decision and the joint distribution of the unobserved individual shocks is left unspecified. We propose a {\it sphere sieve batch gradient descent algorithm} (SS-BGD) that estimates the selection and outcome index coefficients by iterating on the unit sphere based on a novel profiled moment. The profiled moment is orthogonal to the direction at which it is evaluated and has a negative inner product with the true direction, so each update increases the alignment with the truth. In each iteration, the unknown nonparametric components of the profiled moment are approximated by the method of sieves, and the iteration requires only one sieve least-squares regression and elementary matrix products and subtractions, so no optimization solver is used at any step. We show that the population i
     
-[^3]: 企业偏好强可替代条件下工人拟稳定匹配的格结构
+[^4]: 何时分阶段？最优合同与动态项目组织
+
+    When to Stage? Optimal Contracts and Dynamic Project Organization
+
+    [https://arxiv.org/abs/2612.06077](https://arxiv.org/abs/2612.06077)
+
+    该论文证明在代理人努力不可观察且完成时间不确定的动态委托代理框架下，最优合同在直接路线与分阶段路线之间最多切换两次，从而对中间里程碑的需求在项目生命周期中呈现非单调变化。
+
+    
+
+    我们研究当代理人的努力不可观察且项目完成不确定时，委托人如何随时间最优地管理一个项目。委托人可以指派直接路线，即代理人直接朝着项目完成努力；也可以指派分阶段路线，即代理人必须首先交付一个可验证的中间里程碑。里程碑是努力的证据，可以通过给予更多时间来予以奖励，但产出里程碑可能会拖慢项目进度。我们证明最优合同在两种路线之间最多切换两次。起初，委托人可能允许代理人直接追求项目完成；如果完成迟迟未能实现，她可能转而要求一个中间里程碑；如果这一要求也未能达成，她将放弃该要求，并在一个内生选择的截止日期之前给代理人最后一次完成项目的机会。因此，对里程碑的需求在项目生命周期中可能是非单调的。
+
+    arXiv:2612.06077v1 Announce Type: new  Abstract: We study how a principal optimally manages a project over time when the agent's effort is unobservable and completion is uncertain. The principal can assign a direct route, in which the agent works directly toward completion, or a staged route, in which the agent must first deliver a verifiable intermediate milestone. A milestone is evidence of effort that can be rewarded with more time, but producing it may slow the project. We show that the optimal contract switches between the two routes at most twice. Initially, the principal may allow the agent to pursue completion directly. If completion fails to materialize, she may require an intermediate milestone. If this too fails to arrive, she drops the requirement and gives the agent a final opportunity to complete the project before an endogenously chosen deadline. The demand for milestones can thus be nonmonotonic over a project's life.
+    
+[^5]: 企业偏好强可替代条件下工人拟稳定匹配的格结构
 
     The lattice of worker-quasi-stable matchings under strong substitutability for firms
 
@@ -74,7 +110,7 @@
 
     arXiv:2612.05955v1 Announce Type: new  Abstract: We study worker-quasi-stable matchings in many-to-many markets. Under substitutability, this set is known to be a lattice for Blair's order. We show that if firms' preferences are strongly substitutable, while workers' preferences remain substitutable, it is also a lattice for the firms' unanimous order. Its join has a particularly simple form: each firm receives its preferred assignment among the two matchings. We also show that a known Tarski operator for worker-quasi-stable matchings is isotone for the unanimous order and has the stable matchings as its fixed points.
     
-[^4]: 约束平等分配与约束平等损失规则使所有Schur-凸不平等度量极端化
+[^6]: 约束平等分配与约束平等损失规则使所有Schur-凸不平等度量极端化
 
     Constrained Equal Awards and Losses Extremize All Schur-Convex Inequality Measures
 
@@ -88,7 +124,7 @@
 
     arXiv:2612.05925v1 Announce Type: new  Abstract: In bankruptcy problems, the constrained equal awards and constrained equal losses rules are known to be extremal with respect to the Lorenz order, and previous work has established corresponding extremality results for specific inequality measures such as the gap and the variance. This note shows that these results are instances of a single principle: Lorenz extremality implies extremality for every symmetric Schur-convex inequality measure. As corollaries, we obtain results not only for gap and variance but also for several related inequality measures. The note also records simple sufficient conditions, notably symmetry plus convexity, for verifying that newly proposed inequality measures are symmetric Schur-convex.
     
-[^5]: 从国家层面结果到产品层面指标：基于国际贸易数据的去偏机器学习
+[^7]: 从国家层面结果到产品层面指标：基于国际贸易数据的去偏机器学习
 
     From National Outcomes to Product-Level Indicators: Debiased Machine Learning with International Trade Data
 
@@ -102,7 +138,7 @@
 
     arXiv:2612.05850v1 Announce Type: new  Abstract: Integrating additional objectives, such as sustainability outcomes, into economic complexity and relatedness analyses requires granular product-level indicators. However, such fine-grained measures are often scarcely available and may be biased by unobserved confounding factors. We therefore propose a trade-based Product-level Debiased Machine Learning (P-DML) approach that isolates the contribution of granular (4-digit of the Harmonized System) product exports to a country-level outcome, while accounting for high-dimensional country and product controls. We apply the method to national CO$_2$ emissions and validate the resulting product-level estimates against an external, life cycle-based product emission benchmark. The P-DML estimates correspond considerably better with this benchmark than conventional weighted average-based indicators. Moreover, in a semi-synthetic setting in which the outcome is generated from observed exports and k
     
-[^6]: 减少心理健康污名化并鼓励求助：西班牙的一项随机在线干预研究
+[^8]: 减少心理健康污名化并鼓励求助：西班牙的一项随机在线干预研究
 
     Reducing mental-health stigma and encouraging help-seeking: A randomized online intervention in Spain
 
@@ -116,7 +152,7 @@
 
     arXiv:2612.05688v1 Announce Type: new  Abstract: In this paper we study the potential of simple norm-based interventions to encourage helpseeking for mental health problems. The target outcomes are mental-health stigma and helpseeking among young adults in Spain. Participants were randomly assigned to either a control group, an information treatment, a testimonial treatment, or a treatment combining information and testimonials. We find that testimonials from individuals with similar characteristics are the most effective intervention. Immediately after the intervention, the testimonial arm reduced self-stigma. At the one-month follow-up, the testimonial arm was associated with increased self-reported contact with psychologists and primary-care providers. By contrast, the effect of information alone is weak. The combined treatment does not yield clearly better outcomes than testimonials. Exploratory heterogeneity analyses suggest that some effects may be larger among female participant
     
-[^7]: 函数型向量自回归的混合频率考量
+[^9]: 函数型向量自回归的混合频率考量
 
     Mixed-Frequency Considerations for Functional VARs
 
@@ -130,7 +166,7 @@
 
     arXiv:2612.05536v1 Announce Type: new  Abstract: We extend the functional vector autoregression (fVAR), which models cross-sectional densities jointly with macroeconomic aggregates, to a mixed-frequency setting via state-space methods and distinguish two sources of information loss: low-frequency sampling of the cross-section, and observation of yearly averages in place of period-level outcomes. Using an analytical decomposition, simulation experiments, and German administrative earnings data (SIAB), we show that low-frequency sampling introduces only minor distortions under sufficient shrinkage, whereas temporal aggregation can distort estimated distributions and impulse responses when idiosyncratic volatility is high relative to the heterogeneity of unit-specific means. Under weak shrinkage, low-frequency sampling can induce aliasing: spurious cycles at the sampling frequency. We show how to detect and damp such cycles, document that numerical marginal data density approximations bec
     
-[^8]: 大语言模型中的前瞻偏差：测量与缓解
+[^10]: 大语言模型中的前瞻偏差：测量与缓解
 
     Lookahead Bias in Large Language Models: Measurement and Mitigation
 
@@ -144,7 +180,7 @@
 
     arXiv:2612.05165v1 Announce Type: cross  Abstract: Large language models are increasingly central to finance research, yet their training on recent data raises lookahead bias concerns. Whether this bias materially affects a given application is an empirical question, but answering it requires benchmarks themselves free of lookahead bias. We survey two complementary strategies. The first, changing the text, anonymizes inputs so the model cannot link them to its training data; we focus on entity neutering, which uses the language model itself to iteratively remove identifying information. The second, changing the model, trains models exclusively on data available before each historical period; we focus on chronologically consistent language models for pretraining and instruction tuning. We illustrate both approaches when predicting stock returns from news and offer guidance on tool selection across research contexts.
     
-[^9]: 群体策略防操纵下的稳定性极限
+[^11]: 群体策略防操纵下的稳定性极限
 
     The Limits of Stability under Group Strategy-Proofness
 
@@ -158,7 +194,7 @@
 
     arXiv:2612.04968v1 Announce Type: new  Abstract: In two-sided one-to-one matching, group strategy-proofness is incompatible with stability in general. How stable can such mechanisms be? We propose Serial Pair Dictatorship, which lets successive pairs of workers choose their favorites among the remaining firms. It satisfies strong group strategy-proofness and minimizes the worst-case number of blocking pairs even under the weaker requirement that no coalition can strictly benefit all its members by misreporting. Requiring individual rationality raises the minimum worst-case share of all worker-firm pairs that block from at most half to nearly one as both sides grow.
     
-[^10]: 陆锁小型开放经济体的区域一体化：来自蒙古、中亚和高加索地区的实证证据
+[^12]: 陆锁小型开放经济体的区域一体化：来自蒙古、中亚和高加索地区的实证证据
 
     Regional Integration of Landlocked Small Open Economies: Empirical Evidence from Mongolia, Central Asia and Caucasus
 
@@ -172,7 +208,49 @@
 
     arXiv:2612.04867v1 Announce Type: new  Abstract: Small landlocked economies must decide whether and how to integrate with regional blocs. However, readiness assessments rarely distinguish regional economic alignment from shared exposure to global shocks. This study examines this distinction using Mongolia and eight economies in the Caucasus and Central Asia (CCA). Using IMF, World Bank, and UN Comtrade data for 1990-2025, it combines block bootstrap coherence tests across six business cycle measures, controlling for global and neighboring-country shocks; Poisson pseudo-maximum-likelihood gravity estimation; product-level trade complementarity indices; permutation tests across 36 country pairs; and an ex ante simulation of Mongolia's 2026 interim agreement with the Eurasian Economic Union (EAEU). The results show that Mongolia is not significantly less aligned with the CCA than CCA members are with one another. However, approximately half of this alignment reflects common exposure to co
     
-[^11]: 虚拟资产服务提供商面临的量子密码分析风险：与巴西和美国的银行系统及公有区块链的对比分析
+[^13]: 语言模型增强的自适应设计：提升统计功效与参与者福利
+
+    Language Model Enhanced Adaptive Designs for Power and Participant Welfare
+
+    [https://arxiv.org/abs/2612.04836](https://arxiv.org/abs/2612.04836)
+
+    该论文提出LEAP框架，利用大语言模型预测结合回归调整与协变量调整的响应自适应随机化，在保持有效统计推断的同时提高适应性临床试验的统计功效和参与者福利。
+
+    
+
+    丰富的基线信息为提高适应性临床试验的统计功效和参与者福利提供了机会，但在试验数据有限的情况下实现这些收益并保持有效推断仍然具有挑战性。我们提出了语言模型增强的功效与参与者福利自适应设计（LEAP），该方法将针对特定治疗分组的大语言模型（LLM）预测与回归调整和协变量调整的响应自适应随机化相结合。LEAP通过少样本上下文学习或检索增强生成，将LLM预测针对试验人群进行定制，从而将预训练知识与来自早期试验参与者的示例相结合。然而，重复使用适应性收集的试验记录会在LLM预测、分配和估计之间产生依赖关系，而针对参与者的个性化检索使这一问题进一步复杂化。通过对平均预测的类U统计量表示，我们建立了调整后的（摘要在此处截断）。
+
+    arXiv:2612.04836v1 Announce Type: cross  Abstract: Rich baseline information offers opportunities to improve statistical power and participant welfare in adaptive clinical trials, but realizing these gains with limited trial data while preserving valid inference remains challenging. We propose Language model Enhanced Adaptive designs for Power and participant welfare (LEAP), which combines arm-specific large language model (LLM) predictions with regression adjustment and covariate-adjusted response-adaptive randomization. LEAP tailors these predictions to the trial population through few-shot in-context learning or retrieval-augmented generation, combining pretrained knowledge with examples from earlier trial participants. Reusing adaptively collected trial records, however, creates dependence between LLM prediction, allocation, and estimation, which participant-specific retrieval further complicates. Through a U-statistic-like representation of averaged predictions, we establish adjus
+    
+[^14]: 观察他人以更快地学习
+
+    Learning Faster by Watching Others
+
+    [https://arxiv.org/abs/2612.04712](https://arxiv.org/abs/2612.04712)
+
+    本文证明了观察他人的过去行为能严格加快理性长期学习者的学习速度，并给出随观察人数增加而提升的改进下界——对高斯信号，仅观察一人即可保证至少20.8%的加速，观察人数增多时可接近50%。
+
+    
+
+    观察其他智能体能严格提高学习速度。我们针对理性的长期存续智能体建立了这一结果：这些智能体每期接收私人信号并观察他人过去的行为，且支持任一状态的证据总是由信息量相等的、支持另一状态的证据与之相匹配。此外，我们给出了这一学习改进的下界，且该下界随群体规模的增大而增加。对于高斯信号，即使只观察一个其他智能体，也至少能保证20.8%的改进，且随着群体规模增大，该改进接近50%。同样的保证在弱二值信号的极限情形下依然成立。最后，我们的结果可推广至任意有向网络，且保证随被观察智能体数量的增加而提升。
+
+    arXiv:2612.04712v1 Announce Type: new  Abstract: Observing other agents strictly increases the speed of learning. We establish this result for rational long-lived agents who receive private signals every period and observe others' past actions, with evidence favoring either state matched by equally informative evidence favoring the other. In addition, we establish lower bounds on this improvement that increase with group size. For Gaussian signals, observing even one other agent guarantees at least a 20.8% improvement, approaching 50% as group size increases. The same guarantees hold in the limit of weak binary signals. Finally, our results extend to arbitrary directed networks, with guarantees increasing in the number of observed agents.
+    
+[^15]: 竞争者所共享的资源决定了它们是共同兴衰还是此消彼长
+
+    What rivals share decides whether they rise and fall together
+
+    [https://arxiv.org/abs/2612.04380](https://arxiv.org/abs/2612.04380)
+
+    本文提出一个竞争者动力学模型，证明两个竞争者共同依赖的共享种群会限制其总量并导致彼此交替兴衰，而共同遭受的冲击或共同开采的资源则促使它们同步波动。
+
+    
+
+    诸如企业、国家、渔船队和病原体菌株等竞争者从种群中汲取力量，其命运也随之波动。有时两个竞争者共同兴衰，有时一方所得即另一方所失。我们探讨两个竞争者可能表现出哪些时间波动模式、什么因素决定这些模式，以及现实中的竞争关系是否遵循这一决定规律。在我们的模型中，两个竞争者从各自的追随者那里获取预算，并争夺总量。遵循相同规则的竞争者要么完全同步波动，要么恰好相差半个周期波动。竞争者之和与竞争者之差这两种模式中较强的一方决定了波动模式。两个竞争者共同依赖的种群限制了它们的总量，因此倾向于此消彼长的交替模式。同时冲击双方的冲击以及双方共同开采的资源则倾向于同步波动。而竞争者之间竞争的激烈程度影响则小得多。我们利用公开数据以及预先记录的预测检验了这些预测。流感亚型……（原文摘要在此处截断）
+
+    arXiv:2612.04380v1 Announce Type: new  Abstract: Rivals such as firms, states, fishing fleets and pathogen strains draw their strength from populations, and their fortunes fluctuate. Sometimes two rivals rise and fall together, and sometimes one gains while the other loses. We ask which patterns of timing two rivals can show, what decides between them and whether real rivalries follow this decision. In our model, two rivals take budgets from their followers and contest the total. Rivals that obey the same rules fluctuate either exactly in step or exactly half a cycle apart. The stronger of two modes, the sum and the difference of the rivals, decides the pattern. A population that both rivals draw on limits their total and so favours alternation. Shocks that hit both rivals, and a resource that both harvest, favour moving in step. How fiercely the rivals compete matters much less. We tested these predictions with public data and with predictions recorded in advance. Influenza subtypes t
+    
+[^16]: 虚拟资产服务提供商面临的量子密码分析风险：与巴西和美国的银行系统及公有区块链的对比分析
 
     Exposure of Virtual Asset Service Providers to Quantum Cryptanalysis: A Comparative Analysis with the Banking System and Public Blockchains in Brazil and the United
 
@@ -186,7 +264,7 @@
 
     arXiv:2612.02245v1 Announce Type: cross  Abstract: This paper examines the risk that quantum computing poses to public-key cryptography from the perspective of virtual asset service providers, or VASPs, in Brazil and the United States. It argues that, in the face of this risk, these providers have more in common with banks than with the public blockchains where their assets live. Like banks, they operate under prudential supervision, concentrate the migration decision in a single organization, protect keys in their own infrastructure, and can migrate all client assets in a coordinated way. Public blockchains, on the other hand, expose keys permanently and depend on distributed governance and on the individual action of millions of users. The paper compares the three exposure profiles, gathers recent estimates of exposed keys in Bitcoin, Ethereum, and Solana, and analyzes cases such as Anchorage Digital, DTCC, Nuclea, Parfin, and Liqi. It finds that the remaining exposure is concentrate
     
-[^12]: 针对两个加性估价竞拍者与两件均匀分布估值物品的收入最优拍卖
+[^17]: 针对两个加性估价竞拍者与两件均匀分布估值物品的收入最优拍卖
 
     Revenue-optimal auctions for two additive bidders with two uniformly valued items
 
@@ -200,7 +278,7 @@
 
     arXiv:2611.38727v1 Announce Type: new  Abstract: We determine an explicit revenue-maximizing auction for two ex ante symmetric bidders with additive valuations for two heterogeneous items, where all four item values are independent and uniform on $[c, c+1]$. Over all dominant-strategy incentive compatible, ex-post individually rational mechanisms (allowing randomization, asymmetry and withholding of items), we prove that for every $c \ge c_* \approx 7.936$, a deterministic affine maximizer is optimal: a mixed-bundling auction that penalizes split allocations by $1/3$ relative to bundle allocations and sets a bundle reserve of $2c + \varepsilon(c)$, where $\varepsilon = \varepsilon(c) = (\sqrt{4c^2 + 6} - 2c)/3 \approx 1/(2c)$. Bundling, splitting and withholding all occur with positive probability, and expected revenue equals $2c + 637/810 + \varepsilon^3/12 + 3\varepsilon^5/40$. The proof constructs a single opponent-indexed vector field, read by both bidders, that certifies a tight p
     
-[^13]: 具有多维单交叉偏好的多数投票
+[^18]: 具有多维单交叉偏好的多数投票
 
     Majority Voting with Multidimensional Single-Crossing Preferences
 
@@ -214,7 +292,7 @@
 
     arXiv:2611.38030v1 Announce Type: new  Abstract: Under unidimensional single-crossing, simple majority leaves a median ideal point unbeaten. With multiple ordered traits under coordinate-wise single-crossing, Condorcet cycles arise even under additive increasing differences and independent log-concave densities, and across unrestricted electorates no quota below unanimity guarantees a nonempty finite-menu core. Positive association (implied by independence or affiliation), or positive orthant dependence at a componentwise median, restores median endorsement, acyclicity, and nonempty finite-menu cores once defeat requires a vote share above $1 - 2^{-k}$ in $k$ dimensions, without linearity, symmetry, or log-concavity. With two traits and no median-line mass, one minus the share below both medians gives an observable sufficient quota. Under positive association in two dimensions, three-quarters is exact on finite menus and governs first-order stochastic dominance: monotone open-core sele
     
-[^14]: AMXL-z：在大规模GPS数据中建模偏好异质性及其在公共电动汽车充电中的应用
+[^19]: AMXL-z：在大规模GPS数据中建模偏好异质性及其在公共电动汽车充电中的应用
 
     AMXL-z: Modeling taste heterogeneity in large-scale GPS data with an application to public EV charging
 
@@ -228,7 +306,7 @@
 
     arXiv:2611.35238v1 Announce Type: new  Abstract: GPS data provide large samples with rich panel information on travel choices, but individual characteristics are often limited, aggregated, or noisy. We propose an Agent-based Mixed Logit model with observed characteristics (AMXL-z) to address this trade-off by decomposing agent-level tastes into a population baseline, systematic variation explained by observed characteristics, and residual heterogeneity learned empirically from panel data. An agent-level estimation framework further enables AMXL-z to scale efficiently to large datasets. Simulation experiments show that AMXL-z achieves competitive predictive performance and parameter recovery relative to the neural-network-based TasteNet, particularly when observed characteristics are noisy or panel choice histories are available. Compared with conventional mixed logit, AMXL-z maintains substantially more stable memory requirements as panel size increases. We demonstrate the method by mo
     
-[^15]: 社会网络与家庭冲击向资产价格的传播
+[^20]: 社会网络与家庭冲击向资产价格的传播
 
     Social Networks and the Propagation of Household Shocks to Asset Prices
 
@@ -242,7 +320,7 @@
 
     arXiv:2611.01540v1 Announce Type: new  Abstract: When can local household disturbances move credit prices? I develop a financially weighted propagation operator on the social network. In a conditional household-intermediary equilibrium, its projection determines the household-demand component of the excess bond premium. Because responses decay at different rates across network patterns and channels, a location's relative financial importance generically changes with the horizon, so no single centrality measure summarizes exposure across horizons. Household measurements recover this projection exactly when they span independently measured demand sensitivities. Empirically, social exposure to storm-damaged counties is negatively associated with spending weeks later in counties outside the recorded footprints. In simulations on the observed network under the model's diffusion law, the operator predicts the propagated credit-premium component of held-out storms with about 30 percent less e
     
-[^16]: 双斜率A-GARCH模型：准极大似然估计与实证证据
+[^21]: 双斜率A-GARCH模型：准极大似然估计与实证证据
 
     Two-Slope A-GARCH: Quasi Maximum Likelihood Estimation and Empirical Evidence
 
@@ -256,7 +334,7 @@
 
     arXiv:2610.40047v2 Announce Type: replace  Abstract: The empirical news impact curve (NIC) of daily stock returns is typically higher at negative than at positive returns of the same size, has its minimum at a positive return, and is often flat above this point. The popular GJR and A-GARCH models each rule out one of these features. The Two-Slope A-GARCH (TS-AGARCH) model nests both by combining an estimated threshold, the point of asymmetry, with separate slopes on either side. Although the likelihood is not twice continuously differentiable in the threshold, the quasi maximum likelihood estimator is $\sqrt{n}$-consistent, and asymptotically normal unless the slope above the threshold is at its boundary value of zero. Either way, the GJR and A-GARCH models can be tested with standard normal critical values. For five major stock indices, we reject the GJR model for all five and the A-GARCH model for three. In a simple market model, assets inherit the asymmetry of the stock market throu
     
-[^17]: 面向决策相关信念的合同设计
+[^22]: 面向决策相关信念的合同设计
 
     Contracting for Decision-Relevant Beliefs
 
@@ -270,7 +348,7 @@
 
     arXiv:2609.23285v1 Announce Type: new  Abstract: Forecasts guide decisions, but an expert who privately values the decision may misreport beliefs to influence it. We study contracts that jointly elicit the expert's belief about a verifiable state and her stake in a binary action. When agents with different stakes can hold the same belief, exact belief-only IC forces the action to ignore the report. Joint screening permits responsiveness but may require implementation rent. For thresholds, minimum implementation rent equals the distribution-weighted positive curvature of the belief-dependent cutoff. Optimal threshold design is rent-adjusted concavification. We give sufficient conditions for unrestricted threshold optimality and, beyond them, bounds and a direct optimality certificate.
     
-[^18]: 没有完全信任的信念更新
+[^23]: 没有完全信任的信念更新
 
     Belief Updating without Complete Trust
 
@@ -284,7 +362,7 @@
 
     arXiv:2609.04622v1 Announce Type: new  Abstract: We represent a non-Bayesian agent as one who does not completely trust the information they receive. The behavioral expression of complete trust lies in a homogeneity property of Bayesian updating: posterior beliefs do not change if a signal is made arbitrarily rare by scaling down its likelihood vector. We show that simply dropping this property and retaining all other Bayesian behavioral properties yields a unique representation where the agent is still Bayesian but has subjective uncertainty over the information structure generating the signal. The representation result is proved using the Fundamental Theorem of Projective Geometry. We analyze how various updating biases may be rationalized by a lack of trust.
     
-[^19]: 条件不耐性下凹消费函数的刻画
+[^24]: 条件不耐性下凹消费函数的刻画
 
     Characterization of Concave Consumption Functions under Conditional Impatience
 
@@ -298,7 +376,7 @@
 
     arXiv:2608.29488v1 Announce Type: new  Abstract: Concave consumption functions imply a marginal propensity to consume that falls with wealth. I characterize the utility functions that guarantee this property in finite-horizon optimal saving problems with stochastic discounting, returns, income, and borrowing limits. Under conditional impatience---the conditional expected discounted gross return does not exceed one---consumption is always concave if and only if inverse absolute prudence, $-u''/u'''$, is concave. Without conditional impatience, hyperbolic absolute risk aversion (HARA) is necessary and sufficient for uniform concavity. A deterministic one-period example shows how violating conditional impatience can make consumption strictly convex for a non-HARA utility.
     
-[^20]: 大语言模型中的随机性：研究者需要了解（并报告）的内容
+[^25]: 大语言模型中的随机性：研究者需要了解（并报告）的内容
 
     Randomness in large language models: What researchers need to know (and report)
 
@@ -312,7 +390,21 @@
 
     arXiv:2607.24372v2 Announce Type: replace  Abstract: Large language models (LLMs) are increasingly used to generate data for research. Typical use cases are classifications, annotations, information extraction, and generation of numerical scores. Unlike conventional measurements, LLM outputs can vary across repeated requests even when the prompt and apparent model settings remain unchanged. This variation arises from deliberate sampling, silent model updates, numerical rounding, or expert routing. Setting a dedicated temperature parameter to zero removes deliberate sampling when that option is available, but it does not eliminate the other sources of randomness. Exact reproduction is therefore generally not possible when using proprietary application programming interfaces. Local execution of open-weight models offers greater control, but reproducibility still depends on the complete hardware and software stack. We illustrate these issues through sentiment classifications of corporate 
     
-[^21]: 异质个体特定系数 τ 分位数的估计与推断
+[^26]: 从PBS到ePBS：区块构建的微观结构
+
+    From PBS to ePBS: the Microstructure of Block Building
+
+    [https://arxiv.org/abs/2607.11240](https://arxiv.org/abs/2607.11240)
+
+    该论文将PBS与ePBS建模为同一不完全信息两阶段拍卖博弈的不同限制，揭示了早期出价兼具价格报价与信号传递的双重作用，以及构建者延迟异质性和提议者事后停止与披露权如何重塑以太坊区块构建的微观结构。
+
+    
+
+    以太坊的Glamsterdam升级引入了内嵌的提议者-构建者分离机制，用构建者直接向提议者出价的方式取代了以中继为中心的PBS。我们通过一个带有可验证信息的一般不完全信息两阶段拍卖模型，研究这一转变如何改变区块构建的微观结构，其中早期出价既充当价格报价，又充当信号。PBS和ePBS被建模为同一区块构建博弈的不同限制形式：PBS外生地固定了停止与披露规则，而ePBS允许提议者事后自主选择停止与披露。延迟异质性通过非对称信息更新来刻画：快速构建者在重新出价前能够观察到已披露的早期信息，而慢速构建者则不能。我们将可处理情形下精确的完美贝叶斯均衡刻画与有限博弈中经过校准的无遗憾学习方法相结合。对于PBS，我们证明了分离均衡保持了标准第一价格拍卖的（原文摘要在此处被截断）
+
+    arXiv:2607.11240v2 Announce Type: replace-cross  Abstract: Ethereum's Glamsterdam upgrade introduces enshrined proposer-builder separation (ePBS), replacing relay-centric PBS with direct builder bids to proposers. We study how this shift changes the block-building microstructure through a general imperfect-information two-stage auction with verifiable messages, where an early bid serves as both a price offer and a signal. PBS and ePBS are modeled as restrictions of the same block-building game: PBS fixes stopping and disclosure exogenously, while ePBS lets the proposer choose stopping and disclosure ex post. Latency heterogeneity is captured by asymmetric information updates: fast builders observe disclosed early information before rebidding, while slow builders do not. We combine exact perfect Bayesian equilibrium characterizations in tractable cases with calibrated no-regret learning in finite games. For PBS, we show that separating equilibria preserve the standard first-price-auctio
+    
+[^27]: 异质个体特定系数 τ 分位数的估计与推断
 
     Estimation and Inference for the $\tau$-Quantile of Heterogeneous Individual-Specific Coefficient
 
@@ -326,7 +418,7 @@
 
     arXiv:2605.01923v4 Announce Type: replace  Abstract: We study quantiles of heterogeneous coefficients across the $n$ observed units of a panel. Treating the coefficients as deterministic, we estimate each from $T$ observations, then use the estimates and their standard errors to construct a smoothed quantile estimator and estimate its variance. When $T^{1/2}\ll n\ll T^{3/2}$, the estimator is asymptotically normal around a deterministic center. A feasible bias correction relaxes the sample growth restriction to $n/T^{3/2}\to c\in[0,\infty)$, accommodating panels with large $n$. Normal inference extends to the target quantile when the difference between the deterministic center and the target is negligible relative to the standard error. Without this restriction, we establish an impossibility result that the distribution of the studentized error relative to the target cannot be estimated uniformly consistently. For practical inference in this case, we construct a conservative interval w
     
-[^22]: 最优大型竞赛设计
+[^28]: 最优大型竞赛设计
 
     Optimal Large-Contest Design
 
@@ -340,7 +432,7 @@
 
     arXiv:2601.19331v3 Announce Type: replace  Abstract: In this paper, we provide a theoretical framework to analyze the optimal design of large contests, such as university admissions and research funding. Under a broad class of distributional preferences, the optimal allocation rules are step functions with at most two steps, thus rationalizing several real-world examples. From a methodological perspective, we leverage the mathematics of extreme points to characterize optimal allocation rules in environments where the distribution of efforts can be endogenous. When the designer wants to maximize aggregate effort, the optimal allocation rule sets a performance threshold and it awards prizes at random above it, provided noise is sufficiently small. When noise is larger, awarding prizes to the best performers becomes optimal.
     
-[^23]: 经济复杂性的动态理论
+[^29]: 经济复杂性的动态理论
 
     The Dynamic Theory of Economic Complexity
 
@@ -354,7 +446,7 @@
 
     arXiv:2512.10672v2 Announce Type: replace  Abstract: Why do some activities grow faster in some economies than others? We develop a dynamic model of economic complexity in which output is determined by a weak-link production function and investment contributes to the accumulation of capabilities shared across activities. We test the model empirically by exploring two of its predictions. First, the model predicts that the capability stock at which the accumulation of a capability is fastest increases with the capability requirements of an activity. This implies a transition from unconditional to conditional convergence and a tunable conditional convergence regime. Second, shared capabilities provide a mechanism for path-dependent diversification (the principle of relatedness), including signs for the expected interaction terms between relatedness and complexity terms in regressions exploring growth by economy and activity. We evaluate these predictions using international trade, and sub
     
-[^24]: 多元样本选择模型中用于因果推断的双重机器学习
+[^30]: 多元样本选择模型中用于因果推断的双重机器学习
 
     Double machine learning for causal inference in a multivariate sample selection model
 
@@ -368,7 +460,35 @@
 
     arXiv:2511.12640v2 Announce Type: replace  Abstract: We propose double machine learning (DML) estimators of the average treatment effect (ATE) and the average treatment effect on the treated (ATT) in the multivariate sample selection model with multiple ordinal selection equations. We establish asymptotic normality of the proposed estimators and study finite sample properties on simulated data. Specifically, the results of the analysis suggest that without addressing multivariate sample selection, the estimates of the causal parameters may be highly biased. However, the proposed estimators allow us to avoid these biases. Moreover, we apply the estimators to study the effect of female education on the log-wage ratio of spouses.
     
-[^25]: 使用双重隐私框架理解在线广告中消费者对不同公司实践下的知觉隐私侵犯
+[^31]: 基于依赖网络的投资组合设计：成对广义预测误差方差分解（GFEVD）的理论与实证评估
+
+    Dependency Network-Based Portfolio Design: A Theoretical and Empirical Assessment of Pairwise GFEVD
+
+    [https://arxiv.org/abs/2507.20039](https://arxiv.org/abs/2507.20039)
+
+    本研究从理论和实证两方面系统评估了成对GFEVD网络相较于皮尔逊相关网络在股票组合选择中的价值，建立了最小生成树等价性与稳定性条件，并发现尽管网络结构逐周变化，所选股票组合仍具有较高的稳定性。
+
+    
+
+    本研究探讨成对广义预测误差方差分解（GFEVD）能否在同期皮尔逊相关性之外，为股票投资组合选择提供额外信息。我们建立了成对GFEVD与绝对新息相关性产生等价最小生成树（MST）的条件，并推导了在边成本扰动下网络结构和股票选择保持稳定性的充分条件。我们进一步开发了滚动窗口估计误差界限，用以刻画依赖关系中抽样误差与时间变化之间的权衡。基于451只美国股票和293个每周构建日期的数据，我们在相同的投资组合构建规则和交易规则下，将GFEVD网络与绝对值及带符号的皮尔逊相关网络进行比较。尽管估计的MST在全部876组相邻周比较中均发生变化，但在194个案例中所选的五只股票组合保持不变。
+
+    arXiv:2507.20039v2 Announce Type: replace-cross  Abstract: This study examines whether pairwise Generalized Forecast Error Variance Decomposition (GFEVD) provides additional information for equity portfolio selection beyond contemporaneous Pearson correlation. We establish the conditions under which pairwise GFEVD and absolute innovation correlation produce equivalent Minimum Spanning Trees (MSTs), and derive sufficient conditions for network and stock selection stability under perturbations in edge costs. We further develop a rolling-window estimation error bound that characterizes the trade-off between sampling error and time variation in dependence relationships. Using 451 U.S. stocks and 293 weekly formation dates, we compare GFEVD networks with absolute and signed Pearson networks under common portfolio construction and trading rules. Although the estimated MSTs change across all 876 adjacent-week comparisons, the selected five-stock sets remain unchanged in 194 cases. Under the p
+    
+[^32]: （非）可交换聚合
+
+    (Non-)Commutative Aggregation
+
+    [https://arxiv.org/abs/2407.14959](https://arxiv.org/abs/2407.14959)
+
+    本文通过思想实验质疑可交换性这一聚合准则的合理性，提出其弱化版本，并证明可交换性的各种放宽形式与不确定性决策的经典公理（独立性、C-独立性和模糊厌恶）等价，同时在线性信念聚合、多权重聚合及“双重自我”博弈聚合规则的刻画中发挥核心作用。
+
+    
+
+    可交换性是聚合与更新的一个规范性准则，它要求专家后验概率的聚合结果应当与先验概率聚合后的更新结果相同。我提出了一个思想实验，对可交换性的规范性吸引力提出质疑。我提出了可交换性的一个弱化版本，并展示了该假设如何在线性信念聚合、多权重聚合，以及一种可视为由“双重自我”——悲观自我与乐观自我——进行博弈所产生的聚合规则的公理化刻画中发挥核心作用。在适当条件下，我建立了可交换性的各种放宽形式与不确定性下决策的经典公理之间的等价关系，包括独立性、C-独立性和模糊厌恶。
+
+    arXiv:2407.14959v2 Announce Type: replace  Abstract: Commutativity is a normative criterion of aggregation and updating stating that the aggregation of expert posteriors should be identical to the update of the aggregated priors. I propose a thought experiment that raises questions about the normative appeal of Commutativity. I propose a weakened version of Commutativity and show how that assumption plays central roles in the characterization of linear belief aggregation, multiple-weight aggregation, and an aggregation rule which can be viewed as the outcome of a game played by "dual-selves," Pessimism and Optimism. Under suitable conditions, I establish equivalences between various relaxations of Commutativity and classic axioms for decision-making under uncertainty, including Independence, C-Independence, and Ambiguity Aversion.
+    
+[^33]: 使用双重隐私框架理解在线广告中消费者对不同公司实践下的知觉隐私侵犯
 
     Using the Dual-Privacy Framework to Understand Consumers' Perceived Privacy Violations Under Different Firm Practices in Online Advertising
 
@@ -382,7 +502,7 @@
 
     arXiv:2403.03612v1 Announce Type: new  Abstract: In response to privacy concerns about collecting and using personal data, the online advertising industry has been developing privacy-enhancing technologies (PETs), e.g., under Google's Privacy Sandbox initiative. In this research, we use the dual-privacy framework, which postulates that consumers have intrinsic and instrumental preferences for privacy, to understand consumers' perceived privacy violations (PPVs) for current and proposed online advertising practices. The key idea is that different practices differ in whether individual data leaves the consumer's machine or not and in how they track and target consumers; these affect, respectively, the intrinsic and instrumental components of privacy preferences differently, leading to different PPVs for different practices. We conducted online studies focused on consumers in the United States to elicit PPVs for various advertising practices. Our findings confirm the intuition that tracki
     
-[^26]: 粗粒度个性化
+[^34]: 粗粒度个性化
 
     Coarse Personalization
 
@@ -396,7 +516,7 @@
 
     arXiv:2204.05793v5 Announce Type: replace  Abstract: With advances in estimating heterogeneous treatment effects, firms can personalize and target individuals at a granular level. However, implementation costs limit full personalization. In practice, firms assign individuals to segments and choose a treatment for each segment to maximize profits: We call this the coarse personalization problem. We propose a two-step solution that simultaneously makes segmentation and targeting decisions. First, the firm personalizes by estimating heterogeneous treatment effects. Second, the firm discretizes using treatment effects to choose which treatments to offer and their segments. We show that a combination of available machine learning tools for estimating heterogeneous treatment effects and a novel application of optimal transport methods provides a viable and efficient solution. With data from a large-scale field experiment in promotions management, we find our methodology outperforms extant ap
     
-[^27]: 群体知识和个体内省
+[^35]: 群体知识和个体内省
 
     Group knowledge and individual introspection. (arXiv:2305.08729v1 [econ.TH])
 

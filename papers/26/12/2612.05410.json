@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.05410",
     "context": "Title: Learning to Speak Before Learning to Read: Conversational Speech Pretraining for Text-to-Speech\nAbstract: arXiv:2612.05410v1 Announce Type: new  Abstract: Most text-to-speech systems are trained on read speech and sound like it: even, clean and a little too perfect. People talking to each other pause, hesitate, speed up and change pitch, and these habits are learned most easily from conversation, which rarely comes with transcripts. We present Caesura, an English text-to-speech model built in two stages. First, a 515M speech language model is pretrained without any text on about 96k hours of conversational speech, as Mimi codec tokens. Second, the same model is taught to read: the script, a voice prompt and an optional turn of the other speaker are placed before the target speech in one sequence, and the model is fine-tuned on 7,053 hours of transcribed speech. New inputs start at zero, so fine-tuning begins exactly from the pretrained model. With equal reading budgets, starting from the pretrained model gives a validation loss 0.19 nats lower on the first codebook and 0.86 nats lower on t",
     "path": "papers/26/12/2612.05410.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1591,
+    "translated_title": "先学会说话，再学会阅读：面向文本转语音的会话式语音预训练",
+    "translated_abstract": "大多数文本转语音（TTS）系统都是在朗读语音上训练的，其生成效果也带有朗读的特点：平稳、干净，甚至有点过于完美。而人们在交谈时会停顿、犹豫、加快语速并改变音调，这些说话习惯最容易从对话语音中学到，但对话语音很少配有文字转录。我们提出了Caesura，一个分两个阶段构建的英语文本转语音模型。第一阶段，一个515M参数的语音语言模型在约96,000小时的会话语音上以Mimi编解码器token的形式进行无文本预训练。第二阶段，同一个模型被教会上朗读：将文稿、语音提示以及可选的对方说话者的一轮对话放在目标语音之前的同一序列中，并在7,053小时的带转录语音上对模型进行微调。由于新输入从零初始化，微调完全从预训练模型出发。在相同的朗读训练预算下，从预训练模型出发可将第一个码本上的验证损失降低0.19 nats，在t（摘要在此处截断）",
+    "tldr": "提出Caesura模型，先在约96,000小时无转录的会话语音上对515M语音语言模型进行无文本预训练以学习自然的对话说话习惯，再在7,053小时带转录语音上微调使其学会朗读，从而生成更自然、更贴近真人对话的语音。",
+    "en_tdlr": "Caesura first pretrains a 515M-parameter speech language model on ~96k hours of transcript-free conversational speech to learn natural speaking habits, then fine-tunes it on 7k hours of transcribed speech to read text, enabling more natural, conversation-like text-to-speech synthesis."
 }

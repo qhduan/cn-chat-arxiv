@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.05492",
     "context": "Title: Learning to Understand In-Group Language through Simulation\nAbstract: arXiv:2612.05492v1 Announce Type: new  Abstract: Community-specific (or in-group) language remains challenging for large language models (LLMs) to understand, as annotated data is scarce and such expressions are underrepresented in both models' training data and the broader population of language. This narrows the utility of LLMs, particularly in the fragmented and dynamic world of online communication. In this work, we explore whether training on simulated lexical innovations can improve LLMs' understanding of in-group language. We investigate two simulation methods, namely, instruction-based simulation and language game-based simulation, to synthesise community-specific lexical innovations with LLMs, and use the simulated data for fine-tuning. Using data from a real-world in-group language glossary, we evaluate the models in two meaning inference tasks: explanation generation and word sense disambiguation. Experimental results suggest that fine-tuning LLMs on simulated data improves ",
     "path": "papers/26/12/2612.05492.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1027,
+    "translated_title": "通过模拟学习理解群体内部语言",
+    "translated_abstract": "群体特定（或称“群体内部”）语言对大语言模型（LLM）的理解仍然具有挑战性，因为标注数据稀缺，且这类表达在模型训练数据和更广泛的语言群体中都缺乏代表性。这限制了LLM的实用性，尤其是在碎片化且动态变化的网络交流环境中。在本工作中，我们探索通过对模拟的词汇创新进行训练是否能提升LLM对群体内部语言的理解能力。我们研究了两种模拟方法，即基于指令的模拟和基于语言游戏的模拟，利用LLM合成群体特定的词汇创新，并使用模拟数据进行微调。基于来自真实世界群体内部语言词典的数据，我们在两个含义推断任务上对模型进行评估：解释生成和词义消歧。实验结果表明，在模拟数据上微调LLM可以提升模型对群体内部语言的理解能力。",
+    "tldr": "本研究提出基于指令和基于语言游戏两种模拟方法来合成群体特定的词汇创新数据，并证明用这些模拟数据微调大语言模型可以显著提升其对网络社区群体内部语言的理解能力。",
+    "en_tdlr": "This work proposes two simulation methods (instruction-based and language game-based) to synthesize in-group lexical innovations, demonstrating that fine-tuning LLMs on such simulated data improves their understanding of community-specific language."
 }

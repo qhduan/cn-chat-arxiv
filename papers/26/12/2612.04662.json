@@ -4,9 +4,8 @@
     "link": "https://arxiv.org/abs/2612.04662",
     "context": "Title: Confidence-Driven Incremental Modality Selection for Efficient Inference with Large Multimodal Models\nAbstract: arXiv:2612.04662v1 Announce Type: new  Abstract: The performance of Large Multimodal Models (LMMs) remains inconsistent across data domains and model architectures, with no single model demonstrating clear superiority. Furthermore, the integration of modality-specific encoders (e.g., vision encoders) makes transformer-based multimodal models computationally expensive and prone to high inference latency. Interestingly, many LMMs exhibit strong performance even when operating solely on textual inputs, particularly in tasks where text carries substantial information. Motivated by this observation, we propose a cost-aware, incremental modality selection framework that adaptively determines when to incorporate higher-cost modalities. The approach begins with a low-cost input (text) and adds the costlier modality (the image) only when necessary. Central to our method is the use of model-derived next-token probabilities to assess prediction confidence: if the model is sufficiently confident u",
     "path": "papers/26/12/2612.04662.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1062,
+    "translated_title": "基于置信度驱动的增量模态选择实现大型多模态模型的高效推理",
+    "translated_abstract": "大型多模态模型在不同数据领域和模型架构上的表现仍然不一致，没有任何单一模型展现出明显的优势。此外，模态专用编码器（如视觉编码器）的集成使得基于Transformer的多模态模型计算成本高昂，且容易产生较高的推理延迟。有趣的是，许多大型多模态模型即使仅使用文本输入也能表现出强大的性能，特别是在文本承载大量信息的任务中。受此观察启发，我们提出了一个成本感知的增量模态选择框架，自适应地决定何时引入更高成本的模态。该方法从低成本输入（文本）开始，仅在必要时才添加成本更高的模态（图像）。我们方法的核心是利用模型导出的下一词元概率来评估预测置信度：如果模型足够自信，则……",
+    "tldr": "该论文提出了一种基于模型预测置信度的增量模态选择框架，先使用低成本的文本输入进行推理，仅在置信度不足时才引入图像模态，从而在保持性能的同时显著降低大型多模态模型的推理成本与延迟。"
 }

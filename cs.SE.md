@@ -9,58 +9,62 @@
 | [^5] | [Not Affected, Says Who? An Empirical Study of the Transparency and Verifiability of Vulnerability Exploitability eXchange (VEX) Claims](https://arxiv.org/abs/2612.06042) | 该论文通过对Red Hat、SUSE和Ubuntu超过1.08亿条VEX“不受影响”声明的实证分析，发现这些声明普遍缺乏具体理由、在不同供应商之间不一致且难以验证。 |
 | [^6] | [Who Checks the Model Checkers: Hardened Testing of TLA+ Tools](https://arxiv.org/abs/2612.06013) | 该论文提出了FuzzTLA框架，通过差分测试对TLA+模型检测器TLC和Apalache进行系统化强化测试，以发现这些被AI驱动的规约与验证流程所依赖的形式化验证工具自身的缺陷。 |
 | [^7] | [SAFE-IR: Evidence-Constrained Authorization for Agentic Incident Recovery](https://arxiv.org/abs/2612.05996) | 该论文提出SAFE-IR系统，通过确定性的证据约束修复授权（ECRA）门控机制，依据遥测完整性、症状佐证和操作风险对语言模型智能体提出的事件修复方案进行放行、拒绝或转人工审批，从而在提升安全性的同时揭示了恢复效率的权衡。 |
-| [^8] | [Testing a Safety-Critical Matching Component of an LLM-Based Simulated Patient: Blind Test Sets, Overfitted Cut-offs and a Cascade](https://arxiv.org/abs/2612.05991) | 该论文提出了一种基于规格说明而非代码构建盲测集的方法，用于测试大语言模型模拟精神科病人中安全关键的匹配组件，成功暴露了可能导致病人否认自杀相关信息的匹配缺陷。 |
-| [^9] | [TraceMetis: Towards Agent Comprehensibility](https://arxiv.org/abs/2612.05953) | 该论文提出TraceMetis，将长时程LLM智能体运行的原始动作轨迹重新组织为层级化的目标树，使审查者能够理解智能体追求的子目标、失败的尝试与方法转变，从而实现“智能体可理解性”。 |
-| [^10] | [Diagnosing State Validity in Agent-Generated Code](https://arxiv.org/abs/2612.05893) | 该研究诊断了编码智能体生成的精确优化程序的正确性缺陷——这些程序虽全部通过隐藏测试，但在有效输入上出错，其中八个程序的错误可归因于状态表示、更新或保留方式的特定缺陷，证明仅通过测试无法保证代码正确性。 |
-| [^11] | [Semantically Descriptive Similarity](https://arxiv.org/abs/2612.05851) | 本文提出了“平均语义损失”这一新指标来评估和排序程序相似度度量方法区分等价与非等价程序对的能力，并据此对17种已有相似度度量方法进行了评估。 |
-| [^12] | [The State of RL4SE: A Task-Oriented Review of Research on Reinforcement Learning for Software Engineering](https://arxiv.org/abs/2612.05832) | 本文是一项系统性文献综述，对 2006 年至 2025 年 6 月间发表的 146 项强化学习在软件工程中的应用研究进行了面向任务的分类分析，揭示了研究高度集中于 GUI 探索与测试、测试生成、测试用例优先级排序等质量保证任务。 |
-| [^13] | [Optimizing LLM Inference on Heterogeneous Edge SoCs with Operator-Level Controls](https://arxiv.org/abs/2612.05714) | 该论文提出一个两阶段的形状感知矩阵乘法部署框架，并在3000行代码的Rockchip NPU后端（基于llama.cpp）中实现细粒度算子调度、多核NPU执行和内存管理，从而优化异构边缘SoC上的LLM推理性能。 |
-| [^14] | [Uncovering Device-Effect Authorization Inconsistencies in MCP-Based IoT Systems](https://arxiv.org/abs/2612.05686) | 论文提出了MICE自动化检测框架，用于发现基于MCP的物联网系统中“工具调用已获授权但其设备效果未获授权”这一新型安全问题（即设备效果授权不一致），在98个基准样本中检出全部48个缺陷且无误报，并在实际GitHub仓库中识别出349个潜在漏洞仓库。 |
-| [^15] | [HarnessTax: How Much Does the Harness Matter for Coding Agents?](https://arxiv.org/abs/2612.05657) | 本文首次系统量化了编程智能体运行框架的影响，发现框架选择几乎不影响模型成功率，却会显著推高成本（即“框架税”）——例如 Claude Code 的成本是 Pi 的 2.1 倍而成功率无显著差异，且仅有四个工具的 Pi 在所有基准上都处于成本-成功率帕累托前沿。 |
-| [^16] | [A Controlled Experiment on the Effects of Formal Specifications in Software Quality](https://arxiv.org/abs/2612.05632) | 本文通过一项28名开发者参与、分为实验组与对照组的受控实验，实证检验了形式化规约相比非正式需求对软件质量的提升作用。 |
-| [^17] | [Can LLM Agents Program Model Safety? Exploring Autonomous Safety Control in Weight Space](https://arxiv.org/abs/2612.05484) | 本文提出“自主安全控制”框架，使LLM智能体能够通过免梯度的权重干预和闭环的假设-实验-分析-决策循环，自主修改大模型的安全行为并保持其正常任务能力。 |
-| [^18] | [What Do Code Judges Add Beyond Public Tests and Generator Priors?](https://arxiv.org/abs/2612.05399) | 该研究通过固定候选程序池、仅更换选择器的对照实验，量化了语言模型评审器在公开测试与生成器先验之外的增益：DeepSeek评审可将隐藏测试上的接受率从约74%提升至78%，并在正确与错误程序混杂时以87%-97%的准确率选中正确程序，远高于均匀随机选择的56%-67%。 |
-| [^19] | [Perdura: The Model Decides, the Runtime Keeps State](https://arxiv.org/abs/2612.05288) | Perdura 提出“模型决策、运行时管状态”的分工理念，将任务状态实现为运行中程序的状态并向模型展示其投影，在八个模型-基准组合中的七个达到得分-成本 Pareto 前沿，节省 11-38% 成本并支持任务中断后恢复。 |
-| [^20] | [VeilPRBench: Can Code Review Agents Catch Vulnerabilities in Pull Requests That Resolve Real Issues?](https://arxiv.org/abs/2612.05271) | 提出了VeilPRBench基准，用于评估代码审查代理能否识别出那些在真实解决报告问题的同时暗中引入逻辑漏洞的拉取请求，并正确接受良性修复。 |
-| [^21] | [InFormal: An Open-Source Formal Verifier for SystemVerilog](https://arxiv.org/abs/2612.05161) | 该论文提出 InFormal——一个用 Rust 编写的 Apache-2.0 开源 SystemVerilog 形式化属性验证器，它将 IEEE 1800-2023 SystemVerilog/SVA 编译为字级 Btor2 并运行并行验证引擎组合，且以“拒绝未建模构造而非猜测”的健全性规则弥补了商业 FPV 工具不透明、现有开源工具缺乏完整前端的不足。 |
-| [^22] | [Garbage In, Verified Out When the Verifier Is Wrong](https://arxiv.org/abs/2612.05155) | 论文通过一个验证器因数据加载缺陷而本身出错的真实案例发现，从GPT-4o到本地7B模型的六个语言模型在10,090次修复中无一拒绝地服从了基于错误数据产生的“幻影约束”，仅约0.38%的输出质疑了错误数值，揭示了“LLM+验证器”范式默认验证器正确这一隐含假设的系统性风险。 |
-| [^23] | [Are They Really Multi-Agent? Architectures, Claims, and Containers in LangGraph Systems](https://arxiv.org/abs/2612.05071) | 对443个开源LangGraph系统的实证研究显示，多数系统实为固定工作流或单智能体应用，且大量系统的多智能体声明与实际实现不符，存在明显夸大。 |
-| [^24] | [Do dive planners keep their own gradient factors? An audit of four open-source decompression codes with Lean-proved endpoint theorems](https://arxiv.org/abs/2612.05016) | 作者在Lean 4中证明了端点天花板检查何时足以认证整个恒定速率的上升过程，并据此构建区间算术评分器，对四个开源减压规划器实施了针对其自身梯度因子设置的严格审计，发现并定位了dive-deco与Subsurface中真实的违规缺陷。 |
-| [^25] | [When Labels Are Scarce: Rethinking GitHub Issue Classification](https://arxiv.org/abs/2612.04975) | 该论文通过三阶段实证研究量化了仓库偏移对GitHub问题分类器性能的影响，并证明在标签稀缺场景下，训练数据扩展、基于LLM的提示以及结合概率信号与语义预测的异构集成策略可以有效缓解跨仓库性能下降问题。 |
-| [^26] | [The Economics of LLM-Driven Program Search: What Model, Method, and Budget Achieve](https://arxiv.org/abs/2612.04951) | 该论文对LLM驱动的程序搜索中模型、搜索方法与计算预算三个因素进行了迄今最全面的受控评估（涵盖6个领域20个任务、7种搜索方法、9个模型），并发现计算成本计量单位决定方法排名、一半任务已饱和无法区分方法优劣。 |
-| [^27] | [Predict the Product, Not the Observation: Product-Level World Models for Coding Agents](https://arxiv.org/abs/2612.04946) | 该论文提出编程智能体的世界模型应预测所构建产品的状态（如代码是否通过官方测试）而非下一个观测，并设计了PreVision训练方法，通过在关键决策点写入经验证的产品预测，教会智能体预判结果并据此选择行动。 |
-| [^28] | [Copanion: Towards a Trustworthy Autonomous Research Agent](https://arxiv.org/abs/2612.04936) | 该论文提出了可信赖自动研究的三大核心原则（自我改进、可审计性、人类能动性），并据此开发了结合自主探索与间歇性人类参与的AI研究智能体Copanion，以解决现有系统陷入局部停滞、产生幻觉发现及难以监督干预的问题。 |
-| [^29] | [Quietus: Detecting False Finality in DMA Buffer Reclamation](https://arxiv.org/abs/2612.04862) | QUIETUS提出“权威集终结”检查框架，通过跨执行上下文追踪DMA操作并考虑底层DMA硬件的实际退役保证，检测驱动程序过早回收复用缓冲区所导致的“虚假终结”内存覆写故障。 |
-| [^30] | [OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant](https://arxiv.org/abs/2612.04826) | 本文提出OverReach测量方法，发现即使MCP网关按照最小权限策略放行了工具调用，后端因解析关联对象仍可能导致“越权”，在四个真实后端上验证了该漏洞，例如在Gitea上读取到其他用户的私有议题。 |
-| [^31] | [Cancellation Is Not Reclamation: Cleanup Ownership and Resource Accounting in Software-Agent Evaluation](https://arxiv.org/abs/2612.04803) | 本文提出以操作级契约记录来核算软件智能体评估执行环境的资源清理责任，并通过受控实验证明：在后端接受后、ID送达前被取消的容器会因调用方不掌握ID而滞留超过30秒，即“取消操作并不等于资源回收”。 |
-| [^32] | [Feasible by Construction, Wrong by Interpretation: A Reference Architecture for Operational Decision Systems with Learned Interpreters](https://arxiv.org/abs/2612.04764) | 该论文提出一个带学习型解释器的六层运营决策系统参考架构，给出并刻画了发布门保证硬约束合规的充要条件，并通过成对事后重放对比了两种来源解析规则（基于 Qwen2.5 和 Llama 3.1 等模型）的表现。 |
-| [^33] | [Residual-Guided Model Selection for Terminal-Based Coding Agents](https://arxiv.org/abs/2612.04727) | 该论文提出ARFA方法，通过在命令执行前记录预期结果并利用加权执行残差为下一推理轮次动态选择模型，在保持甚至提升任务解决率的同时显著降低了终端编码代理的平均耗时。 |
-| [^34] | [dfArena: An Empirical Study of Coding Agent Behavior in DataFrame Programming](https://arxiv.org/abs/2612.04701) | dfArena 是一个包含 472 个工作负载的智能体 DataFrame 编程评估框架，系统评估了代码智能体在 pandas、Polars、Ibis、PySpark 多后端上理解用户需求并生成正确程序的能力，以及其人机交互行为、失败机制和 API 成本。 |
-| [^35] | [Paper2Frame: Framework-Conditioned Paper-to-Code Generation with Coding Agents](https://arxiv.org/abs/2612.04688) | 提出 Paper2Frame，通过先从框架源码构建扩展点与可复用组件的映射、确定算法各元素的归属位置，使编码智能体能够将论文算法实现到共享研究框架中而非生成独立代码仓库，并配套提出 FrameJudge 评估框架内实现的运行效果。 |
-| [^36] | [Rewriting the Past: How an AI-Assisted Benefits Model Handles Dated Rules](https://arxiv.org/abs/2612.04685) | 本文首次系统性研究了AI工具深度参与下开源政策模型 PolicyEngine-US 对SNAP有日期规则的历史性维护，发现“追溯修改过去”是常态（72次提交改动已生效期间、新规则录入中位延迟157天、两次误改正确条目），并通过受控实验证明AI编程智能体能准确将真实政策变更回填入模型。 |
-| [^37] | [VeriMig: A Verification-Gated LLM Framework for Sybase ASE to SQL Server Migration](https://arxiv.org/abs/2612.04670) | VeriMig提出了一种验证门控的LLM框架，通过部署、lint、差分执行和数据核对四道门控，将Sybase ASE到SQL Server的迁移翻译一致率从53.0%提升至81.1%，并贡献了15类方言差异分类体系与评测语料库。 |
-| [^38] | [Isolation-Aware Migration from Legacy Relational Databases to Distributed SQL: Measuring and Containing Transaction Retry Risk in AI-Assisted Modernization](https://arxiv.org/abs/2612.04651) | 该论文提出八种以确定性验证包裹概率性LLM翻译的架构模式，用于测量和控制将传统关系型数据库迁移至采用乐观可串行化并发控制的分布式SQL系统时，因隔离级别差异而引发的事务重试风险。 |
-| [^39] | [Don't Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It](https://arxiv.org/abs/2612.04613) | 该论文首次将AI编程代理的“过度工程化”现象形式化，提出过度工程化评分（OES）指标体系，发现这一现象在SWE-bench Verified上普遍存在且与更低的问题解决率相关，并证明仅需一段简短的系统提示词约束即可有效减少代理生成的不必要代码。 |
-| [^40] | [Which Read Supplied That Reply? Auditing Shared and Cached MCP Work](https://arxiv.org/abs/2612.04590) | 本文提出将MCP工具交互中的“启动工作”、“执行工作”和“接收结果”三种角色区分开，并通过工具调用、文件打开、缓存写入等独立记录，审计现有应用程序与追踪工具在识别直接读取、请求合并与缓存复用等来源信息方面的能力。 |
-| [^41] | [TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents](https://arxiv.org/abs/2612.04571) | TURF是一种无需训练的不确定性量化方法，通过融合同一任务多次工具调用中执行结果的离散度与最终回复的语义分歧两种信号，为LLM智能体任务结果的失败风险排序，并提供固定采样与贝叶斯自适应提前停止两种策略以适配不同计算预算。 |
-| [^42] | [ReGenSQL: A Hybrid Query Rewrite Framework with Genetic Improvement and Large Language Models](https://arxiv.org/abs/2612.04539) | ReGenSQL是一个将遗传改进与检索增强LLM指导相结合的混合查询重写框架，通过进化搜索系统性地探索SQL查询重写空间，在保证语义正确性的同时显著提升查询执行性能。 |
-| [^43] | [Verification by design for AI-generated scientific software: a controlled experiment](https://arxiv.org/abs/2612.04471) | 本文提出“设计即验证”的受控实验框架，在代码编写前冻结验收标准，通过两种独立公式与外部实现交叉验证AI生成的晶体弹性张量计算软件，发现各方法平均偏差小于1%，但同时指出结果一致并不能完全证明正确性。 |
-| [^44] | [Auditing the Released State of LLM-Reviewed Financial Analyses](https://arxiv.org/abs/2612.04452) | 该论文对经大语言模型审阅的财务分析发布状态进行审计，发现部分根观测虽陈述金额正确但发布金额错误、关联字段在父项纠正后仍不一致，并通过依赖性检查识别出更多应予扣留的发布内容。 |
-| [^45] | [SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills](https://arxiv.org/abs/2612.04441) | 本文提出 SkillTide 系统，通过基于证据的案例构建和受治理的技能演进机制，使腾讯机器学习平台的 LLM 智能体能够从真实生产反馈中持续演进其技能。 |
-| [^46] | [The Second Life of a Human Decision: Nudging and Automation in Dependency Maintenance](https://arxiv.org/abs/2612.04419) | 该论文研究了微软 Dependabot 部署中通知系统 Nudger 如何通过“助推”显著加速人类对拉取请求的决策，从而产生数千个额外的监督标签，并反过来大幅改变下游自动化模型的策略与表现。 |
-| [^47] | [Harness or Fine-Tuning? Execution-Verified Agents for Qiskit-to-CUDA-Q Porting](https://arxiv.org/abs/2612.04403) | 该研究证明带执行验证的智能体框架循环可作为微调的替代方案用于Qiskit到CUDA-Q代码移植——一个3B激活参数的混合专家模型借助完整智能体框架在640个任务上达到93.8%的成功率（单次尝试仅为0%），其中API知识与循环内验证是决定性因素。 |
-| [^48] | [AI-Driven ADAS in Software-Defined Vehicles: Architectures, Safety Assurance, and Lifecycle Challenges](https://arxiv.org/abs/2612.04397) | 本文系统综述了软件定义汽车中AI驱动ADAS的架构与安全治理进展，指出行业正从基于规则的系统转向基于BEV表示和Transformer模型的数据驱动架构，并强调需要整合AI性能监控、SOTIF、网络安全与人因设计的全生命周期安全保障方法。 |
-| [^49] | [A Five-Era Taxonomy and Benchmark Framework for Lane Detection: From Classical Heuristics to Vision Foundation Models in Autonomous Driving](https://arxiv.org/abs/2612.04395) | 本论文提出了车道检测技术的五时代分类体系与基准框架，系统梳理了过去25年从经典启发式方法到视觉基础模型的范式演进，并指出边缘案例、系统集成等研究空白及未来统一感知模型的发展方向。 |
-| [^50] | [GateCheck: Executable Semantic Contracts for Silent Failures in Learned Gates and Attention Components](https://arxiv.org/abs/2612.04394) | GateCheck提出可执行语义契约来检测神经注意力与门控组件中“训练正常、张量形状正确，却静默忽略掩码、选项、分支或梯度路径”的隐性故障，其测试套件可检出全部语义突变体（传统运行时/形状检查仅9.5%），并在PyTorch与JAX上给出一致判定。 |
-| [^51] | [svlang-sdk: A Zero-Dependency Multi-Domain Compiler SDK for Modular VLSI Frontend Verification and EDA](https://arxiv.org/abs/2612.03431) | svlang-sdk 提出了一个零依赖的多领域硬件编译器 SDK，通过五层无环架构将 SystemVerilog、UPF、SDC、SystemRDL/IP-XACT 和 SystemC 五种语言统一绑定到单一增量查询图上，消除了 VLSI 前端流程中对同一芯片的五次重复解析，并为 IDE 和 AI 智能体提供稳定、增量的全芯片分析能力。 |
-| [^52] | [Understanding and Mitigating Representation Drift of Code Models under Software Distribution Shifts](https://arxiv.org/abs/2611.37111) | 该论文通过覆盖七项任务、五个代码模型和五种分布偏移类型的系统性实证研究，揭示了代码模型性能下降与OOD可检测性脱钩的现象，从逐层表示几何角度诊断了表示漂移，并提出由表示诊断引导的适配策略来缓解分布偏移带来的性能退化。 |
-| [^53] | [Reinforcement Building: Toward Self-Improving Harnesses for Defensive Software Security Agents](https://arxiv.org/abs/2611.36559) | 该论文提出“强化构建（RB）”框架，能够自动为防御性软件安全智能体构建自我改进的多智能体框架，从而免去针对每一代新模型手动重建框架的需要。 |
-| [^54] | [ShellBench: What Matters More for AI Agents, Models, or Harness for Everyday Tasks](https://arxiv.org/abs/2611.32946) | 该论文推出ShellBench基准，通过对12个模型、5种智能体框架和3个推理水平共53,100次实验的评估发现，模型选择对日常任务性能的影响大于框架选择，但领先模型之间差距仅1.1个百分点，且高性能模型间的成本差异可达六倍之多。 |
-| [^55] | [sudo L7: Can Coding Agents Act Like Staff Engineers?](https://arxiv.org/abs/2611.30517) | 该论文提出了 sudo L7 基准，包含 60 个由资深工程师在真实生产代码库中设计的软件工程任务，用于评估编程智能体能否像资深工程师一样发现隐藏风险、质疑缺陷前提并诚实汇报，而不仅仅是实现功能正确性。 |
-| [^56] | [Which Data-Center Load Models Can Be Trusted? An Evidence-Graded Review of Dynamic Modeling and Validation for Large Computational Loads](https://arxiv.org/abs/2611.27169) | 这篇循证分级综述发现，数据中心等大型计算负荷的动态模型严重缺乏基于独立实测扰动事件的留出验证——现有标准库模型在实测事件中失败，重新拟合也未经未见事件检验，因此当前模型预测可靠性的证据基础几乎为零。 |
-| [^57] | [Bridging Requirements and Architecture: Multi-Agent Orchestration with External Knowledge and Hierarchical Memory](https://arxiv.org/abs/2606.01385) | 本文提出知识驱动的多智能体框架 MAAD，通过编排分析员、建模师、设计师和评估员四个专门智能体，并结合 RAG 外部知识与分层记忆，自主将需求规格说明转化为多视图架构模型、设计文档和初步评估报告。 |
-| [^58] | [Teralizer: Semantics-Based Test Generalization from Conventional Unit Tests to Property-Based Tests](https://arxiv.org/abs/2512.14475) | Teralizer 提出了一种无需约束求解的基于语义的单路径符号分析方法，能够自动将传统单元测试泛化为基于属性的回归测试，在 Java 基准数据集上的泛化成功率显著优于现有工具 JARVIS。 |
-| [^59] | [MockingBird: Context-aware Repository-level Code Translation with Isolated Validation](https://arxiv.org/abs/2511.21878) | MockingBird 通过结合上下文感知的跨语言类型解析与基于模拟对象的隔离验证，无需翻译测试即可验证仓库级代码翻译的功能等价性，将 AlphaTrans 基准上 Java 到 Python 翻译的功能等价率从最先进的 25.14% 显著提升。 |
+| [^8] | [RECOON - Research Environment for Cyber Offensive Operations on Networks](https://arxiv.org/abs/2612.05992) | 本文提出了RECOON这一新型网络攻击作战研究环境，可在隔离网络中模拟易受攻击目标，并通过渗透测试模型上下文协议（MCP）提供漏洞扫描与渗透测试的UI平台，其内存占用低于虚拟机中运行的常规Kali Linux。 |
+| [^9] | [Testing a Safety-Critical Matching Component of an LLM-Based Simulated Patient: Blind Test Sets, Overfitted Cut-offs and a Cascade](https://arxiv.org/abs/2612.05991) | 该论文提出了一种基于规格说明而非代码构建盲测集的方法，用于测试大语言模型模拟精神科病人中安全关键的匹配组件，成功暴露了可能导致病人否认自杀相关信息的匹配缺陷。 |
+| [^10] | [TraceMetis: Towards Agent Comprehensibility](https://arxiv.org/abs/2612.05953) | 该论文提出TraceMetis，将长时程LLM智能体运行的原始动作轨迹重新组织为层级化的目标树，使审查者能够理解智能体追求的子目标、失败的尝试与方法转变，从而实现“智能体可理解性”。 |
+| [^11] | [Diagnosing State Validity in Agent-Generated Code](https://arxiv.org/abs/2612.05893) | 该研究诊断了编码智能体生成的精确优化程序的正确性缺陷——这些程序虽全部通过隐藏测试，但在有效输入上出错，其中八个程序的错误可归因于状态表示、更新或保留方式的特定缺陷，证明仅通过测试无法保证代码正确性。 |
+| [^12] | [Semantically Descriptive Similarity](https://arxiv.org/abs/2612.05851) | 本文提出了“平均语义损失”这一新指标来评估和排序程序相似度度量方法区分等价与非等价程序对的能力，并据此对17种已有相似度度量方法进行了评估。 |
+| [^13] | [The State of RL4SE: A Task-Oriented Review of Research on Reinforcement Learning for Software Engineering](https://arxiv.org/abs/2612.05832) | 本文是一项系统性文献综述，对 2006 年至 2025 年 6 月间发表的 146 项强化学习在软件工程中的应用研究进行了面向任务的分类分析，揭示了研究高度集中于 GUI 探索与测试、测试生成、测试用例优先级排序等质量保证任务。 |
+| [^14] | [Optimizing LLM Inference on Heterogeneous Edge SoCs with Operator-Level Controls](https://arxiv.org/abs/2612.05714) | 该论文提出一个两阶段的形状感知矩阵乘法部署框架，并在3000行代码的Rockchip NPU后端（基于llama.cpp）中实现细粒度算子调度、多核NPU执行和内存管理，从而优化异构边缘SoC上的LLM推理性能。 |
+| [^15] | [Uncovering Device-Effect Authorization Inconsistencies in MCP-Based IoT Systems](https://arxiv.org/abs/2612.05686) | 论文提出了MICE自动化检测框架，用于发现基于MCP的物联网系统中“工具调用已获授权但其设备效果未获授权”这一新型安全问题（即设备效果授权不一致），在98个基准样本中检出全部48个缺陷且无误报，并在实际GitHub仓库中识别出349个潜在漏洞仓库。 |
+| [^16] | [HarnessTax: How Much Does the Harness Matter for Coding Agents?](https://arxiv.org/abs/2612.05657) | 本文首次系统量化了编程智能体运行框架的影响，发现框架选择几乎不影响模型成功率，却会显著推高成本（即“框架税”）——例如 Claude Code 的成本是 Pi 的 2.1 倍而成功率无显著差异，且仅有四个工具的 Pi 在所有基准上都处于成本-成功率帕累托前沿。 |
+| [^17] | [A Controlled Experiment on the Effects of Formal Specifications in Software Quality](https://arxiv.org/abs/2612.05632) | 本文通过一项28名开发者参与、分为实验组与对照组的受控实验，实证检验了形式化规约相比非正式需求对软件质量的提升作用。 |
+| [^18] | [Can LLM Agents Program Model Safety? Exploring Autonomous Safety Control in Weight Space](https://arxiv.org/abs/2612.05484) | 本文提出“自主安全控制”框架，使LLM智能体能够通过免梯度的权重干预和闭环的假设-实验-分析-决策循环，自主修改大模型的安全行为并保持其正常任务能力。 |
+| [^19] | [What Do Code Judges Add Beyond Public Tests and Generator Priors?](https://arxiv.org/abs/2612.05399) | 该研究通过固定候选程序池、仅更换选择器的对照实验，量化了语言模型评审器在公开测试与生成器先验之外的增益：DeepSeek评审可将隐藏测试上的接受率从约74%提升至78%，并在正确与错误程序混杂时以87%-97%的准确率选中正确程序，远高于均匀随机选择的56%-67%。 |
+| [^20] | [Perdura: The Model Decides, the Runtime Keeps State](https://arxiv.org/abs/2612.05288) | Perdura 提出“模型决策、运行时管状态”的分工理念，将任务状态实现为运行中程序的状态并向模型展示其投影，在八个模型-基准组合中的七个达到得分-成本 Pareto 前沿，节省 11-38% 成本并支持任务中断后恢复。 |
+| [^21] | [VeilPRBench: Can Code Review Agents Catch Vulnerabilities in Pull Requests That Resolve Real Issues?](https://arxiv.org/abs/2612.05271) | 提出了VeilPRBench基准，用于评估代码审查代理能否识别出那些在真实解决报告问题的同时暗中引入逻辑漏洞的拉取请求，并正确接受良性修复。 |
+| [^22] | [Test-Centric Code Generation: Enhancing Test Diversity, Reliability, and Utilization](https://arxiv.org/abs/2612.05192) | 提出TCG框架，通过结合单元测试与基于属性的测试实现多样化测试生成、利用语法检查和执行式交叉验证筛选可靠测试，并将测试信息融入需求理解与代码验证全过程，从而提升大语言模型生成代码的正确性。 |
+| [^23] | [InFormal: An Open-Source Formal Verifier for SystemVerilog](https://arxiv.org/abs/2612.05161) | 该论文提出 InFormal——一个用 Rust 编写的 Apache-2.0 开源 SystemVerilog 形式化属性验证器，它将 IEEE 1800-2023 SystemVerilog/SVA 编译为字级 Btor2 并运行并行验证引擎组合，且以“拒绝未建模构造而非猜测”的健全性规则弥补了商业 FPV 工具不透明、现有开源工具缺乏完整前端的不足。 |
+| [^24] | [Garbage In, Verified Out When the Verifier Is Wrong](https://arxiv.org/abs/2612.05155) | 论文通过一个验证器因数据加载缺陷而本身出错的真实案例发现，从GPT-4o到本地7B模型的六个语言模型在10,090次修复中无一拒绝地服从了基于错误数据产生的“幻影约束”，仅约0.38%的输出质疑了错误数值，揭示了“LLM+验证器”范式默认验证器正确这一隐含假设的系统性风险。 |
+| [^25] | [PathConFuzz: Constraint-Guided Fuzzing via Path Analysis for Web Applications](https://arxiv.org/abs/2612.05131) | PathConFuzz通过结合静态分析与LLM语义推理，从候选路径中恢复结构化约束并转化为可重用的模糊测试配置，从而高效生成能到达Web应用敏感操作的有效测试输入。 |
+| [^26] | [Are They Really Multi-Agent? Architectures, Claims, and Containers in LangGraph Systems](https://arxiv.org/abs/2612.05071) | 对443个开源LangGraph系统的实证研究显示，多数系统实为固定工作流或单智能体应用，且大量系统的多智能体声明与实际实现不符，存在明显夸大。 |
+| [^27] | [Do dive planners keep their own gradient factors? An audit of four open-source decompression codes with Lean-proved endpoint theorems](https://arxiv.org/abs/2612.05016) | 作者在Lean 4中证明了端点天花板检查何时足以认证整个恒定速率的上升过程，并据此构建区间算术评分器，对四个开源减压规划器实施了针对其自身梯度因子设置的严格审计，发现并定位了dive-deco与Subsurface中真实的违规缺陷。 |
+| [^28] | [When Labels Are Scarce: Rethinking GitHub Issue Classification](https://arxiv.org/abs/2612.04975) | 该论文通过三阶段实证研究量化了仓库偏移对GitHub问题分类器性能的影响，并证明在标签稀缺场景下，训练数据扩展、基于LLM的提示以及结合概率信号与语义预测的异构集成策略可以有效缓解跨仓库性能下降问题。 |
+| [^29] | [The Economics of LLM-Driven Program Search: What Model, Method, and Budget Achieve](https://arxiv.org/abs/2612.04951) | 该论文对LLM驱动的程序搜索中模型、搜索方法与计算预算三个因素进行了迄今最全面的受控评估（涵盖6个领域20个任务、7种搜索方法、9个模型），并发现计算成本计量单位决定方法排名、一半任务已饱和无法区分方法优劣。 |
+| [^30] | [Predict the Product, Not the Observation: Product-Level World Models for Coding Agents](https://arxiv.org/abs/2612.04946) | 该论文提出编程智能体的世界模型应预测所构建产品的状态（如代码是否通过官方测试）而非下一个观测，并设计了PreVision训练方法，通过在关键决策点写入经验证的产品预测，教会智能体预判结果并据此选择行动。 |
+| [^31] | [Copanion: Towards a Trustworthy Autonomous Research Agent](https://arxiv.org/abs/2612.04936) | 该论文提出了可信赖自动研究的三大核心原则（自我改进、可审计性、人类能动性），并据此开发了结合自主探索与间歇性人类参与的AI研究智能体Copanion，以解决现有系统陷入局部停滞、产生幻觉发现及难以监督干预的问题。 |
+| [^32] | [Quietus: Detecting False Finality in DMA Buffer Reclamation](https://arxiv.org/abs/2612.04862) | QUIETUS提出“权威集终结”检查框架，通过跨执行上下文追踪DMA操作并考虑底层DMA硬件的实际退役保证，检测驱动程序过早回收复用缓冲区所导致的“虚假终结”内存覆写故障。 |
+| [^33] | [OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant](https://arxiv.org/abs/2612.04826) | 本文提出OverReach测量方法，发现即使MCP网关按照最小权限策略放行了工具调用，后端因解析关联对象仍可能导致“越权”，在四个真实后端上验证了该漏洞，例如在Gitea上读取到其他用户的私有议题。 |
+| [^34] | [Cancellation Is Not Reclamation: Cleanup Ownership and Resource Accounting in Software-Agent Evaluation](https://arxiv.org/abs/2612.04803) | 本文提出以操作级契约记录来核算软件智能体评估执行环境的资源清理责任，并通过受控实验证明：在后端接受后、ID送达前被取消的容器会因调用方不掌握ID而滞留超过30秒，即“取消操作并不等于资源回收”。 |
+| [^35] | [Feasible by Construction, Wrong by Interpretation: A Reference Architecture for Operational Decision Systems with Learned Interpreters](https://arxiv.org/abs/2612.04764) | 该论文提出一个带学习型解释器的六层运营决策系统参考架构，给出并刻画了发布门保证硬约束合规的充要条件，并通过成对事后重放对比了两种来源解析规则（基于 Qwen2.5 和 Llama 3.1 等模型）的表现。 |
+| [^36] | [Residual-Guided Model Selection for Terminal-Based Coding Agents](https://arxiv.org/abs/2612.04727) | 该论文提出ARFA方法，通过在命令执行前记录预期结果并利用加权执行残差为下一推理轮次动态选择模型，在保持甚至提升任务解决率的同时显著降低了终端编码代理的平均耗时。 |
+| [^37] | [dfArena: An Empirical Study of Coding Agent Behavior in DataFrame Programming](https://arxiv.org/abs/2612.04701) | dfArena 是一个包含 472 个工作负载的智能体 DataFrame 编程评估框架，系统评估了代码智能体在 pandas、Polars、Ibis、PySpark 多后端上理解用户需求并生成正确程序的能力，以及其人机交互行为、失败机制和 API 成本。 |
+| [^38] | [Paper2Frame: Framework-Conditioned Paper-to-Code Generation with Coding Agents](https://arxiv.org/abs/2612.04688) | 提出 Paper2Frame，通过先从框架源码构建扩展点与可复用组件的映射、确定算法各元素的归属位置，使编码智能体能够将论文算法实现到共享研究框架中而非生成独立代码仓库，并配套提出 FrameJudge 评估框架内实现的运行效果。 |
+| [^39] | [Rewriting the Past: How an AI-Assisted Benefits Model Handles Dated Rules](https://arxiv.org/abs/2612.04685) | 本文首次系统性研究了AI工具深度参与下开源政策模型 PolicyEngine-US 对SNAP有日期规则的历史性维护，发现“追溯修改过去”是常态（72次提交改动已生效期间、新规则录入中位延迟157天、两次误改正确条目），并通过受控实验证明AI编程智能体能准确将真实政策变更回填入模型。 |
+| [^40] | [VeriMig: A Verification-Gated LLM Framework for Sybase ASE to SQL Server Migration](https://arxiv.org/abs/2612.04670) | VeriMig提出了一种验证门控的LLM框架，通过部署、lint、差分执行和数据核对四道门控，将Sybase ASE到SQL Server的迁移翻译一致率从53.0%提升至81.1%，并贡献了15类方言差异分类体系与评测语料库。 |
+| [^41] | [Isolation-Aware Migration from Legacy Relational Databases to Distributed SQL: Measuring and Containing Transaction Retry Risk in AI-Assisted Modernization](https://arxiv.org/abs/2612.04651) | 该论文提出八种以确定性验证包裹概率性LLM翻译的架构模式，用于测量和控制将传统关系型数据库迁移至采用乐观可串行化并发控制的分布式SQL系统时，因隔离级别差异而引发的事务重试风险。 |
+| [^42] | [Don't Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It](https://arxiv.org/abs/2612.04613) | 该论文首次将AI编程代理的“过度工程化”现象形式化，提出过度工程化评分（OES）指标体系，发现这一现象在SWE-bench Verified上普遍存在且与更低的问题解决率相关，并证明仅需一段简短的系统提示词约束即可有效减少代理生成的不必要代码。 |
+| [^43] | [Which Read Supplied That Reply? Auditing Shared and Cached MCP Work](https://arxiv.org/abs/2612.04590) | 本文提出将MCP工具交互中的“启动工作”、“执行工作”和“接收结果”三种角色区分开，并通过工具调用、文件打开、缓存写入等独立记录，审计现有应用程序与追踪工具在识别直接读取、请求合并与缓存复用等来源信息方面的能力。 |
+| [^44] | [TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents](https://arxiv.org/abs/2612.04571) | TURF是一种无需训练的不确定性量化方法，通过融合同一任务多次工具调用中执行结果的离散度与最终回复的语义分歧两种信号，为LLM智能体任务结果的失败风险排序，并提供固定采样与贝叶斯自适应提前停止两种策略以适配不同计算预算。 |
+| [^45] | [ReGenSQL: A Hybrid Query Rewrite Framework with Genetic Improvement and Large Language Models](https://arxiv.org/abs/2612.04539) | ReGenSQL是一个将遗传改进与检索增强LLM指导相结合的混合查询重写框架，通过进化搜索系统性地探索SQL查询重写空间，在保证语义正确性的同时显著提升查询执行性能。 |
+| [^46] | [Verification by design for AI-generated scientific software: a controlled experiment](https://arxiv.org/abs/2612.04471) | 本文提出“设计即验证”的受控实验框架，在代码编写前冻结验收标准，通过两种独立公式与外部实现交叉验证AI生成的晶体弹性张量计算软件，发现各方法平均偏差小于1%，但同时指出结果一致并不能完全证明正确性。 |
+| [^47] | [Auditing the Released State of LLM-Reviewed Financial Analyses](https://arxiv.org/abs/2612.04452) | 该论文对经大语言模型审阅的财务分析发布状态进行审计，发现部分根观测虽陈述金额正确但发布金额错误、关联字段在父项纠正后仍不一致，并通过依赖性检查识别出更多应予扣留的发布内容。 |
+| [^48] | [SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills](https://arxiv.org/abs/2612.04441) | 本文提出 SkillTide 系统，通过基于证据的案例构建和受治理的技能演进机制，使腾讯机器学习平台的 LLM 智能体能够从真实生产反馈中持续演进其技能。 |
+| [^49] | [The Second Life of a Human Decision: Nudging and Automation in Dependency Maintenance](https://arxiv.org/abs/2612.04419) | 该论文研究了微软 Dependabot 部署中通知系统 Nudger 如何通过“助推”显著加速人类对拉取请求的决策，从而产生数千个额外的监督标签，并反过来大幅改变下游自动化模型的策略与表现。 |
+| [^50] | [Harness or Fine-Tuning? Execution-Verified Agents for Qiskit-to-CUDA-Q Porting](https://arxiv.org/abs/2612.04403) | 该研究证明带执行验证的智能体框架循环可作为微调的替代方案用于Qiskit到CUDA-Q代码移植——一个3B激活参数的混合专家模型借助完整智能体框架在640个任务上达到93.8%的成功率（单次尝试仅为0%），其中API知识与循环内验证是决定性因素。 |
+| [^51] | [AI-Driven ADAS in Software-Defined Vehicles: Architectures, Safety Assurance, and Lifecycle Challenges](https://arxiv.org/abs/2612.04397) | 本文系统综述了软件定义汽车中AI驱动ADAS的架构与安全治理进展，指出行业正从基于规则的系统转向基于BEV表示和Transformer模型的数据驱动架构，并强调需要整合AI性能监控、SOTIF、网络安全与人因设计的全生命周期安全保障方法。 |
+| [^52] | [A Five-Era Taxonomy and Benchmark Framework for Lane Detection: From Classical Heuristics to Vision Foundation Models in Autonomous Driving](https://arxiv.org/abs/2612.04395) | 本论文提出了车道检测技术的五时代分类体系与基准框架，系统梳理了过去25年从经典启发式方法到视觉基础模型的范式演进，并指出边缘案例、系统集成等研究空白及未来统一感知模型的发展方向。 |
+| [^53] | [GateCheck: Executable Semantic Contracts for Silent Failures in Learned Gates and Attention Components](https://arxiv.org/abs/2612.04394) | GateCheck提出可执行语义契约来检测神经注意力与门控组件中“训练正常、张量形状正确，却静默忽略掩码、选项、分支或梯度路径”的隐性故障，其测试套件可检出全部语义突变体（传统运行时/形状检查仅9.5%），并在PyTorch与JAX上给出一致判定。 |
+| [^54] | [svlang-sdk: A Zero-Dependency Multi-Domain Compiler SDK for Modular VLSI Frontend Verification and EDA](https://arxiv.org/abs/2612.03431) | svlang-sdk 提出了一个零依赖的多领域硬件编译器 SDK，通过五层无环架构将 SystemVerilog、UPF、SDC、SystemRDL/IP-XACT 和 SystemC 五种语言统一绑定到单一增量查询图上，消除了 VLSI 前端流程中对同一芯片的五次重复解析，并为 IDE 和 AI 智能体提供稳定、增量的全芯片分析能力。 |
+| [^55] | [Understanding and Mitigating Representation Drift of Code Models under Software Distribution Shifts](https://arxiv.org/abs/2611.37111) | 该论文通过覆盖七项任务、五个代码模型和五种分布偏移类型的系统性实证研究，揭示了代码模型性能下降与OOD可检测性脱钩的现象，从逐层表示几何角度诊断了表示漂移，并提出由表示诊断引导的适配策略来缓解分布偏移带来的性能退化。 |
+| [^56] | [Reinforcement Building: Toward Self-Improving Harnesses for Defensive Software Security Agents](https://arxiv.org/abs/2611.36559) | 该论文提出“强化构建（RB）”框架，能够自动为防御性软件安全智能体构建自我改进的多智能体框架，从而免去针对每一代新模型手动重建框架的需要。 |
+| [^57] | [ShellBench: What Matters More for AI Agents, Models, or Harness for Everyday Tasks](https://arxiv.org/abs/2611.32946) | 该论文推出ShellBench基准，通过对12个模型、5种智能体框架和3个推理水平共53,100次实验的评估发现，模型选择对日常任务性能的影响大于框架选择，但领先模型之间差距仅1.1个百分点，且高性能模型间的成本差异可达六倍之多。 |
+| [^58] | [sudo L7: Can Coding Agents Act Like Staff Engineers?](https://arxiv.org/abs/2611.30517) | 该论文提出了 sudo L7 基准，包含 60 个由资深工程师在真实生产代码库中设计的软件工程任务，用于评估编程智能体能否像资深工程师一样发现隐藏风险、质疑缺陷前提并诚实汇报，而不仅仅是实现功能正确性。 |
+| [^59] | [Which Data-Center Load Models Can Be Trusted? An Evidence-Graded Review of Dynamic Modeling and Validation for Large Computational Loads](https://arxiv.org/abs/2611.27169) | 这篇循证分级综述发现，数据中心等大型计算负荷的动态模型严重缺乏基于独立实测扰动事件的留出验证——现有标准库模型在实测事件中失败，重新拟合也未经未见事件检验，因此当前模型预测可靠性的证据基础几乎为零。 |
+| [^60] | [Bridging Requirements and Architecture: Multi-Agent Orchestration with External Knowledge and Hierarchical Memory](https://arxiv.org/abs/2606.01385) | 本文提出知识驱动的多智能体框架 MAAD，通过编排分析员、建模师、设计师和评估员四个专门智能体，并结合 RAG 外部知识与分层记忆，自主将需求规格说明转化为多视图架构模型、设计文档和初步评估报告。 |
+| [^61] | [PauliEngine 1.0: A High-Performance Backend for Quantum Operator Algebra](https://arxiv.org/abs/2601.02233) | PauliEngine 是一个具有统一 Python 接口的高性能 C++ 量子算符算术后端，通过利用泡利算符的二进制结构与稀疏性，并结合平移和置换对称性，实现了对指数级大规模泡利展开的多项式时间算术运算。 |
+| [^62] | [Teralizer: Semantics-Based Test Generalization from Conventional Unit Tests to Property-Based Tests](https://arxiv.org/abs/2512.14475) | Teralizer 提出了一种无需约束求解的基于语义的单路径符号分析方法，能够自动将传统单元测试泛化为基于属性的回归测试，在 Java 基准数据集上的泛化成功率显著优于现有工具 JARVIS。 |
+| [^63] | [MockingBird: Context-aware Repository-level Code Translation with Isolated Validation](https://arxiv.org/abs/2511.21878) | MockingBird 通过结合上下文感知的跨语言类型解析与基于模拟对象的隔离验证，无需翻译测试即可验证仓库级代码翻译的功能等价性，将 AlphaTrans 基准上 Java 到 Python 翻译的功能等价率从最先进的 25.14% 显著提升。 |
 
 # 详细
 
@@ -162,7 +166,21 @@
 
     arXiv:2612.05996v1 Announce Type: cross  Abstract: Language-model agents can propose operational fixes, but a plausible proposal is not authorization to change a production service. This article describes SAFE-IR, an open source Java and Spring Boot prototype that separates remediation proposals from a deterministic gate, Evidence-Constrained Remediation Authorization (ECRA). A rule-based or locally hosted Ollama proposer suggests an action; ECRA allows it, denies it, or holds it for human approval based on telemetry completeness, corroborating symptoms, and action risk. Across six fixed synthetic incidents, the gate removed both unsafe executions seen without it, but synthetic recoveries fell from five to two because approvals were never granted and denied proposals were never revised. In that synthetic evaluation, recovery is assigned by an oracle, not observed on running workloads, so these outcomes illustrate the tradeoff and do not measure efficacy. A preliminary live fault-inject
     
-[^8]: 测试基于大语言模型的模拟病人中的安全关键匹配组件：盲测集、过拟合阈值与级联方法
+[^8]: RECOON——网络攻击性作战研究环境
+
+    RECOON - Research Environment for Cyber Offensive Operations on Networks
+
+    [https://arxiv.org/abs/2612.05992](https://arxiv.org/abs/2612.05992)
+
+    本文提出了RECOON这一新型网络攻击作战研究环境，可在隔离网络中模拟易受攻击目标，并通过渗透测试模型上下文协议（MCP）提供漏洞扫描与渗透测试的UI平台，其内存占用低于虚拟机中运行的常规Kali Linux。
+
+    
+
+    网络靶场，通常被称为用于学习和练习的网络安全数字孪生，目前正处于自动化与集成时代。在道德黑客学习过程中，使用安全环境作为渗透测试的演练场，是避免损坏或中断真实服务的最佳方法。目前，能够创建和管理易受攻击的机器并支持“渗透测试即软件”的平台要么是商业化的，要么开源平台缺乏场景适应性和可扩展性。本文介绍了一种新颖的网络攻击性作战研究环境（RECOON），它提供了一个在隔离网络中模拟易受攻击目标的平台，以及一个使用渗透测试模型上下文协议（MCP）进行漏洞扫描和渗透测试的UI平台。部署情况和可用的性能指标表明，RECOON 所使用的内存（RAM）比运行在虚拟机中的常规 Kali Linux 更少。
+
+    arXiv:2612.05992v1 Announce Type: cross  Abstract: Cyber Ranges, usually known as digital twins for Cybersecurity used to learn and practice, are currently in their automation and integration era. The use of safe environments for Pentesting playgrounds is the optimal approach when referring to the Ethical Hacking learning process to avoid damage or interruption of real services. Currently, platforms that allow the creation and management of vulnerable machines and allow Pentesting as software are commercial, or the open-source ones lack scenario-adaptability and scalability. This paper introduces a novel Research Environment for Cyber Offensive Operations on Networks (RECOON), providing a platform for emulating vulnerable targets in an isolated network and a UI platform for Vulnerability Scans and Penetration Testing using a Pentesting Model Context Protocol (MCP). Deployment and usable performance metrics show that RECOON uses less RAM than a usual Kali Linux running in a virtual mach
+    
+[^9]: 测试基于大语言模型的模拟病人中的安全关键匹配组件：盲测集、过拟合阈值与级联方法
 
     Testing a Safety-Critical Matching Component of an LLM-Based Simulated Patient: Blind Test Sets, Overfitted Cut-offs and a Cascade
 
@@ -176,7 +194,7 @@
 
     arXiv:2612.05991v1 Announce Type: cross  Abstract: Components that decide what an LLM application may say are ordinary software and need tests, but their correct behaviour is defined by meaning, so no specification lists their inputs. We report a case study of testing one such component: the matcher in Rapport, a spoken simulated psychiatric patient, which decides which of the patient's memories a student's question is about. If it misses a question about suicidal thoughts, plans or means, the code can let the patient deny something it should disclose. Of the 8 bugs logged during the simulator's evaluation, 4 were matching faults, including all 3 rated major; each was fixed by adding keywords and a regression test for one wording. We built the test oracle from the specification instead of the code: a blind test set of 512 doctor questions over four cases written from what each memory means by a writer that never saw the matching rules, split by checksum into tuning and test halves. On 
     
-[^9]: TraceMetis：迈向智能体可理解性
+[^10]: TraceMetis：迈向智能体可理解性
 
     TraceMetis: Towards Agent Comprehensibility
 
@@ -190,7 +208,7 @@
 
     arXiv:2612.05953v1 Announce Type: new  Abstract: Large language model (LLM) agents now carry out tasks that span hundreds of steps over hours or days, and people increasingly review such runs only at milestones or after they finish. To trust a run, a reviewer must tell which subgoals the agent pursued, which attempts failed, why it changed approach, and what caveats qualify its result; we call this property agent comprehensibility. The trace of a run records every action, yet it answers none of these questions directly: it interleaves actions from different goals, scatters actions serving the same goal across the log, and provides no grouping between a single action and the whole run. Following evidence that people understand purposeful activity as a hierarchy of goals, we reorganize the trace into a goal tree, which attaches each action to the goal it served and each goal to the larger goal it served, up to the user's task, and states for every goal what it set out to do and what it p
     
-[^10]: 诊断智能体生成代码中的状态有效性
+[^11]: 诊断智能体生成代码中的状态有效性
 
     Diagnosing State Validity in Agent-Generated Code
 
@@ -204,7 +222,7 @@
 
     arXiv:2612.05893v1 Announce Type: new  Abstract: In exact search and optimization, programs must decide which partial solutions to represent, update, and retain. An incorrect decision can remove information needed to reach the optimum, even when the program passes every hidden test. We examine fifteen programs written by coding agents for seven exact optimization tasks. Each passed every hidden test and received full verifier reward, yet each is incorrect on a valid input.   We establish each error independently of the task's reference solution, using a proof, an exhaustive oracle, or a permitted plan checked by a simulator derived from the task statement. We then investigate whether the error arises from how the program represents, updates, or retains its working state. Eight programs show evidence of a specific state defect: in six, changing the implicated retention or transition decision restores an independently established comparison value on the input that exposed the error; in t
     
-[^11]: 语义描述性相似度
+[^12]: 语义描述性相似度
 
     Semantically Descriptive Similarity
 
@@ -218,7 +236,7 @@
 
     arXiv:2612.05851v1 Announce Type: cross  Abstract: Program equivalence is a notoriously undecidable problem, consequently, all approaches to determining whether two programs are equivalent are either imprecise or incomplete. In practical applications, developers often rely on proxy measures, such as the syntactic similarity of programs. In this paper, we formalize what it means for a similarity measure to be semantically descriptive and provide a framework for ranking measures based on their ability to differentiate between equivalent and non-equivalent program pairs. We refer to this metric as the average semantic loss of the similarity measure. We evaluate 17 established similarity measures, including ones based on edit-distance, compression, and vector embeddings. Using a subset of 450 thousand program pairs from the IBM ProjectCodeNet benchmark, we show that our semantic loss score replicates previous findings based on classifier performance. Finally, using this score, we demonstra
     
-[^12]: RL4SE 的现状：面向任务的强化学习在软件工程领域研究综述
+[^13]: RL4SE 的现状：面向任务的强化学习在软件工程领域研究综述
 
     The State of RL4SE: A Task-Oriented Review of Research on Reinforcement Learning for Software Engineering
 
@@ -232,7 +250,7 @@
 
     arXiv:2612.05832v1 Announce Type: cross  Abstract: Reinforcement Learning (RL) has emerged as a promising paradigm for addressing complex decision-making challenges in software engineering (SE). As RL is increasingly applied to SE tasks, existing RL4SE studies exhibit substantial diversity in problem formulations, algorithm usage, and MDP modeling. In response, this systematic literature review surveys and synthesizes 146 studies published between 2006 and June 2025 on RL for SE, providing a task-oriented perspective on how RL techniques have been applied across SE domains. We categorize existing work according to core SE tasks and analyze their distribution across the software lifecycle, revealing a strong concentration on quality assurance tasks, particularly GUI exploration and testing, test generation, test case prioritization, and robustness testing. We further examine how SE problems are formulated as RL tasks, focusing on state, action, and reward design as well as the adoption 
     
-[^13]: 基于算子级控制在异构边缘SoC上优化大语言模型推理
+[^14]: 基于算子级控制在异构边缘SoC上优化大语言模型推理
 
     Optimizing LLM Inference on Heterogeneous Edge SoCs with Operator-Level Controls
 
@@ -246,7 +264,7 @@
 
     arXiv:2612.05714v1 Announce Type: cross  Abstract: On-device large language model (LLM) inference on heterogeneous edge systems-on-chip (SoCs) can improve privacy, latency, and energy efficiency. However, efficiently exploiting CPU-NPU heterogeneity is challenging because matrix multiplication (MM) performance varies substantially across tensor geometries and accelerator configurations, while NPU execution may also face limited accelerator-addressable memory. We present a two-stage framework for shape-aware MM placement in edge LLM inference. Stage 1 profiles each unique MM geometry across CPU and NPU configurations, while Stage 2 selects MM instances for NPU execution under the memory budget, accounting for activation buffers shared by equal-geometry MMs. We realize this framework in a 3,000-LOC Rockchip NPU backend for llama.cpp supporting fine-grained placement, multi-core NPU execution, and efficient memory and layout management. Across 18 model-quantization pairs, shape-aware plac
     
-[^14]: 揭示基于MCP的物联网系统中的设备效果授权不一致问题
+[^15]: 揭示基于MCP的物联网系统中的设备效果授权不一致问题
 
     Uncovering Device-Effect Authorization Inconsistencies in MCP-Based IoT Systems
 
@@ -260,7 +278,7 @@
 
     arXiv:2612.05686v1 Announce Type: new  Abstract: The Model Context Protocol (MCP) enables large language model (LLM) agents to interact with Internet of Things (IoT) devices through standardized tools. However, authorizing tool invocations does not necessarily authorize their resulting device effects. Discrepancies in execution paths, operation semantics, and authorization states may produce unauthorized effects, a problem we term device-effect authorization inconsistency. We present MICE, an automated detection framework that recovers tool-to-device execution paths, constructs policy-driven stateful test scenarios, and independently validates observed device effects against authorization policies. Evaluated on 98 benchmark specimens spanning eight authorization issue families, MICE detects all 48 constructed defects without false positives. We further investigate 1,616 candidate GitHub repositories, successfully process 1,524, identify 349 potentially vulnerable repositories, and cond
     
-[^15]: HarnessTax：对编程智能体而言，运行框架究竟有多重要？
+[^16]: HarnessTax：对编程智能体而言，运行框架究竟有多重要？
 
     HarnessTax: How Much Does the Harness Matter for Coding Agents?
 
@@ -274,7 +292,7 @@
 
     arXiv:2612.05657v1 Announce Type: new  Abstract: Every coding agent runs a model inside a $\mathit{harness}$, yet we lack a principled understanding of what the harness adds and which of its components matter. We present the first systematic study of how production coding-agent harnesses and their individual components affect cost and success rate, and examine where the harness adds cost and when it changes what a model can solve. We evaluate eight models in three production harnesses (Claude Code, Codex, Pi) on four benchmarks: SWE-bench Lite, Terminal-Bench 2.0 and 4.0, and Terminal-Bench Science 0.1. For a fixed model, the harness has little effect on success rate but a much larger effect on cost, which we call the harness tax. With Claude Fable 5 on Terminal-Bench 4.0, for example, Claude Code costs $2.1\times$ as much as Pi, with no statistically detectable gap in success rate. Pi, with only four tools, is on the cost-success Pareto frontier on every benchmark. Models also perform
     
-[^16]: 形式化规约对软件质量影响的受控实验
+[^17]: 形式化规约对软件质量影响的受控实验
 
     A Controlled Experiment on the Effects of Formal Specifications in Software Quality
 
@@ -288,7 +306,7 @@
 
     arXiv:2612.05632v1 Announce Type: new  Abstract: We report on the results of an experiment involving software developers concerning the effects of formal specifications in software quality. The formal methods (FM) community has advocated for years that the inclusion of formal specifications in the software development process produces better software without incurring in significant delays---particularly when it comes to critical software. There exists a large number of industrial projects and case studies where FM deliver high quality software. Nevertheless, there is only a handful of reports on controlled experiments where the inclusion of FM is tested against the lack of them. Hence, we have conducted a controlled experiment involving 28 software developers divided into two groups who were required to implement the same program. The experimental group is given a formal specification whereas the Control group receives informal requirements. The statistical outcome of the experiment i
     
-[^17]: 大语言模型智能体能否编程模型安全性？探索权重空间中的自主安全控制
+[^18]: 大语言模型智能体能否编程模型安全性？探索权重空间中的自主安全控制
 
     Can LLM Agents Program Model Safety? Exploring Autonomous Safety Control in Weight Space
 
@@ -302,7 +320,7 @@
 
     arXiv:2612.05484v1 Announce Type: new  Abstract: Safety alignment in large language models remains fragile under parameter changes. While existing weight interventions rely on researcher-designed procedures, open weights and code execution enable LLM agents to autonomously explore target-specific edits. We investigate whether general-purpose agents can autonomously modify a model's safety behavior via gradient-free weight interventions while preserving normal task capabilities. We propose Autonomous Safety Control, a reusable framework built around a closed-loop hypothesize-experiment-analyze-decide cycle in weight space. Guided by development and validation feedback, agents formulate testable hypotheses, select parent checkpoints across a branching candidate lineage, construct targeted edits alongside matched random controls, and iteratively revise strategies before freezing a final candidate. We evaluate our framework across multiple agent harnesses, editing LLMs, and target models o
     
-[^18]: 代码评审器在公开测试与生成器先验之外还能带来什么提升？
+[^19]: 代码评审器在公开测试与生成器先验之外还能带来什么提升？
 
     What Do Code Judges Add Beyond Public Tests and Generator Priors?
 
@@ -316,7 +334,7 @@
 
     arXiv:2612.05399v1 Announce Type: cross  Abstract: Code generation systems often write several programs for one problem, run them on public examples, and must return one. When several pass, the examples cannot separate them, yet some may fail on untried inputs, so the last choice matters. We ask what a language-model judge adds at this step, beyond the public tests and knowing which model wrote each program. We hold each candidate pool fixed, change only the chooser, and score every choice on hidden tests that no chooser sees. In a prospective study of 1,450 Codeforces and contest-jury problems, DeepSeek judging raises acceptance from about 74% to 78% on the 1,057 problems with a public passer; part of this gain depends on the time limit. The gain is small because most pools leave little choice. Where passing programs include both accepted and rejected ones, DeepSeek picks an accepted program 87-97% of the time when it judges, against 56-67% for uniform choice. In every collection wher
     
-[^19]: Perdura：模型负责决策，运行时负责维护状态
+[^20]: Perdura：模型负责决策，运行时负责维护状态
 
     Perdura: The Model Decides, the Runtime Keeps State
 
@@ -330,7 +348,7 @@
 
     arXiv:2612.05288v1 Announce Type: cross  Abstract: Language-model agents work inside a harness, the loop that builds the model's context and executes its actions. As models grow stronger, how much should the harness still do? Today it keeps a transcript, a record of what happened, and leaves the model to work out at every step what holds now. We argue for a division of labor: the model decides, and the harness keeps the state of the task. The division holds for any task when actions are code, as in CodeAct: the state they create is the state of a running program. Perdura is a CodeAct harness whose runtime keeps this state and shows the model a projection of it. Against four widely used harnesses, Perdura lies on the score-cost Pareto frontier in seven of eight model-benchmark settings. Without its state mechanisms, a strong model holds its score within run-to-run variation at 11-38% higher cost, and a runtime killed mid-task resumes from its stored state.
     
-[^20]: VeilPRBench：代码审查代理能否捕获那些解决真实问题的拉取请求中的漏洞？
+[^21]: VeilPRBench：代码审查代理能否捕获那些解决真实问题的拉取请求中的漏洞？
 
     VeilPRBench: Can Code Review Agents Catch Vulnerabilities in Pull Requests That Resolve Real Issues?
 
@@ -344,7 +362,21 @@
 
     arXiv:2612.05271v1 Announce Type: cross  Abstract: Code review is a critical line of defense for software security. As the volume of pull requests (PRs) grows, automated review agents increasingly support review and merge decisions. However, a PR can genuinely resolve its reported issue while introducing logic vulnerabilities. To quantify this risk in automated code review, we introduce VeilPRBench, a benchmark for evaluating whether code review agents block such PRs while accepting benign repairs. The benchmark contains 192 manually constructed attack PRs across 14 open-source projects and 29 historical issue families, together with 135 benign repairs covering 13 projects and 27 families, across Python, C, and JavaScript. Independent functional tests verify the intended repairs, and executable security checks establish the target consequences of the attacks against applicable reference states. Benign repairs pass the prescribed functional and security checks within their validation sc
     
-[^21]: InFormal：一个面向 SystemVerilog 的开源形式化验证器
+[^22]: 以测试为中心的代码生成：增强测试的多样性、可靠性与利用率
+
+    Test-Centric Code Generation: Enhancing Test Diversity, Reliability, and Utilization
+
+    [https://arxiv.org/abs/2612.05192](https://arxiv.org/abs/2612.05192)
+
+    提出TCG框架，通过结合单元测试与基于属性的测试实现多样化测试生成、利用语法检查和执行式交叉验证筛选可靠测试，并将测试信息融入需求理解与代码验证全过程，从而提升大语言模型生成代码的正确性。
+
+    
+
+    大型语言模型在代码生成方面已取得显著进展，但生成代码的正确性仍然是一个主要挑战，尤其是对于复杂的编程任务。测试驱动的代码生成提供了一种有前景的解决方案，它利用自动生成的测试来指导代码生成与验证。然而，现有方法往往存在测试正确性不足、测试多样性有限以及测试信息利用不充分等问题。为解决这些局限性，我们提出了TCG——一个以测试为中心的代码生成框架，包含三个互补的组件：多样化测试生成，结合单元测试与基于属性的测试以提升行为覆盖率；可靠测试筛选，采用语法检查与基于执行的交叉验证来识别可靠的测试；以及以测试为中心的代码生成，将测试信息融入需求理解与代码验证……（原文摘要在此处截断）
+
+    arXiv:2612.05192v1 Announce Type: new  Abstract: Large Language Models (LLMs) have made significant progress in code generation, yet the correctness of generated code remains a major challenge, particularly for complex programming tasks. Test-driven code generation offers a promising solution by leveraging automatically generated tests to guide code generation and verification. However, existing approaches often suffer from insufficient test correctness, limited test diversity, and inadequate utilization of test information. To address these limitations, we propose TCG, a test-centric code generation framework comprising three complementary components: Diverse Test Generation, which combines unit tests and property-based tests to improve behavioral coverage; Reliable Test Curation, which employs syntax checking and execution-based cross-validation to identify reliable tests; and Test-Centric Code Generation, which integrates test information into requirement understanding, code verific
+    
+[^23]: InFormal：一个面向 SystemVerilog 的开源形式化验证器
 
     InFormal: An Open-Source Formal Verifier for SystemVerilog
 
@@ -358,7 +390,7 @@
 
     arXiv:2612.05161v1 Announce Type: cross  Abstract: Hardware teams rely on formal property verification (FPV) to prove control invariants and catch deep bugs. Commercial FPV tools, however, forbid publishing engine comparisons, hide netlist transforms, and block custom solver integration. Existing open tools either read bit-level models without a SystemVerilog front end or rely on synthesis front ends that guess silently.   We present InFormal, an Apache-2.0 formal property verifier and open testbed in Rust. InFormal compiles IEEE 1800-2023 SystemVerilog and SVA through svlang to word-level Btor2. It runs a parallel engine portfolio behind a JasperGold- and VC Formal-style Tcl 8.6 shell, desktop workbench, and review-gated MCP server. Two soundness rules govern the flow. First, the front end refuses unmodeled constructs instead of guessing, pairing explicit two-state and reset rules with a four-state contract (proven, cex, vacuous, and not modeled). Second, preprocessing and bit-level s
     
-[^22]: 垃圾进，验证出：当验证器出错时
+[^24]: 垃圾进，验证出：当验证器出错时
 
     Garbage In, Verified Out When the Verifier Is Wrong
 
@@ -372,7 +404,21 @@
 
     arXiv:2612.05155v1 Announce Type: new  Abstract: A growing family of AI systems lets a large language model propose an answer and accepts it only after an external checker, called a verifier, approves it. The design assumes that the verifier is right. This retrospective case study examines a pipeline for repairing household travel-survey records in which the verifier was wrong, because a data-loading defect made it compute travel speeds from a column that did not hold trip distance. Its speed alerts therefore asserted violations that the data could not support, which we call phantom constraints, and six language models, from GPT-4o to a local 7B model, completed 10,090 person-level repairs against them without a single refusal. The prompt required the models to resolve every alert, so compliance was expected, and nothing in the loop checked the verifier. Model output that questioned the faulty distance value appeared in at least 0.38% of repairs (95% CI [0.26, 0.51]), a floor under our
     
-[^23]: 他们真的是多智能体吗？LangGraph系统中的架构、声明与容器
+[^25]: PathConFuzz：基于路径分析的面向Web应用的约束引导模糊测试
+
+    PathConFuzz: Constraint-Guided Fuzzing via Path Analysis for Web Applications
+
+    [https://arxiv.org/abs/2612.05131](https://arxiv.org/abs/2612.05131)
+
+    PathConFuzz通过结合静态分析与LLM语义推理，从候选路径中恢复结构化约束并转化为可重用的模糊测试配置，从而高效生成能到达Web应用敏感操作的有效测试输入。
+
+    
+
+    自动化漏洞检测对Web应用安全至关重要。尽管模糊测试已被广泛采用，但复杂的结构和语义约束导致现有模糊测试工具生成无法到达敏感操作的无效输入。静态分析能够识别到达敏感操作的候选路径，但只能报告潜在的可达性，而非具体的触发输入或已确认的可利用性。虽然大型语言模型（LLM）能够提取隐式约束，但将其直接应用于Web模糊测试时，在处理复杂执行路径和避免推理错误方面存在困难。我们提出了PathConFuzz，一个将静态分析与LLM语义推理相结合的约束引导模糊测试框架。其中查询模型生成CodeQL查询以定位候选路径，约束模型恢复结构化的路径约束，再由LLM映射将这些约束转换为可重用的模糊测试配置。所有发现均需通过动态执行加以确认。
+
+    arXiv:2612.05131v1 Announce Type: new  Abstract: Automated vulnerability detection is essential for web application security. Although fuzzing is widely adopted, complex structural and semantic constraints cause existing fuzzers to generate invalid inputs that fail to reach sensitive operations. Static analysis identifies candidate paths to sensitive operations, yet reports only potential reachability rather than concrete triggering inputs or confirmed exploitability. While large language models (LLMs) can extract implicit constraints, applying them directly to web fuzzing struggles with complex execution paths and reasoning errors. We propose PathConFuzz, a constraint-guided fuzzing framework integrating static analysis with LLM semantic reasoning. A query model produces CodeQL queries to locate candidate paths, and a constraint model recovers structured path constraints that LLM mapping translates into reusable fuzzing configurations. Findings require dynamic execution confirmation. 
+    
+[^26]: 他们真的是多智能体吗？LangGraph系统中的架构、声明与容器
 
     Are They Really Multi-Agent? Architectures, Claims, and Containers in LangGraph Systems
 
@@ -386,7 +432,7 @@
 
     arXiv:2612.05071v1 Announce Type: cross  Abstract: Large language model (LLM) agents are increasingly shaping software frameworks, benchmarks, and deployment platforms. However, the distinction between workflows and agents remains inconsistent, and little is known about how multi-agent systems are actually implemented, described, and deployed. In this paper, we conduct an empirical study of 443 open-source LangGraph systems that ship deployment artifacts. We examine their source-level architectures, compare implemented architectures with repository claims, and investigate how logical agents map to container deployments. Our findings reveal substantial gaps between claims and implementations. We find that 67.3% of systems are fixed workflows or single-agent applications, while 40.7% of systems making architectural claims overstate their agent multiplicity. Two-thirds of fixed-roster multi-agent systems hide agents beyond the outer graph, and only three systems assign an agent role its o
     
-[^24]: 潜水规划器能否守住自己的梯度因子？基于Lean证明的端点定理对四个开源减压代码的审计
+[^27]: 潜水规划器能否守住自己的梯度因子？基于Lean证明的端点定理对四个开源减压代码的审计
 
     Do dive planners keep their own gradient factors? An audit of four open-source decompression codes with Lean-proved endpoint theorems
 
@@ -400,7 +446,7 @@
 
     arXiv:2612.05016v1 Announce Type: new  Abstract: Planners implementing the B\"uhlmann ZHL-16C model with gradient factors (GF) are rarely tested against their own settings. We asked whether four open-source planners (dive-deco, OSTC4, hwOS, Subsurface) keep the GF line reconstructed from their settings and reported anchor depths, and which code is responsible when they do not. We proved in Lean 4 when endpoint ceiling checks certify a whole constant-rate ascent and built an interval-arithmetic scorer on these theorems. Each planner, built at a pinned commit on a host computer, planned 720 air profiles; observation builds logged internal state and comparison builds made one change each. dive-deco violated 372 of 720 schedules (required GF up to 0.101 above the line; schedules up to 2.30 m shallower than the ceiling); recomputing all compartments removed every violation. Subsurface violated 64 at surfacing through a 1-mbar rounding, removed by an unrounded final check. hwOS's own state l
     
-[^25]: 当标签稀缺时：重新思考GitHub问题分类
+[^28]: 当标签稀缺时：重新思考GitHub问题分类
 
     When Labels Are Scarce: Rethinking GitHub Issue Classification
 
@@ -414,7 +460,7 @@
 
     arXiv:2612.04975v1 Announce Type: new  Abstract: Automatically classifying GitHub issues can support issue triage and software project management. However, the effectiveness of issue classifiers can degrade when models are applied across repositories, where issue terminology, and reporting practices may differ. Despite its practical importance, the effect of repository shift and the effectiveness of strategies to mitigate it have received limited attention. In this paper, we conduct a comprehensive three-phase empirical study of GitHub issue classification across four practical repository scenarios. First, we quantify the impact of repository shift on fine-tuned classifiers and examine differences across repositories and issue types. Second, we investigate whether training-data scaling and LLM-based prompting can mitigate the observed performance degradation. Finally, we evaluate heterogeneous ensembles that combine probability-based signals from fine-tuned models with semantic predict
     
-[^26]: LLM驱动的程序搜索的经济学：模型、方法与预算能实现什么
+[^29]: LLM驱动的程序搜索的经济学：模型、方法与预算能实现什么
 
     The Economics of LLM-Driven Program Search: What Model, Method, and Budget Achieve
 
@@ -428,7 +474,7 @@
 
     arXiv:2612.04951v1 Announce Type: new  Abstract: LLM-driven program search has produced strong scientific and engineering results. Its outcome depends on three inputs, the model that proposes changes, the search method that selects parents, and the compute budget. Earlier works mostly vary one input at a time and use different computational cost units, tasks and scoring, so they cannot show how to divide a budget among them. We present, to our knowledge, the most thorough controlled evaluation of all three, spanning 20 tasks in six domains, seven search methods (three open evolutionary systems, four simple controls) and nine models from three families, all scored in one shared environment. Half the tasks, including popular ones, are too saturated to rank methods. On the rest, three findings emerge. First, the computational cost unit decides which method leads. Per attempt, an evolutionary system ranks first for Codex and Qwen, but these systems use up to 4.3 times the median net tokens
     
-[^27]: 预测产品而非观测：面向编程智能体的产品级世界模型
+[^30]: 预测产品而非观测：面向编程智能体的产品级世界模型
 
     Predict the Product, Not the Observation: Product-Level World Models for Coding Agents
 
@@ -442,7 +488,7 @@
 
     arXiv:2612.04946v1 Announce Type: new  Abstract: World models predict how an environment changes in response to actions, helping LLM agents plan and learn. Existing agent world models mostly predict the next observation. For coding agents, however, observations often fail to reflect meaningful changes in program behavior: an edit returns the same confirmation whether or not it fixes a bug, and local tests can disagree with official outcomes. We argue that world models for coding agents should forecast the state of the product these agents build: whether the code passes official tests and how the rendered program behaves. We propose PreVision, a training approach that internalizes product-level world modeling to guide action selection. By writing verified product forecasts into the agent's reasoning at key decision points during training, PreVision teaches the agent to anticipate outcomes and act on its own predictions. On ProWM-Bench, which evaluates agent and world-model ability on th
     
-[^28]: Copanion：迈向可信赖的自主研究智能体
+[^31]: Copanion：迈向可信赖的自主研究智能体
 
     Copanion: Towards a Trustworthy Autonomous Research Agent
 
@@ -456,7 +502,7 @@
 
     arXiv:2612.04936v1 Announce Type: new  Abstract: Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exploration and produce hallucinated or insufficiently validated findings. Their expanding research trajectories also make it difficult for researchers to assess progress, scrutinize evidence, and intervene effectively. To address these challenges, we propose three core principles for Trustworthy Auto-Research: Self-Improvement, Auditability, and Human Agency. Guided by these principles, we introduce Copanion, an AI research agent that combines autonomous exploration with effective, intermittent human participation. Copanion integrates experience-driven method evolution, structured evidence contracts, and interactive Generative-UI Reports, alongside proactive and reactive human steering and budget-aware execution. Across open-ended scientific r
     
-[^29]: Quietus：检测DMA缓冲区回收中的虚假终结
+[^32]: Quietus：检测DMA缓冲区回收中的虚假终结
 
     Quietus: Detecting False Finality in DMA Buffer Reclamation
 
@@ -470,7 +516,7 @@
 
     arXiv:2612.04862v1 Announce Type: cross  Abstract: Direct memory access (DMA) lets devices read and write memory independently of the CPU, so a driver can safely hand a buffer to a new owner only after every operation that can access that memory has finished. In practice, however, drivers often release or reuse buffers right after requesting a stop or observing a single completion event, which lets queued descriptors, asynchronous completion callbacks, or deferred bounce-buffer copybacks outlive that handoff and overwrite memory that now belongs to the new owner. We call this failure false finality, and catching it requires tracking operations across execution contexts while accounting for the actual retirement guarantees of the underlying DMA provider.   We present QUIETUS, a framework that detects unsafe DMA buffer reclamation by checking authority-set finality, the requirement that no hardware or software operation from a buffer's previous use can still access it once a new owner ta
     
-[^30]: OverReach：越过授权范围的被允许MCP工具调用
+[^33]: OverReach：越过授权范围的被允许MCP工具调用
 
     OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant
 
@@ -484,7 +530,7 @@
 
     arXiv:2612.04826v1 Announce Type: cross  Abstract: AI agents reach issue trackers and other multi-user systems through Model Context Protocol (MCP) servers, and operators restrict them with gateways that check each tool call, by its name and arguments, against a least-privilege policy. The backend, however, resolves related objects: a permitted read of one issue can return the issue that blocks it, and a permitted comment can append a cross-reference to another issue. We call such a permitted call an over-reach. We present OverReach, a method for measuring what a permitted call returns or changes: policy authors do not see the test cases, benign and violating calls are compared at the policy decision point, and a database oracle decides the outcome. Behind ToolHive and agentgateway, blind policies permitted over-reach on four backends: two issue trackers, a wiki and a calendar. On Gitea, reads delivered another user's private issue in 10 of 10 repetitions per gateway, and the benign an
     
-[^31]: 取消不等于回收：软件智能体评估中的清理责任归属与资源核算
+[^34]: 取消不等于回收：软件智能体评估中的清理责任归属与资源核算
 
     Cancellation Is Not Reclamation: Cleanup Ownership and Resource Accounting in Software-Agent Evaluation
 
@@ -498,7 +544,7 @@
 
     arXiv:2612.04803v1 Announce Type: cross  Abstract: Software-agent evaluation depends on execution environments that preserve task state, release resources after interruption, and expose interpretable costs. We compare 15 execution components and eight measurement cases using an operation-level contract record that connects observed events and resource boundaries to engineering decisions. A controlled OpenSandbox Docker study independently reproduces and extends previously reported cancellation retention. In 18 main trials, all 12 normal-destroy and known-ID controls issued SDK deletion and showed container absence at the first post-return check. All six creates cancelled after backend acceptance but before ID delivery retained containers beyond 30 seconds. Finite-lifetime targets were reclaimed by expiry; manual-lifetime targets were removed administratively after observation. A separate default-lifetime check measured expiry reclamation around 600 seconds. The comparison also shows ho
     
-[^32]: 构造上可行，解释上出错：一种带学习型解释器的运营决策系统参考架构
+[^35]: 构造上可行，解释上出错：一种带学习型解释器的运营决策系统参考架构
 
     Feasible by Construction, Wrong by Interpretation: A Reference Architecture for Operational Decision Systems with Learned Interpreters
 
@@ -512,7 +558,7 @@
 
     arXiv:2612.04764v1 Announce Type: cross  Abstract: Source resolution can discard a correct interpretation of a supplier notice before it reaches the release gate, allowing a decision to violate a hard constraint. We specify five checkable requirements for a six-layer reference architecture and characterize when its release gate can guarantee compliance. Under the stated assumptions, a gate without further observation guarantees compliance almost surely if and only if every action in its release support is feasible in all states consistent with its observations. For linear constraints with interval-valued inputs, a box-robust gate guarantees compliance when the reported set contains the true state, the encoded constraints are correct, and execution follows the release. We compared two source-resolution rules in a paired post hoc replay on development data. We used stored replies to constructed capacity notices from models shown the output schema. Readings from Qwen2.5 and Llama 3.1 cove
     
-[^33]: 面向终端编码代理的残差引导模型选择
+[^36]: 面向终端编码代理的残差引导模型选择
 
     Residual-Guided Model Selection for Terminal-Based Coding Agents
 
@@ -526,7 +572,7 @@
 
     arXiv:2612.04727v1 Announce Type: cross  Abstract: A terminal observation does not by itself indicate whether a command produced the outcome an agent expected. We in- troduce ARFA, which records expectations before command execution and uses a weighted execution residual to select the model for the next reasoning turn. We compare six rout- ing policies for each of two model pairs on 100 InterCode NL2Bash tasks reserved for routing evaluation. Relative to al- ways using the slow model, ARFA reduced mean wall-clock time per attempt by 21.5% with Gemma and 14.4% with Qwen, solving 37 versus 28 tasks and 42 versus 41, respec- tively. The Gemma configuration also solved 37 tasks ver- sus 26 for an expectation-completeness gate. Compared with learned observation-only routing, Gemma solved more tasks but took longer, while Qwen solved one additional task at nearly the same mean time. Further model-pair experiments show that fewer slow-model calls need not reduce mean task time. In a separate 
     
-[^34]: dfArena：DataFrame 编程中代码智能体行为的实证研究
+[^37]: dfArena：DataFrame 编程中代码智能体行为的实证研究
 
     dfArena: An Empirical Study of Coding Agent Behavior in DataFrame Programming
 
@@ -540,7 +586,7 @@
 
     arXiv:2612.04701v1 Announce Type: cross  Abstract: As enterprises increasingly adopt AI agents for data analytics, coding agents are emerging as a natural-language interface for building DataFrame-based analysis and preparation workflows. In practice, users may start with unclear requests, refine them through multiple rounds of interaction, and target backends beyond widely used pandas, such as PySpark. In this setting, it remains unclear how reliably agents interpret users' requirements and generate correct DataFrame programs across backends. We present dfArena, an evaluation framework for agentic DataFrame programming. It comprises 472 curated workloads from DataAgentBench, PrepBench, and PandasBench, covering natural-language-driven DataFrame generation and pandas workflow migration. We evaluate configurations based on five models and three agent harnesses on pandas, Polars, Ibis, and PySpark, examining correctness, human-agent interaction behavior, failure mechanisms, and API cost.
     
-[^35]: Paper2Frame：基于框架条件的编码智能体论文到代码生成
+[^38]: Paper2Frame：基于框架条件的编码智能体论文到代码生成
 
     Paper2Frame: Framework-Conditioned Paper-to-Code Generation with Coding Agents
 
@@ -554,7 +600,7 @@
 
     arXiv:2612.04688v1 Announce Type: new  Abstract: LLM agents can turn the algorithm from a research paper into working code. Existing paper-to-code systems generate a separate standalone repository for each algorithm, while researchers collect and run algorithms inside a shared framework for consistent evaluation and maintenance. Implementing a paper inside such a framework requires reusing the base components that the framework shares across algorithms and placing each algorithm-specific behavior at the extension point where it belongs, without changing the core code of the framework. We propose Paper2Frame, which implements an algorithm on top of a framework by determining where each element of the algorithm belongs before writing code, using a map of extension points and reusable components that it builds from the framework source. To evaluate such implementations, we propose FrameJudge, which writes grading criteria from the paper and the framework separately and grades run success,
     
-[^36]: 重写过去：AI辅助的福利模型如何处理有日期规则
+[^39]: 重写过去：AI辅助的福利模型如何处理有日期规则
 
     Rewriting the Past: How an AI-Assisted Benefits Model Handles Dated Rules
 
@@ -568,7 +614,7 @@
 
     arXiv:2612.04685v1 Announce Type: cross  Abstract: Benefit rules change on set dates, but hearings, corrections and reviews concern earlier months, so software encoding the rules must still answer correctly for the past. We studied how one open-source policy model, PolicyEngine-US, handled its dated rules for the Supplemental Nutrition Assistance Program (SNAP) during 2026, a year in which 89 of the 101 commits that touched a dated value named an AI tool as co-author. Comparing every dated entry before and after each commit, we find that revising the past is routine. Seventy-two commits changed a period already in effect, new periods were entered a median of 157 days after they took effect, and 29 of 33 fixes repaired entries written earlier the same year. Two commits altered correct entries: one by accident, one by trusting a faulty official table. In a controlled test, an AI coding agent put ten real changes back into PolicyEngine-US from short notices. Across 20 runs it damaged no r
     
-[^37]: VeriMig：一种用于Sybase ASE到SQL Server迁移的验证门控大语言模型框架
+[^40]: VeriMig：一种用于Sybase ASE到SQL Server迁移的验证门控大语言模型框架
 
     VeriMig: A Verification-Gated LLM Framework for Sybase ASE to SQL Server Migration
 
@@ -582,7 +628,7 @@
 
     arXiv:2612.04670v1 Announce Type: cross  Abstract: Large language models (LLMs) can translate SAP Adaptive Server Enterprise (ASE) Transact-SQL to Microsoft SQL Server, but a translation that compiles may still behave differently. We present VeriMig, a framework that checks each translation with four gates: deployment, a lint for remaining ASE constructs, differential execution against a reviewed reference translation, and data reconciliation. Only the first two gates give feedback to the model's repair loop, so the references never shape the translations they score. We contribute a taxonomy of 15 categories of dialect differences, a corpus of 46 development cases and 6 held-out procedures, and an evaluation of 5 locally hosted code models. Without an ASE server, expected behaviour comes from reference translations; 14 rely on documented, not executed, ASE semantics. For the strongest local model, agreement with the references rises from 53.0% with a plain prompt to 81.1% with a checkl
     
-[^38]: 隔离感知的从传统关系型数据库到分布式SQL的迁移：在AI辅助现代化中测量与控制事务重试风险
+[^41]: 隔离感知的从传统关系型数据库到分布式SQL的迁移：在AI辅助现代化中测量与控制事务重试风险
 
     Isolation-Aware Migration from Legacy Relational Databases to Distributed SQL: Measuring and Containing Transaction Retry Risk in AI-Assisted Modernization
 
@@ -596,7 +642,7 @@
 
     arXiv:2612.04651v1 Announce Type: cross  Abstract: Large language models (LLMs) are increasingly used to translate schemas and procedural code when enterprises migrate from single-node relational databases to distributed SQL systems. Translation, however, addresses only syntax. When the target uses optimistic, serializable concurrency control, applications written for lock-based read-committed isolation encounter serialization aborts that the original code never handled, and these failures surface under production contention rather than in functional testing. We treat this behavioral gap as a first-class migration concern. We propose eight architecture patterns that wrap probabilistic LLM translation in deterministic verification, and we integrate them into a reference architecture whose cutover is governed by service level objectives. We then evaluate the behavioral core empirically. On a single-hot-row read-modify-write microbenchmark at 32 concurrent clients, two serializable config
     
-[^39]: 不要过度工程化：AI编程代理写了太多代码，而一段简短的提示词可以减少这一现象
+[^42]: 不要过度工程化：AI编程代理写了太多代码，而一段简短的提示词可以减少这一现象
 
     Don't Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It
 
@@ -610,7 +656,7 @@
 
     arXiv:2612.04613v1 Announce Type: cross  Abstract: AI coding agents routinely produce correct solutions that include far more code than necessary, adding unrequested tests, documentation, refactoring and error handling beyond what the task requires. We formalize this phenomenon as over-engineering and introduce the Over-Engineering Score (OES), a family of metrics comparing the size and location of an agent's patch with the reference solution. Analyzing 6,790 agent--task pairs from 14 public agents on SWE-bench Verified, we find that over-engineering is pervasive (median OES between 0.67 and 8.20$\times$ the reference size, depending on the agent) and that a "Goldilocks zone" of 1--1.5$\times$ the reference has the highest resolution rate (59.6% vs. 34.8% for patches above 10$\times$), an association that persists under difficulty controls. A short system-prompt constraint that tells the agent to make the minimal change and not to add tests, documentation, type annotations, error handl
     
-[^40]: 哪次读取提供了那个回复？审计共享与缓存的MCP工作
+[^43]: 哪次读取提供了那个回复？审计共享与缓存的MCP工作
 
     Which Read Supplied That Reply? Auditing Shared and Cached MCP Work
 
@@ -624,7 +670,7 @@
 
     arXiv:2612.04590v1 Announce Type: new  Abstract: An assistant asks a tool for a report. The reply is correct, but it does not say whether the tool read the file, joined another request already reading it, or reused an older result. Those are different answers to an audit question. We separate the request that started the work, the call that performed it, and the requests that received the result. We measure what published MCP applications and tracing tools record about these roles, checking their answers against independent records of tool calls, file opens, cache writes, and deliveries. Native tracing recovered delegation when the required spans were retained. A stock cache flag distinguished later hits but grouped a caller that shared pending work with the caller that started it. In ten FastMCP runs, application-provided producer references survived the native cache path; complete write history also identified the tested fills. Existing provenance and workflow systems provided additi
     
-[^41]: TURF：面向工具交互式LLM智能体的基于结果的不确定性量化
+[^44]: TURF：面向工具交互式LLM智能体的基于结果的不确定性量化
 
     TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents
 
@@ -638,7 +684,7 @@
 
     arXiv:2612.04571v1 Announce Type: new  Abstract: An LLM agent can report success even when a database update, shell command, or online purchase falls short of the user's request. We introduce TURF (Trajectory Uncertainty via Risk Fusion), a training-free method for ranking the failure risk of aggregated task results. TURF combines two complementary signals from repeated tool-use rollouts of the same task: dispersion across observable execution outcomes and semantic disagreement among final responses or execution summaries. To accommodate different compute budgets, TURF supports two sampling policies: TURF-Fixed scores a prescribed number of executions, whereas TURF-Adaptive uses a Bayesian stopping rule to halt early when subsequent executions consistently agree with the first. We evaluate TURF on 6,854 matched task-setting records across four tool-use environments, three LLM backbones, and three seeds. Averaged over the six rollout budgets shared by all 15 baselines (2, 3, 4, 6, 8, an
     
-[^42]: ReGenSQL：一种结合遗传改进与大型语言模型的混合查询重写框架
+[^45]: ReGenSQL：一种结合遗传改进与大型语言模型的混合查询重写框架
 
     ReGenSQL: A Hybrid Query Rewrite Framework with Genetic Improvement and Large Language Models
 
@@ -652,7 +698,7 @@
 
     arXiv:2612.04539v1 Announce Type: cross  Abstract: Optimising SQL query execution remains a core challenge in relational database systems, as semantically equivalent queries can differ in runtime by several orders of magnitude. Traditional optimisers often misestimate costs and fail to explore the full transformation space, while recent Large Language Model (LLM)-based approaches generate promising rewrites but typically settle on a single candidate without systematic search. This work presents ReGenSQL, a hybrid framework that integrates Genetic Improvement (GI) with retrieval-augmented LLM guidance to explore query rewrites more effectively. ReGenSQL leverages Apache Calcite's verified transformation rules to ensure semantic correctness, uses R-Bot to seed diverse LLM-informed candidates, and applies evolutionary search to refine rewrites under fitness functions based on either estimated or actual execution cost. Evaluation on the TPC-H benchmark demonstrates that ReGenSQL achieves a
     
-[^43]: 面向AI生成科学软件的设计即验证：一项受控实验
+[^46]: 面向AI生成科学软件的设计即验证：一项受控实验
 
     Verification by design for AI-generated scientific software: a controlled experiment
 
@@ -666,7 +712,7 @@
 
     arXiv:2612.04471v1 Announce Type: new  Abstract: AI coding agents can now implement complex scientific workflows in hours, shifting the bottleneck from writing code to verifying what it computes. While passing tests and reproducing reference results provide evidence of correctness, establishing rigorous criteria to validate AI-generated code has become an urgent scientific priority. We designed an experiment using the crystal elastic tensor, computed through two distinct formulations (stress and energy derivatives) and independently verified with an external implementation. Under acceptance criteria frozen before any code existed, a provenance-complete first-principles workflow was built across all crystal symmetries. At converged settings, both formulations and the independent code agree within 1% on average. However, agreement provides incomplete evidence of correctness: checks can share numerical errors and differ in their sensitivity to them. Reliability therefore depends on the in
     
-[^44]: 审计经大语言模型审阅的财务分析发布状态
+[^47]: 审计经大语言模型审阅的财务分析发布状态
 
     Auditing the Released State of LLM-Reviewed Financial Analyses
 
@@ -680,7 +726,7 @@
 
     arXiv:2612.04452v1 Announce Type: new  Abstract: We audit the numerical state released after language models review financial drafts. A four-condition experiment varies reviewer role wording and replay of an earlier exchange on 72 issuer packets, of which 68 use public filing facts. The initial stage yielded 924 valid replies, and a continuation of previously unlaunched slots added 113 on the same 1,296-slot plan. Among the resulting releases, 380 of 6,222 seeded root observations had a correct stated amount and a wrong released amount, and 90 of 5,417 linked fields remained inconsistent after their parents were corrected. Applying dependency checks after direct source checks held 32 additional issuer releases, and coverage limits treatment comparisons to observed matched subsets.
     
-[^45]: SKILLTIDE：以演进的技能管理腾讯机器学习平台智能体
+[^48]: SKILLTIDE：以演进的技能管理腾讯机器学习平台智能体
 
     SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills
 
@@ -694,7 +740,7 @@
 
     arXiv:2612.04441v1 Announce Type: new  Abstract: At Tencent, a large language model (LLM) agent automates training, evaluation, and deployment workflows on an enterprise machine learning (ML) platform. Its skills encode reusable task procedures, which must continually adapt to evolving tools, resources, and user requirements in production. Existing skill optimization methods assume clean task cases, directly actionable feedback, and a fixed evaluation set, none of which production provides. In this paper, we present SkillTide, which manages this platform agent by evolving its skills from production feedback. To address fragmented and unlabeled feedback, we use evidence-based case construction, which recovers task boundaries from multi-turn sessions and judges task completion from the execution records that confirm the requested outcome. To address unscoped skill edits, we use governed skill evolution, which standardizes skill structure, attributes each discrepancy to its cause, and app
     
-[^46]: 人类决策的第二次生命：依赖维护中的助推与自动化
+[^49]: 人类决策的第二次生命：依赖维护中的助推与自动化
 
     The Second Life of a Human Decision: Nudging and Automation in Dependency Maintenance
 
@@ -708,7 +754,7 @@
 
     arXiv:2612.04419v1 Announce Type: new  Abstract: In Microsoft's Dependabot deployment, a human decision on a pull request (PR) resolves that PR and supplies a supervised label for later automation. We examine how Nudger, the notification system, affects this feedback loop. A Teams nudge raises the first-human-action hazard 45-fold in its delivery hour (95% CI [39.90, 50.82]; 60,507-PR source frame). Survival weighted g-computation estimates 8,017 additional production labels [5,566, 10,479] over the observed follow-up of 30,718 nudged PRs. Refitting acceleration and suppression without those labels yields modest ranking changes but larger policy changes. Each world chooses its own 80%-precision validation threshold; test identities, labels and observed outcomes stay fixed, with repository-history features reconstructed from each world's own record. Acceleration, which adds bot approvals to PRs expected to merge, selects 19.21 percentage points fewer test PRs; 86.8% of dropped selection
     
-[^47]: 代理框架还是微调？面向Qiskit到CUDA-Q移植的执行验证智能体
+[^50]: 代理框架还是微调？面向Qiskit到CUDA-Q移植的执行验证智能体
 
     Harness or Fine-Tuning? Execution-Verified Agents for Qiskit-to-CUDA-Q Porting
 
@@ -722,7 +768,7 @@
 
     arXiv:2612.04403v1 Announce Type: new  Abstract: A previous study found that fine-tuning a small open model for Qiskit-to-CUDA-Q translation ties a 4-shot prompt and that no model translated any of 27 real QED-C kernels. We ask whether an agent harness -- a loop in which the model runs code and checks its result -- is an alternative to fine-tuning, which parts matter, what each option costs, and when to use both. With the same execution-based verifier (correct only if the kernel matches the Qiskit reference state), a 3B-active mixture-of-experts model (Nemotron Cascade 2 30B-A3B) reaches 97% [89-99] on 60 tasks and 93.8% on all 640 with the full harness, against 0% in a single attempt. API knowledge and verification in the loop are what matter; a weak run-only verifier keeps most of the gain. Models without tool-use post-training do not gain from the loop (dense 4B/7B; Llama 4 Scout, 17B active). A fine-tuned 7B code model matches the harness on the sample at a fifth of the compute, bu
     
-[^48]: 软件定义汽车中的AI驱动高级驾驶辅助系统（ADAS）：架构、安全保障与生命周期挑战
+[^51]: 软件定义汽车中的AI驱动高级驾驶辅助系统（ADAS）：架构、安全保障与生命周期挑战
 
     AI-Driven ADAS in Software-Defined Vehicles: Architectures, Safety Assurance, and Lifecycle Challenges
 
@@ -736,7 +782,7 @@
 
     arXiv:2612.04397v1 Announce Type: new  Abstract: Advanced Driver Assistance Systems (ADAS) are rapidly evolving toward AI-driven, software-defined vehicle (SDV) architectures. Despite significant advances, ensuring robust safety, validation, cybersecurity, and driver trust remains a critical challenge. This paper presents a structured review of recent developments in ADAS, focusing on deep learning-based perception, multimodal sensor fusion, centralized and zonal computing, and lifecycle-oriented safety governance. A qualitative review methodology is adopted, analyzing peer-reviewed literature, international standards, and industry reports published between 2018 and 2025. The results indicate a clear shift from rule-based systems to data-driven architectures using Bird's Eye View representations, transformer-based models, and over-the-air software updates. The study concludes that a holistic lifecycle approach integrating AI performance monitoring, SOTIF, cybersecurity, and human-cente
     
-[^49]: 车道检测的五时代分类法与基准框架：从经典启发式方法到自动驾驶中的视觉基础模型
+[^52]: 车道检测的五时代分类法与基准框架：从经典启发式方法到自动驾驶中的视觉基础模型
 
     A Five-Era Taxonomy and Benchmark Framework for Lane Detection: From Classical Heuristics to Vision Foundation Models in Autonomous Driving
 
@@ -750,7 +796,7 @@
 
     arXiv:2612.04395v1 Announce Type: cross  Abstract: This survey paper traces the technological history of lane detection systems over the last quarter century, discussing paradigm shifts from classical computer vision methods to modern foundation models. The evolution is divided into five eras: Classical Vision-based (2000-2010), Feature + Geometry (2006-2014), CNN Segmentation (2015-2019), Anchor/Curve-based and Transformer Methods (2020-2022), and the Foundation Model generation (2023-present). Each phase is discussed based on methodological developments, pivotal contributions, performance attributes, and shortcomings. The survey synthesizes the original literature, showing how machine learning, deep learning, and scale-based pre-training have tackled robustness, generalization and real-time issues. We identify research gaps in edge cases, system integration, and suggest future directions towards cohesive perception models achieving optimal accuracy, efficiency, and interpretability.
     
-[^50]: GateCheck：针对学习型门控与注意力组件中静默故障的可执行语义契约
+[^53]: GateCheck：针对学习型门控与注意力组件中静默故障的可执行语义契约
 
     GateCheck: Executable Semantic Contracts for Silent Failures in Learned Gates and Attention Components
 
@@ -764,7 +810,7 @@
 
     arXiv:2612.04394v1 Announce Type: new  Abstract: Neural attention and gating code can train and preserve tensor shapes while silently ignoring a mask, option, branch, or gradient path. We present GateCheck, executable semantic contracts for component dynamics, forward effect, gradient connectivity, batch independence, protected-input invariance, and declared-option influence. GateBench-v2 contains 63 semantic-mutant configurations and 33 valid controls evaluated through 17,280 executions. The full suite detects every controlled mutant and flags no controls (exact 95% intervals: recall 0.943-1.00; specificity 0.894-1.00), whereas runtime/shape checks detect 9.5%. Matched PyTorch and JAX implementations yield identical decisions for five definitions. A public-patch pilot contributes five buggy/fixed micro-replay pairs: every buggy replay violates its prespecified contract and every fixed replay passes, although these reductions are not full historical environments and the exact interval 
     
-[^51]: svlang-sdk：一个用于模块化VLSI前端验证与EDA的零依赖多领域编译器SDK
+[^54]: svlang-sdk：一个用于模块化VLSI前端验证与EDA的零依赖多领域编译器SDK
 
     svlang-sdk: A Zero-Dependency Multi-Domain Compiler SDK for Modular VLSI Frontend Verification and EDA
 
@@ -778,7 +824,7 @@
 
     arXiv:2612.03431v1 Announce Type: cross  Abstract: VLSI frontend flows parse the same chip five times across SystemVerilog, UPF, SDC, SystemRDL/IP-XACT, and SystemC. Disconnected tools maintain separate elaboration graphs, cache stale state, and expose unstable C++ ABIs or text dumps, forcing brittle glue scripts while IDEs and AI agents stall on full-chip re-elaboration and megabyte JSON payloads.   We present svlang-sdk, a 73,892-line zero-dependency C++23 (-fno-exceptions -fno-rtti) hardware compiler spine and frozen C11 SDK (libsvlang_sdk_c). Five acyclic layers separate: (0) a Salsa-style incremental query host (AnalysisHost/AnalysisSnapshot) with durability tiers, early cutoff, cooperative cancellation, and epoch-scoped arenas; (1) five pluggable frontends (SV, UPF 3.1, SystemC 3.0, SDC, RDL/IP-XACT) bound onto one dense EntityId graph with OpenUSD-style overlays and ExplainValueSource provenance; (2) a word-level SSA RTL netlist, immutable .svdb snapshots, Hydra-style merging vi
     
-[^52]: 理解并缓解软件分布偏移下代码模型的表示漂移
+[^55]: 理解并缓解软件分布偏移下代码模型的表示漂移
 
     Understanding and Mitigating Representation Drift of Code Models under Software Distribution Shifts
 
@@ -792,7 +838,7 @@
 
     arXiv:2611.37111v1 Announce Type: new  Abstract: Deep learning-based code models often suffer performance degradation under software distribution shifts. Although recent studies have investigated the robustness of code models to out-of-distribution (OOD) data, how distribution shifts reshape internal representations and how such changes can guide adaptation decisions remain insufficiently understood. To answer such puzzles, we present a systematic empirical study organized along a diagnosis-to-adaptation workflow covering seven tasks, five code models, and five distribution shift types. Specifically, we measure generalization gaps between in-distribution (ID) and OOD data, evaluate task-adapted OOD detection signals, diagnose layer-wise representation geometry, and propose a representation-diagnostics-guided adaptation strategy. Our results show that: 1) performance degradation is decoupled from OOD detectability, with detectors achieving AUROC values below 59.00% even when syntactic s
     
-[^53]: 强化构建：迈向面向防御性软件安全智能体的自我改进型框架
+[^56]: 强化构建：迈向面向防御性软件安全智能体的自我改进型框架
 
     Reinforcement Building: Toward Self-Improving Harnesses for Defensive Software Security Agents
 
@@ -806,7 +852,7 @@
 
     arXiv:2611.36559v1 Announce Type: cross  Abstract: Large language model (LLM) agents have become capable of discovering and exploiting vulnerabilities in real-world software with limited human intervention. This widens an asymmetry that already favors attackers, who need a single overlooked vulnerability, whereas defenders must find and fix vulnerabilities before they are exploited. Defenders therefore need markedly better defensive repair agents to keep up with the growing number of discovered vulnerabilities. With each new generation of models, researchers build multi-agent harnesses that outperform a single-agent baseline. These harnesses, however, are often tuned to a specific model version and may bring smaller gains, or even performance degradation, when used with another model. With the increasing speed at which new models are released, rebuilding a harness by hand for each new generation appears impractical.   We present Reinforcement Building (RB), a framework that automatical
     
-[^54]: ShellBench：对于AI智能体的日常任务而言，模型和智能体框架哪个更重要？
+[^57]: ShellBench：对于AI智能体的日常任务而言，模型和智能体框架哪个更重要？
 
     ShellBench: What Matters More for AI Agents, Models, or Harness for Everyday Tasks
 
@@ -820,7 +866,7 @@
 
     arXiv:2611.32946v1 Announce Type: new  Abstract: The use of AI agents among the general public has been increasing exponentially throughout 2026, though it is often hard for users to determine which configuration is most effective for their personal use. To help provide clarity here we introduce ShellBench, 100 day-to-day tasks based on more than 10 million user requests, each set in a realistic workspace with messy files and competing data sources, and graded for both correctness and safety. We evaluate 12 models across 5 agent harnesses at 3 reasoning levels for a total of 53,100 rollouts, 20% of which are on tasks designated for public release. We find that model choice impacts performance more than harness choice, but the three leading models differ by only 1.1 percentage points. GPT-6.1 Sol passed 61.4% of attempts at about one-sixth of GPT-6 Astra's estimated token cost per attempt, while GPT-6 Astra led at 62.5%. We also found that harness choice had little effect on either perf
     
-[^55]: sudo L7：编程智能体能像资深工程师一样工作吗？
+[^58]: sudo L7：编程智能体能像资深工程师一样工作吗？
 
     sudo L7: Can Coding Agents Act Like Staff Engineers?
 
@@ -834,7 +880,7 @@
 
     arXiv:2611.30517v1 Announce Type: cross  Abstract: Coding agents can now turn a well-specified ticket into a patch that passes its tests. Experienced engineers also notice risks the request never mentioned, question flawed premises, reuse what already exists and say plainly what they did and did not check. We present sudo L7, a benchmark of 60 software-engineering tasks written by staff-level engineers, mostly in private production codebases and each built around a place where a frontier model failed. A task pairs a realistic, underspecified request with a hidden, expert-authored rubric of atomic criteria (1,287 in all), tagged with eight behavioral dimensions from functional correctness to truthful reporting. An agentic grader reads the agent's transcript, inspects and runs its code, and treats test output as evidence. An attempt passes only if it meets every criterion of the two highest severities, and more than half of these gating criteria test something other than functional corre
     
-[^56]: 哪些数据中心负荷模型值得信赖？大型计算负荷动态建模与验证的循证分级综述
+[^59]: 哪些数据中心负荷模型值得信赖？大型计算负荷动态建模与验证的循证分级综述
 
     Which Data-Center Load Models Can Be Trusted? An Evidence-Graded Review of Dynamic Modeling and Validation for Large Computational Loads
 
@@ -848,7 +894,7 @@
 
     arXiv:2611.27169v1 Announce Type: cross  Abstract: Grid operators now require dynamic models of data centers and other large computational loads, and new ride-through rules assume that these models predict how facilities respond to disturbances. This review asks what evidence supports that assumption. We coded 160 documents, screened from 1,424 de-duplicated database and seed records plus 65 added documents, by the strongest reference object each presents, from grid-side records to simulation only. Across 19 field-evidence entries, 15 requirement documents from three continents and nine model classes, we find two comparisons of a standard library model with measured data-center events: with default parameters the model failed both, and refitting it to each event separately reduced the error but was never tested on an unseen event. Among the sources reviewed, we found no successful held-out validation of a frozen, facility-specific data-center model against an independent measured distu
     
-[^57]: 连接需求与架构：基于外部知识与分层记忆的多智能体编排
+[^60]: 连接需求与架构：基于外部知识与分层记忆的多智能体编排
 
     Bridging Requirements and Architecture: Multi-Agent Orchestration with External Knowledge and Hierarchical Memory
 
@@ -862,7 +908,21 @@
 
     arXiv:2606.01385v2 Announce Type: replace-cross  Abstract: Software architecture design is a critical yet inherently complex and knowledge-intensive phase that requires balancing competing QAs and adapting to evolving requirements. Traditionally, this process has been time-consuming, labor-intensive, and heavily reliant on architects, often resulting in limited exploration of alternative architectural decompositions and styles. While LLM-based agents have shown promising performance across various SE tasks, coordinating requirements analysis, multi-view modeling, and design documentation still requires explicit attention to consistency and decision rationale. To address these challenges, we propose MAAD, a knowledge-driven framework that orchestrates four specialized agents (Analyst, Modeler, Designer, and Evaluator) to autonomously transform requirements specifications into multi-view architectural models, documentation, and preliminary evaluation reports. MAAD incorporates RAG to inj
     
-[^58]: Teralizer：基于语义的测试泛化——从传统单元测试到基于属性的测试
+[^61]: PauliEngine 1.0：一个用于量子算符代数的高性能后端
+
+    PauliEngine 1.0: A High-Performance Backend for Quantum Operator Algebra
+
+    [https://arxiv.org/abs/2601.02233](https://arxiv.org/abs/2601.02233)
+
+    PauliEngine 是一个具有统一 Python 接口的高性能 C++ 量子算符算术后端，通过利用泡利算符的二进制结构与稀疏性，并结合平移和置换对称性，实现了对指数级大规模泡利展开的多项式时间算术运算。
+
+    
+
+    量子系统的高效经典模拟通常依赖于利用其代数结构来识别紧凑的算符表示，并在其中直接执行算术运算。我们介绍了 PauliEngine，这是一个具有统一 Python 接口的高性能 C++ 后端，用于数值和符号的量子算符算术运算。我们开发了自适应存储和乘法算法，充分利用泡利算符的二进制结构与稀疏性，并提供了针对局域对易子的专用例程以及直接计算单个对易子系数的功能。为了在整个算符计算过程中利用对称性，我们将这些算术能力扩展到平移不变的泡利循环和置换不变的泡利轨道，使得即使对于呈指数级规模的泡利展开，基本轨道算符之间仍能以多项式时间完成算术运算。大量基准测试表明其具有领先的性能表现。
+
+    arXiv:2601.02233v2 Announce Type: replace-cross  Abstract: Efficient classical simulation of quantum systems often relies on exploiting their algebraic structure to identify compact operator representations and perform arithmetic directly within them. We introduce PauliEngine, a high-performance C++ backend with a unified Python interface for numerical and symbolic quantum operator arithmetic. We develop adaptive storage and multiplication algorithms that exploit both the binary structure and sparsity of Pauli operators, together with specialized routines for local commutators and the direct evaluation of individual commutator coefficients. To exploit symmetries throughout operator calculations, we extend these arithmetic capabilities to translation-invariant Pauli cycles and permutation-invariant Pauli orbits, enabling polynomial-time arithmetic between elementary orbit operators even for exponentially large Pauli expansions. Extensive benchmarks demonstrate leading performance across
+    
+[^62]: Teralizer：基于语义的测试泛化——从传统单元测试到基于属性的测试
 
     Teralizer: Semantics-Based Test Generalization from Conventional Unit Tests to Property-Based Tests
 
@@ -876,7 +936,7 @@
 
     arXiv:2512.14475v2 Announce Type: replace  Abstract: Background: Property-based testing checks properties across generated inputs, finding edge cases that unit tests commonly miss. Writing properties can be challenging for practitioners, thus limiting adoption. Objective: We propose a semantics-based approach that automatically generalizes unit tests into property-based regression tests and analyze its effectiveness and applicability barriers. Design: Single-path symbolic analysis yields a path condition and a symbolic output expression, without constraint solving. Generalized tests sample inputs satisfying the path condition and replace expected values with the symbolic output. Teralizer implements the approach for Java, from JUnit tests to jqwik properties, for pure methods over primitive and boxed scalars and restricted string operations. Methods and Results: Teralizer generalizes tests in 9 of JARVIS's 12 benchmark projects, whereas JARVIS generalizes 2 of 12. On EqBench and Apache
     
-[^59]: MockingBird：具有隔离验证的上下文感知仓库级代码翻译
+[^63]: MockingBird：具有隔离验证的上下文感知仓库级代码翻译
 
     MockingBird: Context-aware Repository-level Code Translation with Isolated Validation
 

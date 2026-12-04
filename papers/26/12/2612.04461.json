@@ -4,9 +4,8 @@
     "link": "https://arxiv.org/abs/2612.04461",
     "context": "Title: Data Diversity Matters: How Varied Data Mixtures Lead to Robust Pretrained Language Models for Luxembourgish\nAbstract: arXiv:2612.04461v1 Announce Type: new  Abstract: In Natural Language Processing, linguistic variation is frequently treated as noise to be normalised rather than an inherent characteristic of language. This risks collapsing diversity rather than representing it. To instead intentionally include variation in model pretraining, we explore standard-variety alignment within a single language. Using Luxembourgish as a case study, we examine data including the orthographic standard and the non-standard variety. We pretrain encoder models varying in size and data mixture, and compare tokenisers trained on different mixtures. We analyse word-level alignment in the embedding space and evaluate models on different downstream tasks (standard and non-standard). Our main contribution is the first fine-grained analysis of several pretraining data strategies for Luxembourgish encoders with different amounts of variation. We find that diversity through training on non-parallel data leads to a more ali",
     "path": "papers/26/12/2612.04461.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1680,
+    "translated_title": "数据多样性至关重要：多样化数据混合如何造就鲁棒的卢森堡语预训练语言模型",
+    "translated_abstract": "在自然语言处理领域，语言变异常常被视为需要规范化的噪声，而非语言固有的特征，这种做法可能导致多样性被抹平而非得到呈现。为了在模型预训练中主动纳入语言变异，我们探索了单一语言内部标准语体与变体之间的对齐。以卢森堡语为案例研究，我们考察了包含正字法标准语体和非标准变体的数据。我们预训练了不同规模和不同数据混合比例的编码器模型，并比较了在不同混合数据上训练的分词器。我们分析了嵌入空间中的词级对齐情况，并在不同的下游任务（标准语体和非标准语体）上评估了模型。我们的主要贡献是对面向不同变异程度的卢森堡语编码器的多种预训练数据策略进行了首次细粒度分析。我们发现，通过在非平行数据上训练所获得的多样性带来了更强的对齐性……（原文摘要在此处截断）",
+    "tldr": "该论文以卢森堡语为案例，首次对不同变异数据混合策略的预训练编码器进行了细粒度分析，发现通过非平行数据训练引入语言多样性能够带来更鲁棒、对齐更好的预训练语言模型。"
 }

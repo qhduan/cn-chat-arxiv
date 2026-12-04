@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.04639",
     "context": "Title: Agentic Aerospace Engineering Design Case Study Using GenAI Workbench\nAbstract: arXiv:2612.04639v1 Announce Type: new  Abstract: Large language model (LLM) agents that revise engineering designs are evaluated against simulators, yet scores rarely state the task demand measured or the budget spent. This paper presents the GenAI Workbench (GAIW), in which planner, generator, critic, and runner roles carry out three separately scored tasks on rocket designs, namely unaided apogee prediction, design generation, and repair of a seeded stability failure, with all simulation delegated to the RocketPy flight simulator. Six open-weight model configurations were evaluated on 66 tasks under independently varied LLM-token and simulator-call budgets, for 5,940 runs in total. First, when asked for the number before any working, five configurations show no clear pass-rate advantage over a constant guess in apogee prediction under a 10% tolerance. One reasoning model passes 34 of 66 runs at about 35,000 tokens per prediction. Second, the 72-billion-parameter model ends 51 of 66 g",
     "path": "papers/26/12/2612.04639.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1685,
+    "translated_title": "基于GenAI工作台的智能体航天工程设计案例研究",
+    "translated_abstract": "修改工程设计的LLM（大语言模型）智能体通常通过与仿真器的对比来评估，但评分结果很少说明所测量的是何种任务需求或消耗了多少预算。本文提出了GenAI工作台（GAIW），其中规划者、生成者、批评者和执行者四种角色在火箭设计上执行三项分别计分的任务，即无辅助的远地点预测、设计生成以及修复预置的稳定性故障，所有仿真均委托给RocketPy飞行仿真器完成。在独立变化的LLM-token预算和仿真器调用预算下，对六种开源权重模型配置进行了66项任务的评估，共计5,940次运行。首先，在未进行任何计算前就被要求给出数值时，五种配置在10%容差下的远地点预测通过率并未明显优于常数猜测；其中一个推理模型在每次预测约消耗35,000个token的情况下，通过了66次运行中的34次。其次，720亿参数的模型在66项生成任务中完成了51次……（原文摘要在此处截断）",
+    "tldr": "本文提出GenAI工作台（GAIW），通过规划者、生成者、批评者和执行者多智能体角色执行火箭远地点预测、设计生成和稳定性故障修复三项任务，并在独立变化的token与仿真调用预算下对六种开源模型进行了共计5,940次运行的系统评估，揭示了LLM智能体在工程设计中的实际能力与预算消耗。",
+    "en_tdlr": "This paper introduces the GenAI Workbench (GAIW), where planner, generator, critic, and runner agent roles perform unaided apogee prediction, design generation, and stability-failure repair on rocket designs, systematically evaluating six open-weight model configurations across 5,940 runs under independently varied LLM-token and simulator-call budgets to reveal the true capabilities and budget costs of LLM agents in engineering design."
 }

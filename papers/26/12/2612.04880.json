@@ -4,9 +4,8 @@
     "link": "https://arxiv.org/abs/2612.04880",
     "context": "Title: The Edge of Stability Modifies Non-Euclidean Mirror Descent Geometries\nAbstract: arXiv:2612.04880v1 Announce Type: new  Abstract: When training neural networks with large step sizes, gradient descent typically operates at the edge of stability (EoS), where the sharpness of the loss remains close to $2/\\eta$ and the loss oscillates while decreasing over longer timescales. In this paper, we investigate how the edge of stability affects mirror descent. We empirically observe that, across a range of mirror maps and neural network architectures, the largest eigenvalue of the Hessian preconditioned by the mirror metric approaches the same threshold $2/\\eta$. We also characterize how the asymmetry of the Bregman divergence affects descent at large step sizes. Our main contribution is the empirical proof of an EoS and the derivation of a central flow for mirror descent, a differential equation approximating its time-averaged trajectory. Unlike in gradient descent, where the oscillations induce an implicit regularization of the loss, we find that in mirror descent they also",
     "path": "papers/26/12/2612.04880.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1250,
+    "translated_title": "稳定边缘改变非欧几里得镜像下降的几何结构",
+    "translated_abstract": "当使用大步长训练神经网络时，梯度下降通常运行在稳定边缘（EoS）状态，此时损失的锐度保持在 $2/\\eta$ 附近，损失在较长的时间尺度上边振荡边下降。在本文中，我们研究了稳定边缘如何影响镜像下降。我们通过实验观察到，在一系列镜像映射和神经网络架构中，由镜像度量预处理的 Hessian 矩阵的最大特征值会趋近于相同的阈值 $2/\\eta$。我们还刻画了 Bregman 散度的非对称性如何影响大步长下的下降过程。我们的主要贡献是通过实验证明了镜像下降的稳定边缘现象，并推导出了镜像下降的中心流，这是一个近似其时间平均轨迹的微分方程。与梯度下降中振荡会引起损失隐式正则化不同，我们发现镜像下降中振荡还会……",
+    "tldr": "该论文通过实验证明镜像下降同样存在稳定边缘现象——镜像度量预处理后的 Hessian 最大特征值收敛于 $2/\\eta$，并推导出描述其时间平均轨迹的中心流微分方程，揭示了 Bregman 散度非对称性对大步长训练的影响。"
 }

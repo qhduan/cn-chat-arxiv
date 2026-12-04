@@ -27,7 +27,8 @@
 | [^23] | [Memorization in LLM-Based Generative Recommendation: Observations, Implications, and Improved Training](https://arxiv.org/abs/2606.17276) | 本研究揭示了基于大语言模型的生成式推荐系统存在显著的“一跳记忆”现象——其相对于传统基线的大部分性能提升，实际上来自可以通过记忆训练数据直接预测的目标物品，而非对预训练知识的真正泛化利用。 |
 | [^24] | [Attention Calibration for Position-Fair Dense Retrieval](https://arxiv.org/abs/2606.02737) | 该论文提出一种带强度系数的注意力校准方法，缓解密集检索中嵌入表示偏向文本前部内容的位置偏差问题，同时将校准内存开销从数 GiB 降至 1 MiB 以下，显著提升相关片段位于文本后部时的检索性能。 |
 | [^25] | [Personal Visual Memory from Explicit and Implicit Evidence](https://arxiv.org/abs/2605.28806) | 该论文针对图像中承载的显式与隐式个人信息，提出了一个个人视觉记忆基准，并设计了VisualMem混合视觉-文本架构，利用结构化个人视觉记忆模块而非简单的图像描述来增强文本记忆系统。 |
-| [^26] | [One Score, Two Speeds: Selective Generation for Clinical Order Entry](https://arxiv.org/abs/2510.17614) | OG-RANK是一种双速临床医嘱重排序系统，通过单一模型的选择性生成机制，在提升医嘱首位一致率至56.1%的同时，将平均延迟从5.0秒降至2.7秒。 |
+| [^26] | [DADF: A Distribution-Aware Debiasing Framework for Watch-Time Regression in Recommender Systems](https://arxiv.org/abs/2605.17863) | DADF是一个分布感知的第二阶段去偏框架，通过对冻结的观看时长预测器施加乘性修正、利用视频时长路由专门的修正专家并融入辅助互动表征，在不替换成熟第一阶段模型的前提下有效纠正短视频推荐系统对观看时长的高估与低估问题。 |
+| [^27] | [One Score, Two Speeds: Selective Generation for Clinical Order Entry](https://arxiv.org/abs/2510.17614) | OG-RANK是一种双速临床医嘱重排序系统，通过单一模型的选择性生成机制，在提升医嘱首位一致率至56.1%的同时，将平均延迟从5.0秒降至2.7秒。 |
 
 # 详细
 
@@ -381,7 +382,21 @@
 
     arXiv:2605.28806v2 Announce Type: replace-cross  Abstract: Long-term memory is increasingly important for personalized AI agents, yet existing benchmarks and methods remain largely text-centric. Even when images are included, the user-specific information needed for later questions is typically recoverable from text alone, and most memory systems reduce image turns to generic captions. Yet images often carry personal information that text rarely states---both explicit evidence, such as recurring user-associated entities, and implicit evidence, such as latent user facts inferred from visual or multimodal cues. We introduce a benchmark for personal visual memory that targets both forms of evidence, and propose VisualMem, a hybrid visual--text architecture that augments a text-memory backend with a structured personal visual memory module. Rather than collapsing images into captions, VisualMem uses conversational context to resolve identity, ownership, and durable user facts. Experiments 
     
-[^26]: 一个分数，两种速度：临床医嘱录入的选择性生成
+[^26]: DADF：推荐系统中面向观看时长回归的分布感知去偏框架
+
+    DADF: A Distribution-Aware Debiasing Framework for Watch-Time Regression in Recommender Systems
+
+    [https://arxiv.org/abs/2605.17863](https://arxiv.org/abs/2605.17863)
+
+    DADF是一个分布感知的第二阶段去偏框架，通过对冻结的观看时长预测器施加乘性修正、利用视频时长路由专门的修正专家并融入辅助互动表征，在不替换成熟第一阶段模型的前提下有效纠正短视频推荐系统对观看时长的高估与低估问题。
+
+    
+
+    短视频推荐系统中的观看时长预测器可以通过其自身分数实现近似校准，但仍会系统性高估短时观测值、低估长时观测值。我们研究这种标签空间的均值收缩是否包含推理时可预测的残差结构，从而无需替换成熟的第一阶段模型即可加以修正。我们提出DADF，一个分布感知的第二阶段框架，对冻结的观看时长预测器施加乘性修正。DADF通过分组特定的变换稳定长尾修正目标，利用视频时长将样本路由到专门的修正专家，并融入辅助的互动表征。时长仅被用于索引异构的残差分布，而不被视为观测模式的成因。在KuaiRec和WeChat21数据集上结合七个第一阶段骨干模型的实验，以及在大规模工业排序系统上的实验表明，DADF能够有效提升观看时长预测的精度与校准性。
+
+    arXiv:2605.17863v4 Announce Type: replace  Abstract: Watch-time predictors in short-video recommender systems can be approximately calibrated by their own scores while still overestimating short observations and underestimating long ones. We study whether this label-space mean shrinkage contains inference-time-predictable residual structure that can be corrected without replacing a mature first-stage model. We propose DADF, a distribution-aware second-stage framework that applies multiplicative correction to a frozen watch-time predictor. DADF stabilizes long-tailed correction targets with group-specific transformations, uses video duration to route specialized correction experts, and incorporates auxiliary engagement representations. Duration is used only to index heterogeneous residual distributions, not treated as the cause of the observed pattern. Experiments on KuaiRec and WeChat21 with seven first-stage backbones, together with a large-scale industrial ranking system, show that D
+    
+[^27]: 一个分数，两种速度：临床医嘱录入的选择性生成
 
     One Score, Two Speeds: Selective Generation for Clinical Order Entry
 

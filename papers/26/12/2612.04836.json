@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.04836",
     "context": "Title: Language Model Enhanced Adaptive Designs for Power and Participant Welfare\nAbstract: arXiv:2612.04836v1 Announce Type: cross  Abstract: Rich baseline information offers opportunities to improve statistical power and participant welfare in adaptive clinical trials, but realizing these gains with limited trial data while preserving valid inference remains challenging. We propose Language model Enhanced Adaptive designs for Power and participant welfare (LEAP), which combines arm-specific large language model (LLM) predictions with regression adjustment and covariate-adjusted response-adaptive randomization. LEAP tailors these predictions to the trial population through few-shot in-context learning or retrieval-augmented generation, combining pretrained knowledge with examples from earlier trial participants. Reusing adaptively collected trial records, however, creates dependence between LLM prediction, allocation, and estimation, which participant-specific retrieval further complicates. Through a U-statistic-like representation of averaged predictions, we establish adjus",
     "path": "papers/26/12/2612.04836.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1187,
+    "translated_title": "语言模型增强的自适应设计：提升统计功效与参与者福利",
+    "translated_abstract": "丰富的基线信息为提高适应性临床试验的统计功效和参与者福利提供了机会，但在试验数据有限的情况下实现这些收益并保持有效推断仍然具有挑战性。我们提出了语言模型增强的功效与参与者福利自适应设计（LEAP），该方法将针对特定治疗分组的大语言模型（LLM）预测与回归调整和协变量调整的响应自适应随机化相结合。LEAP通过少样本上下文学习或检索增强生成，将LLM预测针对试验人群进行定制，从而将预训练知识与来自早期试验参与者的示例相结合。然而，重复使用适应性收集的试验记录会在LLM预测、分配和估计之间产生依赖关系，而针对参与者的个性化检索使这一问题进一步复杂化。通过对平均预测的类U统计量表示，我们建立了调整后的（摘要在此处截断）。",
+    "tldr": "该论文提出LEAP框架，利用大语言模型预测结合回归调整与协变量调整的响应自适应随机化，在保持有效统计推断的同时提高适应性临床试验的统计功效和参与者福利。",
+    "en_tdlr": "This paper proposes LEAP, a framework that leverages LLM predictions combined with regression adjustment and covariate-adjusted response-adaptive randomization to improve statistical power and participant welfare in adaptive clinical trials while preserving valid inference."
 }

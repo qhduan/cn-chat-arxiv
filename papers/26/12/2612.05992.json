@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.05992",
     "context": "Title: RECOON - Research Environment for Cyber Offensive Operations on Networks\nAbstract: arXiv:2612.05992v1 Announce Type: cross  Abstract: Cyber Ranges, usually known as digital twins for Cybersecurity used to learn and practice, are currently in their automation and integration era. The use of safe environments for Pentesting playgrounds is the optimal approach when referring to the Ethical Hacking learning process to avoid damage or interruption of real services. Currently, platforms that allow the creation and management of vulnerable machines and allow Pentesting as software are commercial, or the open-source ones lack scenario-adaptability and scalability. This paper introduces a novel Research Environment for Cyber Offensive Operations on Networks (RECOON), providing a platform for emulating vulnerable targets in an isolated network and a UI platform for Vulnerability Scans and Penetration Testing using a Pentesting Model Context Protocol (MCP). Deployment and usable performance metrics show that RECOON uses less RAM than a usual Kali Linux running in a virtual mach",
     "path": "papers/26/12/2612.05992.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1245,
+    "translated_title": "RECOON——网络攻击性作战研究环境",
+    "translated_abstract": "网络靶场，通常被称为用于学习和练习的网络安全数字孪生，目前正处于自动化与集成时代。在道德黑客学习过程中，使用安全环境作为渗透测试的演练场，是避免损坏或中断真实服务的最佳方法。目前，能够创建和管理易受攻击的机器并支持“渗透测试即软件”的平台要么是商业化的，要么开源平台缺乏场景适应性和可扩展性。本文介绍了一种新颖的网络攻击性作战研究环境（RECOON），它提供了一个在隔离网络中模拟易受攻击目标的平台，以及一个使用渗透测试模型上下文协议（MCP）进行漏洞扫描和渗透测试的UI平台。部署情况和可用的性能指标表明，RECOON 所使用的内存（RAM）比运行在虚拟机中的常规 Kali Linux 更少。",
+    "tldr": "本文提出了RECOON这一新型网络攻击作战研究环境，可在隔离网络中模拟易受攻击目标，并通过渗透测试模型上下文协议（MCP）提供漏洞扫描与渗透测试的UI平台，其内存占用低于虚拟机中运行的常规Kali Linux。",
+    "en_tdlr": "This paper introduces RECOON, a novel research environment for cyber offensive operations that emulates vulnerable targets in an isolated network and provides a UI platform for vulnerability scans and penetration testing via a Pentesting Model Context Protocol (MCP), while using less RAM than a typical Kali Linux virtual machine."
 }

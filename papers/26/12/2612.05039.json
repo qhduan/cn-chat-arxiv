@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.05039",
     "context": "Title: Reconstruction-Based Sobolev Supervision for Time Series Forecasting\nAbstract: arXiv:2612.05039v1 Announce Type: new  Abstract: Standard training objectives for time series forecasting primarily penalize pointwise value errors, providing limited explicit supervision over how predictions evolve over the forecasting horizon. Derivative alignment offers a natural way to capture such temporal evolution, while numerical differentiation of discrete observations is highly sensitive to noise and high-frequency perturbations. We propose Sobolev Loss, a forecasting objective that enables value and derivative supervision through differentiable function reconstruction. Specifically, it reconstructs predicted and target sequences as smooth functions, aligns their reconstructed values and analytic derivatives at the original timestamps, and supervises the reconstruction residuals to preserve information outside the smooth representation. We perform residual autocorrelation diagnostics on the training data to automatically calibrate variable-specific reconstruction bandwidths, ",
     "path": "papers/26/12/2612.05039.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1462,
+    "translated_title": "面向时间序列预测的基于重构的Sobolev监督",
+    "translated_abstract": "arXiv:2612.05039v1 公告类型：新。摘要：时间序列预测的标准训练目标主要惩罚逐点数值误差，对于预测在预测时域内的演变方式所提供的显式监督有限。导数对齐提供了一种捕捉这种时间演变的自然方法，然而对离散观测进行数值微分对噪声和高频扰动高度敏感。我们提出Sobolev损失，这是一种通过可微函数重构实现数值与导数监督的预测目标。具体而言，该方法将预测序列和目标序列重构为平滑函数，在原始时间戳处对齐其重构值和解析导数，并监督重构残差以保留平滑表示之外的信息。我们对训练数据执行残差自相关诊断，以自动校准针对特定变量的重构带宽。",
+    "tldr": "提出Sobolev损失，通过可微函数重构同时监督预测值与导数，并借助残差自相关诊断自动校准变量特定的重构带宽，从而更好地捕捉时间序列预测中的时间演化信息。",
+    "en_tdlr": "This paper proposes Sobolev Loss, which enables joint value and derivative supervision through differentiable function reconstruction with automatically calibrated variable-specific bandwidths via residual autocorrelation diagnostics, better capturing temporal evolution in time series forecasting."
 }

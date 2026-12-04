@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.05131",
     "context": "Title: PathConFuzz: Constraint-Guided Fuzzing via Path Analysis for Web Applications\nAbstract: arXiv:2612.05131v1 Announce Type: new  Abstract: Automated vulnerability detection is essential for web application security. Although fuzzing is widely adopted, complex structural and semantic constraints cause existing fuzzers to generate invalid inputs that fail to reach sensitive operations. Static analysis identifies candidate paths to sensitive operations, yet reports only potential reachability rather than concrete triggering inputs or confirmed exploitability. While large language models (LLMs) can extract implicit constraints, applying them directly to web fuzzing struggles with complex execution paths and reasoning errors. We propose PathConFuzz, a constraint-guided fuzzing framework integrating static analysis with LLM semantic reasoning. A query model produces CodeQL queries to locate candidate paths, and a constraint model recovers structured path constraints that LLM mapping translates into reusable fuzzing configurations. Findings require dynamic execution confirmation. ",
     "path": "papers/26/12/2612.05131.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1109,
+    "translated_title": "PathConFuzz：基于路径分析的面向Web应用的约束引导模糊测试",
+    "translated_abstract": "自动化漏洞检测对Web应用安全至关重要。尽管模糊测试已被广泛采用，但复杂的结构和语义约束导致现有模糊测试工具生成无法到达敏感操作的无效输入。静态分析能够识别到达敏感操作的候选路径，但只能报告潜在的可达性，而非具体的触发输入或已确认的可利用性。虽然大型语言模型（LLM）能够提取隐式约束，但将其直接应用于Web模糊测试时，在处理复杂执行路径和避免推理错误方面存在困难。我们提出了PathConFuzz，一个将静态分析与LLM语义推理相结合的约束引导模糊测试框架。其中查询模型生成CodeQL查询以定位候选路径，约束模型恢复结构化的路径约束，再由LLM映射将这些约束转换为可重用的模糊测试配置。所有发现均需通过动态执行加以确认。",
+    "tldr": "PathConFuzz通过结合静态分析与LLM语义推理，从候选路径中恢复结构化约束并转化为可重用的模糊测试配置，从而高效生成能到达Web应用敏感操作的有效测试输入。",
+    "en_tdlr": "PathConFuzz integrates static analysis with LLM semantic reasoning to recover structured path constraints and convert them into reusable fuzzing configurations, enabling fuzzers to generate valid inputs that reach sensitive operations in web applications."
 }

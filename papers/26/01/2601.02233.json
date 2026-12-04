@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2601.02233",
     "context": "Title: PauliEngine 1.0: A High-Performance Backend for Quantum Operator Algebra\nAbstract: arXiv:2601.02233v2 Announce Type: replace-cross  Abstract: Efficient classical simulation of quantum systems often relies on exploiting their algebraic structure to identify compact operator representations and perform arithmetic directly within them. We introduce PauliEngine, a high-performance C++ backend with a unified Python interface for numerical and symbolic quantum operator arithmetic. We develop adaptive storage and multiplication algorithms that exploit both the binary structure and sparsity of Pauli operators, together with specialized routines for local commutators and the direct evaluation of individual commutator coefficients. To exploit symmetries throughout operator calculations, we extend these arithmetic capabilities to translation-invariant Pauli cycles and permutation-invariant Pauli orbits, enabling polynomial-time arithmetic between elementary orbit operators even for exponentially large Pauli expansions. Extensive benchmarks demonstrate leading performance across",
     "path": "papers/26/01/2601.02233.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1189,
+    "translated_title": "PauliEngine 1.0：一个用于量子算符代数的高性能后端",
+    "translated_abstract": "量子系统的高效经典模拟通常依赖于利用其代数结构来识别紧凑的算符表示，并在其中直接执行算术运算。我们介绍了 PauliEngine，这是一个具有统一 Python 接口的高性能 C++ 后端，用于数值和符号的量子算符算术运算。我们开发了自适应存储和乘法算法，充分利用泡利算符的二进制结构与稀疏性，并提供了针对局域对易子的专用例程以及直接计算单个对易子系数的功能。为了在整个算符计算过程中利用对称性，我们将这些算术能力扩展到平移不变的泡利循环和置换不变的泡利轨道，使得即使对于呈指数级规模的泡利展开，基本轨道算符之间仍能以多项式时间完成算术运算。大量基准测试表明其具有领先的性能表现。",
+    "tldr": "PauliEngine 是一个具有统一 Python 接口的高性能 C++ 量子算符算术后端，通过利用泡利算符的二进制结构与稀疏性，并结合平移和置换对称性，实现了对指数级大规模泡利展开的多项式时间算术运算。",
+    "en_tdlr": "PauliEngine is a high-performance C++ backend with a unified Python interface for quantum operator arithmetic that exploits the binary structure, sparsity, and translation/permutation symmetries of Pauli operators to enable polynomial-time arithmetic even for exponentially large Pauli expansions."
 }

@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.05192",
     "context": "Title: Test-Centric Code Generation: Enhancing Test Diversity, Reliability, and Utilization\nAbstract: arXiv:2612.05192v1 Announce Type: new  Abstract: Large Language Models (LLMs) have made significant progress in code generation, yet the correctness of generated code remains a major challenge, particularly for complex programming tasks. Test-driven code generation offers a promising solution by leveraging automatically generated tests to guide code generation and verification. However, existing approaches often suffer from insufficient test correctness, limited test diversity, and inadequate utilization of test information. To address these limitations, we propose TCG, a test-centric code generation framework comprising three complementary components: Diverse Test Generation, which combines unit tests and property-based tests to improve behavioral coverage; Reliable Test Curation, which employs syntax checking and execution-based cross-validation to identify reliable tests; and Test-Centric Code Generation, which integrates test information into requirement understanding, code verific",
     "path": "papers/26/12/2612.05192.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1109,
+    "translated_title": "以测试为中心的代码生成：增强测试的多样性、可靠性与利用率",
+    "translated_abstract": "大型语言模型在代码生成方面已取得显著进展，但生成代码的正确性仍然是一个主要挑战，尤其是对于复杂的编程任务。测试驱动的代码生成提供了一种有前景的解决方案，它利用自动生成的测试来指导代码生成与验证。然而，现有方法往往存在测试正确性不足、测试多样性有限以及测试信息利用不充分等问题。为解决这些局限性，我们提出了TCG——一个以测试为中心的代码生成框架，包含三个互补的组件：多样化测试生成，结合单元测试与基于属性的测试以提升行为覆盖率；可靠测试筛选，采用语法检查与基于执行的交叉验证来识别可靠的测试；以及以测试为中心的代码生成，将测试信息融入需求理解与代码验证……（原文摘要在此处截断）",
+    "tldr": "提出TCG框架，通过结合单元测试与基于属性的测试实现多样化测试生成、利用语法检查和执行式交叉验证筛选可靠测试，并将测试信息融入需求理解与代码验证全过程，从而提升大语言模型生成代码的正确性。",
+    "en_tdlr": "TCG is a test-centric code generation framework that improves LLM code correctness through diverse test generation (unit and property-based tests), reliable test curation (syntax checking and execution-based cross-validation), and integrating test information into requirement understanding and code verification."
 }

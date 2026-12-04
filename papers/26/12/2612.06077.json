@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.06077",
     "context": "Title: When to Stage? Optimal Contracts and Dynamic Project Organization\nAbstract: arXiv:2612.06077v1 Announce Type: new  Abstract: We study how a principal optimally manages a project over time when the agent's effort is unobservable and completion is uncertain. The principal can assign a direct route, in which the agent works directly toward completion, or a staged route, in which the agent must first deliver a verifiable intermediate milestone. A milestone is evidence of effort that can be rewarded with more time, but producing it may slow the project. We show that the optimal contract switches between the two routes at most twice. Initially, the principal may allow the agent to pursue completion directly. If completion fails to materialize, she may require an intermediate milestone. If this too fails to arrive, she drops the requirement and gives the agent a final opportunity to complete the project before an endogenously chosen deadline. The demand for milestones can thus be nonmonotonic over a project's life.",
     "path": "papers/26/12/2612.06077.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1144,
+    "translated_title": "何时分阶段？最优合同与动态项目组织",
+    "translated_abstract": "我们研究当代理人的努力不可观察且项目完成不确定时，委托人如何随时间最优地管理一个项目。委托人可以指派直接路线，即代理人直接朝着项目完成努力；也可以指派分阶段路线，即代理人必须首先交付一个可验证的中间里程碑。里程碑是努力的证据，可以通过给予更多时间来予以奖励，但产出里程碑可能会拖慢项目进度。我们证明最优合同在两种路线之间最多切换两次。起初，委托人可能允许代理人直接追求项目完成；如果完成迟迟未能实现，她可能转而要求一个中间里程碑；如果这一要求也未能达成，她将放弃该要求，并在一个内生选择的截止日期之前给代理人最后一次完成项目的机会。因此，对里程碑的需求在项目生命周期中可能是非单调的。",
+    "tldr": "该论文证明在代理人努力不可观察且完成时间不确定的动态委托代理框架下，最优合同在直接路线与分阶段路线之间最多切换两次，从而对中间里程碑的需求在项目生命周期中呈现非单调变化。",
+    "en_tdlr": "The paper shows that in a dynamic principal-agent setting with unobservable effort and uncertain completion, the optimal contract switches between direct and staged routes at most twice, making the demand for intermediate milestones nonmonotonic over the project's life."
 }
