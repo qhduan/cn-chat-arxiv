@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.06756",
     "context": "Title: CoEvo-RSI: A Recursive Self-Improvement Framework for Long-Horizon Model--Harness Co-Evolution\nAbstract: arXiv:2612.06756v1 Announce Type: new  Abstract: LLM-based agents now often couple a foundation model with an execution harness that determines what the model observes and how its actions are carried out. Recent work has begun enabling agents to self-improve their own harnesses. However, evolving the harness alone can create a growing mismatch between the model and its execution interface. Recursive co-evolution addresses this asymmetry by updating both components iteratively, yet existing approaches struggle over long horizons in that feeding every trajectory to both updates introduces excessive noise and can cause collapse, while hand-crafted attribution rules become misaligned as the system evolves and cause performance to saturate. We introduce CoEvo-RSI, a Recursive Self-Improvement framework proposed for long-horizon model--harness co-evolution. CoEvo-RSI scores each task for a receiving component based on the measured effect of the counterpart's latest update and a failure attri",
     "path": "papers/26/12/2612.06756.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1647,
+    "translated_title": "CoEvo-RSI：面向长时程模型-执行框架协同进化的递归自我改进框架",
+    "translated_abstract": "基于大语言模型的智能体如今通常将基础模型与执行框架（harness）相耦合，该框架决定了模型能观察到什么内容以及其动作如何被执行。近期的研究已开始让智能体能够自我改进其自身的执行框架。然而，仅对执行框架进行进化，会在模型与其执行接口之间造成不断扩大的不匹配。递归协同进化通过迭代地同时更新两个组件来解决这种不对称性，但现有方法在长时程场景中表现不佳：将每条轨迹都反馈给两个组件的更新会引入过多噪声并可能导致崩溃，而手工设计的归因规则会随着系统的进化而失去对齐，导致性能趋于饱和。我们提出了CoEvo-RSI，一个面向长时程模型-执行框架协同进化的递归自我改进框架。CoEvo-RSI基于对应组件最新更新的实测效果以及失败归因（摘要在此处截断）为接收组件对每个任务进行评分。",
+    "tldr": "提出CoEvo-RSI递归自我改进框架，通过基于任务评分与失败归因的选择性更新机制，实现基础模型与执行框架在长时程中的稳定协同进化，避免全轨迹反馈引入的噪声崩溃及手工归因规则随进化失配导致的性能饱和问题。",
+    "en_tdlr": "CoEvo-RSI is a recursive self-improvement framework that enables stable long-horizon co-evolution between foundation models and their execution harnesses by scoring tasks based on measured update effects and failure attribution, avoiding noise-induced collapse and performance saturation from misaligned hand-crafted rules."
 }

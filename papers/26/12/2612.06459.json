@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.06459",
     "context": "Title: Few-shot Task Learning via Compositional Concept Inference\nAbstract: arXiv:2612.06459v1 Announce Type: new  Abstract: Humans can learn new tasks from just a few demonstrations. Prior methods like behavior cloning struggle to replicate this ability because they imitate demonstrations without learning the underlying concepts, such as goals, positional relations, and constraints. To address this challenge, we propose COIN, an approach that solves novel tasks by inferring familiar concepts from contextual demonstrations then composing them. We implement this approach with a diffusion model, and show that it is effective at few-shot learning across diverse domains. On tasks including object rearrangement and goal-oriented navigation, COIN recombines previously seen concepts to solve novel tasks at inference time. On the LIBERO robotics benchmark, COIN achieves a 96.6% average success rate on LIBERO-90, matching pretrained policies such as $\\pi_0$ with roughly $7\\times$ fewer parameters. When fine-tuning on unseen tasks with limited demonstrations, COIN outpe",
     "path": "papers/26/12/2612.06459.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1131,
+    "translated_title": "通过组合式概念推理实现少样本任务学习",
+    "translated_abstract": "人类仅凭少量演示就能学会新任务。行为克隆等先前方法难以复制这种能力，因为它们只是模仿演示，而没有学习其背后的底层概念，例如目标、位置关系和约束。为应对这一挑战，我们提出了COIN，一种通过从上下文演示中推断熟悉概念并进行组合来解决新任务的方法。我们使用扩散模型实现了这一方法，并证明其在多样化领域的少样本学习中行之有效。在物体重排和目标导向导航等任务上，COIN能够在推理时重新组合先前见过的概念来解决新任务。在LIBERO机器人基准测试中，COIN在LIBERO-90上取得了96.6%的平均成功率，以大约少7倍的参数量媲美π0等预训练策略。在仅有少量演示对未见任务进行微调时，COIN的表现优于……",
+    "tldr": "COIN通过扩散模型从上下文演示中推断熟悉概念并将其组合来解决新任务，实现少样本任务学习，在LIBERO-90上以约7倍更少的参数量达到96.6%的成功率，媲美π0等预训练策略。",
+    "en_tdlr": "COIN uses a diffusion model to infer familiar concepts from contextual demonstrations and compose them to solve novel tasks, achieving few-shot task learning with a 96.6% success rate on LIBERO-90 using roughly 7× fewer parameters than pretrained policies like π0."
 }

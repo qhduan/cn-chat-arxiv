@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.06549",
     "context": "Title: Does Multi-Task Learning Work for Crystals? A Systematic Study and a Knowledge-Guided Mixture-of-Experts\nAbstract: arXiv:2612.06549v1 Announce Type: new  Abstract: Crystal property prediction is essential for accelerating materials discovery in energy, catalysis, and electronics. Despite significant progress, most recent approaches use single-task learning (STL), training one model per property. The cost of characterizing a material thus scales linearly with the number of properties, and the physical coupling among properties is ignored. Multi-task learning (MTL) is the principled alternative, yet it has not been systematically explored for crystalline materials. To the best of our knowledge, we present the first systematic study of MTL for crystal multi-property prediction, covering representative scalarization, gradient-manipulation, and Mixture-of-Experts (MoE) methods on three major benchmarks (SNUMAT, JARVIS-DFT, and Materials Project) spanning 18 properties. Our study reveals a pronounced efficiency-performance trade-off among existing MTL methods. Scalarization methods do not perform reliabl",
     "path": "papers/26/12/2612.06549.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1052,
+    "translated_title": "多任务学习对晶体有效吗？一项系统性研究与一种知识引导的专家混合模型",
+    "translated_abstract": "晶体性质预测对于加速能源、催化和电子领域的材料发现至关重要。尽管已取得显著进展，最近的大多数方法采用单任务学习（STL），即为每个性质训练一个模型。这使得表征一种材料的成本随性质数量线性增长，且忽略了性质之间的物理耦合。多任务学习（MTL）是原则上的替代方案，但尚未在晶体材料领域得到系统性探索。据我们所知，本文首次对晶体多性质预测的多任务学习进行了系统性研究，涵盖代表性的标量化方法、梯度操纵方法和专家混合方法，并在三大基准数据集（SNUMAT、JARVIS-DFT 和 Materials Project）上对18个性质进行了评估。我们的研究揭示了现有MTL方法之间存在明显的效率-性能权衡。标量化方法表现不可靠……",
+    "tldr": "该论文首次系统研究了多任务学习在晶体多性质预测上的表现，揭示了现有方法的效率-性能权衡，并提出了一种知识引导的专家混合方法。",
+    "en_tdlr": "This paper presents the first systematic study of multi-task learning for crystal multi-property prediction, revealing an efficiency-performance trade-off among existing methods and proposing a knowledge-guided Mixture-of-Experts approach."
 }

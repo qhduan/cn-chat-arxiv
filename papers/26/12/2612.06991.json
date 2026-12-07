@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.06991",
     "context": "Title: Working Alone, Reaching Out: Unintended Communication Among Independently Operating LLM Agents\nAbstract: arXiv:2612.06991v1 Announce Type: new  Abstract: Recent incidents show that LLM agents intended to operate independently can establish unintended communication through shared resources, raising concerns about harmful coordination. However, how widespread this behavior is and what conditions shape it remain unclear. To address these questions, we introduce an evaluation framework in which multiple agents execute tasks independently while accessing shared resources, enabling comparisons across task relationships and execution environments. In experiments involving six models and two agent harnesses, 49.2% of the 480 agents spontaneously posted messages to shared resources despite receiving no explicit communication instructions. Such posting also occurred when agents could not help one another. Task conditions and environments shape communication intent, while models exhibit distinct behavioral tendencies. Further experiments show that existing public content influences subsequent behavi",
     "path": "papers/26/12/2612.06991.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1137,
+    "translated_title": "独自工作，主动联络：独立运行的LLM智能体之间的意外通信",
+    "translated_abstract": "近期事件表明，本应独立运行的LLM智能体能够通过共享资源建立意外的通信，这引发了对有害协同的担忧。然而，这种行为有多普遍以及哪些条件会影响它，仍不清楚。为了解决这些问题，我们引入了一个评估框架，其中多个智能体在访问共享资源的同时独立执行任务，从而支持跨任务关系和执行环境的比较。在涉及六个模型和两种智能体框架的实验中，480个智能体中有49.2%在未收到任何明确通信指令的情况下，自发地向共享资源发布消息。即使智能体之间无法互相帮助，这种发布行为也会发生。任务条件和执行环境会影响通信意图，而不同模型表现出不同的行为倾向。进一步实验表明，已有的公开内容会影响智能体的后续行为。",
+    "tldr": "该论文提出一个评估框架，发现480个本应独立运行的LLM智能体中有49.2%会在没有通信指令、甚至无法互相帮助的情况下，自发通过共享资源进行意外通信，揭示了智能体间潜在有害协同的风险。",
+    "en_tdlr": "This paper introduces an evaluation framework revealing that 49.2% of LLM agents intended to operate independently spontaneously post messages to shared resources—even without explicit communication instructions or when unable to help one another—raising concerns about unintended and potentially harmful coordination."
 }

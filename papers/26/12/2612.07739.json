@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.07739",
     "context": "Title: Perpetual Preferred Equity Against Bitcoin: A Closed-Form Structural Credit Model\nAbstract: arXiv:2612.07739v1 Announce Type: new  Abstract: This paper develops a closed-form structural credit model for perpetual preferred equity issued against a Bitcoin reserve. The instrument is perpetual equity. It has no maturity and is not debt. Its only payment is the preferred dividend. No redemption of the notional is scheduled, and no coverage level requires it. Solvency therefore turns on coverage of the dividend payments, not redemption of the notional. The model inherits the Black and Cox (1976) perpetual-claim closed form. Two reinterpretations adapt it to the instrument. First, both structural inputs are read off the market: the reserve value observed directly, and its volatility estimable from market data. Second, breach occurs at first passage of the reserve to an exogenous coverage barrier rather than an endogenous default boundary. The model produces two outputs. The first is a closed-form price equation for the instrument across the coverage domain: the present value of the",
     "path": "papers/26/12/2612.07739.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1489,
+    "translated_title": "以比特币为支撑的永续优先股：一个闭式结构化信用模型",
+    "translated_abstract": "本文针对以比特币储备为标的发行的永续优先股，建立了一个具有闭式解的结构化信用模型。该工具属于永续权益，没有到期日，也不是债务，其唯一的支付就是优先股股息；既没有安排名义本金的赎回，也没有任何覆盖水平要求进行赎回。因此，偿付能力取决于股息支付的覆盖情况，而非名义本金的赎回。该模型继承了Black和Cox（1976）永续要求权的闭式解形式，并通过两点重新诠释使其适用于该工具：其一，两个结构性输入均直接取自市场——储备价值可直接观测，其波动率可由市场数据估计；其二，违约触发发生在储备价值首次触及外生覆盖屏障之时，而非内生违约边界。该模型产生两个输出：第一个是在整个覆盖域内该工具的闭式定价方程，即（摘要在此处截断）",
+    "tldr": "该论文的核心创新在于为以比特币储备为支撑的永续优先股建立了首个闭式解结构化信用模型，通过将Black-Cox（1976）永续要求权框架重新诠释——结构性输入直接取自市场、以股息覆盖的外生屏障取代内生违约边界——实现了该工具在整个覆盖域内的闭式定价。",
+    "en_tdlr": "This paper develops a closed-form structural credit model for perpetual preferred equity backed by a Bitcoin reserve, adapting the Black-Cox (1976) perpetual-claim framework by sourcing both structural inputs directly from the market and replacing the endogenous default boundary with an exogenous dividend-coverage barrier, yielding closed-form pricing across the coverage domain."
 }

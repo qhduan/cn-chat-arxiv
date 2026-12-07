@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.07682",
     "context": "Title: Loop2Vec: Depth-Recurrent LLMs as Reasoning Retrievers\nAbstract: arXiv:2612.07682v1 Announce Type: new  Abstract: LLM-based retrievers still struggle with reasoning-intensive retrieval. Recent embedders address this by generating a few continuous thinking tokens before forming the embedding, laying the reasoning out along the sequence. Depth-recurrent, or looped, LLMs add computation in depth: they apply a shared block of layers several times, refining the hidden state of every token with each pass. We ask whether this loop can serve as the reasoning computation of an embedding model. To answer it, we introduce Loop2Vec, which converts looped LLMs into retrievers with two recipes: contrastive training alone, and with added trace distillation, which distills reasoning traces into the loop passes following LaSER. Under contrastive conversion, all four looped LLMs become retrievers in the range of conventional LLM-based ones, and on the three pretrained to recur, the loop survives conversion and contributes a large share of the score. On two of them (O",
     "path": "papers/26/12/2612.07682.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1336,
+    "translated_title": "Loop2Vec：将深度循环大语言模型作为推理检索器",
+    "translated_abstract": "基于大语言模型的检索器在推理密集型检索任务上仍然表现不佳。近期的嵌入模型通过在形成嵌入之前生成少量连续的思考标记来解决这个问题，将推理过程沿着序列展开。深度循环（looped）大语言模型则是在深度维度上增加计算：它们多次应用同一个共享的层块，每次传递都会细化每个标记的隐藏状态。我们探讨这种循环能否充当嵌入模型的推理计算。为回答这个问题，我们提出了Loop2Vec，它通过两种方案将循环大语言模型转换为检索器：仅使用对比训练，或在遵循LaSER的基础上增加轨迹蒸馏（trace distillation），将推理轨迹蒸馏到循环的各次传递中。在对比转换下，所有四个循环大语言模型都成为与传统基于大语言模型的检索器性能相当的检索器；而在三个预训练为循环结构的模型上，循环在转换后得以保留，并对得分贡献了很大一部分。在其中两个模型上（O",
+    "tldr": "Loop2Vec提出通过对比训练和轨迹蒸馏两种方案将深度循环大语言模型转换为推理检索器，证明循环计算可作为嵌入模型的推理机制，并达到与传统LLM检索器相当的性能。",
+    "en_tdlr": "Loop2Vec converts depth-recurrent (looped) LLMs into reasoning retrievers via contrastive training and trace distillation, demonstrating that loop computation can serve as an embedding model's reasoning mechanism and match conventional LLM-based retrievers."
 }

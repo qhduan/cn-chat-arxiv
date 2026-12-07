@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.06564",
     "context": "Title: Bayesian Models for Clinical Decisions over Multi-Modal Data in Oncology\nAbstract: arXiv:2612.06564v1 Announce Type: new  Abstract: Large language models (LLMs) are increasingly evaluated as clinical reasoners, but studies comparing them with Bayesian decision models and domain-specific foundation models are lacking. We propose BRYCE, a small Bayesian network that integrates multimodal clinical modalities through modality-specific foundation models. We compare BRYCE with MedGemma in an agentic setup, where they are evaluated on two costly decisions in oncology: adjuvant pembrolizumab after surgery for clear-cell renal cell carcinoma (ccRCC), and standard or short-course chemoradiation for glioblastoma (GBM). They start from clinical parameters (e.g., stage/grade) and CT/MRI imaging where available, and decide whether further modalities are worth their price to improve prediction performance: virtual RNA, predicted from a digitized pathology slide (USD~25), or sequenced RNA (USD~1,500). Both agents receive the same evidence, harms and prices. Across all combinations o",
     "path": "papers/26/12/2612.06564.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1379,
+    "translated_title": "面向肿瘤学多模态数据临床决策的贝叶斯模型",
+    "translated_abstract": "大型语言模型（LLM）正日益被作为临床推理者进行评估，但将它们与贝叶斯决策模型及领域专用基础模型进行比较的研究仍然缺乏。我们提出了BRYCE，这是一个小型贝叶斯网络，通过模态专用基础模型整合多模态临床数据。我们在智能体（agentic）设置下将BRYCE与MedGemma进行比较，评估它们在肿瘤学中两项高成本决策上的表现：透明细胞肾细胞癌（ccRCC）术后的辅助帕博利珠单抗治疗，以及胶质母细胞瘤（GBM）的标准疗程或短疗程放化疗。两者从临床参数（如分期/分级）以及在有条件时的CT/MRI影像出发，并自行判断是否值得为获取进一步的模态数据支付价格以提升预测性能：从数字化病理切片预测的虚拟RNA（约25美元），或测序RNA（1500美元）。两个智能体接收相同的证据、伤害信息和价格信息。在所有组合中……",
+    "tldr": "本文提出小型贝叶斯网络BRYCE，通过模态专用基础模型整合多模态临床数据，并在肿瘤学两项高成本治疗决策上与MedGemma智能体对比，评估是否值得为昂贵的分子模态数据（如测序RNA）付费以提升预测性能。",
+    "en_tdlr": "We propose BRYCE, a small Bayesian network integrating multimodal clinical data via modality-specific foundation models, and compare it with MedGemma in an agentic setup on two costly oncology decisions, examining whether pricier molecular modalities are worth their price to improve prediction performance."
 }

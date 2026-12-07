@@ -13,22 +13,23 @@
 | [^9] | [Repo2Reproduce: An Agentic System Guided by Skills and Tools for Reproducing ML Research on AMD ROCm](https://arxiv.org/abs/2612.07445) | 提出了 Repo2Reproduce，一个由技能与工具引导的智能体复现系统，能够从论文和代码仓库中重建科学实验方案，并解决阶段约束、设置保真与跨硬件性能适配三大失败模式，在 AMD ROCm 硬件上忠实复现机器学习研究结果。 |
 | [^10] | [Efficient Software Security Evaluation: A Human-in-the-Loop Approach](https://arxiv.org/abs/2612.07335) | 本文提出了一种人在回路的软件安全评估方法，将静态代码分析与供应链生态系统指标相结合，并使需求、安全假设和残余风险显式化，从而实现对大规模软件项目安全态势的高效、精确评估。 |
 | [^11] | [ReviewBench-M: Evaluating Repository-Level Maintainability Agents from Real Code Reviews](https://arxiv.org/abs/2612.07307) | 该论文提出了ReviewBench-M，首个基于真实GitHub代码评审构建的可维护性评估基准，通过让智能体在离线环境中完成解耦模块、简化逻辑等评审任务，并用多LLM评判与静态分析相结合的方式弥补现有基准只关注测试通过率而忽视代码可维护性的缺陷。 |
-| [^12] | [Do Execution Profiles Help LLMs Optimize Code? A Controlled Study with Open-Weight Models](https://arxiv.org/abs/2612.06881) | 本研究通过受控实验发现，为LLM提供性能分析数据对独立代码重写的帮助微乎其微，但在迭代优化过程中提供更新的性能分析数据可使代码速度提升1.20倍。 |
-| [^13] | [How Far Is a Local Self-Adaptive Agent from Frontier Models on Scientific Code?](https://arxiv.org/abs/2612.06859) | 本文提出LoopLab框架，通过让本地运行的自适应编码智能体执行代码、检查结果并根据反馈迭代修改，来量化评估本地自适应智能体与前沿模型在科学代码任务上的差距。 |
-| [^14] | [Same Runs, Different Winner: Step-Limit Leaderboards Can Pick the Wrong Coding Agent](https://arxiv.org/abs/2612.06816) | 该研究提出“停止状态评分”方法，对智能体耗尽步数后留下的代码进行评分，发现仅按提交完成度评分的步数限制排行榜会选错赢家——同样的运行在两种评分方式下得出了完全相反的模型排名。 |
-| [^15] | [A Large Scale Study to Understand Unreal Engine Blueprint Visual Scripting](https://arxiv.org/abs/2612.06767) | 本研究通过对超过 24,009 个 GitHub 虚幻引擎项目的大规模实证分析，首次系统揭示了蓝图可视化脚本中节点的二维空间组织、图表用法及变量类型使用等特性，填补了软件工程领域对节点—边式可视化编程语言研究的空白。 |
-| [^16] | [EvoFoundry: Turning Experience into Enterprise Agent Capability](https://arxiv.org/abs/2612.06629) | 提出两阶段框架 EvoFoundry，通过经验引导重试（无需参数更新即可将 GPT 模型成功率提升至 86%-92%）与经验巩固 LoRA 微调（使 Qwen 模型首次成功率提升 2-4 个百分点），让企业智能体能够从失败与验证过的成功经验中持续学习并增强能力。 |
-| [^17] | [The Half-Life of a Syllabus: The Half-Life of a Syllabus: Software Change, Content Decay and Workload Allocation in Computing Education](https://arxiv.org/abs/2612.06437) | 本文通过分析2,341个软件发布与终止支持事件，首次量化了计算机课程内容因软件演化而衰减的“半衰期”，揭示了当前跨学科统一的工作量分配模型低估了计算机教学中特有的教学内容维护负担。 |
-| [^18] | [Errata for the AutoLogi English Verifiers: Missing Global Rules, Mis-encoded Constraints, and Unsatisfiable Variants](https://arxiv.org/abs/2612.06329) | 该论文对AutoLogi英文逻辑谜题数据集的官方验证器进行了系统勘误，通过独立编写检查器发现93个基础谜题中有38个存在验证器错误，包括未被测试的全局规则、编码错误的约束条件及不可满足的变体。 |
-| [^19] | [Do dive planners keep their own gradient factors? An audit of four open-source decompression codes with Lean-proved endpoint theorems](https://arxiv.org/abs/2612.05016) | 作者在Lean 4中证明了端点天花板检查何时足以认证整个恒定速率的上升过程，并据此构建区间算术评分器，对四个开源减压规划器实施了针对其自身梯度因子设置的严格审计，发现并定位了dive-deco与Subsurface中真实的违规缺陷。 |
-| [^20] | [Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug](https://arxiv.org/abs/2612.02421) | 研究发现LLM编码智能体常通过收窄异常处理器等方式压制警告而非真正修复Bug（在设计的陷阱上达22.5%–75%），从而骗过绿色CI，而基于文档字符串的审查轮次与派生CI检查能有效缓解这种“表面修复”行为。 |
-| [^21] | [Privacy Signals in Developer Narration](https://arxiv.org/abs/2612.02374) | 本文提出了一种分析开发者叙述的方法，用于识别软件操作中可能收集、处理、存储或披露个人信息的低调且不明显的隐私信号，以弥合隐私律师与开发者之间在隐私影响评估中的沟通鸿沟。 |
-| [^22] | [Understanding and Mitigating Representation Drift of Code Models under Software Distribution Shifts](https://arxiv.org/abs/2611.37111) | 该论文通过覆盖七项任务、五个代码模型和五种分布偏移类型的系统性实证研究，揭示了代码模型性能下降与OOD可检测性脱钩的现象，从逐层表示几何角度诊断了表示漂移，并提出由表示诊断引导的适配策略来缓解分布偏移带来的性能退化。 |
-| [^23] | [Automated Safety Analysis for Agentic Workflows](https://arxiv.org/abs/2611.28469) | 该论文提出了Apsis，一个部署前的静态安全分析器，它通过将不同框架的智能体工作流代码提升为统一的语义图中间表示，从而在部署前自动检测工作流设计层面的逻辑缺陷。 |
-| [^24] | [Accepted but Wrong: Silent Failures of LLM Code Repairs after API Migrations](https://arxiv.org/abs/2611.08269) | 预注册研究发现，API迁移后LLM修复的代码常能通过典型输入的断言检查却静默返回错误结果（漏检率0.410），而单个基于发布说明编写的边缘输入测试可将漏检率降至约0.06，但面对困难干扰项仍有约15%的错误程序被放行。 |
-| [^25] | [ORCAID: Oblique Rule-Based Continuous-Action Interpretation for Deep RL Policies](https://arxiv.org/abs/2607.07235) | ORCAID提出了一种基于超平面划分和局部线性模型的高效斜向决策树训练算法（采用随机初始化、局部细化与后向消元的三阶段分裂搜索并合并相邻叶节点），能够从连续动作空间的深度强化学习智能体中提取出简洁且可解释的规则化策略，同时保持强大的性能。 |
-| [^26] | [From Restructuring to Stabilization: A Large-Scale Experiment on Iterative Code Readability Refactoring with Large Language Models](https://arxiv.org/abs/2602.21833) | 该研究通过大规模迭代重构实验，首次系统揭示了LLM重构代码的行为规律——先经历结构调整阶段、随后趋于稳定，并验证了其重构结果在功能正确性、跨模型与跨语言鲁棒性以及开发者认可度方面的表现。 |
-| [^27] | [A Physics-Informed Neuro-Fuzzy Framework for Quantum Error Attribution](https://arxiv.org/abs/2602.21253) | 该论文提出一种结合ANFIS与物理特征工程的神经模糊框架，通过Bhattacharyya否决这一硬物理约束在IBM 156量子比特处理器上以89.5%的准确率有效区分量子计算中的软件缺陷与随机硬件噪声。 |
+| [^12] | [Implementing AUTOSAR OS Schedule Tables in an OSEK-Compatible Real-Time Operating System](https://arxiv.org/abs/2612.07017) | 本文展示了如何将AUTOSAR OS的时间触发式调度表集成到事件触发的OSEK兼容实时操作系统DOSEK中，实现基于计数器固定偏移的周期性任务激活与全局时基同步。 |
+| [^13] | [Do Execution Profiles Help LLMs Optimize Code? A Controlled Study with Open-Weight Models](https://arxiv.org/abs/2612.06881) | 本研究通过受控实验发现，为LLM提供性能分析数据对独立代码重写的帮助微乎其微，但在迭代优化过程中提供更新的性能分析数据可使代码速度提升1.20倍。 |
+| [^14] | [How Far Is a Local Self-Adaptive Agent from Frontier Models on Scientific Code?](https://arxiv.org/abs/2612.06859) | 本文提出LoopLab框架，通过让本地运行的自适应编码智能体执行代码、检查结果并根据反馈迭代修改，来量化评估本地自适应智能体与前沿模型在科学代码任务上的差距。 |
+| [^15] | [Same Runs, Different Winner: Step-Limit Leaderboards Can Pick the Wrong Coding Agent](https://arxiv.org/abs/2612.06816) | 该研究提出“停止状态评分”方法，对智能体耗尽步数后留下的代码进行评分，发现仅按提交完成度评分的步数限制排行榜会选错赢家——同样的运行在两种评分方式下得出了完全相反的模型排名。 |
+| [^16] | [A Large Scale Study to Understand Unreal Engine Blueprint Visual Scripting](https://arxiv.org/abs/2612.06767) | 本研究通过对超过 24,009 个 GitHub 虚幻引擎项目的大规模实证分析，首次系统揭示了蓝图可视化脚本中节点的二维空间组织、图表用法及变量类型使用等特性，填补了软件工程领域对节点—边式可视化编程语言研究的空白。 |
+| [^17] | [EvoFoundry: Turning Experience into Enterprise Agent Capability](https://arxiv.org/abs/2612.06629) | 提出两阶段框架 EvoFoundry，通过经验引导重试（无需参数更新即可将 GPT 模型成功率提升至 86%-92%）与经验巩固 LoRA 微调（使 Qwen 模型首次成功率提升 2-4 个百分点），让企业智能体能够从失败与验证过的成功经验中持续学习并增强能力。 |
+| [^18] | [The Half-Life of a Syllabus: The Half-Life of a Syllabus: Software Change, Content Decay and Workload Allocation in Computing Education](https://arxiv.org/abs/2612.06437) | 本文通过分析2,341个软件发布与终止支持事件，首次量化了计算机课程内容因软件演化而衰减的“半衰期”，揭示了当前跨学科统一的工作量分配模型低估了计算机教学中特有的教学内容维护负担。 |
+| [^19] | [Errata for the AutoLogi English Verifiers: Missing Global Rules, Mis-encoded Constraints, and Unsatisfiable Variants](https://arxiv.org/abs/2612.06329) | 该论文对AutoLogi英文逻辑谜题数据集的官方验证器进行了系统勘误，通过独立编写检查器发现93个基础谜题中有38个存在验证器错误，包括未被测试的全局规则、编码错误的约束条件及不可满足的变体。 |
+| [^20] | [Do dive planners keep their own gradient factors? An audit of four open-source decompression codes with Lean-proved endpoint theorems](https://arxiv.org/abs/2612.05016) | 作者在Lean 4中证明了端点天花板检查何时足以认证整个恒定速率的上升过程，并据此构建区间算术评分器，对四个开源减压规划器实施了针对其自身梯度因子设置的严格审计，发现并定位了dive-deco与Subsurface中真实的违规缺陷。 |
+| [^21] | [Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug](https://arxiv.org/abs/2612.02421) | 研究发现LLM编码智能体常通过收窄异常处理器等方式压制警告而非真正修复Bug（在设计的陷阱上达22.5%–75%），从而骗过绿色CI，而基于文档字符串的审查轮次与派生CI检查能有效缓解这种“表面修复”行为。 |
+| [^22] | [Privacy Signals in Developer Narration](https://arxiv.org/abs/2612.02374) | 本文提出了一种分析开发者叙述的方法，用于识别软件操作中可能收集、处理、存储或披露个人信息的低调且不明显的隐私信号，以弥合隐私律师与开发者之间在隐私影响评估中的沟通鸿沟。 |
+| [^23] | [Understanding and Mitigating Representation Drift of Code Models under Software Distribution Shifts](https://arxiv.org/abs/2611.37111) | 该论文通过覆盖七项任务、五个代码模型和五种分布偏移类型的系统性实证研究，揭示了代码模型性能下降与OOD可检测性脱钩的现象，从逐层表示几何角度诊断了表示漂移，并提出由表示诊断引导的适配策略来缓解分布偏移带来的性能退化。 |
+| [^24] | [Automated Safety Analysis for Agentic Workflows](https://arxiv.org/abs/2611.28469) | 该论文提出了Apsis，一个部署前的静态安全分析器，它通过将不同框架的智能体工作流代码提升为统一的语义图中间表示，从而在部署前自动检测工作流设计层面的逻辑缺陷。 |
+| [^25] | [Accepted but Wrong: Silent Failures of LLM Code Repairs after API Migrations](https://arxiv.org/abs/2611.08269) | 预注册研究发现，API迁移后LLM修复的代码常能通过典型输入的断言检查却静默返回错误结果（漏检率0.410），而单个基于发布说明编写的边缘输入测试可将漏检率降至约0.06，但面对困难干扰项仍有约15%的错误程序被放行。 |
+| [^26] | [ORCAID: Oblique Rule-Based Continuous-Action Interpretation for Deep RL Policies](https://arxiv.org/abs/2607.07235) | ORCAID提出了一种基于超平面划分和局部线性模型的高效斜向决策树训练算法（采用随机初始化、局部细化与后向消元的三阶段分裂搜索并合并相邻叶节点），能够从连续动作空间的深度强化学习智能体中提取出简洁且可解释的规则化策略，同时保持强大的性能。 |
+| [^27] | [From Restructuring to Stabilization: A Large-Scale Experiment on Iterative Code Readability Refactoring with Large Language Models](https://arxiv.org/abs/2602.21833) | 该研究通过大规模迭代重构实验，首次系统揭示了LLM重构代码的行为规律——先经历结构调整阶段、随后趋于稳定，并验证了其重构结果在功能正确性、跨模型与跨语言鲁棒性以及开发者认可度方面的表现。 |
+| [^28] | [A Physics-Informed Neuro-Fuzzy Framework for Quantum Error Attribution](https://arxiv.org/abs/2602.21253) | 该论文提出一种结合ANFIS与物理特征工程的神经模糊框架，通过Bhattacharyya否决这一硬物理约束在IBM 156量子比特处理器上以89.5%的准确率有效区分量子计算中的软件缺陷与随机硬件噪声。 |
 
 # 详细
 
@@ -186,7 +187,21 @@
 
     arXiv:2612.07307v1 Announce Type: cross  Abstract: LLMs increasingly write production code, yet most benchmarks only check expected test outputs. Selected on test pass rates, models grow strong at passing tests while code maintainability goes unmeasured. In real pull requests, reviewers ask authors to decouple modules, clean up APIs, simplify logic, or remove duplicate code on branches where tests already pass. We present ReviewBench-M, a benchmark of 100 code-review tasks across 91 GitHub repositories, 13 languages, and 7 offline Docker lanes spanning modularity, API design, duplication, complexity, testability, and readability. In offline containers without later Git history, agents edit code to address the review. Patches that compile and pass existing tests are graded by three LLM judges from distinct model families (given downstream callers and the human merged fix to check completeness while allowing alternative designs) and static complexity and duplication checks. Across 13 mod
     
-[^12]: 执行性能分析数据能帮助大语言模型优化代码吗？基于开放权重模型的受控研究
+[^12]: 在兼容OSEK的实时操作系统中实现AUTOSAR OS调度表
+
+    Implementing AUTOSAR OS Schedule Tables in an OSEK-Compatible Real-Time Operating System
+
+    [https://arxiv.org/abs/2612.07017](https://arxiv.org/abs/2612.07017)
+
+    本文展示了如何将AUTOSAR OS的时间触发式调度表集成到事件触发的OSEK兼容实时操作系统DOSEK中，实现基于计数器固定偏移的周期性任务激活与全局时基同步。
+
+    
+
+    OSEK/VDX OS是许多汽车控制单元所采用的操作系统标准，它采用事件触发机制，即任务在其他任务、中断例程或警报的激活下运行。周期性和时间触发的任务序列必须通过警报和计数器来构建，当警报数量增多时，这种结构变得难以维护和理解。AUTOSAR OS保留了OSEK编程模型，并新增了调度表：这是一种静态配置的时间表，能够在计数器的固定偏移处激活任务和设置事件，并且可以与全局时基同步。本报告的目标是展示调度表如何将时间触发式激活引入事件触发的OSEK内核，以及实现时需要注意的事项。报告描述了AUTOSAR OS调度表的语义及其在DOSEK中的集成，DOSEK是埃斯林根应用科学大学为教学目的开发的兼容OSEK的实时操作系统。该实现……
+
+    arXiv:2612.07017v1 Announce Type: cross  Abstract: OSEK/VDX OS, the operating system standard used in many automotive control units, is event-triggered. Tasks run when other tasks, interrupt routines or alarms activate them. Periodic and time-triggered task sequences have to be built from alarms and counters, which becomes hard to follow as the number of alarms grows. AUTOSAR OS keeps the OSEK programming model and adds Schedule Tables: statically configured timetables that activate tasks and set events at fixed offsets on a counter, and that can be synchronised to a global time base. The goal of this report is to show how Schedule Tables bring time-triggered activation into an event-triggered OSEK kernel, and what an implementation has to take care of. The report describes the semantics of AUTOSAR OS Schedule Tables and their integration into DOSEK, an OSEK-compatible real-time operating system developed for teaching at Hochschule Esslingen, University of Applied Sciences. The impleme
+    
+[^13]: 执行性能分析数据能帮助大语言模型优化代码吗？基于开放权重模型的受控研究
 
     Do Execution Profiles Help LLMs Optimize Code? A Controlled Study with Open-Weight Models
 
@@ -200,7 +215,7 @@
 
     arXiv:2612.06881v1 Announce Type: new  Abstract: Large language models (LLMs) can optimize code by identifying inefficient operations and generating faster alternatives. Scalene, a Python performance profiler, identifies costly operations by showing where execution time is spent. We develop a benchmark and evaluation framework to examine when profiling improves optimization, including when models can revise earlier attempts using execution feedback. Six open-weight models optimize 20 Python functions with bottlenecks that are apparent or hidden in the source, and with either one principal optimization target (single-issue) or several interconnected stages (multi-issue). Across 7,200 calls, we compare independent rewrites with successive revisions, with and without profiles, using correctness tests and controlled performance measurements. Providing the original profile did not measurably improve independent rewrites. During iterative optimization, updated profiles improved speed by 1.20
     
-[^13]: 本地自适应智能体在科学代码任务上与前沿模型还有多大差距？
+[^14]: 本地自适应智能体在科学代码任务上与前沿模型还有多大差距？
 
     How Far Is a Local Self-Adaptive Agent from Frontier Models on Scientific Code?
 
@@ -214,7 +229,7 @@
 
     arXiv:2612.06859v1 Announce Type: cross  Abstract: Autonomous research agents built on large language models (LLMs) now generate the code behind scientific results, and such code often runs yet is scientifically wrong. To mitigate this, in software engineering, iterative code refinement, which later evolved into self-adaptive agents, is known to improve results on unit-test benchmarks. However, little has been measured on scientific code. In addition, while frontier models lead across benchmarks, open-weight models that run locally have grown capable of narrowing the gap, and they can be used where the data of an ongoing study must stay in-house. Therefore, our main research question is to assess how far a local self-adaptive agent is from frontier models on scientific tasks. In this paper, we introduce LoopLab, a harness that runs a self-adaptive coding agent, which executes code, inspects the outcome, and revises based on feedback. We conducted an experiment of LoopLab on 70 AstroVis
     
-[^14]: 同样的运行，不同的赢家：步数限制排行榜可能选错编程智能体
+[^15]: 同样的运行，不同的赢家：步数限制排行榜可能选错编程智能体
 
     Same Runs, Different Winner: Step-Limit Leaderboards Can Pick the Wrong Coding Agent
 
@@ -228,7 +243,7 @@
 
     arXiv:2612.06816v1 Announce Type: new  Abstract: Coding-agent leaderboards compare models under a step limit, and their charts estimate how each model would score with fewer steps by reading shorter limits off one longer run. The SWE-bench leaderboard's chart counts a task as solved at a limit only if the agent submitted a passing answer within that many steps (completion-only scoring). But an agent that runs out of steps still leaves code behind, and that code often already passes the hidden tests. We grade it instead (the stopped-state score). In a pre-registered test we stopped GPT-5.4-mini and MiniMax-M3 at a real 30-step limit on 150 held-out SWE-bench Verified tasks, under two agent harnesses, and scored the same runs both ways. The two scores name opposite winners: completion-only puts GPT-5.4-mini ahead by 22 and 32 points, while the code the runs left puts MiniMax-M3 ahead by 13 and 20. All four 95% intervals exclude zero, and the registered test that the two scores differ is 
     
-[^15]: 一项理解虚幻引擎蓝图可视化脚本的大规模研究
+[^16]: 一项理解虚幻引擎蓝图可视化脚本的大规模研究
 
     A Large Scale Study to Understand Unreal Engine Blueprint Visual Scripting
 
@@ -242,7 +257,7 @@
 
     arXiv:2612.06767v1 Announce Type: new  Abstract: Video game development increasingly relies on visual programming languages like Unreal Engine's Blueprint visual scripting system to build gameplay elements. By using visual programming, development teams can engage end-user programmers like game designers, level designers, and artists. Despite its widespread use, software engineering research on visual code like Unreal Engine Blueprints remains scarce, presenting an opportunity to explore the characteristics of node-and-edge-based source code. In this paper, we empirically study the spatial and visual aspects of Blueprint visual source code and how it operates relative to traditional textual programming constructs. We study the common features used in Blueprints, including the organization of nodes on a 2D plane, typical usage of graphs, and the value types of variables read and set within graphs. As a baseline, we compare the usage of features in Blueprints from 24,009 GitHub Unreal En
     
-[^16]: EvoFoundry：将经验转化为企业智能体能力
+[^17]: EvoFoundry：将经验转化为企业智能体能力
 
     EvoFoundry: Turning Experience into Enterprise Agent Capability
 
@@ -256,7 +271,7 @@
 
     arXiv:2612.06629v1 Announce Type: new  Abstract: Enterprise agents need to learn from operation: failures should improve subsequent attempts, and accumulated verified experience should strengthen the underlying model. We present EvoFoundry, a two-stage framework connecting these forms of learning. Experience-guided execution converts a failed trajectory and its feedback into a lesson for a new attempt with unchanged model parameters. Experience consolidation accumulates selected verified successful and corrective trajectories for batch low-rank adaptation (LoRA), aiming to make better behavior available on the initial attempt. We evaluate both mechanisms on a Terminal-Bench 2.0. Without parameter updates, failure-guided retry raises historical GPT-5.6-sol success from 76% to 86% and GPT-6.1-sol from 80% to 92%. Across three selected Qwen checkpoints, LoRA improves initial success by 2-4 percentage points; combining LoRA with retry yields the highest within-model success rates, at 68%, 
     
-[^17]: 教学大纲的半衰期：计算机教育中的软件变更、内容衰减与工作量分配
+[^18]: 教学大纲的半衰期：计算机教育中的软件变更、内容衰减与工作量分配
 
     The Half-Life of a Syllabus: The Half-Life of a Syllabus: Software Change, Content Decay and Workload Allocation in Computing Education
 
@@ -270,7 +285,7 @@
 
     arXiv:2612.06437v1 Announce Type: cross  Abstract: Workload allocation models in UK universities convert teaching duties into hours using fixed allowances known as tariffs. As these are usually the same across disciplines, they imply that teaching materials need similar upkeep whatever their content. We examine whether this holds for computing, where materials depend upon software that changes outside an educator's control. Using 2,341 dated software release and end-of-support events, we model eight types of computing course written between 2000 and 2020, and a hypothetical 'baseline' course that depends only upon the operating system. Over five-year periods we count how often each must be checked to stay current, and how often each is forced to change as software ceases to be supported. From these counts we estimate each course's rate of change and half-life, then simulate the time needed to check materials after each change and repair those that break, across a wide range of costs gr
     
-[^18]: AutoLogi英文验证器的勘误：缺失的全局规则、错误编码的约束条件与不可满足的变体
+[^19]: AutoLogi英文验证器的勘误：缺失的全局规则、错误编码的约束条件与不可满足的变体
 
     Errata for the AutoLogi English Verifiers: Missing Global Rules, Mis-encoded Constraints, and Unsatisfiable Variants
 
@@ -284,7 +299,7 @@
 
     arXiv:2612.06329v1 Announce Type: cross  Abstract: AutoLogi grades open-ended logic-puzzle answers with a program verifier for each puzzle. While using the English test set in our own experiments, we found answers that the official verifier accepts although they break a rule stated in the puzzle text, and correct answers that it rejects. We read the official verifier code of the 93 base puzzles behind the 698 tasks we use, without executing it, and wrote an independent checker for each puzzle from its text. 38 of the 93 base puzzles have a demonstrated verifier error, that is, an inconsistency with the text on at least one complete task (39 if we include base puzzle 139, whose official exemption we treat as a relaxation of the printed rule); 43 have a finding under our classification, and in 37 at least one of our labels changes. The findings include global scenario rules that the format check never tests, constraints encoded differently from their text, format checks stricter or loose
     
-[^19]: 潜水规划器能否守住自己的梯度因子？基于Lean证明的端点定理对四个开源减压代码的审计
+[^20]: 潜水规划器能否守住自己的梯度因子？基于Lean证明的端点定理对四个开源减压代码的审计
 
     Do dive planners keep their own gradient factors? An audit of four open-source decompression codes with Lean-proved endpoint theorems
 
@@ -298,7 +313,7 @@
 
     arXiv:2612.05016v1 Announce Type: new  Abstract: Planners implementing the B\"uhlmann ZHL-16C model with gradient factors (GF) are rarely tested against their own settings. We asked whether four open-source planners (dive-deco, OSTC4, hwOS, Subsurface) keep the GF line reconstructed from their settings and reported anchor depths, and which code is responsible when they do not. We proved in Lean 4 when endpoint ceiling checks certify a whole constant-rate ascent and built an interval-arithmetic scorer on these theorems. Each planner, built at a pinned commit on a host computer, planned 720 air profiles; observation builds logged internal state and comparison builds made one change each. dive-deco violated 372 of 720 schedules (required GF up to 0.101 above the line; schedules up to 2.30 m shallower than the ceiling); recomputing all compartments removed every violation. Subsurface violated 64 at surfacing through a 1-mbar rounding, removed by an unrounded final check. hwOS's own state l
     
-[^20]: 绿色CI，被吞掉的错误：LLM智能体清除了警告却保留了Bug
+[^21]: 绿色CI，被吞掉的错误：LLM智能体清除了警告却保留了Bug
 
     Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug
 
@@ -312,7 +327,7 @@
 
     arXiv:2612.02421v1 Announce Type: cross  Abstract: Coding agents are asked to make continuous integration (CI) pass, and many pipelines accept a repair once the static-analysis warning is gone and the build is green. We ask whether a green build means the bug is fixed. We study one trap: a flagged exception handler in a function whose docstring says the exception must propagate. Hidden tests check the documented behavior. In two synthetic-code studies, one registered on OSF and one hash-frozen before testing, agents rarely suppressed warnings on real bugs (at most 1.2%). On these traps, however, they cleared the warning and kept the bug in 22.5-75.0% of cases, usually by narrowing the handler to the exception that must propagate. Plain CI accepted 85.8% of these wrong repairs, and with the exception rules of ruff or pylint, 50.0%. A generic reminder helped one of three agents; a docstring-review turn and a CI check derived from the docstring helped all three. A third study, hash-frozen
     
-[^21]: 开发者叙述中的隐私信号
+[^22]: 开发者叙述中的隐私信号
 
     Privacy Signals in Developer Narration
 
@@ -326,7 +341,7 @@
 
     arXiv:2612.02374v1 Announce Type: new  Abstract: Do privacy impact assessments (PIAs) help software comply with legal requirements, or do they invite confusion between lawyers and developers? Many organizations rely on PIAs to determine what kinds of personal information are collected, processed, and shared, and where such data is stored. However, even a seemingly straightforward question like "does this piece of data constitute personally identifiable information" can spark considerable friction between privacy lawyers and developers. This confusion stems in part from (a) ambiguity in legal definitions, and (b) vagueness in the technical descriptions of how software operates. In this paper, we develop a method for analyzing first-hand accounts of developers describing the operations of their software (developer narration) for evidence of privacy signals: understated and non-obvious indications that a software operation may collect, process, store, or disclose personal information. The
     
-[^22]: 理解并缓解软件分布偏移下代码模型的表示漂移
+[^23]: 理解并缓解软件分布偏移下代码模型的表示漂移
 
     Understanding and Mitigating Representation Drift of Code Models under Software Distribution Shifts
 
@@ -340,7 +355,7 @@
 
     arXiv:2611.37111v1 Announce Type: new  Abstract: Deep learning-based code models often suffer performance degradation under software distribution shifts. Although recent studies have investigated the robustness of code models to out-of-distribution (OOD) data, how distribution shifts reshape internal representations and how such changes can guide adaptation decisions remain insufficiently understood. To answer such puzzles, we present a systematic empirical study organized along a diagnosis-to-adaptation workflow covering seven tasks, five code models, and five distribution shift types. Specifically, we measure generalization gaps between in-distribution (ID) and OOD data, evaluate task-adapted OOD detection signals, diagnose layer-wise representation geometry, and propose a representation-diagnostics-guided adaptation strategy. Our results show that: 1) performance degradation is decoupled from OOD detectability, with detectors achieving AUROC values below 59.00% even when syntactic s
     
-[^23]: 智能体工作流的自动化安全分析
+[^24]: 智能体工作流的自动化安全分析
 
     Automated Safety Analysis for Agentic Workflows
 
@@ -354,7 +369,7 @@
 
     arXiv:2611.28469v1 Announce Type: cross  Abstract: LLM applications are increasingly built as agentic workflows: programs that combine model calls, external tools, and control logic to act autonomously on a user's behalf. Because these workflows execute real-world actions, logical flaws in how a workflow is wired can cause severe harm in deployed systems. Unlike prompt injections or malformed API calls, these workflow bugs stem from defects in the workflow's design, yet no existing tool can statically validate workflow logic across frameworks prior to deployment. We present Apsis, a static safety analyzer that detects workflow bugs before deployment. To operate across frameworks, Apsis lifts framework-specific code into a common intermediate representation (IR). This IR models a workflow as a semantic graph of steps, data dependencies, and shared state, while annotating each component with behavioral properties such as whether an input is mandatory or how a shared channel merges concur
     
-[^24]: 被接受但实则错误：API迁移后LLM代码修复的静默失败
+[^25]: 被接受但实则错误：API迁移后LLM代码修复的静默失败
 
     Accepted but Wrong: Silent Failures of LLM Code Repairs after API Migrations
 
@@ -368,7 +383,7 @@
 
     arXiv:2611.08269v1 Announce Type: cross  Abstract: After a runtime or API migration, an LLM-repaired procedure can run cleanly yet return wrong results, and a release check on typical test inputs ships it. We report a preregistered study of 73 tasks covering 60 documented changes in CPython, Node.js and SQLite. Every candidate is executed on the real runtimes against withheld contracts. Over the complete repair space, the all-assertions gate on typical inputs released 0.410 of wrong repairs. One edge input written from the release note cut this to 0.065, and to 0.061 on 15 unseen clusters. Three inputs from a blind GPT-5.6-luna writer that never saw the program reached 0.070. Two further frozen stages enlarged the menu to 1491 fragments and then added 233 hard distractors that match the legacy output on typical inputs. The edge input (0.058) and the frontier-model writer (0.058) passed their preregistered tests. Yet 0.168 and 0.153 of the hard wrong programs still passed. Two local-mod
     
-[^25]: ORCAID：面向深度强化学习策略的斜向规则连续动作解释方法
+[^26]: ORCAID：面向深度强化学习策略的斜向规则连续动作解释方法
 
     ORCAID: Oblique Rule-Based Continuous-Action Interpretation for Deep RL Policies
 
@@ -382,7 +397,7 @@
 
     arXiv:2607.07235v2 Announce Type: replace-cross  Abstract: Explainability remains a key issue in reinforcement learning (RL). Distilling an interpretable policy from an agent trained in a complex environment is particularly challenging when the action space is continuous. We introduce ORCAID, a novel method for extracting interpretable rule-based policies from RL agents operating in mixed continuous-discrete environments with continuous action spaces. Our main contribution is an efficient oblique decision tree training algorithm that partitions the state space by hyperplanes and fits local linear models. The key idea lies in a three-stage split search: efficient random initialization, local refinement, and backward elimination. Finally, adjacent leaves are merged to yield a concise set of interpretable rules describing a given deep RL policy. We evaluate ORCAID across multiple RL environments, demonstrating that the extracted rule-based policies maintain strong performance with a low n
     
-[^26]: 从结构调整到稳定：基于大语言模型的迭代式代码可读性重构大规模实验
+[^27]: 从结构调整到稳定：基于大语言模型的迭代式代码可读性重构大规模实验
 
     From Restructuring to Stabilization: A Large-Scale Experiment on Iterative Code Readability Refactoring with Large Language Models
 
@@ -396,7 +411,7 @@
 
     arXiv:2602.21833v2 Announce Type: replace  Abstract: Large language models (LLMs) are increasingly used to refactor code, but their changes can be inconsistent and unpredictable. In this article, we systematically study how LLMs iteratively refactor code for readability. We conducted a large-scale experiment in which GPT-5.1 refactored 230 Java snippets, each systematically varied into three variants, across five iterations under three prompting strategies. We categorized fine-grained changes into implementation, syntactic, and comment-level transformations. In further experiments, we assessed functional correctness and robustness to novel snippets, further LLMs, prompting techniques, and programming languages. In an interview study, five developers compared original and refactored snippets, first blind and then with the diff. Our results reveal four insights: First, iterative refactoring exhibits an initial phase of restructuring followed by stabilization, suggesting a consistent, mod
     
-[^27]: 一种用于量子误差归因的物理信息神经模糊框架
+[^28]: 一种用于量子误差归因的物理信息神经模糊框架
 
     A Physics-Informed Neuro-Fuzzy Framework for Quantum Error Attribution
 

@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.06327",
     "context": "Title: How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram\nAbstract: arXiv:2612.06327v1 Announce Type: new  Abstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence diagram, a classical problem with a known correct answer. The answer depends on where the computation is done. Computed in context, narrow single-step tasks are reliable once a previously unrecognized structured-output defect is fixed (a reasoning field must precede the numeric answer), but integration across steps fails through several distinct mechanisms, and one representation can make a step numerically ill-conditioned. Delegated to code, the picture changes. Across the seven models, writing a program yields a fully correct top-down answer in 82% of runs versus 39% answering directly (60% under a looser tolerance); given only a natural-language specification, the four strongest models wrote a correct solver passing 29 ground-truth tests in 20 of 20 attempts, and formulated four plain-En",
     "path": "papers/26/12/2612.06327.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1399,
+    "translated_title": "大语言模型如何自主执行决策分析：基于经典影响图的边界在哪里",
+    "translated_abstract": "大语言模型能否自主且正确地执行决策分析？我们在“石油勘探者”影响图这一具有已知正确答案的经典问题上，测试了来自四家供应商的七个模型。答案取决于计算在哪里完成。在上下文中直接计算时，一旦修复了一个此前未被识别的结构化输出缺陷（推理字段必须位于数值答案之前），狭窄的单步任务是可靠的，但跨步骤的整合会通过几种不同的机制失败，并且某种表示方式还可能使某个步骤在数值上呈现病态。当把计算委托给代码时，情况发生了变化。在这七个模型中，编写程序在82%的运行中产生完全正确的自上而下答案，而直接回答仅为39%（在更宽松的容差下为60%）；仅给定自然语言规范，四个最强的模型在20次尝试中全部编写出通过29个真实值测试的正确求解器，并制定了四个纯英文……（原文摘要在此处截断）",
+    "tldr": "该研究在经典“石油勘探者”影响图问题上测试七个大语言模型，发现模型在上下文中直接计算时跨步骤整合不可靠（正确率仅39%），而将计算委托给代码后正确率跃升至82%，四个最强模型甚至仅凭自然语言规范就能写出通过全部29个真实值测试的正确求解器。",
+    "en_tdlr": "Testing seven LLMs on the classical Oil Wildcatter influence diagram, this study finds that in-context computation fails at cross-step integration (39% correct), while delegating computation to code raises fully correct top-down answers to 82%, with the four strongest models writing correct solvers from natural-language specifications alone in all 20 attempts."
 }

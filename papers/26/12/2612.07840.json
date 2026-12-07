@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.07840",
     "context": "Title: LLM-Enhanced Multi-Hypergraph Diffusion Network for API Recommendation\nAbstract: arXiv:2612.07840v1 Announce Type: new  Abstract: Web API recommendation aims to identify APIs that satisfy mashup requirements, thereby improving service discovery and composition efficiency. However, achieving accurate API recommendation still faces three main limitations: a semantic gap exists between the outputs of LLMs and the inputs of recommenders; substitutable and complementary relationships are generally not jointly modeled; and repeated message passing may accumulate noisy information (e.g., from description errors and inconsistent terminology) and reduce representation quality. To address these limitations, we propose LeadRec, an LLM-enhanced multi-hypergraph diffusion network. Specifically, an LLM-enhanced vector-quantized representation generation module transforms the representations output by the LLM into recommendation-oriented representations. A multi-view contrastive hypergraph convolution module jointly models high-order substitutable and complementary relationships ",
     "path": "papers/26/12/2612.07840.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1117,
+    "translated_title": "面向API推荐的LLM增强多超图扩散网络",
+    "translated_abstract": "Web API推荐旨在识别满足混搭需求的API，从而提升服务发现与组合的效率。然而，实现准确的API推荐仍面临三个主要局限：大语言模型（LLM）的输出与推荐器的输入之间存在语义鸿沟；可替代与互补关系通常未被联合建模；重复的消息传递可能累积噪声信息（例如来自描述错误和不一致的术语）并降低表示质量。为解决这些局限，我们提出了LeadRec，一种LLM增强的多超图扩散网络。具体而言，LLM增强的向量量化表示生成模块将LLM输出的表示转换为面向推荐的表示。多视图对比超图卷积模块联合建模高阶可替代与互补关系。",
+    "tldr": "LeadRec提出了一种LLM增强的多超图扩散网络，通过向量量化表示生成模块弥合LLM输出与推荐输入间的语义鸿沟，并利用多视图对比超图卷积联合建模API间的可替代与互补高阶关系，同时抑制消息传递中的噪声累积，从而提升API推荐准确性。",
+    "en_tdlr": "LeadRec is an LLM-enhanced multi-hypergraph diffusion network that bridges the semantic gap between LLM outputs and recommender inputs via vector-quantized representation generation, and jointly models high-order substitutable and complementary relationships with multi-view contrastive hypergraph convolution to improve API recommendation accuracy."
 }

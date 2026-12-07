@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.07875",
     "context": "Title: Strategic Trial and Error in Innovation\nAbstract: arXiv:2612.07875v1 Announce Type: new  Abstract: Firms sequentially experiment with related technological approaches. A firm may choose an expensive approach to make imitation costly, inducing future competitors to pursue cheaper alternatives with a greater risk of failure. This strategic incentive shapes innovation dynamics and policy outcomes. Experimentation can begin with small investment increments when inexpensive success remains possible but would invite rapid imitation. Failures make a breakthrough more costly, yet can also make subsequent entry less profitable. Investment increments can therefore rise even as technological prospects deteriorate. Product-market profits determine whether this transition occurs or whether experimentation stops earlier. The same incentive to deter entry through R\\&D choices can also cause innovation policies, such as rewards for first success or broader patent protection, to backfire.",
     "path": "papers/26/12/2612.07875.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1386,
+    "translated_title": "创新中的战略性试错",
+    "translated_abstract": "企业会依次试验相关的技术路径。企业可能选择昂贵的技术路径以提高模仿成本，从而诱使未来的竞争者去追求失败风险更高的更廉价替代方案。这种战略激励塑造了创新的动态过程和政策结果。当廉价的成功仍然可能实现、但会招致迅速模仿时，试验可以从小额投资增量开始。失败会使突破的成本更高，但也可能降低后续进入的盈利空间。因此，即使技术前景恶化，投资增量反而可能上升。产品市场的利润决定了这种转变是否发生，抑或试验会更早停止。通过研发选择来阻止进入的同样激励，也可能使诸如奖励首次成功或更广泛专利保护之类的创新政策产生适得其反的效果。",
+    "tldr": "该论文的核心创新在于揭示企业会战略性选择昂贵的研发路径以提高模仿成本并威慑竞争者进入，导致投资增量在技术前景恶化时反而上升，并使奖励首创成功或扩大专利保护等创新政策可能适得其反。",
+    "en_tdlr": "The paper's key contribution is showing that firms may strategically choose expensive R&D paths to raise imitation costs and deter entry, causing investment increments to rise even as technological prospects deteriorate and making innovation policies—such as first-success rewards or broader patent protection—backfire."
 }

@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.06593",
     "context": "Title: CRPS-Var: Variational data assimilation of noisy and extremely sparse observations\nAbstract: arXiv:2612.06593v1 Announce Type: new  Abstract: Data assimilation (DA) combines observations and model forecasts to estimate the system state. We introduce CRPS-Var, a variational DA framework that leverages a stochastically forced forward model representing a conditional distribution over physically plausible future states. This allows DA to be reinterpreted as a search problem: identifying the forcing whose forecast best agrees with observations. Concretely, we implement our forward model as a generative model trained with the Continuous Ranked Probability Score (CRPS), a strictly proper scoring rule widely used in probabilistic state-of-the-art AI weather models. We find that CRPS-Var is particularly effective in the presence of sparse or noisy observations. That is, we obtain meaningful analysis increments from observation densities as low as 0.01%, corresponding to a handful of measurements. Beyond robustness to sparse and noisy observations, the approach naturally yields state-d",
     "path": "papers/26/12/2612.06593.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1502,
+    "translated_title": "CRPS-Var：面向含噪与极稀疏观测的变分资料同化",
+    "translated_abstract": "资料同化（DA）通过结合观测数据与模式预报来估计系统状态。我们提出了CRPS-Var，这是一种变分资料同化框架，它利用一个随机强迫的前向模式来表示物理上合理的未来状态的条件分布。这使得资料同化可以被重新解释为一个搜索问题：即寻找其预报与观测最吻合的强迫项。具体而言，我们将前向模式实现为一个生成模型，该模型使用连续分级概率评分（CRPS）进行训练——CRPS是一种严格适当的评分规则，被广泛应用于当前最先进的概率性AI天气模式中。我们发现，CRPS-Var在观测稀疏或含噪的情况下尤为有效。也就是说，在观测密度低至0.01%（相当于仅有少量测量值）的情况下，我们仍能获得有意义的分析增量。除了对稀疏和含噪观测的鲁棒性之外，该方法还能自然地产生状态相关（摘要在此处被截断）。",
+    "tldr": "提出CRPS-Var变分资料同化框架，将同化重构为寻找使CRPS训练的生成式前向模式预报与观测最吻合的随机强迫的搜索问题，在观测密度低至0.01%的极稀疏或含噪条件下仍能获得有意义的分析增量。",
+    "en_tdlr": "CRPS-Var is a variational data assimilation framework that reformulates DA as a search for the stochastic forcing whose CRPS-trained generative forecast best matches observations, remaining effective even with extremely sparse (down to 0.01% observation density) and noisy observations."
 }

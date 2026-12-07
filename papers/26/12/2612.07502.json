@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.07502",
     "context": "Title: Beyond classical diffusion: Do quantum walks improve the characterization of option prices?\nAbstract: arXiv:2612.07502v1 Announce Type: new  Abstract: Accurate long-term option pricing is crucial for the reliable valuation and risk management of options with extended times to expiration spanning several months or years. It is commonly assumed that option prices can be modeled using classical Gaussian dynamics for the temporal evolution of the underlying asset price. In a detailed data analysis, we explore whether discrete-time quantum walks can improve the modeling of option pricing curves. To this end, the quantum walk model is fitted to 612 option pricing curves across 49 assets, with times to expiration ranging from 1 to 920 days. For times to expiration exceeding 200 days, the quantum walk model outperforms its classical counterpart in 67.72% of the analyzed cases. At shorter times to expiration, quantum walks do not provide a substantially improved framework over their classical counterpart. The increasing entropy of entanglement at longer times to expiration further suggests that",
     "path": "papers/26/12/2612.07502.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1127,
+    "translated_title": "超越经典扩散：量子行走能否改善期权价格的刻画？",
+    "translated_abstract": "准确的长期期权定价对于到期时间跨越数月或数年的期权进行可靠估值和风险管理至关重要。人们通常假设期权价格可以用经典高斯动力学来建模标的资产价格的时间演化。在一项详细的数据分析中，我们探讨了离散时间量子行走能否改善期权定价曲线的建模。为此，我们将量子行走模型拟合到涵盖49个资产、共612条期权定价曲线的数据上，到期时间范围从1天到920天。对于到期时间超过200天的情形，量子行走模型在67.72%的分析案例中优于其经典对应模型。而在较短的到期时间下，量子行走相比经典模型并未提供实质性改进的框架。在较长到期时间下纠缠熵的不断增加进一步表明（摘要原文在此处截断）",
+    "tldr": "该研究通过对49个资产共612条期权定价曲线的实证拟合，发现量子行走模型在刻画到期时间超过200天的长期期权定价时于67.72%的案例中优于经典高斯扩散模型，但对短期期权并无显著优势。",
+    "en_tdlr": "Through empirical fitting of 612 option pricing curves across 49 assets, this study shows that the quantum walk model outperforms classical Gaussian diffusion in 67.72% of cases for options with times to expiration beyond 200 days, while offering no substantial advantage for shorter maturities."
 }

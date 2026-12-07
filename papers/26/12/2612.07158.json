@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.07158",
     "context": "Title: Toll and No-Toll Equilibrium in Corridor Problems with Heterogeneous Preferred Arrival Times and Endogenous Residential Location\nAbstract: arXiv:2612.07158v1 Announce Type: cross  Abstract: This study develops a framework that derives and compares the toll equilibrium (TE) state and the no-toll equilibrium (NE) state of a corridor network with multiple bottlenecks under heterogeneous preferred arrival times and endogenous residential location. The proposed approach derives both states semi-analytically, with the NE state expressed through the TE state. We first characterize the TE state by formulating the TE problem as a linear program that nests a one-dimensional optimal transport problem. We then construct the NE state from the TE state through the queue replacement principle (QRP), an equivalence between the queuing delay pattern in the NE state and the optimal toll pattern in the TE state. We prove the QRP when the capacities decrease toward the upstream end sufficiently fast relative to the slope of the schedule delay cost. Under this condition, the queuing delays, the arrival flows, the equilibrium costs, and the la",
     "path": "papers/26/12/2612.07158.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1378,
+    "translated_title": "具有异质偏好到达时间与内生居住选择的走廊问题中的收费与不收费均衡",
+    "translated_abstract": "本研究开发了一个框架，用于推导和比较在异质偏好到达时间与内生居住选择条件下，具有多个瓶颈的走廊网络的收费均衡（TE）状态与不收费均衡（NE）状态。所提出的方法以半解析方式推导这两种状态，其中NE状态通过TE状态来表述。我们首先将TE问题表述为一个嵌套一维最优传输问题的线性规划，以此刻画TE状态。随后，我们通过排队替代原理（QRP）从TE状态构建NE状态，QRP是指NE状态中的排队延误模式与TE状态中的最优收费模式之间的等价关系。当瓶颈容量向上游端递减的速度相对于日程延误成本的斜率足够快时，我们证明了QRP成立。在此条件下，排队延误、到达流量、均衡成本以及……",
+    "tldr": "本研究提出一个半解析框架，将多瓶颈走廊的收费均衡表述为嵌套一维最优传输问题的线性规划，并借助排队替代原理由收费均衡推导出不收费均衡，同时考虑了异质偏好到达时间与内生居住选择。",
+    "en_tdlr": "This study develops a semi-analytical framework that characterizes the toll equilibrium of a multi-bottleneck corridor with heterogeneous preferred arrival times and endogenous residential locations as a linear program nesting a one-dimensional optimal transport problem, and derives the no-toll equilibrium from the toll equilibrium via the queue replacement principle."
 }

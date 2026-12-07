@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.06827",
     "context": "Title: Beyond Source Records: Benchmarking Memory Control in LLM Agents\nAbstract: arXiv:2612.06827v1 Announce Type: new  Abstract: Large language model agents rely on external memory to sustain tasks across interactions. Changing a source record, however, may leave information in summaries, plans, or task outputs, creating a tension between memory control and task continuity. We present an experimental framework and a 600-scenario benchmark covering three history types and four operations: deletion, invalidation, supersession, and isolation. It includes 1,900 normal tasks and 4,550 independent diagnostic queries. We measure behavioral violations, task completion, and joint success, comparing four memory-management approaches on two models and Record Control with Full History across model families and parameter scales on a shared, stratified subset. We also examine maintenance of summaries, plans, and task outputs. Letta achieves the lowest overall behavioral violation rate on both main models, reducing violations relative to Full History by 2.1 percentage points on ",
     "path": "papers/26/12/2612.06827.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1520,
+    "translated_title": "超越源记录：大语言模型智能体记忆控制基准测试",
+    "translated_abstract": "大语言模型智能体依赖外部记忆来在多次交互中维持任务。然而，更改一条源记录可能会在摘要、计划或任务输出中遗留相关信息，从而在记忆控制与任务连续性之间产生矛盾。我们提出了一个实验框架和一个包含600个场景的基准测试，涵盖三种历史类型和四种操作：删除、失效、取代和隔离。该基准包含1,900个正常任务和4,550个独立诊断查询。我们测量行为违规、任务完成度和联合成功率，在两个模型上比较四种记忆管理方法，并在共享的分层子集上跨模型系列和参数规模比较“记录控制”与“完整历史”两种方式。我们还考察了摘要、计划与任务输出的维护情况。Letta在两个主要模型上均实现了最低的总体行为违规率，相对于完整历史方法将违规率降低了2.1个百分点……（原文摘要在此处截断）",
+    "tldr": "该论文提出了首个系统评估大语言模型智能体记忆控制的600场景基准，覆盖删除、失效、取代、隔离四种操作对摘要、计划和任务输出等衍生历史信息的影响，发现Letta方法在记忆控制与任务连续性的权衡中表现最佳（行为违规率最低）。",
+    "en_tdlr": "This paper introduces a 600-scenario benchmark for memory control in LLM agents, systematically evaluating deletion, invalidation, supersession, and isolation operations across summaries, plans, and task outputs, and finds that Letta achieves the lowest behavioral violation rate in balancing memory control with task continuity."
 }

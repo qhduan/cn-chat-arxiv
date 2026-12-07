@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.06498",
     "context": "Title: Beyond Translation: Testing When Culturally Adapted Bias and Toxicity Benchmarks Remain Comparable\nAbstract: arXiv:2612.06498v1 Announce Type: new  Abstract: Bias and toxicity benchmarks are often adapted to new languages and cultures, and researchers compare scores from the original and adapted benchmarks. Such comparisons assume that both versions measure comparably, yet this assumption is rarely tested. To examine this assumption, we introduce the Adaptation Validity Protocol (AVP), a behavioral screening test based on differential item functioning (DIF). We apply AVP to 32 original-adaptation comparisons of BBQ, RTP-LX, and HolisticBias with 84 LLMs. Comparability cannot be taken for granted: we detect DIF in 63.1% of tested BBQ units and 78.6% of tested HolisticBias units, while almost half of the matched RTP-LX pairs (47.1%) show too little variation in model responses to be tested. The overall detection patterns remain largely stable across our robustness checks, and we detect DIF even in pairs that passed our human audit. A careful adaptation therefore does not guarantee that models r",
     "path": "papers/26/12/2612.06498.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1319,
+    "translated_title": "超越翻译：检验文化适配的偏见与毒性基准何时仍具可比性",
+    "translated_abstract": "偏见与毒性基准常被适配到新的语言和文化中，研究者会将原始基准与适配后基准的得分进行比较。这类比较隐含地假设两个版本的测量结果具有可比性，但这一假设很少被检验。为考察该假设，我们提出了适配有效性协议（AVP），这是一种基于差异项目功能（DIF）的行为筛查测试。我们将AVP应用于BBQ、RTP-LX和HolisticBias三套基准的32组原始-适配比较，涉及84个大语言模型。可比性不能想当然：我们在63.1%的受测BBQ单元和78.6%的受测HolisticBias单元中检测到了DIF，而近半数匹配的RTP-LX配对（47.1%）因模型响应变化过小而无法进行检验。在多项稳健性检验中，整体检测模式基本保持稳定，甚至在我们人工审核通过的配对中也检测到了DIF。因此，即便是谨慎的适配也不能保证模型（在此截断）……",
+    "tldr": "该论文提出基于差异项目功能（DIF）的适配有效性协议（AVP），揭示了文化适配后的偏见与毒性基准即使经过仔细适配和人工审核，也常常与原始基准不具测量可比性。",
+    "en_tdlr": "This paper introduces the Adaptation Validity Protocol (AVP), a DIF-based behavioral screening test, showing that culturally adapted bias and toxicity benchmarks often fail to remain measurement-comparable to their originals—even after careful adaptation and human audit."
 }

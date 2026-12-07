@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.06555",
     "context": "Title: Foundation Modeling for Payment Intelligence\nAbstract: arXiv:2612.06555v1 Announce Type: new  Abstract: Decision-making in payment increasingly relies on heterogeneous transaction data, including text, graphs, tables, and temporal sequences. Building intelligent systems that can understand, reason over, and forecast within transaction-centric environments has become a central challenge in payment AI. Recently, Payment Transaction Foundation Models (PTFMs), driven by large-scale pretraining and diverse model architectures, have shown strong potential across payment and banking tasks such as fraud detection, user modeling, and transaction representation learning. Their emergence marks a shift from task-specific machine learning models toward more unified foundation models for payment intelligence. This paper provides a comprehensive review of PTFMs from a data-centric perspective. We first discuss major payment transaction data modalities, including textual, graph, tabular, and temporal sequence data. We then examine how different foundation",
     "path": "papers/26/12/2612.06555.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1064,
+    "translated_title": "面向支付智能的基础模型",
+    "translated_abstract": "支付领域的决策日益依赖于异构交易数据，包括文本、图、表格和时间序列等。构建能够在以交易为中心的环境中理解、推理和预测的智能系统，已成为支付人工智能的核心挑战。近年来，在大规模预训练和多样化模型架构的推动下，支付交易基础模型在欺诈检测、用户建模和交易表示学习等支付与银行任务中展现出强大潜力。它们的出现标志着支付智能领域正从特定任务的机器学习模型向更统一的基础模型转变。本文从以数据为中心的视角对支付交易基础模型进行了全面综述。我们首先讨论了主要的支付交易数据模态，包括文本、图、表格和时间序列数据，随后研究了不同的基础……",
+    "tldr": "本文从数据为中心的视角全面综述了支付交易基础模型，涵盖文本、图、表格和时间序列等多种交易数据模态，标志着支付智能从任务专用模型向统一基础模型的重要转变。",
+    "en_tdlr": "This paper presents a comprehensive data-centric review of Payment Transaction Foundation Models (PTFMs) across textual, graph, tabular, and temporal data modalities, marking the paradigm shift from task-specific machine learning toward unified foundation models for payment intelligence."
 }

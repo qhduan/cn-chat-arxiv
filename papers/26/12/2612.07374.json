@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.07374",
     "context": "Title: Projection Methods for Transport-Based Quantiles in Hilbert Spaces\nAbstract: arXiv:2612.07374v1 Announce Type: cross  Abstract: We develop a projection method for computing transport-based quantiles of functional observations. The method projects the data and a fixed Hilbert-space reference measure onto the same finite-dimensional subspaces and solves an optimal assignment problem. We establish mean-square convergence of the population distribution and quantile maps and consistency of the empirical ranks. Under Lipschitz and strong monotonicity assumptions, we obtain bounds for the errors of empirical ranks and quantiles. These bounds separate the projection, sampling and reference-grid errors and show the role of the basis. Under geometric decay of the coefficients, they give a rate for every projection dimension that grows at least like $\\sqrt{\\log n}$. We also study bases estimated by functional principal component analysis on an independent sample. A validation criterion selects the projection dimension by comparing estimated ranks with a common reference d",
     "path": "papers/26/12/2612.07374.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1246,
+    "translated_title": "希尔伯特空间中基于传输的分位数的投影方法",
+    "translated_abstract": "我们开发了一种用于计算函数型观测数据的基于传输的分位数（transport-based quantiles）的投影方法。该方法将数据和固定的希尔伯特空间参考测度投影到相同的有限维子空间上，并求解一个最优分配问题。我们建立了总体分布与分位数映射的均方收敛性，以及经验秩的相合性。在利普希茨（Lipschitz）与强单调性假设下，我们得到了经验秩和经验分位数误差的界。这些界将投影误差、抽样误差和参考网格误差分离开来，并揭示了基的作用。在系数几何衰减的条件下，这些界给出了对任意投影维度都成立的收敛速率，其增长速度至少为 $\\sqrt{\\log n}$。我们还研究了通过在独立样本上进行函数主成分分析（FPCA）估计得到的基，并提出了一种验证准则，通过将估计的秩与共同参考分布进行比较来选择投影维度。",
+    "tldr": "该论文提出了一种在希尔伯特空间中计算函数型观测数据传输分位数的投影方法，通过将数据与参考测度投影到有限维子空间并求解最优分配问题，建立了均方收敛性与误差界理论，并给出了选择投影维度的验证准则。",
+    "en_tdlr": "This paper proposes a projection method for computing transport-based quantiles of functional observations in Hilbert spaces, establishing mean-square convergence and error bounds that separate projection, sampling, and reference-grid errors, along with a validation criterion for selecting the projection dimension."
 }

@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.06874",
     "context": "Title: RednoteMT:Technical Report\nAbstract: arXiv:2612.06874v1 Announce Type: new  Abstract: Social media translation requires preserving cultural meaning, emotional tone, and communicative intent under incomplete context and continually evolving language, making both translation and its evaluation challenging.We present RednoteMT, a model family and development framework that uses cultural effectiveness as a shared objective for evaluation, data construction, post-training, and inference.The framework combines Agent Judger, a domain-specific evaluator augmented with adaptive cultural knowledge retrieval, and Agent Translation, a pluggable workflow in which models decide whether to retrieve external evidence before producing a translation.Building on this framework, we train RednoteMT-pro from GLM-5 (744B-A40B) through supervised fine-tuning and group relative policy optimization, and RednoteMT from Qwen3.6-27B through agentic supervised fine-tuning on refined trajectories covering retrieval decisions, tool use, and evidence-inf",
     "path": "papers/26/12/2612.06874.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1174,
+    "translated_title": "RednoteMT：技术报告",
+    "translated_abstract": "社交媒体翻译需要在上下文不完整且语言持续演变的条件下，保留文化含义、情感基调与交际意图，这使得翻译及其评估都极具挑战性。我们提出了RednoteMT，一个模型家族与开发框架，将“文化有效性”作为评估、数据构建、后训练和推理的共同目标。该框架结合了Agent Judger（一个通过自适应文化知识检索增强的领域专用评估器）和Agent Translation（一个可插拔的工作流，模型可自主决定是否在生成翻译前检索外部证据）。基于该框架，我们通过监督微调和组相对策略优化，基于GLM-5（744B-A40B）训练出RednoteMT-pro；并通过在涵盖检索决策、工具使用与证据整合等精炼轨迹上的智能体监督微调，基于Qwen3.6-27B训练出RednoteMT。",
+    "tldr": "该论文提出RednoteMT模型家族与开发框架，以“文化有效性”为统一目标，通过Agent Judger评估器与Agent Translation可插拔智能体工作流及后训练技术，显著提升社交媒体翻译的文化适应性与质量。",
+    "en_tdlr": "This paper introduces RednoteMT, a model family and development framework that takes cultural effectiveness as a shared objective for evaluation, data construction, post-training, and inference, leveraging Agent Judger and Agent Translation agentic workflows to improve social media translation quality."
 }

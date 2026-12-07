@@ -2,31 +2,46 @@
 
 | Ref | Title | Summary |
 | --- | --- | --- |
-| [^1] | [Beyond Query Resampling: Reference-Pool Intervals for System Differences under LLM Relevance Judgments](https://arxiv.org/abs/2612.07802) | 该论文提出一种“参考池区间”方法，通过同时重采样查询并从独立的参考池中抽取LLM裁判层，显著提升了对系统差异估计的覆盖率（预设测试0.98–0.99，事后分析0.92–0.97），突破了传统仅重采样查询、裁判固定的局限。 |
-| [^2] | [BAD: Backtracking Autoregressive Decoding in Generative Recommendation](https://arxiv.org/abs/2612.07775) | 提出BAD方法，在生成式推荐的自回归解码中引入回溯机制，克服错误token导致的不可逆分支陷阱，解决回溯概率估计困难与试错模拟延迟过高两大挑战。 |
-| [^3] | [Vision-Language Identity Reranking for Text-to-Image Person Retrieval](https://arxiv.org/abs/2612.07762) | 提出VLIR方法，在单个视觉-语言模型中联合学习跨模态匹配与模态内身份关联，通过身份条件池化将同一行人多个视角图像的得分相互传播，从而显著提升文本到图像行人检索的性能。 |
-| [^4] | [Familiarity-Aware Score Adjustment for Recommendation: An Empirical Study Across Five Tasks](https://arxiv.org/abs/2612.07549) | 本文提出对“熟悉”与“陌生”候选进行显式的熟悉度感知分数调整，在五项推荐任务上实证证明该方法能稳定提升NDCG（平均相对提升0.9%–30.7%），并揭示独立打分器的收益因任务和模型而异——共享编码器配合历史感知输出层可用约四分之一的参数达到相当效果。 |
-| [^5] | [EdgeVDB: A 324 KB Vector Database for Sub-Millisecond On-Device RAG](https://arxiv.org/abs/2612.07423) | EdgeVDB是一个仅324 KB的开源嵌入式向量数据库，集成了向量检索、词法排序、实体图和设备间复制等多种功能，能在Android设备上以亚毫秒级延迟实现0.99以上的高召回率检索，为端侧RAG提供了比现有方案快1.7至2.3倍的检索层。 |
-| [^6] | [Interpretable Exercise Recommendation through Stochastic Control](https://arxiv.org/abs/2612.07250) | 该论文提出了一个基于部分可观测马尔可夫决策过程与项目反应理论的可解释个性化练习推荐框架，结合蒙特卡洛树搜索算法实现推荐，并能识别题库中的问题题目以辅助教师。 |
-| [^7] | [ChunkingVDR: Bridging Page-Level and Token-Level Visual Document Retrieval with Structured Page Chunks](https://arxiv.org/abs/2612.07150) | ChunkingVDR提出了一种块级多向量视觉文档检索框架，通过轴向块金字塔划分、轻量级残差对齐适配器和双路线多尺度检索算法，在细粒度证据匹配与检索效率之间实现了平衡。 |
-| [^8] | [EmojiCorpusAnalyzer (ECA): An Index and Retrieval Workbench for Emoji in Chinese Social-Media Corpora](https://arxiv.org/abs/2612.07075) | EmojiCorpusAnalyzer (ECA) 是一个本地工作台，能够对中文社交媒体语料库（如微博和小红书）中的 Unicode 及平台原生表情符号按精确形式、类别和码点跨度进行索引与检索，并通过验证脚本确保统计结果的可重现性。 |
-| [^9] | [Reranking Misses the Bridge: Diagnosing Multi-Hop RAG Failures with Grounded-Bridge Reranking](https://arxiv.org/abs/2612.06892) | 多跳RAG中重排序失败的根源在于后续黄金段落与中间桥梁实体相关而与查询表面无关，本文提出无需训练的GBR方法，通过带引用的推理链在单次LLM调用中恢复桥梁实体并据此重排序，从而修复多跳检索失效问题。 |
-| [^10] | [Persona-Conditioned Memory Construction for Long-Term Role-Playing Agents](https://arxiv.org/abs/2612.06745) | 该论文提出 DualMem 方法，将客观事实与角色人设条件化的洞察作为相互关联的记忆组件存储，并构建 RoleMemo 数据集用于评估长期角色扮演中的记忆构建能力，其通过监督微调与强化学习训练的 40 亿参数模型显著优于现有无人设条件化的零样本记忆框架。 |
-| [^11] | [E4EL: CRF-Based Efficient Zero-Shot End-to-End Framework for E-Commerce Entity Linking](https://arxiv.org/abs/2612.06652) | 该论文提出了E4EL——一种基于CRF的轻量级端到端框架，能够高效实现电商场景下的零样本实体链接，同时克服了两阶段系统推理成本高和生成式模型无法处理新库存商品的局限。 |
-| [^12] | [Ranking Beyond Retrieval: Bounded Personalization, LLM Reranking and Exact-Name Resolution for Enterprise MCP Tool Discovery](https://arxiv.org/abs/2612.06553) | 该论文在生产级MCP工具发现网关中提出三项检索后排序改进——有界个性化（将使用量提升限制在检索前20名且不超过最佳融合分数的6%）、LLM是/否谓词重排序器和精确名称解析，将工具发现的Hit@1从36%提升至74%。 |
-| [^13] | [Chopper: A Merchant-Level Payment Transformer for Credit Card Fraud Detection](https://arxiv.org/abs/2612.06476) | 提出Chopper模型，通过在商户级支付序列上预训练Transformer，并引入排名分词机制（精确捕捉卡号等高基数身份属性的重复）和无泄漏的序列构建方法，从而更有效地检测信用卡欺诈。 |
-| [^14] | [Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples](https://arxiv.org/abs/2612.06456) | 提出基于Dempster-Shafer证据理论的证据图推理方法，将检索到的证据结构化为知识图谱三元组，显式量化每个事实的支持与反驳证据并融合判定，使大语言模型的事实判断可检验、可解释，且在证据不足或冲突时能够弃权而不是强行给出结论。 |
-| [^15] | [Granite Embedding Vision R2](https://arxiv.org/abs/2611.35217) | 该论文提出 7.48 亿参数的多语言视觉嵌入模型 granite-embedding-748m-vision-r2，无需 OCR 即可直接用文本查询检索文档页面图像，在单次前向传播中同时输出单向量与多向量嵌入，以更快的速度和更少的向量存储占据企业级视觉文档检索的速度-质量帕累托前沿。 |
-| [^16] | [Local-to-Global Sentence-Level Graph Reranking for Scientific Synthesis](https://arxiv.org/abs/2608.30525) | 提出LoG-Reranker，一个局部到全局的句子级图重排序框架，通过句子级粒度建模并利用图结构捕捉科学候选间互补、上下文和对比关系，从而提升检索增强科学综述的信息覆盖与全面性。 |
-| [^17] | [Spike Hijacking in Late-Interaction Retrieval](https://arxiv.org/abs/2604.05253) | 本研究揭示了MaxSim机制导致的梯度集中特性会降低长文档检索精度并带来安全漏洞，提出的“尖峰劫持”攻击仅需向无关页面注入少量由查询token嵌入平均值构成的向量，即可使ColQwen2.5的Hit@1从0.588暴跌至0.135，并对所有测试的多向量检索模型均有效。 |
-| [^18] | [A Logical-Rule Autoencoder for Interpretable Recommendations](https://arxiv.org/abs/2604.04270) | 本文提出了一种设计上即具备可解释性的逻辑规则自编码器LIA，通过可学习的门控参数自动选择AND/OR逻辑运算符，并利用连接权重符号编码否定条件，从而从数据中发现人类可读的逻辑规则，实现透明可解释的协同过滤推荐。 |
-| [^19] | [AutoDataset: A Lightweight System for Continuous Dataset Discovery and Search](https://arxiv.org/abs/2603.07271) | AutoDataset是一个轻量级自动化系统，通过持续监控arXiv论文并采用低开销的多阶段流水线（包括F1达0.94的轻量级分类器和句子级提取器），实现了数据集的实时发现与检索。 |
-| [^20] | [Trie-Aware Transformers for Generative Recommendation](https://arxiv.org/abs/2602.21677) | TrieRec通过引入Trie感知的位置编码为Transformer注入结构归纳偏置，使生成式推荐模型能够利用物品层次化token所构成的前缀树拓扑结构，克服了传统方法将物品token扁平化为线性序列的局限。 |
-| [^21] | [Compress, Cross and Scale: Multi-Level Compression Cross Networks for Scalable and Efficient Recommendation](https://arxiv.org/abs/2602.12041) | 该论文提出多级压缩交叉网络MLCC及其多通道扩展MC-MLCC，通过分层压缩与动态交叉组合以更低的计算复杂度捕获高阶特征交互，实现模型容量与计算成本的解耦，从而构建可扩展且高效的推荐系统。 |
+| [^1] | [LLM-Enhanced Multi-Hypergraph Diffusion Network for API Recommendation](https://arxiv.org/abs/2612.07840) | LeadRec提出了一种LLM增强的多超图扩散网络，通过向量量化表示生成模块弥合LLM输出与推荐输入间的语义鸿沟，并利用多视图对比超图卷积联合建模API间的可替代与互补高阶关系，同时抑制消息传递中的噪声累积，从而提升API推荐准确性。 |
+| [^2] | [Beyond Query Resampling: Reference-Pool Intervals for System Differences under LLM Relevance Judgments](https://arxiv.org/abs/2612.07802) | 该论文提出一种“参考池区间”方法，通过同时重采样查询并从独立的参考池中抽取LLM裁判层，显著提升了对系统差异估计的覆盖率（预设测试0.98–0.99，事后分析0.92–0.97），突破了传统仅重采样查询、裁判固定的局限。 |
+| [^3] | [BAD: Backtracking Autoregressive Decoding in Generative Recommendation](https://arxiv.org/abs/2612.07775) | 提出BAD方法，在生成式推荐的自回归解码中引入回溯机制，克服错误token导致的不可逆分支陷阱，解决回溯概率估计困难与试错模拟延迟过高两大挑战。 |
+| [^4] | [Vision-Language Identity Reranking for Text-to-Image Person Retrieval](https://arxiv.org/abs/2612.07762) | 提出VLIR方法，在单个视觉-语言模型中联合学习跨模态匹配与模态内身份关联，通过身份条件池化将同一行人多个视角图像的得分相互传播，从而显著提升文本到图像行人检索的性能。 |
+| [^5] | [Familiarity-Aware Score Adjustment for Recommendation: An Empirical Study Across Five Tasks](https://arxiv.org/abs/2612.07549) | 本文提出对“熟悉”与“陌生”候选进行显式的熟悉度感知分数调整，在五项推荐任务上实证证明该方法能稳定提升NDCG（平均相对提升0.9%–30.7%），并揭示独立打分器的收益因任务和模型而异——共享编码器配合历史感知输出层可用约四分之一的参数达到相当效果。 |
+| [^6] | [EdgeVDB: A 324 KB Vector Database for Sub-Millisecond On-Device RAG](https://arxiv.org/abs/2612.07423) | EdgeVDB是一个仅324 KB的开源嵌入式向量数据库，集成了向量检索、词法排序、实体图和设备间复制等多种功能，能在Android设备上以亚毫秒级延迟实现0.99以上的高召回率检索，为端侧RAG提供了比现有方案快1.7至2.3倍的检索层。 |
+| [^7] | [Interpretable Exercise Recommendation through Stochastic Control](https://arxiv.org/abs/2612.07250) | 该论文提出了一个基于部分可观测马尔可夫决策过程与项目反应理论的可解释个性化练习推荐框架，结合蒙特卡洛树搜索算法实现推荐，并能识别题库中的问题题目以辅助教师。 |
+| [^8] | [ChunkingVDR: Bridging Page-Level and Token-Level Visual Document Retrieval with Structured Page Chunks](https://arxiv.org/abs/2612.07150) | ChunkingVDR提出了一种块级多向量视觉文档检索框架，通过轴向块金字塔划分、轻量级残差对齐适配器和双路线多尺度检索算法，在细粒度证据匹配与检索效率之间实现了平衡。 |
+| [^9] | [EmojiCorpusAnalyzer (ECA): An Index and Retrieval Workbench for Emoji in Chinese Social-Media Corpora](https://arxiv.org/abs/2612.07075) | EmojiCorpusAnalyzer (ECA) 是一个本地工作台，能够对中文社交媒体语料库（如微博和小红书）中的 Unicode 及平台原生表情符号按精确形式、类别和码点跨度进行索引与检索，并通过验证脚本确保统计结果的可重现性。 |
+| [^10] | [Reranking Misses the Bridge: Diagnosing Multi-Hop RAG Failures with Grounded-Bridge Reranking](https://arxiv.org/abs/2612.06892) | 多跳RAG中重排序失败的根源在于后续黄金段落与中间桥梁实体相关而与查询表面无关，本文提出无需训练的GBR方法，通过带引用的推理链在单次LLM调用中恢复桥梁实体并据此重排序，从而修复多跳检索失效问题。 |
+| [^11] | [Persona-Conditioned Memory Construction for Long-Term Role-Playing Agents](https://arxiv.org/abs/2612.06745) | 该论文提出 DualMem 方法，将客观事实与角色人设条件化的洞察作为相互关联的记忆组件存储，并构建 RoleMemo 数据集用于评估长期角色扮演中的记忆构建能力，其通过监督微调与强化学习训练的 40 亿参数模型显著优于现有无人设条件化的零样本记忆框架。 |
+| [^12] | [E4EL: CRF-Based Efficient Zero-Shot End-to-End Framework for E-Commerce Entity Linking](https://arxiv.org/abs/2612.06652) | 该论文提出了E4EL——一种基于CRF的轻量级端到端框架，能够高效实现电商场景下的零样本实体链接，同时克服了两阶段系统推理成本高和生成式模型无法处理新库存商品的局限。 |
+| [^13] | [Ranking Beyond Retrieval: Bounded Personalization, LLM Reranking and Exact-Name Resolution for Enterprise MCP Tool Discovery](https://arxiv.org/abs/2612.06553) | 该论文在生产级MCP工具发现网关中提出三项检索后排序改进——有界个性化（将使用量提升限制在检索前20名且不超过最佳融合分数的6%）、LLM是/否谓词重排序器和精确名称解析，将工具发现的Hit@1从36%提升至74%。 |
+| [^14] | [Chopper: A Merchant-Level Payment Transformer for Credit Card Fraud Detection](https://arxiv.org/abs/2612.06476) | 提出Chopper模型，通过在商户级支付序列上预训练Transformer，并引入排名分词机制（精确捕捉卡号等高基数身份属性的重复）和无泄漏的序列构建方法，从而更有效地检测信用卡欺诈。 |
+| [^15] | [Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples](https://arxiv.org/abs/2612.06456) | 提出基于Dempster-Shafer证据理论的证据图推理方法，将检索到的证据结构化为知识图谱三元组，显式量化每个事实的支持与反驳证据并融合判定，使大语言模型的事实判断可检验、可解释，且在证据不足或冲突时能够弃权而不是强行给出结论。 |
+| [^16] | [Granite Embedding Vision R2](https://arxiv.org/abs/2611.35217) | 该论文提出 7.48 亿参数的多语言视觉嵌入模型 granite-embedding-748m-vision-r2，无需 OCR 即可直接用文本查询检索文档页面图像，在单次前向传播中同时输出单向量与多向量嵌入，以更快的速度和更少的向量存储占据企业级视觉文档检索的速度-质量帕累托前沿。 |
+| [^17] | [Local-to-Global Sentence-Level Graph Reranking for Scientific Synthesis](https://arxiv.org/abs/2608.30525) | 提出LoG-Reranker，一个局部到全局的句子级图重排序框架，通过句子级粒度建模并利用图结构捕捉科学候选间互补、上下文和对比关系，从而提升检索增强科学综述的信息覆盖与全面性。 |
+| [^18] | [Spike Hijacking in Late-Interaction Retrieval](https://arxiv.org/abs/2604.05253) | 本研究揭示了MaxSim机制导致的梯度集中特性会降低长文档检索精度并带来安全漏洞，提出的“尖峰劫持”攻击仅需向无关页面注入少量由查询token嵌入平均值构成的向量，即可使ColQwen2.5的Hit@1从0.588暴跌至0.135，并对所有测试的多向量检索模型均有效。 |
+| [^19] | [A Logical-Rule Autoencoder for Interpretable Recommendations](https://arxiv.org/abs/2604.04270) | 本文提出了一种设计上即具备可解释性的逻辑规则自编码器LIA，通过可学习的门控参数自动选择AND/OR逻辑运算符，并利用连接权重符号编码否定条件，从而从数据中发现人类可读的逻辑规则，实现透明可解释的协同过滤推荐。 |
+| [^20] | [AutoDataset: A Lightweight System for Continuous Dataset Discovery and Search](https://arxiv.org/abs/2603.07271) | AutoDataset是一个轻量级自动化系统，通过持续监控arXiv论文并采用低开销的多阶段流水线（包括F1达0.94的轻量级分类器和句子级提取器），实现了数据集的实时发现与检索。 |
+| [^21] | [Trie-Aware Transformers for Generative Recommendation](https://arxiv.org/abs/2602.21677) | TrieRec通过引入Trie感知的位置编码为Transformer注入结构归纳偏置，使生成式推荐模型能够利用物品层次化token所构成的前缀树拓扑结构，克服了传统方法将物品token扁平化为线性序列的局限。 |
+| [^22] | [Compress, Cross and Scale: Multi-Level Compression Cross Networks for Scalable and Efficient Recommendation](https://arxiv.org/abs/2602.12041) | 该论文提出多级压缩交叉网络MLCC及其多通道扩展MC-MLCC，通过分层压缩与动态交叉组合以更低的计算复杂度捕获高阶特征交互，实现模型容量与计算成本的解耦，从而构建可扩展且高效的推荐系统。 |
 
 # 详细
 
-[^1]: 超越查询重采样：LLM相关性裁判下系统差异的参考池区间
+[^1]: 面向API推荐的LLM增强多超图扩散网络
+
+    LLM-Enhanced Multi-Hypergraph Diffusion Network for API Recommendation
+
+    [https://arxiv.org/abs/2612.07840](https://arxiv.org/abs/2612.07840)
+
+    LeadRec提出了一种LLM增强的多超图扩散网络，通过向量量化表示生成模块弥合LLM输出与推荐输入间的语义鸿沟，并利用多视图对比超图卷积联合建模API间的可替代与互补高阶关系，同时抑制消息传递中的噪声累积，从而提升API推荐准确性。
+
+    
+
+    Web API推荐旨在识别满足混搭需求的API，从而提升服务发现与组合的效率。然而，实现准确的API推荐仍面临三个主要局限：大语言模型（LLM）的输出与推荐器的输入之间存在语义鸿沟；可替代与互补关系通常未被联合建模；重复的消息传递可能累积噪声信息（例如来自描述错误和不一致的术语）并降低表示质量。为解决这些局限，我们提出了LeadRec，一种LLM增强的多超图扩散网络。具体而言，LLM增强的向量量化表示生成模块将LLM输出的表示转换为面向推荐的表示。多视图对比超图卷积模块联合建模高阶可替代与互补关系。
+
+    arXiv:2612.07840v1 Announce Type: new  Abstract: Web API recommendation aims to identify APIs that satisfy mashup requirements, thereby improving service discovery and composition efficiency. However, achieving accurate API recommendation still faces three main limitations: a semantic gap exists between the outputs of LLMs and the inputs of recommenders; substitutable and complementary relationships are generally not jointly modeled; and repeated message passing may accumulate noisy information (e.g., from description errors and inconsistent terminology) and reduce representation quality. To address these limitations, we propose LeadRec, an LLM-enhanced multi-hypergraph diffusion network. Specifically, an LLM-enhanced vector-quantized representation generation module transforms the representations output by the LLM into recommendation-oriented representations. A multi-view contrastive hypergraph convolution module jointly models high-order substitutable and complementary relationships 
+    
+[^2]: 超越查询重采样：LLM相关性裁判下系统差异的参考池区间
 
     Beyond Query Resampling: Reference-Pool Intervals for System Differences under LLM Relevance Judgments
 
@@ -40,7 +55,7 @@
 
     arXiv:2612.07802v1 Announce Type: new  Abstract: Retrieval evaluations compare systems with one or a few LLM relevance judges, yet intervals that resample only queries hold the judges fixed and measure within-panel precision alone. We construct a reference-pool interval that resamples queries and draws its judge layer from a reference pool that can be kept apart from the test panel. Its target is the system difference under a stated judge pool, here the 33 LLMJudge runs (seven teams) of TREC DL 2023. In pre-specified tests within this pool, with one judge and 10 to 25 queries, the query interval covers the pool difference at 0.84--0.89 and the reference-pool interval at 0.98--0.99. In post hoc analyses with reference judges from other teams or, in TREC DL 2020 and 2019, from other model families, the reference-pool interval covers each collection's pool difference at 0.92--0.97 on average across partitions, with 10 queries drawn without replacement. On those post hoc draws, it covers m
     
-[^2]: BAD：生成式推荐中的回溯自回归解码
+[^3]: BAD：生成式推荐中的回溯自回归解码
 
     BAD: Backtracking Autoregressive Decoding in Generative Recommendation
 
@@ -54,7 +69,7 @@
 
     arXiv:2612.07775v1 Announce Type: new  Abstract: Generative recommendation (GR) represents each item as a sequence of discrete tokens and autoregressively generates the target item token by token. However, because standard autoregressive decoding is strictly forward-only, once an incorrect token is selected, the generation is irreversibly trapped in an erroneous branch, rendering the target item permanently unreachable. Notably, our empirical analysis reveals that over 80\% of samples already go astray at the first token. While equipping decoding with a backtracking mechanism to step back from erroneous tokens is an intuitive remedy, realizing it in GR faces two primary challenges: backtracking probabilities are non-trivial to estimate, and explicit trial-and-error simulation incurs prohibitive latency while being incompatible with existing decoding strategies. To overcome these challenges, we propose \textbf{BAD} (\underline{\textbf{B}}acktracking \underline{\textbf{A}}utoregressive \
     
-[^3]: 面向文本到图像行人检索的视觉-语言身份重排序
+[^4]: 面向文本到图像行人检索的视觉-语言身份重排序
 
     Vision-Language Identity Reranking for Text-to-Image Person Retrieval
 
@@ -68,7 +83,7 @@
 
     arXiv:2612.07762v1 Announce Type: cross  Abstract: Text-to-image person retrieval (TIPR) searches a gallery for every image of a person described in natural language. A description is written from a single image, so other views of the person may hide some described attributes. Most rerankers, including recent ones built on vision-language models (VLMs), score each candidate independently and can rank such views below look-alikes. Even for a fine-tuned VLM reranker, an oracle that gives every view of the described person its best-matching view's score raises mAP by 10.7-16.1 points. To address this problem, we propose Vision-Language Identity Reranking (VLIR), which jointly learns cross-modal matching and intra-modal identity association within a single VLM. From the same visual tokens, the VLM produces a query-dependent match score and, through a linear head, a query-independent identity embedding. Identity-conditioned pooling then uses these embeddings to propagate the score of the be
     
-[^4]: 面向推荐的熟悉度感知分数调整：跨五项任务的实证研究
+[^5]: 面向推荐的熟悉度感知分数调整：跨五项任务的实证研究
 
     Familiarity-Aware Score Adjustment for Recommendation: An Empirical Study Across Five Tasks
 
@@ -82,7 +97,7 @@
 
     arXiv:2612.07549v1 Announce Type: new  Abstract: Sequential recommenders already learn from interaction histories. We study how much their rankings improve when candidates familiar to a user and candidates new to that user receive an explicit score adjustment, and when each group benefits from its own scorer. We compare the same baseline architecture with and without one validation-selected adjustment on KuaiLive, Twitch, Yambda, VTuber, and KuaiRec. Each KuaiRec scoring rule also selects its training epoch. Across the five tasks, mean relative gains in test normalized discounted cumulative gain (NDCG) range from 0.9% to 30.7%, with gains at all three seeds on every task. The value of separate scorers depends on the task and the model. On KuaiLive, a shared encoder with a history-aware output layer achieves nearly the same NDCG@20 as two separate scorers with about one quarter of their trainable parameters. On Twitch a different scorer for new streamers improves their ranks, while spli
     
-[^5]: EdgeVDB：一个用于亚毫秒级端侧RAG的324 KB向量数据库
+[^6]: EdgeVDB：一个用于亚毫秒级端侧RAG的324 KB向量数据库
 
     EdgeVDB: A 324 KB Vector Database for Sub-Millisecond On-Device RAG
 
@@ -96,7 +111,7 @@
 
     arXiv:2612.07423v1 Announce Type: cross  Abstract: Retrieval-augmented generation is moving onto phones and other edge devices, where the retrieval layer must fit in a small binary, run without a server, and perform well on mobile processors. We present EdgeVDB, an open-source embedded vector database written in C++17 with a single C interface used by Kotlin, Swift and Python bindings. Around an HNSW index it packages lexical (BM25) and structural ranking signals, a rule-based entity graph, an object and relation store, and device-to-device replication, in a 324 KB library. We evaluate the index on real sentence embeddings on four Android devices with processors from two vendors: a flagship (Snapdragon 8 Gen 3) and three mid-range chips. On all four, EdgeVDB is the fastest engine we tested at high recall. Over 57,638 vectors it reaches 0.994 recall@10 at a median of 0.48 ms per query on the flagship and 0.61 to 0.72 ms on the mid-range devices, which is 1.7 to 2.3 times faster than hns
     
-[^6]: 基于随机控制的可解释练习推荐
+[^7]: 基于随机控制的可解释练习推荐
 
     Interpretable Exercise Recommendation through Stochastic Control
 
@@ -110,7 +125,7 @@
 
     arXiv:2612.07250v1 Announce Type: cross  Abstract: We study the problem of personalized exercise recommendation to students in an online learning platform. We propose a framework based on partially observed Markov decision processes and item response theory to develop an interpretable model which achieves competitive performance on knowledge tracing benchmarks. A recommender based on a Monte Carlo tree search algorithm is presented. We also demonstrate that our model can be used to identify problematic questions within the question set, providing further utility to instructors.
     
-[^7]: ChunkingVDR：通过结构化页面块桥接页面级与标记级视觉文档检索
+[^8]: ChunkingVDR：通过结构化页面块桥接页面级与标记级视觉文档检索
 
     ChunkingVDR: Bridging Page-Level and Token-Level Visual Document Retrieval with Structured Page Chunks
 
@@ -124,7 +139,7 @@
 
     arXiv:2612.07150v1 Announce Type: new  Abstract: Visual Document Retrieval (VDR) builds retrieval systems by encoding page image into embedding with vision-language models. Existing methods face a fundamental trade-off. Token-level multi-vector models enable fine-grained evidence matching through late interaction, but require substantial storage and incur high retrieval latency. Page-level single-vector models are more efficient, but compress the entire page into a single global representation, causing local evidence to be overlooked. To address this issue, we propose **ChunkingVDR**, a chunk-level multi-vector VDR framework. It first constructs an axial chunk pyramid by partitioning pages along horizontal and vertical reading axes. A lightweight residual alignment adapter then calibrates query and chunk representations through multi-node contrastive learning. Finally, a two-route multi-scale retrieval algorithm aggregates query-relevant evidence across scales. Without costly token-lev
     
-[^8]: EmojiCorpusAnalyzer (ECA)：一个用于中文社交媒体语料库中表情符号的索引与检索工作台
+[^9]: EmojiCorpusAnalyzer (ECA)：一个用于中文社交媒体语料库中表情符号的索引与检索工作台
 
     EmojiCorpusAnalyzer (ECA): An Index and Retrieval Workbench for Emoji in Chinese Social-Media Corpora
 
@@ -138,7 +153,7 @@
 
     arXiv:2612.07075v1 Announce Type: cross  Abstract: EmojiCorpusAnalyzer (ECA) is a local workbench for indexing and retrieving Unicode and platform-native emoji in Chinese social-media corpora. ECA indexes each detected form by its exact surface string, class, and code-point span in the display text. The walkthrough uses two cleaned and masked demonstration corpora of 5,000 Weibo posts and 5,000 RedNote notes. The texts are paired on their counts of formal emoji, which include recognized Unicode sequences and profile-declared platform-native labels. Each corpus contains 3,439 texts with at least one formal emoji and 26,265 formal emoji occurrences. An exact-form query for U+2728 (SPARKLES) returns 766 occurrences in 264 Weibo texts and 527 in 245 RedNote texts. Matching-text counts agree across frequency and concordance, and the collocation anchors preserve the indexed spans. The verification scripts reproduce these checks with the documented corpora, profiles, and query settings.
     
-[^9]: 重排序遗漏了桥梁：用有据桥梁重排序诊断多跳RAG的失败
+[^10]: 重排序遗漏了桥梁：用有据桥梁重排序诊断多跳RAG的失败
 
     Reranking Misses the Bridge: Diagnosing Multi-Hop RAG Failures with Grounded-Bridge Reranking
 
@@ -152,7 +167,7 @@
 
     arXiv:2612.06892v1 Announce Type: cross  Abstract: Retrieval-augmented generation (RAG) has become the standard recipe for knowledge-intensive question answering, and its hardest setting is multi-hop QA, where evidence must be chained across passages. However, the reranker that selects which retrieved passages reach the reader often fails in this setting: standard cross-encoders and listwise LLM rerankers are unstable or even harmful on multi-hop queries. We trace this failure to the query-invisible bridge: a later-hop gold passage is relevant to an intermediate bridge entity rather than to the query surface, so relevance-based rerankers demote or drop gold that is already in the candidate pool; we confirm this diagnosis causally with an oracle bridge-injection probe. To address this issue, we propose Grounded-Bridge Reranking (GBR), a training-free reranker that (i) recovers the bridge entity through a citation-backed reasoning chain in a single LLM call, and (ii) grounds the recovere
     
-[^10]: 面向长期角色扮演智能体的角色人设条件化记忆构建
+[^11]: 面向长期角色扮演智能体的角色人设条件化记忆构建
 
     Persona-Conditioned Memory Construction for Long-Term Role-Playing Agents
 
@@ -166,7 +181,7 @@
 
     arXiv:2612.06745v1 Announce Type: new  Abstract: Persistent role-playing requires more than retrieving past events: an agent must remember how those events relate to its assigned character. Existing memory systems commonly preserve neutral facts, leaving such interpretation to response generation. We study persona-conditioned memory construction through RoleMemo, a dataset with separate training and evaluation splits for reasoning over dispersed evidence in long conversations. Its four reasoning tasks evaluate factual retrieval and the interpretations needed for in-character responses. Evaluation on RoleMemo exposes critical limitations of persona-agnostic frameworks. We thus propose DualMem, which stores facts and persona-conditioned insights as linked memory components. A 4-billion-parameter construction model learns this process through supervised fine-tuning and reinforcement learning. On RoleMemo, the trained model outperforms the evaluated zero-shot memory frameworks driven by De
     
-[^11]: E4EL：基于CRF的高效零样本端到端电商实体链接框架
+[^12]: E4EL：基于CRF的高效零样本端到端电商实体链接框架
 
     E4EL: CRF-Based Efficient Zero-Shot End-to-End Framework for E-Commerce Entity Linking
 
@@ -180,7 +195,7 @@
 
     arXiv:2612.06652v1 Announce Type: new  Abstract: Entity linking is a critical component of query understanding in e-commerce search. For a given user query, entity linking approaches ground mentions to catalog or Knowledge Graph entities, which are used in downstream systems for retrieval, recommendation, and relevance ranking. Prior approaches typically follow two paradigms in general. First, two-stage systems, which employ a bi-encoder to retrieve candidate entities followed by a cross-encoder for disambiguation. While these systems can perform zero-shot entity linking, their reliance on transformer backbones introduce non-trivial inference cost at e-commerce scale. Second, end-to-end generative models, which jointly detect mentions and generate corresponding entity names, but they cannot handle zero-shot entity linking for new inventory items whose names or IDs were unseen during training. To address these challenges, we present a lightweight alternative optimized for real-time e-co
     
-[^12]: 超越检索的排序：面向企业MCP工具发现的有界个性化、LLM重排序与精确名称解析
+[^13]: 超越检索的排序：面向企业MCP工具发现的有界个性化、LLM重排序与精确名称解析
 
     Ranking Beyond Retrieval: Bounded Personalization, LLM Reranking and Exact-Name Resolution for Enterprise MCP Tool Discovery
 
@@ -194,7 +209,7 @@
 
     arXiv:2612.06553v1 Announce Type: new  Abstract: Enterprise gateways for the Model Context Protocol (MCP) expose thousands of tools behind one endpoint, so LLM agents must find tools by search. Our earlier work, SCOUT, showed that hybrid sparse and dense retrieval cuts tool-schema tokens by about 99%, but the right tool is often in the candidate list without being first. This paper describes what we added after retrieval in a production gateway fronting 255 MCP servers (205 active, 3,021 tools), evaluated on a 50-query benchmark over a 2,264-tool registry snapshot. First, bounded personalization: an earlier usage boost, on a scale far larger than the gaps between fused ranks, pushed habitual tools above the correct one. Restricting the boost to the retrieval top 20 and capping it at 6% of the best fused score raised Hit@1 from 36% to 74% (20 queries gained, 1 lost; exact McNemar p < 1e-4). Second, an LLM predicate reranker answers one yes/no relevance question per candidate, and its or
     
-[^13]: Chopper：一种用于信用卡欺诈检测的商户级支付Transformer模型
+[^14]: Chopper：一种用于信用卡欺诈检测的商户级支付Transformer模型
 
     Chopper: A Merchant-Level Payment Transformer for Credit Card Fraud Detection
 
@@ -208,7 +223,7 @@
 
     arXiv:2612.06476v1 Announce Type: cross  Abstract: Every card payment processed by a payment service provider must be screened for fraud before it is authorized. Many fraud patterns, such as card-testing bursts and identities reused across unrelated cardholders, only emerge from the stream of payments received by a merchant, and are difficult to capture with per-payment engineered features. In this paper, we present Chopper, a transformer-based model that is pre-trained on merchant-level payment sequences and fine-tuned for credit card fraud detection. Chopper alternates attention within and across payments through a small set of summary tokens per payment, and it introduces two components tailored to payment data: 1) a within-sequence rank tokenization that exposes the repetition of high-cardinality identity attributes, such as card numbers, exactly and with a vocabulary independent of their cardinality; and 2) a leakage-free sequence construction that pairs the merchant's recent paym
     
-[^14]: 面向大语言模型事实性的证据图推理：基于信念函数融合的检索三元组方法
+[^15]: 面向大语言模型事实性的证据图推理：基于信念函数融合的检索三元组方法
 
     Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples
 
@@ -222,7 +237,7 @@
 
     arXiv:2612.06456v1 Announce Type: cross  Abstract: In claim verification, retrieval-augmented generation (RAG) reduces hallucination by supplying external context, but the retrieved evidence is combined inside the model's generation, so each fact's influence on the verdict is not represented, and a verdict is returned even when the evidence is weak or conflicting. We study whether structuring that evidence as a knowledge graph (KG) of atomic facts and explicitly modeling each fact's contribution can improve the factual consistency of large language models (LLMs).   We propose Evidential Graph Reasoning, a Dempster-Shafer reasoner over knowledge-graph triples that (i) attributes graded support and refutation to each fact, (ii) fuses them through compositional soft-logic operators, and (iii) abstains and defers when the fused mass supports no verdict. The aggregation is an explicit computation, so each fact's contribution to the outcome is inspectable rather than inferred.   Across AVeri
     
-[^15]: Granite 视觉嵌入模型 R2
+[^16]: Granite 视觉嵌入模型 R2
 
     Granite Embedding Vision R2
 
@@ -236,7 +251,7 @@
 
     arXiv:2611.35217v1 Announce Type: new  Abstract: We introduce granite-embedding-748m-vision-r2, a 748M-parameter multilingual embedding model that makes visual document retrieval practical at enterprise scale. It retrieves page images directly from text queries without OCR or layout analysis, producing both single-vector embeddings for fast search and compact multi-vector embeddings for accurate late interaction in one forward pass. Across eight visual document retrieval benchmarks, it averages 0.721 nDCG while encoding about 35 pages per second on one NVIDIA H200 GPU- faster than all 20 comparison models in our evaluation, placing it on the speed-quality Pareto front. The only evaluated model under 1B parameters with higher retrieval quality runs at half its speed and stores roughly 1,500 vectors per page, compared with about 600 for ours. The model also matches the text-only granite-embedding-311m-multilingual-r2 on multilingual text retrieval and can query existing text indexes buil
     
-[^16]: 面向科学综述的局部到全局句子级图重排序
+[^17]: 面向科学综述的局部到全局句子级图重排序
 
     Local-to-Global Sentence-Level Graph Reranking for Scientific Synthesis
 
@@ -250,7 +265,7 @@
 
     arXiv:2608.30525v1 Announce Type: new  Abstract: Retrieval-augmented scientific synthesis aims to answer complex research questions by integrating information from multiple papers into comprehensive and well-grounded responses. Since the generator can only synthesize the information selected and organized by the reranker, the quality of the generated synthesis depends critically on the reranked results. However, most rerankers operate at the passage level, which leaves key methodological, empirical, and comparative information buried in long and flat contexts, weakening the grounding of generated claims. Moreover, existing rerankers mainly rely on independent query-candidate scoring which overlooks complementary, contextual, and contrasting relations across scientific candidates, limiting information coverage and the comprehensiveness of the resulting synthesis. To address these limitations, we propose LoG-Reranker, a local-to-global sentence-level graph reranking framework for scienti
     
-[^17]: 后期交互检索中的尖峰劫持攻击
+[^18]: 后期交互检索中的尖峰劫持攻击
 
     Spike Hijacking in Late-Interaction Retrieval
 
@@ -264,7 +279,7 @@
 
     arXiv:2604.05253v2 Announce Type: replace-cross  Abstract: Late-interaction retrievers score a document with hard maximum similarity (MaxSim): each query token keeps only its best-matching document patch. We study how this rule shapes training and what it exposes to attack. In a controlled synthetic setting with in-batch contrastive training, MaxSim concentrates the patch-level gradient on far fewer patches than Top-k or softmax pooling, and its accuracy falls faster as documents get longer. On ColQwen2.5 the same ordering of gradient concentration holds without retraining. Targeted attacks on frozen models show the practical cost. Adding a few "spike" vectors, each the average of several query-token embeddings, to unrelated pages drops ColQwen2.5's Hit@1 from 0.588 to 0.135, and the attack cuts Hit@1 sharply on all six multi-vector checkpoints we test. A second attack needs no access to the index. Among queries that the clean retriever answers correctly, drawing the query's words on a
     
-[^18]: 一种用于可解释推荐的逻辑规则自编码器
+[^19]: 一种用于可解释推荐的逻辑规则自编码器
 
     A Logical-Rule Autoencoder for Interpretable Recommendations
 
@@ -278,7 +293,7 @@
 
     arXiv:2604.04270v2 Announce Type: replace-cross  Abstract: Most deep learning recommendation models operate as black boxes, relying on latent representations that obscure their decision processes. This lack of intrinsic interpretability raises concerns in applications that require transparency and accountability. In this work, we propose a Logical-rule Interpretable Autoencoder (LIA) for collaborative filtering that is interpretable by design. LIA introduces a learnable logical rule layer in which each rule neuron is equipped with a gate parameter that automatically selects between AND and OR operators during training, enabling the model to discover diverse logical patterns directly from data. To express both positive and negated conditions without doubling the input dimensionality, LIA encodes negation through the sign of connection weights, providing a parameter-efficient mechanism for literal selection and polarity. By learning explicit, human-readable reconstruction rules, LIA allo
     
-[^19]: AutoDataset：一个用于持续数据集发现与搜索的轻量级系统
+[^20]: AutoDataset：一个用于持续数据集发现与搜索的轻量级系统
 
     AutoDataset: A Lightweight System for Continuous Dataset Discovery and Search
 
@@ -292,7 +307,7 @@
 
     arXiv:2603.07271v2 Announce Type: replace  Abstract: The continuous expansion of task-specific datasets has become a major driver of progress in machine learning. However, discovering newly released datasets remains difficult, as existing platforms largely depend on manual curation or community submissions, leading to limited coverage and substantial delays. To address this challenge, we introduce AutoDataset, a lightweight, automated system for real-time dataset discovery and retrieval. AutoDataset adopts a paper-first approach by continuously monitoring arXiv to detect and index datasets directly from newly published research. The system operates through a low-overhead multi-stage pipeline. First, a lightweight classifier rapidly filters titles and abstracts to identify papers releasing datasets, achieving an F1 score of 0.94 with a median screening time of 9.56 ms per title--abstract pair. For identified papers, we parse PDFs with GROBID and apply a sentence-level extractor to extra
     
-[^20]: 面向生成式推荐的Trie感知Transformer
+[^21]: 面向生成式推荐的Trie感知Transformer
 
     Trie-Aware Transformers for Generative Recommendation
 
@@ -306,7 +321,7 @@
 
     arXiv:2602.21677v2 Announce Type: replace-cross  Abstract: Generative recommendation (GR) aligns with advances in generative AI by casting next-item prediction as token-level generation rather than score-based ranking. Most GR methods adopt a two-stage pipeline: (i) \textit{item tokenization}, which maps each item to a sequence of discrete, hierarchically-organized tokens; and (ii) \textit{autoregressive generation}, which predicts the next item's tokens conditioned on the tokens of user's interaction history. Although hierarchical tokenization induces a prefix tree (trie) over items, standard autoregressive modeling with conventional Transformers often flattens item tokens into a linear stream and overlooks the underlying topology. To address this, we propose TrieRec, a trie-aware generative recommendation method that augments Transformers with structural inductive biases via two positional encodings. First, a \textit{trie-aware absolute positional encoding} aggregates a token's (node
     
-[^21]: 压缩、交叉与扩展：面向可扩展高效推荐的多级压缩交叉网络
+[^22]: 压缩、交叉与扩展：面向可扩展高效推荐的多级压缩交叉网络
 
     Compress, Cross and Scale: Multi-Level Compression Cross Networks for Scalable and Efficient Recommendation
 

@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.07557",
     "context": "Title: Semiparametrically Efficient Difference-in-Differences Estimation with Multiple Time Points under Right Censoring\nAbstract: arXiv:2612.07557v1 Announce Type: cross  Abstract: In this article, we provide Difference-in-Differences (DiD) methods that accommodate right-censoring under sequential missingness at random. We provide identification, efficient influence functions, and estimators under a nonparametric model, enabling valid inference. This contribution is important because DiD is a widely used causal inference design for evaluating policy interventions, and recent advances -- most notably by Callaway and Sant'Anna (2021) -- extend the classical two-period DiD to settings with multiple time periods and staggered treatment adoption, targeting group-time average treatment effects and aggregations to summarize or highlight treatment effect heterogeneity. In applied work, the choice of time scale is central: we clarify how the interpretation of aggregated estimands depends on the chosen time scale, highlighting that both identification assumptions and target parameters are inherently time-scale dependent. I",
     "path": "papers/26/12/2612.07557.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1078,
+    "translated_title": "右删失情形下多时间点半参数有效的双重差分估计",
+    "translated_abstract": "本文提出了能够在随机序贯缺失假设下处理右删失问题的双重差分（DiD）方法。我们在非参数模型下提供了识别条件、有效影响函数及相应估计量，从而实现有效的统计推断。这一贡献非常重要，因为双重差分是评估政策干预时被广泛使用的因果推断设计，而近期的进展——尤其是 Callaway 和 Sant'Anna（2021）的工作——已将经典的两期双重差分扩展至多时间期和处理交错采纳的情形，针对组-时间平均处理效应及其聚合量，用以概括或突出处理效应的异质性。在应用研究中，时间尺度的选择至关重要：我们阐明了聚合估计量的解释如何依赖于所选的时间尺度，并强调识别假设和目标参数本质上都依赖于时间尺度。",
+    "tldr": "本文在非参数模型下提出了能够处理右删失的多时间点双重差分识别与半参数有效估计方法，并阐明了聚合估计量的解释本质上依赖于时间尺度的选择。",
+    "en_tdlr": "This paper develops identification, efficient influence functions, and semiparametrically efficient estimators for multi-period difference-in-differences under right censoring within a nonparametric model, clarifying that the interpretation of aggregated estimands is inherently time-scale dependent."
 }

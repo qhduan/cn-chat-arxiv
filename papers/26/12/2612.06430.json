@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.06430",
     "context": "Title: Rewriting Can Delete but Not Restore: A Sabotage-Evasion Tradeoff in Defending Fact-Checkers against Persuasion Attacks\nAbstract: arXiv:2612.06430v1 Announce Type: cross  Abstract: Persuasion attacks rewrite a claim with rhetorical techniques, such as appeals to authority or deliberate vagueness, while keeping it just as true or false. They make fact-checkers fail in two opposite ways: true claims get rejected (sabotage) and false claims get accepted (evasion). We evaluate a training-free defense that rewrites each incoming claim before verification, and find that it trades one failure for the other. On the FEVER benchmark with gold evidence, claim normalization by an 8B LLM gives the best accuracy of four defenses on four of five verifiers, against an attacker who searches the defended outputs. Yet its gain comes mostly from sabotage. Evasion falls less, and on three verifiers it rises. A simple entailment argument explains the asymmetry: adding content to a claim can only make a true claim lose its support, and removing content can only make a false claim lose its refutation. The errors of all five verifiers fo",
     "path": "papers/26/12/2612.06430.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1308,
+    "translated_title": "重写能删除却无法恢复：事实核查器抵御说服攻击中的破坏-规避权衡",
+    "translated_abstract": "说服攻击使用修辞技巧（如诉诸权威或刻意含糊）改写声明，同时保持其真假不变。它们使事实核查器以两种相反的方式失败：真声明被拒绝（破坏，sabotage）和假声明被接受（规避，evasion）。我们评估了一种无需训练的防御方法，该方法在验证前重写每个传入的声明，发现它只是以一种失败换取另一种失败。在带有黄金证据的FEVER基准测试中，面对搜索防御输出的攻击者，由8B大语言模型执行的声明归一化在五个验证器中的四个上取得了四种防御方法中的最佳准确率。然而其收益主要来自减少破坏。规避的下降较少，并且在三个验证器上反而上升。一个简单的蕴含论证解释了这种不对称性：向声明中添加内容只会使真声明失去支持，而删除内容只会使假声明失去反驳。所有五个验证器的错误……",
+    "tldr": "研究发现，通过重写声明来防御说服攻击存在破坏-规避权衡：向声明添加内容只会使真声明失去支持，删除内容只会使假声明失去反驳，因此重写防御只能将一种失败模式转换为另一种，而无法同时消除两者。",
+    "en_tdlr": "Claim rewriting defenses against persuasion attacks exhibit a sabotage-evasion tradeoff: adding content can only make true claims lose support, while removing content can only make false claims lose refutation, so rewriting merely trades one failure mode for another rather than eliminating both."
 }

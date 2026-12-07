@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.06808",
     "context": "Title: ShuffleSnap: strided windowed exact reassignment for point-to-grid layout\nAbstract: arXiv:2612.06808v1 Announce Type: new  Abstract: Giving each point of a 2D embedding its own grid cell with the least total squared displacement is a linear assignment problem too large for dense solvers at $10^5$ points. ShuffleSnap, inspired by Shellsort, solves small exact assignment problems in windows whose cells lie a stride apart, and shrinks the stride to one. Against certified optima it comes within hundredths of a percent on clustered layouts, including real UMAP embeddings, in seconds. Its errors are loops of one-cell shifts that no window can see, which make uniform points, concave masks and surplus cells hard.",
     "path": "papers/26/12/2612.06808.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1244,
+    "translated_title": "ShuffleSnap：面向点到网格布局的跨步窗口精确重分配",
+    "translated_abstract": "在总平方位移最小的前提下，为二维嵌入中的每个点分配其专属的网格单元是一个线性指派问题，当点数达到10^5时，其规模对稠密求解器而言过大。ShuffleSnap受希尔排序启发，在单元格彼此相隔一个步长的窗口内求解小型精确指派问题，并逐步将步长缩小至一。与经过认证的最优解相比，该方法在聚类布局（包括真实的UMAP嵌入）上可在数秒内取得相差仅百分之几以内的结果。其误差源于任何窗口都无法察觉的单格移动环路，这使得均匀分布的点、凹形掩膜以及单元格过剩的情形成为其难点。",
+    "tldr": "ShuffleSnap受希尔排序启发，通过在跨步窗口内进行精确指派并逐步缩小步长，能在数秒内近优地解决10^5量级点的二维嵌入点到网格分配问题。",
+    "en_tdlr": "ShuffleSnap, inspired by Shellsort, near-optimally solves point-to-grid assignment for 10^5-point 2D embeddings in seconds by performing exact assignments within strided windows and progressively shrinking the stride."
 }

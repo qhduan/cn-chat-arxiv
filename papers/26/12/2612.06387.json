@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.06387",
     "context": "Title: Unlabeled Prompt Optimization Through Multi-Agent Clustering of Execution Trajectories\nAbstract: arXiv:2612.06387v1 Announce Type: new  Abstract: Large language models (LLMs) are used in a growing number of applications and systems, and they increasingly work on their own as agents rather than as assistants that a person checks at each step. As their use expands into more domains, task misalignment can affect a growing range of critical systems, decisions, and actions. Meta-prompting methods improve alignment and performance by optimizing a target instruction set, the prompt or agent skill that an executor model follows to perform a task. They primarily rely on individual sample labels to specify the intended behavior and to guide revision. Labeling samples by hand does not scale and becomes impractical when inputs are long or complex. This limits the range of tasks a human can reasonably supervise and leaves gaps in alignment for segments of the data that are never labeled. Without proper alignment, an LLM may produce outputs, or an agent take actions, that conflict with the task",
     "path": "papers/26/12/2612.06387.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1127,
+    "translated_title": "通过多智能体执行轨迹聚类实现无标签提示优化",
+    "translated_abstract": "大型语言模型正被应用于越来越多的应用和系统中，它们越来越多地作为自主运行的智能体独立工作，而非由人工在每个步骤进行检查的助手。随着其应用扩展到更多领域，任务错位可能影响越来越广泛的关键系统、决策和行动。元提示方法通过优化目标指令集（即执行模型遵循以完成任务的提示或智能体技能）来改善对齐和性能。这类方法主要依赖单个样本标签来指定预期行为并指导修订。然而人工标注样本无法规模化，当输入冗长或复杂时更是不切实际。这限制了人类能够合理监督的任务范围，并在从未被标注的数据段中留下对齐空白。缺乏适当的对齐，LLM可能产生与任务冲突的输出，或智能体采取与任务冲突的行动。",
+    "tldr": "该论文提出一种无需人工样本标签的提示优化方法，通过对执行轨迹进行多智能体聚类来引导提示修订，解决了人工标注难以扩展且导致部分数据对齐缺失的问题。",
+    "en_tdlr": "This paper proposes a label-free prompt optimization method that guides prompt revision through multi-agent clustering of execution trajectories, addressing the scalability limitations of manual sample labeling and the resulting alignment gaps."
 }

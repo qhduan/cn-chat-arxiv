@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.06724",
     "context": "Title: AIX: Accessibility Tree-Based User Intent Extraction from Mobile UI Trajectories\nAbstract: arXiv:2612.06724v1 Announce Type: new  Abstract: Understanding user intent from UI interaction trajectories is essential for proactive and personalized human-AI interaction on mobile devices. Existing approaches typically rely on screenshot sequences processed by multimodal large language models, incurring substantial computational cost and latency that hinder continuous on-device deployment. In this work, we propose AIX (Accessibility tree-based user Intent eXtraction), a lightweight two-stage framework that provides an efficient alternative to screenshot-based visual inference. AIX first introduces a semantic region-enhanced action representation that leverages semantic regions constructed from accessibility trees (A11y trees) to transform low-level user operations into a context-rich structured semantic action sequence. It then trains a lightweight language model through fact-aware intent abstraction learning to map the resulting action sequence to a high-level intent while preservi",
     "path": "papers/26/12/2612.06724.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1248,
+    "translated_title": "AIX：基于无障碍树的移动UI轨迹用户意图抽取",
+    "translated_abstract": "从UI交互轨迹中理解用户意图，对于移动设备上主动式与个性化的人机智能交互至关重要。现有方法通常依赖多模态大语言模型处理的截图序列，这会带来巨大的计算成本和延迟，阻碍了在设备端的持续部署。在本工作中，我们提出了AIX（基于无障碍树的用户意图抽取），这是一个轻量级的两阶段框架，为基于截图的视觉推理提供了一种高效的替代方案。AIX首先引入了一种语义区域增强的动作表示，利用从无障碍树构建的语义区域，将低级用户操作转化为富含上下文的结构化语义动作序列；随后，通过事实感知的意图抽象学习训练一个轻量级语言模型，将该动作序列映射为高层意图，同时保留……（原文摘要在此处截断）",
+    "tldr": "该论文提出轻量级两阶段框架AIX，利用无障碍树构建语义区域将用户操作转化为结构化语义动作序列，并通过事实感知的意图抽象学习训练轻量语言模型，以低计算成本高效地从移动UI轨迹中抽取用户意图，替代昂贵的截图多模态推理方案。",
+    "en_tdlr": "AIX is a lightweight two-stage framework that extracts user intent from mobile UI trajectories by converting low-level operations into structured semantic action sequences via accessibility-tree-based semantic regions and training a compact language model with fact-aware intent abstraction learning, offering an efficient alternative to costly screenshot-based multimodal inference."
 }

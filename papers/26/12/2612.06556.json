@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.06556",
     "context": "Title: What Does Cross-Source On-Policy Distillation Transfer?\nAbstract: arXiv:2612.06556v1 Announce Type: new  Abstract: On-policy distillation trains a student on its own samples using a teacher's token distributions. Recent studies show that out-of-domain prompts can raise benchmark accuracy, but leave open how the prompt source changes student behavior and when in-domain prompts still matter. Comparing mathematics, code and chat prompts on Qwen3 and Gemma 3, we show that all sources improve cross-domain benchmarks and some shared behaviors, but move other behaviors in different directions, such as the mention of irrelevant numbers, format compliance and response length. In-domain prompts lead mainly when the student starts far below the teacher, and their advantage is small or absent when the gap is narrow. In Qwen3, parameter updates from different sources are nearly orthogonal and combine approximately additively through their mean and residuals, while a causal intervention dissociates one shared behavioral improvement from the mathematical gain. Choo",
     "path": "papers/26/12/2612.06556.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1468,
+    "translated_title": "跨来源在策略蒸馏到底传递了什么？",
+    "translated_abstract": "在策略蒸馏利用教师的词元分布在学生模型自身生成的样本上进行训练。近期研究表明，域外提示可以提升基准测试准确率，但提示来源如何改变学生模型的行为、以及何时域内提示仍然重要，这些问题尚未得到解答。通过在Qwen3和Gemma 3上比较数学、代码和聊天提示，我们发现所有来源都能提升跨领域基准成绩和某些共享行为，但会使其他行为朝不同方向变化，例如对无关数字的提及、格式遵循度和回复长度。域内提示主要在学生模型起点远低于教师模型时占据优势，而当两者差距较小时，其优势很小甚至不存在。在Qwen3中，来自不同来源的参数更新近乎正交，并通过均值与残差近似可加地组合，同时因果干预实验将一项共享的行为改进与数学能力增益解耦开来。",
+    "tldr": "该论文系统揭示了在策略蒸馏中不同来源提示（数学、代码、聊天）对跨领域能力和具体行为的差异化影响，发现参数更新近乎正交且可近似可加组合，并证明域内提示仅在师生差距较大时才具有显著优势。",
+    "en_tdlr": "This paper systematically reveals how different prompt sources (math, code, chat) in on-policy distillation differentially affect cross-domain benchmarks and specific behaviors, showing that parameter updates are nearly orthogonal and approximately additive, while in-domain prompts mainly help when the student-teacher gap is large."
 }

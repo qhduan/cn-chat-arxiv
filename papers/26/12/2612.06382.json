@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.06382",
     "context": "Title: An instance of size 7 with no weakly stable matching for three-sided matching with cyclic preferences\nAbstract: arXiv:2612.06382v1 Announce Type: new  Abstract: In three-sided matching with cyclic preferences there are n men, n women and n dogs; men rank women, women rank dogs, dogs rank men, with complete strict lists. A matching into triples is weakly stable if no man, woman and dog all strictly prefer each other to their partners. A weakly stable matching exists whenever n <= 5; instances without one were known for sizes 90 and 45 (from a reduction of Lam and Plaxton), 24 and 20 (Lerner), and 14 and 13 (earlier versions of this note). We give an explicit instance of size 7 with no weakly stable matching. Hence the least such size is 6 or 7, and by a simple padding argument such instances exist for every size from 7 on; size 6 is the only size left open. The instance was found by a counterexample-guided search over instances in which nine lists begin with the lists of the unsolvable instance of size 3 with incomplete lists that is the core of Lerner's construction. That each of its 25,401,600 ",
     "path": "papers/26/12/2612.06382.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1573,
+    "translated_title": "循环偏好三边匹配中一个规模为 7 且不存在弱稳定匹配的实例",
+    "translated_abstract": "在具有循环偏好的三边匹配问题中，存在 n 个男人、n 个女人和 n 只狗；男人对女人进行排序，女人对狗进行排序，狗对男人进行排序，且所有排序表均为完全严格列表。如果一个由三元组构成的匹配中，不存在任何一个男人、女人和狗三者都严格偏好彼此胜过各自匹配对象的情况，则称该匹配是弱稳定的。当 n ≤ 5 时，弱稳定匹配总是存在；而不存在弱稳定匹配的实例此前已知存在于规模 90 和 45（来自 Lam 和 Plaxton 的归约）、24 和 20（Lerner）以及 14 和 13（本注记的早期版本）。我们给出了一个规模为 7 的显式实例，该实例不存在弱稳定匹配。因此，此类无解实例的最小规模为 6 或 7，并且通过一个简单的填充论证，此类实例对于从 7 开始的每一个规模都存在；规模 6 是唯一尚待解决的问题。该实例是通过一种反例引导的搜索方法找到的，搜索范围限定为这样一类实例：其中九个排序表以一个规模为 3、带不完整列表且无可解匹配的实例的排序表开头，而该实例正是 Lerner 构造的核心。该实例的 25,401,600 个……",
+    "tldr": "本文通过反例引导的搜索构造出首个规模为 7 的显式实例，证明循环偏好三边匹配在该规模下不存在弱稳定匹配，将已知无解实例的最小规模从 13 降至 7，并表明此类实例对所有规模 ≥ 7 均存在，仅剩规模 6 尚未解决。",
+    "en_tdlr": "This paper presents an explicit instance of size 7 with no weakly stable matching for three-sided matching with cyclic preferences—found via counterexample-guided search—reducing the smallest known unsolvable size from 13 to 7, showing such instances exist for every size from 7 onward by a padding argument, and leaving only size 6 open."
 }

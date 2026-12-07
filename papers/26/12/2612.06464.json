@@ -4,9 +4,8 @@
     "link": "https://arxiv.org/abs/2612.06464",
     "context": "Title: AutoG2P: Efficient and Automated Sentence-Level Grapheme-to-Phoneme Annotation for Low-Resource Languages with Persian as a Case Study\nAbstract: arXiv:2612.06464v1 Announce Type: new  Abstract: The Grapheme-to-Phoneme (G2P) conversion task, which entails transforming a written text into its corresponding phonemic representation, is integral to enhancing the performance of Text-to-Speech (TTS) and Automatic Speech Recognition (ASR) systems. Despite significant progress in G2P methodologies for high-resource languages, this task remains a considerable challenge for low-resource languages, such as Persian, which possess distinct linguistic characteristics. Persian presents several complexities, including disparities between formal and informal language registers, the prevalence of homographs, the positioning of the Kasre Ezafe, and inconsistent use of the half-space character. These features undermine the effectiveness of traditional lexicon-based and rule-based G2P methods, underscoring the necessity for more robust, context-aware approaches. This study introduces a novel framework for automatically generating sentence-level G2P ",
     "path": "papers/26/12/2612.06464.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1209,
+    "translated_title": "AutoG2P：以波斯语为案例，面向低资源语言的高效自动化句级字素到音素标注",
+    "translated_abstract": "字素到音素（G2P）转换任务是指将书面文本转换为其对应的音素表示，对于提升文本转语音（TTS）和自动语音识别（ASR）系统的性能至关重要。尽管高资源语言的G2P方法已取得显著进展，但对于波斯语等具有独特语言特征的低资源语言而言，这项任务仍然是一个巨大的挑战。波斯语存在诸多复杂性，包括正式与非正式语言语体之间的差异、同形异义词的普遍存在、Kasre Ezafe（连接符）的位置问题以及半空格字符使用的不一致性。这些特征削弱了传统的基于词典和基于规则的G2P方法的有效性，凸显了对更强大、更具上下文感知能力的方法的需求。本研究引入了一种新颖的框架，用于自动生成句级G2P标注。",
+    "tldr": "该论文提出了AutoG2P框架，通过自动生成句级G2P标注，解决了波斯语等低资源语言因语体差异、同形异义词和半空格使用不一致等语言复杂性带来的字素到音素转换难题。"
 }

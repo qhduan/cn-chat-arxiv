@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.06341",
     "context": "Title: OwnPI: Your Own Principal Investigator\nAbstract: arXiv:2612.06341v1 Announce Type: new  Abstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into a sustained research workflow remains challenging. Here, we present a research agent, OwnPI, designed to achieve end-to-end research from an initial question through the preparation of a scientific manuscript and its accompanying materials. OwnPI currently focuses on neuroscience and closely related areas, and its architecture separates a general research core from domain-specific extensions. The core organizes work into stages, applies iterative produce--review cycles to research objectives, and provides high-level guidance on the overall direction of a project. It also supports the management of research progress, ongoing processes, and plans over long-running research trajectories. The domain-specific extensions include a hierarchical knowledge base and an agent-facing toolkit for brain-data research workflows. Ultimately, Ow",
     "path": "papers/26/12/2612.06341.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 945,
+    "translated_title": "OwnPI：你自己的首席研究员",
+    "translated_abstract": "AI研究智能体日益能够支持科学过程中的各类任务，然而将这些任务协调为持续的研究工作流仍然充满挑战。在此，我们提出一个研究智能体OwnPI，旨在实现从初始研究问题到科学论文手稿及其配套材料准备的端到端研究。OwnPI目前专注于神经科学及其密切相关领域，其架构将通用研究核心与领域特定扩展相分离。核心部分将工作组织为不同阶段，对研究目标应用迭代的“产出一审查”循环，并为项目的整体方向提供高层指导。它还支持在长期运行的研究轨迹中对研究进展、进行中的过程和计划进行管理。领域特定扩展包括一个分层知识库以及一个面向智能体的脑数据研究工作流工具包。",
+    "tldr": "OwnPI是一个端到端的AI研究智能体，通过将通用研究核心与神经科学领域特定扩展相结合的架构，实现从初始研究问题到科学论文及其配套材料的完整研究流程管理与推进。",
+    "en_tdlr": "OwnPI is an end-to-end AI research agent that, through an architecture separating a general research core from neuroscience-specific extensions, manages and advances the complete research workflow from an initial question to a scientific manuscript and its accompanying materials."
 }

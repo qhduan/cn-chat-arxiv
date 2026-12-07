@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.07017",
     "context": "Title: Implementing AUTOSAR OS Schedule Tables in an OSEK-Compatible Real-Time Operating System\nAbstract: arXiv:2612.07017v1 Announce Type: cross  Abstract: OSEK/VDX OS, the operating system standard used in many automotive control units, is event-triggered. Tasks run when other tasks, interrupt routines or alarms activate them. Periodic and time-triggered task sequences have to be built from alarms and counters, which becomes hard to follow as the number of alarms grows. AUTOSAR OS keeps the OSEK programming model and adds Schedule Tables: statically configured timetables that activate tasks and set events at fixed offsets on a counter, and that can be synchronised to a global time base. The goal of this report is to show how Schedule Tables bring time-triggered activation into an event-triggered OSEK kernel, and what an implementation has to take care of. The report describes the semantics of AUTOSAR OS Schedule Tables and their integration into DOSEK, an OSEK-compatible real-time operating system developed for teaching at Hochschule Esslingen, University of Applied Sciences. The impleme",
     "path": "papers/26/12/2612.07017.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1067,
+    "translated_title": "在兼容OSEK的实时操作系统中实现AUTOSAR OS调度表",
+    "translated_abstract": "OSEK/VDX OS是许多汽车控制单元所采用的操作系统标准，它采用事件触发机制，即任务在其他任务、中断例程或警报的激活下运行。周期性和时间触发的任务序列必须通过警报和计数器来构建，当警报数量增多时，这种结构变得难以维护和理解。AUTOSAR OS保留了OSEK编程模型，并新增了调度表：这是一种静态配置的时间表，能够在计数器的固定偏移处激活任务和设置事件，并且可以与全局时基同步。本报告的目标是展示调度表如何将时间触发式激活引入事件触发的OSEK内核，以及实现时需要注意的事项。报告描述了AUTOSAR OS调度表的语义及其在DOSEK中的集成，DOSEK是埃斯林根应用科学大学为教学目的开发的兼容OSEK的实时操作系统。该实现……",
+    "tldr": "本文展示了如何将AUTOSAR OS的时间触发式调度表集成到事件触发的OSEK兼容实时操作系统DOSEK中，实现基于计数器固定偏移的周期性任务激活与全局时基同步。",
+    "en_tdlr": "This paper demonstrates how AUTOSAR OS Schedule Tables bring time-triggered task activation into an event-triggered OSEK-compatible real-time operating system (DOSEK), enabling statically configured periodic task activation synchronized to a global time base."
 }

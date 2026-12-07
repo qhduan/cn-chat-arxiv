@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.06650",
     "context": "Title: Calibrated Closed-Form Direct Knowledge Editing in Language Models\nAbstract: arXiv:2612.06650v1 Announce Type: new  Abstract: BRaiN trains, serves, and edits language models without additional training runs for editing. It writes and erases factual associations, preserves selected behaviour during edits, and transfers knowledge from a fine-tuned model to its base as a compact patch. Each edit uses one least-squares solve per layer across a band of MLP output projections. A short gradient search on a single residual-stream vector determines the desired change at the subject key. The solve penalises changes to projection outputs on preserved text and held keys, with weights calibrated to write a specified fraction of each change. The resulting low-rank adapter can be served alongside the base or merged into it. We describe the method, supported edit types, and implementation across five architecture families, and evaluate each experiment in three runs on an A100. On Qwen3-0.6B, all six invented facts hold after editing in every run, with 71% success on held-out p",
     "path": "papers/26/12/2612.06650.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1274,
+    "translated_title": "语言模型中经校准的闭式直接知识编辑",
+    "translated_abstract": "arXiv:2612.06650v1 公告类型：新论文。摘要：BRaiN 在训练、服务和编辑语言模型时，无需为编辑而进行额外的训练运行。它可以写入和擦除事实关联，在编辑过程中保留选定的行为，并将微调模型的知识以紧凑补丁的形式迁移到其基础模型中。每次编辑在对一个 MLP 输出投影带范围内对每层执行一次最小二乘求解。对单个残差流向量进行的短梯度搜索确定了在主体键处所需的变化。该求解会对保留文本和被固定键上投影输出的变化施加惩罚，其权重经过校准，以写入每次变化中指定的比例。所得的低秩适配器可以与基础模型一起部署，或直接合并到基础模型中。我们描述了该方法、支持的编辑类型以及在五个架构系列中的实现，并在 A100 上通过三次运行对每个实验进行评估。在 Qwen3-0.6B 上，所有六个人造事实在每次运行的编辑后均成立，在保留的提示上成功率为 71%。",
+    "tldr": "BRaiN 提出一种经校准的闭式最小二乘直接知识编辑方法，无需额外训练即可在语言模型中写入与擦除事实并保留原有行为，还能以紧凑低秩补丁的形式将微调模型的知识迁移到基础模型。",
+    "en_tdlr": "BRaiN introduces a calibrated closed-form least-squares method for direct knowledge editing in language models, enabling fact writing and erasure without additional training while preserving behavior and transferring fine-tuned knowledge to base models as a compact low-rank patch."
 }
