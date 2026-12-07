@@ -1,0 +1,12 @@
+{
+    "title": "Diversity, Disagreement, and Information Aggregation",
+    "abstract": "arXiv:2612.06946v1 Announce Type: new  Abstract: Two imperfectly informed experts are hired to advise a decision maker. The experts are assumed to report their private information truthfully. In this paper we compare the informativeness of different joint (conditional on the true state) distributions of the experts' private signals, keeping the conditional marginal distribution of each expert's private signal given and fixed. Our comparisons use Blackwell's (Blackwell, 1951) notion of informativeness. We interpret \"diversity\" as disagreement among experts about which state is more likely to be the true state. We find that more disagreement in one or both states may increase informativeness. Some forms of disagreement may thus be a manifestation of beneficial diversity.",
+    "link": "https://arxiv.org/abs/2612.06946",
+    "context": "Title: Diversity, Disagreement, and Information Aggregation\nAbstract: arXiv:2612.06946v1 Announce Type: new  Abstract: Two imperfectly informed experts are hired to advise a decision maker. The experts are assumed to report their private information truthfully. In this paper we compare the informativeness of different joint (conditional on the true state) distributions of the experts' private signals, keeping the conditional marginal distribution of each expert's private signal given and fixed. Our comparisons use Blackwell's (Blackwell, 1951) notion of informativeness. We interpret \"diversity\" as disagreement among experts about which state is more likely to be the true state. We find that more disagreement in one or both states may increase informativeness. Some forms of disagreement may thus be a manifestation of beneficial diversity.",
+    "path": "papers/26/12/2612.06946.json",
+    "total_tokens": 940,
+    "translated_title": "多样性、分歧与信息聚合",
+    "translated_abstract": "两位信息不完全的专家受聘为一名决策者提供建议，并假设他们会如实报告自己的私人信息。本文在保持每位专家私人信号在真实状态给定时的条件边际分布不变的前提下，比较专家私人信号的不同联合分布（以真实状态为条件）的信息量大小。我们的比较采用Blackwell（1951）提出的信息量概念。我们将“多样性”解释为专家之间对于哪个状态更可能是真实状态所存在的分歧。我们发现，在一个或两个状态下更多的分歧可能会提高信息量。因此，某些形式的分歧可能是有益多样性的体现。",
+    "tldr": "在保持每位专家私人信号边际分布不变的前提下，专家之间更大的分歧（多样性）可能提升信息聚合的信息量，因此某些形式的分歧其实是有益的。",
+    "en_tdlr": "Holding each expert's marginal signal distribution fixed, greater disagreement (diversity) between experts can increase the informativeness of aggregated information, implying that some forms of disagreement reflect beneficial diversity."
+}

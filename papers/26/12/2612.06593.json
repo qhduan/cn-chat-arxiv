@@ -1,0 +1,12 @@
+{
+    "title": "CRPS-Var: Variational data assimilation of noisy and extremely sparse observations",
+    "abstract": "arXiv:2612.06593v1 Announce Type: new  Abstract: Data assimilation (DA) combines observations and model forecasts to estimate the system state. We introduce CRPS-Var, a variational DA framework that leverages a stochastically forced forward model representing a conditional distribution over physically plausible future states. This allows DA to be reinterpreted as a search problem: identifying the forcing whose forecast best agrees with observations. Concretely, we implement our forward model as a generative model trained with the Continuous Ranked Probability Score (CRPS), a strictly proper scoring rule widely used in probabilistic state-of-the-art AI weather models. We find that CRPS-Var is particularly effective in the presence of sparse or noisy observations. That is, we obtain meaningful analysis increments from observation densities as low as 0.01%, corresponding to a handful of measurements. Beyond robustness to sparse and noisy observations, the approach naturally yields state-d",
+    "link": "https://arxiv.org/abs/2612.06593",
+    "context": "Title: CRPS-Var: Variational data assimilation of noisy and extremely sparse observations\nAbstract: arXiv:2612.06593v1 Announce Type: new  Abstract: Data assimilation (DA) combines observations and model forecasts to estimate the system state. We introduce CRPS-Var, a variational DA framework that leverages a stochastically forced forward model representing a conditional distribution over physically plausible future states. This allows DA to be reinterpreted as a search problem: identifying the forcing whose forecast best agrees with observations. Concretely, we implement our forward model as a generative model trained with the Continuous Ranked Probability Score (CRPS), a strictly proper scoring rule widely used in probabilistic state-of-the-art AI weather models. We find that CRPS-Var is particularly effective in the presence of sparse or noisy observations. That is, we obtain meaningful analysis increments from observation densities as low as 0.01%, corresponding to a handful of measurements. Beyond robustness to sparse and noisy observations, the approach naturally yields state-d",
+    "path": "papers/26/12/2612.06593.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

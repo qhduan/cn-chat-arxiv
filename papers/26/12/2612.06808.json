@@ -1,0 +1,12 @@
+{
+    "title": "ShuffleSnap: strided windowed exact reassignment for point-to-grid layout",
+    "abstract": "arXiv:2612.06808v1 Announce Type: new  Abstract: Giving each point of a 2D embedding its own grid cell with the least total squared displacement is a linear assignment problem too large for dense solvers at $10^5$ points. ShuffleSnap, inspired by Shellsort, solves small exact assignment problems in windows whose cells lie a stride apart, and shrinks the stride to one. Against certified optima it comes within hundredths of a percent on clustered layouts, including real UMAP embeddings, in seconds. Its errors are loops of one-cell shifts that no window can see, which make uniform points, concave masks and surplus cells hard.",
+    "link": "https://arxiv.org/abs/2612.06808",
+    "context": "Title: ShuffleSnap: strided windowed exact reassignment for point-to-grid layout\nAbstract: arXiv:2612.06808v1 Announce Type: new  Abstract: Giving each point of a 2D embedding its own grid cell with the least total squared displacement is a linear assignment problem too large for dense solvers at $10^5$ points. ShuffleSnap, inspired by Shellsort, solves small exact assignment problems in windows whose cells lie a stride apart, and shrinks the stride to one. Against certified optima it comes within hundredths of a percent on clustered layouts, including real UMAP embeddings, in seconds. Its errors are loops of one-cell shifts that no window can see, which make uniform points, concave masks and surplus cells hard.",
+    "path": "papers/26/12/2612.06808.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

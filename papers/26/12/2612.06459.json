@@ -1,0 +1,12 @@
+{
+    "title": "Few-shot Task Learning via Compositional Concept Inference",
+    "abstract": "arXiv:2612.06459v1 Announce Type: new  Abstract: Humans can learn new tasks from just a few demonstrations. Prior methods like behavior cloning struggle to replicate this ability because they imitate demonstrations without learning the underlying concepts, such as goals, positional relations, and constraints. To address this challenge, we propose COIN, an approach that solves novel tasks by inferring familiar concepts from contextual demonstrations then composing them. We implement this approach with a diffusion model, and show that it is effective at few-shot learning across diverse domains. On tasks including object rearrangement and goal-oriented navigation, COIN recombines previously seen concepts to solve novel tasks at inference time. On the LIBERO robotics benchmark, COIN achieves a 96.6% average success rate on LIBERO-90, matching pretrained policies such as $\\pi_0$ with roughly $7\\times$ fewer parameters. When fine-tuning on unseen tasks with limited demonstrations, COIN outpe",
+    "link": "https://arxiv.org/abs/2612.06459",
+    "context": "Title: Few-shot Task Learning via Compositional Concept Inference\nAbstract: arXiv:2612.06459v1 Announce Type: new  Abstract: Humans can learn new tasks from just a few demonstrations. Prior methods like behavior cloning struggle to replicate this ability because they imitate demonstrations without learning the underlying concepts, such as goals, positional relations, and constraints. To address this challenge, we propose COIN, an approach that solves novel tasks by inferring familiar concepts from contextual demonstrations then composing them. We implement this approach with a diffusion model, and show that it is effective at few-shot learning across diverse domains. On tasks including object rearrangement and goal-oriented navigation, COIN recombines previously seen concepts to solve novel tasks at inference time. On the LIBERO robotics benchmark, COIN achieves a 96.6% average success rate on LIBERO-90, matching pretrained policies such as $\\pi_0$ with roughly $7\\times$ fewer parameters. When fine-tuning on unseen tasks with limited demonstrations, COIN outpe",
+    "path": "papers/26/12/2612.06459.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

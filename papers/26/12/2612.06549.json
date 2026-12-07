@@ -1,0 +1,12 @@
+{
+    "title": "Does Multi-Task Learning Work for Crystals? A Systematic Study and a Knowledge-Guided Mixture-of-Experts",
+    "abstract": "arXiv:2612.06549v1 Announce Type: new  Abstract: Crystal property prediction is essential for accelerating materials discovery in energy, catalysis, and electronics. Despite significant progress, most recent approaches use single-task learning (STL), training one model per property. The cost of characterizing a material thus scales linearly with the number of properties, and the physical coupling among properties is ignored. Multi-task learning (MTL) is the principled alternative, yet it has not been systematically explored for crystalline materials. To the best of our knowledge, we present the first systematic study of MTL for crystal multi-property prediction, covering representative scalarization, gradient-manipulation, and Mixture-of-Experts (MoE) methods on three major benchmarks (SNUMAT, JARVIS-DFT, and Materials Project) spanning 18 properties. Our study reveals a pronounced efficiency-performance trade-off among existing MTL methods. Scalarization methods do not perform reliabl",
+    "link": "https://arxiv.org/abs/2612.06549",
+    "context": "Title: Does Multi-Task Learning Work for Crystals? A Systematic Study and a Knowledge-Guided Mixture-of-Experts\nAbstract: arXiv:2612.06549v1 Announce Type: new  Abstract: Crystal property prediction is essential for accelerating materials discovery in energy, catalysis, and electronics. Despite significant progress, most recent approaches use single-task learning (STL), training one model per property. The cost of characterizing a material thus scales linearly with the number of properties, and the physical coupling among properties is ignored. Multi-task learning (MTL) is the principled alternative, yet it has not been systematically explored for crystalline materials. To the best of our knowledge, we present the first systematic study of MTL for crystal multi-property prediction, covering representative scalarization, gradient-manipulation, and Mixture-of-Experts (MoE) methods on three major benchmarks (SNUMAT, JARVIS-DFT, and Materials Project) spanning 18 properties. Our study reveals a pronounced efficiency-performance trade-off among existing MTL methods. Scalarization methods do not perform reliabl",
+    "path": "papers/26/12/2612.06549.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

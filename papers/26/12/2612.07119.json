@@ -1,0 +1,12 @@
+{
+    "title": "Same Gini, Same Income Gaps, Different Inequality",
+    "abstract": "arXiv:2612.07119v1 Announce Type: new  Abstract: Two income distributions can have the same Gini coefficient and identical pairwise income gaps, yet differ in inequality according to transfer-sensitive measures. Changing the metric underlying the Gini breaks the tie. Incomes are divided by a threshold and mapped onto a circle, with gaps measured along it. This note shows that, under suitable rank conditions, a regressive transfer among lower incomes offset by a progressive transfer of equal size and rank span among higher incomes leaves the conventional Gini unchanged but strictly increases the resulting circular Gini. On non-negative incomes, this holds at every threshold.",
+    "link": "https://arxiv.org/abs/2612.07119",
+    "context": "Title: Same Gini, Same Income Gaps, Different Inequality\nAbstract: arXiv:2612.07119v1 Announce Type: new  Abstract: Two income distributions can have the same Gini coefficient and identical pairwise income gaps, yet differ in inequality according to transfer-sensitive measures. Changing the metric underlying the Gini breaks the tie. Incomes are divided by a threshold and mapped onto a circle, with gaps measured along it. This note shows that, under suitable rank conditions, a regressive transfer among lower incomes offset by a progressive transfer of equal size and rank span among higher incomes leaves the conventional Gini unchanged but strictly increases the resulting circular Gini. On non-negative incomes, this holds at every threshold.",
+    "path": "papers/26/12/2612.07119.json",
+    "total_tokens": 943,
+    "translated_title": "相同的基尼系数、相同的收入差距、不同的不平等",
+    "translated_abstract": "两个收入分布可以具有相同的基尼系数和完全相同的两两收入差距，但根据对转移敏感的度量方法，它们的不平等程度却可能不同。改变基尼系数所基于的度量方式可以打破这种平局。本文将收入通过一个阈值进行划分并映射到一个圆上，差距沿着该圆进行测量。这篇简报表明，在适当的排序条件下，较低收入之间的累退性转移若被较高收入之间具有相同规模和排序跨度的累进性转移所抵消，传统基尼系数将保持不变，但所得的圆形基尼系数却会严格增加。对于非负收入，这一结论在每个阈值处都成立。",
+    "tldr": "本文提出将收入按阈值映射到圆上计算“圆形基尼系数”，从而在传统基尼系数和两两收入差距完全相同的情况下，仍能区分出不同的不平等程度。",
+    "en_tdlr": "This paper proposes a \"circular Gini\" that maps incomes onto a circle via a threshold, enabling the distinction of inequality even when distributions share the same conventional Gini coefficient and identical pairwise income gaps."
+}

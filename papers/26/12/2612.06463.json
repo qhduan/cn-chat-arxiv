@@ -1,0 +1,11 @@
+{
+    "title": "Comment on \"The Converse Envelope Theorem\"",
+    "abstract": "arXiv:2612.06463v1 Announce Type: new  Abstract: Sinander's Lemma 2(ii)$\\Rightarrow$(i) is false: a decision rule satisfies the outer first-order condition while the two sides of the envelope formula are $1$ and $0$. A second counterexample combines compact actions, jointly continuous payoffs, and an optimal decision rule whose deviation integrals are undefined. The stated payoff assumptions induce a supremum metric and a topology on payoff-equivalence classes. We expose errors in the implementability proof and the definition of the strict outer Spence--Mirrlees condition, and refute the convergence result used in selling information. We prove a repaired envelope theorem for measurable profile paths and continuity of preferences in binary information sales with prior $1/2$.",
+    "link": "https://arxiv.org/abs/2612.06463",
+    "context": "Title: Comment on \"The Converse Envelope Theorem\"\nAbstract: arXiv:2612.06463v1 Announce Type: new  Abstract: Sinander's Lemma 2(ii)$\\Rightarrow$(i) is false: a decision rule satisfies the outer first-order condition while the two sides of the envelope formula are $1$ and $0$. A second counterexample combines compact actions, jointly continuous payoffs, and an optimal decision rule whose deviation integrals are undefined. The stated payoff assumptions induce a supremum metric and a topology on payoff-equivalence classes. We expose errors in the implementability proof and the definition of the strict outer Spence--Mirrlees condition, and refute the convergence result used in selling information. We prove a repaired envelope theorem for measurable profile paths and continuity of preferences in binary information sales with prior $1/2$.",
+    "path": "papers/26/12/2612.06463.json",
+    "total_tokens": 982,
+    "translated_title": "对“逆包络定理”的评论",
+    "translated_abstract": "Sinander的引理2(ii)⇒(i)是错误的：存在一个决策规则满足外一阶条件，但包络公式的两边分别为1和0。第二个反例结合了紧行动集、联合连续支付，以及一个其偏离积分无定义的最优决策规则。文中所述的支付假设诱导出一个上确界度量以及支付等价类上的拓扑。我们揭示了可实施性证明以及严格外Spence-Mirrlees条件定义中的错误，并驳斥了用于信息出售问题的收敛性结果。我们为可测的剖面路径证明了一个修复后的包络定理，以及在先验概率为1/2的二元信息出售中偏好的连续性。",
+    "tldr": "本文指出Sinander“逆包络定理”中引理2、可实施性证明、严格外Spence-Mirrlees条件定义及信息出售收敛结果均存在错误，并通过反例加以驳斥，同时证明了一个修复后的包络定理。"
+}

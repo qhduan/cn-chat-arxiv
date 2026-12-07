@@ -1,0 +1,12 @@
+{
+    "title": "Taxonomic and Spatial Geometry in Phytoplankton Monitoring Data",
+    "abstract": "arXiv:2612.07058v1 Announce Type: new  Abstract: This early-stage study, investigates how geometry-aware metrics and models can support the analysis of phytoplankton monitoring data. We study subsets of 169,015 records from the German Marine Environmental Database. The data naturally exhibit two structures guiding modelling choice: a hierarchical taxonomy over plankton observations and a spatial graph induced by the monitoring stations. We show that Tree-Wasserstein is more robust to variation in taxonomic resolution than a well-established metric for plankton community comparison, Bray-Curtis. We further identify spatial distance-decay in the data and show that graph-based forecasting improves over a local baselines at most stations.",
+    "link": "https://arxiv.org/abs/2612.07058",
+    "context": "Title: Taxonomic and Spatial Geometry in Phytoplankton Monitoring Data\nAbstract: arXiv:2612.07058v1 Announce Type: new  Abstract: This early-stage study, investigates how geometry-aware metrics and models can support the analysis of phytoplankton monitoring data. We study subsets of 169,015 records from the German Marine Environmental Database. The data naturally exhibit two structures guiding modelling choice: a hierarchical taxonomy over plankton observations and a spatial graph induced by the monitoring stations. We show that Tree-Wasserstein is more robust to variation in taxonomic resolution than a well-established metric for plankton community comparison, Bray-Curtis. We further identify spatial distance-decay in the data and show that graph-based forecasting improves over a local baselines at most stations.",
+    "path": "papers/26/12/2612.07058.json",
+    "total_tokens": 993,
+    "translated_title": "浮游植物监测数据中的分类学与空间几何结构",
+    "translated_abstract": "这项早期研究探讨了如何利用几何感知的度量指标和模型来支持浮游植物监测数据的分析。我们研究了来自德国海洋环境数据库的169,015条记录的子集。这些数据天然呈现出两种指导建模选择的结构：浮游生物观测数据上的层次化分类体系，以及由监测站点构成的空间图。我们证明，与浮游生物群落比较领域的经典度量指标Bray-Curtis相比，Tree-Wasserstein距离对分类分辨率变化具有更强的鲁棒性。我们进一步识别出数据中的空间距离衰减现象，并证明基于图的预测方法在大多数监测站点上优于局部基线方法。",
+    "tldr": "该研究针对浮游植物监测数据引入几何感知方法，证明Tree-Wasserstein距离在分类分辨率变化下比Bray-Curtis更稳健，并发现基于图的空间预测在大多数监测站点上优于局部基线方法。",
+    "en_tdlr": "This study applies geometry-aware metrics and models to phytoplankton monitoring data, demonstrating that Tree-Wasserstein is more robust than Bray-Curtis to taxonomic resolution variation, and that graph-based forecasting outperforms local baselines at most monitoring stations."
+}

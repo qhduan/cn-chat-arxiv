@@ -1,0 +1,12 @@
+{
+    "title": "Projection Methods for Transport-Based Quantiles in Hilbert Spaces",
+    "abstract": "arXiv:2612.07374v1 Announce Type: cross  Abstract: We develop a projection method for computing transport-based quantiles of functional observations. The method projects the data and a fixed Hilbert-space reference measure onto the same finite-dimensional subspaces and solves an optimal assignment problem. We establish mean-square convergence of the population distribution and quantile maps and consistency of the empirical ranks. Under Lipschitz and strong monotonicity assumptions, we obtain bounds for the errors of empirical ranks and quantiles. These bounds separate the projection, sampling and reference-grid errors and show the role of the basis. Under geometric decay of the coefficients, they give a rate for every projection dimension that grows at least like $\\sqrt{\\log n}$. We also study bases estimated by functional principal component analysis on an independent sample. A validation criterion selects the projection dimension by comparing estimated ranks with a common reference d",
+    "link": "https://arxiv.org/abs/2612.07374",
+    "context": "Title: Projection Methods for Transport-Based Quantiles in Hilbert Spaces\nAbstract: arXiv:2612.07374v1 Announce Type: cross  Abstract: We develop a projection method for computing transport-based quantiles of functional observations. The method projects the data and a fixed Hilbert-space reference measure onto the same finite-dimensional subspaces and solves an optimal assignment problem. We establish mean-square convergence of the population distribution and quantile maps and consistency of the empirical ranks. Under Lipschitz and strong monotonicity assumptions, we obtain bounds for the errors of empirical ranks and quantiles. These bounds separate the projection, sampling and reference-grid errors and show the role of the basis. Under geometric decay of the coefficients, they give a rate for every projection dimension that grows at least like $\\sqrt{\\log n}$. We also study bases estimated by functional principal component analysis on an independent sample. A validation criterion selects the projection dimension by comparing estimated ranks with a common reference d",
+    "path": "papers/26/12/2612.07374.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

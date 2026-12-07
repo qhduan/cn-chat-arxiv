@@ -1,0 +1,12 @@
+{
+    "title": "Semiparametrically Efficient Difference-in-Differences Estimation with Multiple Time Points under Right Censoring",
+    "abstract": "arXiv:2612.07557v1 Announce Type: cross  Abstract: In this article, we provide Difference-in-Differences (DiD) methods that accommodate right-censoring under sequential missingness at random. We provide identification, efficient influence functions, and estimators under a nonparametric model, enabling valid inference. This contribution is important because DiD is a widely used causal inference design for evaluating policy interventions, and recent advances -- most notably by Callaway and Sant'Anna (2021) -- extend the classical two-period DiD to settings with multiple time periods and staggered treatment adoption, targeting group-time average treatment effects and aggregations to summarize or highlight treatment effect heterogeneity. In applied work, the choice of time scale is central: we clarify how the interpretation of aggregated estimands depends on the chosen time scale, highlighting that both identification assumptions and target parameters are inherently time-scale dependent. I",
+    "link": "https://arxiv.org/abs/2612.07557",
+    "context": "Title: Semiparametrically Efficient Difference-in-Differences Estimation with Multiple Time Points under Right Censoring\nAbstract: arXiv:2612.07557v1 Announce Type: cross  Abstract: In this article, we provide Difference-in-Differences (DiD) methods that accommodate right-censoring under sequential missingness at random. We provide identification, efficient influence functions, and estimators under a nonparametric model, enabling valid inference. This contribution is important because DiD is a widely used causal inference design for evaluating policy interventions, and recent advances -- most notably by Callaway and Sant'Anna (2021) -- extend the classical two-period DiD to settings with multiple time periods and staggered treatment adoption, targeting group-time average treatment effects and aggregations to summarize or highlight treatment effect heterogeneity. In applied work, the choice of time scale is central: we clarify how the interpretation of aggregated estimands depends on the chosen time scale, highlighting that both identification assumptions and target parameters are inherently time-scale dependent. I",
+    "path": "papers/26/12/2612.07557.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

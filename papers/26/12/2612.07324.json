@@ -1,0 +1,12 @@
+{
+    "title": "From RAGs to rich responses. Enhancing LLM reliability through retrieval-augmented generation",
+    "abstract": "arXiv:2612.07324v1 Announce Type: cross  Abstract: How can Large Language Models (LLMs) be made reliable for historical research? This article tests a retrieval-augmented generation (RAG) pipeline combining models with vector-based retrieval from a corpus of the German newspaper DER SPIEGEL. Results show that while RAG reduces hallucinations, results vary in quality. We argue that its value depends on domain expertise, parameter optimisation, and transparent documentation, supporting but not replacing historical interpretation.",
+    "link": "https://arxiv.org/abs/2612.07324",
+    "context": "Title: From RAGs to rich responses. Enhancing LLM reliability through retrieval-augmented generation\nAbstract: arXiv:2612.07324v1 Announce Type: cross  Abstract: How can Large Language Models (LLMs) be made reliable for historical research? This article tests a retrieval-augmented generation (RAG) pipeline combining models with vector-based retrieval from a corpus of the German newspaper DER SPIEGEL. Results show that while RAG reduces hallucinations, results vary in quality. We argue that its value depends on domain expertise, parameter optimisation, and transparent documentation, supporting but not replacing historical interpretation.",
+    "path": "papers/26/12/2612.07324.json",
+    "total_tokens": 842,
+    "translated_title": "从RAG到丰富回应：通过检索增强生成提升大语言模型的可靠性",
+    "translated_abstract": "如何使大语言模型（LLM）在历史研究中变得可靠？本文测试了一种检索增强生成（RAG）管道，该管道将模型与基于向量的检索相结合，语料库来自德国报纸《明镜周刊》（DER SPIEGEL）。结果表明，尽管RAG减少了幻觉现象，但结果质量参差不齐。我们认为其价值取决于领域专业知识、参数优化和透明的文档记录，RAG能够支持但不能替代历史解释。",
+    "tldr": "RAG管道通过结合《明镜周刊》语料库的向量检索可减少LLM的幻觉，但其效果依赖于领域专业知识、参数优化和透明文档，只能辅助而不能替代历史研究中的解释工作。",
+    "en_tdlr": "A RAG pipeline combining LLMs with vector-based retrieval from the DER SPIEGEL corpus reduces hallucinations, but its effectiveness depends on domain expertise, parameter optimization, and transparent documentation—supporting rather than replacing historical interpretation."
+}

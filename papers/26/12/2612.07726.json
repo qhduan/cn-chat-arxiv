@@ -1,0 +1,12 @@
+{
+    "title": "The Data Processing Inequality for Divergences and its Gap",
+    "abstract": "arXiv:2612.07726v1 Announce Type: new  Abstract: We provide a novel proof for the data processing inequality for $f$-divergences exploiting the homogeneity of the convex perspective transform and the partition property of $f$-divergences and showing the statement in full generality. Furthermore, we investigate the gap of the data processing inequality which can be written as an integral over one-dimensional Bregman divergences and extend existing results to the non-differentiable case. We close with an examination of the gap and give an interpretation in terms of minimal Bregman loss.",
+    "link": "https://arxiv.org/abs/2612.07726",
+    "context": "Title: The Data Processing Inequality for Divergences and its Gap\nAbstract: arXiv:2612.07726v1 Announce Type: new  Abstract: We provide a novel proof for the data processing inequality for $f$-divergences exploiting the homogeneity of the convex perspective transform and the partition property of $f$-divergences and showing the statement in full generality. Furthermore, we investigate the gap of the data processing inequality which can be written as an integral over one-dimensional Bregman divergences and extend existing results to the non-differentiable case. We close with an examination of the gap and give an interpretation in terms of minimal Bregman loss.",
+    "path": "papers/26/12/2612.07726.json",
+    "total_tokens": 915,
+    "translated_title": "散度的数据处理不等式及其间隙",
+    "translated_abstract": "我们利用凸透视变换的齐次性和 f-散度的分割性质，为 f-散度的数据处理不等式提供了一种新颖的证明方法，并以完全一般性的形式证明了该命题。此外，我们研究了数据处理不等式的间隙，该间隙可以表示为对一维 Bregman 散度的积分形式，并将现有结果推广到不可微的情形。最后，我们对间隙进行了考察，并从最小 Bregman 损失的角度给出了一种解释。",
+    "tldr": "本文利用凸透视变换的齐次性和 f-散度的分割性质给出了数据处理不等式的新证明，将不等式间隙表示为一维 Bregman 散度的积分，推广到不可微情形，并从最小 Bregman 损失角度解释了该间隙。",
+    "en_tdlr": "This paper provides a novel proof of the data processing inequality for f-divergences using the homogeneity of the convex perspective transform and the partition property, expresses its gap as an integral over one-dimensional Bregman divergences, extends existing results to the non-differentiable case, and interprets the gap in terms of minimal Bregman loss."
+}

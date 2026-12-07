@@ -1,0 +1,12 @@
+{
+    "title": "Efficient, Accurate and Stable Gradients for Neural ODEs",
+    "abstract": "arXiv:2410.11648v3 Announce Type: replace  Abstract: Training Neural ODEs requires backpropagating through an ODE solve. The state-of-the-art backpropagation method is recursive checkpointing that balances recomputation with memory cost. Here, we introduce a class of algebraically reversible ODE solvers that significantly improve upon both the time and memory cost of recursive checkpointing. The reversible solvers presented calculate exact gradients, are high-order and numerically stable -- strictly improving on previous reversible architectures. On scientific modeling and time series classification experiments, reversible solvers reduce the training time by more than 2x while using at least 10x less memory on average than recursive checkpointing.",
+    "link": "https://arxiv.org/abs/2410.11648",
+    "context": "Title: Efficient, Accurate and Stable Gradients for Neural ODEs\nAbstract: arXiv:2410.11648v3 Announce Type: replace  Abstract: Training Neural ODEs requires backpropagating through an ODE solve. The state-of-the-art backpropagation method is recursive checkpointing that balances recomputation with memory cost. Here, we introduce a class of algebraically reversible ODE solvers that significantly improve upon both the time and memory cost of recursive checkpointing. The reversible solvers presented calculate exact gradients, are high-order and numerically stable -- strictly improving on previous reversible architectures. On scientific modeling and time series classification experiments, reversible solvers reduce the training time by more than 2x while using at least 10x less memory on average than recursive checkpointing.",
+    "path": "papers/24/10/2410.11648.json",
+    "total_tokens": 892,
+    "translated_title": "面向神经常微分方程的高效、精确且稳定的梯度",
+    "translated_abstract": "训练神经常微分方程（Neural ODEs）需要通过ODE求解器进行反向传播。目前最先进的反向传播方法是递归检查点方法，它在重新计算与内存开销之间取得平衡。本文引入了一类代数可逆的ODE求解器，显著改善了递归检查点在时间和内存成本上的表现。所提出的可逆求解器能够计算精确梯度，具有高阶精度且数值稳定——严格优于先前的可逆架构。在科学建模和时间序列分类实验中，可逆求解器将训练时间缩短超过2倍，同时平均内存使用量比递归检查点少至少10倍。",
+    "tldr": "本文提出了一类代数可逆的ODE求解器，在保证梯度精确、高阶且数值稳定的前提下，将Neural ODEs的训练时间缩短超过2倍、内存占用减少至少10倍，严格优于递归检查点等先前方法。",
+    "en_tdlr": "This paper introduces a class of algebraically reversible ODE solvers that compute exact, high-order, and numerically stable gradients for Neural ODEs, reducing training time by over 2x and memory usage by at least 10x compared to recursive checkpointing."
+}

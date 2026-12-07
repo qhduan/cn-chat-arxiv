@@ -1,0 +1,12 @@
+{
+    "title": "An instance of size 7 with no weakly stable matching for three-sided matching with cyclic preferences",
+    "abstract": "arXiv:2612.06382v1 Announce Type: new  Abstract: In three-sided matching with cyclic preferences there are n men, n women and n dogs; men rank women, women rank dogs, dogs rank men, with complete strict lists. A matching into triples is weakly stable if no man, woman and dog all strictly prefer each other to their partners. A weakly stable matching exists whenever n <= 5; instances without one were known for sizes 90 and 45 (from a reduction of Lam and Plaxton), 24 and 20 (Lerner), and 14 and 13 (earlier versions of this note). We give an explicit instance of size 7 with no weakly stable matching. Hence the least such size is 6 or 7, and by a simple padding argument such instances exist for every size from 7 on; size 6 is the only size left open. The instance was found by a counterexample-guided search over instances in which nine lists begin with the lists of the unsolvable instance of size 3 with incomplete lists that is the core of Lerner's construction. That each of its 25,401,600 ",
+    "link": "https://arxiv.org/abs/2612.06382",
+    "context": "Title: An instance of size 7 with no weakly stable matching for three-sided matching with cyclic preferences\nAbstract: arXiv:2612.06382v1 Announce Type: new  Abstract: In three-sided matching with cyclic preferences there are n men, n women and n dogs; men rank women, women rank dogs, dogs rank men, with complete strict lists. A matching into triples is weakly stable if no man, woman and dog all strictly prefer each other to their partners. A weakly stable matching exists whenever n <= 5; instances without one were known for sizes 90 and 45 (from a reduction of Lam and Plaxton), 24 and 20 (Lerner), and 14 and 13 (earlier versions of this note). We give an explicit instance of size 7 with no weakly stable matching. Hence the least such size is 6 or 7, and by a simple padding argument such instances exist for every size from 7 on; size 6 is the only size left open. The instance was found by a counterexample-guided search over instances in which nine lists begin with the lists of the unsolvable instance of size 3 with incomplete lists that is the core of Lerner's construction. That each of its 25,401,600 ",
+    "path": "papers/26/12/2612.06382.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

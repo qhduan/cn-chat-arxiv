@@ -1,0 +1,12 @@
+{
+    "title": "Calibrated Closed-Form Direct Knowledge Editing in Language Models",
+    "abstract": "arXiv:2612.06650v1 Announce Type: new  Abstract: BRaiN trains, serves, and edits language models without additional training runs for editing. It writes and erases factual associations, preserves selected behaviour during edits, and transfers knowledge from a fine-tuned model to its base as a compact patch. Each edit uses one least-squares solve per layer across a band of MLP output projections. A short gradient search on a single residual-stream vector determines the desired change at the subject key. The solve penalises changes to projection outputs on preserved text and held keys, with weights calibrated to write a specified fraction of each change. The resulting low-rank adapter can be served alongside the base or merged into it. We describe the method, supported edit types, and implementation across five architecture families, and evaluate each experiment in three runs on an A100. On Qwen3-0.6B, all six invented facts hold after editing in every run, with 71% success on held-out p",
+    "link": "https://arxiv.org/abs/2612.06650",
+    "context": "Title: Calibrated Closed-Form Direct Knowledge Editing in Language Models\nAbstract: arXiv:2612.06650v1 Announce Type: new  Abstract: BRaiN trains, serves, and edits language models without additional training runs for editing. It writes and erases factual associations, preserves selected behaviour during edits, and transfers knowledge from a fine-tuned model to its base as a compact patch. Each edit uses one least-squares solve per layer across a band of MLP output projections. A short gradient search on a single residual-stream vector determines the desired change at the subject key. The solve penalises changes to projection outputs on preserved text and held keys, with weights calibrated to write a specified fraction of each change. The resulting low-rank adapter can be served alongside the base or merged into it. We describe the method, supported edit types, and implementation across five architecture families, and evaluate each experiment in three runs on an A100. On Qwen3-0.6B, all six invented facts hold after editing in every run, with 71% success on held-out p",
+    "path": "papers/26/12/2612.06650.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

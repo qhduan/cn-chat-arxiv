@@ -1,0 +1,12 @@
+{
+    "title": "General-purpose language models predict variant effects across molecular systems",
+    "abstract": "arXiv:2612.07874v1 Announce Type: new  Abstract: General-purpose language models are emerging as promising tools for predicting mutational effects. Here, we benchmarked their performance across diverse molecular systems under zero-shot and few-shot settings, as well as multi-round feedback-guided candidate selection. These models matched or outperformed specialized biological models, and further analyses indicate that general biological knowledge and reasoning underpin this performance.",
+    "link": "https://arxiv.org/abs/2612.07874",
+    "context": "Title: General-purpose language models predict variant effects across molecular systems\nAbstract: arXiv:2612.07874v1 Announce Type: new  Abstract: General-purpose language models are emerging as promising tools for predicting mutational effects. Here, we benchmarked their performance across diverse molecular systems under zero-shot and few-shot settings, as well as multi-round feedback-guided candidate selection. These models matched or outperformed specialized biological models, and further analyses indicate that general biological knowledge and reasoning underpin this performance.",
+    "path": "papers/26/12/2612.07874.json",
+    "total_tokens": 755,
+    "translated_title": "通用语言模型预测分子系统中的变异效应",
+    "translated_abstract": "通用语言模型正在成为预测突变效应的有前景的工具。在本研究中，我们在零样本和少样本设置以及多轮反馈引导的候选选择条件下，对这些模型在多种分子系统中的表现进行了基准测试。这些模型的表现与专门的生物模型相当甚至更优，进一步的分析表明，通用的生物学知识和推理能力是其优异表现的基础。",
+    "tldr": "本研究通过基准测试证明，通用语言模型在零样本、少样本及多轮反馈引导设置下，预测多种分子系统中突变效应的能力可与专门的生物模型相当甚至更优，其表现源于模型具备的通用生物学知识和推理能力。",
+    "en_tdlr": "This study benchmarks general-purpose language models across diverse molecular systems, showing they match or outperform specialized biological models in predicting mutational effects under zero-shot, few-shot, and feedback-guided settings, with performance underpinned by general biological knowledge and reasoning."
+}

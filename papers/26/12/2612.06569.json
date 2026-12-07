@@ -1,0 +1,12 @@
+{
+    "title": "Inconsistency of Deep Random Forests",
+    "abstract": "arXiv:2612.06569v1 Announce Type: new  Abstract: We establish inconsistency of deep random forest estimators with fixed node-size parameters under mild conditions, regardless of how many trees are averaged. The variance of these estimators can be bounded away from zero uniformly over the sample size and the number of trees. We then show that double machine learning estimators, like the augmented inverse probability weighting estimator, using deep random forests may remain consistent when constructed carefully. However, standard confidence intervals may severely undercover because they ignore nonnegligible uncertainty from training the deep random forests.",
+    "link": "https://arxiv.org/abs/2612.06569",
+    "context": "Title: Inconsistency of Deep Random Forests\nAbstract: arXiv:2612.06569v1 Announce Type: new  Abstract: We establish inconsistency of deep random forest estimators with fixed node-size parameters under mild conditions, regardless of how many trees are averaged. The variance of these estimators can be bounded away from zero uniformly over the sample size and the number of trees. We then show that double machine learning estimators, like the augmented inverse probability weighting estimator, using deep random forests may remain consistent when constructed carefully. However, standard confidence intervals may severely undercover because they ignore nonnegligible uncertainty from training the deep random forests.",
+    "path": "papers/26/12/2612.06569.json",
+    "total_tokens": 846,
+    "translated_title": "深度随机森林的不一致性",
+    "translated_abstract": "我们在温和条件下证明了具有固定节点大小参数的深度随机森林估计量的不一致性，无论对多少棵树进行平均都无法改变这一结果。这些估计量的方差可以在样本量和树的数量上被一致地界定为远离零。随后我们表明，使用深度随机森林的双重机器学习估计量（如增广逆概率加权估计量）在谨慎构造时可能保持一致性。然而，标准置信区间可能严重低估真实值，因为它们忽略了训练深度随机森林所带来的不可忽略的不确定性。",
+    "tldr": "本文证明了固定节点大小参数的深度随机森林估计量无论平均多少棵树都是不一致的，而双重机器学习估计量虽可谨慎构造以保持一致性，但其标准置信区间因忽略训练不确定性而会严重低估。",
+    "en_tdlr": "This paper establishes that deep random forest estimators with fixed node-size parameters are inconsistent regardless of the number of trees averaged, and while carefully constructed double machine learning estimators may remain consistent, standard confidence intervals severely undercover due to ignored training uncertainty."
+}

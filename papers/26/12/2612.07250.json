@@ -1,0 +1,12 @@
+{
+    "title": "Interpretable Exercise Recommendation through Stochastic Control",
+    "abstract": "arXiv:2612.07250v1 Announce Type: cross  Abstract: We study the problem of personalized exercise recommendation to students in an online learning platform. We propose a framework based on partially observed Markov decision processes and item response theory to develop an interpretable model which achieves competitive performance on knowledge tracing benchmarks. A recommender based on a Monte Carlo tree search algorithm is presented. We also demonstrate that our model can be used to identify problematic questions within the question set, providing further utility to instructors.",
+    "link": "https://arxiv.org/abs/2612.07250",
+    "context": "Title: Interpretable Exercise Recommendation through Stochastic Control\nAbstract: arXiv:2612.07250v1 Announce Type: cross  Abstract: We study the problem of personalized exercise recommendation to students in an online learning platform. We propose a framework based on partially observed Markov decision processes and item response theory to develop an interpretable model which achieves competitive performance on knowledge tracing benchmarks. A recommender based on a Monte Carlo tree search algorithm is presented. We also demonstrate that our model can be used to identify problematic questions within the question set, providing further utility to instructors.",
+    "path": "papers/26/12/2612.07250.json",
+    "total_tokens": 819,
+    "translated_title": "基于随机控制的可解释练习推荐",
+    "translated_abstract": "我们研究了在线学习平台中面向学生的个性化练习推荐问题。我们提出了一个基于部分可观测马尔可夫决策过程和项目反应理论的框架，以构建一个在知识追踪基准测试中取得有竞争力表现的可解释模型。我们给出了一个基于蒙特卡洛树搜索算法的推荐器。我们还证明了该模型可用于识别题库中存在问题的题目，从而为教师提供更多实用价值。",
+    "tldr": "该论文提出了一个基于部分可观测马尔可夫决策过程与项目反应理论的可解释个性化练习推荐框架，结合蒙特卡洛树搜索算法实现推荐，并能识别题库中的问题题目以辅助教师。",
+    "en_tdlr": "This paper proposes an interpretable framework for personalized exercise recommendation based on partially observed Markov decision processes and item response theory, employing Monte Carlo tree search for recommendations while also enabling identification of problematic questions to assist instructors."
+}

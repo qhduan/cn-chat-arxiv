@@ -1,0 +1,12 @@
+{
+    "title": "Persons or institutions? Novelty in the ECB's monetary policy statements",
+    "abstract": "arXiv:2612.07188v1 Announce Type: new  Abstract: We measure the novelty of the European Central Bank's introductory statement, that is, how much it changes from one meeting to the next. Each section is compared with its own earlier versions, so the topic is held fixed. Using 235 statements from 2002 to 2025, we ask whether novelty is driven by the people in charge, external shocks or the institution. The statement behaves like an institutional text, as changes in the presidency leave novelty unchanged. By contrast, financial stress raises novelty, policy uncertainty lowers it, and geopolitical risk shifts where it shows up.",
+    "link": "https://arxiv.org/abs/2612.07188",
+    "context": "Title: Persons or institutions? Novelty in the ECB's monetary policy statements\nAbstract: arXiv:2612.07188v1 Announce Type: new  Abstract: We measure the novelty of the European Central Bank's introductory statement, that is, how much it changes from one meeting to the next. Each section is compared with its own earlier versions, so the topic is held fixed. Using 235 statements from 2002 to 2025, we ask whether novelty is driven by the people in charge, external shocks or the institution. The statement behaves like an institutional text, as changes in the presidency leave novelty unchanged. By contrast, financial stress raises novelty, policy uncertainty lowers it, and geopolitical risk shifts where it shows up.",
+    "path": "papers/26/12/2612.07188.json",
+    "total_tokens": 1008,
+    "translated_title": "个人还是机构？欧洲央行货币政策声明中的新颖性",
+    "translated_abstract": "我们衡量欧洲央行开场声明的新颖性，即声明在两次会议之间的变化程度。每个部分都与其自身的历史版本进行对比，从而使主题保持固定。利用2002年至2025年的235份声明，我们探究新颖性究竟是由掌权者个人、外部冲击还是机构本身所驱动。结果表明该声明表现得如同机构性文本，因为行长更替并未改变其新颖性。相比之下，金融压力会提高新颖性，政策不确定性会降低新颖性，而地缘政治风险则会改变新颖性在声明中出现的位置。",
+    "tldr": "通过对比2002–2025年欧洲央行235份开场声明各部分与其历史版本的变化程度，研究发现声明的新颖性主要由金融压力等外部冲击驱动、随政策不确定性下降，而行长更替几乎不产生影响，表明该声明是机构性文本而非取决于掌权个人。",
+    "en_tdlr": "Measuring the novelty of 235 ECB introductory statements (2002–2025) section by section, the paper finds that financial stress raises novelty, policy uncertainty lowers it, and presidential turnover leaves it unchanged, showing the statement behaves as an institutional text rather than a personal one."
+}
