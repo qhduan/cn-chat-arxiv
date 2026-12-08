@@ -1,0 +1,12 @@
+{
+    "title": "WeLD: Label-Free Distillation of Weak-Form Estimators for Physical World Models",
+    "abstract": "arXiv:2612.08407v1 Announce Type: new  Abstract: Physical world models must often adapt to unknown episode-specific dynamics such as wave speeds, diffusivity, or dispersion from sparse, noisy observations in order to predict how a new state will evolve. Supervised neural inverse maps require ground-truth labels and degrade on unseen initial conditions (ICs), whereas classical weak-form estimators require long windows and frequently become ill-conditioned or undefined on two noisy frames. We introduce Weak-form Label-free Distillation (WeLD), which combines label-free full-trajectory weak-form distillation with scale-safe and, on periodic domains, exact translation-invariant harmonic weighting to extract transferable scalar PDE parameters from two noisy observations. Rather than rolling out in an abstract latent embedding, WeLD maps physical-field snapshots into explicit scalar PDE coefficients and forecasts directly in physical field space. WeLD significantly improves upon classical tw",
+    "link": "https://arxiv.org/abs/2612.08407",
+    "context": "Title: WeLD: Label-Free Distillation of Weak-Form Estimators for Physical World Models\nAbstract: arXiv:2612.08407v1 Announce Type: new  Abstract: Physical world models must often adapt to unknown episode-specific dynamics such as wave speeds, diffusivity, or dispersion from sparse, noisy observations in order to predict how a new state will evolve. Supervised neural inverse maps require ground-truth labels and degrade on unseen initial conditions (ICs), whereas classical weak-form estimators require long windows and frequently become ill-conditioned or undefined on two noisy frames. We introduce Weak-form Label-free Distillation (WeLD), which combines label-free full-trajectory weak-form distillation with scale-safe and, on periodic domains, exact translation-invariant harmonic weighting to extract transferable scalar PDE parameters from two noisy observations. Rather than rolling out in an abstract latent embedding, WeLD maps physical-field snapshots into explicit scalar PDE coefficients and forecasts directly in physical field space. WeLD significantly improves upon classical tw",
+    "path": "papers/26/12/2612.08407.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

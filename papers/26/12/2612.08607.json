@@ -1,0 +1,12 @@
+{
+    "title": "What-If Weights: Adapting a Frozen World Model to Physical Faults with a Few Dials",
+    "abstract": "arXiv:2612.08607v1 Announce Type: cross  Abstract: World models let a robot plan by predicting the outcomes of its commands before executing them. Once trained, however, a world model is frozen at the physics of its training data, while the physics of a deployed robot can change at any time. For instance, when a motor starts responding more strongly than before, the model's predictions err in the same direction at every step, and the planner fails on attempt after attempt. Existing remedies either relearn many parameters from the few transitions observed on the robot, which is slow, or must be built into training, which excludes already trained models. We present What-If Weights, which prepares a frozen world model for potential faults before deployment and adapts it on the robot without fine-tuning. Our method requires no data from the faulty world, and leverages a basic simulator in which a fault can be switched on. We efficiently pre-tune a copy of the model on episodes replayed in ",
+    "link": "https://arxiv.org/abs/2612.08607",
+    "context": "Title: What-If Weights: Adapting a Frozen World Model to Physical Faults with a Few Dials\nAbstract: arXiv:2612.08607v1 Announce Type: cross  Abstract: World models let a robot plan by predicting the outcomes of its commands before executing them. Once trained, however, a world model is frozen at the physics of its training data, while the physics of a deployed robot can change at any time. For instance, when a motor starts responding more strongly than before, the model's predictions err in the same direction at every step, and the planner fails on attempt after attempt. Existing remedies either relearn many parameters from the few transitions observed on the robot, which is slow, or must be built into training, which excludes already trained models. We present What-If Weights, which prepares a frozen world model for potential faults before deployment and adapts it on the robot without fine-tuning. Our method requires no data from the faulty world, and leverages a basic simulator in which a fault can be switched on. We efficiently pre-tune a copy of the model on episodes replayed in ",
+    "path": "papers/26/12/2612.08607.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

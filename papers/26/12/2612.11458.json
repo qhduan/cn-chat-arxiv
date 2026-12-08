@@ -1,0 +1,12 @@
+{
+    "title": "ACUC-FM: Anchored Contextual UtilityCalibrated Flow Matching for Multi-Agent Interactive Trajectory Prediction",
+    "abstract": "arXiv:2612.11458v1 Announce Type: new  Abstract: Human-robot interaction and collective behavior understanding draw on multi-agent trajectory prediction in applications such as robot navigation among pedestrians and sports motion analysis. To capture uncertainty in motion prediction, flow matching offers a generative framework for modeling multiple plausible trajectories conditioned on interaction context. However, a key limitation remains: existing models mainly minimize the overall prediction error without explicitly assessing whether neighboring-agent context reduces or increases the task error, leaving beneficial and harmful contextual effects neither distinguished nor constrained. To address this limitation, we propose ACUC-FM, an anchored contextual utility calibration framework for context-conditioned flow matching in multi-agent trajectory prediction. Keeping the base condition fixed, ACUC-FM constructs paired factual and counterfactual predictions at matched flow states and ti",
+    "link": "https://arxiv.org/abs/2612.11458",
+    "context": "Title: ACUC-FM: Anchored Contextual UtilityCalibrated Flow Matching for Multi-Agent Interactive Trajectory Prediction\nAbstract: arXiv:2612.11458v1 Announce Type: new  Abstract: Human-robot interaction and collective behavior understanding draw on multi-agent trajectory prediction in applications such as robot navigation among pedestrians and sports motion analysis. To capture uncertainty in motion prediction, flow matching offers a generative framework for modeling multiple plausible trajectories conditioned on interaction context. However, a key limitation remains: existing models mainly minimize the overall prediction error without explicitly assessing whether neighboring-agent context reduces or increases the task error, leaving beneficial and harmful contextual effects neither distinguished nor constrained. To address this limitation, we propose ACUC-FM, an anchored contextual utility calibration framework for context-conditioned flow matching in multi-agent trajectory prediction. Keeping the base condition fixed, ACUC-FM constructs paired factual and counterfactual predictions at matched flow states and ti",
+    "path": "papers/26/12/2612.11458.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

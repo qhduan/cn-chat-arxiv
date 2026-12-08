@@ -1,0 +1,12 @@
+{
+    "title": "An ISO 23053:2023 inspired framework for analysing computational models and simulations related to economics",
+    "abstract": "arXiv:2612.08926v1 Announce Type: new  Abstract: A recent phenomenon in computational modelling is the lack of replicability and comparability of studies. The main objective of this work is to determine if the same can be determined in economic sciences circumscribed to scientific articles published during 2025 in the repository JSTOR. It is studied whether the works have replicability and comparability following a framework inspired by ISO 23053:2023. The main result is to demonstrate that the studied population possesses a high degree of comparability and replicability achieved by following standards.",
+    "link": "https://arxiv.org/abs/2612.08926",
+    "context": "Title: An ISO 23053:2023 inspired framework for analysing computational models and simulations related to economics\nAbstract: arXiv:2612.08926v1 Announce Type: new  Abstract: A recent phenomenon in computational modelling is the lack of replicability and comparability of studies. The main objective of this work is to determine if the same can be determined in economic sciences circumscribed to scientific articles published during 2025 in the repository JSTOR. It is studied whether the works have replicability and comparability following a framework inspired by ISO 23053:2023. The main result is to demonstrate that the studied population possesses a high degree of comparability and replicability achieved by following standards.",
+    "path": "papers/26/12/2612.08926.json",
+    "total_tokens": 860,
+    "translated_title": "一个受ISO 23053:2023启发的用于分析经济学相关计算模型与仿真的框架",
+    "translated_abstract": "计算建模领域近期出现的一个现象是研究缺乏可重复性和可比性。本研究的主要目标是确定在经济学领域（限于2025年发表在JSTOR存储库中的科学文章）是否也存在同样的现象。本研究采用受ISO 23053:2023启发的框架，考察这些文章是否具有可重复性和可比性。主要结果表明，所研究的文献群体通过遵循标准实现了高度的可比性和可重复性。",
+    "tldr": "本研究基于ISO 23053:2023启发的框架分析了2025年JSTOR上经济学领域的科学文章，发现所研究的文献通过遵循标准实现了高度的可重复性和可比性。",
+    "en_tdlr": "This study analyzes 2025 economics articles from JSTOR using an ISO 23053:2023-inspired framework, demonstrating that the studied population achieves a high degree of comparability and replicability through adherence to standards."
+}

@@ -1,0 +1,12 @@
+{
+    "title": "RIPPLE: Exploiting Token Stability Propagation for Efficient Diffusion LLM Decoding",
+    "abstract": "arXiv:2612.09434v1 Announce Type: new  Abstract: Masked diffusion large language models (dLLMs) promise fast generation through parallel token unmasking, yet their practical decoding efficiency is often limited by conservative block-wise decoding. Existing block-wise diffusion decoders restrict token commitment to the current active block, typically selecting only a subset of high-confidence tokens. As a result, already-stabilized tokens outside the active block are not committed until the frontier reaches them, leaving much of the model's potential parallelism unrealized. We observe an empirical regularity in the denoising process: once a token's predictive distribution stops changing across denoising steps, its neighbors tend to stabilize shortly afterward, propagating outward like a ripple. Based on this observation, we introduce RIPPLE, a training-free decoding algorithm with a stability-aware scheduling strategy. Within the current active block, RIPPLE commits multiple high-confid",
+    "link": "https://arxiv.org/abs/2612.09434",
+    "context": "Title: RIPPLE: Exploiting Token Stability Propagation for Efficient Diffusion LLM Decoding\nAbstract: arXiv:2612.09434v1 Announce Type: new  Abstract: Masked diffusion large language models (dLLMs) promise fast generation through parallel token unmasking, yet their practical decoding efficiency is often limited by conservative block-wise decoding. Existing block-wise diffusion decoders restrict token commitment to the current active block, typically selecting only a subset of high-confidence tokens. As a result, already-stabilized tokens outside the active block are not committed until the frontier reaches them, leaving much of the model's potential parallelism unrealized. We observe an empirical regularity in the denoising process: once a token's predictive distribution stops changing across denoising steps, its neighbors tend to stabilize shortly afterward, propagating outward like a ripple. Based on this observation, we introduce RIPPLE, a training-free decoding algorithm with a stability-aware scheduling strategy. Within the current active block, RIPPLE commits multiple high-confid",
+    "path": "papers/26/12/2612.09434.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "title": "Robust Interpretable Learning via a Single Optimal Classification Tree Trained Across Bagged Samples",
+    "abstract": "arXiv:2612.07988v1 Announce Type: new  Abstract: Decision trees are among the most interpretable classifiers, offering transparent reasoning that practitioners can explain. Classical methods such as CART construct trees by greedily selecting splits one node at a time without considering how each split affects further splits down the tree. Optimal Classification Trees (OCT) address this by formulating tree construction as a mixed-integer optimization (MIO) problem that jointly optimizes all splits simultaneously. Despite achieving global optimality over the training sample, OCT is trained on a single realization of the data and minimizes loss on that sample alone, which may not reflect the loss on out-of-sample data. This paper introduces the Optimal Classification Tree with Bagging (OCT-B), a MIO formulation that incorporates bootstrap aggregation directly into the training objective of a single, interpretable decision tree. Rather than minimizing misclassification on one training samp",
+    "link": "https://arxiv.org/abs/2612.07988",
+    "context": "Title: Robust Interpretable Learning via a Single Optimal Classification Tree Trained Across Bagged Samples\nAbstract: arXiv:2612.07988v1 Announce Type: new  Abstract: Decision trees are among the most interpretable classifiers, offering transparent reasoning that practitioners can explain. Classical methods such as CART construct trees by greedily selecting splits one node at a time without considering how each split affects further splits down the tree. Optimal Classification Trees (OCT) address this by formulating tree construction as a mixed-integer optimization (MIO) problem that jointly optimizes all splits simultaneously. Despite achieving global optimality over the training sample, OCT is trained on a single realization of the data and minimizes loss on that sample alone, which may not reflect the loss on out-of-sample data. This paper introduces the Optimal Classification Tree with Bagging (OCT-B), a MIO formulation that incorporates bootstrap aggregation directly into the training objective of a single, interpretable decision tree. Rather than minimizing misclassification on one training samp",
+    "path": "papers/26/12/2612.07988.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

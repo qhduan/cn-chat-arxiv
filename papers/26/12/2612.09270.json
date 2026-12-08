@@ -1,0 +1,12 @@
+{
+    "title": "Bias-reduced covariate adjustment for survival outcomes in randomized controlled trials with leave-one-out",
+    "abstract": "arXiv:2612.09270v1 Announce Type: cross  Abstract: Survival outcomes are common in randomized controlled trials, for which the log-rank test and the Cox proportional hazards model are widely used to assess treatment effects. Prespecified regression adjustment for prognostic baseline covariates offers an opportunity to improve statistical efficiency. Ye et al. (2024) developed a regression-based covariate-adjusted log-rank test that is asymptotically valid and more powerful than the unadjusted test when the covariate dimension $p$ remains fixed as the sample size $n$ grows; they also developed a corresponding covariate-adjusted estimator of the hazard ratio. When $p$ is large relative to $n$, however, bias introduced by regression fitting can affect finite-sample performance. Building on recent advances in leave-one-out (LOO) covariate adjustment, we consider LOO-based bias-reduced covariate-adjusted log-rank tests and hazard ratio estimation. In extensive simulations, these procedures ",
+    "link": "https://arxiv.org/abs/2612.09270",
+    "context": "Title: Bias-reduced covariate adjustment for survival outcomes in randomized controlled trials with leave-one-out\nAbstract: arXiv:2612.09270v1 Announce Type: cross  Abstract: Survival outcomes are common in randomized controlled trials, for which the log-rank test and the Cox proportional hazards model are widely used to assess treatment effects. Prespecified regression adjustment for prognostic baseline covariates offers an opportunity to improve statistical efficiency. Ye et al. (2024) developed a regression-based covariate-adjusted log-rank test that is asymptotically valid and more powerful than the unadjusted test when the covariate dimension $p$ remains fixed as the sample size $n$ grows; they also developed a corresponding covariate-adjusted estimator of the hazard ratio. When $p$ is large relative to $n$, however, bias introduced by regression fitting can affect finite-sample performance. Building on recent advances in leave-one-out (LOO) covariate adjustment, we consider LOO-based bias-reduced covariate-adjusted log-rank tests and hazard ratio estimation. In extensive simulations, these procedures ",
+    "path": "papers/26/12/2612.09270.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

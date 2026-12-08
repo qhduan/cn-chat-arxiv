@@ -1,0 +1,12 @@
+{
+    "title": "Paradigm Persuasion: Strategic Bundling of Evidence",
+    "abstract": "arXiv:2612.10748v1 Announce Type: new  Abstract: Can a designer persuade a decision maker without changing the informational content of his evidence? We study a designer who strategically bundles alternative realizations of evidence into uninformative contexts within which a hypothesis tester controls his probability of false rejection. We characterize the limits of paradigm persuasion and the structure of optimal contexts through an optimal transportation approach. In the spirit of Ortoleva (2012), we also develop decision-theoretic foundations for context-dependent hypothesis testing behavior based on three axioms: Coherent Revision, Invariance of Inconsistency, and Revealed Revision Priority.",
+    "link": "https://arxiv.org/abs/2612.10748",
+    "context": "Title: Paradigm Persuasion: Strategic Bundling of Evidence\nAbstract: arXiv:2612.10748v1 Announce Type: new  Abstract: Can a designer persuade a decision maker without changing the informational content of his evidence? We study a designer who strategically bundles alternative realizations of evidence into uninformative contexts within which a hypothesis tester controls his probability of false rejection. We characterize the limits of paradigm persuasion and the structure of optimal contexts through an optimal transportation approach. In the spirit of Ortoleva (2012), we also develop decision-theoretic foundations for context-dependent hypothesis testing behavior based on three axioms: Coherent Revision, Invariance of Inconsistency, and Revealed Revision Priority.",
+    "path": "papers/26/12/2612.10748.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

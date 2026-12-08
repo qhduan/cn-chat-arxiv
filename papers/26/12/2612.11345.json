@@ -1,0 +1,12 @@
+{
+    "title": "Leveraging API Documentation for Constraint-Aware Fuzzing",
+    "abstract": "arXiv:2612.11345v1 Announce Type: new  Abstract: Testing software libraries is challenging because APIs often impose complex, informally documented input constraints that are difficult to encode and maintain. This limits grammar-based and constraint-aware fuzzing, which rely on accurate specifications.   We present DoGFuzz, a documentation-guided approach that uses large language models (LLMs) to translate API documentation into input constraints for off-the-shelf grammar-based fuzzers. On 1,100 Python APIs from several domains, DoGFuzz generates 11.1% more valid inputs than plain grammar-based fuzzing and explores more of the valid input space than a direct LLM baseline; its constraints reach 69.3% precision and 70.7% recall. On deep-learning libraries, it raises the pass rate from 46.5% (DocTer) to 70.3%, improves the pass rate of ACETest by 11.5 percentage points, and increases code coverage. Compared with the LLM-based fuzzer Centaur, it generates valid inputs for 243-252 of 264 AP",
+    "link": "https://arxiv.org/abs/2612.11345",
+    "context": "Title: Leveraging API Documentation for Constraint-Aware Fuzzing\nAbstract: arXiv:2612.11345v1 Announce Type: new  Abstract: Testing software libraries is challenging because APIs often impose complex, informally documented input constraints that are difficult to encode and maintain. This limits grammar-based and constraint-aware fuzzing, which rely on accurate specifications.   We present DoGFuzz, a documentation-guided approach that uses large language models (LLMs) to translate API documentation into input constraints for off-the-shelf grammar-based fuzzers. On 1,100 Python APIs from several domains, DoGFuzz generates 11.1% more valid inputs than plain grammar-based fuzzing and explores more of the valid input space than a direct LLM baseline; its constraints reach 69.3% precision and 70.7% recall. On deep-learning libraries, it raises the pass rate from 46.5% (DocTer) to 70.3%, improves the pass rate of ACETest by 11.5 percentage points, and increases code coverage. Compared with the LLM-based fuzzer Centaur, it generates valid inputs for 243-252 of 264 AP",
+    "path": "papers/26/12/2612.11345.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

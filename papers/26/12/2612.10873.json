@@ -1,0 +1,12 @@
+{
+    "title": "Learning Editorial Decisions as Executable Caption Programs for Unscripted Entertainment",
+    "abstract": "arXiv:2612.10873v1 Announce Type: cross  Abstract: In unscripted entertainment, editors add on-screen captions to convey dialogue, emphasize reactions, and comment on events. Producing these captions is labor-intensive: editors must repeatedly select moments, write the text, and coordinate its display times and visual appearance. We present a framework that learns to make these decisions from what participants say and do, how events unfold, and where people appear on screen. The model outputs a caption program: a set of instructions specifying what each caption says, when it appears, and how it is displayed. We construct training pairs by recovering caption programs from edited videos and removing those captions and graphics to obtain caption-removed inputs. Trained on these pairs, an audiovisual multimodal large language model (MLLM) first predicts caption wording and display times and then their appearance from video, audio, timestamped transcripts, and information linking speech to ",
+    "link": "https://arxiv.org/abs/2612.10873",
+    "context": "Title: Learning Editorial Decisions as Executable Caption Programs for Unscripted Entertainment\nAbstract: arXiv:2612.10873v1 Announce Type: cross  Abstract: In unscripted entertainment, editors add on-screen captions to convey dialogue, emphasize reactions, and comment on events. Producing these captions is labor-intensive: editors must repeatedly select moments, write the text, and coordinate its display times and visual appearance. We present a framework that learns to make these decisions from what participants say and do, how events unfold, and where people appear on screen. The model outputs a caption program: a set of instructions specifying what each caption says, when it appears, and how it is displayed. We construct training pairs by recovering caption programs from edited videos and removing those captions and graphics to obtain caption-removed inputs. Trained on these pairs, an audiovisual multimodal large language model (MLLM) first predicts caption wording and display times and then their appearance from video, audio, timestamped transcripts, and information linking speech to ",
+    "path": "papers/26/12/2612.10873.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

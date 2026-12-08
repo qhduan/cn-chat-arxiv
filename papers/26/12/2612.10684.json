@@ -1,0 +1,12 @@
+{
+    "title": "Assemble from Motifs: Efficient Training-Free MILP Instance Generation via Agentic Refinement",
+    "abstract": "arXiv:2612.10684v1 Announce Type: new  Abstract: Mixed-integer linear programming (MILP) instances are essential for developing and evaluating modern solvers, yet real-world datasets are often scarce and limited in coverage. Existing MILP instance generators typically reconstruct problem structures, require class-specific generation algorithms, or synthesize formulation code, thereby coupling structural design with program validity and parameter alignment. We argue that the target of generation should instead be an explicit, compositional generator for an instance class. Based on this insight, we introduce \\emph{motifs}, typed and problem-agnostic modeling primitives that construct entity structures, instantiate variable families, and emit groups of linear constraints. Motifs and typed linkers compose into a Motif-DAG, whose parameters and random seeds define an induced instance distribution and whose execution deterministically produces MILP instances. We further propose MIGAR (Motif-",
+    "link": "https://arxiv.org/abs/2612.10684",
+    "context": "Title: Assemble from Motifs: Efficient Training-Free MILP Instance Generation via Agentic Refinement\nAbstract: arXiv:2612.10684v1 Announce Type: new  Abstract: Mixed-integer linear programming (MILP) instances are essential for developing and evaluating modern solvers, yet real-world datasets are often scarce and limited in coverage. Existing MILP instance generators typically reconstruct problem structures, require class-specific generation algorithms, or synthesize formulation code, thereby coupling structural design with program validity and parameter alignment. We argue that the target of generation should instead be an explicit, compositional generator for an instance class. Based on this insight, we introduce \\emph{motifs}, typed and problem-agnostic modeling primitives that construct entity structures, instantiate variable families, and emit groups of linear constraints. Motifs and typed linkers compose into a Motif-DAG, whose parameters and random seeds define an induced instance distribution and whose execution deterministically produces MILP instances. We further propose MIGAR (Motif-",
+    "path": "papers/26/12/2612.10684.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

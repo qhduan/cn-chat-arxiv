@@ -1,0 +1,12 @@
+{
+    "title": "Evaluating language agents on exact restatements of structural optimization benchmarks",
+    "abstract": "arXiv:2612.08264v1 Announce Type: cross  Abstract: A language agent can report plausible compliance for a design that puts material in the wrong place. We asked whether success on a named benchmark carries over when its statement changes. We tested five models with a supplied solver library on 13 structural optimization benchmarks. The restatements changed coordinates, units or array order and omitted the benchmark names while keeping the mechanics fixed. We checked returned designs in the requested order and compared each successful finite-element evaluation with a separate reference solve. All five models received \"no drop detected at this size\" in the original study, where 288 of 301 included sessions passed, and in the registered replication. The smallest drop the original tests could declare ranged from 27 to 44 percentage points. Assuming independent sessions, upper limits on drops in the replication's session pass rates ranged from 4.6 to 18.0 percentage points. A registered con",
+    "link": "https://arxiv.org/abs/2612.08264",
+    "context": "Title: Evaluating language agents on exact restatements of structural optimization benchmarks\nAbstract: arXiv:2612.08264v1 Announce Type: cross  Abstract: A language agent can report plausible compliance for a design that puts material in the wrong place. We asked whether success on a named benchmark carries over when its statement changes. We tested five models with a supplied solver library on 13 structural optimization benchmarks. The restatements changed coordinates, units or array order and omitted the benchmark names while keeping the mechanics fixed. We checked returned designs in the requested order and compared each successful finite-element evaluation with a separate reference solve. All five models received \"no drop detected at this size\" in the original study, where 288 of 301 included sessions passed, and in the registered replication. The smallest drop the original tests could declare ranged from 27 to 44 percentage points. Assuming independent sessions, upper limits on drops in the replication's session pass rates ranged from 4.6 to 18.0 percentage points. A registered con",
+    "path": "papers/26/12/2612.08264.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

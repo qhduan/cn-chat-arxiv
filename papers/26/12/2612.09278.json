@@ -1,0 +1,12 @@
+{
+    "title": "Lattice structure of the preference space under consistency orderings",
+    "abstract": "arXiv:2612.09278v1 Announce Type: new  Abstract: The space of preferences endowed with the \"more consistent with\" partial order is a complete join-lattice, i.e., any of its subsets attains the least upper bound. However, the greatest lower bound may not exist. In contrast, the space of linear (i.e., strict) preferences is a complete sublattice of the space of all preferences.",
+    "link": "https://arxiv.org/abs/2612.09278",
+    "context": "Title: Lattice structure of the preference space under consistency orderings\nAbstract: arXiv:2612.09278v1 Announce Type: new  Abstract: The space of preferences endowed with the \"more consistent with\" partial order is a complete join-lattice, i.e., any of its subsets attains the least upper bound. However, the greatest lower bound may not exist. In contrast, the space of linear (i.e., strict) preferences is a complete sublattice of the space of all preferences.",
+    "path": "papers/26/12/2612.09278.json",
+    "total_tokens": 769,
+    "translated_title": "一致性排序下偏好空间的格结构",
+    "translated_abstract": "赋予“更一致”偏序关系的偏好空间是一个完备并格（complete join-lattice），即其任意子集都存在最小上界。然而，最大下界可能不存在。相比之下，线性（即严格）偏好空间则是所有偏好空间的一个完备子格。",
+    "tldr": "本文证明了在“更一致”偏序下偏好空间构成完备并格（任意子集均有最小上界但最大下界可能不存在），而线性严格偏好空间则是所有偏好空间的完备子格。",
+    "en_tdlr": "This paper proves that the preference space endowed with the \"more consistent with\" partial order forms a complete join-lattice (every subset attains a least upper bound while greatest lower bounds may not exist), and that the space of linear (strict) preferences is a complete sublattice of all preferences."
+}

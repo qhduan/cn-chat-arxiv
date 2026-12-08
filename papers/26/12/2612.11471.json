@@ -1,0 +1,12 @@
+{
+    "title": "Double votes: information aggregation and unanimity",
+    "abstract": "arXiv:2612.11471v1 Announce Type: new  Abstract: We study information aggregation in committees that decide on a proposal by a ``double vote'': if the proposal is not adopted in a first vote, then the tally is disclosed and a second vote takes place. We characterize the voting rules that have an equilibrium implementing the full-information optimal decision. Unanimity is the only first-stage voting rule that guarantees such an equilibrium regardless of preferences, the information structure, and the second-stage voting rule.",
+    "link": "https://arxiv.org/abs/2612.11471",
+    "context": "Title: Double votes: information aggregation and unanimity\nAbstract: arXiv:2612.11471v1 Announce Type: new  Abstract: We study information aggregation in committees that decide on a proposal by a ``double vote'': if the proposal is not adopted in a first vote, then the tally is disclosed and a second vote takes place. We characterize the voting rules that have an equilibrium implementing the full-information optimal decision. Unanimity is the only first-stage voting rule that guarantees such an equilibrium regardless of preferences, the information structure, and the second-stage voting rule.",
+    "path": "papers/26/12/2612.11471.json",
+    "total_tokens": 762,
+    "translated_title": "双重投票：信息聚合与全体一致",
+    "translated_abstract": "我们研究委员会通过“双重投票”对一项提案作出决策时的信息聚合问题：如果提案在第一次投票中未获通过，则公布投票统计结果，随后进行第二次投票。我们刻画了存在能够实现完全信息最优决策均衡的投票规则。结果表明，无论偏好、信息结构和第二阶段投票规则如何，全体一致规则是唯一能够保证存在此类均衡的第一阶段投票规则。",
+    "tldr": "本文研究委员会的“双重投票”机制，证明全体一致规则是唯一的第一阶段投票规则，无论偏好、信息结构和第二次投票规则如何，都能保证存在实现完全信息最优决策的均衡。",
+    "en_tdlr": "This paper studies \"double vote\" committees and proves that unanimity is the only first-stage voting rule that guarantees an equilibrium implementing the full-information optimal decision, regardless of preferences, information structure, and the second-stage voting rule."
+}

@@ -1,0 +1,12 @@
+{
+    "title": "GeoSem4D: Enhancing Spatiotemporal Collaborative Multi-Agent Perception via Geometry-Semantic Evidence",
+    "abstract": "arXiv:2612.08119v1 Announce Type: cross  Abstract: Collaborative multi-agent perception integrates complementary observations for 3D detection and tracking, yet incomplete spatial grounding and unreliable historical motion predictions limit object recovery and temporal consistency. We propose GeoSem4D, an evidence-guided framework that leverages geometry-semantic priors to determine where to recover missed objects and when to trust historical motion. Specifically, Geometry-Semantic Grounding (GSG) aligns calibrated geometric priors and semantic features in a shared BEV space, enabling targeted missed-object recovery with utility-aware supervision. Evidence-Gated Temporal Refinement (EGTR) leverages geometry-semantic evidence to assess the reliability of historical motion estimates and guide bounded state corrections. Experiments demonstrate that GeoSem4D consistently improves collaborative detection and tracking across multi-drone, multi-vehicle, and aerial--ground scenarios.",
+    "link": "https://arxiv.org/abs/2612.08119",
+    "context": "Title: GeoSem4D: Enhancing Spatiotemporal Collaborative Multi-Agent Perception via Geometry-Semantic Evidence\nAbstract: arXiv:2612.08119v1 Announce Type: cross  Abstract: Collaborative multi-agent perception integrates complementary observations for 3D detection and tracking, yet incomplete spatial grounding and unreliable historical motion predictions limit object recovery and temporal consistency. We propose GeoSem4D, an evidence-guided framework that leverages geometry-semantic priors to determine where to recover missed objects and when to trust historical motion. Specifically, Geometry-Semantic Grounding (GSG) aligns calibrated geometric priors and semantic features in a shared BEV space, enabling targeted missed-object recovery with utility-aware supervision. Evidence-Gated Temporal Refinement (EGTR) leverages geometry-semantic evidence to assess the reliability of historical motion estimates and guide bounded state corrections. Experiments demonstrate that GeoSem4D consistently improves collaborative detection and tracking across multi-drone, multi-vehicle, and aerial--ground scenarios.",
+    "path": "papers/26/12/2612.08119.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

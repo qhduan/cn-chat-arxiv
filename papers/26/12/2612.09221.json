@@ -1,0 +1,12 @@
+{
+    "title": "TASC: Sparse Attention for Video Diffusion with User-Specified Speedup Targets",
+    "abstract": "arXiv:2612.09221v1 Announce Type: cross  Abstract: Diffusion Transformers (DiTs) enable high-quality video generation but incur substantial computational costs due to quadratic spatiotemporal attention, particularly at high resolutions and long video durations. Existing sparse attention methods reduce these costs by selectively computing important attention interactions, but their sparsity parameters do not directly translate into predictable runtime speedups, and their budgeting policies may overlook substantial differences in attention characteristics across model components. We present TASC, a speedup-guided adaptive attention budgeting framework that translates user-specified speedup targets into attention computation budgets using a calibrated runtime model and dynamically adjusts sparsity through online calibration. TASC further exploits variations in attention concentration to distribute computation across groups of similar query tokens, allocating larger budgets to those with m",
+    "link": "https://arxiv.org/abs/2612.09221",
+    "context": "Title: TASC: Sparse Attention for Video Diffusion with User-Specified Speedup Targets\nAbstract: arXiv:2612.09221v1 Announce Type: cross  Abstract: Diffusion Transformers (DiTs) enable high-quality video generation but incur substantial computational costs due to quadratic spatiotemporal attention, particularly at high resolutions and long video durations. Existing sparse attention methods reduce these costs by selectively computing important attention interactions, but their sparsity parameters do not directly translate into predictable runtime speedups, and their budgeting policies may overlook substantial differences in attention characteristics across model components. We present TASC, a speedup-guided adaptive attention budgeting framework that translates user-specified speedup targets into attention computation budgets using a calibrated runtime model and dynamically adjusts sparsity through online calibration. TASC further exploits variations in attention concentration to distribute computation across groups of similar query tokens, allocating larger budgets to those with m",
+    "path": "papers/26/12/2612.09221.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

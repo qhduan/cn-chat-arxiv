@@ -1,0 +1,12 @@
+{
+    "title": "Learning from Failed Branches for Conflict-Driven Test-Time Reasoning",
+    "abstract": "arXiv:2612.10089v1 Announce Type: new  Abstract: Test-time search can improve language-model reasoning, but most methods discard a failed trajectory after scoring or rejecting it. Consequently, semantically equivalent mistakes are rediscovered across samples. We introduce NoGo, a training-free reasoning algorithm that turns failures into reusable search constraints. NoGo represents each candidate solution as an obligation graph whose nodes are decision-critical claims. When a verifier finds a contradiction, the algorithm minimizes its supporting assumptions into a semantic no-good, stores this learned constraint in a global clause database, prunes every branch that entails it, and backjumps to the most recent implicated decision. An activity-based scheduler prioritizes obligations that participate in recent conflicts. This design adapts conflict-driven clause learning from discrete solvers to open-ended language reasoning while retaining natural-language generation. We prove conditiona",
+    "link": "https://arxiv.org/abs/2612.10089",
+    "context": "Title: Learning from Failed Branches for Conflict-Driven Test-Time Reasoning\nAbstract: arXiv:2612.10089v1 Announce Type: new  Abstract: Test-time search can improve language-model reasoning, but most methods discard a failed trajectory after scoring or rejecting it. Consequently, semantically equivalent mistakes are rediscovered across samples. We introduce NoGo, a training-free reasoning algorithm that turns failures into reusable search constraints. NoGo represents each candidate solution as an obligation graph whose nodes are decision-critical claims. When a verifier finds a contradiction, the algorithm minimizes its supporting assumptions into a semantic no-good, stores this learned constraint in a global clause database, prunes every branch that entails it, and backjumps to the most recent implicated decision. An activity-based scheduler prioritizes obligations that participate in recent conflicts. This design adapts conflict-driven clause learning from discrete solvers to open-ended language reasoning while retaining natural-language generation. We prove conditiona",
+    "path": "papers/26/12/2612.10089.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

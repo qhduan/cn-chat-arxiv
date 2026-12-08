@@ -1,0 +1,12 @@
+{
+    "title": "Moved by Reasons: An Adaptive Method to Measure Normative Competence",
+    "abstract": "arXiv:2612.08465v1 Announce Type: cross  Abstract: Reasonable and rational agents are responsive to reasons. When good reasons appear, they change their conclusions; when bad reasons and irrelevant details appear, they remain unmoved. Can large language models be responsive to reasons? Moral situations are complex and varied, and so are moral interactions with AI. To deal with this, we propose adaptive normative tests. Based on the Stanford Encyclopedia of Philosophy entry \"Moral Reasoning\", we designed seven tests to assess five abilities of moral reasoning: to see which facts matter, to distinguish irrelevant from relevant facts, to weigh conflicting reasons, to tell correct analogies from wrong ones, and to let principles and analysis adjust each other. We find that frontier models have strong moral competence: GPT-6.2 Sol and Claude Opus 5.5 both have a pass rate of 97.7%. We also find that the small model Claude Haiku 5.5 reaches a pass rate of 91%, higher than some models with mo",
+    "link": "https://arxiv.org/abs/2612.08465",
+    "context": "Title: Moved by Reasons: An Adaptive Method to Measure Normative Competence\nAbstract: arXiv:2612.08465v1 Announce Type: cross  Abstract: Reasonable and rational agents are responsive to reasons. When good reasons appear, they change their conclusions; when bad reasons and irrelevant details appear, they remain unmoved. Can large language models be responsive to reasons? Moral situations are complex and varied, and so are moral interactions with AI. To deal with this, we propose adaptive normative tests. Based on the Stanford Encyclopedia of Philosophy entry \"Moral Reasoning\", we designed seven tests to assess five abilities of moral reasoning: to see which facts matter, to distinguish irrelevant from relevant facts, to weigh conflicting reasons, to tell correct analogies from wrong ones, and to let principles and analysis adjust each other. We find that frontier models have strong moral competence: GPT-6.2 Sol and Claude Opus 5.5 both have a pass rate of 97.7%. We also find that the small model Claude Haiku 5.5 reaches a pass rate of 91%, higher than some models with mo",
+    "path": "papers/26/12/2612.08465.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

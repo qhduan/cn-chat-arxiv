@@ -1,0 +1,12 @@
+{
+    "title": "Cross-View Predictive Uncertainty Alignment for Bird's-Eye-View Segmentation from Multi-Camera Images",
+    "abstract": "arXiv:2612.08529v1 Announce Type: cross  Abstract: Bird's-eye-view semantic segmentation (BEVSS) from multi-camera images supports autonomous-vehicle planning and control. Reliable BEVSS requires accurate segmentation and calibrated uncertainty estimates under distribution shifts. Existing uncertainty quantification (UQ) approaches, including dropout and deep ensembles, estimate uncertainty directly in the BEV output space. They do not account for errors and information loss during multi-camera aggregation and projection. Consequently, uncertainty estimates for out-of-distribution (OOD) objects may become miscalibrated. We propose cross-view uncertainty alignment (CVUA), which models and transfers uncertainty during the camera-to-BEV transformation. CVUA quantifies predictive uncertainty in the camera view, where geometric and spatial structures are better preserved. It maps and aligns this uncertainty in BEV space through geometry-aware mapping. To mitigate mapping artifacts, we use a",
+    "link": "https://arxiv.org/abs/2612.08529",
+    "context": "Title: Cross-View Predictive Uncertainty Alignment for Bird's-Eye-View Segmentation from Multi-Camera Images\nAbstract: arXiv:2612.08529v1 Announce Type: cross  Abstract: Bird's-eye-view semantic segmentation (BEVSS) from multi-camera images supports autonomous-vehicle planning and control. Reliable BEVSS requires accurate segmentation and calibrated uncertainty estimates under distribution shifts. Existing uncertainty quantification (UQ) approaches, including dropout and deep ensembles, estimate uncertainty directly in the BEV output space. They do not account for errors and information loss during multi-camera aggregation and projection. Consequently, uncertainty estimates for out-of-distribution (OOD) objects may become miscalibrated. We propose cross-view uncertainty alignment (CVUA), which models and transfers uncertainty during the camera-to-BEV transformation. CVUA quantifies predictive uncertainty in the camera view, where geometric and spatial structures are better preserved. It maps and aligns this uncertainty in BEV space through geometry-aware mapping. To mitigate mapping artifacts, we use a",
+    "path": "papers/26/12/2612.08529.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "title": "Spero-1: An open-weight English text-to-speech system with zero-MOS post-training, defect-gated synthesis, and lossless Triton serving",
+    "abstract": "arXiv:2612.08475v1 Announce Type: cross  Abstract: Spero-1 is an open-weight English text-to-speech system released under Apache-2.0 with its full serving stack. It pairs Qwen3-TTS-12Hz-1.7B-Base with 38.5M-parameter rank-32 LoRA adapters and 2,048-d speaker tags for two US English voices, spero-f1 and spero-m1, synthesizing 24 kHz speech at 12.5 Hz across 16 codebooks.   Before training, a pre-registered validation showed that a five-judge reference-free MOS panel went 1 of 13 against human Elo on same-voice commercial upgrades and tracked voice identity rather than acoustic quality. We therefore trained and selected Spero-1 without any learned MOS predictor. Starting from a zero-training WiSE-FT anchor (alpha = 0.50) that breaks the supervised fade-versus-identity Pareto wall, we post-trained spero-f1 with anchored DPO (5 steps) and spero-m1 with online Dr. GRPO (60 steps) in 6.65 H100-hours using strictly physical and dual-ASR rewards. On 112 held-out prompts (single pass, before be",
+    "link": "https://arxiv.org/abs/2612.08475",
+    "context": "Title: Spero-1: An open-weight English text-to-speech system with zero-MOS post-training, defect-gated synthesis, and lossless Triton serving\nAbstract: arXiv:2612.08475v1 Announce Type: cross  Abstract: Spero-1 is an open-weight English text-to-speech system released under Apache-2.0 with its full serving stack. It pairs Qwen3-TTS-12Hz-1.7B-Base with 38.5M-parameter rank-32 LoRA adapters and 2,048-d speaker tags for two US English voices, spero-f1 and spero-m1, synthesizing 24 kHz speech at 12.5 Hz across 16 codebooks.   Before training, a pre-registered validation showed that a five-judge reference-free MOS panel went 1 of 13 against human Elo on same-voice commercial upgrades and tracked voice identity rather than acoustic quality. We therefore trained and selected Spero-1 without any learned MOS predictor. Starting from a zero-training WiSE-FT anchor (alpha = 0.50) that breaks the supervised fade-versus-identity Pareto wall, we post-trained spero-f1 with anchored DPO (5 steps) and spero-m1 with online Dr. GRPO (60 steps) in 6.65 H100-hours using strictly physical and dual-ASR rewards. On 112 held-out prompts (single pass, before be",
+    "path": "papers/26/12/2612.08475.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

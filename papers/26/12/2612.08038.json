@@ -1,0 +1,12 @@
+{
+    "title": "LAGEN: Are Vision-Language Agents Latency Aware?",
+    "abstract": "arXiv:2612.08038v1 Announce Type: new  Abstract: Foundation-model agents, such as vision-language-action (VLA) policies, suffer from action latency: the environment keeps changing while the policy computes. Faster inference reduces this delay but does not eliminate it, and training with a delay chosen in advance may not match the target deployment. Current benchmarks hide the problem by pausing the environment during inference; evaluated in real time on an RTX 3090 GPU, VLA policies on 12 environments retain a median of only 6.6% of their zero-latency return. We study how to estimate the residual latency of a deployment, adapt a policy to it, and determine when the adaptation transfers. We introduce a latency profiling and replay framework that models which delays occur and whether large delays occur on consecutive requests, then replays new delay sequences in simulation. We find that (1) Across five GPU types, three tasks, and two models, Temporal replay best matches hardware-timed pe",
+    "link": "https://arxiv.org/abs/2612.08038",
+    "context": "Title: LAGEN: Are Vision-Language Agents Latency Aware?\nAbstract: arXiv:2612.08038v1 Announce Type: new  Abstract: Foundation-model agents, such as vision-language-action (VLA) policies, suffer from action latency: the environment keeps changing while the policy computes. Faster inference reduces this delay but does not eliminate it, and training with a delay chosen in advance may not match the target deployment. Current benchmarks hide the problem by pausing the environment during inference; evaluated in real time on an RTX 3090 GPU, VLA policies on 12 environments retain a median of only 6.6% of their zero-latency return. We study how to estimate the residual latency of a deployment, adapt a policy to it, and determine when the adaptation transfers. We introduce a latency profiling and replay framework that models which delays occur and whether large delays occur on consecutive requests, then replays new delay sequences in simulation. We find that (1) Across five GPU types, three tasks, and two models, Temporal replay best matches hardware-timed pe",
+    "path": "papers/26/12/2612.08038.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

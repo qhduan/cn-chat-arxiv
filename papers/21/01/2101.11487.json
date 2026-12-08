@@ -1,0 +1,11 @@
+{
+    "title": "K\\\"ahler Geometry of Quiver Varieties and Machine Learning",
+    "abstract": "arXiv:2101.11487v3 Announce Type: replace-cross  Abstract: We develop an algebro-geometric formulation for neural networks in machine learning using the moduli space of framed quiver representations. We find natural Hermitian metrics on the universal bundles over the moduli which are compatible with the GIT quotient construction by the general linear group, and show that their Ricci curvatures give a K\\\"ahler metric on the moduli. Moreover, we use toric moment maps to construct activation functions, and prove the universal approximation theorem for the multi-variable activation function constructed from the complex projective space.",
+    "link": "https://arxiv.org/abs/2101.11487",
+    "context": "Title: K\\\"ahler Geometry of Quiver Varieties and Machine Learning\nAbstract: arXiv:2101.11487v3 Announce Type: replace-cross  Abstract: We develop an algebro-geometric formulation for neural networks in machine learning using the moduli space of framed quiver representations. We find natural Hermitian metrics on the universal bundles over the moduli which are compatible with the GIT quotient construction by the general linear group, and show that their Ricci curvatures give a K\\\"ahler metric on the moduli. Moreover, we use toric moment maps to construct activation functions, and prove the universal approximation theorem for the multi-variable activation function constructed from the complex projective space.",
+    "path": "papers/21/01/2101.11487.json",
+    "total_tokens": 870,
+    "translated_title": "拟簇的凯勒几何与机器学习",
+    "translated_abstract": "我们利用带框架的拟表示的模空间，为机器学习中的神经网络建立了一种代数几何表述。我们在模空间上的泛丛上找到了自然的埃尔米特度量，这些度量与由一般线性群进行的GIT商构造相容，并证明它们的里奇曲率给出了模空间上的凯勒度量。此外，我们利用环面矩映射来构造激活函数，并证明了由复射影空间构造的多变量激活函数满足万能逼近定理。",
+    "tldr": "该论文通过带框架拟表示的模空间为神经网络建立了凯勒几何框架，并利用环面矩映射构造激活函数且证明了其万能逼近定理。"
+}

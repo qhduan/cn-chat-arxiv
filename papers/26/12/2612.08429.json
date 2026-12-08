@@ -1,0 +1,12 @@
+{
+    "title": "Activation Steering Is a Data Problem",
+    "abstract": "arXiv:2612.08429v1 Announce Type: new  Abstract: Activation steering shifts the behavior of large language models toward a desired target at inference time by adding a precomputed steering vector to the model's internal activations. Its effectiveness depends on the injected steering vector, which is derived from the model's activations on example data. Prior work has treated obtaining effective steering vectors as an algorithmic problem over fixed data. In this work, we show that the choice of data, which can draw on the full expressiveness of natural language, has a greater influence on the steering vector than the choice of extraction algorithm. This points to data design as the key lever for improving steering vectors. We further show that data demonstrating the desired behavior yields more effective steering vectors than data instructing the model to exhibit it, and that neither a larger dataset nor a more sophisticated extraction algorithm can compensate for deficiencies in data q",
+    "link": "https://arxiv.org/abs/2612.08429",
+    "context": "Title: Activation Steering Is a Data Problem\nAbstract: arXiv:2612.08429v1 Announce Type: new  Abstract: Activation steering shifts the behavior of large language models toward a desired target at inference time by adding a precomputed steering vector to the model's internal activations. Its effectiveness depends on the injected steering vector, which is derived from the model's activations on example data. Prior work has treated obtaining effective steering vectors as an algorithmic problem over fixed data. In this work, we show that the choice of data, which can draw on the full expressiveness of natural language, has a greater influence on the steering vector than the choice of extraction algorithm. This points to data design as the key lever for improving steering vectors. We further show that data demonstrating the desired behavior yields more effective steering vectors than data instructing the model to exhibit it, and that neither a larger dataset nor a more sophisticated extraction algorithm can compensate for deficiencies in data q",
+    "path": "papers/26/12/2612.08429.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

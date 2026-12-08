@@ -1,0 +1,12 @@
+{
+    "title": "Stratified adaptive sampling for derivative-free stochastic trust-region optimization",
+    "abstract": "arXiv:2604.00178v2 Announce Type: replace-cross  Abstract: There is emerging evidence that trust-region (TR) algorithms are very effective at solving derivative-free nonconvex stochastic optimization problems in which the objective function is a Monte Carlo (MC) estimate. A recent strand of methodologies adaptively adjusts the sample size of the MC estimates by keeping the estimation error below a measure of stationarity induced from the TR radius. In this work we explore stratified adaptive sampling strategies to equip the TR framework with accurate estimates of the objective function, thus optimizing the required number of MC samples to reach a given \\emph{$\\epsilon$-accuracy} of the solution. For a $q$-dimensional random input, when the sampled objective is a Lipschitz function of the stratified uniform variates, we prove that stratification lowers the almost sure sample complexity bound from $\\tilde{\\mathcal{O}}(\\epsilon^{-6})$ to $\\tilde{\\mathcal{O}}(\\epsilon^{-(6q+4)/(q+2)})$, th",
+    "link": "https://arxiv.org/abs/2604.00178",
+    "context": "Title: Stratified adaptive sampling for derivative-free stochastic trust-region optimization\nAbstract: arXiv:2604.00178v2 Announce Type: replace-cross  Abstract: There is emerging evidence that trust-region (TR) algorithms are very effective at solving derivative-free nonconvex stochastic optimization problems in which the objective function is a Monte Carlo (MC) estimate. A recent strand of methodologies adaptively adjusts the sample size of the MC estimates by keeping the estimation error below a measure of stationarity induced from the TR radius. In this work we explore stratified adaptive sampling strategies to equip the TR framework with accurate estimates of the objective function, thus optimizing the required number of MC samples to reach a given \\emph{$\\epsilon$-accuracy} of the solution. For a $q$-dimensional random input, when the sampled objective is a Lipschitz function of the stratified uniform variates, we prove that stratification lowers the almost sure sample complexity bound from $\\tilde{\\mathcal{O}}(\\epsilon^{-6})$ to $\\tilde{\\mathcal{O}}(\\epsilon^{-(6q+4)/(q+2)})$, th",
+    "path": "papers/26/04/2604.00178.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

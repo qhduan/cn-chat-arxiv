@@ -1,0 +1,12 @@
+{
+    "title": "Transparent Earth: A Foundation Model that Speaks Darwin's Subsurface Dialects",
+    "abstract": "arXiv:2612.08382v1 Announce Type: new  Abstract: Subsurface geoscientists regularly apply machine learning for regional or task-specific applications, however, many applications require a global- or multi-task subsurface model. While other fields have moved toward foundation models, building a single global model that can compete with specialized models on the regions and tasks they were developed for remains a challenge in subsurface geoscience. We address this challenge with Transparent Earth (TE), a global foundation model for Earth's subsurface that performs over 200 tasks. Inspired by Darwin's description of the geological record as a history written in changing dialects, TE learns to translate between the many modalities in subsurface data, providing a new approach to understanding and predicting Earth's subsurface properties. The performance of TE is demonstrated using seven different evaluations spanning geothermal energy, oceanic bathymetry, and lithology, matching or outperfo",
+    "link": "https://arxiv.org/abs/2612.08382",
+    "context": "Title: Transparent Earth: A Foundation Model that Speaks Darwin's Subsurface Dialects\nAbstract: arXiv:2612.08382v1 Announce Type: new  Abstract: Subsurface geoscientists regularly apply machine learning for regional or task-specific applications, however, many applications require a global- or multi-task subsurface model. While other fields have moved toward foundation models, building a single global model that can compete with specialized models on the regions and tasks they were developed for remains a challenge in subsurface geoscience. We address this challenge with Transparent Earth (TE), a global foundation model for Earth's subsurface that performs over 200 tasks. Inspired by Darwin's description of the geological record as a history written in changing dialects, TE learns to translate between the many modalities in subsurface data, providing a new approach to understanding and predicting Earth's subsurface properties. The performance of TE is demonstrated using seven different evaluations spanning geothermal energy, oceanic bathymetry, and lithology, matching or outperfo",
+    "path": "papers/26/12/2612.08382.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

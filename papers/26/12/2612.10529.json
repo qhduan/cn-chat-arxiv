@@ -1,0 +1,12 @@
+{
+    "title": "Mental Chronometry for Vision-Language Models: Claims of Spatial Simulation Need Controlled Cost Curves",
+    "abstract": "arXiv:2612.10529v1 Announce Type: cross  Abstract: Vision-language models are now evaluated on mental rotation tests, and they are increasingly described in the language of imagery. However, accuracy alone cannot show that a model simulates, imagines or mentally transforms space, because different processes can produce the same accuracy curve. A rising cost curve is not sufficient either, since a model may narrate a rotation, or retry a hard item, without updating any spatial state. We argue that such a mechanism claim should rest on how the reasoning cost of the model changes with the size of a controlled transformation, together with tests that exclude the rival explanations of that change. Building on mental chronometry, we specify a measurement contract, four rival accounts, five tests and a ladder that ties each permitted claim to the tests it has passed. Moreover, a short analysis shows that fixed-cost retries produce a rising curve with no per-degree work, and we derive two chec",
+    "link": "https://arxiv.org/abs/2612.10529",
+    "context": "Title: Mental Chronometry for Vision-Language Models: Claims of Spatial Simulation Need Controlled Cost Curves\nAbstract: arXiv:2612.10529v1 Announce Type: cross  Abstract: Vision-language models are now evaluated on mental rotation tests, and they are increasingly described in the language of imagery. However, accuracy alone cannot show that a model simulates, imagines or mentally transforms space, because different processes can produce the same accuracy curve. A rising cost curve is not sufficient either, since a model may narrate a rotation, or retry a hard item, without updating any spatial state. We argue that such a mechanism claim should rest on how the reasoning cost of the model changes with the size of a controlled transformation, together with tests that exclude the rival explanations of that change. Building on mental chronometry, we specify a measurement contract, four rival accounts, five tests and a ladder that ties each permitted claim to the tests it has passed. Moreover, a short analysis shows that fixed-cost retries produce a rising curve with no per-degree work, and we derive two chec",
+    "path": "papers/26/12/2612.10529.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

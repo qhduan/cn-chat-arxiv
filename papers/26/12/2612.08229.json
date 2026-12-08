@@ -1,0 +1,12 @@
+{
+    "title": "CondGaze: Field-Mediated Gaze Forecasting and Generation in Video",
+    "abstract": "arXiv:2612.08229v1 Announce Type: cross  Abstract: Video saliency models predict where people tend to look; many applications need where a particular viewer will look next, and how that would change if the video did. We forecast a viewer's next two seconds of gaze from one second of it, as a distribution over trajectories. In CondGaze, a diffusion prior of eye movements trained on gaze alone learns, through zero-initialized cross-attention, to read a where-field predicted from the video. Under the energy score, a strictly proper score of whole trajectories, CondGaze is clearly better than the baselines, the recent Infinite Gaze included, in 22 of 24 comparisons on four test sets (by 3 to 35%). Learning to read the field beats steering the same prior with it by 7 to 11% on three of four datasets, and a mixture head instead of diffusion is clearly worse on three. As the video enters only through this field, the field is the single interface to the video: an edit needs only a field that h",
+    "link": "https://arxiv.org/abs/2612.08229",
+    "context": "Title: CondGaze: Field-Mediated Gaze Forecasting and Generation in Video\nAbstract: arXiv:2612.08229v1 Announce Type: cross  Abstract: Video saliency models predict where people tend to look; many applications need where a particular viewer will look next, and how that would change if the video did. We forecast a viewer's next two seconds of gaze from one second of it, as a distribution over trajectories. In CondGaze, a diffusion prior of eye movements trained on gaze alone learns, through zero-initialized cross-attention, to read a where-field predicted from the video. Under the energy score, a strictly proper score of whole trajectories, CondGaze is clearly better than the baselines, the recent Infinite Gaze included, in 22 of 24 comparisons on four test sets (by 3 to 35%). Learning to read the field beats steering the same prior with it by 7 to 11% on three of four datasets, and a mixture head instead of diffusion is clearly worse on three. As the video enters only through this field, the field is the single interface to the video: an edit needs only a field that h",
+    "path": "papers/26/12/2612.08229.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

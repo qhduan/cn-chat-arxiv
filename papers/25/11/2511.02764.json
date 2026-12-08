@@ -1,0 +1,12 @@
+{
+    "title": "Causal Peer Effect Analysis with Irreversible Decisions",
+    "abstract": "arXiv:2511.02764v3 Announce Type: replace  Abstract: I study peer effects that arise from irreversible decisions within a causal framework. I model the sequence of decisions in continuous time and obtain a closed-form expression for the likelihood, which allows estimation of the proposed causal estimands under a version of unconfoundedness. The method avoids linear-in-means regression by modeling the (possibly unobserved) realized direction of causality, whose probability is identified. I provide identification and inference results with either several networks or one large network, while allowing for heterogeneity in peer effects.",
+    "link": "https://arxiv.org/abs/2511.02764",
+    "context": "Title: Causal Peer Effect Analysis with Irreversible Decisions\nAbstract: arXiv:2511.02764v3 Announce Type: replace  Abstract: I study peer effects that arise from irreversible decisions within a causal framework. I model the sequence of decisions in continuous time and obtain a closed-form expression for the likelihood, which allows estimation of the proposed causal estimands under a version of unconfoundedness. The method avoids linear-in-means regression by modeling the (possibly unobserved) realized direction of causality, whose probability is identified. I provide identification and inference results with either several networks or one large network, while allowing for heterogeneity in peer effects.",
+    "path": "papers/25/11/2511.02764.json",
+    "total_tokens": 827,
+    "translated_title": "不可逆决策下的因果同伴效应分析",
+    "translated_abstract": "我在一个因果框架内研究由不可逆决策所引发的同伴效应。我将决策序列建模为连续时间过程，并得到了似然函数的闭式表达式，从而能够在一种无混杂性条件下对所提出的因果估计量进行估计。该方法通过建模（可能是不可观测的）实际发生的因果方向来避免使用线性均值回归，而这一方向的概率是可识别的。我在存在多个网络或单个大规模网络的情形下给出了识别与推断的结果，同时允许同伴效应存在异质性。",
+    "tldr": "该论文在连续时间框架下对不可逆决策产生的同伴效应进行因果建模，通过闭式似然函数实现了因果估计量的识别、估计与推断，摆脱了传统线性均值回归的限制，并允许同伴效应存在异质性。",
+    "en_tdlr": "This paper develops a causal framework for peer effects arising from irreversible decisions, modeling decision sequences in continuous time with a closed-form likelihood that enables identification, estimation, and inference under unconfoundedness while avoiding linear-in-means regression and allowing for heterogeneous peer effects."
+}

@@ -1,0 +1,12 @@
+{
+    "title": "The statistics of an abstaining seizure advisory system: chance levels and a Monte Carlo test for false reassurance",
+    "abstract": "arXiv:2612.08439v1 Announce Type: new  Abstract: Objective: A seizure advisory shows high risk (a warning), low risk or, if it abstains, unknown. Patients act on \"low risk\", yet only warning sensitivity has a chance level. Methods: Each lead seizure (none ended in the hour before) is classified by the advisory's state 5 min before onset. The reassurance improvement over chance (RIoC) is the share of time in low risk minus the share of seizures beginning there; a Monte Carlo test shifts each patient's advisory circularly against the seizure times. Advisories differing only in when they abstain were applied to 22 CHB-MIT cases (scalp electroencephalography, EEG; 66 test lead seizures), the main analysis pre-specified. Results: With simulated advisories independent of the seizures, type-I error was 2.1-3.2%. On CHB-MIT, in warning 54% of the time, warned seizures exceeded chance by 0.18 (0.21 by Snyder's pre-specified level; p = 0.002) and RIoC was +0.19 to +0.21 (p = 0.001). The rest is ",
+    "link": "https://arxiv.org/abs/2612.08439",
+    "context": "Title: The statistics of an abstaining seizure advisory system: chance levels and a Monte Carlo test for false reassurance\nAbstract: arXiv:2612.08439v1 Announce Type: new  Abstract: Objective: A seizure advisory shows high risk (a warning), low risk or, if it abstains, unknown. Patients act on \"low risk\", yet only warning sensitivity has a chance level. Methods: Each lead seizure (none ended in the hour before) is classified by the advisory's state 5 min before onset. The reassurance improvement over chance (RIoC) is the share of time in low risk minus the share of seizures beginning there; a Monte Carlo test shifts each patient's advisory circularly against the seizure times. Advisories differing only in when they abstain were applied to 22 CHB-MIT cases (scalp electroencephalography, EEG; 66 test lead seizures), the main analysis pre-specified. Results: With simulated advisories independent of the seizures, type-I error was 2.1-3.2%. On CHB-MIT, in warning 54% of the time, warned seizures exceeded chance by 0.18 (0.21 by Snyder's pre-specified level; p = 0.002) and RIoC was +0.19 to +0.21 (p = 0.001). The rest is ",
+    "path": "papers/26/12/2612.08439.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

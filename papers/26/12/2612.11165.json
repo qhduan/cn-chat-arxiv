@@ -1,0 +1,12 @@
+{
+    "title": "Ramsey Taxation and Public Debt in Continuous Time",
+    "abstract": "arXiv:2612.11165v1 Announce Type: new  Abstract: We study continuous-time Ramsey taxation with Markov government spending, distortionary labor taxes, and risk-free debt. Quasi-linear preferences yield a state-constrained control problem. We prove existence of optimal policies, comparison for the coupled HJB system, and interior \\(C^{1,1}\\) regularity, yielding unique fiscal feedback and a compensated-jump Euler equation. Under irreducibility and direct transition risk to the highest spending state, the upper debt limit is inaccessible from below, while the lower limit is reached with a uniform geometric tail bound. The optimal process converges uniformly and exponentially in total variation to its unique invariant law, which has positive mass at the lower limit. We derive explicit stationary distributions for two spending states and show that annuitized debt is less volatile than the primary surplus.",
+    "link": "https://arxiv.org/abs/2612.11165",
+    "context": "Title: Ramsey Taxation and Public Debt in Continuous Time\nAbstract: arXiv:2612.11165v1 Announce Type: new  Abstract: We study continuous-time Ramsey taxation with Markov government spending, distortionary labor taxes, and risk-free debt. Quasi-linear preferences yield a state-constrained control problem. We prove existence of optimal policies, comparison for the coupled HJB system, and interior \\(C^{1,1}\\) regularity, yielding unique fiscal feedback and a compensated-jump Euler equation. Under irreducibility and direct transition risk to the highest spending state, the upper debt limit is inaccessible from below, while the lower limit is reached with a uniform geometric tail bound. The optimal process converges uniformly and exponentially in total variation to its unique invariant law, which has positive mass at the lower limit. We derive explicit stationary distributions for two spending states and show that annuitized debt is less volatile than the primary surplus.",
+    "path": "papers/26/12/2612.11165.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

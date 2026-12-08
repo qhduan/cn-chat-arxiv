@@ -1,0 +1,12 @@
+{
+    "title": "Towards Certified Robustness of Feature-Engineered Malware Detectors via Randomized Smoothing",
+    "abstract": "arXiv:2612.08302v1 Announce Type: new  Abstract: Machine learning has revolutionized malware detection, but it has also introduced new security concerns in the face of adversarial evasion attacks. Existing defenses typically offer only empirical robustness, limiting their reliability against unseen attacks. Certified robustness addresses this limitation by providing formal guarantees under a specified threat model. Although certified robustness has been explored for malware detection, existing approaches primarily target end-to-end byte-level classifiers, leaving feature-engineered detectors largely unexplored. In this work, we propose a randomized smoothing framework for certified robustness of feature-engineered Windows malware detectors. Building upon deletion-based randomized smoothing, our approach uses non-uniform deletion to bias smoothing toward feasible executable modifications and validation-aware smoothing to exclude structurally invalid variants from smoothed classification",
+    "link": "https://arxiv.org/abs/2612.08302",
+    "context": "Title: Towards Certified Robustness of Feature-Engineered Malware Detectors via Randomized Smoothing\nAbstract: arXiv:2612.08302v1 Announce Type: new  Abstract: Machine learning has revolutionized malware detection, but it has also introduced new security concerns in the face of adversarial evasion attacks. Existing defenses typically offer only empirical robustness, limiting their reliability against unseen attacks. Certified robustness addresses this limitation by providing formal guarantees under a specified threat model. Although certified robustness has been explored for malware detection, existing approaches primarily target end-to-end byte-level classifiers, leaving feature-engineered detectors largely unexplored. In this work, we propose a randomized smoothing framework for certified robustness of feature-engineered Windows malware detectors. Building upon deletion-based randomized smoothing, our approach uses non-uniform deletion to bias smoothing toward feasible executable modifications and validation-aware smoothing to exclude structurally invalid variants from smoothed classification",
+    "path": "papers/26/12/2612.08302.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

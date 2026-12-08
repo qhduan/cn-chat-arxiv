@@ -1,0 +1,12 @@
+{
+    "title": "Train Without Orthogonalization, Infer With SVD: A Gradient Analysis of Rotation Representations",
+    "abstract": "arXiv:2604.05414v2 Announce Type: replace  Abstract: Networks that predict 3D rotations map a raw output to a valid rotation, typically with Gram-Schmidt on a 6D output or SVD on a 9D output. Recent work found it better to train a 9D output with no orthogonalization and apply SVD only at inference (Gu et al., 2024), but did not explain why. We give the explanation through the gradients. For SVD we derive the full Jacobian spectrum: the layer passes only 3 of 9 gradient directions, and its gain $2/(s_2+s_3)$ diverges as the two smallest singular values of the output vanish, a regime common early in training. On rotations it keeps one third of an isotropic gradient's energy, discarding the six directions that would push the output toward a rotation. Gram-Schmidt couples its columns in one direction only, so its six parameters receive unequal gradient signal. Direct 9D regression (9D-Direct) avoids both problems, and SVD at inference (SVD-Inf) returns the nearest rotation. We also derive ",
+    "link": "https://arxiv.org/abs/2604.05414",
+    "context": "Title: Train Without Orthogonalization, Infer With SVD: A Gradient Analysis of Rotation Representations\nAbstract: arXiv:2604.05414v2 Announce Type: replace  Abstract: Networks that predict 3D rotations map a raw output to a valid rotation, typically with Gram-Schmidt on a 6D output or SVD on a 9D output. Recent work found it better to train a 9D output with no orthogonalization and apply SVD only at inference (Gu et al., 2024), but did not explain why. We give the explanation through the gradients. For SVD we derive the full Jacobian spectrum: the layer passes only 3 of 9 gradient directions, and its gain $2/(s_2+s_3)$ diverges as the two smallest singular values of the output vanish, a regime common early in training. On rotations it keeps one third of an isotropic gradient's energy, discarding the six directions that would push the output toward a rotation. Gram-Schmidt couples its columns in one direction only, so its six parameters receive unequal gradient signal. Direct 9D regression (9D-Direct) avoids both problems, and SVD at inference (SVD-Inf) returns the nearest rotation. We also derive ",
+    "path": "papers/26/04/2604.05414.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

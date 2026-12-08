@@ -1,0 +1,12 @@
+{
+    "title": "Generalized Covariance Online Estimator and Sample Split Inference",
+    "abstract": "arXiv:2612.10038v1 Announce Type: new  Abstract: We introduce a Generalized Covariance Online (GCovOnline) estimator with Stochastic Gradient Descent (SGD) algorithm for the estimation of dynamic nonlinear models from streaming and potentially large datasets in real time. For online inference, we propose a sample split-based Generalized Covariance (GCov) test with a test statistic computed from partially overlapping training and test sets. In application to collected and stored datasets of observations on multivariate time series, this method provides GCov test statistics with a known limiting $\\chi^2$ distribution for any consistent estimator of the model. In online applications to streaming data, the sample split improves the inference and adjusts the online GCov test statistic for departures from the limiting $\\chi^2$ distribution. The approach is illustrated by simulations.",
+    "link": "https://arxiv.org/abs/2612.10038",
+    "context": "Title: Generalized Covariance Online Estimator and Sample Split Inference\nAbstract: arXiv:2612.10038v1 Announce Type: new  Abstract: We introduce a Generalized Covariance Online (GCovOnline) estimator with Stochastic Gradient Descent (SGD) algorithm for the estimation of dynamic nonlinear models from streaming and potentially large datasets in real time. For online inference, we propose a sample split-based Generalized Covariance (GCov) test with a test statistic computed from partially overlapping training and test sets. In application to collected and stored datasets of observations on multivariate time series, this method provides GCov test statistics with a known limiting $\\chi^2$ distribution for any consistent estimator of the model. In online applications to streaming data, the sample split improves the inference and adjusts the online GCov test statistic for departures from the limiting $\\chi^2$ distribution. The approach is illustrated by simulations.",
+    "path": "papers/26/12/2612.10038.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

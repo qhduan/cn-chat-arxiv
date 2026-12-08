@@ -1,0 +1,12 @@
+{
+    "title": "The evolution of econometric methods: AI-augmented topic modeling",
+    "abstract": "arXiv:2612.08511v1 Announce Type: new  Abstract: We measure how econometric research changed from 1980 to 2020 across nearly 9,000 methodological papers in thirteen economics journals, using a two-stage pipeline that separates concept construction from topic estimation. A large language model groups expressions for the same concept within each paper and defines each in context; explicit similarity rules align these definitions across papers into concept classes that remain traceable to the source texts. A biterm topic model recovers research topics from co-occurring concepts; under mild conditions, the topics are identified when each has at least two concepts of its own. We find three overlapping waves: early emphasis on linear regression and on production and demand, time-series research that peaked around 2000, and a later expansion of treatment-effect identification, whose mean topic weight more than tripled. Many of these shifts appeared earlier in the top-five journals, which late",
+    "link": "https://arxiv.org/abs/2612.08511",
+    "context": "Title: The evolution of econometric methods: AI-augmented topic modeling\nAbstract: arXiv:2612.08511v1 Announce Type: new  Abstract: We measure how econometric research changed from 1980 to 2020 across nearly 9,000 methodological papers in thirteen economics journals, using a two-stage pipeline that separates concept construction from topic estimation. A large language model groups expressions for the same concept within each paper and defines each in context; explicit similarity rules align these definitions across papers into concept classes that remain traceable to the source texts. A biterm topic model recovers research topics from co-occurring concepts; under mild conditions, the topics are identified when each has at least two concepts of its own. We find three overlapping waves: early emphasis on linear regression and on production and demand, time-series research that peaked around 2000, and a later expansion of treatment-effect identification, whose mean topic weight more than tripled. Many of these shifts appeared earlier in the top-five journals, which late",
+    "path": "papers/26/12/2612.08511.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

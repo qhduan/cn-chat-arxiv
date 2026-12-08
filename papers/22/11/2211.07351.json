@@ -1,0 +1,12 @@
+{
+    "title": "A Tutorial on Asymptotic Properties for Biostatisticians with Applications to COVID-19 Data",
+    "abstract": "arXiv:2211.07351v3 Announce Type: replace-cross  Abstract: Asymptotic properties of statistical estimators play a significant role both in practice and in theory. However, many asymptotic results in statistics rely heavily on the independent and identically distributed (iid) assumption, which is not realistic when we have fixed designs. In this article, we build a roadmap of general procedures for deriving asymptotic properties under fixed designs and the observations need not to be iid. We further provide their applications in many statistical applications. Finally, we apply our results to Poisson regression using a COVID-19 dataset as an illustration to demonstrate the power of these results in practice.",
+    "link": "https://arxiv.org/abs/2211.07351",
+    "context": "Title: A Tutorial on Asymptotic Properties for Biostatisticians with Applications to COVID-19 Data\nAbstract: arXiv:2211.07351v3 Announce Type: replace-cross  Abstract: Asymptotic properties of statistical estimators play a significant role both in practice and in theory. However, many asymptotic results in statistics rely heavily on the independent and identically distributed (iid) assumption, which is not realistic when we have fixed designs. In this article, we build a roadmap of general procedures for deriving asymptotic properties under fixed designs and the observations need not to be iid. We further provide their applications in many statistical applications. Finally, we apply our results to Poisson regression using a COVID-19 dataset as an illustration to demonstrate the power of these results in practice.",
+    "path": "papers/22/11/2211.07351.json",
+    "total_tokens": 809,
+    "translated_title": "面向生物统计学家的渐近性质教程及其在COVID-19数据中的应用",
+    "translated_abstract": "统计估计量的渐近性质在实践和理论中都发挥着重要作用。然而，统计学中的许多渐近结果严重依赖于独立同分布（iid）假设，而这一假设在固定设计的情况下并不符合现实。在本文中，我们构建了一套在固定设计下推导渐近性质的一般程序路线图，且观测值无需满足独立同分布的条件。我们进一步提供了这些方法在众多统计应用中的实际应用。最后，我们以COVID-19数据集的泊松回归为例应用我们的结果，展示了这些结果在实践中的强大作用。",
+    "tldr": "本文为生物统计学家提供了一套在固定设计且观测值无需独立同分布的条件下推导统计估计量渐近性质的通用方法路线图，并以COVID-19数据集的泊松回归分析为例展示了其应用价值。",
+    "en_tdlr": "This paper provides biostatisticians with a roadmap of general procedures for deriving asymptotic properties under fixed designs without requiring the iid assumption, demonstrated through Poisson regression analysis of COVID-19 data."
+}

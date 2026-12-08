@@ -1,0 +1,12 @@
+{
+    "title": "Krum, the Library: Automated Byzantine Machine Learning Experiments in Python with Orchestration",
+    "abstract": "arXiv:2612.08270v1 Announce Type: new  Abstract: We present Krum, an MIT-licensed, open-source Python library for Byzantine-resilient distributed machine learning built on PyTorch, organized in three layers. Primitives provide state-of-the-art gradient aggregation rules, attacks, and a continuum of data partitioners, together with a zero-copy model wrapper, behind stateless, extensible interfaces. Simulations faithfully reproduce three published experimental protocols across both centralized and decentralized topologies. Orchestration, Krum's key differentiator, accepts user-defined experiment functions, automatically tracks run parameters and typed metrics, and produces ready-to-analyze result tables from full parameter sweeps, re-running only stale runs. Krum is available at https://github.com/calicarpa/krum .",
+    "link": "https://arxiv.org/abs/2612.08270",
+    "context": "Title: Krum, the Library: Automated Byzantine Machine Learning Experiments in Python with Orchestration\nAbstract: arXiv:2612.08270v1 Announce Type: new  Abstract: We present Krum, an MIT-licensed, open-source Python library for Byzantine-resilient distributed machine learning built on PyTorch, organized in three layers. Primitives provide state-of-the-art gradient aggregation rules, attacks, and a continuum of data partitioners, together with a zero-copy model wrapper, behind stateless, extensible interfaces. Simulations faithfully reproduce three published experimental protocols across both centralized and decentralized topologies. Orchestration, Krum's key differentiator, accepts user-defined experiment functions, automatically tracks run parameters and typed metrics, and produces ready-to-analyze result tables from full parameter sweeps, re-running only stale runs. Krum is available at https://github.com/calicarpa/krum .",
+    "path": "papers/26/12/2612.08270.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

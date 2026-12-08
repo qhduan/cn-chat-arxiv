@@ -1,0 +1,12 @@
+{
+    "title": "An Agentic Artificial Intelligence Workflow for Traceable Engineering Simulation Planning and Preparation",
+    "abstract": "arXiv:2612.08405v1 Announce Type: new  Abstract: Engineering simulation requires decisions about what to assess before numerical models can be built. This study presents an agentic artificial intelligence workflow that converts mechanical-assembly context into reviewable simulation-planning records. Its contribution is an integrated architecture combining task-conditioned retrieval, linked scenario and requirement records, and separate decisions about simulation eligibility and available-solver support. Eligible requirements lacking tool support can be passed to an Alternative Analysis Planner stage. A prototype implements the workflow as an Autodesk Fusion add-in. We studied a citrus juicer and a robotic gripper (50 trials per product and model). Fixing scenarios reduced reviewed requirement-family counts by 27.3-60.0%. On the gripper, GPT-4o's coverage rose from 1.42 to 9.04 of 16 reference requirements per trial (other models with fixed scenarios: 11.02-11.16). A model with lower en",
+    "link": "https://arxiv.org/abs/2612.08405",
+    "context": "Title: An Agentic Artificial Intelligence Workflow for Traceable Engineering Simulation Planning and Preparation\nAbstract: arXiv:2612.08405v1 Announce Type: new  Abstract: Engineering simulation requires decisions about what to assess before numerical models can be built. This study presents an agentic artificial intelligence workflow that converts mechanical-assembly context into reviewable simulation-planning records. Its contribution is an integrated architecture combining task-conditioned retrieval, linked scenario and requirement records, and separate decisions about simulation eligibility and available-solver support. Eligible requirements lacking tool support can be passed to an Alternative Analysis Planner stage. A prototype implements the workflow as an Autodesk Fusion add-in. We studied a citrus juicer and a robotic gripper (50 trials per product and model). Fixing scenarios reduced reviewed requirement-family counts by 27.3-60.0%. On the gripper, GPT-4o's coverage rose from 1.42 to 9.04 of 16 reference requirements per trial (other models with fixed scenarios: 11.02-11.16). A model with lower en",
+    "path": "papers/26/12/2612.08405.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

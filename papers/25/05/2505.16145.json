@@ -1,0 +1,12 @@
+{
+    "title": "On the convergence of CAVI for Bayesian PCA",
+    "abstract": "arXiv:2505.16145v2 Announce Type: replace-cross  Abstract: Coordinate ascent variational inference (CAVI) is a standard tool for scalable approximate Bayesian inference, yet its theoretical properties are not well understood. Recently, a line of research characterizing its theoretical properties in specific cases has emerged. We contribute to this line of research by providing a theoretical analysis of CAVI for Bayesian principal component analysis, a popular probabilistic dimension reduction tool. The analysis is challenging as the model is complex, high-dimensional and non-identifiable, with a multimodal and non-log-concave posterior density.",
+    "link": "https://arxiv.org/abs/2505.16145",
+    "context": "Title: On the convergence of CAVI for Bayesian PCA\nAbstract: arXiv:2505.16145v2 Announce Type: replace-cross  Abstract: Coordinate ascent variational inference (CAVI) is a standard tool for scalable approximate Bayesian inference, yet its theoretical properties are not well understood. Recently, a line of research characterizing its theoretical properties in specific cases has emerged. We contribute to this line of research by providing a theoretical analysis of CAVI for Bayesian principal component analysis, a popular probabilistic dimension reduction tool. The analysis is challenging as the model is complex, high-dimensional and non-identifiable, with a multimodal and non-log-concave posterior density.",
+    "path": "papers/25/05/2505.16145.json",
+    "total_tokens": 884,
+    "translated_title": "关于贝叶斯主成分分析中坐标上升变分推断（CAVI）的收敛性研究",
+    "translated_abstract": "坐标上升变分推断（CAVI）是可扩展近似贝叶斯推断的标准工具，然而其理论性质尚未得到充分理解。近来，一系列在特定情形下刻画其理论性质的研究开始出现。我们通过为贝叶斯主成分分析（一种流行的概率降维工具）的CAVI提供理论分析，为这一研究方向做出了贡献。该分析具有挑战性，因为该模型复杂、高维且不可辨识，其后验密度呈现多峰且非对数凹的特性。",
+    "tldr": "本文针对贝叶斯主成分分析这一复杂、高维且不可辨识的模型，首次为坐标上升变分推断（CAVI）算法提供了收敛性的理论分析，填补了该流行降维工具理论性质研究的空白。",
+    "en_tdlr": "This paper provides a theoretical convergence analysis of CAVI for Bayesian PCA, tackling the challenges of a complex, high-dimensional, non-identifiable model with multimodal, non-log-concave posterior density."
+}

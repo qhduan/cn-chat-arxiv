@@ -1,0 +1,12 @@
+{
+    "title": "Fragile Parameters",
+    "abstract": "arXiv:2612.08980v1 Announce Type: new  Abstract: Previous work has shown that some LLMs are fragile to the removal of individual weights (\"super weights\") or weight rows (\"massive weights\"): after such interventions, models might produce incoherent text, and their benchmark accuracy might be substantially reduced. We propose an architecture-agnostic, gradient-based method for identifying destructive weight interventions using established first-order Taylor saliency scores and evaluate it across LLMs, a vision transformer, and a convolutional network. We also observe an association between high $|g_iw_i|$ scores and extreme activation magnitudes under parameter removal and retention interventions.",
+    "link": "https://arxiv.org/abs/2612.08980",
+    "context": "Title: Fragile Parameters\nAbstract: arXiv:2612.08980v1 Announce Type: new  Abstract: Previous work has shown that some LLMs are fragile to the removal of individual weights (\"super weights\") or weight rows (\"massive weights\"): after such interventions, models might produce incoherent text, and their benchmark accuracy might be substantially reduced. We propose an architecture-agnostic, gradient-based method for identifying destructive weight interventions using established first-order Taylor saliency scores and evaluate it across LLMs, a vision transformer, and a convolutional network. We also observe an association between high $|g_iw_i|$ scores and extreme activation magnitudes under parameter removal and retention interventions.",
+    "path": "papers/26/12/2612.08980.json",
+    "total_tokens": 870,
+    "translated_title": "脆弱参数",
+    "translated_abstract": "先前的研究表明，某些大语言模型对移除单个权重（“超权重”，super weights）或权重行（“巨权重”，massive weights）非常脆弱：在这类干预之后，模型可能会生成不连贯的文本，其基准测试准确率也可能大幅下降。我们提出了一种与架构无关的、基于梯度的方法，利用已有的一阶泰勒显著性分数来识别具有破坏性的权重干预，并在大语言模型、视觉Transformer（ViT）和卷积网络上进行了评估。我们还观察到，在参数移除和保留干预下，较高的 $|g_iw_i|$ 分数与极端激活幅值之间存在关联。",
+    "tldr": "提出了一种基于一阶泰勒显著性分数、与架构无关的梯度方法，用于识别对模型具有破坏性的权重干预（如超权重或巨权重的移除）。",
+    "en_tdlr": "Proposes an architecture-agnostic, gradient-based method using first-order Taylor saliency scores to identify destructive weight interventions, such as the removal of super weights and massive weights, across diverse model architectures."
+}

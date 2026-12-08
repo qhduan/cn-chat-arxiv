@@ -1,0 +1,12 @@
+{
+    "title": "Incentivizing Work to Be Reviewed",
+    "abstract": "arXiv:2607.02278v2 Announce Type: replace  Abstract: Organizations review work to improve decisions. Those decisions also supply evidence for rewarding the work being reviewed. This paper studies how the value of better managerial information depends on the records an organization preserves about earlier work. An analyst produces an assessment through hidden effort. A manager combines a noisy observation of it with independent state information and chooses the final decision. The principal chooses wages and costly records available after review. The decision can help establish what the analyst judged or whether that judgment was correct. Record prices determine which use is economical. With sufficiently inexpensive assessment records, better managerial information weakly lowers the cost of supporting effort. When the decision substitutes for recording the assessment, better information can raise combined wage and record costs enough to lower optimized profit, even while effort stays hi",
+    "link": "https://arxiv.org/abs/2607.02278",
+    "context": "Title: Incentivizing Work to Be Reviewed\nAbstract: arXiv:2607.02278v2 Announce Type: replace  Abstract: Organizations review work to improve decisions. Those decisions also supply evidence for rewarding the work being reviewed. This paper studies how the value of better managerial information depends on the records an organization preserves about earlier work. An analyst produces an assessment through hidden effort. A manager combines a noisy observation of it with independent state information and chooses the final decision. The principal chooses wages and costly records available after review. The decision can help establish what the analyst judged or whether that judgment was correct. Record prices determine which use is economical. With sufficiently inexpensive assessment records, better managerial information weakly lowers the cost of supporting effort. When the decision substitutes for recording the assessment, better information can raise combined wage and record costs enough to lower optimized profit, even while effort stays hi",
+    "path": "papers/26/07/2607.02278.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

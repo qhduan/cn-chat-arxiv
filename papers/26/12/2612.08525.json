@@ -1,0 +1,12 @@
+{
+    "title": "Quantitative Universal Approximation and Statistical Estimation with Narrow ReLU Networks",
+    "abstract": "arXiv:2612.08525v1 Announce Type: new  Abstract: We establish constructive and quantitative results for universal approximation and sample-based statistical estimation by deep ReLU networks of fixed width, with simultaneous control of the error, depth, and parameter magnitudes. On bounded domains, our construction yields universal approximation in $L^p$ for scalar- and vector-valued targets. For targets in $W^{1,p}$, networks of depth $\\mathcal L$ achieve $L^p$ error of order $\\mathcal L^{-1/d}$. For $1<\\infty$ and $0",
+    "link": "https://arxiv.org/abs/2612.08525",
+    "context": "Title: Quantitative Universal Approximation and Statistical Estimation with Narrow ReLU Networks\nAbstract: arXiv:2612.08525v1 Announce Type: new  Abstract: We establish constructive and quantitative results for universal approximation and sample-based statistical estimation by deep ReLU networks of fixed width, with simultaneous control of the error, depth, and parameter magnitudes. On bounded domains, our construction yields universal approximation in $L^p$ for scalar- and vector-valued targets. For targets in $W^{1,p}$, networks of depth $\\mathcal L$ achieve $L^p$ error of order $\\mathcal L^{-1/d}$. For $1<\\infty$ and $0",
+    "path": "papers/26/12/2612.08525.json",
+    "total_tokens": 1098,
+    "translated_title": "窄ReLU网络的定量通用逼近与统计估计",
+    "translated_abstract": "我们为固定宽度的深度ReLU网络的通用逼近和基于样本的统计估计建立了构造性且定量化的结果，同时控制误差、深度和参数幅值。在有界区域上，我们的构造实现了对标量值和向量值目标函数的 $L^p$ 通用逼近。对于属于 $W^{1,p}$ 空间的目标函数，深度为 $\\mathcal L$ 的网络可达到阶为 $\\mathcal L^{-1/d}$ 的 $L^p$ 误差。对于 $1<\\infty$ 和 $0……（摘要内容到此被截断）",
+    "tldr": "该论文为固定宽度的深度ReLU网络建立了通用逼近与基于样本统计估计的构造性定量结果，同时控制误差、深度和参数幅值，并对 $W^{1,p}$ 目标函数给出了深度 $\\mathcal L$ 对应 $L^p$ 误差为 $\\mathcal L^{-1/d}$ 阶的量化逼近速率。",
+    "en_tdlr": "This paper establishes constructive and quantitative results for universal approximation and sample-based statistical estimation with fixed-width deep ReLU networks, simultaneously controlling error, depth, and parameter magnitudes, achieving $L^p$ error of order $\\mathcal L^{-1/d}$ for $W^{1,p}$ targets with networks of depth $\\mathcal L$."
+}

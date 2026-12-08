@@ -1,0 +1,12 @@
+{
+    "title": "Generative Coding in the Wild: Exploring the Diversity of GenAI on GitHub",
+    "abstract": "arXiv:2612.09368v1 Announce Type: cross  Abstract: The rapid growth of generative artificial intelligence (GenAI), particularly large language models (LLMs), has led to a sharp increase in AI-related projects on GitHub. Yet the community lacks an evidence-based picture of which GenAI projects are being built and how well they are documented. We analyze 293 GitHub repositories selected from the PromptSet dataset to build a taxonomy of GenAI projects and to characterize the content of their README documentation. We identify four project categories and find that READMEs commonly describe a project and its usage, while collaboration-oriented sections on contributors, references, and contribution guidelines are rare.",
+    "link": "https://arxiv.org/abs/2612.09368",
+    "context": "Title: Generative Coding in the Wild: Exploring the Diversity of GenAI on GitHub\nAbstract: arXiv:2612.09368v1 Announce Type: cross  Abstract: The rapid growth of generative artificial intelligence (GenAI), particularly large language models (LLMs), has led to a sharp increase in AI-related projects on GitHub. Yet the community lacks an evidence-based picture of which GenAI projects are being built and how well they are documented. We analyze 293 GitHub repositories selected from the PromptSet dataset to build a taxonomy of GenAI projects and to characterize the content of their README documentation. We identify four project categories and find that READMEs commonly describe a project and its usage, while collaboration-oriented sections on contributors, references, and contribution guidelines are rare.",
+    "path": "papers/26/12/2612.09368.json",
+    "total_tokens": 951,
+    "translated_title": "野生环境下的生成式编程：探索GitHub上GenAI的多样性",
+    "translated_abstract": "生成式人工智能（GenAI），尤其是大型语言模型（LLM）的快速增长，导致GitHub上AI相关项目急剧增加。然而，社区目前缺乏对正在构建哪些GenAI项目以及这些项目文档质量的基于证据的了解。我们分析了从PromptSet数据集中选取的293个GitHub仓库，以构建GenAI项目的分类体系，并刻画其README文档的内容特征。我们识别出四个项目类别，并发现README通常包含项目及其使用方法的描述，而面向协作的章节（如贡献者、参考文献和贡献指南）则较为少见。",
+    "tldr": "该研究通过分析293个GitHub仓库首次构建了GenAI项目的四类分类体系，并揭示了其README文档普遍侧重项目描述与使用说明、却普遍缺失面向协作内容的现象。",
+    "en_tdlr": "Analyzing 293 GitHub repositories from the PromptSet dataset, this study builds a taxonomy of four GenAI project categories and reveals that their READMEs commonly describe projects and usage while lacking collaboration-oriented sections."
+}

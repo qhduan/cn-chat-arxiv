@@ -1,0 +1,12 @@
+{
+    "title": "Causilo 1.5 Technical Report",
+    "abstract": "arXiv:2612.08668v1 Announce Type: new  Abstract: We introduce Causilo 1.5, an open-weight tabular foundation model that sets a new state of the art across ten benchmarks spanning general tabular, multimodal, and scientific prediction. It reaches 2,037 Elo on TabArena and 1,455 on BeyondArena. Shared cell processing and repeated exchanges with row summaries preserve column-order invariance with attention linear in feature count. Pretrained entirely on synthetic tables, the same classifier (275M) and regressor (277M) transfer without fine-tuning and lead in 18 of 21 text and image encoder settings. From a single estimator to the full ensemble, Causilo 1.5 advances the accuracy-runtime frontier.",
+    "link": "https://arxiv.org/abs/2612.08668",
+    "context": "Title: Causilo 1.5 Technical Report\nAbstract: arXiv:2612.08668v1 Announce Type: new  Abstract: We introduce Causilo 1.5, an open-weight tabular foundation model that sets a new state of the art across ten benchmarks spanning general tabular, multimodal, and scientific prediction. It reaches 2,037 Elo on TabArena and 1,455 on BeyondArena. Shared cell processing and repeated exchanges with row summaries preserve column-order invariance with attention linear in feature count. Pretrained entirely on synthetic tables, the same classifier (275M) and regressor (277M) transfer without fine-tuning and lead in 18 of 21 text and image encoder settings. From a single estimator to the full ensemble, Causilo 1.5 advances the accuracy-runtime frontier.",
+    "path": "papers/26/12/2612.08668.json",
+    "total_tokens": 1159,
+    "translated_title": "Causilo 1.5 技术报告",
+    "translated_abstract": "我们推出了 Causilo 1.5，这是一个开放权重的表格数据基础模型，在涵盖通用表格、多模态和科学预测的十个基准测试中创造了新的最先进纪录。它在 TabArena 上达到 2,037 Elo，在 BeyondArena 上达到 1,455 Elo。通过共享的单元格处理以及与行摘要的反复交互，模型在保持列顺序不变性的同时，使注意力机制的计算复杂度与特征数量呈线性关系。该模型完全在合成表格上预训练，同一分类器（2.75 亿参数）和回归器（2.77 亿参数）无需微调即可迁移使用，并在 21 个文本和图像编码器设置中的 18 个上取得领先成绩。从单一估计器到完整集成模型，Causilo 1.5 推进了准确率与运行时间的性能前沿。",
+    "tldr": "Causilo 1.5 是一个开放权重的表格基础模型，完全基于合成表格预训练，无需微调即可迁移，在涵盖通用表格、多模态和科学预测的十个基准测试上创造了新的最先进水平。",
+    "en_tdlr": "Causilo 1.5 is an open-weight tabular foundation model pretrained entirely on synthetic tables that achieves new state-of-the-art results across ten benchmarks in general tabular, multimodal, and scientific prediction, transferring without fine-tuning."
+}

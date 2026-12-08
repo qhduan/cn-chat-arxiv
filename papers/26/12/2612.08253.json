@@ -1,0 +1,12 @@
+{
+    "title": "Implementing Portfolio Weights Across Time Scales: A Spectral Multiresolution Framework for Strategic and Tactical Sleeves",
+    "abstract": "arXiv:2612.08253v1 Announce Type: new  Abstract: We develop a framework for implementing a desired portfolio path across temporal scales and strategic and tactical sleeves. Rather than decomposing portfolio construction inputs (returns, risks, or signals), we take the target portfolio as given and apply a linear multiresolution decomposition to the portfolio weights. This decouples portfolio construction from implementation: any upstream method can supply the desired path. In the quadratic benchmark, the full-path implementation problem is solved exactly in the Fourier (spectral) domain. For a fully invested portfolio, a constant-preserving decomposition places the net budget in the slow component, while finer components represent zero-budget reallocations. Quadratic trading costs impose the exact frequency penalty $4\\sin^2(\\omega/2)$, so optimal implementation acts as a low-pass filter. The zero-frequency mode carries the net budget and is held by the strategic sleeve. When sleeves di",
+    "link": "https://arxiv.org/abs/2612.08253",
+    "context": "Title: Implementing Portfolio Weights Across Time Scales: A Spectral Multiresolution Framework for Strategic and Tactical Sleeves\nAbstract: arXiv:2612.08253v1 Announce Type: new  Abstract: We develop a framework for implementing a desired portfolio path across temporal scales and strategic and tactical sleeves. Rather than decomposing portfolio construction inputs (returns, risks, or signals), we take the target portfolio as given and apply a linear multiresolution decomposition to the portfolio weights. This decouples portfolio construction from implementation: any upstream method can supply the desired path. In the quadratic benchmark, the full-path implementation problem is solved exactly in the Fourier (spectral) domain. For a fully invested portfolio, a constant-preserving decomposition places the net budget in the slow component, while finer components represent zero-budget reallocations. Quadratic trading costs impose the exact frequency penalty $4\\sin^2(\\omega/2)$, so optimal implementation acts as a low-pass filter. The zero-frequency mode carries the net budget and is held by the strategic sleeve. When sleeves di",
+    "path": "papers/26/12/2612.08253.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

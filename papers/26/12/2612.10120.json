@@ -1,0 +1,12 @@
+{
+    "title": "Stable Leadership and Coups in Political Networks",
+    "abstract": "arXiv:2612.10120v1 Announce Type: new  Abstract: Power often changes hands not through elections but through a ``coup'' within a limited elite. In a military junta, parliamentary faction, or corporate board, the security of the incumbent depends on both the number of supporters and their proximity. We study structural foundations of political stability within an elite connected by a network. We identify networks that admit a coup-stable leader: one whom no majority of the elite prefers to replace. First, we provide a counter-example that identifies the sorts of cycles in networks that preclude existence of a coup-stable leader. Second, we extend the classic median voter theorem to several classes of networks that go well beyond linear trees and median networks. Third, we show that a stable leader need not be a network median: a leader with many connections, whose connections are shared with potential challengers, or who is close to a majority of the elite can be protected from being re",
+    "link": "https://arxiv.org/abs/2612.10120",
+    "context": "Title: Stable Leadership and Coups in Political Networks\nAbstract: arXiv:2612.10120v1 Announce Type: new  Abstract: Power often changes hands not through elections but through a ``coup'' within a limited elite. In a military junta, parliamentary faction, or corporate board, the security of the incumbent depends on both the number of supporters and their proximity. We study structural foundations of political stability within an elite connected by a network. We identify networks that admit a coup-stable leader: one whom no majority of the elite prefers to replace. First, we provide a counter-example that identifies the sorts of cycles in networks that preclude existence of a coup-stable leader. Second, we extend the classic median voter theorem to several classes of networks that go well beyond linear trees and median networks. Third, we show that a stable leader need not be a network median: a leader with many connections, whose connections are shared with potential challengers, or who is close to a majority of the elite can be protected from being re",
+    "path": "papers/26/12/2612.10120.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

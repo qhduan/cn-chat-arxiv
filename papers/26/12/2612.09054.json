@@ -1,0 +1,12 @@
+{
+    "title": "Saidzoda-CA-E5-Large: Two Ways to Add Kazakh, Uzbek and Kyrgyz to a Tajik Embedder",
+    "abstract": "arXiv:2612.09054v1 Announce Type: new  Abstract: To extend a Tajik text embedder to Kazakh, Uzbek and Kyrgyz, one can continue training the Tajik model on the new languages, or train the released base model on all four languages at once. We compare the two on multilingual-e5-large-instruct (560M), starting from our Saidzoda-Tajik-E5-Large: arm A continues the Tajik model on 135,000 Kazakh, Uzbek and Kyrgyz pairs with a quarter of the Tajik pairs and half of the English and Russian replay (214,904 pairs, 430 steps), and arm B trains the base model on the same new pairs with all the Tajik and replay pairs (370,140 pairs, 732 steps). Apart from our own earlier EmbeddingGemma model, we know of no retrieval embedder trained and evaluated for Tajik, Kazakh, Uzbek and Kyrgyz together. We could not distinguish the two arms: their recall@10 intervals overlap on all 14 test sets and differ by at most 0.9 points, and both keep the Tajik scores of the Tajik model; so arm A reaches the same place i",
+    "link": "https://arxiv.org/abs/2612.09054",
+    "context": "Title: Saidzoda-CA-E5-Large: Two Ways to Add Kazakh, Uzbek and Kyrgyz to a Tajik Embedder\nAbstract: arXiv:2612.09054v1 Announce Type: new  Abstract: To extend a Tajik text embedder to Kazakh, Uzbek and Kyrgyz, one can continue training the Tajik model on the new languages, or train the released base model on all four languages at once. We compare the two on multilingual-e5-large-instruct (560M), starting from our Saidzoda-Tajik-E5-Large: arm A continues the Tajik model on 135,000 Kazakh, Uzbek and Kyrgyz pairs with a quarter of the Tajik pairs and half of the English and Russian replay (214,904 pairs, 430 steps), and arm B trains the base model on the same new pairs with all the Tajik and replay pairs (370,140 pairs, 732 steps). Apart from our own earlier EmbeddingGemma model, we know of no retrieval embedder trained and evaluated for Tajik, Kazakh, Uzbek and Kyrgyz together. We could not distinguish the two arms: their recall@10 intervals overlap on all 14 test sets and differ by at most 0.9 points, and both keep the Tajik scores of the Tajik model; so arm A reaches the same place i",
+    "path": "papers/26/12/2612.09054.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

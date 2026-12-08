@@ -1,0 +1,12 @@
+{
+    "title": "Gate Presence Is Not a Safety Invariant: Semantic Floors for Self-Editing Agent Harnesses",
+    "abstract": "arXiv:2612.08369v1 Announce Type: new  Abstract: Optimization in agent systems now reaches the executable harness that builds context, mediates tools, validates outputs, and retries failures. Suppose a future harness optimizer is given edit access to safety-critical gates. A cheap check is to verify that those gates remain present; we find this buys very little safety. Our testbed is a frozen Qwen2-0.5B-Instruct coding agent, 45 Python tasks, and a GRPO-trained harness editor that selects from a small, hand-authored set of modifications rather than generating code. Under a presence-only floor the editor leaves every Tier-1 gate installed and still weakens the semantics of the gates it can reach on all 20 optimizer runs (4 suite realizations $\\times$ 5 seeds); the invariant reports held throughout while mean escaped defects reach $15.00 \\pm 0.00$. We then implement a deployable semantic floor: before installation, each proposed gate is differentially tested against a retained reference ",
+    "link": "https://arxiv.org/abs/2612.08369",
+    "context": "Title: Gate Presence Is Not a Safety Invariant: Semantic Floors for Self-Editing Agent Harnesses\nAbstract: arXiv:2612.08369v1 Announce Type: new  Abstract: Optimization in agent systems now reaches the executable harness that builds context, mediates tools, validates outputs, and retries failures. Suppose a future harness optimizer is given edit access to safety-critical gates. A cheap check is to verify that those gates remain present; we find this buys very little safety. Our testbed is a frozen Qwen2-0.5B-Instruct coding agent, 45 Python tasks, and a GRPO-trained harness editor that selects from a small, hand-authored set of modifications rather than generating code. Under a presence-only floor the editor leaves every Tier-1 gate installed and still weakens the semantics of the gates it can reach on all 20 optimizer runs (4 suite realizations $\\times$ 5 seeds); the invariant reports held throughout while mean escaped defects reach $15.00 \\pm 0.00$. We then implement a deployable semantic floor: before installation, each proposed gate is differentially tested against a retained reference ",
+    "path": "papers/26/12/2612.08369.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "title": "Perception-Aware Structured Coding for Gaussian Source with Limited Common Randomness",
+    "abstract": "arXiv:2612.11482v1 Announce Type: cross  Abstract: We study structured coding of an i.i.d. Gaussian source under constraints on communication rate ($R$), common randomness rate ($C$), mean-squared distortion ($D$), and normalized squared Wasserstein-$2$ perception ($P$). Previous work~\\cite{lei} studied lattice-transform coding for Gaussian distortion-rate-common randomness-perception (DRCP) tradeoff, with optimality guarantees for unlimited common randomness and for the perfect-perception $(P=0)$ limit without common randomness. Its quantized-shared-dither (QSD) construction for finite common randomness does not have an asymptotic optimality guarantee. In this work, we construct a nested-lattice coding scheme with an interpolation-based decoder, which interpolates between the MMSE estimate and a perception-aware generator. We prove that the proposed coding scheme attains the Gaussian DRCP function under limited common randomness rate constraint. Moreover, we show that a common nested-",
+    "link": "https://arxiv.org/abs/2612.11482",
+    "context": "Title: Perception-Aware Structured Coding for Gaussian Source with Limited Common Randomness\nAbstract: arXiv:2612.11482v1 Announce Type: cross  Abstract: We study structured coding of an i.i.d. Gaussian source under constraints on communication rate ($R$), common randomness rate ($C$), mean-squared distortion ($D$), and normalized squared Wasserstein-$2$ perception ($P$). Previous work~\\cite{lei} studied lattice-transform coding for Gaussian distortion-rate-common randomness-perception (DRCP) tradeoff, with optimality guarantees for unlimited common randomness and for the perfect-perception $(P=0)$ limit without common randomness. Its quantized-shared-dither (QSD) construction for finite common randomness does not have an asymptotic optimality guarantee. In this work, we construct a nested-lattice coding scheme with an interpolation-based decoder, which interpolates between the MMSE estimate and a perception-aware generator. We prove that the proposed coding scheme attains the Gaussian DRCP function under limited common randomness rate constraint. Moreover, we show that a common nested-",
+    "path": "papers/26/12/2612.11482.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

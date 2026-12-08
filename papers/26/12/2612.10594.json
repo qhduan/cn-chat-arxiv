@@ -1,0 +1,12 @@
+{
+    "title": "AccentGrad: Diffusion-Based Accent Conversion with Density Ratio Guidance and Phonetic Embedding Conversion",
+    "abstract": "arXiv:2612.10594v1 Announce Type: cross  Abstract: This paper addresses reference-free accent conversion (AC), which aims to modify the accent of an input utterance toward a specified target accent while preserving its linguistic content and speaker identity, without requiring target-accent reference speech at inference time. We focus on a non-parallel training setting, where no paired source- and target-accent utterances are required. To achieve reference-free AC in this setting, we propose AccentGrad, a diffusion-based AC framework that explicitly controls accent characteristics at both the distribution and representation levels. The first key idea is density ratio guidance, in which speech samples with the target accent are treated as positive examples and those with non-target accents as negative examples. The reverse diffusion process is guided toward a distribution obtained by weighting the overall data distribution by the density ratio between the positive and negative distribut",
+    "link": "https://arxiv.org/abs/2612.10594",
+    "context": "Title: AccentGrad: Diffusion-Based Accent Conversion with Density Ratio Guidance and Phonetic Embedding Conversion\nAbstract: arXiv:2612.10594v1 Announce Type: cross  Abstract: This paper addresses reference-free accent conversion (AC), which aims to modify the accent of an input utterance toward a specified target accent while preserving its linguistic content and speaker identity, without requiring target-accent reference speech at inference time. We focus on a non-parallel training setting, where no paired source- and target-accent utterances are required. To achieve reference-free AC in this setting, we propose AccentGrad, a diffusion-based AC framework that explicitly controls accent characteristics at both the distribution and representation levels. The first key idea is density ratio guidance, in which speech samples with the target accent are treated as positive examples and those with non-target accents as negative examples. The reverse diffusion process is guided toward a distribution obtained by weighting the overall data distribution by the density ratio between the positive and negative distribut",
+    "path": "papers/26/12/2612.10594.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

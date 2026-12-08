@@ -1,0 +1,12 @@
+{
+    "title": "Tensor train representations of Greeks for Fourier-based pricing of multi-asset options",
+    "abstract": "arXiv:2507.08482v2 Announce Type: replace  Abstract: Efficient computation of Greeks for multi-asset options remains a key challenge in quantitative finance. We propose a framework to compute Greeks in a single evaluation of a tensor train (TT), which is obtained by compressing the Fourier transform (FT)-based pricing function via TT learning using tensor cross interpolation. Based on this TT representation, we introduce two approaches to compute Greeks: a numerical differentiation (ND) approach that applies a numerical differential operator to one tensor core and an analytical (AN) approach that constructs the TT of closed-form differentiation expressions of FT-based pricing. Numerical experiments on a five-asset min-call option in the Black-Scholes model compare the accuracy, bond dimensions, and online evaluation times of the two approaches, and show that both TT-based methods generally maintain accuracy comparable to Monte Carlo simulation. The ND approach generally matches or exce",
+    "link": "https://arxiv.org/abs/2507.08482",
+    "context": "Title: Tensor train representations of Greeks for Fourier-based pricing of multi-asset options\nAbstract: arXiv:2507.08482v2 Announce Type: replace  Abstract: Efficient computation of Greeks for multi-asset options remains a key challenge in quantitative finance. We propose a framework to compute Greeks in a single evaluation of a tensor train (TT), which is obtained by compressing the Fourier transform (FT)-based pricing function via TT learning using tensor cross interpolation. Based on this TT representation, we introduce two approaches to compute Greeks: a numerical differentiation (ND) approach that applies a numerical differential operator to one tensor core and an analytical (AN) approach that constructs the TT of closed-form differentiation expressions of FT-based pricing. Numerical experiments on a five-asset min-call option in the Black-Scholes model compare the accuracy, bond dimensions, and online evaluation times of the two approaches, and show that both TT-based methods generally maintain accuracy comparable to Monte Carlo simulation. The ND approach generally matches or exce",
+    "path": "papers/25/07/2507.08482.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

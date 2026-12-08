@@ -1,0 +1,12 @@
+{
+    "title": "Aspiration-Weighted Influence",
+    "abstract": "arXiv:2602.05291v2 Announce Type: replace  Abstract: When consumers look to others' purchases for guidance, their choices can reflect both personal preferences and external influence. This paper develops a stochastic choice model that disentangles these components while allowing the consumer and the influencer to face different choice sets. Both components can be identified even when all observed choices are influenced. The consumer's idiosyncratic preferences determine her choice tendencies in the absence of influence from this source. A susceptibility parameter governs how her choices respond to the purchase frequencies she observes. Three behavioral axioms characterize the model through restrictions on how her choices respond to shifts in observed purchase frequencies. With her choice set and parameters fixed, two purchase patterns that elicit different choice distributions identify her idiosyncratic choice tendencies and susceptibility. The consumer responds more strongly to the sa",
+    "link": "https://arxiv.org/abs/2602.05291",
+    "context": "Title: Aspiration-Weighted Influence\nAbstract: arXiv:2602.05291v2 Announce Type: replace  Abstract: When consumers look to others' purchases for guidance, their choices can reflect both personal preferences and external influence. This paper develops a stochastic choice model that disentangles these components while allowing the consumer and the influencer to face different choice sets. Both components can be identified even when all observed choices are influenced. The consumer's idiosyncratic preferences determine her choice tendencies in the absence of influence from this source. A susceptibility parameter governs how her choices respond to the purchase frequencies she observes. Three behavioral axioms characterize the model through restrictions on how her choices respond to shifts in observed purchase frequencies. With her choice set and parameters fixed, two purchase patterns that elicit different choice distributions identify her idiosyncratic choice tendencies and susceptibility. The consumer responds more strongly to the sa",
+    "path": "papers/26/02/2602.05291.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

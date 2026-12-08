@@ -1,0 +1,12 @@
+{
+    "title": "Asymptotic length of conformal prediction intervals under different tail allocations",
+    "abstract": "arXiv:2604.25202v3 Announce Type: replace-cross  Abstract: Conformal prediction guarantees coverage, but wide intervals offer little guidance. Studies of bounded responses assess length using population quantiles. For heavy-tailed responses such as insurance losses and wildfire sizes, however, extreme observations can be far apart, so changing calibration ranks can shift an endpoint substantially. We study whether reallocating error between tails to narrow fitted intervals shortens them after separate endpoint calibration as coverage approaches one. We consider distributions with a regularly varying upper tail and a comparable or lighter lower tail. When fitting and calibration samples accumulate tail observations, we prove that minimizing fitted width gives first-order optimal calibrated length among feasible allocations chosen without calibration data. No tail-parameter estimates are needed. At fixed positive calibration ranks, however, normalized length has a random limit even with ",
+    "link": "https://arxiv.org/abs/2604.25202",
+    "context": "Title: Asymptotic length of conformal prediction intervals under different tail allocations\nAbstract: arXiv:2604.25202v3 Announce Type: replace-cross  Abstract: Conformal prediction guarantees coverage, but wide intervals offer little guidance. Studies of bounded responses assess length using population quantiles. For heavy-tailed responses such as insurance losses and wildfire sizes, however, extreme observations can be far apart, so changing calibration ranks can shift an endpoint substantially. We study whether reallocating error between tails to narrow fitted intervals shortens them after separate endpoint calibration as coverage approaches one. We consider distributions with a regularly varying upper tail and a comparable or lighter lower tail. When fitting and calibration samples accumulate tail observations, we prove that minimizing fitted width gives first-order optimal calibrated length among feasible allocations chosen without calibration data. No tail-parameter estimates are needed. At fixed positive calibration ranks, however, normalized length has a random limit even with ",
+    "path": "papers/26/04/2604.25202.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

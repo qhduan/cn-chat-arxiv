@@ -1,0 +1,12 @@
+{
+    "title": "Recovering Predictions without Regretting Decisions: A Cone-constrained Prediction Recovery for Decision-Focused Learning",
+    "abstract": "arXiv:2612.10859v1 Announce Type: new  Abstract: Decision-Focused Learning (DFL) often improves decision quality at the expense of prediction accuracy, a phenomenon commonly interpreted as an inherent trade-off. We challenge this interpretation. Exact regret depends on a prediction only through its induced decision, leaving the prediction unidentified within the corresponding decision-equivalence region. Consequently, poor prediction accuracy can reflect unclaimed degrees of freedom rather than a necessary cost of decision quality. Simply adding prediction error to the training objective does not isolate this freedom, because it can also change which decision region is selected. Motivated by this observation, we propose Cone-constrained Prediction Recovery (CPR), a post-hoc recovery method that refines a trained predictor within anchored convex subsets of the optimality cones of its base decisions. CPR jointly corrects the predictor's affine mapping through a convex quadratic program. ",
+    "link": "https://arxiv.org/abs/2612.10859",
+    "context": "Title: Recovering Predictions without Regretting Decisions: A Cone-constrained Prediction Recovery for Decision-Focused Learning\nAbstract: arXiv:2612.10859v1 Announce Type: new  Abstract: Decision-Focused Learning (DFL) often improves decision quality at the expense of prediction accuracy, a phenomenon commonly interpreted as an inherent trade-off. We challenge this interpretation. Exact regret depends on a prediction only through its induced decision, leaving the prediction unidentified within the corresponding decision-equivalence region. Consequently, poor prediction accuracy can reflect unclaimed degrees of freedom rather than a necessary cost of decision quality. Simply adding prediction error to the training objective does not isolate this freedom, because it can also change which decision region is selected. Motivated by this observation, we propose Cone-constrained Prediction Recovery (CPR), a post-hoc recovery method that refines a trained predictor within anchored convex subsets of the optimality cones of its base decisions. CPR jointly corrects the predictor's affine mapping through a convex quadratic program. ",
+    "path": "papers/26/12/2612.10859.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

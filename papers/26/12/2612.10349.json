@@ -1,0 +1,12 @@
+{
+    "title": "Bounds on Trading Exposure in Event Contracts: Position Limits, Accountability Levels, and Incentives to Influence Outcomes",
+    "abstract": "arXiv:2612.10349v1 Announce Type: new  Abstract: A trader's expected settlement gain from influencing the outcome of a binary event contract depends on the number of contracts held. An exchange may instead express its position controls in dollars at risk. We compare published controls and derive the quantities permitted by stake and contract-count limits calibrated to the same worst-case winning profit. Using public executions and open interest, we bound the acquisition cost and face amount of a fully funded position. In one presidential speech market, a word contract carried more than USD 86,000 in closing face amount on the YES side, while all YES purchases together cost about USD 952. In an initial sample of 520 earnings-call word contracts, reported purchases ruled out the ordinary USD 25,000 per-strike accountability level on both sides under the acquisition-cost interpretation. For a second sample of 174 contracts, the test specified in a timestamped protocol left one YES side un",
+    "link": "https://arxiv.org/abs/2612.10349",
+    "context": "Title: Bounds on Trading Exposure in Event Contracts: Position Limits, Accountability Levels, and Incentives to Influence Outcomes\nAbstract: arXiv:2612.10349v1 Announce Type: new  Abstract: A trader's expected settlement gain from influencing the outcome of a binary event contract depends on the number of contracts held. An exchange may instead express its position controls in dollars at risk. We compare published controls and derive the quantities permitted by stake and contract-count limits calibrated to the same worst-case winning profit. Using public executions and open interest, we bound the acquisition cost and face amount of a fully funded position. In one presidential speech market, a word contract carried more than USD 86,000 in closing face amount on the YES side, while all YES purchases together cost about USD 952. In an initial sample of 520 earnings-call word contracts, reported purchases ruled out the ordinary USD 25,000 per-strike accountability level on both sides under the acquisition-cost interpretation. For a second sample of 174 contracts, the test specified in a timestamped protocol left one YES side un",
+    "path": "papers/26/12/2612.10349.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

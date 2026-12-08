@@ -1,0 +1,12 @@
+{
+    "title": "Why centroids starve: the averaging bias behind dead-cluster revival in moving-average k-means",
+    "abstract": "arXiv:2612.10064v1 Announce Type: new  Abstract: On embedding benchmarks, e-means reaches the loss of 25 Lloyd iterations in under three passes, but relies on dead-cluster revival: mini-batch $k$-means with exponential averaging can leave centroids with few assigned points on fixed data. We study a feedback mechanism behind this starvation. For independent observations and fixed weights, a centroid of effective size $m$ inflates expected squared distances to new rows by $\\mathrm{tr}(\\Sigma)/m$, where $\\Sigma$ is the covariance. With forgetting, a stationary approximation links effective sample size to occupancy. Poorly averaged centroids can then lose further assignments when memory is short relative to effective dimension. Without revival, 13.6, 28.7 and 36.5% of 16,384 centroids end starved (below 5% of mean cluster size) on SIFT1M, DEEP1M and SPACEV-1M, versus under 0.5% for Lloyd. Weighting distances by Hartigan's factor $m/(m+1)$ cancels this effect when averaging over independent",
+    "link": "https://arxiv.org/abs/2612.10064",
+    "context": "Title: Why centroids starve: the averaging bias behind dead-cluster revival in moving-average k-means\nAbstract: arXiv:2612.10064v1 Announce Type: new  Abstract: On embedding benchmarks, e-means reaches the loss of 25 Lloyd iterations in under three passes, but relies on dead-cluster revival: mini-batch $k$-means with exponential averaging can leave centroids with few assigned points on fixed data. We study a feedback mechanism behind this starvation. For independent observations and fixed weights, a centroid of effective size $m$ inflates expected squared distances to new rows by $\\mathrm{tr}(\\Sigma)/m$, where $\\Sigma$ is the covariance. With forgetting, a stationary approximation links effective sample size to occupancy. Poorly averaged centroids can then lose further assignments when memory is short relative to effective dimension. Without revival, 13.6, 28.7 and 36.5% of 16,384 centroids end starved (below 5% of mean cluster size) on SIFT1M, DEEP1M and SPACEV-1M, versus under 0.5% for Lloyd. Weighting distances by Hartigan's factor $m/(m+1)$ cancels this effect when averaging over independent",
+    "path": "papers/26/12/2612.10064.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "title": "Answer Set Programs with Intensional Functions and Aggregates",
+    "abstract": "arXiv:2612.08207v1 Announce Type: new  Abstract: We introduce a new framework for Answer Set Programming (ASP) with intensional functions and aggregates that generalizes several existing approaches. We use this framework to define an extension of ASP where users can define their own functions, implement a new system called funasp that extends clingo to support this new language, and show that this more convenient function-based representation does not incur a performance penalty on our benchmarks.",
+    "link": "https://arxiv.org/abs/2612.08207",
+    "context": "Title: Answer Set Programs with Intensional Functions and Aggregates\nAbstract: arXiv:2612.08207v1 Announce Type: new  Abstract: We introduce a new framework for Answer Set Programming (ASP) with intensional functions and aggregates that generalizes several existing approaches. We use this framework to define an extension of ASP where users can define their own functions, implement a new system called funasp that extends clingo to support this new language, and show that this more convenient function-based representation does not incur a performance penalty on our benchmarks.",
+    "path": "papers/26/12/2612.08207.json",
+    "total_tokens": 883,
+    "translated_title": "带有内涵函数与聚合运算的答案集程序",
+    "translated_abstract": "我们提出了一个支持内涵函数与聚合运算的答案集编程（ASP）新框架，该框架概括了若干已有方法。我们利用该框架定义了ASP的一个扩展，允许用户定义自己的函数，并实现了一个名为funasp的新系统，该系统扩展了clingo以支持这一新语言。此外，我们通过基准测试证明，这种更便捷的基于函数的表示方式并不会带来性能损失。",
+    "tldr": "该论文提出了一个统一支持内涵函数与聚合运算的答案集编程新框架，实现了扩展clingo的新系统funasp，使函数式表示更加便捷且不带来性能损失。",
+    "en_tdlr": "This paper introduces a new unifying framework for Answer Set Programming with intensional functions and aggregates, implements funasp (an extension of clingo) to support user-defined functions, and shows that this more convenient function-based representation incurs no performance penalty."
+}

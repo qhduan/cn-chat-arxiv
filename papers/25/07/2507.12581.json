@@ -1,0 +1,12 @@
+{
+    "title": "Cross-World Assumption and Refining Prediction Intervals for Individual Treatment Effects",
+    "abstract": "arXiv:2507.12581v3 Announce Type: replace-cross  Abstract: While average treatment effects (ATE) and conditional average treatment effects (CATE) provide valuable population- and subgroup-level summaries, they fail to capture uncertainty at the individual level. For high-stakes decision-making, individual treatment effect (ITE) estimates must be accompanied by valid prediction intervals that reflect heterogeneity and unit-specific uncertainty. However, the fundamental unidentifiability of ITEs limits the ability to derive precise and reliable individual-level uncertainty estimates. To address this challenge, we investigate the role of a cross-world correlation parameter, $ \\rho(x) = \\text{cor}\\big(Y(1), Y(0) \\mid X = x\\big) $, which describes the dependence between potential outcomes, given covariates, in the Neyman-Rubin super-population model with i.i.d. units. Although $ \\rho $ is fundamentally unidentifiable, in many real-world applications it can still be bounded or approximately ",
+    "link": "https://arxiv.org/abs/2507.12581",
+    "context": "Title: Cross-World Assumption and Refining Prediction Intervals for Individual Treatment Effects\nAbstract: arXiv:2507.12581v3 Announce Type: replace-cross  Abstract: While average treatment effects (ATE) and conditional average treatment effects (CATE) provide valuable population- and subgroup-level summaries, they fail to capture uncertainty at the individual level. For high-stakes decision-making, individual treatment effect (ITE) estimates must be accompanied by valid prediction intervals that reflect heterogeneity and unit-specific uncertainty. However, the fundamental unidentifiability of ITEs limits the ability to derive precise and reliable individual-level uncertainty estimates. To address this challenge, we investigate the role of a cross-world correlation parameter, $ \\rho(x) = \\text{cor}\\big(Y(1), Y(0) \\mid X = x\\big) $, which describes the dependence between potential outcomes, given covariates, in the Neyman-Rubin super-population model with i.i.d. units. Although $ \\rho $ is fundamentally unidentifiable, in many real-world applications it can still be bounded or approximately ",
+    "path": "papers/25/07/2507.12581.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

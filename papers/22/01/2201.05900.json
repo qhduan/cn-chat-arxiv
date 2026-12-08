@@ -1,0 +1,12 @@
+{
+    "title": "Noncommutative Geometry of Computational Models and Uniformization for Framed Quiver Varieties",
+    "abstract": "arXiv:2201.05900v2 Announce Type: replace-cross  Abstract: We formulate a mathematical setup for computational neural networks using noncommutative algebras and near-rings, in motivation of quantum automata. We study the moduli space of the corresponding framed quiver representations, and find moduli of Euclidean and non-compact types in light of uniformization.",
+    "link": "https://arxiv.org/abs/2201.05900",
+    "context": "Title: Noncommutative Geometry of Computational Models and Uniformization for Framed Quiver Varieties\nAbstract: arXiv:2201.05900v2 Announce Type: replace-cross  Abstract: We formulate a mathematical setup for computational neural networks using noncommutative algebras and near-rings, in motivation of quantum automata. We study the moduli space of the corresponding framed quiver representations, and find moduli of Euclidean and non-compact types in light of uniformization.",
+    "path": "papers/22/01/2201.05900.json",
+    "total_tokens": 1177,
+    "translated_title": "计算模型的非交换几何与带框箭图簇的单值化",
+    "translated_abstract": "受量子自动机的启发，我们利用非交换代数和近环为计算神经网络构建了一个数学框架。我们研究了相应的带框箭图表示的模空间，并从单值化的角度找到了欧几里得型和非紧型的模空间。",
+    "tldr": "该论文受量子自动机启发，用非交换代数和近环为计算神经网络建立了数学框架，并从单值化角度研究了相应带框箭图表示的模空间，得到了欧几里得型和非紧型的模空间。",
+    "en_tdlr": "This paper formulates a mathematical setup for computational neural networks using noncommutative algebras and near-rings motivated by quantum automata, and studies the moduli space of the corresponding framed quiver representations, finding Euclidean and non-compact type moduli via uniformization."
+}

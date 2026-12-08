@@ -1,0 +1,12 @@
+{
+    "title": "Where Words Begin and End",
+    "abstract": "arXiv:2610.17782v3 Announce Type: replace  Abstract: Forced aligners locate each word of a known transcript in the audio, and many speech pipelines depend on them. We compare nine aligner configurations against human word boundaries on read, conversational and telephone English. The Montreal Forced Aligner (MFA) is the most precise, and CTC aligners start words late because most frames inside a word go to the blank token. We then fine-tune Whisper with LoRA to predict the start and end of each word as timestamp tokens. Training uses only boundaries placed by people, 47 hours in 87 languages. The resulting aligner is more precise than MFA on every English test condition and than MFA's own Korean and Dutch models. Under FA-Bench's protocol and code on TIMIT, its word-boundary error is 11.6 ms, against 18.2 ms for the best published system. Two choices matter most on telephone conversations. The timestamp slots are placed after the word they time, and training uses noisy transcripts, whic",
+    "link": "https://arxiv.org/abs/2610.17782",
+    "context": "Title: Where Words Begin and End\nAbstract: arXiv:2610.17782v3 Announce Type: replace  Abstract: Forced aligners locate each word of a known transcript in the audio, and many speech pipelines depend on them. We compare nine aligner configurations against human word boundaries on read, conversational and telephone English. The Montreal Forced Aligner (MFA) is the most precise, and CTC aligners start words late because most frames inside a word go to the blank token. We then fine-tune Whisper with LoRA to predict the start and end of each word as timestamp tokens. Training uses only boundaries placed by people, 47 hours in 87 languages. The resulting aligner is more precise than MFA on every English test condition and than MFA's own Korean and Dutch models. Under FA-Bench's protocol and code on TIMIT, its word-boundary error is 11.6 ms, against 18.2 ms for the best published system. Two choices matter most on telephone conversations. The timestamp slots are placed after the word they time, and training uses noisy transcripts, whic",
+    "path": "papers/26/10/2610.17782.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

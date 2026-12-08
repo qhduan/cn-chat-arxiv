@@ -1,0 +1,12 @@
+{
+    "title": "Monopoly Pricing when Consumers Use a Misspecified Model",
+    "abstract": "arXiv:2612.09213v1 Announce Type: new  Abstract: Consumers often evaluate product quality using a misspecified utility model and learn from market feedback. I study a monopolist's screening problem in which consumers' beliefs are determined by a Berk-Nash fit under vanishing experimentation, while the monopolist chooses prices based on the worst equilibrium payoff. Misspecification can make pooling on the low-quality product optimal and raise profit above the correctly specified benchmark. The examples show how the perceived incentive-compatible markup and the dispersion of perceived utility across equilibrium purchases shape profit.",
+    "link": "https://arxiv.org/abs/2612.09213",
+    "context": "Title: Monopoly Pricing when Consumers Use a Misspecified Model\nAbstract: arXiv:2612.09213v1 Announce Type: new  Abstract: Consumers often evaluate product quality using a misspecified utility model and learn from market feedback. I study a monopolist's screening problem in which consumers' beliefs are determined by a Berk-Nash fit under vanishing experimentation, while the monopolist chooses prices based on the worst equilibrium payoff. Misspecification can make pooling on the low-quality product optimal and raise profit above the correctly specified benchmark. The examples show how the perceived incentive-compatible markup and the dispersion of perceived utility across equilibrium purchases shape profit.",
+    "path": "papers/26/12/2612.09213.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

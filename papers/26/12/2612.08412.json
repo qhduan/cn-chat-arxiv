@@ -1,0 +1,12 @@
+{
+    "title": "Generative AI for Glucose Level Prediction Using Wearable Devices",
+    "abstract": "arXiv:2612.08412v1 Announce Type: new  Abstract: Reliable continuous glucose monitoring is crucial for diabetes management, yet current invasive techniques hinder patient adherence and quality of life. This research explores the application of generative artificial intelligence models for non-invasive blood glucose prediction using data from wearable devices, thereby reducing patients' discomfort and complications. We benchmarked several machine learning models, including discriminative models (XGBoost) and generative models (variational autoencoders, sequence-to-sequence models), for signal-to-glucose translation, alongside time-series forecasting approaches such as autoregressive integrated moving average (ARIMA), exponential smoothing (ETS), and LSTM models for forecasting future glucose trajectories. Analyses were conducted on the BIG IDEAs Lab dataset comprising 16 participants, using leave-one-person-out cross-validation and personalized modeling strategies. In low-data personali",
+    "link": "https://arxiv.org/abs/2612.08412",
+    "context": "Title: Generative AI for Glucose Level Prediction Using Wearable Devices\nAbstract: arXiv:2612.08412v1 Announce Type: new  Abstract: Reliable continuous glucose monitoring is crucial for diabetes management, yet current invasive techniques hinder patient adherence and quality of life. This research explores the application of generative artificial intelligence models for non-invasive blood glucose prediction using data from wearable devices, thereby reducing patients' discomfort and complications. We benchmarked several machine learning models, including discriminative models (XGBoost) and generative models (variational autoencoders, sequence-to-sequence models), for signal-to-glucose translation, alongside time-series forecasting approaches such as autoregressive integrated moving average (ARIMA), exponential smoothing (ETS), and LSTM models for forecasting future glucose trajectories. Analyses were conducted on the BIG IDEAs Lab dataset comprising 16 participants, using leave-one-person-out cross-validation and personalized modeling strategies. In low-data personali",
+    "path": "papers/26/12/2612.08412.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

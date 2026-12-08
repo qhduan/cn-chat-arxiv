@@ -1,0 +1,12 @@
+{
+    "title": "Graph-Based Nearest-Neighbor Search without the Spread",
+    "abstract": "arXiv:2602.06633v2 Announce Type: replace-cross  Abstract: $\\renewcommand{\\Re}{\\mathbb{R}}$Recent work showed how to construct nearest-neighbor graphs of linear size, on a given set $P$ of $n$ points in $\\Re^d$, such that one can answer approximate nearest-neighbor queries in logarithmic time in the spread. Unfortunately, the spread might be unbounded in $n$, and an interesting theoretical question is how to remove the dependency on the spread. Here, we show how to construct an external linear-size data structure that, combined with the linear-size graph, allows us to answer ANN queries in logarithmic time in $n$.",
+    "link": "https://arxiv.org/abs/2602.06633",
+    "context": "Title: Graph-Based Nearest-Neighbor Search without the Spread\nAbstract: arXiv:2602.06633v2 Announce Type: replace-cross  Abstract: $\\renewcommand{\\Re}{\\mathbb{R}}$Recent work showed how to construct nearest-neighbor graphs of linear size, on a given set $P$ of $n$ points in $\\Re^d$, such that one can answer approximate nearest-neighbor queries in logarithmic time in the spread. Unfortunately, the spread might be unbounded in $n$, and an interesting theoretical question is how to remove the dependency on the spread. Here, we show how to construct an external linear-size data structure that, combined with the linear-size graph, allows us to answer ANN queries in logarithmic time in $n$.",
+    "path": "papers/26/02/2602.06633.json",
+    "total_tokens": 1073,
+    "translated_title": "不依赖扩展率的基于图的最近邻搜索",
+    "translated_abstract": "近期的研究表明，如何在给定 $\\Re^d$ 空间中 $n$ 个点的集合 $P$ 上构建线性规模的最近邻图，使得可以用与扩展率呈对数关系的时间来回答近似最近邻查询。遗憾的是，扩展率可能随 $n$ 无界增长，因此一个有趣的理论问题是如何消除对扩展率的依赖。本文展示了如何构建一个外部的线性规模数据结构，该结构与线性规模的图相结合，使我们能够在与 $n$ 呈对数关系的时间内回答近似最近邻（ANN）查询。",
+    "tldr": "本文提出构建一个线性规模的外部数据结构并与线性规模的最近邻图相结合，从而消除近似最近邻查询对扩展率的依赖，实现对点数 n 的对数时间查询。",
+    "en_tdlr": "This paper constructs a linear-size external data structure that, when combined with a linear-size nearest-neighbor graph, removes the dependency on the spread and enables answering approximate nearest-neighbor queries in logarithmic time in n."
+}

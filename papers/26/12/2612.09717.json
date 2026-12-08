@@ -1,0 +1,12 @@
+{
+    "title": "Text, Not Demand: Why Market Size Does Not Steer AI Progress across Languages",
+    "abstract": "arXiv:2612.09717v1 Announce Type: new  Abstract: Larger markets attract more innovation in many industries, but not in the languages in which AI models improve, at least in the knowledge and comprehension that standard benchmarks measure. Across up to 109 languages, a model's error rate relative to English tracks the stock of human_written text in the language; holding text fixed,languages with more speakers, more AI users or more chatbot traffic do not get better models. Continued pretraining on a language cuts its relative error by about a fifth, yet the training mixes that developers disclose follow the existing stock of web text, and labs respond to demand only on margins that move quality little. Government corpora and national adaptations of open models have reached few users. Because text is nonrival across labs, it is underprovided in low_resource languages, and policy should pay both for new human text and for its inclusion in widely used models.",
+    "link": "https://arxiv.org/abs/2612.09717",
+    "context": "Title: Text, Not Demand: Why Market Size Does Not Steer AI Progress across Languages\nAbstract: arXiv:2612.09717v1 Announce Type: new  Abstract: Larger markets attract more innovation in many industries, but not in the languages in which AI models improve, at least in the knowledge and comprehension that standard benchmarks measure. Across up to 109 languages, a model's error rate relative to English tracks the stock of human_written text in the language; holding text fixed,languages with more speakers, more AI users or more chatbot traffic do not get better models. Continued pretraining on a language cuts its relative error by about a fifth, yet the training mixes that developers disclose follow the existing stock of web text, and labs respond to demand only on margins that move quality little. Government corpora and national adaptations of open models have reached few users. Because text is nonrival across labs, it is underprovided in low_resource languages, and policy should pay both for new human text and for its inclusion in widely used models.",
+    "path": "papers/26/12/2612.09717.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

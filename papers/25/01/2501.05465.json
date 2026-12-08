@@ -1,0 +1,12 @@
+{
+    "title": "Small Language Models (SLMs) Can Still Pack a Punch: A survey (updated 2026)",
+    "abstract": "arXiv:2501.05465v3 Announce Type: replace  Abstract: As foundation AI models continue to increase in size, an important question arises - is massive scale the only path forward? This survey of about 160 papers presents a family of Small Language Models (SLMs) in the 1 to 8 billion parameter range that demonstrate smaller models can perform as well, or even outperform large models. We explore task agnostic, general purpose SLMs, task-specific SLMs and techniques to create SLMs that can guide the community to build models while balancing performance, efficiency, scalability and cost. Furthermore we define and characterize SLMs' effective sizes, representing increased capability with respect to LLMs.",
+    "link": "https://arxiv.org/abs/2501.05465",
+    "context": "Title: Small Language Models (SLMs) Can Still Pack a Punch: A survey (updated 2026)\nAbstract: arXiv:2501.05465v3 Announce Type: replace  Abstract: As foundation AI models continue to increase in size, an important question arises - is massive scale the only path forward? This survey of about 160 papers presents a family of Small Language Models (SLMs) in the 1 to 8 billion parameter range that demonstrate smaller models can perform as well, or even outperform large models. We explore task agnostic, general purpose SLMs, task-specific SLMs and techniques to create SLMs that can guide the community to build models while balancing performance, efficiency, scalability and cost. Furthermore we define and characterize SLMs' effective sizes, representing increased capability with respect to LLMs.",
+    "path": "papers/25/01/2501.05465.json",
+    "total_tokens": 865,
+    "translated_title": "小语言模型（SLMs）依然威力十足：一项综述（2026年更新版）",
+    "translated_abstract": "随着基础AI模型的规模持续增大，一个重要的问题随之而来——巨大的规模是否是唯一的前进道路？本综述分析了约160篇论文，展示了参数量在10亿到80亿之间的一系列小语言模型（SLMs），这些模型表明较小的模型可以表现得与大型模型一样好，甚至超越大型模型。我们探讨了任务无关的通用SLM、任务特定的SLM以及创建SLM的相关技术，以指导社区在平衡性能、效率、可扩展性和成本的前提下构建模型。此外，我们还定义并刻画了SLM的有效规模，以表示相对于大语言模型（LLM）而言的能力提升。",
+    "tldr": "本综述通过分析约160篇论文，证明参数量在10亿至80亿之间的小语言模型（SLMs）能够达到甚至超越大语言模型的性能，并系统总结了构建SLM的技术及其有效规模的定义。",
+    "en_tdlr": "This survey of ~160 papers demonstrates that small language models (1-8 billion parameters) can match or even outperform large language models, and systematically summarizes techniques for building SLMs while defining their effective sizes."
+}

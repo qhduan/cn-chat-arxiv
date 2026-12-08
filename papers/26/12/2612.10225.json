@@ -1,0 +1,12 @@
+{
+    "title": "The Sharp Damping Threshold for Point Convergence of Nesterov Flow",
+    "abstract": "arXiv:2612.10225v1 Announce Type: cross  Abstract: Point convergence of the Nesterov flow for $\\alpha>3$ was previously established in \\cite{Attouch2018}. The critical case $\\alpha=3$ was recently settled in \\cite{JangRyu2026}. For every $0<\\alpha<3$, we construct a continuously differentiable, globally Lipschitz convex objective with a nonempty set of minimizers for which the Nesterov trajectory escapes to infinity while its objective value converges to the minimum. This resolves the remaining open regime $1\\leq\\alpha<3$ of this longstanding question.",
+    "link": "https://arxiv.org/abs/2612.10225",
+    "context": "Title: The Sharp Damping Threshold for Point Convergence of Nesterov Flow\nAbstract: arXiv:2612.10225v1 Announce Type: cross  Abstract: Point convergence of the Nesterov flow for $\\alpha>3$ was previously established in \\cite{Attouch2018}. The critical case $\\alpha=3$ was recently settled in \\cite{JangRyu2026}. For every $0<\\alpha<3$, we construct a continuously differentiable, globally Lipschitz convex objective with a nonempty set of minimizers for which the Nesterov trajectory escapes to infinity while its objective value converges to the minimum. This resolves the remaining open regime $1\\leq\\alpha<3$ of this longstanding question.",
+    "path": "papers/26/12/2612.10225.json",
+    "total_tokens": 1072,
+    "translated_title": "Nesterov 流点收敛的锐利阻尼阈值",
+    "translated_abstract": "Nesterov 流在阻尼参数 $\\alpha>3$ 时的点收敛性此前已在文献 [Attouch2018] 中得到确立，临界情形 $\\alpha=3$ 最近在文献 [JangRyu2026] 中得到解决。本文对每一个 $0<\\alpha<3$，构造了一个连续可微、全局 Lipschitz 的凸目标函数，其极小值点集非空，但 Nesterov 轨迹却逃逸至无穷远处，同时其目标函数值仍收敛于极小值。这解决了这一长期悬而未决的问题中最后剩余的开放区间 $1\\leq\\alpha<3$。",
+    "tldr": "本文确定了 Nesterov 流点收敛的精确阻尼阈值为 $\\alpha=3$，并证明当 $0<\\alpha<3$ 时存在光滑凸函数使 Nesterov 轨迹发散至无穷（尽管目标函数值仍收敛），从而完整解决了该长期开放问题。",
+    "en_tdlr": "This paper establishes the sharp damping threshold $\\alpha=3$ for point convergence of Nesterov flow, constructing for every $0<\\alpha<3$ a smooth convex objective whose Nesterov trajectory escapes to infinity while its objective value converges, thereby fully resolving the long-standing open question."
+}

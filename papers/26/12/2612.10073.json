@@ -1,0 +1,12 @@
+{
+    "title": "Trigger-Blind Collision Identification from Routine Vehicle Telematics Using Kinematic and Post-Trip Evidence",
+    "abstract": "arXiv:2612.10073v1 Announce Type: cross  Abstract: The fleet vehicles studied here retain routine Global Positioning System records across trips. Separately, a threshold crossing in the onboard accelerometer signal, called a trigger, prompts the device to save a short high-frequency recording for collision assessment. A review limited to these recordings misses collisions on trips with no recorded trigger, even though their trip records remain available. We therefore propose a retrospective, trigger-blind framework that scans each trip using speed and acceleration derived from those records. Boosted multiple-instance learning produces local kinematic evidence scores from trip-level labels without collision-time annotations. Maximum pooling summarizes trip-level evidence and estimates the collision time. A ridge-logistic classifier combines kinematic evidence with subsequent vehicle activity relative to the preceding 90 days. In 30 train-holdout splits of 4,400 trigger-selected trips, t",
+    "link": "https://arxiv.org/abs/2612.10073",
+    "context": "Title: Trigger-Blind Collision Identification from Routine Vehicle Telematics Using Kinematic and Post-Trip Evidence\nAbstract: arXiv:2612.10073v1 Announce Type: cross  Abstract: The fleet vehicles studied here retain routine Global Positioning System records across trips. Separately, a threshold crossing in the onboard accelerometer signal, called a trigger, prompts the device to save a short high-frequency recording for collision assessment. A review limited to these recordings misses collisions on trips with no recorded trigger, even though their trip records remain available. We therefore propose a retrospective, trigger-blind framework that scans each trip using speed and acceleration derived from those records. Boosted multiple-instance learning produces local kinematic evidence scores from trip-level labels without collision-time annotations. Maximum pooling summarizes trip-level evidence and estimates the collision time. A ridge-logistic classifier combines kinematic evidence with subsequent vehicle activity relative to the preceding 90 days. In 30 train-holdout splits of 4,400 trigger-selected trips, t",
+    "path": "papers/26/12/2612.10073.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

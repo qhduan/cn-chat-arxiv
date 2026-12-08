@@ -1,0 +1,12 @@
+{
+    "title": "Co-Evolving Agent Architectures and Interpretable Reasoning for Automated Optimization",
+    "abstract": "arXiv:2604.17708v3 Announce Type: replace  Abstract: Automating operations research (OR) with large language models (LLMs) remains limited by hand-crafted reasoning--execution workflows. Complex OR tasks require adaptive coordination among problem interpretation, mathematical formulation, solver selection, code generation, and iterative debugging. To address this limitation, we propose the evolutionary operations research agent (EvoOR-Agent), a co-evolutionary framework for automated optimization. EvoOR-Agent represents agent workflows as executable paths in activity-on-edge (AOE)-style networks, making workflow topology, execution dependencies, and alternative reasoning paths explicit. It maintains a shared architecture graph and evolves a population of reasoning individuals through graph-mediated path-conditioned recombination, multigranularity semantic mutation, and elitist population update. Candidate structures and fitness feedback also update the graph, so evolution changes both ",
+    "link": "https://arxiv.org/abs/2604.17708",
+    "context": "Title: Co-Evolving Agent Architectures and Interpretable Reasoning for Automated Optimization\nAbstract: arXiv:2604.17708v3 Announce Type: replace  Abstract: Automating operations research (OR) with large language models (LLMs) remains limited by hand-crafted reasoning--execution workflows. Complex OR tasks require adaptive coordination among problem interpretation, mathematical formulation, solver selection, code generation, and iterative debugging. To address this limitation, we propose the evolutionary operations research agent (EvoOR-Agent), a co-evolutionary framework for automated optimization. EvoOR-Agent represents agent workflows as executable paths in activity-on-edge (AOE)-style networks, making workflow topology, execution dependencies, and alternative reasoning paths explicit. It maintains a shared architecture graph and evolves a population of reasoning individuals through graph-mediated path-conditioned recombination, multigranularity semantic mutation, and elitist population update. Candidate structures and fitness feedback also update the graph, so evolution changes both ",
+    "path": "papers/26/04/2604.17708.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

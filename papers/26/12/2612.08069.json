@@ -1,0 +1,12 @@
+{
+    "title": "Universal Differential Equations for aquatic sciences: application to forecasting lake thermal stratification",
+    "abstract": "arXiv:2612.08069v1 Announce Type: new  Abstract: Predicting lake thermal dynamics is crucial for lake management, particularly under increasing anthropogenic pressures and climate change. Current methods rely either on physics-based models, which are often complex and difficult to calibrate, or on purely data-driven approaches, which may lack interpretability and physical consistency while offering only short-term predictions. We show how Universal Differential Equations (UDEs), hybrid models that add neural networks to existing, even approximate, physics-based equations, can enhance forecasting. On Lake Cr{\\'e}teil (Paris region, France), we build a UDE from minimal physics to predict water temperature at five depths and benchmark it against physics-based and data-driven models. For 7-day forecasting, the UDE is the most accurate, and for long-term prediction it is on par with the physics-based model while best reproducing stratification---all with $\\sim 90\\times$ fewer parameters tha",
+    "link": "https://arxiv.org/abs/2612.08069",
+    "context": "Title: Universal Differential Equations for aquatic sciences: application to forecasting lake thermal stratification\nAbstract: arXiv:2612.08069v1 Announce Type: new  Abstract: Predicting lake thermal dynamics is crucial for lake management, particularly under increasing anthropogenic pressures and climate change. Current methods rely either on physics-based models, which are often complex and difficult to calibrate, or on purely data-driven approaches, which may lack interpretability and physical consistency while offering only short-term predictions. We show how Universal Differential Equations (UDEs), hybrid models that add neural networks to existing, even approximate, physics-based equations, can enhance forecasting. On Lake Cr{\\'e}teil (Paris region, France), we build a UDE from minimal physics to predict water temperature at five depths and benchmark it against physics-based and data-driven models. For 7-day forecasting, the UDE is the most accurate, and for long-term prediction it is on par with the physics-based model while best reproducing stratification---all with $\\sim 90\\times$ fewer parameters tha",
+    "path": "papers/26/12/2612.08069.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

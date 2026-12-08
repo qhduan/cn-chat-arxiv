@@ -1,0 +1,12 @@
+{
+    "title": "A Sample Complexity Bound for Deep Neural Networks with Frobenius and Operator Norm Constraints",
+    "abstract": "arXiv:2612.08890v1 Announce Type: new  Abstract: We prove a new size-independent Rademacher complexity bound (which implies sample complexity bounds) on the class of feedforward neural networks with Lipschitz activations, and weight matrices with bounded operator and Frobenius norms. For fixed operator norms, its dependence on the Frobenius norms scales as $\\sum_{j}(b_jb_{j+1})^2$, where $b_j$ is a bound on the Frobenius norm of the matrix at layer $j$. Unlike existing bounds, it is simultaneously independent of the network width, has Frobenius-norm dependence that scales gracefully with the network depth, and applies to general Lipschitz coordinate-wise activations.",
+    "link": "https://arxiv.org/abs/2612.08890",
+    "context": "Title: A Sample Complexity Bound for Deep Neural Networks with Frobenius and Operator Norm Constraints\nAbstract: arXiv:2612.08890v1 Announce Type: new  Abstract: We prove a new size-independent Rademacher complexity bound (which implies sample complexity bounds) on the class of feedforward neural networks with Lipschitz activations, and weight matrices with bounded operator and Frobenius norms. For fixed operator norms, its dependence on the Frobenius norms scales as $\\sum_{j}(b_jb_{j+1})^2$, where $b_j$ is a bound on the Frobenius norm of the matrix at layer $j$. Unlike existing bounds, it is simultaneously independent of the network width, has Frobenius-norm dependence that scales gracefully with the network depth, and applies to general Lipschitz coordinate-wise activations.",
+    "path": "papers/26/12/2612.08890.json",
+    "total_tokens": 1134,
+    "translated_title": "具有Frobenius范数和算子范数约束的深度神经网络的样本复杂度界",
+    "translated_abstract": "我们为前馈神经网络类证明了一个新的与网络规模无关的Rademacher复杂度界（该界隐含样本复杂度界），其中网络的激活函数满足Lipschitz条件，且权重矩阵的算子范数和Frobenius范数均有界。在算子范数固定的情况下，该界对Frobenius范数的依赖以 $\\sum_{j}(b_jb_{j+1})^2$ 的形式缩放，其中 $b_j$ 是第 $j$ 层矩阵的Frobenius范数上界。与现有的界不同，该界同时独立于网络宽度，其对Frobenius范数的依赖随网络深度优雅地缩放，并且适用于一般的Lipschitz逐元素激活函数。",
+    "tldr": "该论文提出了一个适用于具有Lipschitz激活函数和有界范数权重矩阵的深度神经网络的新型规模无关Rademacher复杂度界，其同时独立于网络宽度、随网络深度优雅缩放，并适用于一般的Lipschitz逐元素激活函数。",
+    "en_tdlr": "This paper proves a new size-independent Rademacher complexity bound for deep neural networks with Lipschitz activations and bounded-norm weight matrices, which is simultaneously independent of network width, scales gracefully with depth, and applies to general Lipschitz coordinate-wise activations."
+}

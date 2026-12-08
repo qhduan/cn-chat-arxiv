@@ -1,0 +1,12 @@
+{
+    "title": "Deleting a Word's Visual Tokens Does Not Delete the Word: Vision Encoders Copy It into Reader Tokens",
+    "abstract": "arXiv:2612.08141v1 Announce Type: cross  Abstract: Vision-language models receive an image as a grid of visual tokens, and token pruning, merging and redaction assume that each token carries what its cell shows. We test this assumption by deleting the tokens of printed words, faces and objects at chosen depths in twelve models and comparing each deletion with pixel occlusion. Six encoders from three model families copy a printed word into about a sixth of the image's tokens, which we call its readers. The other models read the word from its own tokens in the decoder. A rule that we froze after calibration selects the readers from one forward pass. Deleting them with the word's tokens removed the word, patching another word's states into them made the model name that word, and blocking attention to the word's patches prevented the copy. The position of the text and the surrounding image decide which tokens become readers, whichever word is written. When a pruner kept 11% of Qwen3-VL-8B'",
+    "link": "https://arxiv.org/abs/2612.08141",
+    "context": "Title: Deleting a Word's Visual Tokens Does Not Delete the Word: Vision Encoders Copy It into Reader Tokens\nAbstract: arXiv:2612.08141v1 Announce Type: cross  Abstract: Vision-language models receive an image as a grid of visual tokens, and token pruning, merging and redaction assume that each token carries what its cell shows. We test this assumption by deleting the tokens of printed words, faces and objects at chosen depths in twelve models and comparing each deletion with pixel occlusion. Six encoders from three model families copy a printed word into about a sixth of the image's tokens, which we call its readers. The other models read the word from its own tokens in the decoder. A rule that we froze after calibration selects the readers from one forward pass. Deleting them with the word's tokens removed the word, patching another word's states into them made the model name that word, and blocking attention to the word's patches prevented the copy. The position of the text and the surrounding image decide which tokens become readers, whichever word is written. When a pruner kept 11% of Qwen3-VL-8B'",
+    "path": "papers/26/12/2612.08141.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

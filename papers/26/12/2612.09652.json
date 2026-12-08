@@ -1,0 +1,12 @@
+{
+    "title": "Environmental, Social, and Governance-aware portfolio investing in the presence of the risk-free asset and cardinality constraint",
+    "abstract": "arXiv:2612.09652v1 Announce Type: new  Abstract: In the financial research community, the need to consider more aspects than return and risk, such as dividends, liquidity, and social responsibility, was noticed early. In particular, the popularity of environmental, social, and governance responsible investment has considerably increased over the past several decades. To measure how much such a responsibility is accounted for in portfolio investments, combinations of environmental, social, and governance factors in the aggregated form of composite indices are assigned to assets. Therefore, incorporating such indices into the Markowitz problem, resulting in tri-objective optimization problems, is natural, and such extensions are present in the literature. However, all of them consider only continuous variables, which results in smooth efficient frontiers. When the portfolio cardinality constraint and constraints on the lower and upper limits for asset fractions in the portfolio are consi",
+    "link": "https://arxiv.org/abs/2612.09652",
+    "context": "Title: Environmental, Social, and Governance-aware portfolio investing in the presence of the risk-free asset and cardinality constraint\nAbstract: arXiv:2612.09652v1 Announce Type: new  Abstract: In the financial research community, the need to consider more aspects than return and risk, such as dividends, liquidity, and social responsibility, was noticed early. In particular, the popularity of environmental, social, and governance responsible investment has considerably increased over the past several decades. To measure how much such a responsibility is accounted for in portfolio investments, combinations of environmental, social, and governance factors in the aggregated form of composite indices are assigned to assets. Therefore, incorporating such indices into the Markowitz problem, resulting in tri-objective optimization problems, is natural, and such extensions are present in the literature. However, all of them consider only continuous variables, which results in smooth efficient frontiers. When the portfolio cardinality constraint and constraints on the lower and upper limits for asset fractions in the portfolio are consi",
+    "path": "papers/26/12/2612.09652.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

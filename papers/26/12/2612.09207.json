@@ -1,0 +1,11 @@
+{
+    "title": "MERLIN: A Benchmark for Adversarial Decision-Making under Imperfect Information",
+    "abstract": "arXiv:2612.09207v1 Announce Type: new  Abstract: In this initial report, we introduce MERLIN, a reinforcement learning benchmark based on an adversarial, asymmetric, imperfect-information Anti-Submarine Warfare (ASW) wargame created by the British military. We describe the game and our implementation. Moreover, we train two baseline reinforcement learning agents using a PPO method and an Ataraxos-inspired method. We present and discuss the baseline results. The MERLIN environment and training code are available at https://github.com/FelixRydell/MERLIN",
+    "link": "https://arxiv.org/abs/2612.09207",
+    "context": "Title: MERLIN: A Benchmark for Adversarial Decision-Making under Imperfect Information\nAbstract: arXiv:2612.09207v1 Announce Type: new  Abstract: In this initial report, we introduce MERLIN, a reinforcement learning benchmark based on an adversarial, asymmetric, imperfect-information Anti-Submarine Warfare (ASW) wargame created by the British military. We describe the game and our implementation. Moreover, we train two baseline reinforcement learning agents using a PPO method and an Ataraxos-inspired method. We present and discuss the baseline results. The MERLIN environment and training code are available at https://github.com/FelixRydell/MERLIN",
+    "path": "papers/26/12/2612.09207.json",
+    "total_tokens": 880,
+    "translated_title": "MERLIN：不完美信息下对抗性决策的基准测试",
+    "translated_abstract": "在这份初始报告中，我们介绍了MERLIN，这是一个基于英国军方创建的对抗性、非对称、不完美信息反潜战（ASW）兵棋的强化学习基准。我们描述了该兵棋及我们的实现方式。此外，我们使用PPO方法和一种受Ataraxos启发的方法训练了两个基线强化学习智能体，并展示和讨论了基线结果。MERLIN环境和训练代码可在 https://github.com/FelixRydell/MERLIN 获取。",
+    "tldr": "MERLIN是基于英国军方反潜战兵棋构建的对抗性、非对称、不完美信息强化学习基准，并使用PPO和受Ataraxos启发的方法提供了两个基线智能体的训练结果。"
+}

@@ -1,0 +1,12 @@
+{
+    "title": "Population Robustness and Uncertainty Quantification under Local Tilts",
+    "abstract": "arXiv:2612.10912v1 Announce Type: cross  Abstract: We study robustness and stability in statistical estimation that deviates from conventional sampling error due to outliers, missing data or adversarial corruption of the samples. Previous works primarily study the consequences of removing portions of the samples, while we focus on robustness quantification in statistical inferential questions when there is a potential population tilt. We provide generic approaches to identify consequences of the tilts, estimate the most influential tilt direction, infer problem-specific parameters and build confidence sets for them.   Our methodology amounts to studying local tilts through the influence functional, which---unlike usual influence functions that measure the variation in the parameter due to removal of a sample---maps arbitrary distributional tilts to parameter shifts. Existing approaches often provide conservative worst-case guarantees and fall short of providing inferential power to pop",
+    "link": "https://arxiv.org/abs/2612.10912",
+    "context": "Title: Population Robustness and Uncertainty Quantification under Local Tilts\nAbstract: arXiv:2612.10912v1 Announce Type: cross  Abstract: We study robustness and stability in statistical estimation that deviates from conventional sampling error due to outliers, missing data or adversarial corruption of the samples. Previous works primarily study the consequences of removing portions of the samples, while we focus on robustness quantification in statistical inferential questions when there is a potential population tilt. We provide generic approaches to identify consequences of the tilts, estimate the most influential tilt direction, infer problem-specific parameters and build confidence sets for them.   Our methodology amounts to studying local tilts through the influence functional, which---unlike usual influence functions that measure the variation in the parameter due to removal of a sample---maps arbitrary distributional tilts to parameter shifts. Existing approaches often provide conservative worst-case guarantees and fall short of providing inferential power to pop",
+    "path": "papers/26/12/2612.10912.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}
