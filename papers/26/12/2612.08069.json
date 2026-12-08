@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.08069",
     "context": "Title: Universal Differential Equations for aquatic sciences: application to forecasting lake thermal stratification\nAbstract: arXiv:2612.08069v1 Announce Type: new  Abstract: Predicting lake thermal dynamics is crucial for lake management, particularly under increasing anthropogenic pressures and climate change. Current methods rely either on physics-based models, which are often complex and difficult to calibrate, or on purely data-driven approaches, which may lack interpretability and physical consistency while offering only short-term predictions. We show how Universal Differential Equations (UDEs), hybrid models that add neural networks to existing, even approximate, physics-based equations, can enhance forecasting. On Lake Cr{\\'e}teil (Paris region, France), we build a UDE from minimal physics to predict water temperature at five depths and benchmark it against physics-based and data-driven models. For 7-day forecasting, the UDE is the most accurate, and for long-term prediction it is on par with the physics-based model while best reproducing stratification---all with $\\sim 90\\times$ fewer parameters tha",
     "path": "papers/26/12/2612.08069.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 720,
+    "translated_title": "通用微分方程在水生科学中的应用：湖泊热分层预测",
+    "translated_abstract": "预测湖泊热动态对于湖泊管理至关重要，尤其是在人为压力和气候变化日益加剧的背景下。现有方法要么依赖于基于物理的模型，这类模型往往复杂且难以校准；要么依赖于纯数据驱动的方法，这类方法可能缺乏可解释性和物理一致性，且只能提供短期预测。我们展示了通用微分方程——一种在现有的（甚至是近似的）物理方程基础上添加神经网络构建的混合模型——如何提升预测能力。在位于法国巴黎大区的克雷泰伊湖上，我们基于极简物理构建了一个UDE来预测五个深度的水温，并将其与基于物理的模型和数据驱动的模型进行基准比较。在7天预报任务中，UDE的精度最高；在长期预测中，它与基于物理的模型相当，同时对分层现象的再现效果最佳——而这一切仅需物理模型约1/90的参数量。",
+    "tldr": "该论文提出利用通用微分方程（UDE）这一混合建模方法，以极简物理结合神经网络，在法国克雷泰伊湖实现了比物理模型和数据驱动模型更准确或相当的水温与热分层预测，且参数量减少约90倍。",
+    "en_tdlr": "This paper demonstrates that Universal Differential Equations (UDEs), hybrid physics-plus-neural-network models built from minimal physics, achieve the best short-term accuracy and match physics-based models in long-term lake thermal stratification forecasting while using ~90× fewer parameters."
 }

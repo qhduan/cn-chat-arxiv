@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.08227",
     "context": "Title: Agent-as-a-Tool for Service Providers: Capability Transfer and Token Savings at Scale\nAbstract: arXiv:2612.08227v1 Announce Type: new  Abstract: As large language model (LLM) powered agents increasingly rely on external tools, should the tools for a dedicated service be exposed directly to the client agent's LLM (Direct Tool Exposure, DTE), or should they be wrapped behind a capable inner agent to which the client delegates tasks (Agent-as-a-Tool, AaT)? Existing studies predominantly take the client's perspective: given a fixed tool set registered with the client agent, they measure whether multi-agent orchestration improves the client's performance compared with a single LLM orchestrator. On the other hand, no existing study has quantified the benefit from the provider's lens: what does a client agent gain / lose when a service provider offers a capable agent wrapper as a single registered tool instead of directly exposing all low-level tools? In this paper, we present the first systematic comparison of DTE and AAT from the provider's perspective through a dedicated, controlled ",
     "path": "papers/26/12/2612.08227.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 686,
+    "translated_title": "面向服务提供商的“代理即工具”：规模化下的能力迁移与令牌节省",
+    "translated_abstract": "随着由大语言模型（LLM）驱动的智能体日益依赖外部工具，一个专用服务的工具应当直接暴露给客户端智能体的LLM（直接工具暴露，DTE），还是应当被封装在一个有能力的内部智能体之后、由客户端向其委派任务（代理即工具，AaT）？现有研究主要从客户端视角出发：在客户端智能体注册了固定工具集的前提下，衡量多智能体编排相比单个LLM编排器是否能提升客户端性能。另一方面，尚无研究从提供商的角度量化其收益：当服务提供商提供一个有能力的智能体封装作为单一注册工具，而非直接暴露所有底层工具时，客户端智能体会获得或失去什么？本文首次从提供商视角出发，通过专门的受控实验对DTE与AaT进行了系统性比较。",
+    "tldr": "本文首次从服务提供商视角系统比较了直接工具暴露与“代理即工具”两种模式，表明将工具封装为智能体可实现能力迁移并大规模节省令牌开销。",
+    "en_tdlr": "This paper presents the first systematic comparison of Direct Tool Exposure and Agent-as-a-Tool from the provider's perspective, showing that wrapping tools behind a capable agent enables capability transfer and token savings at scale."
 }

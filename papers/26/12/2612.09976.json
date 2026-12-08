@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.09976",
     "context": "Title: Depth as a Unified Knob: Hidden-State Rotation Co-Governs Reasoning and Safety in Loop LMs\nAbstract: arXiv:2612.09976v1 Announce Type: new  Abstract: Loop-structured language models (LoopLMs) expose an inference-time depth knob that selects how many internal recurrent loops are read out prior to token generation. While per-token compute is fixed in current implementations, both reasoning accuracy and safety refusal rate covary strongly with the selected depth -- yet the unifying mechanism behind this co-movement remains poorly understood.   We present reasoning-cascading commitment, a generative mechanism that unifies both phenomena under a single architectural root. Harmful-vs-safe semantic information is already linearly decodable (AUC = 0.781) at the shallowest loop depth and remains invariant across all four iterations, while the full 2048D hidden state rotates progressively around this fixed direction. Generation consistently initiates with an identical reasoning prefix before bifurcating mid-trajectory: more loop rotations shift the lm_head output distribution earlier and more s",
     "path": "papers/26/12/2612.09976.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 689,
+    "translated_title": "深度作为统一旋钮：隐藏态旋转共同调控循环语言模型的推理与安全性",
+    "translated_abstract": "循环结构语言模型（LoopLMs）提供了一个推理时深度旋钮，用于选择在生成token之前读取多少次内部循环迭代。尽管当前实现中每个token的计算量是固定的，但推理准确率和安全拒绝率都随所选深度强烈共变——然而这种共同变化背后的统一机制仍知之甚少。我们提出了“推理级联承诺”（reasoning-cascading commitment）这一生成机制，将两种现象统一在同一个架构根源之下。有害与安全的语义信息在最浅的循环深度处已经可以线性解码（AUC = 0.781），并且在所有四次迭代中保持不变，而完整的2048维隐藏状态则围绕这个固定方向逐步旋转。生成过程总是以相同的前缀开始，然后在中途分叉：更多的循环旋转使 lm_head 输出分布更早地……",
+    "tldr": "本文提出“推理级联承诺”机制，揭示循环语言模型中隐藏状态围绕固定的安全语义方向旋转，以单一架构根源统一解释了推理准确率与安全拒绝率随循环深度的共同变化。",
+    "en_tdlr": "This paper proposes \"reasoning-cascading commitment,\" revealing that hidden states rotate around a fixed safety-semantic direction in Loop LMs, unifying the co-variation of reasoning accuracy and safety refusal with loop depth under a single architectural root cause."
 }

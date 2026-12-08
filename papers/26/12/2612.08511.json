@@ -4,9 +4,8 @@
     "link": "https://arxiv.org/abs/2612.08511",
     "context": "Title: The evolution of econometric methods: AI-augmented topic modeling\nAbstract: arXiv:2612.08511v1 Announce Type: new  Abstract: We measure how econometric research changed from 1980 to 2020 across nearly 9,000 methodological papers in thirteen economics journals, using a two-stage pipeline that separates concept construction from topic estimation. A large language model groups expressions for the same concept within each paper and defines each in context; explicit similarity rules align these definitions across papers into concept classes that remain traceable to the source texts. A biterm topic model recovers research topics from co-occurring concepts; under mild conditions, the topics are identified when each has at least two concepts of its own. We find three overlapping waves: early emphasis on linear regression and on production and demand, time-series research that peaked around 2000, and a later expansion of treatment-effect identification, whose mean topic weight more than tripled. Many of these shifts appeared earlier in the top-five journals, which late",
     "path": "papers/26/12/2612.08511.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 690,
+    "translated_title": "计量经济学方法的演变：AI增强的主题建模",
+    "translated_abstract": "我们通过一个两阶段流程，测量了1980年至2020年间十三本经济学期刊近9000篇方法类论文中计量经济学研究的变化，该流程将概念构建与主题估计分开。大语言模型对每篇论文内表达同一概念的表述进行分组，并在上下文中给出定义；明确的相似性规则将这些定义跨论文对齐为概念类别，且这些类别可追溯至原始文本。双词主题模型从共现概念中提取研究主题；在温和条件下，当每个主题至少拥有两个自身独有的概念时，主题即可被识别。我们发现三个相互重叠的浪潮：早期对线性回归以及生产与需求的强调，约在2000年达到顶峰的时间序列研究，以及后期处理效应识别的扩张——其平均主题权重增长超过三倍。其中许多转变在五大顶级期刊中出现得更早，这些期刊往往引领了方法论趋势。",
+    "tldr": "该研究利用大语言模型与双词主题模型分析1980–2020年间近9000篇计量经济学论文，揭示了研究主题从线性回归、时间序列到处理效应识别的三波演变，且顶级期刊往往率先引领这些转变。"
 }

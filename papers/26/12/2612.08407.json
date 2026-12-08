@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.08407",
     "context": "Title: WeLD: Label-Free Distillation of Weak-Form Estimators for Physical World Models\nAbstract: arXiv:2612.08407v1 Announce Type: new  Abstract: Physical world models must often adapt to unknown episode-specific dynamics such as wave speeds, diffusivity, or dispersion from sparse, noisy observations in order to predict how a new state will evolve. Supervised neural inverse maps require ground-truth labels and degrade on unseen initial conditions (ICs), whereas classical weak-form estimators require long windows and frequently become ill-conditioned or undefined on two noisy frames. We introduce Weak-form Label-free Distillation (WeLD), which combines label-free full-trajectory weak-form distillation with scale-safe and, on periodic domains, exact translation-invariant harmonic weighting to extract transferable scalar PDE parameters from two noisy observations. Rather than rolling out in an abstract latent embedding, WeLD maps physical-field snapshots into explicit scalar PDE coefficients and forecasts directly in physical field space. WeLD significantly improves upon classical tw",
     "path": "papers/26/12/2612.08407.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 693,
+    "translated_title": "WeLD：面向物理世界模型的弱形式估计器无标签蒸馏方法",
+    "translated_abstract": "物理世界模型通常需要适应未知的特定情境动态特性（如波速、扩散系数或色散关系），以便从稀疏且含噪声的观测中预测新状态如何演化。有监督的神经逆映射需要真实标签作为监督信号，并且在未见过的初始条件（IC）下性能会退化；而经典的弱形式估计器则需要较长的时间窗口，在仅有两帧含噪数据时常常会出现病态或无法定义的情况。我们提出了弱形式无标签蒸馏（Weak-form Label-free Distillation, WeLD）方法，该方法将无标签的全轨迹弱形式蒸馏与尺度安全权重相结合，并在周期性域上采用精确的平移不变调和权重，从而能够从两帧含噪观测中提取可迁移的标量PDE参数。WeLD 并不是在抽象的潜在嵌入空间中进行滚动预测，而是将物理场快照映射为显式的标量PDE系数，并直接在物理场空间中进行预测。WeLD 显著优于经典的两帧……",
+    "tldr": "提出WeLD方法，通过无标签弱形式蒸馏与调和加权，从两帧含噪观测中提取可迁移的标量PDE参数，实现物理场空间中的直接预测。",
+    "en_tdlr": "WeLD combines label-free weak-form distillation with scale-safe harmonic weighting to distill transferable scalar PDE parameters from two noisy frames, enabling direct forecasting in physical field space without ground-truth labels."
 }

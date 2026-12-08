@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.08707",
     "context": "Title: Robust Advisory Autonomy for Traffic Optimization via Hierarchical Adversarial Reinforcement Learning\nAbstract: arXiv:2612.08707v1 Announce Type: new  Abstract: Centralized coordination of autonomous agents' movements improves operational performance of multi-agent traffic systems, but the large-scale deployment of full autonomy remains constrained by safety-assurance requirements. Advisory autonomy, in which a centralized policy generates real-time driving advisories to human operators, practically integrates system-level coordination with human oversight to ensure operational safety. However, human involvement introduces two inherent sources of variability, i.e., compliance errors and partial participation. To address these issues, we develop hierarchical action-adversarial reinforcement learning, wherein an adversary models human non-compliance through structured action deviations, while the advisory policy is optimized for robustness against their worst-case effects. In addition, an inter-agent autoregressive mechanism is designed to sequentially generate joint guidance for participating hum",
     "path": "papers/26/12/2612.08707.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 606,
+    "translated_title": "基于分层对抗强化学习的鲁棒咨询式自主交通优化",
+    "translated_abstract": "自主智能体运动的集中式协调可以提升多智能体交通系统的运行性能，但完全自主的大规模部署仍受安全保障要求的制约。咨询式自主（advisory autonomy）由集中式策略向人类操作员实时生成驾驶建议，将系统级协调与人类监督实际结合起来以确保运行安全。然而，人类的参与引入了两种固有的变异性来源，即合规误差和部分参与。为解决这些问题，我们开发了分层动作对抗强化学习，其中对抗者通过结构化的动作偏差来建模人类的不合规行为，同时咨询策略针对对抗者最坏情况影响下的鲁棒性进行优化。此外，还设计了一种智能体间自回归机制，用于依次为参与的人类生成联合引导。",
+    "tldr": "本文提出分层动作对抗强化学习方法，通过对抗建模人类不合规行为并优化咨询策略的鲁棒性，解决了咨询式自主交通系统中人类合规误差与部分参与带来的变异性问题。",
+    "en_tdlr": "This paper proposes hierarchical action-adversarial reinforcement learning that models human non-compliance via an adversary and optimizes advisory policies for robustness, addressing compliance errors and partial participation in advisory autonomy for traffic optimization."
 }

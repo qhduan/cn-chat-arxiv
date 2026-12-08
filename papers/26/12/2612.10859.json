@@ -4,9 +4,8 @@
     "link": "https://arxiv.org/abs/2612.10859",
     "context": "Title: Recovering Predictions without Regretting Decisions: A Cone-constrained Prediction Recovery for Decision-Focused Learning\nAbstract: arXiv:2612.10859v1 Announce Type: new  Abstract: Decision-Focused Learning (DFL) often improves decision quality at the expense of prediction accuracy, a phenomenon commonly interpreted as an inherent trade-off. We challenge this interpretation. Exact regret depends on a prediction only through its induced decision, leaving the prediction unidentified within the corresponding decision-equivalence region. Consequently, poor prediction accuracy can reflect unclaimed degrees of freedom rather than a necessary cost of decision quality. Simply adding prediction error to the training objective does not isolate this freedom, because it can also change which decision region is selected. Motivated by this observation, we propose Cone-constrained Prediction Recovery (CPR), a post-hoc recovery method that refines a trained predictor within anchored convex subsets of the optimality cones of its base decisions. CPR jointly corrects the predictor's affine mapping through a convex quadratic program. ",
     "path": "papers/26/12/2612.10859.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 681,
+    "translated_title": "无需为决策后悔而恢复预测：面向决策聚焦学习的锥约束预测恢复方法",
+    "translated_abstract": "决策聚焦学习（DFL）通常以牺牲预测精度为代价来提升决策质量，这一现象常被解读为一种固有的权衡。我们对这一解读提出质疑。精确遗憾仅通过预测所导出的决策依赖于预测本身，这使得预测在相应的决策等价区域内不可辨识。因此，较差的预测精度可能反映的是未被利用的自由度，而非决策质量的必要代价。简单地将预测误差加入训练目标并不能隔离这种自由度，因为它还可能改变被选中的决策区域。基于这一观察，我们提出了锥约束预测恢复（CPR），这是一种事后恢复方法，它在基础决策的最优锥的锚定凸子集内对训练好的预测器进行精炼。CPR通过一个凸二次规划联合校正预测器的仿射映射。",
+    "tldr": "本文指出DFL中预测精度下降并非固有代价，而是决策等价区域内未被利用的自由度，并提出锥约束预测恢复（CPR）这一事后方法，通过凸二次规划在不损害决策质量的前提下恢复预测精度。"
 }

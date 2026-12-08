@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.08119",
     "context": "Title: GeoSem4D: Enhancing Spatiotemporal Collaborative Multi-Agent Perception via Geometry-Semantic Evidence\nAbstract: arXiv:2612.08119v1 Announce Type: cross  Abstract: Collaborative multi-agent perception integrates complementary observations for 3D detection and tracking, yet incomplete spatial grounding and unreliable historical motion predictions limit object recovery and temporal consistency. We propose GeoSem4D, an evidence-guided framework that leverages geometry-semantic priors to determine where to recover missed objects and when to trust historical motion. Specifically, Geometry-Semantic Grounding (GSG) aligns calibrated geometric priors and semantic features in a shared BEV space, enabling targeted missed-object recovery with utility-aware supervision. Evidence-Gated Temporal Refinement (EGTR) leverages geometry-semantic evidence to assess the reliability of historical motion estimates and guide bounded state corrections. Experiments demonstrate that GeoSem4D consistently improves collaborative detection and tracking across multi-drone, multi-vehicle, and aerial--ground scenarios.",
     "path": "papers/26/12/2612.08119.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 649,
+    "translated_title": "GeoSem4D：基于几何-语义证据增强时空协同多智能体感知",
+    "translated_abstract": "协同多智能体感知通过整合互补观测来实现3D检测与跟踪，然而不完整的空间定位和不可靠的历史运动预测限制了目标恢复与时序一致性。我们提出GeoSem4D，这是一个由证据引导的框架，利用几何-语义先验来确定在何处恢复漏检目标以及何时信任历史运动信息。具体而言，几何-语义定位模块（GSG）在共享的BEV空间中对齐校准后的几何先验与语义特征，通过效用感知监督实现有针对性的漏检目标恢复；证据门控时序精化模块（EGTR）利用几何-语义证据评估历史运动估计的可靠性，并引导有界的状态修正。实验表明，GeoSem4D在多无人机、多车辆以及空-地协同场景中持续提升了协同检测与跟踪性能。",
+    "tldr": "GeoSem4D通过几何-语义先验证据引导漏检目标的空间恢复和历史运动可信度的时序判断，显著提升多智能体协同3D检测与跟踪性能。",
+    "en_tdlr": "GeoSem4D leverages geometry-semantic evidence to guide where to recover missed objects and when to trust historical motion, consistently improving collaborative multi-agent 3D detection and tracking."
 }

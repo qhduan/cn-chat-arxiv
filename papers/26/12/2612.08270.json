@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.08270",
     "context": "Title: Krum, the Library: Automated Byzantine Machine Learning Experiments in Python with Orchestration\nAbstract: arXiv:2612.08270v1 Announce Type: new  Abstract: We present Krum, an MIT-licensed, open-source Python library for Byzantine-resilient distributed machine learning built on PyTorch, organized in three layers. Primitives provide state-of-the-art gradient aggregation rules, attacks, and a continuum of data partitioners, together with a zero-copy model wrapper, behind stateless, extensible interfaces. Simulations faithfully reproduce three published experimental protocols across both centralized and decentralized topologies. Orchestration, Krum's key differentiator, accepts user-defined experiment functions, automatically tracks run parameters and typed metrics, and produces ready-to-analyze result tables from full parameter sweeps, re-running only stale runs. Krum is available at https://github.com/calicarpa/krum .",
     "path": "papers/26/12/2612.08270.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 641,
+    "translated_title": "Krum 库：基于编排的 Python 拜占庭容错机器学习自动化实验",
+    "translated_abstract": "我们提出了 Krum，一个基于 PyTorch 构建的 MIT 许可开源 Python 库，用于拜占庭容错的分布式机器学习，其架构分为三层。基础层提供了最先进的梯度聚合规则、攻击方法以及一系列连续的数据划分器，并配有零拷贝模型包装器，所有这些都基于无状态、可扩展的接口。仿真层忠实地复现了三种已发表实验协议，涵盖集中式和去中心化两种拓扑结构。编排层是 Krum 的核心差异化功能，它接受用户自定义的实验函数，自动跟踪运行参数和带类型的指标，并从完整的参数扫描中生成可直接分析的结果表，且仅重新运行过期的实验。Krum 可在 https://github.com/calicarpa/krum 获取。",
+    "tldr": "Krum 是一个基于 PyTorch 的开源 Python 库，用于拜占庭容错分布式机器学习实验，其核心创新在于编排层能够自动化管理参数扫描、追踪实验指标并生成可分析的结果表。",
+    "en_tdlr": "Krum is an open-source PyTorch-based Python library for Byzantine-resilient distributed machine learning experiments, whose key innovation lies in an orchestration layer that automates parameter sweeps, tracks experiment metrics, and produces ready-to-analyze result tables."
 }

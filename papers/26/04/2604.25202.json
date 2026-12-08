@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2604.25202",
     "context": "Title: Asymptotic length of conformal prediction intervals under different tail allocations\nAbstract: arXiv:2604.25202v3 Announce Type: replace-cross  Abstract: Conformal prediction guarantees coverage, but wide intervals offer little guidance. Studies of bounded responses assess length using population quantiles. For heavy-tailed responses such as insurance losses and wildfire sizes, however, extreme observations can be far apart, so changing calibration ranks can shift an endpoint substantially. We study whether reallocating error between tails to narrow fitted intervals shortens them after separate endpoint calibration as coverage approaches one. We consider distributions with a regularly varying upper tail and a comparable or lighter lower tail. When fitting and calibration samples accumulate tail observations, we prove that minimizing fitted width gives first-order optimal calibrated length among feasible allocations chosen without calibration data. No tail-parameter estimates are needed. At fixed positive calibration ranks, however, normalized length has a random limit even with ",
     "path": "papers/26/04/2604.25202.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 681,
+    "translated_title": "不同尾部错误分配下共形预测区间的渐近长度",
+    "translated_abstract": "共形预测能保证覆盖率，但过宽的区间提供的信息有限。针对有界响应的研究通常使用总体分位数来评估区间长度。然而，对于重尾响应（如保险损失和野火规模），极端观测值之间可能相距甚远，因此改变校准秩可能导致区间端点发生显著移动。我们研究在覆盖率趋近于1的过程中，通过在两个尾部之间重新分配误差以缩窄拟合区间，能否在分别校准端点之后真正缩短区间长度。我们考虑上尾正则变化、下尾相当或更轻的分布。当拟合样本和校准样本不断积累尾部观测时，我们证明了在不用校准数据选择的可行分配中，最小化拟合宽度能得到一阶最优的校准区间长度，且无需估计尾部参数。然而，在固定的正校准秩下，即使……（摘要截断），归一化长度仍存在随机极限。",
+    "tldr": "该论文证明了对于重尾响应数据，在覆盖率趋近于1时，通过最小化拟合区间宽度来重新分配两尾误差，可在无需估计尾部参数的情况下获得一阶最优的校准区间长度，但在固定校准秩下归一化长度具有随机极限。",
+    "en_tdlr": "This paper proves that for heavy-tailed responses, as coverage approaches one, minimizing the fitted interval width across tail error allocations yields first-order optimal calibrated interval length without estimating tail parameters, though the normalized length has a random limit at fixed positive calibration ranks."
 }

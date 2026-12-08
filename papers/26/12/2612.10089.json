@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.10089",
     "context": "Title: Learning from Failed Branches for Conflict-Driven Test-Time Reasoning\nAbstract: arXiv:2612.10089v1 Announce Type: new  Abstract: Test-time search can improve language-model reasoning, but most methods discard a failed trajectory after scoring or rejecting it. Consequently, semantically equivalent mistakes are rediscovered across samples. We introduce NoGo, a training-free reasoning algorithm that turns failures into reusable search constraints. NoGo represents each candidate solution as an obligation graph whose nodes are decision-critical claims. When a verifier finds a contradiction, the algorithm minimizes its supporting assumptions into a semantic no-good, stores this learned constraint in a global clause database, prunes every branch that entails it, and backjumps to the most recent implicated decision. An activity-based scheduler prioritizes obligations that participate in recent conflicts. This design adapts conflict-driven clause learning from discrete solvers to open-ended language reasoning while retaining natural-language generation. We prove conditiona",
     "path": "papers/26/12/2612.10089.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 670,
+    "translated_title": "从失败分支中学习以实现冲突驱动的测试时推理",
+    "translated_abstract": "测试时搜索可以改进语言模型的推理能力，但大多数方法在打分或拒绝之后就丢弃了失败的轨迹。因此，语义上等价的错误会在不同样本间被反复重新发现。我们提出了NoGo，一种无需训练的推理算法，它将失败转化为可复用的搜索约束。NoGo将每个候选解表示为一棵义务图，其节点是决策关键的主张。当验证器发现矛盾时，该算法将矛盾的支持性假设最小化为一个语义no-good，将这一学到的约束存储在全局子句数据库中，剪除所有蕴含该约束的分支，并回跳到最近涉及该矛盾的决策点。基于活跃度的调度器会优先处理那些参与近期冲突的义务。这一设计将离散求解器中的冲突驱动子句学习（CDCL）适配到了开放式的语言推理中，同时保留了自然语言生成能力。我们证明了……（原文截断）",
+    "tldr": "提出无需训练的NoGo算法，将推理失败的最小假设转化为语义no-good约束存入全局数据库，用于剪枝和回跳，从而把冲突驱动的测试时搜索中失败分支的经验复用来避免重复犯同类错误。",
+    "en_tdlr": "NoGo is a training-free test-time reasoning algorithm that distills failed branches into reusable semantic no-good constraints for pruning and backjumping, adapting conflict-driven clause learning to open-ended language-model reasoning."
 }

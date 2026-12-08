@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.11563",
     "context": "Title: LLMs Hallucinate by Construction: The Neuroscience of Confabulation, Cortical Mitosis and Strange Dreams\nAbstract: arXiv:2612.11563v1 Announce Type: new  Abstract: Standard autoregressive language models bind memory, reasoning, and speech inside a single residual stream terminated by final layer normalization. In this paper we show that hallucination is not a memory-storage defect: even with 100%-accurate associative memory, confabulation is manufactured by single-stream normalized geometry. Curbing it requires pre-readout resonance and surround gating, surgical division into two asymmetric hemispheres, and offline chimeric dreams. Across 33 multi-seed ($n=3$) 4,000-step WSD runs (11 arms, 34M params) and 7 baselines in a 512-token, 10-session world with zero [IDK] token, LayerNorm erases the 21% to 48% radial norm deficit on unseen entities (post-LN 0.995 to 0.999) despite $99.96 \\pm 0.04$% to $100.00 \\pm 0.00$% Kanerva recall, inflating noise $1.29\\times$ to $1.92\\times$ and driving $69.4 \\pm 10.0$% median false confidence ($85.8 \\pm 1.7$% stolen attributes). Weight-space orthogonalization (Muon ",
     "path": "papers/26/12/2612.11563.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 902,
+    "translated_title": "LLM 的幻觉是构造性的：虚构、皮层分裂与奇异梦境的神经科学",
+    "translated_abstract": "标准的自回归语言模型将记忆、推理和语音绑定在单一残差流中，并以最终的层归一化作为结尾。在本文中，我们证明幻觉并非记忆存储缺陷：即使拥有100%准确的联想记忆，虚构仍由单一流归一化几何结构制造。抑制幻觉需要读出前的共振与周围门控、外科手术式地分割为两个不对称的半球，以及离线的嵌合体梦境。在一个512 token、10次会话、零 [IDK] token 的世界设定中，我们进行了33次多随机种子（n=3）、4000步的 WSD 运行（11个实验组，34M 参数）以及7个基线对比。结果显示，尽管 Kanerva 记忆的召回率达到99.96 ± 0.04% 至 100.00 ± 0.00%，层归一化仍消除了未见实体上21%至48%的径向范数缺失（LN 后为0.995至0.999），将噪声放大1.29倍至1.92倍，并导致69.4 ± 10.0% 的中位数虚假自信（85.8 ± 1.7% 的属性被盗用）。权重空间正交化（Muon ……（摘要原文在此处被截断）",
+    "tldr": "该论文提出大语言模型的幻觉并非记忆存储缺陷，而是由单一流层归一化的几何结构“构造性”制造的，并证明通过读出前共振门控、类脑双半球分裂与离线“梦境”机制可显著抑制虚假自信。",
+    "en_tdlr": "This paper argues that LLM hallucination is not a memory-storage defect but is manufactured by the normalized single-stream geometry, showing that pre-readout resonance gating, asymmetric hemispheric division, and offline chimeric dreams can substantially curb false confidence."
 }

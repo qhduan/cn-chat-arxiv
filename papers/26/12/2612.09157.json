@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.09157",
     "context": "Title: Lean Adoption in Engineering Research: A Longitudinal Empirical Study of arXiv Preprints and Formal Proof Artifacts\nAbstract: arXiv:2612.09157v1 Announce Type: new  Abstract: Mathematical models and proofs underpin much of theoretical engineering research. Recent advances in machine-checked proofs, particularly with Lean and AI-assisted proof construction, raise the question of how this practice is spreading from mathematics into engineering. We examine 12,613 arXiv preprints across 15 engineering and applied-theory categories in three matched 19-day windows. The share reporting a Lean proof at first submission rose from zero in November 2025 to 0.17% in May 2026 and 1.28% in November 2026. Among November papers estimated to contain original mathematical theorems, adoption was 3.28%, with substantial differences across fields. Most adopters wrote their mathematical arguments before formalizing them, and 55 of 68 disclosed AI assistance. In selected theorem comparisons across 22 engineering repositories, reviewers found no material undisclosed drift on headline claims, but identified gaps in coverage in 21 rep",
     "path": "papers/26/12/2612.09157.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 764,
+    "translated_title": "工程研究中的Lean采用：基于arXiv预印本与形式化证明产物的纵向实证研究",
+    "translated_abstract": "数学模型与证明是理论工程研究的重要基石。机器校验证明的最新进展，特别是Lean以及AI辅助证明构建，提出了一个这样的问题：这一实践正如何从数学领域扩散到工程领域。我们在三个匹配的19天时间窗口中，考察了涵盖15个工程与应用理论类别的12,613篇arXiv预印本。首次提交时报告含Lean证明的论文占比从2025年11月的零上升到2026年5月的0.17%以及2026年11月的1.28%。在2025年11月被估计包含原创数学定理的论文中，采用率为3.28%，且各领域之间存在显著差异。大多数采用者先撰写数学论证再进行形式化，68篇论文中有55篇披露了AI辅助。在针对22个工程代码库的选定定理比较中，审阅者未发现头条论断存在重大未披露的偏差，但在21个代码库中发现了证明覆盖范围的缺口。",
+    "tldr": "该研究通过纵向考察12,613篇arXiv工程类预印本，首次量化了Lean形式化证明从数学向工程领域扩散的趋势，发现其采用率从零快速增长至1.28%，且多数采用者依赖AI辅助。",
+    "en_tdlr": "This longitudinal study of 12,613 arXiv engineering preprints quantifies the spread of Lean formal proofs from mathematics into engineering, showing adoption rising from zero to 1.28% within a year, with most adopters relying on AI assistance."
 }

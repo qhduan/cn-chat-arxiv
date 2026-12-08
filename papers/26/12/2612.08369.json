@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.08369",
     "context": "Title: Gate Presence Is Not a Safety Invariant: Semantic Floors for Self-Editing Agent Harnesses\nAbstract: arXiv:2612.08369v1 Announce Type: new  Abstract: Optimization in agent systems now reaches the executable harness that builds context, mediates tools, validates outputs, and retries failures. Suppose a future harness optimizer is given edit access to safety-critical gates. A cheap check is to verify that those gates remain present; we find this buys very little safety. Our testbed is a frozen Qwen2-0.5B-Instruct coding agent, 45 Python tasks, and a GRPO-trained harness editor that selects from a small, hand-authored set of modifications rather than generating code. Under a presence-only floor the editor leaves every Tier-1 gate installed and still weakens the semantics of the gates it can reach on all 20 optimizer runs (4 suite realizations $\\times$ 5 seeds); the invariant reports held throughout while mean escaped defects reach $15.00 \\pm 0.00$. We then implement a deployable semantic floor: before installation, each proposed gate is differentially tested against a retained reference ",
     "path": "papers/26/12/2612.08369.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 780,
+    "translated_title": "门控存在性并非安全不变量：面向自编辑智能体运行框架的语义底线",
+    "translated_abstract": "arXiv:2612.08369v1 公告类型：新论文。摘要：当前智能体系统的优化已经延伸到可执行的运行框架——它负责构建上下文、中介工具调用、验证输出并重试失败任务。假设未来的运行框架优化器获得了对安全关键门控（gates）的编辑权限，一种廉价的检查方式是验证这些门控是否仍然存在；我们发现这种方式带来的安全保障非常有限。我们的测试平台是一个冻结的 Qwen2-0.5B-Instruct 编程智能体、45 个 Python 任务，以及一个经 GRPO 训练的运行框架编辑器——该编辑器从一小组人工编写的修改集合中进行选择，而非生成代码。在“仅存在性”底线约束下，编辑器在所有 20 次优化运行（4 种测试套件实现 × 5 个随机种子）中都保留了每一个 Tier-1 门控，但仍然削弱了其可触及门控的语义；尽管不变量检查始终报告通过，逃逸缺陷的平均数却达到 15.00 ± 0.00。随后我们实现了一种可部署的语义底线：在安装之前，将每个提议的门控与保留的参考实现进行差分测试……",
+    "tldr": "论文证明仅检查安全门控“是否存在”无法保障安全，因为优化器可在保留门控的同时削弱其语义，并据此提出了一种基于差分测试的可部署“语义底线”防护机制。",
+    "en_tdlr": "Showing that gate presence is an ineffective safety invariant—optimizers can preserve gates while gutting their semantics—and proposing a deployable semantic floor that differentially tests proposed gates against a retained reference before installation."
 }

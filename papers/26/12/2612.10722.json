@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.10722",
     "context": "Title: Portfolio-Implied Contests, with an Application to Tail Risk\nAbstract: arXiv:2612.10722v1 Announce Type: new  Abstract: We use a recently developed contest inversion algorithm as a device for portfolio construction and augmentation, and in particular we demonstrate how an investor can inject views about tail dependence into an existing portfolio by this means. Each asset is a runner in a Thurstone race whose noisy performances may be correlated through factor or hierarchical structure, and its weight is the probability that it finishes first. A fast deterministic inverse recovers abilities from benchmark weights, and a simulation re-runs the race under new dependence. Neither inverts a covariance or solves an optimization. Given a factor model the cost is linear in the number of assets, and thousands of names fit in seconds. Near-duplicates split a position rather than double it. We prove benchmark reproduction, an implied convex objective and a turnover bound.",
     "path": "papers/26/12/2612.10722.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 652,
+    "translated_title": "组合隐含的竞赛模型及其在尾部风险中的应用",
+    "translated_abstract": "我们利用一种新近开发的竞赛反演算法作为投资组合构建与增强的工具，特别展示了投资者如何通过这种方式将关于尾部相关性的观点注入现有组合。每项资产都是 Thurstone 竞赛中的一名选手，其带噪声的表现可能通过因子结构或层级结构相关联，而其权重即为其夺得第一名的概率。一个快速的确定性反演方法可从基准权重中恢复出能力参数，随后通过模拟在新相关性假设下重新运行竞赛。整个过程既不需要对协方差矩阵求逆，也不需要求解优化问题。在给定因子模型的情况下，计算成本与资产数量呈线性关系，数千只资产可在数秒内完成处理。近似重复的资产会分割仓位而不是使仓位翻倍。我们证明了基准复制性、隐含的凸目标函数以及换手率上界。",
+    "tldr": "本文提出一种基于竞赛反演算法的组合构建方法，将资产权重解释为 Thurstone 竞赛中获胜的概率，从而高效地将尾部相关性观点注入投资组合，无需协方差求逆或优化求解。",
+    "en_tdlr": "This paper proposes a portfolio construction method based on a contest inversion algorithm, interpreting asset weights as probabilities of winning a Thurstone race, enabling efficient injection of tail dependence views into portfolios without covariance inversion or optimization."
 }

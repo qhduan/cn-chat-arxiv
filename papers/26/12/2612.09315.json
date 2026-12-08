@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.09315",
     "context": "Title: A Traceable Clause-Level Retrieval and Evidence-Based Question Answering System for Tunnel Specifications\nAbstract: arXiv:2612.09315v1 Announce Type: new  Abstract: Tunnel engineering specifications are critical normative documents for compliance verification and decision support. Existing text-based retrieval methods do not sufficiently exploit the hierarchical structure between clauses, making it difficult to reliably locate evidence and prioritize core clauses. This paper proposes a clause-level retrieval and evidence localization method for tunnel specifications that explicitly leverages document structure as retrieval evidence. A two-stage framework is adopted, where text-based candidate retrieval is followed by structure-aware reranking. A lightweight structural knowledge graph is constructed to encode clause hierarchy and document membership, enabling the derivation of interpretable document-level aggregation and clause-level structural cues. These features provide an explainable structural bias for ranking without training reranking models or requiring additional annotation. Experiments on a",
     "path": "papers/26/12/2612.09315.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 602,
+    "translated_title": "一种可追溯的条款级检索与基于证据的隧道规范问答系统",
+    "translated_abstract": "隧道工程规范是合规性验证与决策支持的关键规范性文件。现有的基于文本的检索方法未能充分挖掘条款之间的层级结构，难以可靠地定位证据并优先突出核心条款。本文提出一种针对隧道规范的条款级检索与证据定位方法，该方法明确地将文档结构作为检索证据加以利用。研究采用两阶段框架：先进行基于文本的候选检索，随后进行结构感知的重排序。通过构建一个轻量级结构知识图谱来编码条款层级和文档归属关系，从而推导出可解释的文档级聚合信息和条款级结构线索。这些特征为排序提供了可解释的结构偏置，且无需训练重排序模型，也不需要额外的标注。",
+    "tldr": "本文提出一种利用条款层级结构的两阶段条款级检索与证据定位方法，通过轻量级结构知识图谱为隧道规范问答提供可解释的排序依据，无需额外训练或标注。",
+    "en_tdlr": "This paper proposes a two-stage clause-level retrieval and evidence localization method that leverages a lightweight structural knowledge graph of clause hierarchy to provide explainable ranking for tunnel specification question answering without additional training or annotation."
 }

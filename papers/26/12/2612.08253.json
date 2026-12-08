@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.08253",
     "context": "Title: Implementing Portfolio Weights Across Time Scales: A Spectral Multiresolution Framework for Strategic and Tactical Sleeves\nAbstract: arXiv:2612.08253v1 Announce Type: new  Abstract: We develop a framework for implementing a desired portfolio path across temporal scales and strategic and tactical sleeves. Rather than decomposing portfolio construction inputs (returns, risks, or signals), we take the target portfolio as given and apply a linear multiresolution decomposition to the portfolio weights. This decouples portfolio construction from implementation: any upstream method can supply the desired path. In the quadratic benchmark, the full-path implementation problem is solved exactly in the Fourier (spectral) domain. For a fully invested portfolio, a constant-preserving decomposition places the net budget in the slow component, while finer components represent zero-budget reallocations. Quadratic trading costs impose the exact frequency penalty $4\\sin^2(\\omega/2)$, so optimal implementation acts as a low-pass filter. The zero-frequency mode carries the net budget and is held by the strategic sleeve. When sleeves di",
     "path": "papers/26/12/2612.08253.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 693,
+    "translated_title": "跨时间尺度的组合权重实施：战略与战术子组合的谱多分辨率框架",
+    "translated_abstract": "我们开发了一个跨时间尺度以及战略与战术子组合来实施目标组合路径的框架。我们不分解组合构建的输入（收益、风险或信号），而是将目标组合视为给定，并对组合权重应用线性多分辨率分解。这将组合构建与实施解耦：任何上游方法都可以提供期望的路径。在二次基准情形下，全路径实施问题可以在傅里叶（谱）域中精确求解。对于完全投资的组合，一种保常数的分解将净预算置于慢变分量中，而更精细的分量则代表零预算的重新配置。二次交易成本带来精确的频率惩罚 $4\\sin^2(\\omega/2)$，因此最优实施相当于一个低通滤波器。零频模式承载净预算，由战略子组合持有。",
+    "tldr": "该论文提出一种对组合权重进行谱域多分辨率分解的框架，将组合构建与实施解耦，证明二次交易成本下最优实施等价于低通滤波，从而自然地将净预算分配给战略子组合、将零预算调仓分配给战术子组合。",
+    "en_tdlr": "This paper proposes a spectral multiresolution framework that decomposes portfolio weights across time scales to decouple portfolio construction from implementation, showing that under quadratic trading costs optimal implementation acts as a low-pass filter that assigns the net budget to the strategic sleeve and zero-budget reallocations to tactical sleeves."
 }

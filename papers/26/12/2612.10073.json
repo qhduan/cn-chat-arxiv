@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.10073",
     "context": "Title: Trigger-Blind Collision Identification from Routine Vehicle Telematics Using Kinematic and Post-Trip Evidence\nAbstract: arXiv:2612.10073v1 Announce Type: cross  Abstract: The fleet vehicles studied here retain routine Global Positioning System records across trips. Separately, a threshold crossing in the onboard accelerometer signal, called a trigger, prompts the device to save a short high-frequency recording for collision assessment. A review limited to these recordings misses collisions on trips with no recorded trigger, even though their trip records remain available. We therefore propose a retrospective, trigger-blind framework that scans each trip using speed and acceleration derived from those records. Boosted multiple-instance learning produces local kinematic evidence scores from trip-level labels without collision-time annotations. Maximum pooling summarizes trip-level evidence and estimates the collision time. A ridge-logistic classifier combines kinematic evidence with subsequent vehicle activity relative to the preceding 90 days. In 30 train-holdout splits of 4,400 trigger-selected trips, t",
     "path": "papers/26/12/2612.10073.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 678,
+    "translated_title": "基于运动学与行程后证据的常规车辆远程信息处理触盲式碰撞识别",
+    "translated_abstract": "本文研究的车队车辆在行程中保留常规的全球定位系统（GPS）记录。另外，车载加速度计信号中的阈值越限（称为触发）会促使设备保存一段短时高频记录用于碰撞评估。仅限于这些记录的审查会遗漏没有记录触发的行程中发生的碰撞，即使这些行程记录仍然可用。因此，我们提出一种回顾性、触发无关（trigger-blind）的框架，利用从这些记录中提取的速度和加速度扫描每一次行程。提升多示例学习（boosted multiple-instance learning）在仅有行程级标签、没有碰撞时刻标注的情况下生成局部运动学证据分数。最大池化汇总行程级证据并估计碰撞时刻。岭-逻辑回归分类器将运动学证据与相对于此前90天的后续车辆活动相结合。在4400次触发筛选行程的30次训练-留出划分中，……",
+    "tldr": "提出一种不依赖触发记录的回顾性框架，仅用车队车辆的常规GPS远程信息数据，通过提升多示例学习与逻辑回归识别遗漏的碰撞事件并估计碰撞时刻。",
+    "en_tdlr": "A retrospective, trigger-blind framework identifies collisions missed by trigger-based recordings using only routine GPS telematics, combining boosted multiple-instance learning for kinematic evidence with post-trip activity features in a ridge-logistic classifier."
 }

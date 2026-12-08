@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.08392",
     "context": "Title: Count what repeats, spell what is rare: memories filled by counting mostly recall seen text\nAbstract: arXiv:2612.08392v1 Announce Type: new  Abstract: Attention keeps a key and a value for every token; fixed-state models work at constant cost per token but recall less. How much of attention's gain from distant context, its far-context gain, is exact recall of repeated text, and where does the rest come from? Here we show that, in the models we measured, far context helps mainly through a few keys per head, not exact repeats. Exact recall recovers a minority of the far-context gain in the five models where we measured it. In Gemma-3-1B, exact recall costs constant work per token but recovers only 12\\% of the gain on prose and 38\\% on code. The few far keys per head with the highest attention scores recover most of the gain in the seven models where we measured them. In four of these, an index that returns keys in proportion to the square root of the length recovers nearly all of their share with sub-linear work over the lengths tested. On exact key-value retrieval at 128K tokens, both k",
     "path": "papers/26/12/2612.08392.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 2720,
+    "translated_title": "重复者计数，稀有者拼写：由计数填充的记忆大多只能回忆已见过的文本",
+    "translated_abstract": "注意力机制为每个token保留一个键和一个值；固定状态模型以每个token恒定的开销运行，但回忆能力较弱。注意力从远距离上下文中获得的增益（即远上下文增益）中，有多少是对重复文本的精确回忆？其余部分又来自哪里？我们证明，在我们测量的模型中，远距离上下文的帮助主要通过每个注意力头中的少数几个键实现，而非对重复内容的精确回忆。在我们测量的五个模型中，精确回忆仅能恢复远上下文增益中的一小部分。在Gemma-3-1B中，精确回忆虽然每个token只需恒定的工作量，但在散文上仅能恢复12%的增益，在代码上仅能恢复38%。在测量的七个模型中，每个注意力头中注意力得分最高的少数远距离键恢复了大部分增益。在其中四个模型中，一种按长度平方根比例返回键的索引方法，在所测试的长度范围内以亚线性工作量恢复了这些键贡献的几乎全部份额。在128K token的精确键值检索任务上，两种k……（原文摘要在此处截断）",
+    "tldr": "该论文发现，注意力机制的远上下文增益主要来自每个注意力头中少数几个高得分的关键键，而非对重复文本的精确回忆——精确回忆在Gemma-3-1B中仅恢复12%（散文）和38%（代码）的增益，而一种按长度平方根比例返回键的亚线性索引即可恢复几乎全部增益。",
+    "en_tdlr": "Attention's far-context gain stems mainly from a few high-scoring keys per head rather than exact recall of repeated text—exact recall recovers only 12% (prose) and 38% (code) of the gain in Gemma-3-1B, while a sub-linear index returning keys proportional to the square root of the length recovers nearly all of the gain."
 }

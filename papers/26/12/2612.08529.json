@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.08529",
     "context": "Title: Cross-View Predictive Uncertainty Alignment for Bird's-Eye-View Segmentation from Multi-Camera Images\nAbstract: arXiv:2612.08529v1 Announce Type: cross  Abstract: Bird's-eye-view semantic segmentation (BEVSS) from multi-camera images supports autonomous-vehicle planning and control. Reliable BEVSS requires accurate segmentation and calibrated uncertainty estimates under distribution shifts. Existing uncertainty quantification (UQ) approaches, including dropout and deep ensembles, estimate uncertainty directly in the BEV output space. They do not account for errors and information loss during multi-camera aggregation and projection. Consequently, uncertainty estimates for out-of-distribution (OOD) objects may become miscalibrated. We propose cross-view uncertainty alignment (CVUA), which models and transfers uncertainty during the camera-to-BEV transformation. CVUA quantifies predictive uncertainty in the camera view, where geometric and spatial structures are better preserved. It maps and aligns this uncertainty in BEV space through geometry-aware mapping. To mitigate mapping artifacts, we use a",
     "path": "papers/26/12/2612.08529.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 703,
+    "translated_title": "面向多相机图像鸟瞰图分割的跨视角预测不确定性对齐",
+    "translated_abstract": "来自多相机图像的鸟瞰图语义分割（BEVSS）可支持自动驾驶车辆的规划与控制。可靠的BEVSS需要在分布偏移下具备准确的分割结果和经校准的不确定性估计。现有的不确定性量化（UQ）方法，包括dropout和深度集成等，都是直接在BEV输出空间中估计不确定性，未能考虑多相机聚合与投影过程中的误差和信息损失。因此，对于分布外（OOD）目标的估计，其不确定性可能变得校准失准。我们提出了跨视角不确定性对齐（CVUA）方法，在相机到BEV的转换过程中对不确定性进行建模和传递。CVUA在相机视角中量化预测不确定性，因为在该视角下几何与空间结构能得到更好的保留，然后通过几何感知的映射将该不确定性映射并对齐到BEV空间中。为缓解映射产生的伪影，我们采用了一种（摘要在此处截断）……",
+    "tldr": "该论文提出跨视角不确定性对齐方法（CVUA），通过在相机视角量化预测不确定性并经几何感知映射传递到BEV空间，解决了现有方法忽略多相机聚合投影误差导致OOD目标不确定性校准失准的问题。",
+    "en_tdlr": "This paper proposes Cross-View Uncertainty Alignment (CVUA), which quantifies predictive uncertainty in the camera view and transfers it to BEV space via geometry-aware mapping, addressing the miscalibrated OOD uncertainty caused by existing methods that ignore errors and information loss during multi-camera aggregation and projection."
 }

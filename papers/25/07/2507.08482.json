@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2507.08482",
     "context": "Title: Tensor train representations of Greeks for Fourier-based pricing of multi-asset options\nAbstract: arXiv:2507.08482v2 Announce Type: replace  Abstract: Efficient computation of Greeks for multi-asset options remains a key challenge in quantitative finance. We propose a framework to compute Greeks in a single evaluation of a tensor train (TT), which is obtained by compressing the Fourier transform (FT)-based pricing function via TT learning using tensor cross interpolation. Based on this TT representation, we introduce two approaches to compute Greeks: a numerical differentiation (ND) approach that applies a numerical differential operator to one tensor core and an analytical (AN) approach that constructs the TT of closed-form differentiation expressions of FT-based pricing. Numerical experiments on a five-asset min-call option in the Black-Scholes model compare the accuracy, bond dimensions, and online evaluation times of the two approaches, and show that both TT-based methods generally maintain accuracy comparable to Monte Carlo simulation. The ND approach generally matches or exce",
     "path": "papers/25/07/2507.08482.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 694,
+    "translated_title": "用于多资产期权傅里叶定价的希腊字母张量列车表示",
+    "translated_abstract": "arXiv:2507.08482v2 公告类型：替换。摘要：多资产期权希腊字母（Greeks）的高效计算仍然是量化金融中的一个关键挑战。我们提出了一个框架，通过张量交叉插值对基于傅里叶变换（FT）的定价函数进行张量列车（TT）学习压缩，从而在单次TT求值中计算希腊字母。基于该TT表示，我们引入了两种计算希腊字母的方法：一种是数值微分（ND）方法，即对一个张量核施加数值微分算子；另一种是解析（AN）方法，即构造基于FT定价的闭式微分表达式的TT。在Black-Scholes模型下对五资产最小看涨期权的数值实验比较了两种方法的精度、键维数和在线求值时间，结果表明这两种基于TT的方法通常都能保持与蒙特卡洛模拟相当的精度。ND方法通常达到或超过……",
+    "tldr": "本文提出通过张量交叉插值将基于傅里叶变换的多资产期权定价函数压缩为张量列车表示，从而在单次求值中即可高效计算希腊字母，并给出数值微分与解析两种实现方式，精度可与蒙特卡洛模拟相当。",
+    "en_tdlr": "This paper proposes compressing Fourier-transform-based pricing functions of multi-asset options into a tensor train representation via tensor cross interpolation, enabling Greeks to be computed in a single evaluation through numerical differentiation or analytical approaches, with accuracy comparable to Monte Carlo simulation."
 }

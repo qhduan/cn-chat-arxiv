@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2607.02278",
     "context": "Title: Incentivizing Work to Be Reviewed\nAbstract: arXiv:2607.02278v2 Announce Type: replace  Abstract: Organizations review work to improve decisions. Those decisions also supply evidence for rewarding the work being reviewed. This paper studies how the value of better managerial information depends on the records an organization preserves about earlier work. An analyst produces an assessment through hidden effort. A manager combines a noisy observation of it with independent state information and chooses the final decision. The principal chooses wages and costly records available after review. The decision can help establish what the analyst judged or whether that judgment was correct. Record prices determine which use is economical. With sufficiently inexpensive assessment records, better managerial information weakly lowers the cost of supporting effort. When the decision substitutes for recording the assessment, better information can raise combined wage and record costs enough to lower optimized profit, even while effort stays hi",
     "path": "papers/26/07/2607.02278.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 602,
+    "translated_title": "激励工作以供审查",
+    "translated_abstract": "组织通过审查工作来改进决策。这些决策同时也为奖励被审查的工作提供了依据。本文研究了更好的管理信息价值如何取决于组织为早期工作保存的记录。一名分析师通过隐藏的努力产生一项评估。管理者将该评估的噪声观测与独立的状态信息相结合，并做出最终决策。委托人选择工资以及审查后可用的成本高昂的记录。决策可以帮助确认分析师的判断内容，或者判断该评估是否正确。记录的价格决定了哪种用途更为经济。当评估记录足够便宜时，更好的管理信息会弱性地降低支持努力的成本。当决策替代了对评估的记录时，更好的信息可能使工资与记录的总成本大幅上升，以至于即使努力水平保持高位，优化后的利润仍会下降。",
+    "tldr": "本文研究了组织保存的审查记录如何影响管理信息的价值：当记录便宜时更好的管理信息可降低激励成本，但当决策替代记录时，更好的信息反而可能降低优化后的利润。",
+    "en_tdlr": "This paper shows that the value of better managerial information depends on costly record-keeping: inexpensive records lower the cost of incentivizing effort, but when decisions substitute for records, better information can reduce optimized profit even with high effort."
 }

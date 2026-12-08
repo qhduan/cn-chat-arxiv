@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.08513",
     "context": "Title: XFLT: Exploring Techniques for Generating Cross Lingual Factually Grounded Long Text\nAbstract: arXiv:2612.08513v1 Announce Type: new  Abstract: Multiple business scenarios require an automated generation of descriptive human-readable long text from structured input data, where the source is typically a high-resource language and the target is a low or medium resource language. We define the Cross-Lingual Fact to Long Text Generation (XFLT) as a novel natural language generation (NLG) task that involves generating descriptive and human-readable long text in a target language from structured input data (such as fact triples) in a source language. XFLT is challenging because of (a) hallucinatory nature of the state-of-the-art NLG models, (b) lack of good quality training data, and (c) lack of a suitable cross-lingual NLG metric. Unfortunately previous work focuses on different related problem settings (cross-lingual facts to short text or monolingual graph to text) and has made no efforts to handle hallucinations. In this paper, we contribute a novel dataset, XLALIGN with over 64,0",
     "path": "papers/26/12/2612.08513.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 721,
+    "translated_title": "XFLT：探索生成跨语言事实性有据长文本的技术",
+    "translated_abstract": "多种业务场景需要从结构化输入数据自动生成描述性的、人类可读的长文本，其中源语言通常是高资源语言，目标语言是低资源或中等资源语言。我们将跨语言事实到长文本生成（XFLT）定义为一个新颖的自然语言生成（NLG）任务，该任务涉及从源语言的结构化输入数据（如事实三元组）生成目标语言的描述性、人类可读的长文本。XFLT 具有挑战性，原因在于： 最先进的 NLG 模型存在幻觉问题， 缺乏高质量的训练数据， 缺乏合适的跨语言 NLG 评估指标。遗憾的是，以往的工作聚焦于不同的相关问题设定（跨语言事实到短文本，或单语图到文本），并且没有针对幻觉问题做出任何处理。在本文中，我们贡献了一个新颖的数据集 XLALIGN，包含超过 64,0（条样本）。",
+    "tldr": "该论文提出了跨语言事实到长文本生成这一新任务XFLT，并贡献了包含超过64,000条样本的新数据集XLALIGN，以应对模型幻觉、训练数据匮乏和跨语言评估指标缺失三大挑战。",
+    "en_tdlr": "This paper introduces XFLT, a novel cross-lingual fact-to-long-text generation task, and contributes a new dataset XLALIGN with over 64,000 samples to tackle hallucination, lack of quality training data, and the absence of suitable cross-lingual NLG metrics."
 }

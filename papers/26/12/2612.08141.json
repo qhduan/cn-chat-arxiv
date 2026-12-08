@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.08141",
     "context": "Title: Deleting a Word's Visual Tokens Does Not Delete the Word: Vision Encoders Copy It into Reader Tokens\nAbstract: arXiv:2612.08141v1 Announce Type: cross  Abstract: Vision-language models receive an image as a grid of visual tokens, and token pruning, merging and redaction assume that each token carries what its cell shows. We test this assumption by deleting the tokens of printed words, faces and objects at chosen depths in twelve models and comparing each deletion with pixel occlusion. Six encoders from three model families copy a printed word into about a sixth of the image's tokens, which we call its readers. The other models read the word from its own tokens in the decoder. A rule that we froze after calibration selects the readers from one forward pass. Deleting them with the word's tokens removed the word, patching another word's states into them made the model name that word, and blocking attention to the word's patches prevented the copy. The position of the text and the surrounding image decide which tokens become readers, whichever word is written. When a pruner kept 11% of Qwen3-VL-8B'",
     "path": "papers/26/12/2612.08141.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 782,
+    "translated_title": "删除一个词的视觉token并不能删除这个词：视觉编码器会把它复制进“读取token”中",
+    "translated_abstract": "视觉-语言模型将图像作为视觉token网格接收，而token剪枝、合并与遮蔽操作都假设每个token承载的是其所处图像块显示的内容。我们通过在十二个模型中选定深度删除印刷词、人脸和物体的token，并将每次删除与像素遮挡进行比较，来检验这一假设。来自三个模型家族的六个编码器会把一个印刷词复制到约六分之一的图像token中，我们称这些token为该词的“读取者”（readers）。其他模型则在解码器中从该词自身的token读取这个词。我们在校准后固定的一条规则可以从一次前向传播中选出这些读取者。在删除该词token的同时删除这些读取者会使这个词消失；将另一个词的状态植入这些读取者会使模型报出那个词；而阻断对这个词所在图像块的注意力则阻止了这种复制。文本的位置和周围的图像决定了哪些token成为读取者，而与写入的是哪个词无关。当一个剪枝器对Qwen3-VL-8B保留11%的token时……",
+    "tldr": "研究发现部分视觉编码器会把印刷词复制到约六分之一的图像token（“读取token”）中，因此仅删除词本身的token并不能真正从模型中移除该词，这对视觉token剪枝和遮蔽方法有重要启示。",
+    "en_tdlr": "Several vision encoders copy a printed word into about a sixth of the image's tokens (\"reader tokens\"), so deleting a word's own tokens does not remove it, with major implications for token pruning and redaction."
 }

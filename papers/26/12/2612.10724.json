@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.10724",
     "context": "Title: Uniformity Masks Inconsistency: Stated vs. Logprob-Revealed Dissociation in Multi-Turn Elimination\nAbstract: arXiv:2612.10724v1 Announce Type: cross  Abstract: In uninformative multi-turn elimination dialogues, consistency metrics reward models for preserving surviving option probability ratios. Across 15 base checkpoints (81 runs; 40,091 parsed contexts), we show that verbalized probabilities trigger a diagnostic ceiling: a per-run mean of 52.78% across 77 verbalized runs exhibit exact-or-rounded uniformity (25.02% exact 1/3 plus 27.76% rounded 33/33/34), pushing conditional consistency toward 1.0 (r=0.9172), while restricting to non-uniform priors renders 14/24 OpenAI paired contrasts inestimable. Using noise-free first-token top_logprobs=20 readouts across four OpenAI non-reasoning models (480/480 quality pass on non-colliding triplets), we find that logit-level choice propensities are only partially conserved (linear slope beta in [0.34,0.67]) and correlate strongly with K=25 direct sampling (r=0.859-0.969; 3/4 inside disattenuated CIs). Crucially, even when verbalized priors express clea",
     "path": "papers/26/12/2612.10724.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 872,
+    "translated_title": "均匀性掩盖不一致性：多轮淘汰对话中口头表述与对数概率揭示的分离现象",
+    "translated_abstract": "在无信息量的多轮淘汰对话中，一致性指标会奖励那些保持存活选项概率比例的模型。我们基于15个基础模型检查点（81次运行；解析出40,091个上下文）的研究表明，口头表述的概率会触发一种诊断性上限：在77次口头表述的运行中，单次运行的均值达到52.78%呈现精确或四舍五入的均匀分布（25.02%为精确的1/3，27.76%为四舍五入的33/33/34），这使得条件一致性趋近于1.0（r=0.9172），而若仅限于非均匀先验，则24组OpenAI配对对比中有14组无法估计。利用四个OpenAI非推理模型的无噪声首词元top_logprobs=20读数（在无冲突三元组上480/480全部通过质量检验），我们发现词元级别的选择倾向仅被部分保留（线性斜率β在[0.34, 0.67]之间），并且与K=25的直接采样强相关（r=0.859-0.969；4个模型中有3个落在去衰减置信区间内）。至关重要的是，即使口头表述的先验表达了明确……（摘要在此处截断）",
+    "tldr": "本研究通过大规模实验发现，在多轮淘汰任务中模型口头表述的概率普遍呈现虚假的均匀分布（掩盖了内部不一致性），而词元对数概率所揭示的真实选择倾向与口头表述明显分离且仅被部分保留。",
+    "en_tdlr": "This study reveals that in multi-turn elimination tasks, models' verbalized probabilities are heavily biased toward spurious uniformity (masking internal inconsistency), while logprob-level choice propensities are only partially conserved and clearly dissociate from stated priors."
 }

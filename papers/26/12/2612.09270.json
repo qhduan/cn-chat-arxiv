@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.09270",
     "context": "Title: Bias-reduced covariate adjustment for survival outcomes in randomized controlled trials with leave-one-out\nAbstract: arXiv:2612.09270v1 Announce Type: cross  Abstract: Survival outcomes are common in randomized controlled trials, for which the log-rank test and the Cox proportional hazards model are widely used to assess treatment effects. Prespecified regression adjustment for prognostic baseline covariates offers an opportunity to improve statistical efficiency. Ye et al. (2024) developed a regression-based covariate-adjusted log-rank test that is asymptotically valid and more powerful than the unadjusted test when the covariate dimension $p$ remains fixed as the sample size $n$ grows; they also developed a corresponding covariate-adjusted estimator of the hazard ratio. When $p$ is large relative to $n$, however, bias introduced by regression fitting can affect finite-sample performance. Building on recent advances in leave-one-out (LOO) covariate adjustment, we consider LOO-based bias-reduced covariate-adjusted log-rank tests and hazard ratio estimation. In extensive simulations, these procedures ",
     "path": "papers/26/12/2612.09270.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 698,
+    "translated_title": "基于留一法的随机对照试验中生存结局的偏差缩减协变量调整",
+    "translated_abstract": "生存结局在随机对照试验中十分常见，对数秩检验和Cox比例风险模型被广泛用于评估治疗效果。对预后基线协变量进行预先设定的回归调整为提高统计效率提供了机会。Ye等人（2024）提出了一种基于回归的协变量调整对数秩检验，当协变量维度 $p$ 在样本量 $n$ 增长时保持固定，该检验是渐近有效的，且比未调整的检验更具统计效能；他们还提出了相应的协变量调整风险比估计量。然而，当 $p$ 相对于 $n$ 较大时，回归拟合引入的偏差会影响有限样本下的表现。基于留一法（LOO）协变量调整领域的最新进展，我们提出了基于LOO的偏差缩减协变量调整对数秩检验和风险比估计方法。在大量模拟研究中，这些方法……",
+    "tldr": "本文提出基于留一法的偏差缩减协变量调整对数秩检验和风险比估计方法，解决了高维协变量下回归拟合偏差影响有限样本性能的问题，提升了随机对照试验中生存数据分析的统计效率。",
+    "en_tdlr": "This paper proposes leave-one-out-based bias-reduced covariate-adjusted log-rank tests and hazard ratio estimation, addressing the finite-sample bias from regression fitting in high-dimensional settings and improving efficiency in survival analysis for randomized controlled trials."
 }

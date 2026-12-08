@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.10529",
     "context": "Title: Mental Chronometry for Vision-Language Models: Claims of Spatial Simulation Need Controlled Cost Curves\nAbstract: arXiv:2612.10529v1 Announce Type: cross  Abstract: Vision-language models are now evaluated on mental rotation tests, and they are increasingly described in the language of imagery. However, accuracy alone cannot show that a model simulates, imagines or mentally transforms space, because different processes can produce the same accuracy curve. A rising cost curve is not sufficient either, since a model may narrate a rotation, or retry a hard item, without updating any spatial state. We argue that such a mechanism claim should rest on how the reasoning cost of the model changes with the size of a controlled transformation, together with tests that exclude the rival explanations of that change. Building on mental chronometry, we specify a measurement contract, four rival accounts, five tests and a ladder that ties each permitted claim to the tests it has passed. Moreover, a short analysis shows that fixed-cost retries produce a rising curve with no per-degree work, and we derive two chec",
     "path": "papers/26/12/2612.10529.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 712,
+    "translated_title": "视觉-语言模型的心理计时法：空间模拟的主张需要受控的成本曲线来验证",
+    "translated_abstract": "视觉-语言模型目前已在心理旋转测试上进行评估，并且越来越多地用心理意象的语言来描述它们。然而，仅凭准确率无法证明模型真的在进行模拟、想象或心理空间变换，因为不同的过程可能产生相同的准确率曲线。上升的成本曲线也不足以证明这一点，因为模型可能只是叙述了一个旋转过程，或者对困难项目进行重试，而没有更新任何空间状态。我们认为，这类机制层面的主张应基于模型的推理成本如何随受控变换的规模而变化，同时需要通过排除竞争性解释的测试。基于心理计时学（mental chronometry），我们规定了一套测量契约、四种竞争性解释、五项测试，以及一个将每种被允许的主张与其已通过的测试相绑定的阶梯框架。此外，一项简短的分析表明，固定成本的重试可以在没有逐度计算工作的情况下产生上升的成本曲线，并且我们推导出了两个检验……",
+    "tldr": "该论文提出，判断视觉-语言模型是否真正进行空间心理模拟，不能仅靠准确率或上升的成本曲线，而应依据心理计时学原则，通过测量推理成本随受控变换规模的变化并结合排除竞争性解释的测试来建立严格的可验证主张框架。",
+    "en_tdlr": "This paper argues that claims that vision-language models spatially simulate cannot rest on accuracy or rising cost curves alone, but instead require a mental-chronometry-based contract measuring how reasoning cost scales with controlled transformation size, along with tests ruling out rival explanations."
 }

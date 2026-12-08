@@ -4,9 +4,8 @@
     "link": "https://arxiv.org/abs/2612.08640",
     "context": "Title: Unbind, Edit, Then Rebind: On Adaptive Editing for Composed Image Retrieval\nAbstract: arXiv:2612.08640v1 Announce Type: cross  Abstract: Composed Image Retrieval aims to retrieve the target image given a reference image and a textual modification. Existing methods either overlook fine-grained editing on image components or rely on direct alignment in the fine-grained level without holistic semantics. To address this issue, we propose REBIND, an Unbind-Edit-Rebind pipeline that unbinds components from the holistic visual space, edits them according to the fine-grained modification, and rebinds them back for retrieval. Specifically, we first map the holistic image representations into fine-grained components through a network parameterized with the Cayley transform. The model then learns to distinguish preserved and active components according to the modification text via Partial Optimal Transport and performs adaptive editing. Finally, the edited components are rebound to holistic semantics for retrieval. Extensive experiments on Fashion-IQ and CIRR demonstrate that REBI",
     "path": "papers/26/12/2612.08640.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 680,
+    "translated_title": "解绑、编辑、再绑定：面向组合图像检索的自适应编辑方法",
+    "translated_abstract": "组合图像检索旨在根据参考图像和文本修改描述来检索目标图像。现有方法要么忽略了对图像组件的细粒度编辑，要么依赖细粒度层面的直接对齐而缺乏整体语义。为解决这一问题，我们提出了REBIND，一种“解绑-编辑-再绑定”的流水线：将组件从整体视觉空间中解绑出来，根据细粒度的修改描述对其进行编辑，然后再将它们重新绑定以用于检索。具体而言，我们首先通过一个以凯莱变换参数化的网络，将整体图像表征映射为细粒度组件。然后，模型通过部分最优传输（Partial Optimal Transport）学习根据修改文本来区分保留组件和活跃组件，并执行自适应编辑。最后，编辑后的组件被重新绑定到整体语义中用于检索。在Fashion-IQ和CIRR数据集上的大量实验表明，REBIND（性能优越）。",
+    "tldr": "提出REBIND方法，通过“解绑-编辑-再绑定”流水线，利用凯莱变换、部分最优传输和自适应编辑实现细粒度组件修改与整体语义结合的组合图像检索。"
 }

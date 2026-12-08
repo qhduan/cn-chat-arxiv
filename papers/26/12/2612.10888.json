@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.10888",
     "context": "Title: ProxyEditor: Learning Task-Agnostic Video Editing via Edit-Local Executable 3D Proxies\nAbstract: arXiv:2612.10888v1 Announce Type: cross  Abstract: While modern video editors reliably handle conventional spatial and appearance edits, even frontier closed-source systems struggle on harder tasks requiring temporal choreography, causal reasoning, or reference-guided structural transfer. End-to-end text-to-pixel editors entangle spatio-temporal planning with pixel synthesis, impeding multi-step motion and 3D physical changes from text alone. We present ProxyEditor, which decouples planning from rendering via executable 3D visual proxies: a multimodal coding agent plans timing, motion trajectories, physical contacts, and target geometry in explicit 3D code, rendering a proxy video conditioning a pretrained video generator for photorealistic, source-consistent synthesis. Rather than reconstructing full 3D scenes, which is redundant and cost-prohibitive for source-grounded editing, we leverage the source video's invariant appearance to model only the edit-local structural delta. We there",
     "path": "papers/26/12/2612.10888.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 691,
+    "translated_title": "ProxyEditor：通过编辑局部可执行的3D代理学习任务无关的视频编辑",
+    "translated_abstract": "虽然现代视频编辑器能够可靠地处理常规的空间和外观编辑，但即使是前沿的闭源系统在面对需要时序编排、因果推理或参考引导的结构迁移等更难任务时也显得力不从心。端到端的文本到像素编辑器将时空规划与像素合成纠缠在一起，阻碍了仅凭文本实现多步运动和3D物理变化。我们提出ProxyEditor，它通过可执行的3D视觉代理将规划与渲染解耦：一个多模态编码智能体在显式的3D代码中规划时间、运动轨迹、物理接触和目标几何，渲染出的代理视频作为条件，引导预训练的视频生成器进行照片级真实、与源视频一致的合成。与重建完整3D场景（这对于基于源视频的编辑来说是冗余且成本高昂的）不同，我们利用源视频的不变外观来仅建模编辑局部的结构变化。",
+    "tldr": "ProxyEditor通过可执行的3D视觉代理将规划与渲染解耦，仅建模编辑局部的结构变化，实现了传统端到端编辑器难以完成的时序编排、因果推理和参考引导等复杂视频编辑任务。",
+    "en_tdlr": "ProxyEditor decouples planning from rendering using executable 3D visual proxies, modeling only edit-local structural deltas to enable complex video editing tasks like temporal choreography, causal reasoning, and reference-guided structural transfer."
 }

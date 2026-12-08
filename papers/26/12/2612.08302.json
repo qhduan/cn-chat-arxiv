@@ -4,9 +4,8 @@
     "link": "https://arxiv.org/abs/2612.08302",
     "context": "Title: Towards Certified Robustness of Feature-Engineered Malware Detectors via Randomized Smoothing\nAbstract: arXiv:2612.08302v1 Announce Type: new  Abstract: Machine learning has revolutionized malware detection, but it has also introduced new security concerns in the face of adversarial evasion attacks. Existing defenses typically offer only empirical robustness, limiting their reliability against unseen attacks. Certified robustness addresses this limitation by providing formal guarantees under a specified threat model. Although certified robustness has been explored for malware detection, existing approaches primarily target end-to-end byte-level classifiers, leaving feature-engineered detectors largely unexplored. In this work, we propose a randomized smoothing framework for certified robustness of feature-engineered Windows malware detectors. Building upon deletion-based randomized smoothing, our approach uses non-uniform deletion to bias smoothing toward feasible executable modifications and validation-aware smoothing to exclude structurally invalid variants from smoothed classification",
     "path": "papers/26/12/2612.08302.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 625,
+    "translated_title": "基于随机平滑的特征工程恶意软件检测器认证鲁棒性研究",
+    "translated_abstract": "机器学习已经彻底改变了恶意软件检测，但同时也带来了对抗性逃逸攻击下的新安全问题。现有的防御方法通常只能提供经验性鲁棒性，这限制了它们在面对未知攻击时的可靠性。认证鲁棒性通过在特定威胁模型下提供形式化保证来解决这一局限。尽管认证鲁棒性在恶意软件检测领域已有探索，但现有方法主要针对端到端的字节级分类器，而特征工程检测器在这方面基本未被研究。在本工作中，我们提出了一个随机平滑框架，用于为特征工程的Windows恶意软件检测器提供认证鲁棒性。基于基于删除的随机平滑方法，我们的方案采用非均匀删除策略，使平滑过程偏向于可行的可执行文件修改，并引入验证感知平滑，从平滑分类中排除结构上无效的变体。",
+    "tldr": "本文提出一个面向特征工程Windows恶意软件检测器的随机平滑认证鲁棒性框架，通过非均匀删除和验证感知平滑技术，为该类检测器提供形式化的安全保证。"
 }

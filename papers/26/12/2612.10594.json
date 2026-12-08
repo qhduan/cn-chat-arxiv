@@ -4,9 +4,8 @@
     "link": "https://arxiv.org/abs/2612.10594",
     "context": "Title: AccentGrad: Diffusion-Based Accent Conversion with Density Ratio Guidance and Phonetic Embedding Conversion\nAbstract: arXiv:2612.10594v1 Announce Type: cross  Abstract: This paper addresses reference-free accent conversion (AC), which aims to modify the accent of an input utterance toward a specified target accent while preserving its linguistic content and speaker identity, without requiring target-accent reference speech at inference time. We focus on a non-parallel training setting, where no paired source- and target-accent utterances are required. To achieve reference-free AC in this setting, we propose AccentGrad, a diffusion-based AC framework that explicitly controls accent characteristics at both the distribution and representation levels. The first key idea is density ratio guidance, in which speech samples with the target accent are treated as positive examples and those with non-target accents as negative examples. The reverse diffusion process is guided toward a distribution obtained by weighting the overall data distribution by the density ratio between the positive and negative distribut",
     "path": "papers/26/12/2612.10594.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 657,
+    "translated_title": "AccentGrad：基于扩散模型的重音转换方法，结合密度比引导与语音嵌入转换",
+    "translated_abstract": "本文研究免参考重音转换（AC），其目标是在保持输入语音的语言内容和说话人身份的同时，将输入语音的重音修改为指定的目标重音，且在推理时不需要目标重音的参考语音。我们关注非平行训练设置，即不需要成对源重音和目标重音的语音数据。为了在这一设置下实现免参考的重音转换，我们提出了AccentGrad，一个基于扩散模型的重音转换框架，它可以在分布和表示两个层面显式控制重音特征。第一个关键思想是密度比引导，即将具有目标重音的语音样本视为正例，将具有非目标重音的语音样本视为负例。逆向扩散过程被引导向一个通过正负分布之间的密度比对整体数据分布加权所得到的分布。（摘要原文在此处截断）",
+    "tldr": "提出AccentGrad，一种无需目标重音参考语音的扩散模型重音转换框架，通过密度比引导和语音嵌入转换在分布与表示两个层面实现非平行训练下的重音控制。"
 }

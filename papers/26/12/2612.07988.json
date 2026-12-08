@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.07988",
     "context": "Title: Robust Interpretable Learning via a Single Optimal Classification Tree Trained Across Bagged Samples\nAbstract: arXiv:2612.07988v1 Announce Type: new  Abstract: Decision trees are among the most interpretable classifiers, offering transparent reasoning that practitioners can explain. Classical methods such as CART construct trees by greedily selecting splits one node at a time without considering how each split affects further splits down the tree. Optimal Classification Trees (OCT) address this by formulating tree construction as a mixed-integer optimization (MIO) problem that jointly optimizes all splits simultaneously. Despite achieving global optimality over the training sample, OCT is trained on a single realization of the data and minimizes loss on that sample alone, which may not reflect the loss on out-of-sample data. This paper introduces the Optimal Classification Tree with Bagging (OCT-B), a MIO formulation that incorporates bootstrap aggregation directly into the training objective of a single, interpretable decision tree. Rather than minimizing misclassification on one training samp",
     "path": "papers/26/12/2612.07988.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1267,
+    "translated_title": "通过在多个Bagged样本上训练单一最优分类树实现鲁棒可解释学习",
+    "translated_abstract": "决策树是最具可解释性的分类器之一，能够提供从业者可以解释的透明推理过程。诸如CART等经典方法通过在每个节点上贪心地逐一选择分裂点来构建树，而不考虑每个分裂如何影响树中更深层的分裂。最优分类树（OCT）通过将树的构建表述为一个混合整数优化（MIO）问题来解决这一缺陷，从而同时联合优化所有分裂点。尽管OCT在训练样本上达到了全局最优，但它是在数据的单一实现上训练的，仅最小化该样本上的损失，这可能无法反映模型在样本外数据上的损失。本文提出了带Bagging的最优分类树（OCT-B），这是一种将自助聚合（bootstrap aggregation）直接融入单个可解释决策树训练目标的混合整数优化公式。该方法不再仅仅在单一训练样本上最小化误分类……",
+    "tldr": "本文提出OCT-B方法，将自助聚合直接融入单个可解释决策树的混合整数优化训练目标中，从而提升最优分类树在样本外数据上的鲁棒泛化能力。",
+    "en_tdlr": "This paper proposes OCT-B, a mixed-integer optimization formulation that incorporates bootstrap aggregation directly into the training objective of a single interpretable optimal classification tree, thereby improving out-of-sample robustness."
 }

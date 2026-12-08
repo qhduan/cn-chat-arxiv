@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.08020",
     "context": "Title: The Competitive Advantage of Tax Planning\nAbstract: arXiv:2612.08020v1 Announce Type: new  Abstract: Does corporate tax planning create a substantial competitive advantage, as many believe? This paper examines the advantage's existence, magnitude, and persistence. I find that corporate tax planning innovations, proxied by net decreases in effective tax rates, do contribute to excess shareholder returns (returns above the cost of capital), indicating that the advantage exists. However, the absolute magnitude of these excess returns is modest, far smaller than the nominal tax savings. Compared with other indicators of successful business strategies, tax planning innovations have smaller factor loadings and account for less variation in excess returns. Sales growth alone explains more than seven times as much of the variation in excess returns as tax planning does. Even reductions in interest expense, an indicator of capital restructuring that prior research finds difficult to achieve, outperform tax planning. Nor does the advantage persis",
     "path": "papers/26/12/2612.08020.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 598,
+    "translated_title": "税务筹划的竞争优势",
+    "translated_abstract": "企业税务筹划是否如许多人认为的那样能创造实质性的竞争优势？本文考察了这种优势的存在性、大小和持续性。我发现，以实际税率净下降为代表的企业税务筹划创新确实能带来超额股东回报（高于资本成本的回报），这表明这种优势是存在的。然而，这些超额回报的绝对幅度较小，远低于名义节税额。与其他成功商业战略的指标相比，税务筹划创新的因素载荷较小，对超额回报变化的解释力也较弱。仅销售增长一项对超额回报变化的解释力就是税务筹划的七倍以上。即使是利息支出的减少——此前研究发现资本重组难以实现的一个指标——其表现也优于税务筹划。而且这种优势并不具有持续性。",
+    "tldr": "本文研究发现企业税务筹划虽能带来一定的超额股东回报，但其幅度远小于名义节税额，解释力低于销售增长等其他商业策略指标，且优势不具有持续性。",
+    "en_tdlr": "This paper finds that while corporate tax planning does generate some excess shareholder returns, its magnitude is far smaller than nominal tax savings, its explanatory power is lower than other business strategy indicators like sales growth, and the advantage does not persist."
 }

@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.08264",
     "context": "Title: Evaluating language agents on exact restatements of structural optimization benchmarks\nAbstract: arXiv:2612.08264v1 Announce Type: cross  Abstract: A language agent can report plausible compliance for a design that puts material in the wrong place. We asked whether success on a named benchmark carries over when its statement changes. We tested five models with a supplied solver library on 13 structural optimization benchmarks. The restatements changed coordinates, units or array order and omitted the benchmark names while keeping the mechanics fixed. We checked returned designs in the requested order and compared each successful finite-element evaluation with a separate reference solve. All five models received \"no drop detected at this size\" in the original study, where 288 of 301 included sessions passed, and in the registered replication. The smallest drop the original tests could declare ranged from 27 to 44 percentage points. Assuming independent sessions, upper limits on drops in the replication's session pass rates ranged from 4.6 to 18.0 percentage points. A registered con",
     "path": "papers/26/12/2612.08264.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 728,
+    "translated_title": "在结构优化基准的精确重述上评估语言智能体",
+    "translated_abstract": "一个语言智能体可能会为一个把材料放错位置的设计报告看似合理的合规结果。我们探究了在基准问题的表述发生改变时，在某个具名基准上的成功表现是否仍然成立。我们在13个结构优化基准上测试了五个配备求解器库的模型。这些重述改变了坐标、单位或数组顺序，并省略了基准名称，同时保持力学问题本身不变。我们按请求的顺序检查返回的设计，并将每次成功的有限元评估与独立的参考求解进行比较。在原始研究中，全部五个模型均获得“在该规模下未检测到性能下降”的结论，其中301个纳入会话中有288个通过；在预先注册的重复实验中亦是如此。原始测试所能声明的最小下降幅度介于27至44个百分点之间。假设各会话相互独立，重复实验中会话通过率下降的上限介于4.6至18.0个百分点之间。一项预先注册的（后文截断）",
+    "tldr": "研究通过对13个结构优化基准进行改变坐标、单位和数组顺序等表述重述，测试五个语言智能体发现其在原始具名基准上的高通过率并不能可靠证明对问题实质的真正理解。",
+    "en_tdlr": "By restating 13 structural optimization benchmarks with altered coordinates, units, and array order, this study tests five language agents and finds that their high pass rates on the original named benchmarks do not reliably demonstrate genuine understanding of the underlying mechanics."
 }

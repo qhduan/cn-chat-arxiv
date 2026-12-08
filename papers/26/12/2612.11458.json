@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.11458",
     "context": "Title: ACUC-FM: Anchored Contextual UtilityCalibrated Flow Matching for Multi-Agent Interactive Trajectory Prediction\nAbstract: arXiv:2612.11458v1 Announce Type: new  Abstract: Human-robot interaction and collective behavior understanding draw on multi-agent trajectory prediction in applications such as robot navigation among pedestrians and sports motion analysis. To capture uncertainty in motion prediction, flow matching offers a generative framework for modeling multiple plausible trajectories conditioned on interaction context. However, a key limitation remains: existing models mainly minimize the overall prediction error without explicitly assessing whether neighboring-agent context reduces or increases the task error, leaving beneficial and harmful contextual effects neither distinguished nor constrained. To address this limitation, we propose ACUC-FM, an anchored contextual utility calibration framework for context-conditioned flow matching in multi-agent trajectory prediction. Keeping the base condition fixed, ACUC-FM constructs paired factual and counterfactual predictions at matched flow states and ti",
     "path": "papers/26/12/2612.11458.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 647,
+    "translated_title": "ACUC-FM：面向多智能体交互轨迹预测的锚定上下文效用校准流匹配",
+    "translated_abstract": "在机器人在行人中导航以及体育动作分析等应用中，人机交互与集体行为理解依赖于多智能体轨迹预测。为了捕捉运动预测中的不确定性，流匹配提供了一个生成式框架，可用于基于交互上下文建模多条合理轨迹。然而，一个关键局限仍然存在：现有模型主要最小化整体预测误差，而没有显式评估邻近智能体的上下文是降低还是增加了任务误差，导致有益和有害的上下文效应既未被区分也未被约束。为解决这一局限，我们提出ACUC-FM，一个面向多智能体轨迹预测中上下文条件流匹配的锚定上下文效用校准框架。在保持基础条件不变的情况下，ACUC-FM在匹配的流状态和时间步构建成对的事实性与反事实预测，并……",
+    "tldr": "提出ACUC-FM框架，通过事实性-反事实配对预测来校准上下文效用，区分并约束邻近智能体对多智能体轨迹预测的有益与有害影响。",
+    "en_tdlr": "ACUC-FM introduces an anchored contextual utility calibration framework that uses paired factual and counterfactual predictions to distinguish and constrain beneficial versus harmful neighboring-agent context in multi-agent interactive trajectory prediction."
 }

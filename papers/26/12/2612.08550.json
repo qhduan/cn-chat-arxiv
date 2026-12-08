@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.08550",
     "context": "Title: FinAuditor: A Proactive Traceable Auditor for Assessing Financial Decision Credibility and Report Quality\nAbstract: arXiv:2612.08550v1 Announce Type: new  Abstract: LLM-as-a-Judge is widely used for financial report assessment, but it often lacks proactive evidence seeking and traceable decision-making. We introduce FinAuditor, an agentic auditor that reframes financial report assessment as a proactive, tool-augmented process verification, rather than passive text scoring, with structured trails for evidence retrieved or computed during verification. Given an investment report, it employs a reasoning loop over three tool interfaces: semantic search over earnings-call transcripts, a sandboxed code interpreter for historical-price analysis, and web search for supplementary external context. It produces structured verdicts indicating whether each recommendation is evidence-grounded, along with rubric-based quality scores across five dimensions. We conduct a systematic evaluation on the Earnings2Insights benchmark across five LLM backbones. For all five, FinAuditor yields a higher Spearman correlation w",
     "path": "papers/26/12/2612.08550.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 696,
+    "translated_title": "FinAuditor：一个用于评估财务决策可信度与报告质量的主动式可追溯审计器",
+    "translated_abstract": "“LLM即裁判”（LLM-as-a-Judge）被广泛应用于财务报告评估，但它通常缺乏主动的证据搜寻和可追溯的决策过程。我们提出了FinAuditor，这是一个智能体式（agentic）审计器，它将财务报告评估重新定义为一个主动的、工具增强的过程验证，而非被动的文本评分，并为验证过程中检索或计算的证据提供结构化的追踪记录。给定一份投资报告，它通过在三种工具接口上进行推理循环来工作：对财报电话会议记录进行语义搜索、使用沙盒代码解释器进行历史价格分析，以及通过网络搜索获取补充性外部背景信息。它会产出结构化的判定结果，指明每一条建议是否有证据支撑，并基于评分规则（rubric）在五个维度上给出质量评分。我们在Earnings2Insights基准上，对五种LLM骨干模型进行了系统性评估。对于所有五种模型，FinAuditor都取得了更高的Spearman相关系数……",
+    "tldr": "FinAuditor将财务报告评估从被动的文本评分转变为主动的、工具增强的过程验证，通过可追溯的证据链显著提升了评估投资报告质量的准确性。",
+    "en_tdlr": "FinAuditor transforms financial report assessment from passive text scoring into proactive, tool-augmented process verification with traceable evidence trails, significantly improving the accuracy of evaluating investment report quality."
 }

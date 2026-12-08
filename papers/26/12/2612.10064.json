@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.10064",
     "context": "Title: Why centroids starve: the averaging bias behind dead-cluster revival in moving-average k-means\nAbstract: arXiv:2612.10064v1 Announce Type: new  Abstract: On embedding benchmarks, e-means reaches the loss of 25 Lloyd iterations in under three passes, but relies on dead-cluster revival: mini-batch $k$-means with exponential averaging can leave centroids with few assigned points on fixed data. We study a feedback mechanism behind this starvation. For independent observations and fixed weights, a centroid of effective size $m$ inflates expected squared distances to new rows by $\\mathrm{tr}(\\Sigma)/m$, where $\\Sigma$ is the covariance. With forgetting, a stationary approximation links effective sample size to occupancy. Poorly averaged centroids can then lose further assignments when memory is short relative to effective dimension. Without revival, 13.6, 28.7 and 36.5% of 16,384 centroids end starved (below 5% of mean cluster size) on SIFT1M, DEEP1M and SPACEV-1M, versus under 0.5% for Lloyd. Weighting distances by Hartigan's factor $m/(m+1)$ cancels this effect when averaging over independent",
     "path": "papers/26/12/2612.10064.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 786,
+    "translated_title": "质心为何“饥饿”：移动平均 k-means 中死簇复活背后的平均偏差",
+    "translated_abstract": "在嵌入基准测试中，e-means 不到三轮遍历就能达到 Lloyd 算法 25 次迭代的损失水平，但其依赖于死簇复活机制：在固定数据上使用指数平均的小批量 k-means 可能导致某些质心分配到的点极少。我们研究了这种“饥饿”现象背后的反馈机制。对于独立观测和固定权重，有效大小为 m 的质心会使到新数据行的期望平方距离膨胀 tr(Σ)/m，其中 Σ 是协方差。在引入遗忘机制时，通过平稳近似可将有效样本量与簇占用率联系起来。当记忆长度相对于有效维度较短时，平均不足的质心可能进一步失去分配。如果没有复活机制，在 SIFT1M、DEEP1M 和 SPACEV-1M 上，16,384 个质心中分别有 13.6%、28.7% 和 36.5% 最终陷入饥饿状态（低于平均簇大小的 5%），而 Lloyd 算法的这一比例不足 0.5%。用 Hartigan 因子 m/(m+1) 对距离加权，在独立观测上取平均时可以消除这一效应。",
+    "tldr": "该论文揭示了移动平均 k-means 中质心“饥饿”现象源于指数平均导致的距离膨胀偏差，并提出用 Hartigan 因子加权来消除该偏差，从而减少对死簇复活机制的依赖。",
+    "en_tdlr": "This paper identifies an averaging bias that inflates distances and starves centroids in moving-average k-means, showing that Hartigan's distance weighting cancels the effect and reduces reliance on dead-cluster revival."
 }

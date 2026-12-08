@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.08439",
     "context": "Title: The statistics of an abstaining seizure advisory system: chance levels and a Monte Carlo test for false reassurance\nAbstract: arXiv:2612.08439v1 Announce Type: new  Abstract: Objective: A seizure advisory shows high risk (a warning), low risk or, if it abstains, unknown. Patients act on \"low risk\", yet only warning sensitivity has a chance level. Methods: Each lead seizure (none ended in the hour before) is classified by the advisory's state 5 min before onset. The reassurance improvement over chance (RIoC) is the share of time in low risk minus the share of seizures beginning there; a Monte Carlo test shifts each patient's advisory circularly against the seizure times. Advisories differing only in when they abstain were applied to 22 CHB-MIT cases (scalp electroencephalography, EEG; 66 test lead seizures), the main analysis pre-specified. Results: With simulated advisories independent of the seizures, type-I error was 2.1-3.2%. On CHB-MIT, in warning 54% of the time, warned seizures exceeded chance by 0.18 (0.21 by Snyder's pre-specified level; p = 0.002) and RIoC was +0.19 to +0.21 (p = 0.001). The rest is ",
     "path": "papers/26/12/2612.08439.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 809,
+    "translated_title": "弃权式癫痫发作咨询系统的统计特性：机会水平与虚假安心的蒙特卡洛检验",
+    "translated_abstract": "目的：癫痫发作咨询系统显示高风险（警告）、低风险，或在弃权时显示未知。患者会依据“低风险”采取行动，然而只有警告灵敏度存在机会水平。方法：每次先导发作（前一小时无其他发作结束）根据咨询系统在发作前5分钟的状态进行分类。“安心改善超过机会水平”（RIoC）定义为处于低风险状态的时间占比减去在该状态下开始的发作占比；蒙特卡洛检验将每位患者的咨询状态相对于发作时间进行循环置换。仅弃权时机不同的咨询系统被应用于22个CHB-MIT病例（头皮脑电图EEG；66次测试先导发作），主分析为预先设定。结果：在与发作无关的模拟咨询系统中，I型错误率为2.1–3.2%。在CHB-MIT上，警告时间为54%的情况下，被警告的发作超过机会水平0.18（按Snyder预先设定的水平为0.21；p = 0.002），RIoC为+0.19至+0.21（p = 0.001）。其余部分……",
+    "tldr": "本文为弃权式癫痫发作咨询系统提出了评估“低风险”提示可信度的新指标RIoC及相应的蒙特卡洛检验方法，并在CHB-MIT数据上验证了其统计有效性与实用价值。",
+    "en_tdlr": "This paper introduces the Reassurance Improvement over Chance (RIoC) metric and a Monte Carlo test to statistically evaluate the reliability of \"low risk\" outputs from abstaining seizure advisory systems, validated on CHB-MIT data."
 }

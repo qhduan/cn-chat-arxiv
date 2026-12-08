@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.08405",
     "context": "Title: An Agentic Artificial Intelligence Workflow for Traceable Engineering Simulation Planning and Preparation\nAbstract: arXiv:2612.08405v1 Announce Type: new  Abstract: Engineering simulation requires decisions about what to assess before numerical models can be built. This study presents an agentic artificial intelligence workflow that converts mechanical-assembly context into reviewable simulation-planning records. Its contribution is an integrated architecture combining task-conditioned retrieval, linked scenario and requirement records, and separate decisions about simulation eligibility and available-solver support. Eligible requirements lacking tool support can be passed to an Alternative Analysis Planner stage. A prototype implements the workflow as an Autodesk Fusion add-in. We studied a citrus juicer and a robotic gripper (50 trials per product and model). Fixing scenarios reduced reviewed requirement-family counts by 27.3-60.0%. On the gripper, GPT-4o's coverage rose from 1.42 to 9.04 of 16 reference requirements per trial (other models with fixed scenarios: 11.02-11.16). A model with lower en",
     "path": "papers/26/12/2612.08405.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 742,
+    "translated_title": "一种用于可追溯工程仿真规划与准备的多智能体人工智能工作流",
+    "translated_abstract": "工程仿真在构建数值模型之前，需要先对评估内容做出决策。本研究提出了一种智能体式人工智能工作流，可将机械装配的上下文信息转化为可供审阅的仿真规划记录。其贡献在于一种集成架构，该架构结合了任务条件化检索、相互关联的场景与需求记录，以及对仿真适用性和可用求解器支持的分离决策。对于缺乏工具支持的适用需求，可以传递到“备选方案分析规划器”阶段。一个原型将该工作流实现为Autodesk Fusion插件。研究人员以一个柑橘榨汁机和一个机器人夹爪为对象进行了研究（每个产品和模型各进行50次试验）。固定场景使审阅的需求族数量减少了27.3%-60.0%。在夹爪案例中，GPT-4o的覆盖率从每次试验1.42（共16项参考需求）提升至9.04（其他模型在固定场景下为11.02-11.16）。[摘要在此处截断]",
+    "tldr": "本文提出一种智能体式AI工作流，通过任务条件化检索、场景与需求关联记录及仿真适用性决策，将机械装配上下文转化为可追溯、可审阅的仿真规划记录，显著提升了需求覆盖率并减少审阅工作量。",
+    "en_tdlr": "This paper presents an agentic AI workflow that converts mechanical-assembly context into traceable, reviewable simulation-planning records through task-conditioned retrieval, linked scenario-requirement records, and separate eligibility decisions, substantially improving requirement coverage and reducing review effort."
 }

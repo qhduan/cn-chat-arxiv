@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2604.17708",
     "context": "Title: Co-Evolving Agent Architectures and Interpretable Reasoning for Automated Optimization\nAbstract: arXiv:2604.17708v3 Announce Type: replace  Abstract: Automating operations research (OR) with large language models (LLMs) remains limited by hand-crafted reasoning--execution workflows. Complex OR tasks require adaptive coordination among problem interpretation, mathematical formulation, solver selection, code generation, and iterative debugging. To address this limitation, we propose the evolutionary operations research agent (EvoOR-Agent), a co-evolutionary framework for automated optimization. EvoOR-Agent represents agent workflows as executable paths in activity-on-edge (AOE)-style networks, making workflow topology, execution dependencies, and alternative reasoning paths explicit. It maintains a shared architecture graph and evolves a population of reasoning individuals through graph-mediated path-conditioned recombination, multigranularity semantic mutation, and elitist population update. Candidate structures and fitness feedback also update the graph, so evolution changes both ",
     "path": "papers/26/04/2604.17708.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 678,
+    "translated_title": "面向自动化优化的协同进化智能体架构与可解释推理",
+    "translated_abstract": "利用大语言模型（LLM）自动化运筹学（OR）研究仍然受限于手工设计的“推理—执行”工作流。复杂的运筹学任务需要在问题理解、数学建模、求解器选择、代码生成和迭代调试之间进行自适应协调。为解决这一局限，我们提出了进化运筹学智能体，这是一个用于自动化优化的协同进化框架。EvoOR-Agent 将智能体工作流表示为“边活动”（AOE）式网络中的可执行路径，使工作流拓扑、执行依赖关系和备选推理路径显式化。它维护一个共享的架构图，并通过图介导的路径条件重组、多粒度语义变异和精英种群更新来进化推理个体种群。候选结构和适应度反馈同时也会更新该架构图，因此进化过程会同时改变（智能体的架构与推理行为）。",
+    "tldr": "提出了协同进化框架 EvoOR-Agent，将智能体工作流表示为 AOE 网络中的可执行路径，通过图介导的重组、语义变异和精英更新，使智能体架构与可解释推理协同进化，实现运筹学优化的自动化。",
+    "en_tdlr": "EvoOR-Agent is a co-evolutionary framework that represents agent workflows as executable paths in AOE-style networks, evolving both agent architectures and interpretable reasoning through graph-mediated recombination, semantic mutation, and elitist updates to automate operations research optimization."
 }

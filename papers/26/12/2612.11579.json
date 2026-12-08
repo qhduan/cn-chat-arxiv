@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.11579",
     "context": "Title: Reusable self-supervised multimodal foundation model for clinical prediction across hospital decision points\nAbstract: arXiv:2612.11579v1 Announce Type: new  Abstract: Clinical prediction models often rely on information from the current encounter and may not fully use the longitudinal patient record. We investigated whether self-supervised representations of patient history could provide reusable predictive information at three inpatient decision points: hospital admission, intensive care unit (ICU) admission, and hospital discharge. In this retrospective study, we analyzed 546,028 hospital admissions from 223,452 patients using MIMIC-IV and MIMIC-CXR. We pretrained two main Transformer encoders without outcome labels using a masked-token objective: (1) Codes-only, which included diagnoses, procedures, medications, and ICU procedure events; and (3) Multimodal, which additionally included laboratory measurements, chest radiographs, and their associated reports. Across 21 prediction tasks, we compared models combining the frozen history representations with decision-specific reference variables. Mean AU",
     "path": "papers/26/12/2612.11579.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 712,
+    "translated_title": "可复用的自监督多模态基础模型用于覆盖医院多个决策点的临床预测",
+    "translated_abstract": "临床预测模型通常依赖当前就诊时的信息，可能无法充分利用患者的纵向病历记录。我们研究了患者病史的自监督表征是否能在三个住院决策点（入院、重症监护室（ICU）入院和出院）提供可复用的预测信息。在这项回顾性研究中，我们基于 MIMIC-IV 和 MIMIC-CXR 数据集分析了 223,452 名患者的 546,028 次住院记录。我们使用掩码标记（masked-token）目标在不使用结局标签的情况下预训练了两个主要的 Transformer 编码器：(1) 仅编码（Codes-only）模型，包含诊断、手术操作、药物和 ICU 操作事件；(2) 多模态（Multimodal）模型，在此基础上还包含实验室检验结果、胸部X光片及其相关报告。我们在 21 个预测任务上，比较了将冻结的病史表征与决策特定参考变量相结合的各模型的平均 AU（原文摘要在此处中断）。",
+    "tldr": "该研究利用无标签的自监督预训练构建了可复用的患者病史多模态表征，在入院、ICU 入院和出院三个决策点的 21 项临床预测任务中均提供了有效的预测信息。",
+    "en_tdlr": "Self-supervised pretraining of longitudinal patient records yields reusable frozen representations that improve clinical prediction across 21 tasks at three in-hospital decision points (admission, ICU admission, and discharge)."
 }

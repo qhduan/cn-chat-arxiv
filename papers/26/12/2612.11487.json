@@ -4,9 +4,8 @@
     "link": "https://arxiv.org/abs/2612.11487",
     "context": "Title: Useful to Me, Harmful to Society: Young Adults' LLM Use, Purpose Repertoires, and Assessments of Societal Impact\nAbstract: arXiv:2612.11487v1 Announce Type: cross  Abstract: Large language models (LLMs) have become embedded in young adults' academic, professional, and personal lives, yet using these systems does not necessarily mean endorsing their broader impact on society. We conducted a cross-sectional, mixed-methods survey of 357 U.S.-based young adults (ages 18-26) to characterize their self-reported use across intensity, breadth of access, and purpose to examine how these characteristics relate to their perceptions of LLMs' impact on society. Of the 357 participants, 231 reported using LLMs. An exploratory factor analysis suggested two broad purpose dimensions: task-oriented use and personal-oriented use. Nearly half of all LLM users reported purposes spanning both dimensions, indicating that task- and personal-oriented uses commonly coexist. LLM users evaluated LLMs' impact on society more favorably than non-users, although 45% of users still rated LLMs as harmful to society. Among LLM users, societ",
     "path": "papers/26/12/2612.11487.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 737,
+    "translated_title": "对我有用，对社会有害：年轻成年人的LLM使用、目的类型及其对社会影响的评估",
+    "translated_abstract": "大语言模型（LLM）已深深嵌入年轻成年人的学术、职业和个人生活之中，但使用这些系统并不意味着认可其对社会产生的更广泛影响。我们对357名美国年轻成年人（18-26岁）进行了一项横断面混合方法调查，以刻画他们在使用强度、使用途径广度以及使用目的方面的自我报告情况，并考察这些特征与其对LLM社会影响认知之间的关系。在357名参与者中，23人报告使用过LLM……（注：原文为231名，即231名报告使用LLM）。探索性因子分析显示存在两大目的维度：任务导向型使用和个人导向型使用。近一半的LLM用户报告的使用目的同时涵盖这两个维度，表明任务导向型和个人导向型使用往往并存。LLM用户对LLM社会影响的评价比非用户更为积极，但仍有45%的用户认为LLM对社会有害。在LLM用户中，社会……",
+    "tldr": "该研究发现年轻成年人的LLM使用可分为任务导向和个人导向两大目的维度且常并存，用户虽比非用户更认可LLM的社会价值，但仍有近半数用户认为LLM对社会有害。"
 }

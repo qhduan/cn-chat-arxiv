@@ -4,9 +4,8 @@
     "link": "https://arxiv.org/abs/2612.08412",
     "context": "Title: Generative AI for Glucose Level Prediction Using Wearable Devices\nAbstract: arXiv:2612.08412v1 Announce Type: new  Abstract: Reliable continuous glucose monitoring is crucial for diabetes management, yet current invasive techniques hinder patient adherence and quality of life. This research explores the application of generative artificial intelligence models for non-invasive blood glucose prediction using data from wearable devices, thereby reducing patients' discomfort and complications. We benchmarked several machine learning models, including discriminative models (XGBoost) and generative models (variational autoencoders, sequence-to-sequence models), for signal-to-glucose translation, alongside time-series forecasting approaches such as autoregressive integrated moving average (ARIMA), exponential smoothing (ETS), and LSTM models for forecasting future glucose trajectories. Analyses were conducted on the BIG IDEAs Lab dataset comprising 16 participants, using leave-one-person-out cross-validation and personalized modeling strategies. In low-data personali",
     "path": "papers/26/12/2612.08412.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 629,
+    "translated_title": "基于可穿戴设备的生成式人工智能血糖水平预测",
+    "translated_abstract": "可靠的连续血糖监测对糖尿病管理至关重要，然而目前的有创检测技术影响了患者的依从性和生活质量。本研究探索了利用生成式人工智能模型，基于可穿戴设备数据进行无创血糖预测，从而减少患者的不适和并发症。我们对多种机器学习模型进行了基准测试，包括判别模型（XGBoost）和生成模型（变分自编码器、序列到序列模型），用于信号到血糖的转换，同时还采用了时间序列预测方法（如自回归积分滑动平均模型ARIMA、指数平滑模型ETS和LSTM模型）来预测未来的血糖变化轨迹。分析基于BIG IDEAs Lab数据集（包含16名参与者），采用留一人交叉验证和个性化建模策略进行低数据量个性化场景下的研究。",
+    "tldr": "本研究利用生成式人工智能模型结合可穿戴设备数据实现无创血糖预测，在16人数据集上通过留一人交叉验证比较了多种判别模型、生成模型和时间序列预测方法的表现。"
 }

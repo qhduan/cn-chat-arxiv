@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2604.00178",
     "context": "Title: Stratified adaptive sampling for derivative-free stochastic trust-region optimization\nAbstract: arXiv:2604.00178v2 Announce Type: replace-cross  Abstract: There is emerging evidence that trust-region (TR) algorithms are very effective at solving derivative-free nonconvex stochastic optimization problems in which the objective function is a Monte Carlo (MC) estimate. A recent strand of methodologies adaptively adjusts the sample size of the MC estimates by keeping the estimation error below a measure of stationarity induced from the TR radius. In this work we explore stratified adaptive sampling strategies to equip the TR framework with accurate estimates of the objective function, thus optimizing the required number of MC samples to reach a given \\emph{$\\epsilon$-accuracy} of the solution. For a $q$-dimensional random input, when the sampled objective is a Lipschitz function of the stratified uniform variates, we prove that stratification lowers the almost sure sample complexity bound from $\\tilde{\\mathcal{O}}(\\epsilon^{-6})$ to $\\tilde{\\mathcal{O}}(\\epsilon^{-(6q+4)/(q+2)})$, th",
     "path": "papers/26/04/2604.00178.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 706,
+    "translated_title": "分层自适应采样用于无导数随机信赖域优化",
+    "translated_abstract": "越来越多的证据表明，信赖域（TR）算法在求解目标函数为蒙特卡洛（MC）估计的无导数非凸随机优化问题时非常有效。最近的一类方法通过将估计误差控制在由信赖域半径导出的平稳性度量以下，来自适应地调整MC估计的样本量。在本工作中，我们探索了分层自适应采样策略，为TR框架提供精确的目标函数估计，从而优化达到给定ε-精度解所需的MC样本数量。对于一个q维随机输入，当采样的目标函数是分层均匀随机变量的Lipschitz函数时，我们证明了分层将几乎必然样本复杂度界从\\tilde{\\mathcal{O}}(\\epsilon^{-6})降低到\\tilde{\\mathcal{O}}(\\epsilon^{-(6q+4)/(q+2)})。",
+    "tldr": "本文提出将分层自适应采样引入信赖域框架，在目标函数为蒙特卡洛估计的无导数非凸随机优化中，证明了分层可将几乎必然样本复杂度从O(ε^{-6})显著降低至O(ε^{-(6q+4)/(q+2)})。",
+    "en_tdlr": "This paper introduces stratified adaptive sampling into the trust-region framework for derivative-free nonconvex stochastic optimization, proving that stratification reduces the almost sure sample complexity from O(ε^{-6}) to O(ε^{-(6q+4)/(q+2)})."
 }

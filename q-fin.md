@@ -10,51 +10,59 @@
 | [^6] | [Whose Threshold? Ambiguity Aversion, Medical Testing, and Preventive Care under Health Insurance](https://arxiv.org/abs/2612.10970) | 该论文证明，当患者对疗效存在模糊厌恶时，医学检测的价值仅由在模糊调整治疗阈值处评估的检测净收益（决策曲线分析框架）决定，因此模糊厌恶的患者需要更严格的阳性判定标准并偏好特异性更强的检测。 |
 | [^7] | [Optimal Dynamic Prevention in the Classical Risk Model](https://arxiv.org/abs/2612.10829) | 本文在经典Cramér-Lundberg风险模型中创新性地引入了可动态调整的预防控制策略，证明了最小化最终破产概率的最优策略为反馈型且相应HJB方程存在唯一解，并在预防仅影响索赔频率时给出与最优静态水平一致的显式常数策略。 |
 | [^8] | [Beyond the Final IC: Recording and Benchmarking the Process of LLM Alpha Mining with QBX](https://arxiv.org/abs/2612.10760) | 该论文提出QBX类型化研究API，首次将LLM alpha挖掘的全过程（尝试、失败、成本、选择机制等）记录为可验证的内容寻址记录，并构建了涵盖过程、完整性和结果三组共十一项指标的基准测试，突破了以往仅评估最终信号质量的局限。 |
-| [^9] | [Cost-aware inventory control in RFQ markets](https://arxiv.org/abs/2612.10372) | 该论文提出了一种自融资的库存干预框架，将库存视为受控随机游走并通过延续价值评估部分交易所重置，在严格控制的对比实验中证明该重置策略相比传统基于基差的区间控制器能显著提升RFQ市场的平均盈亏。 |
-| [^10] | [A High-Order Compact ADI--IMEX Penalty Method for American Put Option Pricing under the Bates Stochastic Volatility Jump-Diffusion Model](https://arxiv.org/abs/2612.10106) | 该论文提出了一种结合四阶紧致有限差分、Douglas型ADI分裂和Moreau-Yosida惩罚技术的高阶紧致ADI-IMEX惩罚方法，用于Bates随机波动率跳扩散模型下美式看跌期权的高效定价，并给出了条件ε-收敛性的理论证明。 |
-| [^11] | [Spectral pricing of Parisian options under piecewise-constant local volatility](https://arxiv.org/abs/2612.09863) | 本文针对分段常数局部波动率下的累计型与连续型欧式巴黎人期权，提出基于占用时间傅里叶变换与多区域切比雪夫近似的谱方法，将定价化归为带状一维系统或适定的标量Volterra方程，并给出理论分析与高精度数值格式。 |
-| [^12] | [One Order, One Vote: How GRPO's Reward Normalization Reweights an Execution Desk, Measured Exactly](https://arxiv.org/abs/2612.09851) | 本文在Almgren-Chriss最优执行模型中精确证明：GRPO的奖励标准化使其更新对订单成本规模不敏感，相当于给每个订单“一单一票”的逆波动率加权，从而使风险调整后的执行成本比最优水平最多高出12.7%。 |
-| [^13] | [Decoding Collaboration: An Open-Source Tool for Identifying Contributing Members in Student Groups](https://arxiv.org/abs/2612.09753) | 本文提出了一个开源的定量框架与网络工具，通过基于蒙特卡洛置换的排序检验，帮助教育工作者在其特定课堂环境中识别哪些小组成员对小组评估结果有实际贡献。 |
-| [^14] | [Option Pricing and Market Calibration of Merton-Garman Stochastic Volatility via Feynman Path Integrals and Neural Surrogates](https://arxiv.org/abs/2612.09638) | 该论文提出一种融合费曼路径积分与神经网络代理的混合方法，在Merton-Garman随机波动率模型下实现期权定价3.7至15倍的加速并降低约50%内存占用，同时利用神经代理加速市场校准。 |
-| [^15] | [Does world economic growth add wealth? A ledger of the market, nature, the future and knowledge](https://arxiv.org/abs/2612.09593) | 该论文构建了一个逐年记录市场投资、自然消耗、气候损害与知识价值的“世界账本”，发现在中心社会碳成本下市场投资几乎被自然消耗与气候损害完全抵消，表明经济增长未必真正为世界增加财富。 |
-| [^16] | [Structural Attention and Sentiment](https://arxiv.org/abs/2612.09376) | 该研究基于股吧与雪球5亿多条帖子，将投资者关注度与情绪分解为特征解释与残差成分，发现公司特征能解释大量关注度变化却几乎无法解释情绪变化，而特征解释的情绪对未来股票收益具有强预测能力（股吧上为负、雪球上为正），特征解释的关注度则几乎没有增量预测价值。 |
-| [^17] | [Climate Leadership and Policy Diffusion in a Trade-Mediated Network Game](https://arxiv.org/abs/2612.09164) | 该论文构建了一个融合国内减排成本、全球气候损害和贸易中介政策错位成本的异质性网络博弈模型，刻画了减排努力成为策略互补的条件并证明均衡唯一性，进而提出两阶段公开承诺机制，使领导国可通过引导追随者加大减排而实现自身获益。 |
-| [^18] | [What Would a Specification Have Caught? An Empirical Census of Degenerate-State Defects in a Quant Library](https://arxiv.org/abs/2612.08991) | 该论文通过对QuantLib量化金融库2016-2026年间1,821个已合并拉取请求的回顾性普查，发现偏差最小批次中约29.4%的真实行为影响类缺陷本可以被一份涵盖域完备性、参数退化一致性界限、模型无关界限和单调性的规约优先属性清单提前捕获。 |
-| [^19] | [An ISO 23053:2023 inspired framework for analysing computational models and simulations related to economics](https://arxiv.org/abs/2612.08926) | 本研究基于ISO 23053:2023启发的框架分析了2025年JSTOR上经济学领域的科学文章，发现所研究的文献通过遵循标准实现了高度的可重复性和可比性。 |
-| [^20] | [Risk Budget Allocation: Does the Risk Metric Matter?](https://arxiv.org/abs/2612.08778) | 本文研究了在标准差、VaR、预期短缺和期望分位数等不同风险度量下的风险预算组合，证明分配稳定性是分配规则本身的内在属性，且组合构成对风险度量的选择仅有轻微依赖。 |
-| [^21] | [Can AI Reduce Risk in Anticipatory Medium-Term Quantitative Trading?](https://arxiv.org/abs/2612.08107) | 该论文提出了一个两阶段元标签框架，第一阶段利用可解释的事件构建方法识别潜在价格转折点附近的入场机会，第二阶段借助AI驱动方法对交易进行过滤，从而在保持决策透明的同时降低前瞻性中期量化交易的风险。 |
-| [^22] | [Actuarial Tail-Risk Analysis of Athena Autocalls: Pricing, Stochastic Lifetime and Extreme Capital-Loss Risk](https://arxiv.org/abs/2612.08100) | 本文提出在物理测度与等价鞅测度下联合设定的双尾截断帕累托随机波动率跳跃扩散模型，为雅典娜自动赎回型结构化票据建立了统一的定价与精算框架，用以刻画其提前赎回、随机存续期、条件性资本损失敞口以及极端尾部风险下的定价测度选择问题。 |
-| [^23] | [Access to Food Retail and Food Service across Japan's Municipalities](https://arxiv.org/abs/2612.08097) | 本文利用日本三期经济普查数据揭示，食品零售业比餐饮服务业在日本市町村层面空间上更加集聚，且两部门均通过扩大机构规模这一集约边际，大部分甚至完全抵消了行政面积缩小带来的机构数量下降。 |
-| [^24] | [Novel Physics-Inspired Trading Signals from OHLCV Data: Acceleration, Relative Rebound, Critical Slowing, Consensus, and Volume Propulsion](https://arxiv.org/abs/2612.08094) | 本文提出六种从OHLCV数据构造、借鉴物理概念的只做多交易规则，滚动前推回测显示其最大回撤中位数在日内各时间尺度上均比RSI基准低7.0至15.5个百分点，但收益率和夏普比率有所不及。 |
-| [^25] | [Young Workers and Generative-AI-Exposed Occupations: Evidence from the Current Population Survey, 2015-2026](https://arxiv.org/abs/2612.08082) | 本文首次利用公开的当期人口调查数据，通过预先设定的三重差分设计验证了2022年底以来22至25岁年轻劳动者在受生成式AI影响最大职业中的就业相对占比显著下降约9%，与工资记录数据的发现相一致，但同时揭示了该估计对对照组选择等四个限定条件的敏感性。 |
-| [^26] | [Profitability Persistence and Accounting Information in Chinese Firms](https://arxiv.org/abs/2612.08059) | 该研究发现中国上市公司的正ROE比负ROE具有显著更强的持续性，仅利用这一符号不对称性即可将预测误差降低0.517个ROE百分点，而额外会计比率带来的预测改进相对较小且依赖于ROE符号。 |
-| [^27] | [From 1965-2025 Barrels Outrun Mass-Based Energy Equivalents, But Both Keep Growing](https://arxiv.org/abs/2612.08032) | 世界石油产量以桶数和基于质量的能量当量两种口径均创新高，尽管每桶能量当量在下降，总产量仍保持增长。 |
-| [^28] | [Model Edge or Model Miscalibration? A Prospective Test on Polymarket Tennis](https://arxiv.org/abs/2612.08019) | 该研究通过前瞻性记录Polymarket网球市场的实时模型预测，首次将“模型优势”中的真实信息增量与模型自身的校准缺陷分离开来，发现市场本身校准良好、模型在价格形成后几乎没有增量价值，表面上的优势实为遗漏变量偏差，且不存在任何能显著盈利的跟随策略。 |
-| [^29] | [Salary Expectations in Academia: A Large-Scale Study of Gender Differences](https://arxiv.org/abs/2612.07997) | 这项基于超过一万名波兰学者、涵盖18个学科的大规模研究发现，学术界中的薪资期望性别差异远小于预期——女性的期望薪资与男性几乎持平，尽管男性在最高薪资期望群体中占比明显偏高。 |
-| [^30] | [BATTLE: Belief-Augmented Two-Timescale Learning Algorithm for General-Sum Stochastic Games and its Application in Algorithmic Collusion](https://arxiv.org/abs/2612.07868) | 提出仅需观测对手行为的信念增强双时间尺度学习算法BATTLE，可在温和条件下以高概率收敛到一般和随机博弈的ε-Nash均衡，并将其应用于算法合谋分析，揭示合谋的形成是有条件的而非普遍的。 |
-| [^31] | [(Convex) order restored: Gatheral conjecture in uncorrelated models](https://arxiv.org/abs/2612.07824) | 本文证明了在温和正则性条件下，非相关随机波动率模型中若局部波动率在每个到期日对所有缩放尺度均呈U形（等价于条件期望方差关于已实现方差非递减），则Gatheral猜想成立，并以Heston模型和已有反例加以说明。 |
-| [^32] | [The Consensus Trap: LLM-Driven Algorithmic Trading, Crowding, and Fragility in Digital Asset Markets](https://arxiv.org/abs/2612.05866) | 本文发现大语言模型驱动的算法交易在提升数字资产市场效率（缩小买卖价差、加速价格发现）的同时，因模型趋同导致的交易拥挤使日内闪崩尾部风险激增约48%，揭示了“共识陷阱”下的效率-脆弱性权衡。 |
-| [^33] | [From National Outcomes to Product-Level Indicators: Debiased Machine Learning with International Trade Data](https://arxiv.org/abs/2612.05850) | 提出了一种基于国际贸易数据的产品层面去偏机器学习方法（P-DML），可在控制高维混杂因素的前提下，从国家层面结果中分离出细粒度产品出口的贡献，并在碳排放验证中显著优于传统加权平均指标。 |
-| [^34] | [Factor loadings are linear in the rank](https://arxiv.org/abs/2612.04009) | 论文发现按特征排序线性构建因子组合的惯例实际上是一条经验规律——对美股大市值股票，无形状假设的约束主成分分析测得十四个特征中有九个（包括几乎所有最强特征）的因子载荷在排序上呈线性，并提出可由投资者不偏好特定分位数的排序行为来解释。 |
-| [^35] | [Observable-Augmented Martingale Optimal Transport for Robust Pricing and Hedging of Multi-Asset Exotics](https://arxiv.org/abs/2612.02887) | 该论文提出可观测变量增强的鞅最优传输（OA-MOT）框架，将静态交易的可观测变量纳入多资产奇异期权的稳健定价与对冲中，证明了增强对偶性以及最优鞅测度与最优可观测乘子的存在性。 |
-| [^36] | [Cleaning correlation matrices with external information: the Maximum Variance estimat](https://arxiv.org/abs/2611.30843) | 该论文提出了一种利用外部资产分组信息修正相关矩阵特征向量的最大方差估计量，它将因子模型参数从 n²/2 降至约 n 个，即使在观测数少于资产数时仍保持正定，并能显著减小与参考矩阵的偏差。 |
-| [^37] | [Risk sharing for background risk models with infinite mean](https://arxiv.org/abs/2611.27485) | 本文利用背景风险模型研究正相关的无限均值损失，证明在线性风险分担和条件均值风险分担下，风险分担可能在通常随机序的意义下反而增加风险，从而颠覆了风险分担总是有益的传统认知。 |
-| [^38] | [Trusted financial data for agentic commerce: A multi-agent framework for credit risk, fraud detection, and secure payment decisions](https://arxiv.org/abs/2611.18651) | 该论文提出了一个面向智能体商务的可信金融数据多智能体框架，通过融合预测风险建模、数据信任评估与可解释AI，将风险信号转化为可解释的批准、审查和拒绝决策，并在信用违约与支付欺诈检测任务上超越了多种机器学习基线方法。 |
-| [^39] | [Ownership and Non-Neutral Technological Change: Evidence from China's State-Owned Enterprise Privatization](https://arxiv.org/abs/2610.08729) | 本文通过估计1998-2008年中国制造业企业层面的要素增广型生产率，发现技术变革强烈偏向资本和劳动，且国有企业私有化仅在短期内提升劳动增广型生产率，对资本增广型生产率无提升作用并适度降低了材料增广型生产率。 |
-| [^40] | [Stochastic Knothe-Rosenblatt: Light-speed Calibration of Stochastic Local Volatility Models](https://arxiv.org/abs/2609.39256) | 本文提出一种基于递归Knothe-Rosenblatt鞅构造的模块化校准叠加方法，结合高效的鞅Sinkhorn算法，可在保持贴近参考动态的同时精确匹配给定期权微笑边际分布，从而实现对随机局部波动率模型的超快速校准。 |
-| [^41] | [People escalate against a competitor labelled human and hold back against one labelled an optimising machine](https://arxiv.org/abs/2609.21439) | 该研究通过预注册实验首次将“对手效应”与“信息效应”分离，发现仅凭被告知的对手标签——是人类还是优化机器——就能显著改变人们在竞争中的投入升级行为。 |
-| [^42] | [Agentic AI Orchestration of Heterogeneous Economic Models for Rapid, Multi-scenario Analysis of Energy Crises](https://arxiv.org/abs/2607.23313) | 该论文提出利用基于大语言模型的智能体AI直接编排和集成分散异构的现有经济模型，从而在数天甚至数小时内完成能源危机的多情景快速分析，解决了传统人工模型集成耗时过长、导致关键情景无法及时探索的问题。 |
-| [^43] | [Talking Politics with Artificial Intelligence](https://arxiv.org/abs/2607.00551) | 该论文提出将公民对对话式AI的政治使用理解为“政治任务委托”，并基于三个公开对话数据集、41国比较及中美案例研究发现：信息查询占主导，观点类请求集中于意识形态与身份认同，民主与威权国家的任务结构相似，而制度决定任务的性质与用途。 |
-| [^44] | [Competitive satellite placement and the economic geography of the geostationary orbit](https://arxiv.org/abs/2606.25283) | 该论文构建空间排序模型，揭示商业卫星沿地球静止轨道的布局与该经度下方可触及的收入成正比（布局弹性接近1），而政府卫星布局则与覆盖人口成正比，且模型参数可准确预测卫星分布的跨期演变。 |
-| [^45] | [Path-Space Robust Bayesian Portfolio Selection](https://arxiv.org/abs/2606.24212) | 本文提出路径空间鲁棒的贝叶斯投资组合选择方法，通过相对熵惩罚应对观测模型误设，证明鲁棒最优收益可复制并与最坏情况测度构成可达鞍点，且鲁棒头寸与非鲁棒头寸同号但规模更小并趋于零。 |
-| [^46] | [Published Return Predictors from Machine Learning to Large Language Models](https://arxiv.org/abs/2605.23905) | 该研究通过对210个美国股票收益预测因子截至2024年的月度收益进行分析，发现预测因子发表后收益大幅衰减（汇总降幅达47%），但并没有稳健证据表明机器学习和大语言模型在资产管理中的普及加剧了这一衰减。 |
-| [^47] | [TradeMech: A Method to Multilaterally Net Trades with Bilateral Recovery](https://arxiv.org/abs/2605.15210) | TradeMech 提出了一种基于链和环上多边合约的交易净额结算机制，在最小化指定标的物总交付量的同时，当出现资金违约时能够按比例恢复原始双边净头寸并重新进行净额结算。 |
-| [^48] | [Risk-Sensitive Specialist Routing for Volatility Forecasting](https://arxiv.org/abs/2604.10402) | 提出了一种风险敏感的专家路由框架，通过在线风险评估和状态依赖门控组合不同预测专家，使ETF波动率预测的高波动损失降低约24%、低估损失降低约22%，能够自适应市场状态变化。 |
-| [^49] | [The Economics of AI Quality: When Is Partial Automation Cost-Minimizing?](https://arxiv.org/abs/2603.29121) | 该论文提出了一个结合微调缩放律实验与信息论映射的两阶段成本最小化框架，校准至263个职业的420个任务单元，证明即使完全自动化在技术上可行，部分自动化也可能因成本考量成为企业的最优选择。 |
-| [^50] | [Signature approach for pricing and hedging path-dependent options with frictions](https://arxiv.org/abs/2511.23295) | 本文提出一种基于签名的创新方法，将含市场冲击摩擦下路径依赖期权定价与对冲这一非线性、非马尔可夫的随机控制问题转化为可解的线性反馈形式，其系数由无穷维Riccati方程组刻画，并证明市场冲击的平滑效应使低截断签名近似在摩擦市场中依然高度准确且稳健。 |
-| [^51] | [FinEntity: Entity-level Sentiment Classification for Financial Texts.](http://arxiv.org/abs/2310.12406) | 本论文介绍了一个名为FinEntity的实体级情感分类数据集，该数据集标注了金融新闻中的金融实体范围及其情感，为金融领域的实体级情感分析提供了重要资源。通过基准测试，指出了几个预训练模型在实体级情感分类任务上的效果，并通过案例研究展示了FinEntity在监测加密货币市场中的实际应用价值。 |
-| [^52] | [Estimating the roughness exponent of stochastic volatility from discrete observations of the realized variance.](http://arxiv.org/abs/2307.02582) | 本文提出了一种新的估计器，用于从离散观测中测量连续轨迹的粗糙指数，该估计器适用于随机波动模型的估计，并在大多数分数布朗运动样本路径中收敛。 |
-| [^53] | [Automated Market Making and Arbitrage Profits in the Presence of Fees.](http://arxiv.org/abs/2305.14604) | 本文考虑了交易手续费对套利利润的影响，并且通过数学模型计算出了预期套利利润的瞬时率。 |
+| [^9] | [Portfolio-Implied Contests, with an Application to Tail Risk](https://arxiv.org/abs/2612.10722) | 本文提出一种基于竞赛反演算法的组合构建方法，将资产权重解释为 Thurstone 竞赛中获胜的概率，从而高效地将尾部相关性观点注入投资组合，无需协方差求逆或优化求解。 |
+| [^10] | [Cost-aware inventory control in RFQ markets](https://arxiv.org/abs/2612.10372) | 该论文提出了一种自融资的库存干预框架，将库存视为受控随机游走并通过延续价值评估部分交易所重置，在严格控制的对比实验中证明该重置策略相比传统基于基差的区间控制器能显著提升RFQ市场的平均盈亏。 |
+| [^11] | [A High-Order Compact ADI--IMEX Penalty Method for American Put Option Pricing under the Bates Stochastic Volatility Jump-Diffusion Model](https://arxiv.org/abs/2612.10106) | 该论文提出了一种结合四阶紧致有限差分、Douglas型ADI分裂和Moreau-Yosida惩罚技术的高阶紧致ADI-IMEX惩罚方法，用于Bates随机波动率跳扩散模型下美式看跌期权的高效定价，并给出了条件ε-收敛性的理论证明。 |
+| [^12] | [Spectral pricing of Parisian options under piecewise-constant local volatility](https://arxiv.org/abs/2612.09863) | 本文针对分段常数局部波动率下的累计型与连续型欧式巴黎人期权，提出基于占用时间傅里叶变换与多区域切比雪夫近似的谱方法，将定价化归为带状一维系统或适定的标量Volterra方程，并给出理论分析与高精度数值格式。 |
+| [^13] | [One Order, One Vote: How GRPO's Reward Normalization Reweights an Execution Desk, Measured Exactly](https://arxiv.org/abs/2612.09851) | 本文在Almgren-Chriss最优执行模型中精确证明：GRPO的奖励标准化使其更新对订单成本规模不敏感，相当于给每个订单“一单一票”的逆波动率加权，从而使风险调整后的执行成本比最优水平最多高出12.7%。 |
+| [^14] | [Decoding Collaboration: An Open-Source Tool for Identifying Contributing Members in Student Groups](https://arxiv.org/abs/2612.09753) | 本文提出了一个开源的定量框架与网络工具，通过基于蒙特卡洛置换的排序检验，帮助教育工作者在其特定课堂环境中识别哪些小组成员对小组评估结果有实际贡献。 |
+| [^15] | [Text, Not Demand: Why Market Size Does Not Steer AI Progress across Languages](https://arxiv.org/abs/2612.09717) | 研究发现AI模型在跨语言上的表现取决于该语言人类文本的存量而非市场规模或用户需求，由于文本的非竞争性导致低资源语言文本供给不足，政策应同时资助新文本的创建及其被纳入主流模型。 |
+| [^16] | [Environmental, Social, and Governance-aware portfolio investing in the presence of the risk-free asset and cardinality constraint](https://arxiv.org/abs/2612.09652) | 该论文将ESG复合指数纳入马科维茨投资组合优化问题，并在考虑无风险资产、基数约束及资产份额上下限约束的条件下，研究三目标投资组合优化问题。 |
+| [^17] | [Option Pricing and Market Calibration of Merton-Garman Stochastic Volatility via Feynman Path Integrals and Neural Surrogates](https://arxiv.org/abs/2612.09638) | 该论文提出一种融合费曼路径积分与神经网络代理的混合方法，在Merton-Garman随机波动率模型下实现期权定价3.7至15倍的加速并降低约50%内存占用，同时利用神经代理加速市场校准。 |
+| [^18] | [Does world economic growth add wealth? A ledger of the market, nature, the future and knowledge](https://arxiv.org/abs/2612.09593) | 该论文构建了一个逐年记录市场投资、自然消耗、气候损害与知识价值的“世界账本”，发现在中心社会碳成本下市场投资几乎被自然消耗与气候损害完全抵消，表明经济增长未必真正为世界增加财富。 |
+| [^19] | [Structural Attention and Sentiment](https://arxiv.org/abs/2612.09376) | 该研究基于股吧与雪球5亿多条帖子，将投资者关注度与情绪分解为特征解释与残差成分，发现公司特征能解释大量关注度变化却几乎无法解释情绪变化，而特征解释的情绪对未来股票收益具有强预测能力（股吧上为负、雪球上为正），特征解释的关注度则几乎没有增量预测价值。 |
+| [^20] | [Climate Leadership and Policy Diffusion in a Trade-Mediated Network Game](https://arxiv.org/abs/2612.09164) | 该论文构建了一个融合国内减排成本、全球气候损害和贸易中介政策错位成本的异质性网络博弈模型，刻画了减排努力成为策略互补的条件并证明均衡唯一性，进而提出两阶段公开承诺机制，使领导国可通过引导追随者加大减排而实现自身获益。 |
+| [^21] | [What Would a Specification Have Caught? An Empirical Census of Degenerate-State Defects in a Quant Library](https://arxiv.org/abs/2612.08991) | 该论文通过对QuantLib量化金融库2016-2026年间1,821个已合并拉取请求的回顾性普查，发现偏差最小批次中约29.4%的真实行为影响类缺陷本可以被一份涵盖域完备性、参数退化一致性界限、模型无关界限和单调性的规约优先属性清单提前捕获。 |
+| [^22] | [An ISO 23053:2023 inspired framework for analysing computational models and simulations related to economics](https://arxiv.org/abs/2612.08926) | 本研究基于ISO 23053:2023启发的框架分析了2025年JSTOR上经济学领域的科学文章，发现所研究的文献通过遵循标准实现了高度的可重复性和可比性。 |
+| [^23] | [Context Trading in the G20 Context](https://arxiv.org/abs/2612.08823) | 本文提出一个基于完全市场出清与均衡算法的原创国际贸易模型，并以此分析2019-2022年中国与欧洲主要生产型经济体之间的贸易公平性。 |
+| [^24] | [Risk Budget Allocation: Does the Risk Metric Matter?](https://arxiv.org/abs/2612.08778) | 本文研究了在标准差、VaR、预期短缺和期望分位数等不同风险度量下的风险预算组合，证明分配稳定性是分配规则本身的内在属性，且组合构成对风险度量的选择仅有轻微依赖。 |
+| [^25] | [Implementing Portfolio Weights Across Time Scales: A Spectral Multiresolution Framework for Strategic and Tactical Sleeves](https://arxiv.org/abs/2612.08253) | 该论文提出一种对组合权重进行谱域多分辨率分解的框架，将组合构建与实施解耦，证明二次交易成本下最优实施等价于低通滤波，从而自然地将净预算分配给战略子组合、将零预算调仓分配给战术子组合。 |
+| [^26] | [Can AI Reduce Risk in Anticipatory Medium-Term Quantitative Trading?](https://arxiv.org/abs/2612.08107) | 该论文提出了一个两阶段元标签框架，第一阶段利用可解释的事件构建方法识别潜在价格转折点附近的入场机会，第二阶段借助AI驱动方法对交易进行过滤，从而在保持决策透明的同时降低前瞻性中期量化交易的风险。 |
+| [^27] | [Actuarial Tail-Risk Analysis of Athena Autocalls: Pricing, Stochastic Lifetime and Extreme Capital-Loss Risk](https://arxiv.org/abs/2612.08100) | 本文提出在物理测度与等价鞅测度下联合设定的双尾截断帕累托随机波动率跳跃扩散模型，为雅典娜自动赎回型结构化票据建立了统一的定价与精算框架，用以刻画其提前赎回、随机存续期、条件性资本损失敞口以及极端尾部风险下的定价测度选择问题。 |
+| [^28] | [Access to Food Retail and Food Service across Japan's Municipalities](https://arxiv.org/abs/2612.08097) | 本文利用日本三期经济普查数据揭示，食品零售业比餐饮服务业在日本市町村层面空间上更加集聚，且两部门均通过扩大机构规模这一集约边际，大部分甚至完全抵消了行政面积缩小带来的机构数量下降。 |
+| [^29] | [Novel Physics-Inspired Trading Signals from OHLCV Data: Acceleration, Relative Rebound, Critical Slowing, Consensus, and Volume Propulsion](https://arxiv.org/abs/2612.08094) | 本文提出六种从OHLCV数据构造、借鉴物理概念的只做多交易规则，滚动前推回测显示其最大回撤中位数在日内各时间尺度上均比RSI基准低7.0至15.5个百分点，但收益率和夏普比率有所不及。 |
+| [^30] | [Young Workers and Generative-AI-Exposed Occupations: Evidence from the Current Population Survey, 2015-2026](https://arxiv.org/abs/2612.08082) | 本文首次利用公开的当期人口调查数据，通过预先设定的三重差分设计验证了2022年底以来22至25岁年轻劳动者在受生成式AI影响最大职业中的就业相对占比显著下降约9%，与工资记录数据的发现相一致，但同时揭示了该估计对对照组选择等四个限定条件的敏感性。 |
+| [^31] | [Profitability Persistence and Accounting Information in Chinese Firms](https://arxiv.org/abs/2612.08059) | 该研究发现中国上市公司的正ROE比负ROE具有显著更强的持续性，仅利用这一符号不对称性即可将预测误差降低0.517个ROE百分点，而额外会计比率带来的预测改进相对较小且依赖于ROE符号。 |
+| [^32] | [From 1965-2025 Barrels Outrun Mass-Based Energy Equivalents, But Both Keep Growing](https://arxiv.org/abs/2612.08032) | 世界石油产量以桶数和基于质量的能量当量两种口径均创新高，尽管每桶能量当量在下降，总产量仍保持增长。 |
+| [^33] | [The Competitive Advantage of Tax Planning](https://arxiv.org/abs/2612.08020) | 本文研究发现企业税务筹划虽能带来一定的超额股东回报，但其幅度远小于名义节税额，解释力低于销售增长等其他商业策略指标，且优势不具有持续性。 |
+| [^34] | [Model Edge or Model Miscalibration? A Prospective Test on Polymarket Tennis](https://arxiv.org/abs/2612.08019) | 该研究通过前瞻性记录Polymarket网球市场的实时模型预测，首次将“模型优势”中的真实信息增量与模型自身的校准缺陷分离开来，发现市场本身校准良好、模型在价格形成后几乎没有增量价值，表面上的优势实为遗漏变量偏差，且不存在任何能显著盈利的跟随策略。 |
+| [^35] | [Salary Expectations in Academia: A Large-Scale Study of Gender Differences](https://arxiv.org/abs/2612.07997) | 这项基于超过一万名波兰学者、涵盖18个学科的大规模研究发现，学术界中的薪资期望性别差异远小于预期——女性的期望薪资与男性几乎持平，尽管男性在最高薪资期望群体中占比明显偏高。 |
+| [^36] | [BATTLE: Belief-Augmented Two-Timescale Learning Algorithm for General-Sum Stochastic Games and its Application in Algorithmic Collusion](https://arxiv.org/abs/2612.07868) | 提出仅需观测对手行为的信念增强双时间尺度学习算法BATTLE，可在温和条件下以高概率收敛到一般和随机博弈的ε-Nash均衡，并将其应用于算法合谋分析，揭示合谋的形成是有条件的而非普遍的。 |
+| [^37] | [(Convex) order restored: Gatheral conjecture in uncorrelated models](https://arxiv.org/abs/2612.07824) | 本文证明了在温和正则性条件下，非相关随机波动率模型中若局部波动率在每个到期日对所有缩放尺度均呈U形（等价于条件期望方差关于已实现方差非递减），则Gatheral猜想成立，并以Heston模型和已有反例加以说明。 |
+| [^38] | [The Consensus Trap: LLM-Driven Algorithmic Trading, Crowding, and Fragility in Digital Asset Markets](https://arxiv.org/abs/2612.05866) | 本文发现大语言模型驱动的算法交易在提升数字资产市场效率（缩小买卖价差、加速价格发现）的同时，因模型趋同导致的交易拥挤使日内闪崩尾部风险激增约48%，揭示了“共识陷阱”下的效率-脆弱性权衡。 |
+| [^39] | [From National Outcomes to Product-Level Indicators: Debiased Machine Learning with International Trade Data](https://arxiv.org/abs/2612.05850) | 提出了一种基于国际贸易数据的产品层面去偏机器学习方法（P-DML），可在控制高维混杂因素的前提下，从国家层面结果中分离出细粒度产品出口的贡献，并在碳排放验证中显著优于传统加权平均指标。 |
+| [^40] | [Factor loadings are linear in the rank](https://arxiv.org/abs/2612.04009) | 论文发现按特征排序线性构建因子组合的惯例实际上是一条经验规律——对美股大市值股票，无形状假设的约束主成分分析测得十四个特征中有九个（包括几乎所有最强特征）的因子载荷在排序上呈线性，并提出可由投资者不偏好特定分位数的排序行为来解释。 |
+| [^41] | [Observable-Augmented Martingale Optimal Transport for Robust Pricing and Hedging of Multi-Asset Exotics](https://arxiv.org/abs/2612.02887) | 该论文提出可观测变量增强的鞅最优传输（OA-MOT）框架，将静态交易的可观测变量纳入多资产奇异期权的稳健定价与对冲中，证明了增强对偶性以及最优鞅测度与最优可观测乘子的存在性。 |
+| [^42] | [Cleaning correlation matrices with external information: the Maximum Variance estimat](https://arxiv.org/abs/2611.30843) | 该论文提出了一种利用外部资产分组信息修正相关矩阵特征向量的最大方差估计量，它将因子模型参数从 n²/2 降至约 n 个，即使在观测数少于资产数时仍保持正定，并能显著减小与参考矩阵的偏差。 |
+| [^43] | [Risk sharing for background risk models with infinite mean](https://arxiv.org/abs/2611.27485) | 本文利用背景风险模型研究正相关的无限均值损失，证明在线性风险分担和条件均值风险分担下，风险分担可能在通常随机序的意义下反而增加风险，从而颠覆了风险分担总是有益的传统认知。 |
+| [^44] | [Trusted financial data for agentic commerce: A multi-agent framework for credit risk, fraud detection, and secure payment decisions](https://arxiv.org/abs/2611.18651) | 该论文提出了一个面向智能体商务的可信金融数据多智能体框架，通过融合预测风险建模、数据信任评估与可解释AI，将风险信号转化为可解释的批准、审查和拒绝决策，并在信用违约与支付欺诈检测任务上超越了多种机器学习基线方法。 |
+| [^45] | [Ownership and Non-Neutral Technological Change: Evidence from China's State-Owned Enterprise Privatization](https://arxiv.org/abs/2610.08729) | 本文通过估计1998-2008年中国制造业企业层面的要素增广型生产率，发现技术变革强烈偏向资本和劳动，且国有企业私有化仅在短期内提升劳动增广型生产率，对资本增广型生产率无提升作用并适度降低了材料增广型生产率。 |
+| [^46] | [Stochastic Knothe-Rosenblatt: Light-speed Calibration of Stochastic Local Volatility Models](https://arxiv.org/abs/2609.39256) | 本文提出一种基于递归Knothe-Rosenblatt鞅构造的模块化校准叠加方法，结合高效的鞅Sinkhorn算法，可在保持贴近参考动态的同时精确匹配给定期权微笑边际分布，从而实现对随机局部波动率模型的超快速校准。 |
+| [^47] | [People escalate against a competitor labelled human and hold back against one labelled an optimising machine](https://arxiv.org/abs/2609.21439) | 该研究通过预注册实验首次将“对手效应”与“信息效应”分离，发现仅凭被告知的对手标签——是人类还是优化机器——就能显著改变人们在竞争中的投入升级行为。 |
+| [^48] | [Agentic AI Orchestration of Heterogeneous Economic Models for Rapid, Multi-scenario Analysis of Energy Crises](https://arxiv.org/abs/2607.23313) | 该论文提出利用基于大语言模型的智能体AI直接编排和集成分散异构的现有经济模型，从而在数天甚至数小时内完成能源危机的多情景快速分析，解决了传统人工模型集成耗时过长、导致关键情景无法及时探索的问题。 |
+| [^49] | [Talking Politics with Artificial Intelligence](https://arxiv.org/abs/2607.00551) | 该论文提出将公民对对话式AI的政治使用理解为“政治任务委托”，并基于三个公开对话数据集、41国比较及中美案例研究发现：信息查询占主导，观点类请求集中于意识形态与身份认同，民主与威权国家的任务结构相似，而制度决定任务的性质与用途。 |
+| [^50] | [Competitive satellite placement and the economic geography of the geostationary orbit](https://arxiv.org/abs/2606.25283) | 该论文构建空间排序模型，揭示商业卫星沿地球静止轨道的布局与该经度下方可触及的收入成正比（布局弹性接近1），而政府卫星布局则与覆盖人口成正比，且模型参数可准确预测卫星分布的跨期演变。 |
+| [^51] | [Path-Space Robust Bayesian Portfolio Selection](https://arxiv.org/abs/2606.24212) | 本文提出路径空间鲁棒的贝叶斯投资组合选择方法，通过相对熵惩罚应对观测模型误设，证明鲁棒最优收益可复制并与最坏情况测度构成可达鞍点，且鲁棒头寸与非鲁棒头寸同号但规模更小并趋于零。 |
+| [^52] | [Published Return Predictors from Machine Learning to Large Language Models](https://arxiv.org/abs/2605.23905) | 该研究通过对210个美国股票收益预测因子截至2024年的月度收益进行分析，发现预测因子发表后收益大幅衰减（汇总降幅达47%），但并没有稳健证据表明机器学习和大语言模型在资产管理中的普及加剧了这一衰减。 |
+| [^53] | [TradeMech: A Method to Multilaterally Net Trades with Bilateral Recovery](https://arxiv.org/abs/2605.15210) | TradeMech 提出了一种基于链和环上多边合约的交易净额结算机制，在最小化指定标的物总交付量的同时，当出现资金违约时能够按比例恢复原始双边净头寸并重新进行净额结算。 |
+| [^54] | [Risk-Sensitive Specialist Routing for Volatility Forecasting](https://arxiv.org/abs/2604.10402) | 提出了一种风险敏感的专家路由框架，通过在线风险评估和状态依赖门控组合不同预测专家，使ETF波动率预测的高波动损失降低约24%、低估损失降低约22%，能够自适应市场状态变化。 |
+| [^55] | [Stratified adaptive sampling for derivative-free stochastic trust-region optimization](https://arxiv.org/abs/2604.00178) | 本文提出将分层自适应采样引入信赖域框架，在目标函数为蒙特卡洛估计的无导数非凸随机优化中，证明了分层可将几乎必然样本复杂度从O(ε^{-6})显著降低至O(ε^{-(6q+4)/(q+2)})。 |
+| [^56] | [The Economics of AI Quality: When Is Partial Automation Cost-Minimizing?](https://arxiv.org/abs/2603.29121) | 该论文提出了一个结合微调缩放律实验与信息论映射的两阶段成本最小化框架，校准至263个职业的420个任务单元，证明即使完全自动化在技术上可行，部分自动化也可能因成本考量成为企业的最优选择。 |
+| [^57] | [Signature approach for pricing and hedging path-dependent options with frictions](https://arxiv.org/abs/2511.23295) | 本文提出一种基于签名的创新方法，将含市场冲击摩擦下路径依赖期权定价与对冲这一非线性、非马尔可夫的随机控制问题转化为可解的线性反馈形式，其系数由无穷维Riccati方程组刻画，并证明市场冲击的平滑效应使低截断签名近似在摩擦市场中依然高度准确且稳健。 |
+| [^58] | [Tensor train representations of Greeks for Fourier-based pricing of multi-asset options](https://arxiv.org/abs/2507.08482) | 本文提出通过张量交叉插值将基于傅里叶变换的多资产期权定价函数压缩为张量列车表示，从而在单次求值中即可高效计算希腊字母，并给出数值微分与解析两种实现方式，精度可与蒙特卡洛模拟相当。 |
+| [^59] | [FinEntity: Entity-level Sentiment Classification for Financial Texts.](http://arxiv.org/abs/2310.12406) | 本论文介绍了一个名为FinEntity的实体级情感分类数据集，该数据集标注了金融新闻中的金融实体范围及其情感，为金融领域的实体级情感分析提供了重要资源。通过基准测试，指出了几个预训练模型在实体级情感分类任务上的效果，并通过案例研究展示了FinEntity在监测加密货币市场中的实际应用价值。 |
+| [^60] | [Estimating the roughness exponent of stochastic volatility from discrete observations of the realized variance.](http://arxiv.org/abs/2307.02582) | 本文提出了一种新的估计器，用于从离散观测中测量连续轨迹的粗糙指数，该估计器适用于随机波动模型的估计，并在大多数分数布朗运动样本路径中收敛。 |
+| [^61] | [Automated Market Making and Arbitrage Profits in the Presence of Fees.](http://arxiv.org/abs/2305.14604) | 本文考虑了交易手续费对套利利润的影响，并且通过数学模型计算出了预期套利利润的瞬时率。 |
 
 # 详细
 
@@ -170,7 +178,21 @@
 
     arXiv:2612.10760v1 Announce Type: cross  Abstract: Benchmarks of LLM alpha mining score one dimension: the quality of the signal an agent ends with. How the agent got there is rarely recorded: what it tried, what failed and why, what it cost, how much was repeated, how the winner was chosen, and whether the winner can be executed again. QBX, a typed research API, makes every mining step a validated, content-addressed record, and a staged referee adds frozen nominations, an independent confirmation stage and separate tests on later dates and on unseen stocks. On this record we define a benchmark of eleven measures in three groups: process, integrity and outcome. We run it on Chinese A-share limit-order-book data with a QBX arm and a free-form Python control at a matched budget of 180,000 weighted tokens per run: 16 runs, 2,086 candidates and twelve non-adaptive reference models. We detect no difference in quality (QBX minus free-form, unseen-stock rank IC: +0.0035, 95% interval [-0.0023
     
-[^9]: 询价（RFQ）市场中的成本感知库存控制
+[^9]: 组合隐含的竞赛模型及其在尾部风险中的应用
+
+    Portfolio-Implied Contests, with an Application to Tail Risk
+
+    [https://arxiv.org/abs/2612.10722](https://arxiv.org/abs/2612.10722)
+
+    本文提出一种基于竞赛反演算法的组合构建方法，将资产权重解释为 Thurstone 竞赛中获胜的概率，从而高效地将尾部相关性观点注入投资组合，无需协方差求逆或优化求解。
+
+    
+
+    我们利用一种新近开发的竞赛反演算法作为投资组合构建与增强的工具，特别展示了投资者如何通过这种方式将关于尾部相关性的观点注入现有组合。每项资产都是 Thurstone 竞赛中的一名选手，其带噪声的表现可能通过因子结构或层级结构相关联，而其权重即为其夺得第一名的概率。一个快速的确定性反演方法可从基准权重中恢复出能力参数，随后通过模拟在新相关性假设下重新运行竞赛。整个过程既不需要对协方差矩阵求逆，也不需要求解优化问题。在给定因子模型的情况下，计算成本与资产数量呈线性关系，数千只资产可在数秒内完成处理。近似重复的资产会分割仓位而不是使仓位翻倍。我们证明了基准复制性、隐含的凸目标函数以及换手率上界。
+
+    arXiv:2612.10722v1 Announce Type: new  Abstract: We use a recently developed contest inversion algorithm as a device for portfolio construction and augmentation, and in particular we demonstrate how an investor can inject views about tail dependence into an existing portfolio by this means. Each asset is a runner in a Thurstone race whose noisy performances may be correlated through factor or hierarchical structure, and its weight is the probability that it finishes first. A fast deterministic inverse recovers abilities from benchmark weights, and a simulation re-runs the race under new dependence. Neither inverts a covariance or solves an optimization. Given a factor model the cost is linear in the number of assets, and thousands of names fit in seconds. Near-duplicates split a position rather than double it. We prove benchmark reproduction, an implied convex objective and a turnover bound.
+    
+[^10]: 询价（RFQ）市场中的成本感知库存控制
 
     Cost-aware inventory control in RFQ markets
 
@@ -184,7 +206,7 @@
 
     arXiv:2612.10372v1 Announce Type: cross  Abstract: Inventory intervention links a dealer's current exposure to future quoting opportunities and trading costs. We develop a self-financing framework that treats inventory as a controlled walker and evaluates partial exchange resets through continuation values. We then isolate the contribution of the intervention rule by matching predictive information, quote-price rules, parameter packages, and admissible inventory against a conventional basis-aware band. The prospectively specified synthetic study uses an offline RFQ execution engine, equal 24-package tuning budgets, independent validation, two held-out opponent structures, and \FinalPaths{} independent price/customer paths. Across \FinalSessions{} policy executions, the primary mean PnL is \PrimaryBandMean{} for the conventional controller and \PrimaryResetMean{} for the reset controller. The paired difference is \PrimaryGap{} currency units per session, with a stratified path-bootstrap
     
-[^10]: 基于Bates随机波动率跳扩散模型的美式看跌期权定价的高阶紧致ADI-IMEX惩罚方法
+[^11]: 基于Bates随机波动率跳扩散模型的美式看跌期权定价的高阶紧致ADI-IMEX惩罚方法
 
     A High-Order Compact ADI--IMEX Penalty Method for American Put Option Pricing under the Bates Stochastic Volatility Jump-Diffusion Model
 
@@ -198,7 +220,7 @@
 
     arXiv:2612.10106v1 Announce Type: new  Abstract: We develop a high-order compact ADI-IMEX penalty method for pricing American put options under the Bates stochastic-volatility jump-diffusion model. After applying a logarithmic transformation in the asset price and reversing time, the pricing problem is formulated as a two-dimensional obstacle partial integro-differential equation. The local differential operator is discretized by a fourth-order compact finite-difference scheme, while time integration is implemented through a Douglas-type ADI splitting for the directional local terms.   The nonlocal jump term is explicitly treated and the early-exercise constraint is enforced through a monotone Moreau-Yosida-type penalty formulation. At the theoretical level, we establish a conditional $\varepsilon$-convergence result for an auxiliary one-step penalized problem with fixed data, under an explicit $M$-matrix assumption on the discrete local operator. An independent smooth-function test il
     
-[^11]: 分段常数局部波动率下巴黎人期权的谱方法定价
+[^12]: 分段常数局部波动率下巴黎人期权的谱方法定价
 
     Spectral pricing of Parisian options under piecewise-constant local volatility
 
@@ -212,7 +234,7 @@
 
     arXiv:2612.09863v1 Announce Type: new  Abstract: We develop spectral methods for pricing cumulative and consecutive European Parisian options under local volatility that is piecewise constant in price and time. Exploiting the layered structure of the diffusion, we propose two constructions. For cumulative contracts, Fourier transformation in occupation time combined with multidomain Chebyshev approximation reduces the pricing problem to a family of one-dimensional problems with banded spatial systems. For consecutive contracts, spectral representations of first-passage probabilities yield a scalar Volterra equation for the barrier value. We establish a comparison principle and, for zero drift, prove well-posedness of the equation and identify its unique solution with the probabilistic barrier value. We characterize the leading square-root term at the onset of possible knockout and establish regularity of the residual. A numerical scheme treating the weakly singular kernel exhibits appr
     
-[^12]: 一单一票：精确度量GRPO的奖励归一化如何对执行交易台重新加权
+[^13]: 一单一票：精确度量GRPO的奖励归一化如何对执行交易台重新加权
 
     One Order, One Vote: How GRPO's Reward Normalization Reweights an Execution Desk, Measured Exactly
 
@@ -226,7 +248,7 @@
 
     arXiv:2612.09851v1 Announce Type: cross  Abstract: Reinforcement learning is widely used in quantitative finance, from execution and market making to hedging and LLM agents. Group Relative Policy Optimization (GRPO) standardizes rewards within each training instance before every update. We show that this default quietly changes what a trading desk optimizes. An execution desk cares about total, dollar-weighted cost, so large and risky orders should dominate training. GRPO's update is invariant to each order's cost scale: every order gets one vote, resembling inverse-volatility (naive risk-parity) weighting. We make this precise in the Almgren-Chriss model of optimal execution, where the expected cost, gradient, variance, and optimal schedule are available in closed form. In a noise-free benchmark where one schedule model serves every order, the exact GRPO limit costs the desk 5.0% more than its optimum, and trained GRPO raises total risk-adjusted execution cost by 12.7% (95% CI 4.6-19.
     
-[^13]: 解码协作：用于识别学生小组中贡献成员的开源工具
+[^14]: 解码协作：用于识别学生小组中贡献成员的开源工具
 
     Decoding Collaboration: An Open-Source Tool for Identifying Contributing Members in Student Groups
 
@@ -240,7 +262,35 @@
 
     arXiv:2612.09753v1 Announce Type: new  Abstract: The determination of optimal group size in collaborative learning is a persistent challenge for educators, often complicated by varying cultural contexts, subject complexities, and student maturity levels. While literature suggests smaller groups generally mitigate social loafing, fixed heuristics (e.g., "groups of four") may not be universally applicable across different educational environments. This paper presents a quantitative framework and an accessible web-based tool that allows educators to determine which group members contribute to group assessment outcomes in their specific classroom context. We develop a ranking test that assesses whether the academic standing of each group member is reflected in the group's performance, with its distribution obtained by Monte Carlo permutation. Using 320 simulated classroom conditions in which the true contribution of each member is known, we show that the intuitive approach of testing each 
     
-[^14]: 基于费曼路径积分与神经代理模型的Merton-Garman随机波动率期权定价与市场校准
+[^15]: 文本而非需求：为什么市场规模无法引导AI在不同语言间的进步
+
+    Text, Not Demand: Why Market Size Does Not Steer AI Progress across Languages
+
+    [https://arxiv.org/abs/2612.09717](https://arxiv.org/abs/2612.09717)
+
+    研究发现AI模型在跨语言上的表现取决于该语言人类文本的存量而非市场规模或用户需求，由于文本的非竞争性导致低资源语言文本供给不足，政策应同时资助新文本的创建及其被纳入主流模型。
+
+    
+
+    在许多行业中，更大的市场会吸引更多创新，但在AI模型有所改进的语言方面却并非如此——至少在标准基准测试所衡量的知识与理解能力上是如此。对多达109种语言的研究显示，模型相对于英语的错误率与该语言人类撰写的文本存量相关；在控制文本存量不变的情况下，使用人数更多、AI用户更多或聊天机器人流量更大的语言并不会得到更好的模型。针对某种语言的持续预训练可使其相对错误率降低约五分之一，然而开发者披露的训练数据配比仍遵循现有的网络文本存量，实验室仅在质量影响甚微的边际上对需求做出响应。政府语料库和开源模型的国家级改编版本用户寥寥。由于文本在实验室之间具有非竞争性，低资源语言的文本供给不足，因此政策应当既为新的人类文本付费，也为其被纳入广泛使用的模型付费。
+
+    arXiv:2612.09717v1 Announce Type: new  Abstract: Larger markets attract more innovation in many industries, but not in the languages in which AI models improve, at least in the knowledge and comprehension that standard benchmarks measure. Across up to 109 languages, a model's error rate relative to English tracks the stock of human_written text in the language; holding text fixed,languages with more speakers, more AI users or more chatbot traffic do not get better models. Continued pretraining on a language cuts its relative error by about a fifth, yet the training mixes that developers disclose follow the existing stock of web text, and labs respond to demand only on margins that move quality little. Government corpora and national adaptations of open models have reached few users. Because text is nonrival across labs, it is underprovided in low_resource languages, and policy should pay both for new human text and for its inclusion in widely used models.
+    
+[^16]: 在存在无风险资产和基数约束条件下的环境、社会和治理（ESG）意识投资组合
+
+    Environmental, Social, and Governance-aware portfolio investing in the presence of the risk-free asset and cardinality constraint
+
+    [https://arxiv.org/abs/2612.09652](https://arxiv.org/abs/2612.09652)
+
+    该论文将ESG复合指数纳入马科维茨投资组合优化问题，并在考虑无风险资产、基数约束及资产份额上下限约束的条件下，研究三目标投资组合优化问题。
+
+    
+
+    在金融研究领域，人们很早就注意到需要考虑收益和风险之外的更多方面，例如股息、流动性和社会责任。特别是，环境、社会和治理责任投资的受欢迎程度在过去几十年中显著提高。为了衡量这种责任在投资组合投资中被考虑的程度，人们将环境、社会和治理因子以复合指数的综合形式分配给资产。因此，将这些指数纳入马科维茨问题中，从而形成三目标优化问题，是很自然的事情，且此类扩展已出现在文献中。然而，所有这些研究都只考虑连续变量，这导致了光滑的有效前沿。当投资组合基数约束以及投资组合中资产份额的上下限约束被考虑时……
+
+    arXiv:2612.09652v1 Announce Type: new  Abstract: In the financial research community, the need to consider more aspects than return and risk, such as dividends, liquidity, and social responsibility, was noticed early. In particular, the popularity of environmental, social, and governance responsible investment has considerably increased over the past several decades. To measure how much such a responsibility is accounted for in portfolio investments, combinations of environmental, social, and governance factors in the aggregated form of composite indices are assigned to assets. Therefore, incorporating such indices into the Markowitz problem, resulting in tri-objective optimization problems, is natural, and such extensions are present in the literature. However, all of them consider only continuous variables, which results in smooth efficient frontiers. When the portfolio cardinality constraint and constraints on the lower and upper limits for asset fractions in the portfolio are consi
+    
+[^17]: 基于费曼路径积分与神经代理模型的Merton-Garman随机波动率期权定价与市场校准
 
     Option Pricing and Market Calibration of Merton-Garman Stochastic Volatility via Feynman Path Integrals and Neural Surrogates
 
@@ -254,7 +304,7 @@
 
     arXiv:2612.09638v1 Announce Type: new  Abstract: We develop a hybrid path-integral and neural-surrogate framework for option pricing and market calibration under the Merton-Garman stochastic volatility model. Building on a Hamiltonian formulation and Feynman path integrals, we derive a semi-analytical pricing method that analytically integrates over the asset-price path, reducing the original path integral to a lower-dimensional numerical problem involving only the stochastic volatility process. We benchmark this approach against standard Monte Carlo simulation and show that, for comparable statistical accuracy, it delivers a 3.7- to 15-fold speedup while reducing memory usage by approximately 50%, with the largest gains for deep out-of-the-money options and long maturities. A systematic sensitivity analysis further reveals how the model parameters shape the implied volatility surface. To accelerate market calibration, we train neural-network surrogates that emulate the pricing operato
     
-[^15]: 世界经济增长是否增加财富？市场、自然、未来与知识的账本
+[^18]: 世界经济增长是否增加财富？市场、自然、未来与知识的账本
 
     Does world economic growth add wealth? A ledger of the market, nature, the future and knowledge
 
@@ -268,7 +318,7 @@
 
     arXiv:2612.09593v1 Announce Type: new  Abstract: Since the industrial revolution, world output has grown far faster than the number of people who produce it. We ask whether this growth adds wealth to the world or moves wealth away from parties outside the market, namely nature and the people who will live later. We build a world ledger that records each year the investment made through markets, the stocks of nature drawn down, the damage passed to the future through greenhouse gases and the value of new knowledge. We show that, at the central social cost of carbon, market investment is almost exactly offset by the depletion of nature and by climate damage. The sign of this material ledger depends on the discount rate behind the price of carbon and on how that price is extended to earlier years. Exergy drawn from nature grew at more than half the rate of world output, so growth has decoupled from this draw only in part. Energy does not explain the productivity residual of growth account
     
-[^16]: 结构性关注度与情绪
+[^19]: 结构性关注度与情绪
 
     Structural Attention and Sentiment
 
@@ -282,7 +332,7 @@
 
     arXiv:2612.09376v1 Announce Type: new  Abstract: Using more than 500 million posts from Guba and Xueqiu, two major Chinese investor platforms, we decompose attention and sentiment into characteristic-explained and residual components. Attention is strongly correlated across platforms, both across firms and within firms over time, whereas sentiment exhibits nearly zero correlations. A set of 415 firm characteristics and estimated firm fixed effects explains nearly half of attention variation but less than one-tenth of sentiment variation out of sample, a contrast that holds across machine-learning models. Yet explained variation and incremental return predictability diverge. Characteristic-explained attention adds little predictive power beyond characteristic-based return forecasts. By contrast, although the models explain little of sentiment variation, characteristic-explained sentiment remains strongly predictive of future returns, negatively on Guba and positively on Xueqiu. Residual
     
-[^17]: 贸易中介网络博弈中的气候领导力与政策扩散
+[^20]: 贸易中介网络博弈中的气候领导力与政策扩散
 
     Climate Leadership and Policy Diffusion in a Trade-Mediated Network Game
 
@@ -296,7 +346,7 @@
 
     arXiv:2612.09164v1 Announce Type: cross  Abstract: The conventional public-good benchmark explains free-riding in climate mitigation but does not generate reinforcing responses across countries. We develop a heterogeneous network game combining domestic mitigation costs, global climate damages, and trade-mediated policy misalignment costs. We characterize conditions under which alignment incentives make mitigation efforts strategic complements and the game supermodular. Under contractive best responses, we establish equilibrium uniqueness and show that adjustments based only on local payoff comparisons enter an equilibrium neighborhood in finite time, with approximation error vanishing as the step size decreases. We then introduce a two-stage public-commitment extension of the game and establish conditions for a country to make a self-beneficial commitment above its simultaneous Nash effort by inducing greater mitigation from followers. Sequential commitments can further raise mitigati
     
-[^18]: 规约本可以捕获什么？对一个量化金融库中退化状态缺陷的实证普查
+[^21]: 规约本可以捕获什么？对一个量化金融库中退化状态缺陷的实证普查
 
     What Would a Specification Have Caught? An Empirical Census of Degenerate-State Defects in a Quant Library
 
@@ -310,7 +360,7 @@
 
     arXiv:2612.08991v1 Announce Type: cross  Abstract: Quant libraries test pricing code against reference values on generic states, which systematically misses degenerate inputs. We ask how many historical defects a specification-first property list (domain totality, consistency limits under parameter degeneration, model-free bounds, monotonicity) would have flagged. A retrospective census of the merged pull requests of QuantLib (2016-2026; 1,821 merged at harvest) classifies 274 real behavior-affecting bug fixes. In the least-biased seed batch, 29.4% (37/126; 95% CI 22-38%) are of a kind a specification-level property flags (27.9%, 34/122, before a completeness audit added four rows; 25.7%, 29/113, if the rows the census labels as memory defects are excluded); pooled batches give 53.6%, an upper bound only, since three batches oversample boundary-shaped defects. A second classification of 290 defects by detection method (two LLM rater sessions of one model, $\kappa = 0.784$) finds that i
     
-[^19]: 一个受ISO 23053:2023启发的用于分析经济学相关计算模型与仿真的框架
+[^22]: 一个受ISO 23053:2023启发的用于分析经济学相关计算模型与仿真的框架
 
     An ISO 23053:2023 inspired framework for analysing computational models and simulations related to economics
 
@@ -324,7 +374,21 @@
 
     arXiv:2612.08926v1 Announce Type: new  Abstract: A recent phenomenon in computational modelling is the lack of replicability and comparability of studies. The main objective of this work is to determine if the same can be determined in economic sciences circumscribed to scientific articles published during 2025 in the repository JSTOR. It is studied whether the works have replicability and comparability following a framework inspired by ISO 23053:2023. The main result is to demonstrate that the studied population possesses a high degree of comparability and replicability achieved by following standards.
     
-[^20]: 风险预算分配：风险度量指标重要吗？
+[^23]: G20背景下的情境贸易
+
+    Context Trading in the G20 Context
+
+    [https://arxiv.org/abs/2612.08823](https://arxiv.org/abs/2612.08823)
+
+    本文提出一个基于完全市场出清与均衡算法的原创国际贸易模型，并以此分析2019-2022年中国与欧洲主要生产型经济体之间的贸易公平性。
+
+    
+
+    本文包含一个原创概念的富有成效的应用，用于描述世界贸易。在此基础上建立的综合模型，包含完全市场出清的准则、对所有均衡状态的建设性描述、一种寻找最小超额供给均衡的原创算法，以及一种协调供需结构的方法——在该方法下国际贸易是公平的——被用于分析中国与欧洲主要生产型经济体的贸易。我们呈现了2019年至2022年动态分析的结果。
+
+    arXiv:2612.08823v1 Announce Type: new  Abstract: The paper contains a productive application of original concept for world trading description. The comprehensive model created on this ground with the criterion of complete market clearing, a constructive description of all equilibrium states, an original algorithm for finding equilibrium with the smallest excess supply and a method of coordinating the structures of demand and supply, under which international trade is fair, was used to analyze the trade of China with main European productive economies. We present the results of the dynamics analysis for 2019--2022.
+    
+[^24]: 风险预算分配：风险度量指标重要吗？
 
     Risk Budget Allocation: Does the Risk Metric Matter?
 
@@ -338,7 +402,21 @@
 
     arXiv:2612.08778v1 Announce Type: new  Abstract: Given a reference risk measure, risk budgeting allocates exposures so that each asset contributes a predetermined amount to total portfolio risk. This allocation rule has become very popular among academics and practitioners alike due to its numerical stability and consistent out-of-sample performance. In this paper, we study risk budgeting portfolios under different risk measures-Standard Deviation ($\text{STD}$), Value-at-Risk ($\text{VaR}_{95}$, $\text{VaR}_{99}$), Expected Shortfall ($\text{ES}_{95}$, $\text{ES}_{99}$), and Expectiles ($\text{EXP}$)-to determine whether its key properties depend on the reference risk measure or are intrinsic to the allocation rule. First, we show that allocation stability is an intrinsic property of the allocation paradigm and does not depend on the choice of the reference risk measure. Second, we show that portfolio composition is only marginally dependent on the choice of risk measure. Finally, thr
     
-[^21]: AI能否降低前瞻性中期量化交易中的风险？
+[^25]: 跨时间尺度的组合权重实施：战略与战术子组合的谱多分辨率框架
+
+    Implementing Portfolio Weights Across Time Scales: A Spectral Multiresolution Framework for Strategic and Tactical Sleeves
+
+    [https://arxiv.org/abs/2612.08253](https://arxiv.org/abs/2612.08253)
+
+    该论文提出一种对组合权重进行谱域多分辨率分解的框架，将组合构建与实施解耦，证明二次交易成本下最优实施等价于低通滤波，从而自然地将净预算分配给战略子组合、将零预算调仓分配给战术子组合。
+
+    
+
+    我们开发了一个跨时间尺度以及战略与战术子组合来实施目标组合路径的框架。我们不分解组合构建的输入（收益、风险或信号），而是将目标组合视为给定，并对组合权重应用线性多分辨率分解。这将组合构建与实施解耦：任何上游方法都可以提供期望的路径。在二次基准情形下，全路径实施问题可以在傅里叶（谱）域中精确求解。对于完全投资的组合，一种保常数的分解将净预算置于慢变分量中，而更精细的分量则代表零预算的重新配置。二次交易成本带来精确的频率惩罚 $4\sin^2(\omega/2)$，因此最优实施相当于一个低通滤波器。零频模式承载净预算，由战略子组合持有。
+
+    arXiv:2612.08253v1 Announce Type: new  Abstract: We develop a framework for implementing a desired portfolio path across temporal scales and strategic and tactical sleeves. Rather than decomposing portfolio construction inputs (returns, risks, or signals), we take the target portfolio as given and apply a linear multiresolution decomposition to the portfolio weights. This decouples portfolio construction from implementation: any upstream method can supply the desired path. In the quadratic benchmark, the full-path implementation problem is solved exactly in the Fourier (spectral) domain. For a fully invested portfolio, a constant-preserving decomposition places the net budget in the slow component, while finer components represent zero-budget reallocations. Quadratic trading costs impose the exact frequency penalty $4\sin^2(\omega/2)$, so optimal implementation acts as a low-pass filter. The zero-frequency mode carries the net budget and is held by the strategic sleeve. When sleeves di
+    
+[^26]: AI能否降低前瞻性中期量化交易中的风险？
 
     Can AI Reduce Risk in Anticipatory Medium-Term Quantitative Trading?
 
@@ -352,7 +430,7 @@
 
     arXiv:2612.08107v1 Announce Type: cross  Abstract: Anticipatory trading aims to buy or sell stocks near potential price turning points to maximize returns or minimize losses in the future, while medium-term holding periods help reduce exposure to unexpected market shocks through timely profit-taking and stop-loss, with lower execution costs than high-frequency trading. However, anticipatory trading is usually riskier because stock prices may continue moving against expectations rather than reversing. To address this challenge, this work develops a two-stage meta-labeling framework that supports transparent market entry decisions and identifies trading opportunities with lower risk. In the primary stage, interpretable event construction methods based on technical indicators, statistical signals, and market microstructure measures are proposed to identify candidate market entries near potential price turning points. In the secondary stage, learning-based (i.e., AI-driven) approaches dete
     
-[^22]: 雅典娜自动赎回型结构化票据的精算尾部风险分析：定价、随机存续期与极端资本损失风险
+[^27]: 雅典娜自动赎回型结构化票据的精算尾部风险分析：定价、随机存续期与极端资本损失风险
 
     Actuarial Tail-Risk Analysis of Athena Autocalls: Pricing, Stochastic Lifetime and Extreme Capital-Loss Risk
 
@@ -366,7 +444,7 @@
 
     arXiv:2612.08100v1 Announce Type: new  Abstract: This paper develops a unified stochastic, pricing, and actuarial framework for Athena autocallable structured notes. Their contractual structure combines discrete early redemption, a stochastic effective lifetime, and conditional capital-loss exposure, creating an asymmetric role for upward and downward tail movements. To represent these features, we introduce a two-tail tempered-Pareto stochastic-volatility jump-diffusion (TTP--SVJD) model specified jointly under the physical measure $\mathbb P$ and an equivalent martingale measure $\mathbb Q$. The passage from $\mathbb P$ to $\mathbb Q$ is constructed through an explicit change of Brownian drifts and the compensator of the marked jump process, clarifying which parameters are preserved and which reflect volatility and jump risk premia. Stochastic volatility and continuously distributed jump marks generate market incompleteness, so no-arbitrage does not determine a unique pricing measure
     
-[^23]: 日本各市町村的食品零售与餐饮服务可达性
+[^28]: 日本各市町村的食品零售与餐饮服务可达性
 
     Access to Food Retail and Food Service across Japan's Municipalities
 
@@ -380,7 +458,7 @@
 
     arXiv:2612.08097v1 Announce Type: new  Abstract: This paper examines how food retail and food service differ in their spatial organization across Japan's municipalities and how establishment counts relate to geographic access. Using Japan's 2012, 2016, and 2021 Economic Censuses, I compare establishment counts, total persons engaged, and average labor scale at a given population. A 1% reduction in administrative area is associated with 0.1425% fewer food and beverage retail supply (FRS) establishments, compared with a smaller and less precisely estimated 0.0382% decline for meal-oriented food-service supply (FSS). Baseline common-sample comparisons show statistically significant sectoral differences in the compactness gradients for establishment counts, total persons engaged, and average establishment size. Average persons engaged per establishment increases in both sectors, and sector-specific common-sample log decompositions show that this intensive margin offsets 85.5% and 109.2% of
     
-[^24]: 基于OHLCV数据的新型物理启发交易信号：加速度、相对反弹、临界减速、共识与成交量推进
+[^29]: 基于OHLCV数据的新型物理启发交易信号：加速度、相对反弹、临界减速、共识与成交量推进
 
     Novel Physics-Inspired Trading Signals from OHLCV Data: Acceleration, Relative Rebound, Critical Slowing, Consensus, and Volume Propulsion
 
@@ -394,7 +472,7 @@
 
     arXiv:2612.08094v1 Announce Type: new  Abstract: This paper defines six causal, long-only trading rules from OHLCV bars, adapting ideas from mechanics, stochastic dynamics, critical transitions, statistical physics, and volume-mediated price models. The rules are Candle Acceleration; an acceleration-gap adaptation of the coefficient-of-restitution (COR) dip indicator; Oscillator Well; Critical Slowing; Spin Consensus; and Volume Propulsion. Each uses finite-window features and explicit entry and exit conditions. They are statistical heuristics, not literal physical laws or evidence of a physical market mechanism.   We report 512 selected walk-forward results for eight U.S. equities, four intraday intervals, and equity and synthetic-call modes. In equity mode, physics-inspired strategies have median absolute maximum drawdowns 7.0 to 15.5 percentage points smaller than RSI comparators at every interval, but lower median returns and Sharpe ratios at 15-minute, 30-minute, and one-hour inte
     
-[^25]: 年轻劳动者与受生成式AI影响最大的职业：来自2015-2026年当期人口调查的证据
+[^30]: 年轻劳动者与受生成式AI影响最大的职业：来自2015-2026年当期人口调查的证据
 
     Young Workers and Generative-AI-Exposed Occupations: Evidence from the Current Population Survey, 2015-2026
 
@@ -408,7 +486,7 @@
 
     arXiv:2612.08082v1 Announce Type: new  Abstract: Payroll records show that employment of U.S. workers aged 22 to 25 fell behind in the occupations most exposed to generative artificial intelligence after late 2022. I test whether public survey data show the same shift. Using 141 monthly files of the Current Population Survey (January 2015 to October 2026) and exposure quintiles frozen on employment in a base year (December 2021 to November 2022), I estimate a pre-specified triple difference: the change in the ratio of employment in the two most exposed quintiles to the three least exposed at ages 22-25, relative to the same ratio at ages 35-49. This ratio of ratios fell 9.0% between the base year and December 2024 to October 2026 (95% confidence interval 3.2% to 14.4%, household-clustered bootstrap, used for every interval below). Four qualifiers matter. About 38% of the estimate (13% to 92%) comes from a rise in the older group's ratio, and against ages 50-64 the interval includes zer
     
-[^26]: 中国企业的盈利持续性与会计信息
+[^31]: 中国企业的盈利持续性与会计信息
 
     Profitability Persistence and Accounting Information in Chinese Firms
 
@@ -422,7 +500,7 @@
 
     arXiv:2612.08059v1 Announce Type: new  Abstract: How persistent is firm profitability, and what do accounting ratios reveal beyond current performance? We study next-year return on equity (ROE) in two historical Chinese listed-company data snapshots. In the primary panel, with 15,258 observations for 2015--2019, positive ROE is substantially more persistent than negative ROE in least-absolute-deviations (LAD) forecasts. Allowing persistence to differ across these states reduces mean absolute forecast error by 0.517 ROE percentage points relative to linear persistence. Eight asset-scaled accounting ratios add a further 0.051 points, or 0.49%. This accounting increment comes from nonnegative-ROE observations, reverses among negative-ROE observations, and is not clearly distinguishable from zero in 2020. An overlapping public panel with different ROE and predictor definitions also shows a smaller gain from additional accounting information than from sign asymmetry. A near-zero equity deno
     
-[^27]: 1965-2025年：桶数超越基于质量的能量当量，但两者均持续增长
+[^32]: 1965-2025年：桶数超越基于质量的能量当量，但两者均持续增长
 
     From 1965-2025 Barrels Outrun Mass-Based Energy Equivalents, But Both Keep Growing
 
@@ -436,7 +514,21 @@
 
     arXiv:2612.08032v1 Announce Type: new  Abstract: World oil production reaches new highs both in barrels and in a mass-based energy equivalent. Although the energy equivalent per barrel has declined, the total continues to grow.
     
-[^28]: 模型优势还是模型失准？基于Polymarket网球市场的前瞻性检验
+[^33]: 税务筹划的竞争优势
+
+    The Competitive Advantage of Tax Planning
+
+    [https://arxiv.org/abs/2612.08020](https://arxiv.org/abs/2612.08020)
+
+    本文研究发现企业税务筹划虽能带来一定的超额股东回报，但其幅度远小于名义节税额，解释力低于销售增长等其他商业策略指标，且优势不具有持续性。
+
+    
+
+    企业税务筹划是否如许多人认为的那样能创造实质性的竞争优势？本文考察了这种优势的存在性、大小和持续性。我发现，以实际税率净下降为代表的企业税务筹划创新确实能带来超额股东回报（高于资本成本的回报），这表明这种优势是存在的。然而，这些超额回报的绝对幅度较小，远低于名义节税额。与其他成功商业战略的指标相比，税务筹划创新的因素载荷较小，对超额回报变化的解释力也较弱。仅销售增长一项对超额回报变化的解释力就是税务筹划的七倍以上。即使是利息支出的减少——此前研究发现资本重组难以实现的一个指标——其表现也优于税务筹划。而且这种优势并不具有持续性。
+
+    arXiv:2612.08020v1 Announce Type: new  Abstract: Does corporate tax planning create a substantial competitive advantage, as many believe? This paper examines the advantage's existence, magnitude, and persistence. I find that corporate tax planning innovations, proxied by net decreases in effective tax rates, do contribute to excess shareholder returns (returns above the cost of capital), indicating that the advantage exists. However, the absolute magnitude of these excess returns is modest, far smaller than the nominal tax savings. Compared with other indicators of successful business strategies, tax planning innovations have smaller factor loadings and account for less variation in excess returns. Sales growth alone explains more than seven times as much of the variation in excess returns as tax planning does. Even reductions in interest expense, an indicator of capital restructuring that prior research finds difficult to achieve, outperform tax planning. Nor does the advantage persis
+    
+[^34]: 模型优势还是模型失准？基于Polymarket网球市场的前瞻性检验
 
     Model Edge or Model Miscalibration? A Prospective Test on Polymarket Tennis
 
@@ -450,7 +542,7 @@
 
     arXiv:2612.08019v1 Announce Type: new  Abstract: Claims that machine-learning models beat betting markets usually rest on the model's edge, its disagreement with the price, mixing information the price lacks with the model's own miscalibration. We separate the two on Polymarket tennis, logging live ensemble forecasts before resolution (April-June 2026; 5,498 resolved observations). The market is calibrated before play; the live ensembles are not. A clean rebuild restores calibration, locating the defect in the pipeline, yet ranks worse than the market on 486 shared matches; recalibration fixes scale, not ranking. Controlling for the current price, the models anticipate the pre-start price a day ahead, mostly on markets whose order book has not formed, and add almost nothing from six hours out. The negative edge coefficient a naive regression returns is omitted-variable bias. No taker strategy earns a gross return significantly above zero. An edge against a market price is not evidence 
     
-[^29]: 学术界的薪资期望：一项关于性别差异的大规模研究
+[^35]: 学术界的薪资期望：一项关于性别差异的大规模研究
 
     Salary Expectations in Academia: A Large-Scale Study of Gender Differences
 
@@ -464,7 +556,7 @@
 
     arXiv:2612.07997v1 Announce Type: new  Abstract: In this examination of gender differences in financial expectations in academia, we used survey data (N = 10,788 scientists and scholars, 18 academic disciplines) integrated with individual-level bibliometric and demographic data from Scopus. We studied what Polish scientists and scholars with various demographic characteristics, academic attitudes, and bibliometric profiles considered their expected salary, or the most appropriate salary for their current position. Top salary-expectation academics were defined as the upper 10% of scientists and scholars in terms of their self-reported expected salary. Our results show that gender differences are much weaker than expected: Women generally tend to have almost equal expected salaries compared to men across age groups, academic positions, and disciplines. Although men are 56% overrepresented in the top salary-expectation group, their financial expectations are similar to those of women. Amo
     
-[^30]: BATTLE：面向一般和随机博弈的信念增强双时间尺度学习算法及其在算法合谋中的应用
+[^36]: BATTLE：面向一般和随机博弈的信念增强双时间尺度学习算法及其在算法合谋中的应用
 
     BATTLE: Belief-Augmented Two-Timescale Learning Algorithm for General-Sum Stochastic Games and its Application in Algorithmic Collusion
 
@@ -478,7 +570,7 @@
 
     arXiv:2612.07868v1 Announce Type: new  Abstract: We propose a belief-augmented two-timescale learning (BATTLE) algorithm for general-sum multi-agent reinforcement learning. Rather than solving a Nash equilibrium each episode as in the traditional Nash Q-learning, our approach combines a perturbed best-response rule, a fictitious-play belief estimator that requires observing only rivals' actions, and a two-timescale schedule that updates Q-values faster than policies and beliefs to tame non-stationarity. We prove that, from any initialization in the basin of a Lyapunov-stable rest point, the process converges with high probability to an $\epsilon$-Nash equilibrium, without the global-optimum or saddle-point conditions the literature typically imposes. Applying BATTLE to the numerical examples of Bertrand oligopoly and algorithmic market making, we find that collusion is contingent, not universal. We isolate several decisive factors behind collusion formation. Initial policies and agents
     
-[^31]: （凸）序得以恢复：非相关模型中的Gatheral猜想
+[^37]: （凸）序得以恢复：非相关模型中的Gatheral猜想
 
     (Convex) order restored: Gatheral conjecture in uncorrelated models
 
@@ -492,7 +584,7 @@
 
     arXiv:2612.07824v1 Announce Type: new  Abstract: In this work we consider the Gatheral conjecture for uncorrelated stochastic volatility models, namely the models in which the variance process is independent of the spot Brownian motion. For these models the implied volatility is U-shaped in log-forward moneyness. Somewhat surprisingly, this is not necessarily the case for the corresponding local volatility. Under mild regularity conditions, the Gatheral conjecture holds if, at almost every maturity, the local volatility slice is U-shaped for every rescaling \(\alpha V\), \(\alpha>0\). This shape condition is equivalent to \(\E[V_t\mid I_t=i]\) being nondecreasing in integrated variance \(i\) at those maturities. We illustrate the result with the Heston model under the Feller condition and shed more light on the counterexample of Beiglb\"ock, Friz and Sturm.
     
-[^32]: 共识陷阱：大语言模型驱动的算法交易、交易拥挤与数字资产市场的脆弱性
+[^38]: 共识陷阱：大语言模型驱动的算法交易、交易拥挤与数字资产市场的脆弱性
 
     The Consensus Trap: LLM-Driven Algorithmic Trading, Crowding, and Fragility in Digital Asset Markets
 
@@ -506,7 +598,7 @@
 
     arXiv:2612.05866v1 Announce Type: cross  Abstract: Institutional traders increasingly deploy foundation large language models (LLMs) to parse real-time news and execute low-latency algorithmic strategies, yet shared model architectures risk synchronizing order flows across the market. Exploiting the public launch of GPT4 as an exogenous shock in a 24/7 digital asset market free of trading halts, we employ a triple-difference (DDD) design across 20 major digital assets, comparing news-intensive to news-sparse digital assets during acute information arrivals. We uncover a fundamental efficiency-fragility trade-off: while foundation LLMs compress effective bid-ask spreads and accelerate intraday price discovery during news shocks, they simultaneously trigger a 48.30% surge in intraday flash crash tail risk. Using explainable machine learning, including Extreme Gradient Boosting (XGBoost) and Shapley Additive Explanations (SHAP), along with non-parametric bootstrap mediation, we show that 
     
-[^33]: 从国家层面结果到产品层面指标：基于国际贸易数据的去偏机器学习
+[^39]: 从国家层面结果到产品层面指标：基于国际贸易数据的去偏机器学习
 
     From National Outcomes to Product-Level Indicators: Debiased Machine Learning with International Trade Data
 
@@ -520,7 +612,7 @@
 
     arXiv:2612.05850v1 Announce Type: new  Abstract: Integrating additional objectives, such as sustainability outcomes, into economic complexity and relatedness analyses requires granular product-level indicators. However, such fine-grained measures are often scarcely available and may be biased by unobserved confounding factors. We therefore propose a trade-based Product-level Debiased Machine Learning (P-DML) approach that isolates the contribution of granular (4-digit of the Harmonized System) product exports to a country-level outcome, while accounting for high-dimensional country and product controls. We apply the method to national CO$_2$ emissions and validate the resulting product-level estimates against an external, life cycle-based product emission benchmark. The P-DML estimates correspond considerably better with this benchmark than conventional weighted average-based indicators. Moreover, in a semi-synthetic setting in which the outcome is generated from observed exports and k
     
-[^34]: 因子载荷在排序上呈线性
+[^40]: 因子载荷在排序上呈线性
 
     Factor loadings are linear in the rank
 
@@ -534,7 +626,7 @@
 
     arXiv:2612.04009v1 Announce Type: new  Abstract: Factor portfolios are often built with weights that are linear in the rank of the stocks according to a characteristic. This is a convention, adopted for its robustness to outliers. We recall a measurement showing that it is also an empirical law. For large US stocks, the loadings on the factor associated with a characteristic are measured, with no assumption on their shape, by principal component analysis under constraint. For nine of fourteen characteristics, including all the strongest but one, they are linear in the rank. We propose an interpretation based on investors who sort stocks with no preferred quantile
     
-[^35]: 面向多资产奇异期权稳健定价与对冲的可观测变量增强鞅最优传输
+[^41]: 面向多资产奇异期权稳健定价与对冲的可观测变量增强鞅最优传输
 
     Observable-Augmented Martingale Optimal Transport for Robust Pricing and Hedging of Multi-Asset Exotics
 
@@ -548,7 +640,7 @@
 
     arXiv:2612.02887v1 Announce Type: new  Abstract: Multi-period multi-asset martingale optimal transport (MOT) fixes the one-dimensional risk-neutral marginals of each asset at each date but leaves cross-asset and intertemporal dependence largely unspecified. We augment this framework with finitely many statically traded observables for robust pricing and hedging. This observable-augmented MOT (OA-MOT) adds linear pricing constraints to one-dimensional marginal calibration, with multipliers that are static positions enlarging the static hedge space beyond separable vanilla portfolios. Under continuous separable integrable growth bounds and a relative-interior condition on observable prices, we prove augmented duality and show that an optimal martingale law and optimal observable multipliers exist, including for barrier payoffs and observables with marginal-null discontinuities. Under irreducibility of the marginal sequences, we also obtain a limiting global hedge with the contact-set pro
     
-[^36]: 利用外部信息清洗相关矩阵：最大方差估计量
+[^42]: 利用外部信息清洗相关矩阵：最大方差估计量
 
     Cleaning correlation matrices with external information: the Maximum Variance estimat
 
@@ -562,7 +654,7 @@
 
     arXiv:2611.30843v1 Announce Type: new  Abstract: Rotationally invariant estimators clean the eigenvalues of an empirical correlation matrix but keep its noisy eigenvectors. We study an estimator that corrects the eigenvectors by using external information, namely a partition of the assets into groups such as asset classes or regions. The Maximum Variance (MaxVar) estimator restricts the leading eigenvectors to linear combinations of the maximum-variance portfolios of the groups and replaces the rest of the spectrum by a single eigenvalue. It is a factor model with about n parameters instead of n2/2, and it is positive de nite even when the number of observations is smaller than the number of assets n. We apply it to the correlation matrix of 47 futures on stock indices, bonds and currencies, with the three asset classes as groups. In an illustrative Monte Carlo test, in which the reference matrix has the structure assumed by the estimator, the distance to the reference is reduced by on
     
-[^37]: 无限均值背景下风险模型的风险分担
+[^43]: 无限均值背景下风险模型的风险分担
 
     Risk sharing for background risk models with infinite mean
 
@@ -576,7 +668,7 @@
 
     arXiv:2611.27485v1 Announce Type: new  Abstract: Risk sharing is usually viewed as beneficial for risk-averse agents facing independent risks with finite means, but this situation can be reversed for infinite-mean losses. In this paper, we explore the effects of risk sharing for positively dependent infinite-mean losses using background risk models. Under both linear and conditional mean risk sharing, we show that risk sharing of infinite-mean losses can increase the risk in the sense of usual stochastic order. Our results cover classical multivariate loss distributions, including the Pareto-Clayton and the Fr\'echet-Gumbel models. For linear risk sharing, we further derive stochastic dominance relations between diversified portfolios, including those with Pareto marginals coupled by convex mixtures of commonly used Archimedean copulas. For conditional mean risk sharing, we additionally discuss peakedness and stochastic order relations for stable distributions. Consequently, under the 
     
-[^38]: 面向智能体商务的可信金融数据：一个用于信用风险、欺诈检测与安全支付决策的多智能体框架
+[^44]: 面向智能体商务的可信金融数据：一个用于信用风险、欺诈检测与安全支付决策的多智能体框架
 
     Trusted financial data for agentic commerce: A multi-agent framework for credit risk, fraud detection, and secure payment decisions
 
@@ -590,7 +682,7 @@
 
     arXiv:2611.18651v1 Announce Type: new  Abstract: Financial institutions increasingly require intelligent risk-management systems that combine predictive performance with data reliability, interpretability, and adaptable decision policies for emerging agentic commerce environments. This study proposes a Trusted Financial Data (TFD) Multi-Agent Framework that integrates predictive risk modeling, behavioral intelligence, data-trust assessment, explainable artificial intelligence, and uncertainty-aware decision orchestration for credit-default and payment-fraud management. The framework translates heterogeneous risk and trust signals into interpretable Approve, Review, and Decline decisions using fixed and adaptive decision policies. Experimental evaluation was conducted on the Home Credit Default Risk and IEEE-CIS Fraud Detection datasets against five machine-learning baselines: Logistic Regression, Random Forest, XGBoost, LightGBM, and Multi-Layer Perceptron. Adaptive TFD achieved recall
     
-[^39]: 所有权与非中性技术变革：来自中国国有企业私有化的证据
+[^45]: 所有权与非中性技术变革：来自中国国有企业私有化的证据
 
     Ownership and Non-Neutral Technological Change: Evidence from China's State-Owned Enterprise Privatization
 
@@ -604,7 +696,7 @@
 
     arXiv:2610.08729v1 Announce Type: new  Abstract: I estimate firm-level capital-, labor-, and material-augmenting productivity for Chinese manufacturing, 1998--2008, and the effect of state-owned enterprise (SOE) privatization on each. Results show technological change is strongly biased toward capital and labor. Private firms operate above SOEs on capital and labor, but below on materials. Privatization raises labor-augmenting productivity right after the transition, a front-loaded gain that fades on the full panel but persists among 1998 incumbents. It leaves capital-augmenting productivity no higher and modestly lowers materials. The SOE sector's catch-up runs through restructuring of the plants the state kept, with exit of overstaffed plants adding to the labor gain.
     
-[^40]: 随机Knothe-Rosenblatt方法：随机局部波动率模型的光速校准
+[^46]: 随机Knothe-Rosenblatt方法：随机局部波动率模型的光速校准
 
     Stochastic Knothe-Rosenblatt: Light-speed Calibration of Stochastic Local Volatility Models
 
@@ -618,7 +710,7 @@
 
     arXiv:2609.39256v1 Announce Type: new  Abstract: European option smiles determine the risk-neutral marginal laws of an asset, but not their intertemporal coupling, which is decisive for many applications. The Bass martingale construction selects, among all calibrated martingales, the one closest to Bachelier dynamics; it permits fast calibration at discrete maturities and recovers the Dupire local-volatility (LV) model as the maturity grid is refined.   This article develops a modular calibration overlay for existing stochastic and path-dependent volatility models. We recursively construct a martingale that matches all prescribed marginals exactly while remaining as close as possible, in an adapted Knothe-Rosenblatt sense, to the reference dynamics. As with the Bass LV model, each calibration step is amenable to an efficient Martingale Sinkhorn algorithm. We develop the theoretical foundations, numerical implementation and consider convergence to the SLV model. We also benchmark the me
     
-[^41]: 人们会对被标记为人类的竞争者升级投入，而对被标记为优化机器的竞争者则有所保留
+[^47]: 人们会对被标记为人类的竞争者升级投入，而对被标记为优化机器的竞争者则有所保留
 
     People escalate against a competitor labelled human and hold back against one labelled an optimising machine
 
@@ -632,7 +724,7 @@
 
     arXiv:2609.21439v1 Announce Type: cross  Abstract: People increasingly compete against AI agents rather than other human opponents. We distinguish two channels: an opponent effect and an information effect. These are different elements with different consequences: the opponent effect is specific to a given computational system, the information effect a property of the information environment that an organisation or policymaker can control. We separate them in a preregistered experiment (N = 1,395) using a dynamic all-pay auction, a repeated contest in which escalation of commitment arises from the incentives. What participants are told about the opponent (human, an AI trained to imitate people, or an AI trained to compete well) is varied and crossed with who they actually face, in a deception-free design. What people are told influences escalation: the median price rises by 6.7 points when a human might be the opponent and falls by 8.8 when an optimising machine might be, a spread of a
     
-[^42]: 智能体AI编排异构经济模型用于能源危机的快速多情景分析
+[^48]: 智能体AI编排异构经济模型用于能源危机的快速多情景分析
 
     Agentic AI Orchestration of Heterogeneous Economic Models for Rapid, Multi-scenario Analysis of Energy Crises
 
@@ -646,7 +738,7 @@
 
     arXiv:2607.23313v2 Announce Type: replace  Abstract: Rigorous economic models can take months to construct, yet energy crises demand decisions from policymakers within days or even hours. Any disruption in energy markets is not isolated but rapidly disseminates through interlinked global systems. Off-the-shelf models that already exist typically focus only on limited aspects of the system and are distributed across research groups, programming languages, software architectures not designed for model integration, and incompatible formats. Integrating these models manually can take longer than the crisis itself, forcing analysts to rely on whichever models are easiest to connect and leaving consequential scenarios unexplored. Policymakers must make rapid decisions with obstructed and limited information. We show that large language models can perform the critical integration directly. The system constructs internally consistent scenarios, translates assumptions into model-specific inputs
     
-[^43]: 与人工智能谈论政治
+[^49]: 与人工智能谈论政治
 
     Talking Politics with Artificial Intelligence
 
@@ -660,7 +752,7 @@
 
     arXiv:2607.00551v3 Announce Type: replace  Abstract: Research on artificial intelligence (AI) and politics studies what language models say but rarely asks what citizens request of them. I argue that the political use of conversational AI is the delegation of political tasks. Citizens hand a system the work of informing, writing, and judging, and the institutions under which they live set those tasks. I examine the argument with requests in three public collections of conversations with AI systems, a comparison of 41 countries, and case studies of mainland China and the United States. Three findings emerge. First, about 2 in 5 political requests seek information, and requests for an opinion or argument, about 1 in 7, concentrate on ideology and identity. Second, the mix of tasks is similar in democracies and autocracies and tends to vary with internet access and income. Third, two case studies show that institutions determine what the tasks are for and that major political events raise
     
-[^44]: 竞争性卫星布局与地球静止轨道的经济地理学
+[^50]: 竞争性卫星布局与地球静止轨道的经济地理学
 
     Competitive satellite placement and the economic geography of the geostationary orbit
 
@@ -674,7 +766,7 @@
 
     arXiv:2606.25283v3 Announce Type: replace  Abstract: The geostationary orbit (GEO) carries most of the world's satellite communications revenue. The International Telecommunication Union (ITU) coordinates and records frequency assignments and associated orbital positions through national administrations without a market price. We study how commercial operators locate along GEO within this administrative regime. Using a spatial sorting model, we show that commercial satellites are placed in proportion to the reachable income below a GEO longitude, spatially discounted by viewing angle. We estimate a placement elasticity close to one, meaning that satellite counts above a longitude rise proportionately with reachable income. The number of government satellites, by contrast, rises in proportion to the population a GEO longitude covers. We validate the commercial model by showing that parameters estimated on 2012 placements predict the 2021 distribution well and that the model rejects trea
     
-[^45]: 路径空间鲁棒贝叶斯投资组合选择
+[^51]: 路径空间鲁棒贝叶斯投资组合选择
 
     Path-Space Robust Bayesian Portfolio Selection
 
@@ -688,7 +780,7 @@
 
     arXiv:2606.24212v2 Announce Type: replace  Abstract: A Bayesian investor learns an unknown asset drift by Kalman--Bucy filtering and trades using the resulting estimate, but the observation model used for learning may itself be misspecified. We make the portfolio robust to an adversary who distorts the law of observed prices and pays a relative-entropy penalty. A single distortion affects both trading returns and learning, since wealth and the drift estimate respond to the same observed prices. The observation market is complete, so the fixed-target problem becomes an optimization over terminal tracking errors. Entropy duality removes the adversary's inner optimization, and the pricing budget reduces the investor's problem to one scalar equation for the budget multiplier. We show that the resulting payoff is replicable, and together with its worst-case measure forms an attained saddle. The robust position has the same sign as the non-robust one but a smaller size, and it tends to zero 
     
-[^46]: 从机器学习到大语言模型的已发表收益预测因子
+[^52]: 从机器学习到大语言模型的已发表收益预测因子
 
     Published Return Predictors from Machine Learning to Large Language Models
 
@@ -702,7 +794,7 @@
 
     arXiv:2605.23905v2 Announce Type: replace-cross  Abstract: Published stock-return predictors often earn less after publication. We ask whether this decline became larger as machine learning and, from late 2022, large language models spread through asset management. We study monthly returns for 210 U.S. predictors through 2024, separating publication vintage, calendar time, and months since publication. The updated data preserve a large post-publication loss, with the pooled decline reaching 47%. They do not provide robust evidence of a larger recent loss. The most recent vintage has lower estimated retention, but the contrast is imprecise and is sensitive to the baseline window and portfolio weighting. Calendar comparisons do not show the predicted ordering, and the publication-age analysis does not identify a decay rate. Non-U.S. signs are mixed, net returns decline less than gross returns from 2005 onward, and the fund-disclosure comparison is uninformative and rests on disclosure la
     
-[^47]: TradeMech：一种具有双边恢复功能的多边交易净额结算方法
+[^53]: TradeMech：一种具有双边恢复功能的多边交易净额结算方法
 
     TradeMech: A Method to Multilaterally Net Trades with Bilateral Recovery
 
@@ -716,7 +808,7 @@
 
     arXiv:2605.15210v3 Announce Type: replace-cross  Abstract: Netting repo, bond and derivatives trades can reduce the quantities participants must deliver and change who owes each payment. TradeMech replaces bilateral trades with multilateral contracts on chains and cycles. If each nonzero bilateral net position calls for delivery of one object against a nonnegative payment in the other, the mechanism minimizes aggregate delivery of the designated object before any funding deficiency. Assigning excess units at the lowest available prices minimizes payments attached to excess endpoints. If a participant fails to fund a delivery, TradeMech restores the assigned fraction of the bilateral net position between its original counterparties and re-nets the surviving assignments. Each participant retains its contractual net position in each object. Later funding failures can change who must post funds and which trades settle.
     
-[^48]: 波动率预测的风险敏感专家路由方法
+[^54]: 波动率预测的风险敏感专家路由方法
 
     Risk-Sensitive Specialist Routing for Volatility Forecasting
 
@@ -730,7 +822,21 @@
 
     arXiv:2604.10402v5 Announce Type: replace  Abstract: Volatility forecasting becomes challenging when market conditions shift and model performance varies across market states. Motivated by this instability, we develop a risk-sensitive specialist routing framework for ETF volatility forecasting. The framework uses online risk-sensitive evaluation and state-dependent gating to combine different forecasting specialists across calm and stressed market states. Using a daily panel of six ETFs under a rolling walk-forward design, we find that the strongest forecaster is regime-dependent rather than stable across all states. Relative to the rolling-best baseline, the proposed routing framework reduces high-volatility forecast loss by about 24% and underprediction loss by about 22%. These results suggest that specialist routing provides a practical forecasting architecture that adapts to changing market conditions.
     
-[^49]: AI质量经济学：何时部分自动化才是成本最小化的选择？
+[^55]: 分层自适应采样用于无导数随机信赖域优化
+
+    Stratified adaptive sampling for derivative-free stochastic trust-region optimization
+
+    [https://arxiv.org/abs/2604.00178](https://arxiv.org/abs/2604.00178)
+
+    本文提出将分层自适应采样引入信赖域框架，在目标函数为蒙特卡洛估计的无导数非凸随机优化中，证明了分层可将几乎必然样本复杂度从O(ε^{-6})显著降低至O(ε^{-(6q+4)/(q+2)})。
+
+    
+
+    越来越多的证据表明，信赖域（TR）算法在求解目标函数为蒙特卡洛（MC）估计的无导数非凸随机优化问题时非常有效。最近的一类方法通过将估计误差控制在由信赖域半径导出的平稳性度量以下，来自适应地调整MC估计的样本量。在本工作中，我们探索了分层自适应采样策略，为TR框架提供精确的目标函数估计，从而优化达到给定ε-精度解所需的MC样本数量。对于一个q维随机输入，当采样的目标函数是分层均匀随机变量的Lipschitz函数时，我们证明了分层将几乎必然样本复杂度界从\tilde{\mathcal{O}}(\epsilon^{-6})降低到\tilde{\mathcal{O}}(\epsilon^{-(6q+4)/(q+2)})。
+
+    arXiv:2604.00178v2 Announce Type: replace-cross  Abstract: There is emerging evidence that trust-region (TR) algorithms are very effective at solving derivative-free nonconvex stochastic optimization problems in which the objective function is a Monte Carlo (MC) estimate. A recent strand of methodologies adaptively adjusts the sample size of the MC estimates by keeping the estimation error below a measure of stationarity induced from the TR radius. In this work we explore stratified adaptive sampling strategies to equip the TR framework with accurate estimates of the objective function, thus optimizing the required number of MC samples to reach a given \emph{$\epsilon$-accuracy} of the solution. For a $q$-dimensional random input, when the sampled objective is a Lipschitz function of the stratified uniform variates, we prove that stratification lowers the almost sure sample complexity bound from $\tilde{\mathcal{O}}(\epsilon^{-6})$ to $\tilde{\mathcal{O}}(\epsilon^{-(6q+4)/(q+2)})$, th
+    
+[^56]: AI质量经济学：何时部分自动化才是成本最小化的选择？
 
     The Economics of AI Quality: When Is Partial Automation Cost-Minimizing?
 
@@ -744,7 +850,7 @@
 
     arXiv:2603.29121v2 Announce Type: replace-cross  Abstract: Firms considering AI must decide whether to adopt and what system quality is worth attaining. The selected quality determines how much AI-addressable work remains with humans, and these decisions depend on provisioning scale and fixed-cost sharing. We develop a two-stage cost-minimization framework that determines adoption and operating accuracy. Fine-tuning scaling-law experiments estimate minimum development and inference cost for a given computer-vision accuracy, while an information-theoretic mapping translates accuracy and residual classification uncertainty into AI-addressable labor time saved. We calibrate the framework to 420 computer-vision-exposed task units across 263 occupations. Data combine a survey of 3,778 respondents, validated GPT-4o task decompositions, and U.S. economic statistics. Partial automation can be cost-minimizing even when the accuracy required for full automation is attainable because the marginal
     
-[^50]: 带摩擦市场中路径依赖期权定价与对冲的签名方法
+[^57]: 带摩擦市场中路径依赖期权定价与对冲的签名方法
 
     Signature approach for pricing and hedging path-dependent options with frictions
 
@@ -758,7 +864,21 @@
 
     arXiv:2511.23295v2 Announce Type: replace  Abstract: We introduce a novel signature approach for pricing and hedging path-dependent options with instantaneous and permanent market impact under a mean-quadratic variation criterion. Leveraging the expressive power of signatures, we recast an inherently nonlinear and non-Markovian stochastic control problem into a tractable form, yielding hedging strategies in (possibly infinite) linear feedback form in the time-augmented signature of the control variables, with coefficients characterized by non-standard infinite-dimensional system of Riccati equations on the extended tensor algebra. Numerical experiments demonstrate the effectiveness of these signature strategies for pricing and hedging general path-dependent payoffs in the presence of frictions. In particular, market impact naturally smooths optimal trading strategies, making low-truncated signature approximations highly accurate and robust in frictional markets, contrary to the frictio
     
-[^51]: FinEntity: 金融文本的实体级情感分类
+[^58]: 用于多资产期权傅里叶定价的希腊字母张量列车表示
+
+    Tensor train representations of Greeks for Fourier-based pricing of multi-asset options
+
+    [https://arxiv.org/abs/2507.08482](https://arxiv.org/abs/2507.08482)
+
+    本文提出通过张量交叉插值将基于傅里叶变换的多资产期权定价函数压缩为张量列车表示，从而在单次求值中即可高效计算希腊字母，并给出数值微分与解析两种实现方式，精度可与蒙特卡洛模拟相当。
+
+    
+
+    arXiv:2507.08482v2 公告类型：替换。摘要：多资产期权希腊字母（Greeks）的高效计算仍然是量化金融中的一个关键挑战。我们提出了一个框架，通过张量交叉插值对基于傅里叶变换（FT）的定价函数进行张量列车（TT）学习压缩，从而在单次TT求值中计算希腊字母。基于该TT表示，我们引入了两种计算希腊字母的方法：一种是数值微分（ND）方法，即对一个张量核施加数值微分算子；另一种是解析（AN）方法，即构造基于FT定价的闭式微分表达式的TT。在Black-Scholes模型下对五资产最小看涨期权的数值实验比较了两种方法的精度、键维数和在线求值时间，结果表明这两种基于TT的方法通常都能保持与蒙特卡洛模拟相当的精度。ND方法通常达到或超过……
+
+    arXiv:2507.08482v2 Announce Type: replace  Abstract: Efficient computation of Greeks for multi-asset options remains a key challenge in quantitative finance. We propose a framework to compute Greeks in a single evaluation of a tensor train (TT), which is obtained by compressing the Fourier transform (FT)-based pricing function via TT learning using tensor cross interpolation. Based on this TT representation, we introduce two approaches to compute Greeks: a numerical differentiation (ND) approach that applies a numerical differential operator to one tensor core and an analytical (AN) approach that constructs the TT of closed-form differentiation expressions of FT-based pricing. Numerical experiments on a five-asset min-call option in the Black-Scholes model compare the accuracy, bond dimensions, and online evaluation times of the two approaches, and show that both TT-based methods generally maintain accuracy comparable to Monte Carlo simulation. The ND approach generally matches or exce
+    
+[^59]: FinEntity: 金融文本的实体级情感分类
 
     FinEntity: Entity-level Sentiment Classification for Financial Texts. (arXiv:2310.12406v1 [cs.CL])
 
@@ -772,7 +892,7 @@
 
     In the financial domain, conducting entity-level sentiment analysis is crucial for accurately assessing the sentiment directed toward a specific financial entity. To our knowledge, no publicly available dataset currently exists for this purpose. In this work, we introduce an entity-level sentiment classification dataset, called \textbf{FinEntity}, that annotates financial entity spans and their sentiment (positive, neutral, and negative) in financial news. We document the dataset construction process in the paper. Additionally, we benchmark several pre-trained models (BERT, FinBERT, etc.) and ChatGPT on entity-level sentiment classification. In a case study, we demonstrate the practical utility of using FinEntity in monitoring cryptocurrency markets. The data and code of FinEntity is available at \url{https://github.com/yixuantt/FinEntity}
     
-[^52]: 从离散实现方差的观测中估计随机波动的粗糙指数
+[^60]: 从离散实现方差的观测中估计随机波动的粗糙指数
 
     Estimating the roughness exponent of stochastic volatility from discrete observations of the realized variance. (arXiv:2307.02582v1 [q-fin.ST])
 
@@ -786,7 +906,7 @@
 
     We consider the problem of estimating the roughness of the volatility in a stochastic volatility model that arises as a nonlinear function of fractional Brownian motion with drift. To this end, we introduce a new estimator that measures the so-called roughness exponent of a continuous trajectory, based on discrete observations of its antiderivative. We provide conditions on the underlying trajectory under which our estimator converges in a strictly pathwise sense. Then we verify that these conditions are satisfied by almost every sample path of fractional Brownian motion (with drift). As a consequence, we obtain strong consistency theorems in the context of a large class of rough volatility models. Numerical simulations show that our estimation procedure performs well after passing to a scale-invariant modification of our estimator.
     
-[^53]: 自动市场制造和套利利润在手续费存在的情况下
+[^61]: 自动市场制造和套利利润在手续费存在的情况下
 
     Automated Market Making and Arbitrage Profits in the Presence of Fees. (arXiv:2305.14604v1 [q-fin.MF])
 

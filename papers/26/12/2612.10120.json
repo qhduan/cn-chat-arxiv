@@ -4,9 +4,8 @@
     "link": "https://arxiv.org/abs/2612.10120",
     "context": "Title: Stable Leadership and Coups in Political Networks\nAbstract: arXiv:2612.10120v1 Announce Type: new  Abstract: Power often changes hands not through elections but through a ``coup'' within a limited elite. In a military junta, parliamentary faction, or corporate board, the security of the incumbent depends on both the number of supporters and their proximity. We study structural foundations of political stability within an elite connected by a network. We identify networks that admit a coup-stable leader: one whom no majority of the elite prefers to replace. First, we provide a counter-example that identifies the sorts of cycles in networks that preclude existence of a coup-stable leader. Second, we extend the classic median voter theorem to several classes of networks that go well beyond linear trees and median networks. Third, we show that a stable leader need not be a network median: a leader with many connections, whose connections are shared with potential challengers, or who is close to a majority of the elite can be protected from being re",
     "path": "papers/26/12/2612.10120.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 659,
+    "translated_title": "政治网络中的稳定领导权与政变",
+    "translated_abstract": "权力的更迭往往不是通过选举，而是通过一个有限精英集团内部的“政变”实现的。在军事执政团、议会派系或公司董事会中，现任者的安全既取决于其支持者的数量，也取决于他们之间的亲近程度。我们研究了由网络连接起来的精英集团内部政治稳定的结构性基础。我们识别出了那些能够容纳一位“政变稳定”领导人的网络——即没有任何精英多数派倾向于替换的领导人。首先，我们提供了一个反例，识别出网络中阻止政变稳定领导人存在的那类循环结构。其次，我们将经典的中位选民定理扩展到若干类远超线性树和中位网络范围的网络。第三，我们证明了稳定的领导人不一定是网络中位数：一位拥有众多连接、其连接与潜在挑战者共享、或接近精英多数派的领导人，可以免受被替换的威胁。",
+    "tldr": "本文研究了精英网络中政治稳定的结构性基础，识别出政变稳定领导人存在的网络条件，将中位选民定理扩展至更广泛的网络类别，并证明稳定领导人未必是网络中位数。"
 }

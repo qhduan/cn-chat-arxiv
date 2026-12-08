@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.08823",
     "context": "Title: Context Trading in the G20 Context\nAbstract: arXiv:2612.08823v1 Announce Type: new  Abstract: The paper contains a productive application of original concept for world trading description. The comprehensive model created on this ground with the criterion of complete market clearing, a constructive description of all equilibrium states, an original algorithm for finding equilibrium with the smallest excess supply and a method of coordinating the structures of demand and supply, under which international trade is fair, was used to analyze the trade of China with main European productive economies. We present the results of the dynamics analysis for 2019--2022.",
     "path": "papers/26/12/2612.08823.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 478,
+    "translated_title": "G20背景下的情境贸易",
+    "translated_abstract": "本文包含一个原创概念的富有成效的应用，用于描述世界贸易。在此基础上建立的综合模型，包含完全市场出清的准则、对所有均衡状态的建设性描述、一种寻找最小超额供给均衡的原创算法，以及一种协调供需结构的方法——在该方法下国际贸易是公平的——被用于分析中国与欧洲主要生产型经济体的贸易。我们呈现了2019年至2022年动态分析的结果。",
+    "tldr": "本文提出一个基于完全市场出清与均衡算法的原创国际贸易模型，并以此分析2019-2022年中国与欧洲主要生产型经济体之间的贸易公平性。",
+    "en_tdlr": "This paper introduces an original context-based trading model with complete market clearing, constructive equilibrium description, and a minimal excess supply algorithm, applied to analyze fair trade dynamics between China and major European productive economies from 2019 to 2022."
 }

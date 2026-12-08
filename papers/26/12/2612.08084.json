@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.08084",
     "context": "Title: Formalizing and Evaluating Rank Preservation in Empirical Monte Carlo Studies of Causal Estimators\nAbstract: arXiv:2612.08084v1 Announce Type: cross  Abstract: Monte Carlo simulations are widely used to evaluate causal estimators and guide estimator selection in applied research. In empirical Monte Carlo studies, simulation models are often fitted to observed data and used to generate benchmark datasets with a specified target value for the causal estimand. However, it may be unclear whether the resulting benchmarks reproduce the conclusions that would have been obtained under the original data-generating process. In this paper, we formalize benchmarks in empirical Monte Carlo studies as pairs consisting of a dataset law and a reference estimand value, which are designed to approximate an unavailable target benchmark under the unknown data-generating process. To illustrate our framework and gain empirical evidence, we employ two established collections of data-generating designs from the causal-inference literature to compare outcome simulators in their ability to preserve estimator rankings ",
     "path": "papers/26/12/2612.08084.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 634,
+    "translated_title": "在因果估计量的经验蒙特卡洛研究中形式化与评估排序保持性",
+    "translated_abstract": "蒙特卡洛模拟被广泛用于评估因果估计量并指导应用研究中的估计量选择。在经验蒙特卡洛研究中，模拟模型通常拟合于观测数据，并用于生成具有特定因果估计对象目标值的基准数据集。然而，由此得到的基准是否能够复现在原始数据生成过程下本应获得的结论，可能并不明确。本文将经验蒙特卡洛研究中的基准形式化为由数据集分布和参考估计对象值构成的数对，其目的是在未知的数据生成过程下逼近一个不可获得的目标基准。为阐释我们的框架并获得经验证据，我们采用因果推断文献中两组既有的数据生成设计集合，来比较各种结局模拟器在保持估计量排序方面的能力。",
+    "tldr": "本文将经验蒙特卡洛研究中的基准形式化为数据集分布与参考估计值的配对，并利用因果推断文献中的数据生成设计评估不同结局模拟器能否保持估计量的排序。",
+    "en_tdlr": "This paper formalizes benchmarks in empirical Monte Carlo studies as pairs of dataset laws and reference estimand values, and uses established data-generating designs from the causal-inference literature to evaluate how well different outcome simulators preserve estimator rankings."
 }

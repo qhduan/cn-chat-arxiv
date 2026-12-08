@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2507.12581",
     "context": "Title: Cross-World Assumption and Refining Prediction Intervals for Individual Treatment Effects\nAbstract: arXiv:2507.12581v3 Announce Type: replace-cross  Abstract: While average treatment effects (ATE) and conditional average treatment effects (CATE) provide valuable population- and subgroup-level summaries, they fail to capture uncertainty at the individual level. For high-stakes decision-making, individual treatment effect (ITE) estimates must be accompanied by valid prediction intervals that reflect heterogeneity and unit-specific uncertainty. However, the fundamental unidentifiability of ITEs limits the ability to derive precise and reliable individual-level uncertainty estimates. To address this challenge, we investigate the role of a cross-world correlation parameter, $ \\rho(x) = \\text{cor}\\big(Y(1), Y(0) \\mid X = x\\big) $, which describes the dependence between potential outcomes, given covariates, in the Neyman-Rubin super-population model with i.i.d. units. Although $ \\rho $ is fundamentally unidentifiable, in many real-world applications it can still be bounded or approximately ",
     "path": "papers/25/07/2507.12581.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 692,
+    "translated_title": "跨世界假设与个体处理效应预测区间的精细化",
+    "translated_abstract": "尽管平均处理效应（ATE）和条件平均处理效应（CATE）能够提供有价值的总体和子群体层面的摘要信息，但它们无法刻画个体层面的不确定性。对于高风险决策而言，个体处理效应（ITE）的估计必须伴随有效的预测区间，以反映异质性和特定单元的不确定性。然而，ITE在根本上的不可识别性限制了获得精确可靠个体层面不确定性估计的能力。为应对这一挑战，我们研究了跨世界相关参数 ρ(x) = cor(Y(1), Y(0) | X = x) 的作用，该参数描述了在具有独立同分布单元的Neyman-Rubin超总体模型中，给定协变量后潜在结果之间的依赖关系。尽管 ρ 在根本上不可识别，但在许多现实应用中，它仍然可以被界定或近似估计……",
+    "tldr": "本文通过引入描述潜在结果间依赖关系的跨世界相关参数ρ(x)，在ITE根本不可识别的限制下，为个体处理效应构建更精细、可靠且能反映个体异质性不确定性的预测区间。",
+    "en_tdlr": "This paper leverages a cross-world correlation parameter ρ(x) describing dependence between potential outcomes to refine prediction intervals for individual treatment effects, addressing their fundamental unidentifiability and capturing unit-specific uncertainty for high-stakes decision-making."
 }

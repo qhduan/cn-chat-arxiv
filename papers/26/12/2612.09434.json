@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.09434",
     "context": "Title: RIPPLE: Exploiting Token Stability Propagation for Efficient Diffusion LLM Decoding\nAbstract: arXiv:2612.09434v1 Announce Type: new  Abstract: Masked diffusion large language models (dLLMs) promise fast generation through parallel token unmasking, yet their practical decoding efficiency is often limited by conservative block-wise decoding. Existing block-wise diffusion decoders restrict token commitment to the current active block, typically selecting only a subset of high-confidence tokens. As a result, already-stabilized tokens outside the active block are not committed until the frontier reaches them, leaving much of the model's potential parallelism unrealized. We observe an empirical regularity in the denoising process: once a token's predictive distribution stops changing across denoising steps, its neighbors tend to stabilize shortly afterward, propagating outward like a ripple. Based on this observation, we introduce RIPPLE, a training-free decoding algorithm with a stability-aware scheduling strategy. Within the current active block, RIPPLE commits multiple high-confid",
     "path": "papers/26/12/2612.09434.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 702,
+    "translated_title": "RIPPLE：利用令牌稳定性传播实现高效扩散大语言模型解码",
+    "translated_abstract": "掩码扩散大语言模型（dLLM）有望通过并行解除掩码实现快速生成，但其实际解码效率往往受到保守的按块解码方式的限制。现有的按块扩散解码器仅将令牌提交限制在当前活动块内，通常只选择一部分高置信度令牌。因此，活动块之外已经稳定的令牌必须等到解码前沿到达时才能被提交，使得模型的大部分潜在并行能力未能发挥。我们在去噪过程中观察到一种经验规律：一旦某个令牌的预测分布在去噪步骤之间不再变化，其邻近令牌往往会在随后不久趋于稳定，如同涟漪一般向外传播。基于这一观察，我们提出了RIPPLE，一种无需训练的解码算法，采用稳定性感知的调度策略。在当前活动块内，RIPPLE提交多个高置信度令牌……",
+    "tldr": "RIPPLE通过发现并利用“令牌预测分布稳定后其邻居也会随之稳定”的涟漪式传播规律，提出了一种无需训练的稳定性感知调度解码算法，突破了按块解码的限制，显著提升扩散大语言模型的并行解码效率。",
+    "en_tdlr": "RIPPLE is a training-free decoding algorithm for diffusion LLMs that exploits the empirical \"ripple\" regularity—once a token's predictive distribution stabilizes, its neighbors soon stabilize too—to propagate token commitment beyond the active block, greatly improving parallel decoding efficiency."
 }

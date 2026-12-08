@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.11345",
     "context": "Title: Leveraging API Documentation for Constraint-Aware Fuzzing\nAbstract: arXiv:2612.11345v1 Announce Type: new  Abstract: Testing software libraries is challenging because APIs often impose complex, informally documented input constraints that are difficult to encode and maintain. This limits grammar-based and constraint-aware fuzzing, which rely on accurate specifications.   We present DoGFuzz, a documentation-guided approach that uses large language models (LLMs) to translate API documentation into input constraints for off-the-shelf grammar-based fuzzers. On 1,100 Python APIs from several domains, DoGFuzz generates 11.1% more valid inputs than plain grammar-based fuzzing and explores more of the valid input space than a direct LLM baseline; its constraints reach 69.3% precision and 70.7% recall. On deep-learning libraries, it raises the pass rate from 46.5% (DocTer) to 70.3%, improves the pass rate of ACETest by 11.5 percentage points, and increases code coverage. Compared with the LLM-based fuzzer Centaur, it generates valid inputs for 243-252 of 264 AP",
     "path": "papers/26/12/2612.11345.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 702,
+    "translated_title": "利用API文档进行约束感知的模糊测试",
+    "translated_abstract": "测试软件库具有挑战性，因为API通常施加复杂的、以非正式方式记录的输入约束，这些约束难以编码和维护。这限制了基于语法和约束感知的模糊测试，因为它们依赖于准确的规范。我们提出了DoGFuzz，一种文档引导的方法，它使用大型语言模型（LLM）将API文档转换为输入约束，供现成的基于语法的模糊测试工具使用。在来自多个领域的1,100个Python API上，DoGFuzz比单纯的基于语法的模糊测试多生成11.1%的有效输入，并且比直接的LLM基线探索了更多的有效输入空间；其约束的精确率达到69.3%，召回率达到70.7%。在深度学习库上，它将通过率从46.5%（DocTer）提高到70.3%，将ACETest的通过率提高了11.5个百分点，并提高了代码覆盖率。与基于LLM的模糊测试工具Centaur相比，它为264个API中的243-252个生成了有效输入。",
+    "tldr": "DoGFuzz利用大型语言模型将API文档自动转化为输入约束，显著提升了基于语法的模糊测试工具生成有效输入的能力和代码覆盖率。",
+    "en_tdlr": "DoGFuzz leverages large language models to automatically translate API documentation into input constraints, significantly improving valid input generation and code coverage for grammar-based fuzzers."
 }

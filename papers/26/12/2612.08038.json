@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.08038",
     "context": "Title: LAGEN: Are Vision-Language Agents Latency Aware?\nAbstract: arXiv:2612.08038v1 Announce Type: new  Abstract: Foundation-model agents, such as vision-language-action (VLA) policies, suffer from action latency: the environment keeps changing while the policy computes. Faster inference reduces this delay but does not eliminate it, and training with a delay chosen in advance may not match the target deployment. Current benchmarks hide the problem by pausing the environment during inference; evaluated in real time on an RTX 3090 GPU, VLA policies on 12 environments retain a median of only 6.6% of their zero-latency return. We study how to estimate the residual latency of a deployment, adapt a policy to it, and determine when the adaptation transfers. We introduce a latency profiling and replay framework that models which delays occur and whether large delays occur on consecutive requests, then replays new delay sequences in simulation. We find that (1) Across five GPU types, three tasks, and two models, Temporal replay best matches hardware-timed pe",
     "path": "papers/26/12/2612.08038.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 750,
+    "translated_title": "LAGEN：视觉-语言智能体是否具备延迟感知能力？",
+    "translated_abstract": "基础模型智能体（如视觉-语言-动作（VLA）策略）存在动作延迟问题：在策略进行计算时，环境仍在持续变化。更快的推理可以减少这种延迟，但无法消除它，而且使用预先选定的延迟进行训练，可能无法匹配实际部署时的目标场景。当前的基准测试通过在推理期间暂停环境来掩盖这一问题；在RTX 3090 GPU上以实时方式评估时，VLA策略在12个环境中仅保留了零延迟情况下回报的中位数6.6%。我们研究如何估计某次部署的残余延迟、如何让策略适配该延迟，以及何时这种适配能够迁移。我们提出了一种延迟剖析与回放框架，该框架建模了哪些延迟会出现、以及较大的延迟是否会在连续的请求中出现，随后在仿真中回放新的延迟序列。我们发现：（1）在五种GPU、三个任务和两个模型的组合中，时序回放（Temporal replay）最能匹配硬件计时的真实表现……",
+    "tldr": "该论文提出了延迟剖析与回放框架LAGEN，揭示当前基准通过暂停环境掩盖了VLA智能体的动作延迟问题（实时评估下仅保留6.6%回报），并研究如何估计、适配和迁移部署中的残余延迟。",
+    "en_tdlr": "LAGEN introduces a latency profiling and replay framework exposing that real-time deployment causes VLA policies to retain only 6.6% of zero-latency returns, and studies how to estimate, adapt to, and transfer residual latency in embodied agents."
 }

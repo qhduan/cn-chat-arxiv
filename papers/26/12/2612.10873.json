@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.10873",
     "context": "Title: Learning Editorial Decisions as Executable Caption Programs for Unscripted Entertainment\nAbstract: arXiv:2612.10873v1 Announce Type: cross  Abstract: In unscripted entertainment, editors add on-screen captions to convey dialogue, emphasize reactions, and comment on events. Producing these captions is labor-intensive: editors must repeatedly select moments, write the text, and coordinate its display times and visual appearance. We present a framework that learns to make these decisions from what participants say and do, how events unfold, and where people appear on screen. The model outputs a caption program: a set of instructions specifying what each caption says, when it appears, and how it is displayed. We construct training pairs by recovering caption programs from edited videos and removing those captions and graphics to obtain caption-removed inputs. Trained on these pairs, an audiovisual multimodal large language model (MLLM) first predicts caption wording and display times and then their appearance from video, audio, timestamped transcripts, and information linking speech to ",
     "path": "papers/26/12/2612.10873.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 689,
+    "translated_title": "将剪辑决策学习为可执行的字幕程序：面向非脚本化娱乐内容",
+    "translated_abstract": "在非脚本化娱乐节目中，剪辑师会添加屏幕字幕来传达对话、强调人物反应，并对事件进行点评。制作这些字幕非常耗费人力：剪辑师需要反复挑选时机、撰写文本，并协调字幕的显示时间和视觉效果。我们提出了一个框架，能够根据参与者的言行、事件的展开方式以及人物在屏幕上的位置来学习做出这些决策。该模型输出一个“字幕程序”：一组指令，规定每条字幕的内容、出现时机以及显示方式。我们通过从已剪辑视频中还原字幕程序，并移除这些字幕和图形以获得无字幕输入，从而构建训练数据对。基于这些数据对进行训练后，一个视听多模态大语言模型（MLLM）首先根据视频、音频、带时间戳的转录文本以及将语音与说话者关联的信息，预测字幕的文字内容和显示时间，然后再预测其视觉呈现效果。",
+    "tldr": "提出一种由视听多模态大语言模型生成“字幕程序”的框架，能自动学习剪辑师的决策，为非脚本化娱乐视频生成字幕内容、显示时机与视觉样式，大幅减轻人工剪辑负担。",
+    "en_tdlr": "A framework that trains an audiovisual MLLM to output executable caption programs—deciding what captions say, when they appear, and how they are displayed—automating editorial captioning for unscripted entertainment videos."
 }

@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.09054",
     "context": "Title: Saidzoda-CA-E5-Large: Two Ways to Add Kazakh, Uzbek and Kyrgyz to a Tajik Embedder\nAbstract: arXiv:2612.09054v1 Announce Type: new  Abstract: To extend a Tajik text embedder to Kazakh, Uzbek and Kyrgyz, one can continue training the Tajik model on the new languages, or train the released base model on all four languages at once. We compare the two on multilingual-e5-large-instruct (560M), starting from our Saidzoda-Tajik-E5-Large: arm A continues the Tajik model on 135,000 Kazakh, Uzbek and Kyrgyz pairs with a quarter of the Tajik pairs and half of the English and Russian replay (214,904 pairs, 430 steps), and arm B trains the base model on the same new pairs with all the Tajik and replay pairs (370,140 pairs, 732 steps). Apart from our own earlier EmbeddingGemma model, we know of no retrieval embedder trained and evaluated for Tajik, Kazakh, Uzbek and Kyrgyz together. We could not distinguish the two arms: their recall@10 intervals overlap on all 14 test sets and differ by at most 0.9 points, and both keep the Tajik scores of the Tajik model; so arm A reaches the same place i",
     "path": "papers/26/12/2612.09054.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 888,
+    "translated_title": "Saidzoda-CA-E5-Large：将哈萨克语、乌兹别克语和吉尔吉斯语添加到塔吉克语嵌入模型中的两种方法",
+    "translated_abstract": "为了将塔吉克语文本嵌入模型扩展到哈萨克语、乌兹别克语和吉尔吉斯语，可以采用两种方式：一是继续在新的语言上训练塔吉克语模型，二是直接在全部四种语言上同时训练已发布的基础模型。我们在 multilingual-e5-large-instruct（560M）上对这两种方法进行了比较，起点是我们的 Saidzoda-Tajik-E5-Large：方案A在13.5万条哈萨克语、乌兹别克语和吉尔吉斯语语对上继续训练塔吉克语模型，同时加入四分之一的塔吉克语语对以及一半的英语和俄语回放数据（共214,904对，430步）；方案B则在相同的新语言语对上训练基础模型，并使用全部塔吉克语语对和回放数据（共370,140对，732步）。除了我们早期的EmbeddingGemma模型之外，据我们所知，此前尚无同时针对塔吉克语、哈萨克语、乌兹别克语和吉尔吉斯语进行训练和评估的检索嵌入模型。我们无法区分两种方案的效果：它们在全部14个测试集上的recall@10区间相互重叠，差异最多为0.9个百分点，且两者都保持了塔吉克语模型的塔吉克语分数；因此方案A达到了与方案B相同的水平。",
+    "tldr": "比较了“在塔吉克语模型上继续训练”与“在四种语言上从头训练”两种方法，发现两者在哈萨克语、乌兹别克语和吉尔吉斯语的检索效果上无显著差异，且都能保持原有塔吉克语性能。",
+    "en_tdlr": "Continuing training a Tajik embedder on new languages matches training from the base model on all four languages, with no significant recall differences and preserved Tajik performance."
 }

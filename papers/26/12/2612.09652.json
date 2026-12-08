@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.09652",
     "context": "Title: Environmental, Social, and Governance-aware portfolio investing in the presence of the risk-free asset and cardinality constraint\nAbstract: arXiv:2612.09652v1 Announce Type: new  Abstract: In the financial research community, the need to consider more aspects than return and risk, such as dividends, liquidity, and social responsibility, was noticed early. In particular, the popularity of environmental, social, and governance responsible investment has considerably increased over the past several decades. To measure how much such a responsibility is accounted for in portfolio investments, combinations of environmental, social, and governance factors in the aggregated form of composite indices are assigned to assets. Therefore, incorporating such indices into the Markowitz problem, resulting in tri-objective optimization problems, is natural, and such extensions are present in the literature. However, all of them consider only continuous variables, which results in smooth efficient frontiers. When the portfolio cardinality constraint and constraints on the lower and upper limits for asset fractions in the portfolio are consi",
     "path": "papers/26/12/2612.09652.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 622,
+    "translated_title": "在存在无风险资产和基数约束条件下的环境、社会和治理（ESG）意识投资组合",
+    "translated_abstract": "在金融研究领域，人们很早就注意到需要考虑收益和风险之外的更多方面，例如股息、流动性和社会责任。特别是，环境、社会和治理责任投资的受欢迎程度在过去几十年中显著提高。为了衡量这种责任在投资组合投资中被考虑的程度，人们将环境、社会和治理因子以复合指数的综合形式分配给资产。因此，将这些指数纳入马科维茨问题中，从而形成三目标优化问题，是很自然的事情，且此类扩展已出现在文献中。然而，所有这些研究都只考虑连续变量，这导致了光滑的有效前沿。当投资组合基数约束以及投资组合中资产份额的上下限约束被考虑时……",
+    "tldr": "该论文将ESG复合指数纳入马科维茨投资组合优化问题，并在考虑无风险资产、基数约束及资产份额上下限约束的条件下，研究三目标投资组合优化问题。",
+    "en_tdlr": "This paper incorporates ESG composite indices into the Markowitz portfolio optimization problem, studying tri-objective portfolio optimization in the presence of the risk-free asset, cardinality constraints, and lower/upper bounds on asset fractions."
 }
