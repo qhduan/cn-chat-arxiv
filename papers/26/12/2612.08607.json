@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.08607",
     "context": "Title: What-If Weights: Adapting a Frozen World Model to Physical Faults with a Few Dials\nAbstract: arXiv:2612.08607v1 Announce Type: cross  Abstract: World models let a robot plan by predicting the outcomes of its commands before executing them. Once trained, however, a world model is frozen at the physics of its training data, while the physics of a deployed robot can change at any time. For instance, when a motor starts responding more strongly than before, the model's predictions err in the same direction at every step, and the planner fails on attempt after attempt. Existing remedies either relearn many parameters from the few transitions observed on the robot, which is slow, or must be built into training, which excludes already trained models. We present What-If Weights, which prepares a frozen world model for potential faults before deployment and adapts it on the robot without fine-tuning. Our method requires no data from the faulty world, and leverages a basic simulator in which a fault can be switched on. We efficiently pre-tune a copy of the model on episodes replayed in ",
     "path": "papers/26/12/2612.08607.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1376,
+    "translated_title": "假设权重：用少量旋钮将冻结的世界模型适配到物理故障",
+    "translated_abstract": "世界模型让机器人能够在执行命令之前通过预测命令的结果来进行规划。然而，一旦训练完成，世界模型就冻结在其训练数据的物理特性上，而部署后机器人的物理特性却可能随时发生变化。例如，当电机开始比以前响应更强时，模型的预测会在每一步都朝同一方向出错，规划器便会一次又一次地失败。现有的补救措施要么从机器人在故障中观察到的少量状态转移中重新学习大量参数，速度缓慢；要么必须内置于训练过程中，这就排除了已经训练好的模型。我们提出了What-If Weights，该方法在部署之前为冻结的世界模型做好应对潜在故障的准备，并在机器人上进行适配而无需微调。我们的方法不需要来自故障世界的任何数据，而是利用一个可以开启故障的基本模拟器。我们在重放的轨迹片段上高效地预调整模型的一个副本……",
+    "tldr": "该论文提出What-If Weights方法，在部署前利用可开关故障的基础模拟器高效预调整冻结世界模型的参数副本，使机器人无需微调和故障环境数据，即可通过少量参数旋钮实时适配部署后发生的物理故障。",
+    "en_tdlr": "This paper proposes What-If Weights, a method that pre-tunes a copy of a frozen world model using a basic fault-switchable simulator before deployment, enabling robots to adapt to physical faults on the fly with just a few parameter dials, without fine-tuning or data from the faulty world."
 }

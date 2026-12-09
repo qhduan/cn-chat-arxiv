@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.08859",
     "context": "Title: PAIG-Net: A Physics-Audited Interpretable Graph Neural Network for Spatiotemporal Thermomechanical Field Prediction in LPBF-Related Laser Scanning\nAbstract: arXiv:2612.08859v1 Announce Type: new  Abstract: Artificial intelligence for smart manufacturing requires accurate and efficient process prediction, yet predictive accuracy alone does not establish which physical information is represented and used within neural surrogates. For laser scanning associated with laser powder bed fusion (LPBF), coordinated spatiotemporal thermomechanical field prediction and interpretation of learned physical representations remain challenging. In this work, a Physics-Audited Interpretable Graph Neural Network (PAIG-Net) is proposed to integrate physics-structured multi-field prediction with physically grounded interpretation of internal computation. By combining multiscale graph processing, time-dependent conditioning, thermal-mechanical coupling and deterministic constitutive closure, PAIG-Net predicts temperature rise, strain and stress fields at arbitrary query times without autoregressive rollout. Evaluation against finite-element simulations of multi-",
     "path": "papers/26/12/2612.08859.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1115,
+    "translated_title": "PAIG-Net：一种用于LPBF相关激光扫描时空热力学场预测的物理审计可解释图神经网络",
+    "translated_abstract": "智能制造中的人工智能需要准确而高效的工艺预测，然而仅有预测精度并不能确立神经代理模型中究竟表征和使用了哪些物理信息。对于与激光粉末床熔融（LPBF）相关的激光扫描，协调一致的时空热力学场预测以及对所学物理表征的解释仍然充满挑战。本工作提出了一种物理审计可解释图神经网络（PAIG-Net），将物理结构化的多场预测与基于物理的内部计算解释相融合。通过结合多尺度图处理、时间相关条件化、热-机耦合以及确定性本构闭合，PAIG-Net能够在任意查询时刻预测温升、应变和应力场，而无需自回归滚动推演。通过与多……（原文摘要在此处截断）的有限元仿真进行评估对比……",
+    "tldr": "该论文提出了物理审计可解释图神经网络PAIG-Net，将物理结构化的多场预测与基于物理的内部计算解释相结合，可免自回归推演地在任意时刻预测LPBF激光扫描中的温度、应变和应力场。",
+    "en_tdlr": "The paper proposes PAIG-Net, a physics-audited interpretable graph neural network that integrates physics-structured multi-field prediction with physically grounded interpretation of internal computation, enabling non-autoregressive prediction of temperature, strain, and stress fields at arbitrary query times in LPBF-related laser scanning."
 }

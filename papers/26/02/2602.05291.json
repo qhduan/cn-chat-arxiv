@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2602.05291",
     "context": "Title: Aspiration-Weighted Influence\nAbstract: arXiv:2602.05291v2 Announce Type: replace  Abstract: When consumers look to others' purchases for guidance, their choices can reflect both personal preferences and external influence. This paper develops a stochastic choice model that disentangles these components while allowing the consumer and the influencer to face different choice sets. Both components can be identified even when all observed choices are influenced. The consumer's idiosyncratic preferences determine her choice tendencies in the absence of influence from this source. A susceptibility parameter governs how her choices respond to the purchase frequencies she observes. Three behavioral axioms characterize the model through restrictions on how her choices respond to shifts in observed purchase frequencies. With her choice set and parameters fixed, two purchase patterns that elicit different choice distributions identify her idiosyncratic choice tendencies and susceptibility. The consumer responds more strongly to the sa",
     "path": "papers/26/02/2602.05291.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1637,
+    "translated_title": "向往加权影响",
+    "translated_abstract": "当消费者参考他人的购买行为作为指导时，其选择可能同时反映个人偏好和外部影响。本文提出了一个随机选择模型，在允许消费者与影响者面对不同选择集的情况下，将这两种成分区分开来。即使所有观测到的选择都受到影响，这两个成分依然可以被识别。消费者的独特偏好决定了她在不受该来源影响时的选择倾向；一个易感性参数则刻画了她的选择对她所观察到的购买频率的响应方式。三个行为公理通过对其选择如何随观测购买频率的变化而响应的约束来刻画该模型。在她的选择集和参数固定的情况下，两个引发不同选择分布的购买模式即可识别出她的独特选择倾向与易感性。消费者对……的反应更为强烈（原文摘要在此处截断）。",
+    "tldr": "本文提出一个随机选择模型，将消费者选择中的个人偏好与外部影响分离开来，并证明即使所有观测选择均受影响时两者仍可识别，其中独特偏好决定无影响时的选择倾向，易感性参数刻画选择对观测购买频率的响应。",
+    "en_tdlr": "This paper develops a stochastic choice model that disentangles personal preferences from external influence, showing both can be identified even when all observed choices are influenced, with idiosyncratic preferences governing uninfluenced tendencies and a susceptibility parameter capturing responsiveness to observed purchase frequencies."
 }

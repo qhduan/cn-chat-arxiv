@@ -4,9 +4,8 @@
     "link": "https://arxiv.org/abs/2612.10041",
     "context": "Title: Bielik 11B v3.2: Multilingual Continual Pre-training and Post-training for European Languages\nAbstract: arXiv:2612.10041v1 Announce Type: new  Abstract: We present Bielik 11B v3.2, a multilingual post-training iteration of the Bielik 11B v3 series. It delivers improvements in language understanding, reasoning, instruction following, tool use, and agentic capabilities without increasing the model size. It is built on the depth-upscaled 11B architecture and a multilingual continual pre-training stage shared with v3.1. We describe the training pipeline and evaluate base, supervised fine-tuned, and final instruction-tuned checkpoints across a diverse suite of benchmarks.   On a multilingual competency-map benchmark comprising 1,800 tasks, v3.2 improves the overall judge-based score from 7.35 to 8.43, outperforming v3.1 in 13 of 14 competency groups, with the largest gains in tool use (+2.69 points) and agentic capabilities (+2.63 points). The model achieves the highest reported scores within the Bielik series on the Open PL LLM Leaderboard (68.39 for Instruct and 68.47 for SFT), the Polish M",
     "path": "papers/26/12/2612.10041.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 789,
+    "translated_title": "Bielik 11B v3.2：面向欧洲语言的多语言持续预训练与后训练",
+    "translated_abstract": "我们推出了Bielik 11B v3.2，这是Bielik 11B v3系列的一个多语言后训练迭代版本。它在语言理解、推理、指令遵循、工具使用和智能体能力方面均有提升，同时未增加模型规模。该模型建立在深度上扩展的11B架构之上，并采用了与v3.1共享的多语言持续预训练阶段。我们描述了训练流程，并在多样化的基准测试套件上评估了基础模型、监督微调和最终指令微调的检查点。在一个包含1,800个任务的多语言能力图谱基准上，v3.2将整体评审评分从7.35提升至8.43，在14个能力组中的13个上超越了v3.1，其中工具使用（+2.69分）和智能体能力（+2.63分）的提升最为显著。该模型在Open PL LLM排行榜上取得了Bielik系列中最高的报告分数（Instruct为68.39，SFT为68.47）……",
+    "tldr": "Bielik 11B v3.2通过多语言持续预训练与后训练，在不增加模型规模的情况下显著提升了语言理解、推理、工具使用和智能体能力，在多项基准上超越了前代v3.1。"
 }

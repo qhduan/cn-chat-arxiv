@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.11165",
     "context": "Title: Ramsey Taxation and Public Debt in Continuous Time\nAbstract: arXiv:2612.11165v1 Announce Type: new  Abstract: We study continuous-time Ramsey taxation with Markov government spending, distortionary labor taxes, and risk-free debt. Quasi-linear preferences yield a state-constrained control problem. We prove existence of optimal policies, comparison for the coupled HJB system, and interior \\(C^{1,1}\\) regularity, yielding unique fiscal feedback and a compensated-jump Euler equation. Under irreducibility and direct transition risk to the highest spending state, the upper debt limit is inaccessible from below, while the lower limit is reached with a uniform geometric tail bound. The optimal process converges uniformly and exponentially in total variation to its unique invariant law, which has positive mass at the lower limit. We derive explicit stationary distributions for two spending states and show that annuitized debt is less volatile than the primary surplus.",
     "path": "papers/26/12/2612.11165.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 645,
+    "translated_title": "连续时间下的拉姆齐税收与公共债务",
+    "translated_abstract": "我们研究具有马尔可夫政府支出、扭曲性劳动税和无风险债务的连续时间拉姆齐税收问题。拟线性偏好使其成为一个状态约束的控制问题。我们证明了最优政策的存在性、耦合HJB方程组的比较原理以及内部 \\(C^{1,1}\\) 正则性，从而得到唯一的财政反馈规则和一个带补偿跳跃的欧拉方程。在不可约性以及向最高支出状态的直接转移风险条件下，债务上限从下方是不可达的，而下限则可达并具有一致的几何尾部界。最优过程在总变差距离下以一致的指数速度收敛到其唯一的不变分布，该分布在下限处具有正质量。我们为两个支出状态推导出显式的平稳分布，并证明年金化债务的波动性小于基本盈余。",
+    "tldr": "本文在连续时间框架下研究拉姆齐税收与公共债务问题，证明了最优财政政策的存在性、唯一性与正则性，刻画了债务上下限的可达性及长期平稳分布，并发现年金化债务比基本盈余更稳定。",
+    "en_tdlr": "This paper studies continuous-time Ramsey taxation with public debt, establishing existence, uniqueness, and regularity of optimal fiscal policies, characterizing debt limit accessibility and stationary distributions, and showing that annuitized debt is less volatile than the primary surplus."
 }

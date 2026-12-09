@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.08465",
     "context": "Title: Moved by Reasons: An Adaptive Method to Measure Normative Competence\nAbstract: arXiv:2612.08465v1 Announce Type: cross  Abstract: Reasonable and rational agents are responsive to reasons. When good reasons appear, they change their conclusions; when bad reasons and irrelevant details appear, they remain unmoved. Can large language models be responsive to reasons? Moral situations are complex and varied, and so are moral interactions with AI. To deal with this, we propose adaptive normative tests. Based on the Stanford Encyclopedia of Philosophy entry \"Moral Reasoning\", we designed seven tests to assess five abilities of moral reasoning: to see which facts matter, to distinguish irrelevant from relevant facts, to weigh conflicting reasons, to tell correct analogies from wrong ones, and to let principles and analysis adjust each other. We find that frontier models have strong moral competence: GPT-6.2 Sol and Claude Opus 5.5 both have a pass rate of 97.7%. We also find that the small model Claude Haiku 5.5 reaches a pass rate of 91%, higher than some models with mo",
     "path": "papers/26/12/2612.08465.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1411,
+    "translated_title": "因理由而动：一种测量规范能力的自适应方法",
+    "translated_abstract": "合理且理性的主体会对理由做出回应：当好的理由出现时，他们会改变自己的结论；当坏的理由和无关细节出现时，他们则不为所动。大型语言模型能否对理由做出回应？道德情境复杂多变，人与AI之间的道德互动也是如此。为应对这一问题，我们提出了自适应规范测试。基于斯坦福哲学百科全书中的“道德推理”条目，我们设计了七项测试，以评估道德推理的五种能力：识别哪些事实重要、区分相关事实与无关事实、权衡相互冲突的理由、辨别正确类比与错误类比，以及让原则与分析相互调整。我们发现前沿模型具有很强的道德能力：GPT-6.2 Sol 和 Claude Opus 5.5 的通过率均达到 97.7%。我们还发现小模型 Claude Haiku 5.5 达到了 91% 的通过率，高于某些参数更多的模型。",
+    "tldr": "本文基于斯坦福哲学百科全书“道德推理”条目提出了自适应规范测试方法，通过七项测试评估大语言模型响应道德理由的五种能力，发现前沿模型（如GPT-6.2 Sol和Claude Opus 5.5）的通过率高达97.7%，展现出强大的道德推理能力。",
+    "en_tdlr": "This paper proposes adaptive normative tests, based on the Stanford Encyclopedia of Philosophy entry \"Moral Reasoning\", that use seven tests to assess five moral reasoning abilities of LLMs, finding that frontier models like GPT-6.2 Sol and Claude Opus 5.5 achieve a 97.7% pass rate."
 }

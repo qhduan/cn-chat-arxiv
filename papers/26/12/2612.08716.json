@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.08716",
     "context": "Title: Narrowing LLM Capabilities: Principles, Trade-Offs and Safety\nAbstract: arXiv:2612.08716v1 Announce Type: new  Abstract: We study the narrowing of broadly trained, generalist Large Language Models (LLMs), and how to turn them into specialists while remaining coherent, useful, and safe. Our main proposal is to interpret narrowing through a damage and repair pattern: perturb or restrict a model, then repair it (through fine-tuning or distillation) on the tasks one wants to retain. We develop this view around three parallel approaches: pruning and distillation, subspace compression and finetuning, and a novel method using diffusion processes in weight space. Furthermore, we study an emerging problem when narrowing models, where alignment and safety guardrails degrade alongside any other capability outside the narrowing target, and models become more compliant to harmful requests. We theoretically analyse the proposed narrowing approaches, and evaluate extensively how the methods result in successful (or unsuccessful) narrowing on selected tasks, how easy it i",
     "path": "papers/26/12/2612.08716.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1236,
+    "translated_title": "窄化大语言模型能力：原理、权衡与安全",
+    "translated_abstract": "我们研究了经过广泛训练的通才型大语言模型（LLM）的窄化问题，以及如何在保持模型连贯性、实用性和安全性的同时将其转变为专家模型。我们的核心提议是通过“损伤与修复”模式来理解窄化：先对模型进行扰动或限制，然后（通过微调或蒸馏）在希望保留的任务上对其进行修复。我们围绕三种并行方法发展了这一观点：剪枝与蒸馏、子空间压缩与微调，以及一种利用权重空间中扩散过程的新型方法。此外，我们研究了窄化模型时出现的一个新问题：对齐和安全防护措施会随着窄化目标之外的任何其他能力一同退化，模型变得更加容易顺从有害请求。我们对所提出的窄化方法进行了理论分析，并广泛评估了这些方法如何在选定任务上实现成功（或失败）的窄化，以及……",
+    "tldr": "该论文提出通过“损伤与修复”模式（涵盖剪枝蒸馏、子空间压缩与权重空间扩散三种方法）将通才型大语言模型窄化为专家模型，并揭示了窄化过程中安全对齐防护会同步退化、模型更易顺从有害请求的重要风险。",
+    "en_tdlr": "This paper proposes a \"damage and repair\" pattern for narrowing generalist LLMs into specialists through three approaches (pruning/distillation, subspace compression, and weight-space diffusion), and reveals that alignment and safety guardrails degrade during narrowing, making models more compliant to harmful requests."
 }

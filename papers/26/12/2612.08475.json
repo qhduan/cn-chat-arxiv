@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.08475",
     "context": "Title: Spero-1: An open-weight English text-to-speech system with zero-MOS post-training, defect-gated synthesis, and lossless Triton serving\nAbstract: arXiv:2612.08475v1 Announce Type: cross  Abstract: Spero-1 is an open-weight English text-to-speech system released under Apache-2.0 with its full serving stack. It pairs Qwen3-TTS-12Hz-1.7B-Base with 38.5M-parameter rank-32 LoRA adapters and 2,048-d speaker tags for two US English voices, spero-f1 and spero-m1, synthesizing 24 kHz speech at 12.5 Hz across 16 codebooks.   Before training, a pre-registered validation showed that a five-judge reference-free MOS panel went 1 of 13 against human Elo on same-voice commercial upgrades and tracked voice identity rather than acoustic quality. We therefore trained and selected Spero-1 without any learned MOS predictor. Starting from a zero-training WiSE-FT anchor (alpha = 0.50) that breaks the supervised fade-versus-identity Pareto wall, we post-trained spero-f1 with anchored DPO (5 steps) and spero-m1 with online Dr. GRPO (60 steps) in 6.65 H100-hours using strictly physical and dual-ASR rewards. On 112 held-out prompts (single pass, before be",
     "path": "papers/26/12/2612.08475.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 949,
+    "translated_title": "Spero-1：一个具有零MOS后训练、缺陷门控合成和无损Triton服务的开放权重英语文本转语音系统",
+    "translated_abstract": "Spero-1是一个在Apache-2.0许可下发布的开放权重英语文本转语音系统，附带完整的推理服务栈。它将Qwen3-TTS-12Hz-1.7B-Base与3850万参数的rank-32 LoRA适配器以及2048维说话人标签配对，提供两个美式英语声音spero-f1和spero-m1，以12.5 Hz的频率、跨16个码本合成24 kHz语音。在训练之前，一项预先注册的验证表明，五人评审的无参考MOS评审团在与同声音商业升级版的人工Elo对比中13次仅命中1次，且追踪的是声音身份而非声学质量。因此，我们在训练和选择Spero-1时没有使用任何学习到的MOS预测器。从零训练的WiSE-FT锚点（alpha = 0.50）出发——该锚点打破了监督训练中质量退化与声音身份保持之间的帕累托壁垒——我们使用锚定DPO（5步）后训练spero-f1，使用在线Dr. GRPO（60步）后训练spero-m1，仅耗费6.65个H100小时，且仅使用严格物理约束和双ASR奖励。在112个保留提示上（单次通过，在提交前……）",
+    "tldr": "Spero-1是一个开放权重的英语文本转语音系统，它在发现无参考MOS评审不可靠后，摒弃了学习式MOS预测器，转而通过极低成本的强化学习后训练（锚定DPO与Dr. GRPO）和物理/ASR双重奖励实现高质量语音合成，并配备缺陷门控合成与无损Triton推理服务。",
+    "en_tdlr": "Spero-1 is an open-weight English TTS system that, after showing reference-free MOS panels are unreliable, forgoes learned MOS predictors and instead uses ultra-low-cost post-training (anchored DPO and Dr. GRPO) with physical and dual-ASR rewards, combined with defect-gated synthesis and lossless Triton serving to achieve high-quality speech."
 }

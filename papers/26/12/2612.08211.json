@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.08211",
     "context": "Title: SPIRIT: Speed-Driven Online Adaptation for Self-Speculative Decoding\nAbstract: arXiv:2612.08211v1 Announce Type: new  Abstract: Self-speculative decoding offers a plug-and-play route to accelerating autoregressive large language model (LLM) inference, but its practical success hinges on identifying effective layer-skipping configurations online without retraining or offline profiling. Existing methods mainly optimize agreement-based proxies that capture draft--target consistency, yet overlook intrinsic runtime differences across draft configurations. Consequently, configurations with similar acceptance can still yield substantially different realized decode throughput. We present SPIRIT, a speed-driven online adaptation framework for self-speculative decoding that directly optimizes realized decode throughput---measured as generated tokens per second---using window-level runtime feedback. Our key insight is that speed is not determined by agreement alone: it is jointly shaped by draft--target consistency and the intrinsic speed advantage of the draft configuratio",
     "path": "papers/26/12/2612.08211.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1124,
+    "translated_title": "SPIRIT：面向自推测解码的速度驱动在线自适应",
+    "translated_abstract": "自推测解码为加速自回归大语言模型（LLM）推理提供了一种即插即用的途径，但其实际成功依赖于在不重新训练或离线性能分析的情况下，在线识别有效的层跳过配置。现有方法主要优化基于一致性的代理指标，以捕捉草稿与目标之间的一致性，却忽略了不同草稿配置之间固有的运行时差异。因此，接受率相似的配置仍可能产生差异显著的实际解码吞吐量。我们提出了SPIRIT，一个面向自推测解码的速度驱动在线自适应框架，它利用窗口级运行时反馈，直接优化实际解码吞吐量（以每秒生成的token数衡量）。我们的关键洞察是：速度并不仅仅由一致性决定，而是由草稿与目标的一致性以及草稿配置的固有速度优势共同决定的。",
+    "tldr": "SPIRIT是一个速度驱动的在线自适应框架，它通过窗口级运行时反馈直接优化自推测解码的实际解码吞吐量，而非仅优化草稿与目标的一致性。",
+    "en_tdlr": "SPIRIT is a speed-driven online adaptation framework that directly optimizes realized decode throughput for self-speculative decoding using window-level runtime feedback, rather than solely optimizing draft-target agreement."
 }

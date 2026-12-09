@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.11482",
     "context": "Title: Perception-Aware Structured Coding for Gaussian Source with Limited Common Randomness\nAbstract: arXiv:2612.11482v1 Announce Type: cross  Abstract: We study structured coding of an i.i.d. Gaussian source under constraints on communication rate ($R$), common randomness rate ($C$), mean-squared distortion ($D$), and normalized squared Wasserstein-$2$ perception ($P$). Previous work~\\cite{lei} studied lattice-transform coding for Gaussian distortion-rate-common randomness-perception (DRCP) tradeoff, with optimality guarantees for unlimited common randomness and for the perfect-perception $(P=0)$ limit without common randomness. Its quantized-shared-dither (QSD) construction for finite common randomness does not have an asymptotic optimality guarantee. In this work, we construct a nested-lattice coding scheme with an interpolation-based decoder, which interpolates between the MMSE estimate and a perception-aware generator. We prove that the proposed coding scheme attains the Gaussian DRCP function under limited common randomness rate constraint. Moreover, we show that a common nested-",
     "path": "papers/26/12/2612.11482.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1936,
+    "translated_title": "有限公共随机性下高斯源的感知导向结构化编码",
+    "translated_abstract": "我们研究了在通信速率（$R$）、公共随机性速率（$C$）、均方失真（$D$）以及归一化平方 Wasserstein-2 感知度量（$P$）约束下，独立同分布高斯源的结构化编码问题。先前的工作研究了用于高斯失真-速率-公共随机性-感知（DRCP）权衡的格变换编码，并在公共随机性无限制的情形，以及无公共随机性且要求完美感知（$P=0$）的极限情形下给出了最优性保证；但其针对有限公共随机性提出的量化共享抖动（QSD）构造缺乏渐近最优性保证。在本工作中，我们构造了一种基于嵌套格的编码方案，并采用基于插值的解码器，该解码器在 MMSE 估计与感知导向生成器之间进行插值。我们证明了所提出的编码方案在有限公共随机性速率约束下可以达到高斯 DRCP 函数。此外，我们还证明了一个公共嵌套格……（摘要在此处截断）",
+    "tldr": "本文提出了一种基于嵌套格编码与插值解码器（在 MMSE 估计与感知导向生成器之间插值）的编码方案，并首次证明了其在有限公共随机性速率约束下可达到高斯失真-速率-公共随机性-感知（DRCP）函数的最优性。",
+    "en_tdlr": "This paper proposes a nested-lattice coding scheme with an interpolation-based decoder (interpolating between the MMSE estimate and a perception-aware generator), and proves that it attains the Gaussian distortion-rate-common randomness-perception (DRCP) function under limited common randomness, providing the asymptotic optimality guarantee missing in prior work."
 }

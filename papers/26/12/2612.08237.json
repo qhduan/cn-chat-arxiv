@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.08237",
     "context": "Title: ForgetProbe: Selective Continual Unlearning through Subject-Relation Probing\nAbstract: arXiv:2612.08237v1 Announce Type: cross  Abstract: Continual unlearning handles forgetting requests as they arrive, but a request may cover only a narrow part of a model's knowledge. A patient may want a model to withhold their medical information while still answering questions about their occupation and other patients' records. In our experiments, existing methods often fail to combine low leakage with preserved knowledge, and those that write requests into shared weights cannot undo one request at a time. We introduce ForgetProbe, a behavioral method built on the observation that a forgetting request specifies a subject (whose information) and a relation (which kind). For each request, ForgetProbe trains a linear probe on the frozen model's hidden states, with one head for its subjects and one for its relations. A question is refused only when both heads fire, so questions sharing only the subject or only the relation are still answered. Probes are frozen once trained and deleted on",
     "path": "papers/26/12/2612.08237.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 676,
+    "translated_title": "ForgetProbe：基于主语-关系探测的选择性持续遗忘",
+    "translated_abstract": "持续遗忘机制会在遗忘请求到达时对其进行处理，但一个请求可能仅覆盖模型知识中的一小部分。例如，一位患者可能希望模型拒绝透露其医疗信息，但仍然能够回答关于其职业以及其他患者记录的问题。在我们的实验中，现有方法往往难以在实现低泄露的同时保留原有知识，而那些将请求写入共享权重的方法也无法逐一撤销单个请求。我们提出了ForgetProbe，这是一种行为层面的方法，其建立在一个观察之上：遗忘请求 specifies 了一个主语（针对谁的信息）和一个关系（哪种类型的信息）。对于每个请求，ForgetProbe 在冻结模型的隐状态上训练一个线性探测器（linear probe），其中包含一个针对主语的头部和一个针对关系的头部。只有当两个头部同时触发时，问题才会被拒绝，因此仅共享主语或仅共享关系的问题仍然可以得到回答。探测器在训练完成后被冻结，并可在需要时删除。",
+    "tldr": "本文提出ForgetProbe方法，通过在冻结模型隐状态上训练主语和关系双头部线性探测器，仅在两者同时触发时才拒绝回答，从而实现低泄露且可逐条撤销的选择性持续遗忘。",
+    "en_tdlr": "ForgetProbe trains subject- and relation-headed linear probes on frozen hidden states so questions are refused only when both fire, enabling selective continual unlearning with low leakage, preserved knowledge, and reversible requests."
 }

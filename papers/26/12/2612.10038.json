@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.10038",
     "context": "Title: Generalized Covariance Online Estimator and Sample Split Inference\nAbstract: arXiv:2612.10038v1 Announce Type: new  Abstract: We introduce a Generalized Covariance Online (GCovOnline) estimator with Stochastic Gradient Descent (SGD) algorithm for the estimation of dynamic nonlinear models from streaming and potentially large datasets in real time. For online inference, we propose a sample split-based Generalized Covariance (GCov) test with a test statistic computed from partially overlapping training and test sets. In application to collected and stored datasets of observations on multivariate time series, this method provides GCov test statistics with a known limiting $\\chi^2$ distribution for any consistent estimator of the model. In online applications to streaming data, the sample split improves the inference and adjusts the online GCov test statistic for departures from the limiting $\\chi^2$ distribution. The approach is illustrated by simulations.",
     "path": "papers/26/12/2612.10038.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 605,
+    "translated_title": "广义协方差在线估计量与样本分割推断",
+    "translated_abstract": "我们提出了一种结合随机梯度下降（SGD）算法的广义协方差在线估计量，用于从流式且可能规模庞大的数据集中实时估计动态非线性模型。对于在线推断，我们提出了一种基于样本分割的广义协方差检验，其检验统计量由部分重叠的训练集和测试集计算得出。在应用于多变量时间序列观测的采集和存储数据集时，该方法所提供的检验统计量对于模型的任何一致估计量都具有已知的极限 $\\chi^2$ 分布。在流式数据的在线应用中，样本分割改进了推断，并对偏离极限 $\\chi^2$ 分布的在线检验统计量进行了调整。该方法通过仿真进行了说明。",
+    "tldr": "本文提出基于SGD的广义协方差在线估计量及样本分割检验方法，实现了流式大数据下动态非线性模型的实时估计与具有已知$\\chi^2$极限分布的在线统计推断。",
+    "en_tdlr": "This paper proposes a generalized covariance online estimator with SGD and a sample split-based GCov test, enabling real-time estimation of dynamic nonlinear models from streaming data and online inference with a known limiting $\\chi^2$ distribution."
 }

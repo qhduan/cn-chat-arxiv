@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.10349",
     "context": "Title: Bounds on Trading Exposure in Event Contracts: Position Limits, Accountability Levels, and Incentives to Influence Outcomes\nAbstract: arXiv:2612.10349v1 Announce Type: new  Abstract: A trader's expected settlement gain from influencing the outcome of a binary event contract depends on the number of contracts held. An exchange may instead express its position controls in dollars at risk. We compare published controls and derive the quantities permitted by stake and contract-count limits calibrated to the same worst-case winning profit. Using public executions and open interest, we bound the acquisition cost and face amount of a fully funded position. In one presidential speech market, a word contract carried more than USD 86,000 in closing face amount on the YES side, while all YES purchases together cost about USD 952. In an initial sample of 520 earnings-call word contracts, reported purchases ruled out the ordinary USD 25,000 per-strike accountability level on both sides under the acquisition-cost interpretation. For a second sample of 174 contracts, the test specified in a timestamped protocol left one YES side un",
     "path": "papers/26/12/2612.10349.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 714,
+    "translated_title": "事件合约中交易敞口的边界：头寸限额、问责级别与影响结果的激励",
+    "translated_abstract": "交易者通过影响二元事件合约结果所获得的预期结算收益取决于其持有的合约数量。交易所则可能改用以“风险敞口金额”（美元）表示的头寸控制手段。我们对已公布的控制措施进行比较，并根据相同的最大可能盈利对按保证金限额与合约数量限额所允许的头寸数量进行了校准推算。利用公开成交记录和未平仓合约数据，我们对全额资金持仓的获取成本与名义金额进行了界定。在某一次总统演讲市场中，一个单词合约在YES（是）方向的收盘名义金额超过86,000美元，而所有YES方向的买入合计成本仅约952美元。在一个包含520个财报电话会议单词合约的初始样本中，报告的买入量在获取成本解释下，排除了双方通常适用的每行权价25,000美元的问责级别。对于包含174个合约的第二个样本，按照带时间戳协议规定的检验方法，其中一个YES方向未被排除（存在超限的可能）。",
+    "tldr": "本文提出利用公开交易数据界定事件合约中全额持仓的成本与名义金额上限，揭示现行按合约数量或美元敞口的头寸控制可能不足以约束交易者积累影响事件结果所需的敞口。",
+    "en_tdlr": "This paper derives bounds on the acquisition cost and face amount of fully funded positions in event contracts using public trading data, showing that existing position limits and accountability levels may be insufficient to deter traders from accumulating exposure that creates incentives to influence event outcomes."
 }

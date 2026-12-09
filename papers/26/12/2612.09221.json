@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.09221",
     "context": "Title: TASC: Sparse Attention for Video Diffusion with User-Specified Speedup Targets\nAbstract: arXiv:2612.09221v1 Announce Type: cross  Abstract: Diffusion Transformers (DiTs) enable high-quality video generation but incur substantial computational costs due to quadratic spatiotemporal attention, particularly at high resolutions and long video durations. Existing sparse attention methods reduce these costs by selectively computing important attention interactions, but their sparsity parameters do not directly translate into predictable runtime speedups, and their budgeting policies may overlook substantial differences in attention characteristics across model components. We present TASC, a speedup-guided adaptive attention budgeting framework that translates user-specified speedup targets into attention computation budgets using a calibrated runtime model and dynamically adjusts sparsity through online calibration. TASC further exploits variations in attention concentration to distribute computation across groups of similar query tokens, allocating larger budgets to those with m",
     "path": "papers/26/12/2612.09221.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1217,
+    "translated_title": "TASC：面向视频扩散的稀疏注意力方法，支持用户指定的加速目标",
+    "translated_abstract": "扩散Transformer（DiT）能够实现高质量的视频生成，但由于二次方复杂度的时空注意力机制而带来高昂的计算成本，尤其在高分辨率和长视频时长的情况下更为突出。现有的稀疏注意力方法通过选择性计算重要的注意力交互来降低这些成本，但其稀疏性参数无法直接转化为可预测的运行时加速效果，且其预算分配策略可能忽略模型各组件之间注意力特性的显著差异。我们提出了TASC，这是一个以加速为导向的自适应注意力预算框架，它利用经过校准的运行时模型将用户指定的加速目标转化为注意力计算预算，并通过在线校准动态调整稀疏度。TASC进一步利用注意力集中程度的变化，在相似的查询token组之间分配计算资源，为注意力更集中的组分配更大的预算……（摘要在此处被截断）",
+    "tldr": "TASC提出了一个以加速为导向的自适应注意力预算框架，通过校准的运行时模型将用户指定的加速目标直接转化为视频扩散模型稀疏注意力的计算预算，并在线动态调整稀疏度和跨查询token组的计算分配。",
+    "en_tdlr": "TASC is a speedup-guided adaptive attention budgeting framework that translates user-specified speedup targets into attention computation budgets for video diffusion sparse attention, dynamically adjusting sparsity and computation allocation across query token groups through online calibration."
 }

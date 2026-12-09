@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.11147",
     "context": "Title: DUEL: multiclass feature selection for nearest-neighbour classifiers with one error account per class pair\nAbstract: arXiv:2612.11147v1 Announce Type: cross  Abstract: Feature selection criteria usually judge a feature by one aggregate over the classes. With many classes, this aggregate is dominated by pairs already separated, while a nearest-neighbour classifier errs on the few still confused. We present DUEL, a forward selector for nearest-neighbour classifiers with one error account per class pair. Each account holds the saturating two-class Gaussian error of its pair, so new features are credited where pairs remain confused; their mean is a classical Bayes-error bound. DUEL makes it usable in high dimension with two estimates: a pooled covariance whose correlations enter at half strength, suited to a classifier that sums coordinate-wise distances, and a term for correlations that differ between classes. Its hybrid version, DUEL-H, lets the cross-validated classifier choose the subset size. Design choices used nine development datasets; claims rest on fourteen held-back datasets (2 to 476 classes,",
     "path": "papers/26/12/2612.11147.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1335,
+    "translated_title": "DUEL：针对最近邻分类器的多类特征选择方法——每对类别单独核算误差",
+    "translated_abstract": "特征选择准则通常用某一个聚合指标来评判特征的好坏。在类别众多时，该聚合指标往往被那些已经能够区分开的类别对所主导，而最近邻分类器实际出错的地方却是少数仍然混淆的类别对。我们提出了DUEL，一种面向最近邻分类器的前向特征选择方法，它为每一对类别维护一个独立的误差账户。每个账户记录其对应类别对的饱和两类高斯误差，因此新特征只有在类别对仍然混淆时才会获得“贡献”；这些账户的均值构成一个经典的贝叶斯误差上界。为使其适用于高维场景，DUEL引入了两个估计：一个是相关系数以半强度进入的池化协方差（适用于按坐标逐维累加距离的分类器），以及一个刻画类别之间相关系数差异的项。其混合版本DUEL-H则让交叉验证的分类器自行选择特征子集的大小。方法的设计选择基于九个开发数据集；相关论断则建立在十四个留出数据集之上（涵盖2到476个类别，原文在此处截断）",
+    "tldr": "本文提出DUEL，一种为最近邻分类器设计的前向多类特征选择方法，它为每一对类别单独维护一个饱和高斯误差账户，使新特征只在类别对仍然混淆时获得贡献，从而克服了传统聚合准则被已分离类别对主导的问题。",
+    "en_tdlr": "DUEL is a forward feature selection method for nearest-neighbour classifiers that maintains one saturating two-class Gaussian error account per class pair, crediting new features only where pairs remain confused and thereby overcoming the domination of already-separated pairs in conventional aggregate criteria."
 }

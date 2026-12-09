@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.09213",
     "context": "Title: Monopoly Pricing when Consumers Use a Misspecified Model\nAbstract: arXiv:2612.09213v1 Announce Type: new  Abstract: Consumers often evaluate product quality using a misspecified utility model and learn from market feedback. I study a monopolist's screening problem in which consumers' beliefs are determined by a Berk-Nash fit under vanishing experimentation, while the monopolist chooses prices based on the worst equilibrium payoff. Misspecification can make pooling on the low-quality product optimal and raise profit above the correctly specified benchmark. The examples show how the perceived incentive-compatible markup and the dispersion of perceived utility across equilibrium purchases shape profit.",
     "path": "papers/26/12/2612.09213.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 498,
+    "translated_title": "当消费者使用误设模型时的垄断定价",
+    "translated_abstract": "消费者常常使用一个误设的效用模型来评估产品质量，并从市场反馈中学习。我研究了垄断者的筛选问题，其中消费者的信念由渐近消失的实验下的Berk-Nash拟合所决定，而垄断者则基于最坏均衡收益来选择价格。误设可以使对低质量产品的混同定价成为最优选择，并使利润高于模型设定正确的基准情形。示例展示了感知到的激励兼容加价幅度以及均衡购买之间感知效用的离散程度如何塑造利润。",
+    "tldr": "消费者基于误设效用模型和Berk-Nash学习形成信念时，垄断者可通过混同定价低质量产品获得高于理性基准的利润。",
+    "en_tdlr": "When consumers form beliefs via a misspecified utility model with Berk-Nash learning, a monopolist can optimally pool on the low-quality product and earn profits above the correctly specified benchmark."
 }

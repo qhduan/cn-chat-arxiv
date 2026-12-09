@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.08429",
     "context": "Title: Activation Steering Is a Data Problem\nAbstract: arXiv:2612.08429v1 Announce Type: new  Abstract: Activation steering shifts the behavior of large language models toward a desired target at inference time by adding a precomputed steering vector to the model's internal activations. Its effectiveness depends on the injected steering vector, which is derived from the model's activations on example data. Prior work has treated obtaining effective steering vectors as an algorithmic problem over fixed data. In this work, we show that the choice of data, which can draw on the full expressiveness of natural language, has a greater influence on the steering vector than the choice of extraction algorithm. This points to data design as the key lever for improving steering vectors. We further show that data demonstrating the desired behavior yields more effective steering vectors than data instructing the model to exhibit it, and that neither a larger dataset nor a more sophisticated extraction algorithm can compensate for deficiencies in data q",
     "path": "papers/26/12/2612.08429.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 995,
+    "translated_title": "激活引导是一个数据问题",
+    "translated_abstract": "激活引导通过在模型内部激活中添加预计算的引导向量，在推理时将大语言模型的行为转向期望的目标。其有效性取决于所注入的引导向量，而该向量源自模型在示例数据上的激活。先前的工作将获取有效的引导向量视为在固定数据上的算法问题。在这项工作中，我们表明，数据的选择——它可以充分利用自然语言的全部表达能力——比提取算法的选择对引导向量具有更大的影响。这表明数据设计是改进引导向量的关键杠杆。我们进一步证明，展示期望行为的数据比指示模型表现出该行为的数据能产生更有效的引导向量，而且无论是更大的数据集还是更复杂的提取算法，都无法弥补数据质量上的缺陷。",
+    "tldr": "本文发现激活引导向量的有效性主要由数据设计而非提取算法决定，其中展示期望行为的数据优于指令性数据，且数据质量的不足无法通过更大的数据集或更复杂的算法来弥补。",
+    "en_tdlr": "This paper shows that data design, rather than the choice of extraction algorithm, is the key lever for effective activation steering vectors, with demonstration data outperforming instructional data, and neither larger datasets nor more sophisticated algorithms can compensate for poor data quality."
 }

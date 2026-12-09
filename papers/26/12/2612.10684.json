@@ -4,9 +4,8 @@
     "link": "https://arxiv.org/abs/2612.10684",
     "context": "Title: Assemble from Motifs: Efficient Training-Free MILP Instance Generation via Agentic Refinement\nAbstract: arXiv:2612.10684v1 Announce Type: new  Abstract: Mixed-integer linear programming (MILP) instances are essential for developing and evaluating modern solvers, yet real-world datasets are often scarce and limited in coverage. Existing MILP instance generators typically reconstruct problem structures, require class-specific generation algorithms, or synthesize formulation code, thereby coupling structural design with program validity and parameter alignment. We argue that the target of generation should instead be an explicit, compositional generator for an instance class. Based on this insight, we introduce \\emph{motifs}, typed and problem-agnostic modeling primitives that construct entity structures, instantiate variable families, and emit groups of linear constraints. Motifs and typed linkers compose into a Motif-DAG, whose parameters and random seeds define an induced instance distribution and whose execution deterministically produces MILP instances. We further propose MIGAR (Motif-",
     "path": "papers/26/12/2612.10684.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 720,
+    "translated_title": "从基元组装：通过智能体精炼实现高效免训练的MILP实例生成",
+    "translated_abstract": "混合整数线性规划（MILP）实例对于开发和评估现代求解器至关重要，然而真实世界的数据集往往稀缺且覆盖范围有限。现有的MILP实例生成器通常需要重构问题结构、依赖针对特定问题类别的生成算法，或者合成公式化代码，从而将结构设计与程序有效性以及参数对齐耦合在一起。我们认为，生成的目标应当改为针对某一实例类别的显式、可组合的生成器。基于这一见解，我们引入了“基元”，这是一种带类型的、与具体问题无关的建模原语，能够构建实体结构、实例化变量族，并生成线性约束组。基元与带类型的连接器组合成“基元有向无环图”，其参数和随机种子定义了一个导出的实例分布，并且其执行能够确定性地生成MILP实例。我们进一步提出了MIGAR……",
+    "tldr": "本文提出“基元”这一与问题无关的可组合建模原语及MIGAR框架，通过基元有向无环图实现免训练、确定性的MILP实例生成，摆脱了对特定问题生成算法和代码合成的依赖。"
 }

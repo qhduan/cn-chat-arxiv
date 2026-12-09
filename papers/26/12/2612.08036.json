@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.08036",
     "context": "Title: AsimovBM: Toward Automatic Evaluation of Human-Perceived Traits in Physical AI Robots\nAbstract: arXiv:2612.08036v1 Announce Type: cross  Abstract: How do we evaluate robots? As robots increasingly operate alongside people, evaluating their performance requires looking beyond task completion and traditional engineering metrics. With AsimovBM, we aim to lay the foundations for a standardized benchmark for mobile robots operating in human-centered environments, showing not only which robots perform better, but also in which areas and why. AsimovBM extracts sixteen interpretable behavioral features from robot simulations and combines them into four human-perception dimensions: Perceived Dexterity, Perceived Safety, Perceived Social Awareness, and Impression. Using explicit thresholds and literature-informed weights, the framework aims to make evaluations traceable to specific robot behaviors rather than to an opaque scoring system. We present a preliminary evaluation involving two contrasting Unitree G1 policies across three simulated social-navigation scenarios, alongside a human st",
     "path": "papers/26/12/2612.08036.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1207,
+    "translated_title": "AsimovBM：迈向对物理AI机器人人类感知特质的自动化评估",
+    "translated_abstract": "我们该如何评估机器人？随着机器人越来越多地与人类共同工作和生活，对其性能的评估需要超越任务完成度和传统工程指标。通过AsimovBM，我们旨在为在以人为中心环境中运行的移动机器人奠定标准化基准的基础，不仅能展示哪些机器人表现更好，还能说明在哪些方面表现更好以及原因。AsimovBM从机器人仿真中提取十六个可解释的行为特征，并将其组合为四个人类感知维度：感知灵巧性、感知安全性、感知社交意识和整体印象。该框架采用明确的阈值和基于文献的权重，旨在使评估结果能够追溯到具体的机器人行为，而非依赖不透明的评分系统。我们展示了一项初步评估，涉及两种截然不同的Unitree G1策略在三个模拟社交导航场景中的表现，并同时开展了人类研究……",
+    "tldr": "该论文提出AsimovBM——首个面向以人为中心环境中移动机器人的标准化评估基准，通过从仿真中提取十六个可解释行为特征并聚合为四个人类感知维度（感知灵巧性、感知安全性、感知社交意识和整体印象），实现了可追溯到具体行为的透明机器人评估。",
+    "en_tdlr": "AsimovBM is a standardized benchmark for mobile robots in human-centered environments that extracts sixteen interpretable behavioral features from simulations and aggregates them into four human-perception dimensions, enabling transparent robot evaluation traceable to specific behaviors."
 }

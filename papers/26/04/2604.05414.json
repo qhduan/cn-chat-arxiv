@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2604.05414",
     "context": "Title: Train Without Orthogonalization, Infer With SVD: A Gradient Analysis of Rotation Representations\nAbstract: arXiv:2604.05414v2 Announce Type: replace  Abstract: Networks that predict 3D rotations map a raw output to a valid rotation, typically with Gram-Schmidt on a 6D output or SVD on a 9D output. Recent work found it better to train a 9D output with no orthogonalization and apply SVD only at inference (Gu et al., 2024), but did not explain why. We give the explanation through the gradients. For SVD we derive the full Jacobian spectrum: the layer passes only 3 of 9 gradient directions, and its gain $2/(s_2+s_3)$ diverges as the two smallest singular values of the output vanish, a regime common early in training. On rotations it keeps one third of an isotropic gradient's energy, discarding the six directions that would push the output toward a rotation. Gram-Schmidt couples its columns in one direction only, so its six parameters receive unequal gradient signal. Direct 9D regression (9D-Direct) avoids both problems, and SVD at inference (SVD-Inf) returns the nearest rotation. We also derive ",
     "path": "papers/26/04/2604.05414.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1542,
+    "translated_title": "无需正交化训练，SVD推理：旋转表示的梯度分析",
+    "translated_abstract": "预测3D旋转的网络需要将原始输出映射为有效旋转，通常做法是对6D输出应用Gram-Schmidt正交化，或对9D输出应用SVD分解。近期研究发现，训练9D输出时不做正交化、仅在推理阶段应用SVD效果更好（Gu等人，2024），但并未解释其原因。我们通过梯度分析给出了这一解释。对于SVD，我们推导了完整的雅可比谱：该层仅传递9个梯度方向中的3个，且其增益2/(s₂+s₃)会随着输出中两个最小奇异值趋于零而发散——这种情形在训练早期十分常见。在旋转流形上，它仅保留各向同性梯度能量的三分之一，丢弃了那些本可以将输出推向旋转的六个方向。Gram-Schmidt仅在一个方向上耦合其列向量，因此其六个参数接收到的梯度信号不相等。直接的9D回归（9D-Direct）同时避免了这两个问题，而推理阶段的SVD（SVD-Inf）则返回最近的旋转。我们还推导了……",
+    "tldr": "本文通过推导SVD与Gram-Schmidt的完整雅可比谱与梯度特性，从梯度分析角度解释了为何“训练时不做正交化、仅推理时用SVD投影”的9D直接回归方法优于传统正交化训练方式。",
+    "en_tdlr": "This paper provides a gradient-based explanation for why training 9D rotation representations without orthogonalization and applying SVD only at inference outperforms Gram-Schmidt: SVD passes only 3 of 9 gradient directions with diverging gain near vanishing singular values, Gram-Schmidt yields unequal gradient signals, while direct 9D regression avoids both problems."
 }

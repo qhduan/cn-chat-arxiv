@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.10748",
     "context": "Title: Paradigm Persuasion: Strategic Bundling of Evidence\nAbstract: arXiv:2612.10748v1 Announce Type: new  Abstract: Can a designer persuade a decision maker without changing the informational content of his evidence? We study a designer who strategically bundles alternative realizations of evidence into uninformative contexts within which a hypothesis tester controls his probability of false rejection. We characterize the limits of paradigm persuasion and the structure of optimal contexts through an optimal transportation approach. In the spirit of Ortoleva (2012), we also develop decision-theoretic foundations for context-dependent hypothesis testing behavior based on three axioms: Coherent Revision, Invariance of Inconsistency, and Revealed Revision Priority.",
     "path": "papers/26/12/2612.10748.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 864,
+    "translated_title": "范式说服：证据的策略性捆绑",
+    "translated_abstract": "设计者能否在不改变证据信息内容的情况下说服决策者？我们研究了一个设计者，他将证据的各种可能实现策略性地捆绑到不含信息的情境之中，而假设检验者可以在这些情境中控制其错误拒绝的概率。我们通过最优运输方法刻画了范式说服的极限以及最优情境的结构。秉承Ortoleva (2012)的精神，我们还基于三个公理——一致修正、不一致性不变性和显示修正优先——为依赖情境的假设检验行为建立了决策论基础。",
+    "tldr": "本文研究设计者如何在不改变证据信息内容的前提下，通过将证据策略性捆绑到不含信息的情境中来说服决策者，并借助最优运输方法刻画了范式说服的极限与最优情境结构。",
+    "en_tdlr": "This paper studies how a designer can persuade a decision maker by strategically bundling evidence into uninformative contexts without altering its informational content, characterizing the limits of paradigm persuasion and the structure of optimal contexts through an optimal transportation approach."
 }

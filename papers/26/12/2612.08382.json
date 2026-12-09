@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.08382",
     "context": "Title: Transparent Earth: A Foundation Model that Speaks Darwin's Subsurface Dialects\nAbstract: arXiv:2612.08382v1 Announce Type: new  Abstract: Subsurface geoscientists regularly apply machine learning for regional or task-specific applications, however, many applications require a global- or multi-task subsurface model. While other fields have moved toward foundation models, building a single global model that can compete with specialized models on the regions and tasks they were developed for remains a challenge in subsurface geoscience. We address this challenge with Transparent Earth (TE), a global foundation model for Earth's subsurface that performs over 200 tasks. Inspired by Darwin's description of the geological record as a history written in changing dialects, TE learns to translate between the many modalities in subsurface data, providing a new approach to understanding and predicting Earth's subsurface properties. The performance of TE is demonstrated using seven different evaluations spanning geothermal energy, oceanic bathymetry, and lithology, matching or outperfo",
     "path": "papers/26/12/2612.08382.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 995,
+    "translated_title": "透明地球：一个讲达尔文地下“方言”的基础模型",
+    "translated_abstract": "地下地球科学家通常将机器学习应用于区域性或特定任务的场景，然而，许多应用需要一个全球性或多任务的地下模型。虽然其他领域已朝着基础模型的方向发展，但构建一个能够在专业模型所针对的区域和任务上与之竞争的单一全球模型，仍是地下地球科学面临的一项挑战。我们通过“透明地球”来解决这一挑战——一个针对地球地下的全球基础模型，可执行200多项任务。受达尔文将地质记录描述为“以不断变化的方言书写的历史”的启发，TE学习在地下数据的多种模态之间进行转换，为理解和预测地球地下属性提供了一种新方法。TE的性能通过七项不同的评估进行了验证，涵盖地热能、海洋测深和岩性等领域，能够匹配甚至超越专业模型的表现。",
+    "tldr": "提出了“透明地球”（TE）——一个可执行200多项任务的全球地下基础模型，通过学习在地下数据多种模态间进行“翻译”，在地热能、海洋测深和岩性等评估中匹配或超越专业模型。",
+    "en_tdlr": "Transparent Earth (TE) is a global foundation model for Earth's subsurface that performs over 200 tasks by learning to translate between diverse data modalities, matching or outperforming specialized models in geothermal energy, oceanic bathymetry, and lithology."
 }
