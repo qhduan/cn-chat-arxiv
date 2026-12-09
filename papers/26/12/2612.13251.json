@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.13251",
     "context": "Title: When Does Evaluation-Policy Self-Rewriting Pay Off? Scheduling Dominance, Structural-Prior Erosion, and Guarded Code Adaptation\nAbstract: arXiv:2612.13251v1 Announce Type: new  Abstract: Self-improving agents increasingly rewrite not only candidate solutions, but also the evaluation policies allocating scarce testing budgets across heterogeneous regimes. Whether evaluation-policy self-rewriting pays back its meta-overhead remains unclear. We map a theoretical and empirical phase diagram across two domains---2D diffusion-inversion PDEs (7,056 solves) and real 20,640-row tabular ML under distribution shift (68,308 fits across four blind studies)---two model families (gpt-6.2-sol, deepseek-flash), three policy classes (scalar DSL, unconstrained Python, host-guarded code hooks), and four horizons ($T \\in \\{1, 2, 3, \\infty\\}$) under blind isolation. First, under sub-coverage ($B < NG$), shortlist-confirmation scheduling dominates flat screening (+29.17 pp on PDE, +12.50 pp on ML). Second, under stationary or loose-coverage regimes with weak mismatch, scalar rewriting (-4.17 to -16.67 pp) and unconstrained code (-12.50 to -27.",
     "path": "papers/26/12/2612.13251.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 2040,
+    "translated_title": "评估策略自我重写何时划算？调度主导性、结构先验侵蚀与受守护代码适配",
+    "translated_abstract": "自我改进智能体不仅越来越多地重写候选解决方案，还在重写用于在异构任务环境之间分配稀缺测试预算的评估策略。评估策略自我重写能否收回其元开销仍不清楚。我们在盲隔离条件下，跨两个领域——二维扩散反演偏微分方程（7,056次求解）以及分布偏移下真实的20,640行表格机器学习任务（四次盲测研究共68,308次拟合）——、两个模型家族（gpt-6.2-sol、deepseek-flash）、三类策略（标量DSL、无约束Python、主机守护的代码钩子）以及四个时间视野（T∈{1, 2, 3, ∞}）绘制了理论与经验相图。首先，在测试预算覆盖不足（B < NG）的情形下，入围确认式调度优于扁平筛选（PDE上+29.17个百分点，ML上+12.50个百分点）。其次，在平稳或宽松覆盖且失配较弱的情形下，标量重写（-4.17至-16.67个百分点）与无约束代码（-12.50至-27……（摘要原文在此处截断）",
+    "tldr": "该论文通过大规模盲测实验绘制了评估策略自我重写的收益相图，发现当测试预算覆盖不足时入围确认式调度显著优于扁平筛选，而在平稳或宽松覆盖环境下标量重写与无约束代码会侵蚀结构先验、得不偿失，唯有主机守护的代码适配才能在收益与安全之间取得平衡。",
+    "en_tdlr": "Through large-scale blind experiments across PDE solving and distribution-shifted tabular ML, this paper maps the payoff phase diagram of evaluation-policy self-rewriting, showing that shortlist-confirmation scheduling dominates flat screening under budget sub-coverage, while scalar rewriting and unconstrained code erode structural priors under stationary or loose-coverage regimes, leaving host-guarded code adaptation as the safe middle ground."
 }

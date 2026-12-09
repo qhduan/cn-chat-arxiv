@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.11807",
     "context": "Title: Governance Without Authorship: Answering for Agent-Built Systems\nAbstract: arXiv:2612.11807v1 Announce Type: new  Abstract: Delegating implementation comes with the burden of verification. In \"Cheap Code, Costly Judgment: A Case Study on Governable Agentic Software Engineering\" (arXiv:2607.01087), Davis et al. traced how an experienced engineer turned failures into controls that constrained later agent work. How does that process work when the developer also relies on agents to judge the code they produce? This independent conceptual replication follows a developer with no prior Swift or iOS experience who used coding agents to build Kabu, an iOS app. Using 171 session logs and a ledger of 628 defects and near-misses, the study traced selected failures to the controls they prompted and examined whether those controls caught a recurrence. In the research ledger, one entry's date disagreed with the session it cited. The check added after that failure caught another mismatch the following day, before commit. Four of the seven registered measures missed their exp",
     "path": "papers/26/12/2612.11807.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1684,
+    "translated_title": "无作者身份的治理：为智能体构建的系统担责",
+    "translated_abstract": "委托实现工作伴随着验证的负担。在《廉价代码，昂贵判断：关于可治理的智能体软件工程的案例研究》（arXiv:2607.01087）中，Davis 等人追踪了一位经验丰富的工程师如何将失败转化为约束后续智能体工作的控制措施。那么，当开发者同时依赖智能体来评判智能体自身生成的代码时，这一过程又是如何运作的？本研究是一项独立的概念性复制研究，追踪了一位此前没有任何 Swift 或 iOS 经验的开发者，如何借助编码智能体构建 iOS 应用 Kabu。研究利用 171 份会话日志以及一份包含 628 条缺陷与险情的台账，将选定的失败追溯至其引发的控制措施，并检验这些控制措施能否在问题再次发生时将其捕获。在研究台账中，某一条目的日期与其所引用的会话不一致；而在这项失败之后加入的检查，恰在次日提交代码之前捕获了另一处不一致。七项预先注册的度量指标中有四项未达到其预期……（原文摘要在此处被截断）",
+    "tldr": "本研究通过对一位毫无 Swift/iOS 经验、完全依赖编码智能体构建 iOS 应用的开发者的独立复制研究，证明即使开发者并非代码的真正作者，仍可通过将失败不断转化为控制措施来治理并对智能体构建的系统负责。",
+    "en_tdlr": "This independent conceptual replication shows that even developers who did not author their code can still govern and answer for agent-built systems by turning failures into controls that catch recurrences."
 }
