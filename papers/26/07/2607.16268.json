@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2607.16268",
     "context": "Title: PsiLogic: Chaos-Aware Active Cancellation for Adam with a Fair Cross-Domain Benchmark\nAbstract: arXiv:2607.16268v2 Announce Type: replace  Abstract: PsiLogic multiplies an Adam-style update by a bounded, tensor-specific trust factor computed from changes in a normalized gradient norm and from disagreement between the gradient and previous momentum. We evaluate this detector under a strict protocol with separate tuning and evaluation seeds, mechanism controls and a pre-registered confirmation. On a GPT language model trained on TinyStories and a ViT on CIFAR-100, a three-seed pilot showed no significant difference among Adam-family methods. A frozen ten-seed NLP confirmation on fresh seeds found no effect against tuned AdamW (test-loss difference +0.0007, Holm p = 0.78) or against the same arithmetic with the detector disabled (-0.0001, p = 0.91), while a constant trust of 0.99 beat the detector on all ten seeds (p = 0.0006). Step logs show why: after warmup the trust stays at 0.9805 +/- 0.001, flat over time and uncorrelated with loss jumps, so the detector acts as a constant 2% ",
     "path": "papers/26/07/2607.16268.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1900,
+    "translated_title": "PsiLogic：面向 Adam 的混沌感知主动消除方法及公平的跨领域基准测试",
+    "translated_abstract": "PsiLogic 将 Adam 风格的更新乘以一个有界的、按张量计算的信任因子，该因子由归一化梯度范数的变化以及梯度与先前动量之间的分歧计算得出。我们在一个严格的协议下评估该检测器，该协议包括分离的调参与评估种子、机制对照实验以及预先注册的确认实验。在 TinyStories 上训练的 GPT 语言模型和 CIFAR-100 上的 ViT 实验中，三个种子的初步实验显示 Adam 系列方法之间没有显著差异。在全新种子上进行的冻结十种子 NLP 确认实验发现，与调优过的 AdamW 相比没有效果（测试损失差异 +0.0007，Holm p = 0.78），与禁用检测器的相同算术相比也没有效果（-0.0001，p = 0.91），而恒定信任值 0.99 在全部十个种子上都优于该检测器（p = 0.0006）。训练步骤日志揭示了原因：预热之后，信任值保持在 0.9805 ± 0.001，随时间保持平坦且与损失跳跃不相关，因此该检测器实际上表现为一个恒定的 2% 缩放因子。",
+    "tldr": "该论文对 PsiLogic 混沌感知信任因子检测器进行了严格的跨领域多种子评估，结果表明其并未带来优于调优 AdamW 的收益，检测器实际上退化为一个恒定的约 2% 缩放因子。",
+    "en_tdlr": "PsiLogic's chaos-aware trust-factor detector for Adam shows no benefit over tuned AdamW under a rigorous multi-seed cross-domain benchmark, effectively reducing to a constant ~2% scaling factor."
 }

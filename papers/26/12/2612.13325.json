@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.13325",
     "context": "Title: What exact recall costs, and what it misses\nAbstract: arXiv:2612.13325v1 Announce Type: new  Abstract: Attention keeps a key and a value for every token; fixed-state models work at constant cost per token but recall less. How much of attention's gain from distant context, its far-context gain, is exact recall of repeated text, and where does the rest come from? Here we show that, in the models we measured, far context helps mainly through a few keys per head, not exact repeats. Exact recall recovers a minority of the far-context gain in the five models where we measured it. In Gemma-3-1B, exact recall costs constant work per token but recovers only 12\\% of the gain on prose and 38\\% on code. The few far keys per head with the highest attention scores recover most of the gain in the seven models where we measured them. In four of these, an index that returns keys in proportion to the square root of the length recovers nearly all of their share with sub-linear work over the lengths tested. On exact key-value retrieval at 128K tokens, both k",
     "path": "papers/26/12/2612.13325.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 701,
+    "translated_title": "精确召回的代价与其局限性",
+    "translated_abstract": "注意力机制为每个token保留一个键和一个值；而固定状态模型则以每token恒定的成本运行，但召回能力较弱。那么，注意力从远距离上下文中获得的增益（即远上下文增益）中，有多少来自对重复文本的精确召回，其余部分又来自哪里？我们的研究表明，在我们所测量的模型中，远上下文的帮助主要来自每个注意力头中的少数几个键，而非精确的重复内容。在我们测量了精确召回的五个模型中，精确召回只能恢复远上下文增益的一小部分。以Gemma-3-1B为例，精确召回虽然需要每token恒定的工作量，但在散文文本上仅恢复了12%的增益，在代码上仅恢复了38%。在我们测量过的七个模型中，每个注意力头中注意力得分最高的少数远距离键恢复了大部分增益。在其中的四个模型中，一种按键与长度的平方根成比例返回键的索引方法，在所测试的长度范围内以次线性工作量几乎恢复了这些键的全部增益份额。在128K token下的精确键值检索任务中……",
+    "tldr": "研究发现注意力机制从远上下文获得的增益主要来自每个注意力头中少数几个高注意力得分的关键键，而非对重复文本的精确召回，精确召回仅能恢复一小部分增益。",
+    "en_tdlr": "Attention's far-context gain comes mainly from a few high-scoring keys per head rather than exact recall of repeated text, with exact recall recovering only a minority of the gain."
 }

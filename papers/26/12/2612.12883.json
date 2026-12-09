@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.12883",
     "context": "Title: RouteNAM: Source-Attributed Additive Probabilistic Forecasting on Dynamic Graphs\nAbstract: arXiv:2612.12883v1 Announce Type: new  Abstract: Forecasts on dynamic graphs, such as taxi pickups in city zones, air quality at monitoring stations, or electricity load, often feed decisions that depend on the full forecast distribution, not only on its mean. Users then need to know which past observations a forecast relied on and how each of them changed the distribution, for example whether it raised the expected value or narrowed the spread. Graph neural forecasters do not answer this directly: they mix past observations inside hidden states, and attention weights show how much a past observation was used, but not what it changed. We introduce RouteNAM, a probabilistic graph forecaster whose explanation is part of its computation. It forecasts through a small number of learned concepts: each concept selects encoded past states of the graph with explicit probabilities, summarizes them in a scalar with its own uncertainty, and maps that scalar to separate effects on the parameters of",
     "path": "papers/26/12/2612.12883.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1378,
+    "translated_title": "RouteNAM：动态图上的源归因可加概率预测",
+    "translated_abstract": "动态图上的预测——例如城市区域的出租车接单量、监测站的空气质量或电力负荷——往往为依赖于完整预测分布而非仅仅均值的决策提供依据。此时用户需要知道某次预测依赖了哪些历史观测，以及每个观测如何改变了分布，例如它是提高了期望值还是缩小了分布的离散程度。图神经预测器无法直接回答这一问题：它们在隐藏状态内部混合了历史观测的信息，注意力权重只能反映某条历史观测被使用的程度，却不能说明它改变了什么。我们提出 RouteNAM，一种解释内嵌于其计算过程之中的概率图预测器。它通过少量学习得到的“概念”进行预测：每个概念以显式概率选择图的编码历史状态，将其总结为一个带有自身不确定性的标量，并将该标量映射为对（预测分布参数的）独立影响……",
+    "tldr": "RouteNAM 是一种动态图概率预测模型，它通过少量学习到的“概念”以显式概率路由历史观测，并将每个概念的标量总结映射为对预测分布参数的独立可加效应，使“预测依赖了哪些历史观测、每个观测如何改变分布”的解释成为其计算本身的一部分。",
+    "en_tdlr": "RouteNAM is a probabilistic forecaster on dynamic graphs that routes encoded past observations through a small set of learned concepts with explicit probabilities, mapping each concept's scalar summary to separate additive effects on the forecast distribution parameters, thereby making the explanation of which past observations were used and how they changed the distribution part of its own computation."
 }

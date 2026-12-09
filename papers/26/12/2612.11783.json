@@ -4,10 +4,9 @@
     "link": "https://arxiv.org/abs/2612.11783",
     "context": "Title: A Multi-modal Framework for Analyzing Factors of Advertisement Liking and Prediction of Purchase Intent Through Emotionomics\nAbstract: arXiv:2612.11783v1 Announce Type: cross  Abstract: Strategy of marketing has become a new challenge in the modern world. As global markets evolve, consumer preferences are also changing; therefore, to capture buyer attention, organizations are updating their policies of marketing based on the choice of user to increase sales potential. Advertisements are the primary method for products promoting and today it is available in every platform of media. While reaching consumer was always the goal, it was unclear which specific advertising factors drove the greatest impact. To address this research gap, this study examines the key drivers of successful advertising and identifies the specific factors that create a positive perception among consumers. By leveraging supervised machine learning algorithms, robust feature extraction methods, and advanced analytics, we identified the key determinants of \"ad liking\" and successfully predicted purchase intention through emotionomics. Ultimately, our",
     "path": "papers/26/12/2612.11783.json",
-    "total_tokens": 1091,
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1165,
+    "translated_title": "一种通过情感经济学分析广告喜爱度影响因素及预测购买意向的多模态框架",
+    "translated_abstract": "营销策略已成为现代社会面临的新挑战。随着全球市场的不断演变，消费者偏好也在发生变化；因此，为了吸引买家的注意力，各组织正根据用户的选择更新其营销策略，以提升销售潜力。广告是产品推广的主要方式，如今已遍布各类媒体平台。尽管触达消费者始终是广告的目标，但究竟是哪些具体的广告因素产生了最大的影响，此前尚不明确。为填补这一研究空白，本研究考察了成功广告的关键驱动因素，并识别出能够在消费者心中形成积极认知的具体因素。通过利用有监督机器学习算法、强大的特征提取方法以及先进的分析技术，我们识别出了“广告喜爱度”的关键决定因素，并通过情感经济学成功预测了消费者的购买意向。（注：摘要原文在此处截断）",
+    "tldr": "本研究提出一个多模态框架，结合有监督机器学习算法与特征提取方法，识别了影响“广告喜爱度”的关键因素，并通过情感经济学成功预测了消费者的购买意向。",
+    "en_tdlr": "This study proposes a multi-modal framework that leverages supervised machine learning and robust feature extraction to identify the key determinants of ad liking and successfully predict purchase intention through emotionomics."
 }

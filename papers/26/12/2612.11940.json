@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.11940",
     "context": "Title: Mind the Floor: How Much of a Temporal Video Benchmark Needs No Video?\nAbstract: arXiv:2612.11940v1 Announce Type: cross  Abstract: Temporal video benchmarks are meant to reward models that watch the video. We show that, to a large degree, they reward two statistics of the annotations instead: how long the annotated moments last, and how evenly event boundaries are spaced. A predictor that never reads a frame (returning the whole video, a fixed window, or a regular grid of boundaries) earns 79% of the best published score on the median of nine main grounding benchmarks (47% across all 15 with a published comparison), is at or above most published video LLMs on six of nine, and ties a strong supervised boundary detector on Avg F1. In our own runs, three of eight open video LLMs score below predicting the whole video on ActivityNet Captions, and in an exploratory control two frontier models are only 3 to 4 points above it, although shuffling their frames costs them 12 to 19. The labels also decide which models rank first. Scored against the original labels and the Ti",
     "path": "papers/26/12/2612.11940.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1426,
+    "translated_title": "注意底线：时序视频基准测试中有多少内容根本不需要观看视频？",
+    "translated_abstract": "时序视频基准测试本应奖励那些真正观看视频的模型。我们证明，在很大程度上，它们奖励的其实是标注数据的两个统计特征：标注时刻持续多久，以及事件边界分布得多么均匀。一个从不读取任何帧的预测器（直接返回整个视频、一个固定窗口或规则网格分布的边界）在九个主要定位基准的中位数上获得最佳已发表成绩的79%（在15个有已发表对比结果的基准上为47%），在九个基准中的六个上达到或超过大多数已发表的视频大语言模型，并在平均F1指标上与一个强监督边界检测器打平。在我们自己的实验中，八个开源视频大语言模型中有三个在ActivityNet Captions上的得分低于“预测整个视频”这一基线，且在一项探索性对照实验中，两个前沿模型仅比该基线高3到4分——尽管打乱帧序会使它们损失12到19分。这些标签还决定了哪些模型能够排名第一。",
+    "tldr": "该论文揭示时序视频基准测试存在严重的“无视频下限”问题：一个从不观看任何视频帧的简单预测器即可达到最佳已发表成绩的79%，说明这些基准在很大程度上只依赖标注数据的时长与边界分布统计特征，而非模型真正的视频时序理解能力。",
+    "en_tdlr": "The paper exposes a \"no-video floor\" in temporal video benchmarks: a predictor that never reads a single frame already achieves 79% of the best published score, showing these benchmarks largely reward annotation statistics (moment durations and boundary spacing) rather than genuine video understanding."
 }

@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.11790",
     "context": "Title: Scaling Quadruped World Models: A 120-Million-Parameter Predictive Model of the Unitree Go2\nAbstract: arXiv:2612.11790v1 Announce Type: cross  Abstract: How do model size and training exposure affect a quadruped world model's ability to forecast motion from joint commands? We train five recurrent predictors of the Unitree Go2, spanning 8--120 million per-step parameters and four budgets of 0.36--2.88 billion sampled transitions. All 20 checkpoints forecast 30 proprioceptive channels on the same 24,576 held-out simulation windows, given the recorded commands and terrain scans. With size $n$ in units of 30M parameters and exposure $d$ in billions of transitions, three-second normalized error follows $0.202 + 0.00775 n^{-0.863} + 0.229 d^{-0.246}$ over this grid. Withholding the final exposure doubling gives a mean relative prediction discrepancy of 2.9%, compared with 7.4% for carrying forward the preceding scores. The final doubling reduces error at 120M from 0.401 to 0.364. Removing the scan yields a 119.7M-parameter model that can forecast from proprioception and commands alone. Updat",
     "path": "papers/26/12/2612.11790.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1415,
+    "translated_title": "扩展四足世界模型：宇树Go2的1.2亿参数预测模型",
+    "translated_abstract": "模型规模和训练数据量如何影响四足世界模型从关节指令预测运动的能力？我们训练了五个宇树Go2的循环预测器，每步参数规模从800万到1.2亿，训练预算涵盖四个级别，从3.6亿到28.8亿采样转移。所有20个检查点在相同的24,576个保留仿真窗口上，给定记录的指令和地形扫描，预测30个本体感知通道。以3000万参数为单位表示规模n，以十亿转移为单位表示暴露量d，三秒归一化误差遵循公式 0.202 + 0.00775n^(-0.863) + 0.229d^(-0.246)。在保留最后一次暴露量翻倍的情况下进行验证，平均相对预测偏差为2.9%，而沿用之前分数推算则为7.4%。最后的翻倍将1.2亿参数模型的误差从0.401降至0.364。移除地形扫描后，得到一个1.197亿参数的模型，可以仅凭本体感知和指令进行预测。",
+    "tldr": "该论文通过训练五个不同规模的宇树Go2四足机器人循环预测模型，首次量化了世界模型中参数规模与训练数据量对预测误差的幂律缩放规律，并实现了仅凭本体感知和指令的运动预测。",
+    "en_tdlr": "This paper trains five recurrent predictors of the Unitree Go2 quadruped robot spanning 8–120M parameters, quantifying power-law scaling relationships between model size, training exposure, and prediction error, while demonstrating motion forecasting from proprioception and commands alone."
 }

@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.13660",
     "context": "Title: Why Does Deep Learning Generalize? Coherent Fitting\nAbstract: arXiv:2612.13660v1 Announce Type: new  Abstract: Why do deep learning models memorize 100% random labels yet generalize on structured data? How do they avoid overfitting? We find a ratchet mechanism in which Cancellation Tension forces models to progress from simple, shared features to finer ones ahead of memorization--whereas random labels offer no shared features and jump straight to memorization. We call this process coherent fitting. To establish it, we begin with an inherent Kronecker structure that stratifies neural networks into nested stages, along which Cancellation Tension gates effective capacity regardless of width. To connect these stages to mild data assumptions that hold broadly in practice, we introduce two bridges between model and data: the Cross-Hessian and discrete holonomy. Together, they show how SGD pinches Cancellation Tension early in training and cross-entropy loss releases it stage by stage. Remarkably, this resolves the rethinking-generalization puzzle direc",
     "path": "papers/26/12/2612.13660.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1640,
+    "translated_title": "为什么深度学习能够泛化？连贯拟合",
+    "translated_abstract": "为什么深度学习模型能够百分之百记忆随机标签，却在结构化数据上实现泛化？它们是如何避免过拟合的？我们发现了一种棘轮机制：抵消张力迫使模型在记忆发生之前，先从简单的共享特征推进到更精细的特征——而随机标签不提供共享特征，因此直接跳入记忆。我们将这一过程称为连贯拟合。为了确立这一机制，我们首先从一个固有的Kronecker结构出发，该结构将神经网络分层为嵌套的阶段，抵消张力沿着这些阶段对有效容量进行调控，且不受网络宽度影响。为了将这些阶段与实践中广泛成立的温和数据假设联系起来，我们在模型与数据之间引入了两个桥梁：交叉Hessian与离散和乐。二者共同表明，SGD如何在训练早期挤压抵消张力，而交叉熵损失又如何逐阶段将其释放。值得注意的是，这直接解决了重新思考泛化的难题。",
+    "tldr": "该论文提出“连贯拟合”机制，解释了深度学习为何能记住随机标签却在结构化数据上泛化——由固有Kronecker分层结构调控的抵消张力迫使模型在记忆之前先学习共享特征，而随机标签因缺乏共享特征而直接进入记忆。",
+    "en_tdlr": "The paper proposes a \"coherent fitting\" mechanism explaining why deep learning memorizes random labels yet generalizes on structured data: Cancellation Tension, gated by an inherent Kronecker-stratified nested structure, forces models to progress from simple shared features to finer ones before memorization, whereas random labels lack shared features and jump straight to memorization."
 }
