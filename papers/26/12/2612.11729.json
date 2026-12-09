@@ -1,0 +1,12 @@
+{
+    "title": "LED-ML: Causal Lens of Layer-wise Energy Dissipation in LLM",
+    "abstract": "arXiv:2612.11729v1 Announce Type: new  Abstract: This paper presents an observability mechanism for LLM internals that simultaneously captures forward activations and Vector-Jacobian Products (VJPs) of target output logits. It provides lightweight, hook based implementation designed to extract runtime tensors and target gradients safely across layers. A down-sampled subset of these captured tensors are rendered into text based visual maps and Graphics Interchange Format(GIF) animations. This framework provides an illustrative and intuitive interface for analyzing the internal states and semantic interpretations of deep models, enabling architecture debugging, training diagnostics, and dynamic routing.",
+    "link": "https://arxiv.org/abs/2612.11729",
+    "context": "Title: LED-ML: Causal Lens of Layer-wise Energy Dissipation in LLM\nAbstract: arXiv:2612.11729v1 Announce Type: new  Abstract: This paper presents an observability mechanism for LLM internals that simultaneously captures forward activations and Vector-Jacobian Products (VJPs) of target output logits. It provides lightweight, hook based implementation designed to extract runtime tensors and target gradients safely across layers. A down-sampled subset of these captured tensors are rendered into text based visual maps and Graphics Interchange Format(GIF) animations. This framework provides an illustrative and intuitive interface for analyzing the internal states and semantic interpretations of deep models, enabling architecture debugging, training diagnostics, and dynamic routing.",
+    "path": "papers/26/12/2612.11729.json",
+    "total_tokens": 1007,
+    "translated_title": "LED-ML：大语言模型中逐层能量耗散的因果透镜",
+    "translated_abstract": "本文提出了一种针对大语言模型内部的可观测性机制，能够同时捕获前向激活值和目标输出logits的向量-雅可比积（VJPs）。该机制提供了轻量级的、基于钩子（hook）的实现，旨在跨层安全地提取运行时张量和目标梯度。这些捕获张量的下采样子集被渲染成基于文本的可视化地图和GIF动画。该框架为分析深度模型的内部状态和语义解释提供了直观的说明性界面，可用于架构调试、训练诊断和动态路由。",
+    "tldr": "本文提出一个轻量级的LLM内部可观测性框架，通过基于钩子的实现同时捕获逐层前向激活与目标输出logits的向量-雅可比积（VJP），并将其下采样渲染为文本可视化地图和GIF动画，为架构调试、训练诊断和动态路由提供直观界面。",
+    "en_tdlr": "A lightweight hook-based observability framework that simultaneously captures layer-wise forward activations and VJPs of target output logits in LLMs, rendering down-sampled tensors into text-based visual maps and GIF animations to enable architecture debugging, training diagnostics, and dynamic routing."
+}

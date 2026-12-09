@@ -1,0 +1,12 @@
+{
+    "title": "Learning Distance between Mathematical Expressions",
+    "abstract": "arXiv:2612.12785v1 Announce Type: new  Abstract: For a given query in LaTeX format, retrieval of similar Mathematical Expressions (MEs) involves two steps. In the first step, distances between MEs are computed while the distances are sorted and top 'k' similar expressions are retrieved in the second step. To compute distances, standard string matching algorithms like Longest Common Subsequence (LCS), Levenshtein edit distance etc., have been used in the literature. In this paper, we have presented a novel approach of learning the distances using a deep learning model. We have proposed to use Siamese Network to learn distance between two MEs and we have chosen LCS based distance in our framework. We have trained and tested the network using 600 ME pairs and experimental results are reported on them.",
+    "link": "https://arxiv.org/abs/2612.12785",
+    "context": "Title: Learning Distance between Mathematical Expressions\nAbstract: arXiv:2612.12785v1 Announce Type: new  Abstract: For a given query in LaTeX format, retrieval of similar Mathematical Expressions (MEs) involves two steps. In the first step, distances between MEs are computed while the distances are sorted and top 'k' similar expressions are retrieved in the second step. To compute distances, standard string matching algorithms like Longest Common Subsequence (LCS), Levenshtein edit distance etc., have been used in the literature. In this paper, we have presented a novel approach of learning the distances using a deep learning model. We have proposed to use Siamese Network to learn distance between two MEs and we have chosen LCS based distance in our framework. We have trained and tested the network using 600 ME pairs and experimental results are reported on them.",
+    "path": "papers/26/12/2612.12785.json",
+    "total_tokens": 941,
+    "translated_title": "学习数学表达式之间的距离",
+    "translated_abstract": "对于给定的LaTeX格式查询，检索相似的数学表达式（MEs）包含两个步骤。第一步计算数学表达式之间的距离，第二步对这些距离进行排序并检索出前\"k\"个相似的表达式。为了计算距离，文献中通常使用标准的字符串匹配算法，如最长公共子序列（LCS）、Levenshtein编辑距离等。在本文中，我们提出了一种使用深度学习模型来学习距离的新方法。我们提出使用孪生网络来学习两个数学表达式之间的距离，并在我们的框架中选择了基于LCS的距离。我们使用600对数学表达式对网络进行了训练和测试，并报告了相应的实验结果。",
+    "tldr": "本文提出使用孪生网络这一深度学习模型来学习数学表达式之间的距离，以替代传统的字符串匹配算法，从而实现相似数学表达式的检索。",
+    "en_tdlr": "This paper proposes using a Siamese Network, a deep learning model, to learn the distance between mathematical expressions as an alternative to traditional string matching algorithms for retrieving similar mathematical expressions."
+}

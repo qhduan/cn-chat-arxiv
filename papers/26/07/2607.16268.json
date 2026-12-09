@@ -1,0 +1,12 @@
+{
+    "title": "PsiLogic: Chaos-Aware Active Cancellation for Adam with a Fair Cross-Domain Benchmark",
+    "abstract": "arXiv:2607.16268v2 Announce Type: replace  Abstract: PsiLogic multiplies an Adam-style update by a bounded, tensor-specific trust factor computed from changes in a normalized gradient norm and from disagreement between the gradient and previous momentum. We evaluate this detector under a strict protocol with separate tuning and evaluation seeds, mechanism controls and a pre-registered confirmation. On a GPT language model trained on TinyStories and a ViT on CIFAR-100, a three-seed pilot showed no significant difference among Adam-family methods. A frozen ten-seed NLP confirmation on fresh seeds found no effect against tuned AdamW (test-loss difference +0.0007, Holm p = 0.78) or against the same arithmetic with the detector disabled (-0.0001, p = 0.91), while a constant trust of 0.99 beat the detector on all ten seeds (p = 0.0006). Step logs show why: after warmup the trust stays at 0.9805 +/- 0.001, flat over time and uncorrelated with loss jumps, so the detector acts as a constant 2% ",
+    "link": "https://arxiv.org/abs/2607.16268",
+    "context": "Title: PsiLogic: Chaos-Aware Active Cancellation for Adam with a Fair Cross-Domain Benchmark\nAbstract: arXiv:2607.16268v2 Announce Type: replace  Abstract: PsiLogic multiplies an Adam-style update by a bounded, tensor-specific trust factor computed from changes in a normalized gradient norm and from disagreement between the gradient and previous momentum. We evaluate this detector under a strict protocol with separate tuning and evaluation seeds, mechanism controls and a pre-registered confirmation. On a GPT language model trained on TinyStories and a ViT on CIFAR-100, a three-seed pilot showed no significant difference among Adam-family methods. A frozen ten-seed NLP confirmation on fresh seeds found no effect against tuned AdamW (test-loss difference +0.0007, Holm p = 0.78) or against the same arithmetic with the detector disabled (-0.0001, p = 0.91), while a constant trust of 0.99 beat the detector on all ten seeds (p = 0.0006). Step logs show why: after warmup the trust stays at 0.9805 +/- 0.001, flat over time and uncorrelated with loss jumps, so the detector acts as a constant 2% ",
+    "path": "papers/26/07/2607.16268.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

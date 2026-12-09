@@ -1,0 +1,12 @@
+{
+    "title": "Native Sparse Time Attention for High-Dimensional Multivariate Forecasting",
+    "abstract": "arXiv:2612.13030v1 Announce Type: cross  Abstract: Scaling attention-based forecasting models to high-dimensional multivariate time series often comes at the cost of cross-channel interactions. Many existing efficient architectures avoid the quadratic cost of dense attention by restricting communication to compressed representations or removing multivariate interactions altogether. We introduce Native Sparse Time Attention, which enables fine-grained interactions while scaling linearly in the number of channels for fixed sparsity budgets. This efficiency exposes a tunable accuracy-compute frontier and enables longer contexts, which can improve forecasting performance under memory constraints.",
+    "link": "https://arxiv.org/abs/2612.13030",
+    "context": "Title: Native Sparse Time Attention for High-Dimensional Multivariate Forecasting\nAbstract: arXiv:2612.13030v1 Announce Type: cross  Abstract: Scaling attention-based forecasting models to high-dimensional multivariate time series often comes at the cost of cross-channel interactions. Many existing efficient architectures avoid the quadratic cost of dense attention by restricting communication to compressed representations or removing multivariate interactions altogether. We introduce Native Sparse Time Attention, which enables fine-grained interactions while scaling linearly in the number of channels for fixed sparsity budgets. This efficiency exposes a tunable accuracy-compute frontier and enables longer contexts, which can improve forecasting performance under memory constraints.",
+    "path": "papers/26/12/2612.13030.json",
+    "total_tokens": 891,
+    "translated_title": "面向高维多变量预测的原生稀疏时间注意力",
+    "translated_abstract": "将基于注意力的预测模型扩展到高维多变量时间序列时，往往需要以牺牲跨通道交互为代价。许多现有的高效架构通过将通信限制在压缩表示上，或完全移除多变量交互，来避免密集注意力的二次方计算开销。我们提出了原生稀疏时间注意力，它在固定稀疏度预算下能够实现细粒度的交互，同时随通道数量呈线性扩展。这种高效性揭示了一条可调节的精度-计算权衡前沿，并支持更长的上下文，从而在内存受限的条件下提升预测性能。",
+    "tldr": "提出原生稀疏时间注意力机制，在固定稀疏预算下随通道数线性扩展，实现高维多变量时间序列预测中的细粒度跨通道交互，并提供可调节的精度-计算权衡以支持更长上下文。",
+    "en_tdlr": "Native Sparse Time Attention enables fine-grained cross-channel interactions that scale linearly with the number of channels under fixed sparsity budgets, exposing a tunable accuracy-compute frontier and longer contexts for high-dimensional multivariate time series forecasting."
+}

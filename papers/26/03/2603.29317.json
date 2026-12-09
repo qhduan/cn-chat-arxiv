@@ -1,0 +1,12 @@
+{
+    "title": "Should I State or Should I Show? Aligning AI with Human Preferences",
+    "abstract": "arXiv:2603.29317v4 Announce Type: replace  Abstract: The proliferation of AI agents introduces a new principal-agent problem which stems from human principals' difficulty in articulating preferences. We report results from an experiment focused on mitigating this problem via revealed preferences from choice data. Compared to stated preference from human-written prompts, individuals communicate their preferences more effectively through choices, with as few as two sufficing to match prompts' predictive value. This gap largely reflects subjects' difficulty in translating preferences into prompts and is largest among those exhibiting more Allais-type behavioral patterns. Subjects also misperceive the approaches' relative performance, often choosing the less accurate one.",
+    "link": "https://arxiv.org/abs/2603.29317",
+    "context": "Title: Should I State or Should I Show? Aligning AI with Human Preferences\nAbstract: arXiv:2603.29317v4 Announce Type: replace  Abstract: The proliferation of AI agents introduces a new principal-agent problem which stems from human principals' difficulty in articulating preferences. We report results from an experiment focused on mitigating this problem via revealed preferences from choice data. Compared to stated preference from human-written prompts, individuals communicate their preferences more effectively through choices, with as few as two sufficing to match prompts' predictive value. This gap largely reflects subjects' difficulty in translating preferences into prompts and is largest among those exhibiting more Allais-type behavioral patterns. Subjects also misperceive the approaches' relative performance, often choosing the less accurate one.",
+    "path": "papers/26/03/2603.29317.json",
+    "total_tokens": 938,
+    "translated_title": "应该陈述还是应该展示？让AI与人类偏好对齐",
+    "translated_abstract": "AI代理的普及引入了一种新的委托-代理问题，其根源在于人类委托人难以清晰表达自身的偏好。我们报告了一项实验的结果，该实验聚焦于通过选择数据中的显示性偏好来缓解这一问题。与人类撰写的提示词中所蕴含的陈述性偏好相比，个体通过选择来传达偏好更为有效，仅需两次选择就足以达到提示词的预测价值。这一差距主要反映了受试者难以将偏好转化为提示词，且在表现出更多阿莱斯型行为模式的受试者中最为显著。此外，受试者还会误判两种方法的相对表现，常常选择准确性较低的那一种。",
+    "tldr": "研究发现，相比用提示词陈述偏好，人们仅通过两次选择就能更有效地向AI传达自身偏好，且这一差距在难以清晰表达偏好的人群中最为明显。",
+    "en_tdlr": "Individuals convey their preferences to AI more effectively through a few choices (revealed preferences) than through written prompts (stated preferences), with the gap largest among those who struggle to articulate their preferences."
+}

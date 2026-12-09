@@ -1,0 +1,12 @@
+{
+    "title": "Bound-Optimized Randomized Kaczmarz for Least-Squares Problems",
+    "abstract": "arXiv:2612.13652v1 Announce Type: cross  Abstract: We study a relaxed Randomized Kaczmarz (RK) method for inconsistent least-squares problems whose learning rate is chosen at each step to minimize an upper bound on the expected squared error. The resulting method converges in expectation to the least-squares solution: its error bound decays nearly exponentially, as for standard RK, before transitioning to an $\\mathcal{O}(1/k)$ rate. Numerical experiments illustrate the results.",
+    "link": "https://arxiv.org/abs/2612.13652",
+    "context": "Title: Bound-Optimized Randomized Kaczmarz for Least-Squares Problems\nAbstract: arXiv:2612.13652v1 Announce Type: cross  Abstract: We study a relaxed Randomized Kaczmarz (RK) method for inconsistent least-squares problems whose learning rate is chosen at each step to minimize an upper bound on the expected squared error. The resulting method converges in expectation to the least-squares solution: its error bound decays nearly exponentially, as for standard RK, before transitioning to an $\\mathcal{O}(1/k)$ rate. Numerical experiments illustrate the results.",
+    "path": "papers/26/12/2612.13652.json",
+    "total_tokens": 893,
+    "translated_title": "面向最小二乘问题的界优化随机Kaczmarz方法",
+    "translated_abstract": "我们研究了一种针对不相容最小二乘问题的松弛随机Kaczmarz（RK）方法，其学习率在每一步都被选择以最小化期望平方误差的上界。所得方法在期望意义下收敛到最小二乘解：其误差界先像标准RK方法一样近乎指数衰减，随后过渡到 $\\mathcal{O}(1/k)$ 的收敛速率。数值实验验证了这些结果。",
+    "tldr": "该论文提出了一种界优化的松弛随机Kaczmarz方法，通过在每步选择使期望平方误差上界最小化的学习率，实现对不相容最小二乘问题在期望意义下的收敛，误差先近指数衰减后转为 O(1/k) 速率。",
+    "en_tdlr": "This paper proposes a bound-optimized relaxed Randomized Kaczmarz method that selects the learning rate at each step to minimize an upper bound on the expected squared error, achieving convergence in expectation to the least-squares solution with nearly exponential decay transitioning to an O(1/k) rate."
+}

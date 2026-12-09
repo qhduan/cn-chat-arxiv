@@ -1,0 +1,12 @@
+{
+    "title": "The Hegel Machine: Epistemic Recursive Self-Improvement Where the History of Assumptions Is the Theory Itself",
+    "abstract": "arXiv:2612.13350v1 Announce Type: new  Abstract: Science neither discards refuted theories to keep only the latest winner nor replays raw laboratory logs before every calculation. When an anomaly breaks a law, scientists narrow its domain of validity, keep the older equation where it still holds, and lift shared structure into a broader concept. Continual LLM agents instead sit at two brittle extremes: appending raw history inflates compute and degrades under drift, while flat memory archives lose the causal lineage needed to tell parameter drift from structural failure, upgrade shared abstractions safely, or keep old laws active as fast limiting cases.",
+    "link": "https://arxiv.org/abs/2612.13350",
+    "context": "Title: The Hegel Machine: Epistemic Recursive Self-Improvement Where the History of Assumptions Is the Theory Itself\nAbstract: arXiv:2612.13350v1 Announce Type: new  Abstract: Science neither discards refuted theories to keep only the latest winner nor replays raw laboratory logs before every calculation. When an anomaly breaks a law, scientists narrow its domain of validity, keep the older equation where it still holds, and lift shared structure into a broader concept. Continual LLM agents instead sit at two brittle extremes: appending raw history inflates compute and degrades under drift, while flat memory archives lose the causal lineage needed to tell parameter drift from structural failure, upgrade shared abstractions safely, or keep old laws active as fast limiting cases.",
+    "path": "papers/26/12/2612.13350.json",
+    "total_tokens": 998,
+    "translated_title": "黑格尔机器：假设的历史即理论本身的认识论递归自我改进",
+    "translated_abstract": "科学既不会丢弃已被反驳的理论而只保留最新的“胜利者”，也不会在每次计算前重放原始的实验记录。当异常现象打破一条定律时，科学家会收窄其有效域，在旧方程仍然成立的范围内保留它，并将共享的结构提升为更广泛的概念。而持续学习的LLM智能体则处于两个脆弱的极端：追加原始历史会导致计算量膨胀并在分布漂移下退化；而扁平的记忆档案则丢失了区分参数漂移与结构性失效、安全升级共享抽象、或将旧定律保留为快速极限情形所需的因果谱系。",
+    "tldr": "该论文提出“黑格尔机器”框架，借鉴科学史的认识论机制实现递归自我改进，通过保留旧定律在其有效域内并提升共享抽象，来解决持续学习LLM智能体在记忆管理上“追加原始历史”与“扁平档案”两难困境。",
+    "en_tdlr": "The paper proposes the \"Hegel Machine,\" an epistemic recursive self-improvement framework inspired by the history of science, which resolves continual LLM agents' memory dilemma between raw-history appending and flat archives by preserving old laws within their valid domains while lifting shared abstractions."
+}

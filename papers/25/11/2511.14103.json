@@ -1,0 +1,12 @@
+{
+    "title": "Selling supplemental information",
+    "abstract": "arXiv:2511.14103v3 Announce Type: replace  Abstract: A decision maker privately owns a signal over a payoff relevant state and can purchase supplemental information from a data broker. I study the data broker's optimal selling mechanism, which involves screening over the space of signals. I show that the data broker extracts the full surplus for every finite type space if all suboptimal actions yield the same payoff in each state. This condition is also necessary under a mild assumption. An optimal menu assigns each type a confirm or correct signal, and is independent of the data broker's prior. When full surplus extraction fails, I characterize the optimal menu with two types.",
+    "link": "https://arxiv.org/abs/2511.14103",
+    "context": "Title: Selling supplemental information\nAbstract: arXiv:2511.14103v3 Announce Type: replace  Abstract: A decision maker privately owns a signal over a payoff relevant state and can purchase supplemental information from a data broker. I study the data broker's optimal selling mechanism, which involves screening over the space of signals. I show that the data broker extracts the full surplus for every finite type space if all suboptimal actions yield the same payoff in each state. This condition is also necessary under a mild assumption. An optimal menu assigns each type a confirm or correct signal, and is independent of the data broker's prior. When full surplus extraction fails, I characterize the optimal menu with two types.",
+    "path": "papers/25/11/2511.14103.json",
+    "total_tokens": 951,
+    "translated_title": "出售补充信息",
+    "translated_abstract": "一个决策者私下拥有关于收益相关状态的信号，并可以从数据经纪人（data broker）处购买补充信息。我研究了数据经纪人的最优销售机制，该机制涉及在信号空间上进行筛选。我证明，如果所有次优行动在每个状态下都产生相同的收益，那么数据经纪人可以在任何有限类型空间中提取全部剩余。在温和的假设下，这一条件也是必要的。最优菜单为每种类型分配一个“确认”或“纠正”信号，且与数据经纪人的先验信念无关。当无法实现全部剩余提取时，我刻画了两类型情形下的最优菜单。",
+    "tldr": "本文刻画了数据经纪人向拥有私有信号的决策者出售补充信息的最优机制，证明当所有次优行动在各状态下收益相同时（且在温和假设下仅此时）经纪人可提取全部剩余，最优菜单为每种类型提供确认或纠正信号且与经纪人先验无关。",
+    "en_tdlr": "This paper characterizes a data broker's optimal selling mechanism for supplemental information to a decision maker with a private signal, showing that full surplus extraction holds for every finite type space—and is necessary under a mild assumption—when all suboptimal actions yield equal payoffs in each state, with the optimal menu assigning each type a confirm or correct signal independent of the broker's prior."
+}

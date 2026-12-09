@@ -1,0 +1,12 @@
+{
+    "title": "Time reversal of Volterra generative diffusion models",
+    "abstract": "arXiv:2612.12799v1 Announce Type: cross  Abstract: We develop a new time reversal theory for generative diffusion models driven by Gaussian Volterra noising processes, including fractional Brownian motion of arbitrary Hurst index. In contrast to prior work, our time reversal is exact and is in closed form. We show that any (unconditional) Volterra diffusion model in continuous time is completely described by a standard diffusion model with time transformation and memory integration. Moreover, we show the conditional versions of the time reversal also in closed form, in the sense of Doob's transform and Feynman--Kac path potentials, enabling efficient posterior sampling over Volterra path.",
+    "link": "https://arxiv.org/abs/2612.12799",
+    "context": "Title: Time reversal of Volterra generative diffusion models\nAbstract: arXiv:2612.12799v1 Announce Type: cross  Abstract: We develop a new time reversal theory for generative diffusion models driven by Gaussian Volterra noising processes, including fractional Brownian motion of arbitrary Hurst index. In contrast to prior work, our time reversal is exact and is in closed form. We show that any (unconditional) Volterra diffusion model in continuous time is completely described by a standard diffusion model with time transformation and memory integration. Moreover, we show the conditional versions of the time reversal also in closed form, in the sense of Doob's transform and Feynman--Kac path potentials, enabling efficient posterior sampling over Volterra path.",
+    "path": "papers/26/12/2612.12799.json",
+    "total_tokens": 959,
+    "translated_title": "沃尔泰拉生成式扩散模型的时间反转",
+    "translated_abstract": "我们为生成式扩散模型发展了一种新的时间反转理论，该模型由高斯沃尔泰拉噪声过程驱动，包括任意赫斯特指数的分数布朗运动。与先前的工作相比，我们的时间反转是精确的且具有封闭形式。我们证明，任何连续时间的（无条件）沃尔泰拉扩散模型都可以由一个带有时间变换和记忆积分的标准扩散模型完全描述。此外，我们还以封闭形式给出了时间反转的条件版本，其意义基于Doob变换和Feynman-Kac路径势，从而实现了对沃尔泰拉路径的高效后验采样。",
+    "tldr": "本文提出了由高斯沃尔泰拉噪声过程驱动的生成式扩散模型的精确封闭形式时间反转理论，证明其可由带时间变换和记忆积分的标准扩散模型完全描述，并以封闭形式给出条件版本，实现了沃尔泰拉路径的高效后验采样。",
+    "en_tdlr": "This paper develops an exact closed-form time reversal theory for generative diffusion models driven by Gaussian Volterra noising processes, showing they are fully described by standard diffusion models with time transformation and memory integration, and providing closed-form conditional versions for efficient posterior sampling over Volterra paths."
+}

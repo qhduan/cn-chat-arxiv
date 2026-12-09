@@ -1,0 +1,12 @@
+{
+    "title": "Selling Information with Social Learning",
+    "abstract": "arXiv:2612.12506v1 Announce Type: new  Abstract: When buyers learn from earlier buyers' actions, selling information today can reduce demand tomorrow. To protect future demand, should a seller provide noisier information or serve fewer buyers? In our model, one buyer arrives each period and sees earlier buyers' actions. We show that, when the seller can commit to future offers, the optimal mechanism sells full information at a posted price that depends only on publicly observed actions. The seller thus serves fewer buyers but never adds noise. We also prove that, without commitment, every perfect Bayesian equilibrium yields the same revenue.",
+    "link": "https://arxiv.org/abs/2612.12506",
+    "context": "Title: Selling Information with Social Learning\nAbstract: arXiv:2612.12506v1 Announce Type: new  Abstract: When buyers learn from earlier buyers' actions, selling information today can reduce demand tomorrow. To protect future demand, should a seller provide noisier information or serve fewer buyers? In our model, one buyer arrives each period and sees earlier buyers' actions. We show that, when the seller can commit to future offers, the optimal mechanism sells full information at a posted price that depends only on publicly observed actions. The seller thus serves fewer buyers but never adds noise. We also prove that, without commitment, every perfect Bayesian equilibrium yields the same revenue.",
+    "path": "papers/26/12/2612.12506.json",
+    "total_tokens": 942,
+    "translated_title": "社会学习环境下的信息销售",
+    "translated_abstract": "当买方可以从先前买方的行为中学习时，今天出售信息会减少明天的需求。为了保护未来需求，卖方应该提供更含噪的信息，还是只服务更少的买方？在我们的模型中，每个时期有一位买方到达，并且能够观察到先前买方的行为。我们证明，当卖方能够对未来报价作出承诺时，最优机制以一个仅依赖于公开可观察行为的定价出售完整信息。因此，卖方会减少服务的买方数量，但从不增加噪声。我们还证明，在没有承诺能力的情况下，每一个完美贝叶斯均衡都产生相同的收入。",
+    "tldr": "本文证明，在社会学习环境下，若卖方能对未来报价作出承诺，最优信息销售机制是以仅依赖公开行为的定价出售完整信息并减少服务买方数量，而非增加信息噪声；若无承诺能力，所有完美贝叶斯均衡产生相同收入。",
+    "en_tdlr": "This paper proves that under social learning, when the seller can commit to future offers, the optimal information-selling mechanism sells full information at a posted price depending only on public actions while serving fewer buyers rather than adding noise, and without commitment every perfect Bayesian equilibrium yields the same revenue."
+}

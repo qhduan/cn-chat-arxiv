@@ -1,0 +1,12 @@
+{
+    "title": "A Non-Visual, Ego-Centric Predictive World Model for RoboCup Soccer Games",
+    "abstract": "arXiv:2612.13376v1 Announce Type: new  Abstract: Robots in the real world need to make decisions in a chaotic environment, sometimes so quickly that they cannot afford the processing time of a large or remote reasoner. In this work, we present a small predictive world model that works on Cartesian coordinates rather than raw images, which significantly lowers its requirements for running locally on robot hardware. We apply this model to the domain of RoboCup Humanoid Soccer games, generating a varied dataset by integrating data from game footage and robot logs and converting it to the robot's subjective reference frame. We perform some preliminary experiments, reporting a mean prediction error of less than 1 meter.",
+    "link": "https://arxiv.org/abs/2612.13376",
+    "context": "Title: A Non-Visual, Ego-Centric Predictive World Model for RoboCup Soccer Games\nAbstract: arXiv:2612.13376v1 Announce Type: new  Abstract: Robots in the real world need to make decisions in a chaotic environment, sometimes so quickly that they cannot afford the processing time of a large or remote reasoner. In this work, we present a small predictive world model that works on Cartesian coordinates rather than raw images, which significantly lowers its requirements for running locally on robot hardware. We apply this model to the domain of RoboCup Humanoid Soccer games, generating a varied dataset by integrating data from game footage and robot logs and converting it to the robot's subjective reference frame. We perform some preliminary experiments, reporting a mean prediction error of less than 1 meter.",
+    "path": "papers/26/12/2612.13376.json",
+    "total_tokens": 949,
+    "translated_title": "一种用于RoboCup足球比赛的非视觉、以自我为中心的预测世界模型",
+    "translated_abstract": "现实世界中的机器人需要在混乱的环境中做出决策，有时决策速度要求非常快，以至于它们无法承担大型或远程推理器的处理时间。在这项工作中，我们提出了一种小型预测世界模型，它基于笛卡尔坐标而非原始图像运行，这显著降低了其在机器人硬件上本地运行的资源需求。我们将该模型应用于RoboCup仿人机器人足球比赛领域，通过整合比赛录像和机器人日志中的数据并将其转换到机器人的主观参考坐标系中，生成了一个多样化的数据集。我们进行了一些初步实验，报告了小于1米的平均预测误差。",
+    "tldr": "该论文提出了一种基于笛卡尔坐标而非原始图像的小型非视觉预测世界模型，能够在机器人硬件上本地高效运行，用于RoboCup仿人足球比赛中的快速实时决策。",
+    "en_tdlr": "This paper presents a small non-visual predictive world model operating on Cartesian coordinates rather than raw images, enabling efficient local deployment on robot hardware for fast real-time decision-making in RoboCup humanoid soccer games."
+}

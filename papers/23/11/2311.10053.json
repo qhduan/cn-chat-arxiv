@@ -1,0 +1,12 @@
+{
+    "title": "Near-optimal Closed-loop Method via Lyapunov Damping for Convex Optimization",
+    "abstract": "arXiv:2311.10053v3 Announce Type: replace-cross  Abstract: We introduce an autonomous system with closed-loop damping for first-order convex optimization. While, to this day, optimal rates of convergence are almost exclusively achieved by non-autonomous methods via open-loop damping (e.g., Nesterov's algorithm), we show that our system, featuring a closed-loop damping, exhibits a rate arbitrarily close to the optimal one. We do so by coupling the damping and the speed of convergence of the system via a well-chosen Lyapunov function. By discretizing our system we then derive an algorithm and present numerical experiments supporting our theoretical findings.",
+    "link": "https://arxiv.org/abs/2311.10053",
+    "context": "Title: Near-optimal Closed-loop Method via Lyapunov Damping for Convex Optimization\nAbstract: arXiv:2311.10053v3 Announce Type: replace-cross  Abstract: We introduce an autonomous system with closed-loop damping for first-order convex optimization. While, to this day, optimal rates of convergence are almost exclusively achieved by non-autonomous methods via open-loop damping (e.g., Nesterov's algorithm), we show that our system, featuring a closed-loop damping, exhibits a rate arbitrarily close to the optimal one. We do so by coupling the damping and the speed of convergence of the system via a well-chosen Lyapunov function. By discretizing our system we then derive an algorithm and present numerical experiments supporting our theoretical findings.",
+    "path": "papers/23/11/2311.10053.json",
+    "total_tokens": 922,
+    "translated_title": "基于Lyapunov阻尼的凸优化近最优闭环方法",
+    "translated_abstract": "我们提出了一种用于一阶凸优化的带有闭环阻尼的自治系统。迄今为止，最优收敛速率几乎 exclusively 由非自治方法通过开环阻尼实现（例如Nesterov算法），而我们证明了采用闭环阻尼的系统，其收敛速率可以任意接近最优速率。我们通过精心选取的Lyapunov函数将系统的阻尼与收敛速度耦合起来。随后，通过对该系统进行离散化，我们推导出一种算法，并给出了支持理论发现的数值实验。",
+    "tldr": "提出了一种通过Lyapunov函数将阻尼与收敛速度耦合的闭环阻尼自治系统，其收敛速率可任意接近凸优化的最优速率，经离散化后得到相应算法并经数值实验验证。",
+    "en_tdlr": "We introduce an autonomous closed-loop damping system for first-order convex optimization whose convergence rate, coupled with damping via a well-chosen Lyapunov function, is arbitrarily close to optimal, and derive a discrete algorithm validated by numerical experiments."
+}

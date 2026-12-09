@@ -1,0 +1,12 @@
+{
+    "title": "Atmospheric graph for wind power forecasting",
+    "abstract": "arXiv:2612.13395v1 Announce Type: cross  Abstract: Graph neural networks (GNNs) have emerged as a powerful approach for wind power forecasting, with state-of-the-art methods typically representing the wind farm as a graph. However, these approaches generally require turbine-level sensing, where each turbine is equipped with dedicated sensors to capture local atmospheric conditions. In this study, we propose an atmospheric graph constructed from weather sensors shared across the wind farm, without the need for turbine- specific instrumentation. The proposed technique is best suited for relatively small wind farms and predicts power generation at hourly resolution for horizons of up to 36 hours.",
+    "link": "https://arxiv.org/abs/2612.13395",
+    "context": "Title: Atmospheric graph for wind power forecasting\nAbstract: arXiv:2612.13395v1 Announce Type: cross  Abstract: Graph neural networks (GNNs) have emerged as a powerful approach for wind power forecasting, with state-of-the-art methods typically representing the wind farm as a graph. However, these approaches generally require turbine-level sensing, where each turbine is equipped with dedicated sensors to capture local atmospheric conditions. In this study, we propose an atmospheric graph constructed from weather sensors shared across the wind farm, without the need for turbine- specific instrumentation. The proposed technique is best suited for relatively small wind farms and predicts power generation at hourly resolution for horizons of up to 36 hours.",
+    "path": "papers/26/12/2612.13395.json",
+    "total_tokens": 808,
+    "translated_title": "用于风电功率预测的大气图",
+    "translated_abstract": "图神经网络（GNNs）已成为风电功率预测的一种强大方法，最先进的技术通常将风电场表示为图。然而，这些方法通常需要风机级别的传感，即每台风机都配备专用传感器来捕获局部大气条件。在本研究中，我们提出了一种由风电场共享的气象传感器构建的大气图，无需为风机配备专用测量设备。所提出的技术最适合相对较小的风电场，并以小时分辨率预测最长36小时范围内的发电量。",
+    "tldr": "该论文提出一种由风电场共享气象传感器构建的大气图方法，无需为每台风机配备专用传感器，即可实现最长36小时的小时级风电功率预测。",
+    "en_tdlr": "This paper proposes an atmospheric graph constructed from weather sensors shared across the wind farm, enabling hourly wind power forecasting up to 36 hours ahead without turbine-specific instrumentation."
+}

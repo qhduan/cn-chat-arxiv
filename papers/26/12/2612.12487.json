@@ -1,0 +1,12 @@
+{
+    "title": "A False Sense of Security: How FLAME Collapses into a Biased Update-Norm Filter",
+    "abstract": "arXiv:2612.12487v1 Announce Type: cross  Abstract: FLAME aims to filter malicious directions in federated learning, yet our geometric and empirical audit shows it structurally collapses into a norm filter. This hidden bias creates an illusion of security, excluding large-norm honest clients while admitting subtle backdoors across diverse settings. We further distill a concise audit protocol.",
+    "link": "https://arxiv.org/abs/2612.12487",
+    "context": "Title: A False Sense of Security: How FLAME Collapses into a Biased Update-Norm Filter\nAbstract: arXiv:2612.12487v1 Announce Type: cross  Abstract: FLAME aims to filter malicious directions in federated learning, yet our geometric and empirical audit shows it structurally collapses into a norm filter. This hidden bias creates an illusion of security, excluding large-norm honest clients while admitting subtle backdoors across diverse settings. We further distill a concise audit protocol.",
+    "path": "papers/26/12/2612.12487.json",
+    "total_tokens": 739,
+    "translated_title": "虚假的安全感：FLAME如何坍缩为带偏见的更新范数过滤器",
+    "translated_abstract": "FLAME旨在过滤联邦学习中的恶意更新方向，然而我们的几何分析与实证审计表明，它在结构上坍缩成了一个范数过滤器。这种隐藏的偏见制造了安全的假象：在多种实验设置下，它排除了大范数的诚实客户端，却放行了隐蔽的后门攻击。我们进一步提炼出一套简洁的审计协议。",
+    "tldr": "本文通过几何分析与实证审计揭示联邦学习防御方法FLAME实际上结构性地坍缩为带偏见的更新范数过滤器，造成虚假的安全感，并据此提炼出一套简洁的审计协议。",
+    "en_tdlr": "This paper reveals through geometric and empirical audits that the federated learning defense FLAME structurally collapses into a biased update-norm filter, creating a false sense of security, and distills a concise audit protocol."
+}

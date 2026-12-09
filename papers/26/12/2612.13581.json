@@ -1,0 +1,12 @@
+{
+    "title": "Label noise improves implicit regularization in linear networks for matrix sensing",
+    "abstract": "arXiv:2612.13581v1 Announce Type: new  Abstract: We study how stochasticity affects implicit regularization in two-layer linear networks for matrix sensing. We compare full-batch gradient descent with stochastic gradient descent with additional label noise, using the same data and large initialization. For a low rank target, we prove that deterministic gradient descent does not recover the true matrix, while SGD with label noise achieves recovery to arbitrarily small error. The proof relies on the over-parameterization of two-layer linear networks, and we provide empirical results studying how the effect changes with depth.",
+    "link": "https://arxiv.org/abs/2612.13581",
+    "context": "Title: Label noise improves implicit regularization in linear networks for matrix sensing\nAbstract: arXiv:2612.13581v1 Announce Type: new  Abstract: We study how stochasticity affects implicit regularization in two-layer linear networks for matrix sensing. We compare full-batch gradient descent with stochastic gradient descent with additional label noise, using the same data and large initialization. For a low rank target, we prove that deterministic gradient descent does not recover the true matrix, while SGD with label noise achieves recovery to arbitrarily small error. The proof relies on the over-parameterization of two-layer linear networks, and we provide empirical results studying how the effect changes with depth.",
+    "path": "papers/26/12/2612.13581.json",
+    "total_tokens": 888,
+    "translated_title": "标签噪声改善线性网络在矩阵感知中的隐式正则化",
+    "translated_abstract": "我们研究了随机性如何影响两层线性网络在矩阵感知任务中的隐式正则化。在相同数据和较大初始化的条件下，我们比较了全批量梯度下降与带有额外标签噪声的随机梯度下降（SGD）。对于一个低秩目标，我们证明确定性梯度下降无法恢复真实矩阵，而带有标签噪声的SGD却能以任意小的误差实现矩阵恢复。证明的关键在于两层线性网络的过参数化特性，此外我们还提供了实证结果，研究该效应如何随网络深度的变化而变化。",
+    "tldr": "本文证明标签噪声能增强两层线性网络在矩阵感知中的隐式正则化，使得带有标签噪声的SGD能够精确恢复低秩目标矩阵，而全批量梯度下降则无法做到。",
+    "en_tdlr": "This paper proves that label noise improves implicit regularization in two-layer linear networks for matrix sensing, enabling SGD with label noise to recover a low-rank target matrix to arbitrarily small error while full-batch gradient descent fails."
+}

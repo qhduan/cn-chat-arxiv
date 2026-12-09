@@ -1,0 +1,12 @@
+{
+    "title": "Network-Based Information Costs",
+    "abstract": "arXiv:2612.12655v1 Announce Type: new  Abstract: We introduce perceptual topology, represented by a network over states, to model how the cost of acquiring information depends on which states are difficult to distinguish. Combining this structure with a measure of statistical precision, we axiomatize a tractable cost function. Changing incentives in one state influences behavior in perceptually related states, so states with identical payoffs and prior probabilities can induce different decisions. Greater perceptual difficulty can deter learning at low stakes and sustain decision errors even when stakes are high. We explore applications to perceptual tasks, route-choice problems, and regime-change games.",
+    "link": "https://arxiv.org/abs/2612.12655",
+    "context": "Title: Network-Based Information Costs\nAbstract: arXiv:2612.12655v1 Announce Type: new  Abstract: We introduce perceptual topology, represented by a network over states, to model how the cost of acquiring information depends on which states are difficult to distinguish. Combining this structure with a measure of statistical precision, we axiomatize a tractable cost function. Changing incentives in one state influences behavior in perceptually related states, so states with identical payoffs and prior probabilities can induce different decisions. Greater perceptual difficulty can deter learning at low stakes and sustain decision errors even when stakes are high. We explore applications to perceptual tasks, route-choice problems, and regime-change games.",
+    "path": "papers/26/12/2612.12655.json",
+    "total_tokens": 939,
+    "translated_title": "基于网络的信息成本",
+    "translated_abstract": "我们引入了“感知拓扑”这一概念，通过状态之上的网络结构来建模信息获取成本如何依赖于哪些状态之间难以区分。将该结构与统计精确度度量相结合，我们公理化地推导出了一个易于处理的成本函数。改变某一状态中的激励会影响感知上相关联状态中的行为，因此即使各状态具有相同的收益和先验概率，也可能引发不同的决策。更大的感知难度可以在低赌注情形下阻碍学习，并且即使在高赌注情形下也能维持决策错误的存在。我们探讨了该模型在感知任务、路径选择问题以及体制变迁博弈中的应用。",
+    "tldr": "该论文的核心创新是引入由状态间网络刻画的“感知拓扑”来公理化信息获取成本，揭示了状态间感知相似性如何使激励变化在相关状态间传导，进而导致相同收益与先验概率的状态产生不同决策并维持持续性的决策错误。",
+    "en_tdlr": "This paper's key contribution is introducing \"perceptual topology\"—a network over states—to axiomatize information-acquisition costs, showing how perceptual similarity between states transmits incentive changes across related states, inducing different decisions in states with identical payoffs and priors and sustaining decision errors even at high stakes."
+}

@@ -1,0 +1,12 @@
+{
+    "title": "Turning Predictors into Generators via Constructed Feedback",
+    "abstract": "arXiv:2612.12101v1 Announce Type: cross  Abstract: Can we turn predictors into generators? We study online generation from positive-only demonstrations without feedback on generated outputs. Labeling generated proposals as $0$ and demonstrations as $1$ creates an artificial source-discrimination task that yields black-box reductions with provable regret bounds. Empirically, on combinatorial design benchmarks and spatial species-location generation, our reduction suppresses false high-confidence modes where positive-only updates fail, performing comparably to specialized generative models.",
+    "link": "https://arxiv.org/abs/2612.12101",
+    "context": "Title: Turning Predictors into Generators via Constructed Feedback\nAbstract: arXiv:2612.12101v1 Announce Type: cross  Abstract: Can we turn predictors into generators? We study online generation from positive-only demonstrations without feedback on generated outputs. Labeling generated proposals as $0$ and demonstrations as $1$ creates an artificial source-discrimination task that yields black-box reductions with provable regret bounds. Empirically, on combinatorial design benchmarks and spatial species-location generation, our reduction suppresses false high-confidence modes where positive-only updates fail, performing comparably to specialized generative models.",
+    "path": "papers/26/12/2612.12101.json",
+    "total_tokens": 881,
+    "translated_title": "通过构建反馈将预测器转化为生成器",
+    "translated_abstract": "我们能否将预测器转化为生成器？我们研究了仅从正样本演示进行在线生成的问题，不对生成的输出提供任何反馈。通过将生成的候选样本标记为 $0$、将演示样本标记为 $1$，我们构建了一个人工的来源判别任务，从而实现了一种具有可证明遗憾界的黑盒归约方法。在实证方面，在组合设计基准测试和空间物种位置生成任务上，我们的归约方法能够抑制仅正样本更新方法失效时产生的虚假高置信度模式，其性能可与专门的生成模型相媲美。",
+    "tldr": "该论文提出一种通过将生成候选标记为0、演示样本标记为1来构建人工来源判别任务的黑盒归约方法，从而将预测器转化为生成器，并具有可证明的遗憾界，能有效抑制虚假高置信度模式。",
+    "en_tdlr": "This paper proposes a black-box reduction that turns predictors into generators by constructing an artificial source-discrimination task (labeling generated proposals as 0 and demonstrations as 1), achieving provable regret bounds and suppressing false high-confidence modes."
+}

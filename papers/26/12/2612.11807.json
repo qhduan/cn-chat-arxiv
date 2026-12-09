@@ -1,0 +1,12 @@
+{
+    "title": "Governance Without Authorship: Answering for Agent-Built Systems",
+    "abstract": "arXiv:2612.11807v1 Announce Type: new  Abstract: Delegating implementation comes with the burden of verification. In \"Cheap Code, Costly Judgment: A Case Study on Governable Agentic Software Engineering\" (arXiv:2607.01087), Davis et al. traced how an experienced engineer turned failures into controls that constrained later agent work. How does that process work when the developer also relies on agents to judge the code they produce? This independent conceptual replication follows a developer with no prior Swift or iOS experience who used coding agents to build Kabu, an iOS app. Using 171 session logs and a ledger of 628 defects and near-misses, the study traced selected failures to the controls they prompted and examined whether those controls caught a recurrence. In the research ledger, one entry's date disagreed with the session it cited. The check added after that failure caught another mismatch the following day, before commit. Four of the seven registered measures missed their exp",
+    "link": "https://arxiv.org/abs/2612.11807",
+    "context": "Title: Governance Without Authorship: Answering for Agent-Built Systems\nAbstract: arXiv:2612.11807v1 Announce Type: new  Abstract: Delegating implementation comes with the burden of verification. In \"Cheap Code, Costly Judgment: A Case Study on Governable Agentic Software Engineering\" (arXiv:2607.01087), Davis et al. traced how an experienced engineer turned failures into controls that constrained later agent work. How does that process work when the developer also relies on agents to judge the code they produce? This independent conceptual replication follows a developer with no prior Swift or iOS experience who used coding agents to build Kabu, an iOS app. Using 171 session logs and a ledger of 628 defects and near-misses, the study traced selected failures to the controls they prompted and examined whether those controls caught a recurrence. In the research ledger, one entry's date disagreed with the session it cited. The check added after that failure caught another mismatch the following day, before commit. Four of the seven registered measures missed their exp",
+    "path": "papers/26/12/2612.11807.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

@@ -1,0 +1,11 @@
+{
+    "title": "Effect-driven interpretation: Functors for natural language composition",
+    "abstract": "arXiv:2504.00316v2 Announce Type: replace  Abstract: Computer programs are often factored into pure components -- simple, total functions from inputs to outputs -- and components that may have side effects -- errors, changes to memory, parallel threads, abortion of the current loop, etc. We make the case that human languages are similarly organized around the give and pull of pure values and impure processes, and we'll aim to show how denotational techniques from computer science can be leveraged to support elegant and illuminating analyses of natural language composition.",
+    "link": "https://arxiv.org/abs/2504.00316",
+    "context": "Title: Effect-driven interpretation: Functors for natural language composition\nAbstract: arXiv:2504.00316v2 Announce Type: replace  Abstract: Computer programs are often factored into pure components -- simple, total functions from inputs to outputs -- and components that may have side effects -- errors, changes to memory, parallel threads, abortion of the current loop, etc. We make the case that human languages are similarly organized around the give and pull of pure values and impure processes, and we'll aim to show how denotational techniques from computer science can be leveraged to support elegant and illuminating analyses of natural language composition.",
+    "path": "papers/25/04/2504.00316.json",
+    "total_tokens": 848,
+    "translated_title": "效应驱动的解释：用于自然语言组合的函子",
+    "translated_abstract": "计算机程序通常被分解为两类组件：纯组件——即从输入到输出的简单、全函数——以及可能具有副作用的组件，如错误、内存变化、并行线程、当前循环的中止等。我们论证人类语言同样以类似方式围绕纯值与非纯过程之间的相互作用来组织，并旨在展示如何借助计算机科学中的指称语义技术，为自然语言组合提供优雅而富有启发性的分析。",
+    "tldr": "本文创新性地将计算机科学中“纯函数与副作用”的效应概念引入语言学，论证人类语言的组合方式与程序结构类似，并利用函子等指称语义技术为自然语言组合提供优雅的形式化分析框架。"
+}
