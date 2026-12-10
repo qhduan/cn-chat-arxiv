@@ -1,0 +1,12 @@
+{
+    "title": "Dynamic Discriminative Residual Experts for Continual Adversarial Defense",
+    "abstract": "arXiv:2612.14569v1 Announce Type: new  Abstract: Adversarial robustness in continual learning remains a challenging problem because new attack distributions arrive sequentially, previous adversarial data are typically unavailable, and test-time attack identities are unknown. Existing adversarial defense methods often assume a fixed threat model or require joint access to multiple attack domains, making them insufficient for continual adversarial defense. In this paper, we propose the Dynamic Discriminative Residual Expert (DDRE) framework, a parameter-efficient mixture-of-experts approach for continual adversarial defense. The key idea is to optimize the base expert to capture stable clean representations at the early stage of training and incrementally creates new experts as residual adaptation components to model adversarial domains. To encourage different experts to capture discriminative and non-redundant perturbation-induced representations, we introduce Multi-Expert Co-Decoupling",
+    "link": "https://arxiv.org/abs/2612.14569",
+    "context": "Title: Dynamic Discriminative Residual Experts for Continual Adversarial Defense\nAbstract: arXiv:2612.14569v1 Announce Type: new  Abstract: Adversarial robustness in continual learning remains a challenging problem because new attack distributions arrive sequentially, previous adversarial data are typically unavailable, and test-time attack identities are unknown. Existing adversarial defense methods often assume a fixed threat model or require joint access to multiple attack domains, making them insufficient for continual adversarial defense. In this paper, we propose the Dynamic Discriminative Residual Expert (DDRE) framework, a parameter-efficient mixture-of-experts approach for continual adversarial defense. The key idea is to optimize the base expert to capture stable clean representations at the early stage of training and incrementally creates new experts as residual adaptation components to model adversarial domains. To encourage different experts to capture discriminative and non-redundant perturbation-induced representations, we introduce Multi-Expert Co-Decoupling",
+    "path": "papers/26/12/2612.14569.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

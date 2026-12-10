@@ -1,0 +1,12 @@
+{
+    "title": "TreeSweeper: Expected Permutation Feature Importance for Decision Tree Ensembles",
+    "abstract": "arXiv:2612.14985v1 Announce Type: new  Abstract: Permutation feature importance (PFI) is a widely used explainability method for decision tree ensembles. It estimates feature importance by measuring the decrease in predictive performance after randomly permuting a feature. As the process involves random permutations, practitioners often repeat the computation several times and average the results. Ideally, one would instead compute the Expected Permutation Feature Importance (EPFI), the average over all possible permutations. Our TreeSweeper algorithm does exactly that efficiently for decision tree ensembles.   TreeSweeper performs a left-to-right sweep over the model: starting with every split on feature $f$ going left and gradually switching them to the right. This sweep computes all possible predictions obtained by changing the value of $f$. For evaluation metrics like accuracy, MSE, and $R^2$, and an ensemble with $T$ trees, $K$ nodes per tree, and depth $D$, TreeSweeper computes t",
+    "link": "https://arxiv.org/abs/2612.14985",
+    "context": "Title: TreeSweeper: Expected Permutation Feature Importance for Decision Tree Ensembles\nAbstract: arXiv:2612.14985v1 Announce Type: new  Abstract: Permutation feature importance (PFI) is a widely used explainability method for decision tree ensembles. It estimates feature importance by measuring the decrease in predictive performance after randomly permuting a feature. As the process involves random permutations, practitioners often repeat the computation several times and average the results. Ideally, one would instead compute the Expected Permutation Feature Importance (EPFI), the average over all possible permutations. Our TreeSweeper algorithm does exactly that efficiently for decision tree ensembles.   TreeSweeper performs a left-to-right sweep over the model: starting with every split on feature $f$ going left and gradually switching them to the right. This sweep computes all possible predictions obtained by changing the value of $f$. For evaluation metrics like accuracy, MSE, and $R^2$, and an ensemble with $T$ trees, $K$ nodes per tree, and depth $D$, TreeSweeper computes t",
+    "path": "papers/26/12/2612.14985.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

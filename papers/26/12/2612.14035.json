@@ -1,0 +1,12 @@
+{
+    "title": "Mutation Testing and Fuzzing at Scale: Growing the WebGPU Conformance Test Suite",
+    "abstract": "arXiv:2612.14035v1 Announce Type: new  Abstract: We investigate combining fuzzing and mutation testing to find and fill gaps in production end-to-end (E2E) test suites. Such suites test a system through its external interface, so one suite can test any implementation of an open standard, but must also exercise behaviour several layers below it; maintainers need an automated way to find where they do not. We study WebGPU, a JavaScript API for in-browser GPU computing, aiming to strengthen the shader tests of the WebGPU Conformance Test Suite (CTS), which every WebGPU implementation is expected to pass. We inject synthetic faults into the shader compiler of the open-source Mesa graphics stack, which is shared by Mesa's software renderer and its drivers for a range of GPUs. Running every shader test against every mutant would take hundreds of machine years, so we record which tests reach each mutant and check survival only for mutants reached by few tests, identifying potential weaknesses",
+    "link": "https://arxiv.org/abs/2612.14035",
+    "context": "Title: Mutation Testing and Fuzzing at Scale: Growing the WebGPU Conformance Test Suite\nAbstract: arXiv:2612.14035v1 Announce Type: new  Abstract: We investigate combining fuzzing and mutation testing to find and fill gaps in production end-to-end (E2E) test suites. Such suites test a system through its external interface, so one suite can test any implementation of an open standard, but must also exercise behaviour several layers below it; maintainers need an automated way to find where they do not. We study WebGPU, a JavaScript API for in-browser GPU computing, aiming to strengthen the shader tests of the WebGPU Conformance Test Suite (CTS), which every WebGPU implementation is expected to pass. We inject synthetic faults into the shader compiler of the open-source Mesa graphics stack, which is shared by Mesa's software renderer and its drivers for a range of GPUs. Running every shader test against every mutant would take hundreds of machine years, so we record which tests reach each mutant and check survival only for mutants reached by few tests, identifying potential weaknesses",
+    "path": "papers/26/12/2612.14035.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

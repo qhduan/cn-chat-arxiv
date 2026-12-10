@@ -1,0 +1,12 @@
+{
+    "title": "Graph Neural Networks versus Gated Recurrent Units Only for approximate bayesian MU-MIMO detectors",
+    "abstract": "arXiv:2612.14718v1 Announce Type: new  Abstract: Multi-User Multiple-Input Multiple-Output (MU-MIMO) communications is one of the technological cornerstones of cellular systems, starting from 4G, up to 5G and beyond. Representation of this kind of transmission via a factor graph has been proven to be an effective way to define message-passing algorithms for detection. These algorithms may be classified into two main categories. The first class relies on vector message passing algorithms such as Vector Expectation Propagation (VEP), Vector Approximate Message Passing (VAMP) for example. This approach offers great performance at the cost of high computational complexity. The second class is composed of scalar message-passing algorithms on the graph that aim to reduce the complexity at the cost of performance degradation. Both of these approaches use some approximations during inference to estimate the posterior symbol distribution. Machine learning has received growing attention to cope ",
+    "link": "https://arxiv.org/abs/2612.14718",
+    "context": "Title: Graph Neural Networks versus Gated Recurrent Units Only for approximate bayesian MU-MIMO detectors\nAbstract: arXiv:2612.14718v1 Announce Type: new  Abstract: Multi-User Multiple-Input Multiple-Output (MU-MIMO) communications is one of the technological cornerstones of cellular systems, starting from 4G, up to 5G and beyond. Representation of this kind of transmission via a factor graph has been proven to be an effective way to define message-passing algorithms for detection. These algorithms may be classified into two main categories. The first class relies on vector message passing algorithms such as Vector Expectation Propagation (VEP), Vector Approximate Message Passing (VAMP) for example. This approach offers great performance at the cost of high computational complexity. The second class is composed of scalar message-passing algorithms on the graph that aim to reduce the complexity at the cost of performance degradation. Both of these approaches use some approximations during inference to estimate the posterior symbol distribution. Machine learning has received growing attention to cope ",
+    "path": "papers/26/12/2612.14718.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "title": "Sanity in Gaussianity: Theoretical minimum for Gaussian process modeling",
+    "abstract": "arXiv:2612.14140v1 Announce Type: cross  Abstract: These notes provide a concise treatment of the mathematical foundations of Gaussian process modeling, with an emphasis on the connections between Bayesian inference, variational formulations, reproducing kernel Hilbert spaces, and approximation theory. Particular attention is devoted to the equivalence of weight-space and function-space formulations, the variational characterization of kernel-based predictors, and the relationship between posterior uncertainty and deterministic interpolation error estimates. The aim is to facilitate a coherent mathematical understanding of Gaussian process modeling.",
+    "link": "https://arxiv.org/abs/2612.14140",
+    "context": "Title: Sanity in Gaussianity: Theoretical minimum for Gaussian process modeling\nAbstract: arXiv:2612.14140v1 Announce Type: cross  Abstract: These notes provide a concise treatment of the mathematical foundations of Gaussian process modeling, with an emphasis on the connections between Bayesian inference, variational formulations, reproducing kernel Hilbert spaces, and approximation theory. Particular attention is devoted to the equivalence of weight-space and function-space formulations, the variational characterization of kernel-based predictors, and the relationship between posterior uncertainty and deterministic interpolation error estimates. The aim is to facilitate a coherent mathematical understanding of Gaussian process modeling.",
+    "path": "papers/26/12/2612.14140.json",
+    "total_tokens": 1031,
+    "translated_title": "高斯性中的理性：高斯过程建模的理论最小集",
+    "translated_abstract": "本笔记对高斯过程建模的数学基础进行了简明扼要的阐述，重点讨论了贝叶斯推断、变分表述、再生核希尔伯特空间与逼近理论之间的联系。文中特别关注权重空间与函数空间两种表述的等价性、基于核的预测器的变分刻画，以及后验不确定性与确定性插值误差估计之间的关系。其目的在于帮助读者形成对高斯过程建模连贯一致的数学理解。",
+    "tldr": "本笔记系统梳理了高斯过程建模的核心数学基础，重点阐明了权重空间与函数空间表述的等价性、核预测器的变分刻画以及后验不确定性与插值误差估计之间的联系。",
+    "en_tdlr": "These notes provide a concise mathematical foundation for Gaussian process modeling, highlighting the equivalence of weight-space and function-space formulations, the variational characterization of kernel-based predictors, and the link between posterior uncertainty and deterministic interpolation error estimates."
+}

@@ -1,0 +1,12 @@
+{
+    "title": "Evolution of Residual Populations in nGPT",
+    "abstract": "arXiv:2612.14983v1 Announce Type: new  Abstract: The normalized Transformer (nGPT) realizes hyperspherical representation learning by constraining model parameter vectors and activation vectors to the unit hypersphere. We extend the residual representation of each token from a single state to a population of states on this hypersphere. Borrowing the notation of Evolution Strategies, we view each layer as a generation in which \\(\\mu\\) parent states produce \\(\\lambda\\) offspring states. The forward pass can then be viewed as the evolution of an initial residual population through successive generations. We investigate the evolution of residual populations in hybrid nGPT MoE models with up to 7B total parameters.",
+    "link": "https://arxiv.org/abs/2612.14983",
+    "context": "Title: Evolution of Residual Populations in nGPT\nAbstract: arXiv:2612.14983v1 Announce Type: new  Abstract: The normalized Transformer (nGPT) realizes hyperspherical representation learning by constraining model parameter vectors and activation vectors to the unit hypersphere. We extend the residual representation of each token from a single state to a population of states on this hypersphere. Borrowing the notation of Evolution Strategies, we view each layer as a generation in which \\(\\mu\\) parent states produce \\(\\lambda\\) offspring states. The forward pass can then be viewed as the evolution of an initial residual population through successive generations. We investigate the evolution of residual populations in hybrid nGPT MoE models with up to 7B total parameters.",
+    "path": "papers/26/12/2612.14983.json",
+    "total_tokens": 966,
+    "translated_title": "nGPT中残差种群的演化",
+    "translated_abstract": "归一化Transformer（nGPT）通过将模型参数向量和激活向量约束在单位超球面上，实现了超球面表示学习。我们将每个token的残差表示从单一状态扩展为该超球面上的一个状态种群。借用进化策略的记号，我们将每一层视为一个世代，其中μ个父代状态产生λ个子代状态。由此，前向传播过程可被视为初始残差种群经历连续世代的演化过程。我们在总参数量高达7B的混合nGPT MoE模型中研究了残差种群的演化。",
+    "tldr": "本文提出将nGPT中每个token的残差表示从单一状态扩展为超球面上的状态种群，并借用进化策略的视角将前向传播视为残差种群的逐代演化过程，在高达7B参数的混合MoE模型中进行了研究。",
+    "en_tdlr": "This paper extends the residual representation of each token in nGPT from a single state to a population of states on the hypersphere, viewing the forward pass as the generational evolution of residual populations through the lens of Evolution Strategies, studied in hybrid nGPT MoE models with up to 7B parameters."
+}

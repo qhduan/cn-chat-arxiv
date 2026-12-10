@@ -1,0 +1,12 @@
+{
+    "title": "Large Multimodal Model-based V2X Communication with Quantized Feature Enhancement",
+    "abstract": "arXiv:2612.13712v1 Announce Type: cross  Abstract: Recent advances in large multimodal models (LMMs) have significantly enhanced the integration of vehicle-to-everything (V2X) communication systems with diverse sensing data, such as RGB images and LiDAR point clouds. In this paper, we propose a novel quantized feature-enhanced LMM framework for V2X communications (QF-LMMV2X). The key idea of QF-LMMV2X is to use a state-of-the-art LMM to interpret vehicular sensing data and then generate control commands for vehicular tasks. To reduce sensing data feedback overhead, vehicular user equipment (VUE) captures multimodal sensing data, extracts high-level task-relevant features, and transmits compact representations to a roadside unit (RSU). In particular, we propose a foreground-background separation (FBS) technique that transmits decision-making foreground objects more frequently than background information, reducing the feedback overhead by more than 60%. The RSU processes these features w",
+    "link": "https://arxiv.org/abs/2612.13712",
+    "context": "Title: Large Multimodal Model-based V2X Communication with Quantized Feature Enhancement\nAbstract: arXiv:2612.13712v1 Announce Type: cross  Abstract: Recent advances in large multimodal models (LMMs) have significantly enhanced the integration of vehicle-to-everything (V2X) communication systems with diverse sensing data, such as RGB images and LiDAR point clouds. In this paper, we propose a novel quantized feature-enhanced LMM framework for V2X communications (QF-LMMV2X). The key idea of QF-LMMV2X is to use a state-of-the-art LMM to interpret vehicular sensing data and then generate control commands for vehicular tasks. To reduce sensing data feedback overhead, vehicular user equipment (VUE) captures multimodal sensing data, extracts high-level task-relevant features, and transmits compact representations to a roadside unit (RSU). In particular, we propose a foreground-background separation (FBS) technique that transmits decision-making foreground objects more frequently than background information, reducing the feedback overhead by more than 60%. The RSU processes these features w",
+    "path": "papers/26/12/2612.13712.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

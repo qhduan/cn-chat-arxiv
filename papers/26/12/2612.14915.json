@@ -1,0 +1,12 @@
+{
+    "title": "Scaling Latent Width: Dynamic-Width Looped Transformers for Non-Monotonic Constraint Satisfaction",
+    "abstract": "arXiv:2612.14915v1 Announce Type: new  Abstract: Scaling test-time computation in Transformers has focused on two primary axes: lengthening explicit textual Chain-of-Thought (CoT) trajectories and deepening single-track latent recurrence in Looped Transformers. We investigate an orthogonal third axis - latent width - via the Dynamic-Width Looped Block (DWLB), an architecture that evolves K spatially isolated parallel hypothesis slots [B,K,L,D] under shared weights, coordinates them through a lightweight cross-slot attention workspace, and collapses per-variable predictions locally via Sparsemax.",
+    "link": "https://arxiv.org/abs/2612.14915",
+    "context": "Title: Scaling Latent Width: Dynamic-Width Looped Transformers for Non-Monotonic Constraint Satisfaction\nAbstract: arXiv:2612.14915v1 Announce Type: new  Abstract: Scaling test-time computation in Transformers has focused on two primary axes: lengthening explicit textual Chain-of-Thought (CoT) trajectories and deepening single-track latent recurrence in Looped Transformers. We investigate an orthogonal third axis - latent width - via the Dynamic-Width Looped Block (DWLB), an architecture that evolves K spatially isolated parallel hypothesis slots [B,K,L,D] under shared weights, coordinates them through a lightweight cross-slot attention workspace, and collapses per-variable predictions locally via Sparsemax.",
+    "path": "papers/26/12/2612.14915.json",
+    "total_tokens": 1231,
+    "translated_title": "扩展潜在宽度：用于非单调约束满足的动态宽度循环Transformer",
+    "translated_abstract": "在Transformer中扩展测试时计算的研究主要聚焦于两个轴：延长显式文本的思维链（CoT）轨迹，以及在循环Transformer中加深单轨潜在递归。我们研究了第三个正交轴——潜在宽度——提出了动态宽度循环块（DWLB）。这是一种在共享权重下演化K个空间隔离的并行假设槽 [B,K,L,D] 的架构，通过轻量级的跨槽注意力工作区对其进行协调，并通过Sparsemax在局部坍缩每个变量的预测。",
+    "tldr": "该论文提出动态宽度循环块（DWLB），通过在共享权重下维护并协调K个空间隔离的并行假设槽，开辟了测试时计算的第三个正交扩展维度——潜在宽度，以解决非单调约束满足问题。",
+    "en_tdlr": "The paper proposes the Dynamic-Width Looped Block (DWLB), which scales test-time computation along a third orthogonal axis—latent width—by evolving and coordinating K spatially isolated parallel hypothesis slots under shared weights for non-monotonic constraint satisfaction."
+}

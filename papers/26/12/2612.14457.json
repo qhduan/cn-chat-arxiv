@@ -1,0 +1,12 @@
+{
+    "title": "Beyond Closed Vocabularies:A Benchmark for Continual Knowledge Tracing",
+    "abstract": "arXiv:2612.14457v1 Announce Type: new  Abstract: Knowledge tracing estimates learner knowledge from educational interaction sequences. Online platforms continually introduce new exercises, yet standard benchmarks rarely specify when an exercise identity becomes directly addressable over time. Under the same chronological split, building a global item index in advance versus expanding the vocabulary through training history alters identity exposure at each evaluation boundary. We formalize this distinction through a dynamic item-incremental benchmark that expands the visible item vocabulary only through permitted training history and audits old, newly visible, and unseen target items at each task boundary. Comparisons holding item inputs, model capacity, and training schedules fixed show near-zero aggregate differences between global and shared Out-Of-Vocabulary (OOV) policies, establishing that item-identity visibility is a protocol contract to declare explicitly rather than infer from",
+    "link": "https://arxiv.org/abs/2612.14457",
+    "context": "Title: Beyond Closed Vocabularies:A Benchmark for Continual Knowledge Tracing\nAbstract: arXiv:2612.14457v1 Announce Type: new  Abstract: Knowledge tracing estimates learner knowledge from educational interaction sequences. Online platforms continually introduce new exercises, yet standard benchmarks rarely specify when an exercise identity becomes directly addressable over time. Under the same chronological split, building a global item index in advance versus expanding the vocabulary through training history alters identity exposure at each evaluation boundary. We formalize this distinction through a dynamic item-incremental benchmark that expands the visible item vocabulary only through permitted training history and audits old, newly visible, and unseen target items at each task boundary. Comparisons holding item inputs, model capacity, and training schedules fixed show near-zero aggregate differences between global and shared Out-Of-Vocabulary (OOV) policies, establishing that item-identity visibility is a protocol contract to declare explicitly rather than infer from",
+    "path": "papers/26/12/2612.14457.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

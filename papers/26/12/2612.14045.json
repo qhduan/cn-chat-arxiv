@@ -1,0 +1,12 @@
+{
+    "title": "Equilibrium with Differentiated Products as the Quantile Function of the Economy",
+    "abstract": "arXiv:2612.14045v1 Announce Type: new  Abstract: A continuum of consumers spends a budget on differentiated products in fixed supply. With homothetic preferences, the equilibrium allocation is a quantile function: the optimal-transport map, for a logarithmic cost, from the distribution of consumer characteristics (the reference) to the supply, with the price system as its potential. Homothetic preferences and Shephard's duality are the multiplicative counterparts of quasilinear utility and the Legendre transform, respectively. The reference is identified, not chosen: a consumer's choice depends only on her budget shares, which household surveys record. The quantile regions, centered at equal budget shares, consist of the products bought by the consumers with the least dispersed shares. Market clearing prescribes the Gauss curvature of a convex set, and existence, uniqueness and comparative statics of prices follow. The model is testable, and relative prices after counterfactual changes",
+    "link": "https://arxiv.org/abs/2612.14045",
+    "context": "Title: Equilibrium with Differentiated Products as the Quantile Function of the Economy\nAbstract: arXiv:2612.14045v1 Announce Type: new  Abstract: A continuum of consumers spends a budget on differentiated products in fixed supply. With homothetic preferences, the equilibrium allocation is a quantile function: the optimal-transport map, for a logarithmic cost, from the distribution of consumer characteristics (the reference) to the supply, with the price system as its potential. Homothetic preferences and Shephard's duality are the multiplicative counterparts of quasilinear utility and the Legendre transform, respectively. The reference is identified, not chosen: a consumer's choice depends only on her budget shares, which household surveys record. The quantile regions, centered at equal budget shares, consist of the products bought by the consumers with the least dispersed shares. Market clearing prescribes the Gauss curvature of a convex set, and existence, uniqueness and comparative statics of prices follow. The model is testable, and relative prices after counterfactual changes",
+    "path": "papers/26/12/2612.14045.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

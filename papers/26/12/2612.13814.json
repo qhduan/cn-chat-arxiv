@@ -1,0 +1,12 @@
+{
+    "title": "SDGYM Benchmarking generative relational models for synthetic data generation",
+    "abstract": "arXiv:2612.13814v1 Announce Type: new  Abstract: SDGym benchmarks generative relational models (GRMs) across datasets on two measures: synthetic data quality and runtime. It asks a practical question: How much better is the synthetic data when we spend more on compute? To win on a dataset, a technique must produce higher-quality synthetic data than GaussianCopula, a baseline with roots in the 1960s. It must also run faster or produce higher-quality data than each competing technique. These criteria help enterprises shortlist techniques worth evaluating. To our surprise, a GRM method based on GaussianCopula itself remains competitive on quality and runtime across many datasets.",
+    "link": "https://arxiv.org/abs/2612.13814",
+    "context": "Title: SDGYM Benchmarking generative relational models for synthetic data generation\nAbstract: arXiv:2612.13814v1 Announce Type: new  Abstract: SDGym benchmarks generative relational models (GRMs) across datasets on two measures: synthetic data quality and runtime. It asks a practical question: How much better is the synthetic data when we spend more on compute? To win on a dataset, a technique must produce higher-quality synthetic data than GaussianCopula, a baseline with roots in the 1960s. It must also run faster or produce higher-quality data than each competing technique. These criteria help enterprises shortlist techniques worth evaluating. To our surprise, a GRM method based on GaussianCopula itself remains competitive on quality and runtime across many datasets.",
+    "path": "papers/26/12/2612.13814.json",
+    "total_tokens": 983,
+    "translated_title": "SDGYM：面向合成数据生成的生成式关系模型基准测试",
+    "translated_abstract": "SDGym 在两项指标上对不同数据集上的生成式关系模型（GRMs）进行基准测试：合成数据质量和运行时间。它提出了一个实际问题：当我们在计算上投入更多时，合成数据能好多少？要在某个数据集上胜出，一种技术必须产生比 GaussianCopula 更高质量的合成数据，而 GaussianCopula 是一种起源于20世纪60年代的基线方法。同时，该技术还必须比每种竞争技术运行得更快或产生更高质量的数据。这些标准有助于企业筛选出值得评估的技术。令我们惊讶的是，一种基于 GaussianCopula 本身的 GRM 方法在许多数据集上的质量和运行时间方面仍然具有竞争力。",
+    "tldr": "SDGym 基准测试发现，基于起源于1960年代的 GaussianCopula 的生成式关系模型方法，在合成数据质量和运行时间上跨多个数据集仍具竞争力，表明增加计算投入未必带来更好的合成数据。",
+    "en_tdlr": "SDGym benchmarks generative relational models on synthetic data quality and runtime, surprisingly finding that a GaussianCopula-based method with roots in the 1960s remains competitive across many datasets, suggesting more compute does not necessarily yield better synthetic data."
+}

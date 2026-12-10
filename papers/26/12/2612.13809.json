@@ -1,0 +1,12 @@
+{
+    "title": "Factor-Augmented Local Projections with External Instruments",
+    "abstract": "arXiv:2612.13809v1 Announce Type: new  Abstract: This paper studies factor-augmented local projections with external instruments (FA-LP-IV) in a dynamic factor model in which the outcome, the policy variable, and the controls are all measured with error. The two-step FA-LP-IV estimator, based on principal components and two-stage least squares, is consistent and asymptotically normal, unaffected in the limit by factor estimation error. Relative to standard LP-IV, factor augmentation weakens the exogeneity condition required for identification, makes the heteroskedasticity-robust standard error sufficient for inference without lag augmentation while improving efficiency, and increases effective instrument strength. These results hold even when the LP-IV controls, if measured without error, carry the same information as the factors and thus go beyond the usual informational motivation for factor augmentation. Monte Carlo simulations demonstrate these advantages at a realistic sample size",
+    "link": "https://arxiv.org/abs/2612.13809",
+    "context": "Title: Factor-Augmented Local Projections with External Instruments\nAbstract: arXiv:2612.13809v1 Announce Type: new  Abstract: This paper studies factor-augmented local projections with external instruments (FA-LP-IV) in a dynamic factor model in which the outcome, the policy variable, and the controls are all measured with error. The two-step FA-LP-IV estimator, based on principal components and two-stage least squares, is consistent and asymptotically normal, unaffected in the limit by factor estimation error. Relative to standard LP-IV, factor augmentation weakens the exogeneity condition required for identification, makes the heteroskedasticity-robust standard error sufficient for inference without lag augmentation while improving efficiency, and increases effective instrument strength. These results hold even when the LP-IV controls, if measured without error, carry the same information as the factors and thus go beyond the usual informational motivation for factor augmentation. Monte Carlo simulations demonstrate these advantages at a realistic sample size",
+    "path": "papers/26/12/2612.13809.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

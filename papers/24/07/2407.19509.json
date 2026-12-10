@@ -1,0 +1,12 @@
+{
+    "title": "Approximate Grouping Structures in Panel Data",
+    "abstract": "arXiv:2407.19509v2 Announce Type: replace  Abstract: In this paper, we consider approximate grouping structures in a linear panel data model with heterogeneous slope coefficients, allowing the regressor and error processes to be geometrically $\\alpha$-mixing. We characterise the asymptotic behaviour of the exponent estimator under different relative growth rates of $N$ and $T$, establish its convergence rate of $1/\\log N$ under suitable growth conditions, without requiring group separation or consistent classification, and derive a minimax lower bound for exponent estimation when the scale constant is unknown and the panel is observed at a single cross-sectional dimension. We develop a test of exact grouping and establish its asymptotic size control and consistency without requiring group separation or consistent classification. We further consider testing whether the population approximation loss is below a given tolerance. The test is based on an asymptotically valid upper confidence",
+    "link": "https://arxiv.org/abs/2407.19509",
+    "context": "Title: Approximate Grouping Structures in Panel Data\nAbstract: arXiv:2407.19509v2 Announce Type: replace  Abstract: In this paper, we consider approximate grouping structures in a linear panel data model with heterogeneous slope coefficients, allowing the regressor and error processes to be geometrically $\\alpha$-mixing. We characterise the asymptotic behaviour of the exponent estimator under different relative growth rates of $N$ and $T$, establish its convergence rate of $1/\\log N$ under suitable growth conditions, without requiring group separation or consistent classification, and derive a minimax lower bound for exponent estimation when the scale constant is unknown and the panel is observed at a single cross-sectional dimension. We develop a test of exact grouping and establish its asymptotic size control and consistency without requiring group separation or consistent classification. We further consider testing whether the population approximation loss is below a given tolerance. The test is based on an asymptotically valid upper confidence",
+    "path": "papers/24/07/2407.19509.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

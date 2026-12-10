@@ -1,0 +1,12 @@
+{
+    "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
+    "abstract": "arXiv:2612.14168v1 Announce Type: new  Abstract: While custom TPU Pallas kernels are widely deployed to drive the performance of large-scale machine learning workloads, they are vulnerable to subtle defects in block tiling, output-block revisits, asynchronous Direct Memory Access (DMA) synchronization, or discrepancies with JAX references. We present LePallas, a Lean 4 formal verification framework that verifies TPU Pallas kernels against these defects directly on their Mosaic MLIR through two complementary workflows. First, for standalone execution safety, LePallas parses the lowered IR into an AST and proves, against a Lean 4 execution model of TPU grids, VMEM memory, and asynchronous DMA, that the kernel respects tiling and on-chip memory rules and that its DMA transfers are race-free. Second, for functional equivalence against a JAX reference, LePallas encodes the kernel's Mosaic MLIR and the reference program through two independent translators into a common Lean 4 value model, an",
+    "link": "https://arxiv.org/abs/2612.14168",
+    "context": "Title: LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels\nAbstract: arXiv:2612.14168v1 Announce Type: new  Abstract: While custom TPU Pallas kernels are widely deployed to drive the performance of large-scale machine learning workloads, they are vulnerable to subtle defects in block tiling, output-block revisits, asynchronous Direct Memory Access (DMA) synchronization, or discrepancies with JAX references. We present LePallas, a Lean 4 formal verification framework that verifies TPU Pallas kernels against these defects directly on their Mosaic MLIR through two complementary workflows. First, for standalone execution safety, LePallas parses the lowered IR into an AST and proves, against a Lean 4 execution model of TPU grids, VMEM memory, and asynchronous DMA, that the kernel respects tiling and on-chip memory rules and that its DMA transfers are race-free. Second, for functional equivalence against a JAX reference, LePallas encodes the kernel's Mosaic MLIR and the reference program through two independent translators into a common Lean 4 value model, an",
+    "path": "papers/26/12/2612.14168.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

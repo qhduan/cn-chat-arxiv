@@ -1,0 +1,12 @@
+{
+    "title": "MaxSim Is Not One Function: LIRK-Bench, a Benchmark of CPU Late-Interaction Kernels for ColBERT-Style Reranking",
+    "abstract": "arXiv:2612.13986v1 Announce Type: new  Abstract: Late-interaction (MaxSim) libraries for ColBERT-style reranking differ in normalization, clamping and padding, so a latency comparison without a correctness check compares different functions. We present LIRK-Bench (Late-Interaction Reranking Kernels), which checks each implementation against a float64 reference of its own scoring contract on rerank calls from the open-source code-search engine sweet-search and two BEIR datasets. It compares the engine's int4 kernel, sweet-maxsim, with NumPy, PyTorch, maxsim-cpu, NextPlaid and NumKong on five CPUs under a recorded freeze. The checks found two new defects, including invalid NumKong scores on Intel AMX CPUs, and confirmed a known one. Choices almost harmless on ColBERTv2 are costly on answerai-colbert-small, whose candidate scores lie close together: the int4 rule loses up to 21% of its nDCG@10, and NumKong reaches about half of its exact score. For ColBERTv2, a test fixed before the held-",
+    "link": "https://arxiv.org/abs/2612.13986",
+    "context": "Title: MaxSim Is Not One Function: LIRK-Bench, a Benchmark of CPU Late-Interaction Kernels for ColBERT-Style Reranking\nAbstract: arXiv:2612.13986v1 Announce Type: new  Abstract: Late-interaction (MaxSim) libraries for ColBERT-style reranking differ in normalization, clamping and padding, so a latency comparison without a correctness check compares different functions. We present LIRK-Bench (Late-Interaction Reranking Kernels), which checks each implementation against a float64 reference of its own scoring contract on rerank calls from the open-source code-search engine sweet-search and two BEIR datasets. It compares the engine's int4 kernel, sweet-maxsim, with NumPy, PyTorch, maxsim-cpu, NextPlaid and NumKong on five CPUs under a recorded freeze. The checks found two new defects, including invalid NumKong scores on Intel AMX CPUs, and confirmed a known one. Choices almost harmless on ColBERTv2 are costly on answerai-colbert-small, whose candidate scores lie close together: the int4 rule loses up to 21% of its nDCG@10, and NumKong reaches about half of its exact score. For ColBERTv2, a test fixed before the held-",
+    "path": "papers/26/12/2612.13986.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

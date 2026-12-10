@@ -1,0 +1,12 @@
+{
+    "title": "Approximately Parallel Trends",
+    "abstract": "arXiv:2612.15087v1 Announce Type: new  Abstract: Canonical event study designs require parallel trends but are also applied when this assumption is hard to defend or pre-trend tests show economically small but significant violations. To rationalize this practice, we reinterpret event studies as function approximation: rather than assuming exact parallel trends, researchers treat the control group's outcome path as a local approximation to the treatment group's counterfactual outcome path. Standard inference is invalid under this interpretation because it ignores uncertainty about the implied approximation error. We develop inference procedures that use pre-treatment data to account for this uncertainty and remain valid when parallel trends hold only approximately.",
+    "link": "https://arxiv.org/abs/2612.15087",
+    "context": "Title: Approximately Parallel Trends\nAbstract: arXiv:2612.15087v1 Announce Type: new  Abstract: Canonical event study designs require parallel trends but are also applied when this assumption is hard to defend or pre-trend tests show economically small but significant violations. To rationalize this practice, we reinterpret event studies as function approximation: rather than assuming exact parallel trends, researchers treat the control group's outcome path as a local approximation to the treatment group's counterfactual outcome path. Standard inference is invalid under this interpretation because it ignores uncertainty about the implied approximation error. We develop inference procedures that use pre-treatment data to account for this uncertainty and remain valid when parallel trends hold only approximately.",
+    "path": "papers/26/12/2612.15087.json",
+    "total_tokens": 853,
+    "translated_title": "近似平行趋势",
+    "translated_abstract": "经典的事件研究设计要求平行趋势假设成立，然而在该假设难以辩护、或前期趋势检验显示存在经济意义上较小但统计显著的违背时，研究者往往仍会应用这类设计。为了合理化这一做法，我们将事件研究重新解释为函数逼近问题：研究者不再假设严格的平行趋势，而是将控制组的结果路径视为处理组反事实结果路径的局部近似。在这一解释下，标准推断方法不再有效，因为它忽略了隐含逼近误差的不确定性。我们提出了利用处理前数据来考虑这种不确定性的推断方法，即使在平行趋势仅近似成立的情况下依然有效。",
+    "tldr": "该论文将事件研究重新解释为函数逼近问题，提出了利用处理前数据考虑逼近误差不确定性、在平行趋势仅近似成立时依然有效的推断方法。",
+    "en_tdlr": "The paper reinterprets event studies as function approximation and develops inference procedures that use pre-treatment data to account for approximation-error uncertainty, remaining valid when parallel trends hold only approximately."
+}

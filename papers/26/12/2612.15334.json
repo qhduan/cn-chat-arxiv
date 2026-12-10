@@ -1,0 +1,12 @@
+{
+    "title": "Level-Dependent Disappointment Preferences",
+    "abstract": "arXiv:2612.15334v1 Announce Type: new  Abstract: We axiomatize preferences over monetary lotteries in which the relative weight on utility shortfalls can vary with the certainty equivalent. A substitution axiom aligns the local indices supplied by betweenness on a common Bernoulli scale. Binary choices identify the unique normalized Bernoulli index and the best-prize probability in the best-worst lottery that matches each sure payoff. We characterize increasing and decreasing disappointment sensitivity and show that Gul's Weak Independence holds exactly when sensitivity is constant. A bonus-plan example shows how raising a common payout can reverse the ranking at a fixed probability of disappointment, with the same branches classified as shortfalls.",
+    "link": "https://arxiv.org/abs/2612.15334",
+    "context": "Title: Level-Dependent Disappointment Preferences\nAbstract: arXiv:2612.15334v1 Announce Type: new  Abstract: We axiomatize preferences over monetary lotteries in which the relative weight on utility shortfalls can vary with the certainty equivalent. A substitution axiom aligns the local indices supplied by betweenness on a common Bernoulli scale. Binary choices identify the unique normalized Bernoulli index and the best-prize probability in the best-worst lottery that matches each sure payoff. We characterize increasing and decreasing disappointment sensitivity and show that Gul's Weak Independence holds exactly when sensitivity is constant. A bonus-plan example shows how raising a common payout can reverse the ranking at a fixed probability of disappointment, with the same branches classified as shortfalls.",
+    "path": "papers/26/12/2612.15334.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

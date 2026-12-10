@@ -1,0 +1,12 @@
+{
+    "title": "Can Language Models Learn When to Draw Scalar Implicatures?",
+    "abstract": "arXiv:2612.14399v1 Announce Type: new  Abstract: Recent work trains language models to draw pragmatic inferences, such as reading \"some\" as \"not all\", and reports that they draw them more often. We test whether training also teaches models when such an inference is not warranted. We study scalar implicature, whose interpretation depends on the speaker's knowledge, and build a contrast set in which the utterance stays fixed and only the speaker's knowledge changes. We fine-tune four models (Qwen3 1.7B, 4B and 8B and OLMo-2 7B) under up to six training conditions, including counterfactual rationales and minimal pairs with matched controls, and test them on transfer sets that remove the surface cues of the training data. We find that balanced and counterfactual training make every model selective on held-out scenarios, but this selectivity does not generalize reliably when access cues change. When the access description mentions a second set of objects, mean selectivity falls below 30% in",
+    "link": "https://arxiv.org/abs/2612.14399",
+    "context": "Title: Can Language Models Learn When to Draw Scalar Implicatures?\nAbstract: arXiv:2612.14399v1 Announce Type: new  Abstract: Recent work trains language models to draw pragmatic inferences, such as reading \"some\" as \"not all\", and reports that they draw them more often. We test whether training also teaches models when such an inference is not warranted. We study scalar implicature, whose interpretation depends on the speaker's knowledge, and build a contrast set in which the utterance stays fixed and only the speaker's knowledge changes. We fine-tune four models (Qwen3 1.7B, 4B and 8B and OLMo-2 7B) under up to six training conditions, including counterfactual rationales and minimal pairs with matched controls, and test them on transfer sets that remove the surface cues of the training data. We find that balanced and counterfactual training make every model selective on held-out scenarios, but this selectivity does not generalize reliably when access cues change. When the access description mentions a second set of objects, mean selectivity falls below 30% in",
+    "path": "papers/26/12/2612.14399.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

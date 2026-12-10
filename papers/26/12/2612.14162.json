@@ -1,0 +1,12 @@
+{
+    "title": "A unification of models related to the chain ladder",
+    "abstract": "arXiv:2612.14162v1 Announce Type: cross  Abstract: The Chain Ladder is a widely used loss reserving model. Closely related to it, and also widely used, are the Bornhuetter-Ferguson and Cape Cod models. However, the theoretical linkages between these are scant. The present paper constructs a super-model defined by three parameters, whereby each selection of this parameter set generates a derivative model. The above-mentioned models all emerge as derivatives, as do some other models from the literature, and yet others that do not appear in the literature but are of interest.",
+    "link": "https://arxiv.org/abs/2612.14162",
+    "context": "Title: A unification of models related to the chain ladder\nAbstract: arXiv:2612.14162v1 Announce Type: cross  Abstract: The Chain Ladder is a widely used loss reserving model. Closely related to it, and also widely used, are the Bornhuetter-Ferguson and Cape Cod models. However, the theoretical linkages between these are scant. The present paper constructs a super-model defined by three parameters, whereby each selection of this parameter set generates a derivative model. The above-mentioned models all emerge as derivatives, as do some other models from the literature, and yet others that do not appear in the literature but are of interest.",
+    "path": "papers/26/12/2612.14162.json",
+    "total_tokens": 830,
+    "translated_title": "链梯法相关模型的统一",
+    "translated_abstract": "链梯法是一种广泛使用的损失准备金模型。与它密切相关且同样广泛使用的还有Bornhuetter-Ferguson模型和Cape Cod模型。然而，这些模型之间的理论联系却十分匮乏。本文构建了一个由三个参数定义的超模型，该参数集的每一种选择都会生成一个衍生模型。上述所有模型均以衍生模型的形式出现，文献中的其他一些模型也是如此，此外还产生了一些文献中未曾出现但具有重要意义的模型。",
+    "tldr": "本文构建了一个由三个参数定义的超模型，将链梯法、Bornhuetter-Ferguson和Cape Cod等常用损失准备金模型统一为该超模型在不同参数选择下的衍生形式。",
+    "en_tdlr": "This paper constructs a three-parameter super-model that unifies the Chain Ladder, Bornhuetter-Ferguson, Cape Cod, and other loss reserving models as its derivatives under different parameter selections."
+}

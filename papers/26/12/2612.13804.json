@@ -1,0 +1,11 @@
+{
+    "title": "A Comment on \"Revision Games\" by Kamada and Kandori",
+    "abstract": "arXiv:2612.13804v1 Announce Type: new  Abstract: Kamada and Kandori (2020) establish the finite-time condition (FTC) as a necessary and sufficient condition for cooperation in revision games under Assumptions A1-A6. We provide a counterexample to this result, showing that FTC alone is not sufficient for cooperation. We then derive a general characterization of the possibility of cooperation under Assumptions A1-A4 alone. As a corollary, we show that under A1-A6, cooperation is sustainable if and only if FTC holds and the maximal deviation gain is right-continuous at the Nash action. Finally, we discuss new economic implications of our generalized characterization.",
+    "link": "https://arxiv.org/abs/2612.13804",
+    "context": "Title: A Comment on \"Revision Games\" by Kamada and Kandori\nAbstract: arXiv:2612.13804v1 Announce Type: new  Abstract: Kamada and Kandori (2020) establish the finite-time condition (FTC) as a necessary and sufficient condition for cooperation in revision games under Assumptions A1-A6. We provide a counterexample to this result, showing that FTC alone is not sufficient for cooperation. We then derive a general characterization of the possibility of cooperation under Assumptions A1-A4 alone. As a corollary, we show that under A1-A6, cooperation is sustainable if and only if FTC holds and the maximal deviation gain is right-continuous at the Nash action. Finally, we discuss new economic implications of our generalized characterization.",
+    "path": "papers/26/12/2612.13804.json",
+    "total_tokens": 982,
+    "translated_title": "对Kamada与Kandori《修订博弈》一文的评论",
+    "translated_abstract": "Kamada和Kandori（2020）在假设A1-A6下确立了有限时间条件（FTC）作为修订博弈中合作得以实现的充要条件。我们对这一结果给出了一个反例，表明仅凭FTC并不足以保证合作。随后，我们仅在假设A1-A4下推导出了合作可能性的一个一般性刻画。作为推论，我们证明在假设A1-A6下，合作可持续当且仅当FTC成立且最大偏离收益在纳什行动处右连续。最后，我们讨论了这一广义刻画所蕴含的新经济意义。",
+    "tldr": "本文通过反例指出Kamada和Kandori提出的有限时间条件（FTC）单独并不足以保证修订博弈中的合作，并在更弱的假设下给出了合作可能性的一般性刻画，进而证明合作可持续需要FTC成立且最大偏离收益在纳什行动处右连续。"
+}

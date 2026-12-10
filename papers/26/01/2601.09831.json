@@ -1,0 +1,12 @@
+{
+    "title": "A New Convergence Analysis of Plug-and-Play Proximal Gradient Descent Under Prior Mismatch",
+    "abstract": "arXiv:2601.09831v3 Announce Type: replace  Abstract: In this work, we provide a new convergence theory for plug-and-play proximal gradient descent (PnP-PGD) under prior mismatch where the denoiser is trained on a different data distribution to the inference task at hand. To the best of our knowledge, this is the first convergence proof of PnP-PGD under prior mismatch. Compared with the existing theoretical results for PnP algorithms, our new results removed the need for several restrictive and unverifiable assumptions. Moreover, we derive the convergence theory for equivariant PnP (EPnP) under the prior mismatch setting, proving that EPnP reduces error variance and explicitly tightens the convergence bound.",
+    "link": "https://arxiv.org/abs/2601.09831",
+    "context": "Title: A New Convergence Analysis of Plug-and-Play Proximal Gradient Descent Under Prior Mismatch\nAbstract: arXiv:2601.09831v3 Announce Type: replace  Abstract: In this work, we provide a new convergence theory for plug-and-play proximal gradient descent (PnP-PGD) under prior mismatch where the denoiser is trained on a different data distribution to the inference task at hand. To the best of our knowledge, this is the first convergence proof of PnP-PGD under prior mismatch. Compared with the existing theoretical results for PnP algorithms, our new results removed the need for several restrictive and unverifiable assumptions. Moreover, we derive the convergence theory for equivariant PnP (EPnP) under the prior mismatch setting, proving that EPnP reduces error variance and explicitly tightens the convergence bound.",
+    "path": "papers/26/01/2601.09831.json",
+    "total_tokens": 990,
+    "translated_title": "先验失配下即插即用近端梯度下降的新收敛性分析",
+    "translated_abstract": "在本工作中，我们为即插即用近端梯度下降（PnP-PGD）在先验失配情况下提供了新的收敛理论，其中去噪器在与当前推断任务不同的数据分布上进行训练。据我们所知，这是首个在先验失配条件下对PnP-PGD的收敛性证明。与现有的PnP算法理论结果相比，我们的新结果去除了若干限制性强且无法验证的假设。此外，我们在先验失配设定下推导了等变即插即用（EPnP）的收敛理论，证明EPnP能够降低误差方差并明确地收紧收敛界。",
+    "tldr": "该论文首次证明了先验失配条件下即插即用近端梯度下降的收敛性，去除了多个严格且无法验证的假设，并证明等变PnP可降低误差方差并收紧收敛界。",
+    "en_tdlr": "This paper provides the first convergence proof of plug-and-play proximal gradient descent under prior mismatch, removes several restrictive unverifiable assumptions, and proves that equivariant PnP reduces error variance and tightens the convergence bound."
+}

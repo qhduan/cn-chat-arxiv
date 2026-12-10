@@ -1,0 +1,12 @@
+{
+    "title": "Knowledge-Free Correlated Agreement for Incentivizing Federated Learning",
+    "abstract": "arXiv:2605.04747v2 Announce Type: replace-cross  Abstract: We introduce Knowledge-Free Correlated Agreement (KFCA) to reward client contributions in federated learning (FL) without relying on ground truth, a public test set, or distribution knowledge. Under categorical reports and an honest majority, KFCA is strictly truthful, addressing the label-flipping vulnerability of Correlated Agreement (CA). We evaluate KFCA on federated LLM adapter tuning and a real-world PCB inspection task, showing efficient real-time reward computation suitable for decentralized and blockchain-based incentive designs.",
+    "link": "https://arxiv.org/abs/2605.04747",
+    "context": "Title: Knowledge-Free Correlated Agreement for Incentivizing Federated Learning\nAbstract: arXiv:2605.04747v2 Announce Type: replace-cross  Abstract: We introduce Knowledge-Free Correlated Agreement (KFCA) to reward client contributions in federated learning (FL) without relying on ground truth, a public test set, or distribution knowledge. Under categorical reports and an honest majority, KFCA is strictly truthful, addressing the label-flipping vulnerability of Correlated Agreement (CA). We evaluate KFCA on federated LLM adapter tuning and a real-world PCB inspection task, showing efficient real-time reward computation suitable for decentralized and blockchain-based incentive designs.",
+    "path": "papers/26/05/2605.04747.json",
+    "total_tokens": 911,
+    "translated_title": "面向联邦学习激励的免知识相关一致性机制",
+    "translated_abstract": "我们提出了免知识相关一致性（KFCA），用于在不依赖真实标签、公共测试集或分布知识的情况下奖励联邦学习（FL）中客户端的贡献。在分类报告和诚实多数的前提条件下，KFCA是严格真实的，解决了相关一致性（CA）方法存在的标签翻转脆弱性问题。我们在联邦大语言模型适配器微调任务和真实世界的PCB检测任务上评估了KFCA，结果表明其具备高效的实时奖励计算能力，适用于去中心化和基于区块链的激励机制设计。",
+    "tldr": "提出KFCA机制，无需真实标签、公共测试集或分布知识即可严格真实地奖励联邦学习客户端贡献，解决了相关一致性方法的标签翻转漏洞，并支持面向去中心化和区块链激励的高效实时奖励计算。",
+    "en_tdlr": "KFCA is a strictly truthful mechanism for rewarding client contributions in federated learning without ground truth, public test sets, or distribution knowledge, fixing CA's label-flipping vulnerability while enabling efficient real-time reward computation for decentralized and blockchain-based incentive designs."
+}

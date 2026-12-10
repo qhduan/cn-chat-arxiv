@@ -1,0 +1,12 @@
+{
+    "title": "Horizontal or Vertical? Managerial Attention and Organizational Structure",
+    "abstract": "arXiv:2609.35244v2 Announce Type: replace  Abstract: This paper analyzes horizontal and vertical organizational structures in a team-theoretic framework in which all agents share a common objective and there are no incentive conflicts. It isolates how limited managerial attention and heterogeneous communication abilities shape information aggregation. Workers receive noisy signals about the state of the world and communicate reports to a decision-maker whose meeting time is relatively more constrained. The clarity of each report depends endogenously on meeting lengths and the workers' heterogeneous communication and processing abilities. When workers possess identical communication abilities, the horizontal structure is always preferred because it allows the decision-maker to weight signals optimally without compounding transmission noise. Conversely, when workers have asymmetric communication abilities and the best communicator acts as an intermediary, then for workers with sufficient",
+    "link": "https://arxiv.org/abs/2609.35244",
+    "context": "Title: Horizontal or Vertical? Managerial Attention and Organizational Structure\nAbstract: arXiv:2609.35244v2 Announce Type: replace  Abstract: This paper analyzes horizontal and vertical organizational structures in a team-theoretic framework in which all agents share a common objective and there are no incentive conflicts. It isolates how limited managerial attention and heterogeneous communication abilities shape information aggregation. Workers receive noisy signals about the state of the world and communicate reports to a decision-maker whose meeting time is relatively more constrained. The clarity of each report depends endogenously on meeting lengths and the workers' heterogeneous communication and processing abilities. When workers possess identical communication abilities, the horizontal structure is always preferred because it allows the decision-maker to weight signals optimally without compounding transmission noise. Conversely, when workers have asymmetric communication abilities and the best communicator acts as an intermediary, then for workers with sufficient",
+    "path": "papers/26/09/2609.35244.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

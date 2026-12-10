@@ -1,0 +1,12 @@
+{
+    "title": "Adaptive Bayesian Learning of Linear Operators",
+    "abstract": "arXiv:2612.14302v1 Announce Type: cross  Abstract: This paper studies the learning of bounded linear operators between Sobolev spaces from a Bayesian perspective. We first establish posterior contraction rates under a natural Gaussian prior on operators, quantifying the effect of prior--truth regularity mismatch. We then construct a multiscale hierarchical prior whose posterior adapts to unknown regularity parameters and contracts at the minimax rate. These rates are two-sided analogues of those in nonparametric regression, and our results therefore contribute to bringing together operator learning and Bayesian nonparametrics.",
+    "link": "https://arxiv.org/abs/2612.14302",
+    "context": "Title: Adaptive Bayesian Learning of Linear Operators\nAbstract: arXiv:2612.14302v1 Announce Type: cross  Abstract: This paper studies the learning of bounded linear operators between Sobolev spaces from a Bayesian perspective. We first establish posterior contraction rates under a natural Gaussian prior on operators, quantifying the effect of prior--truth regularity mismatch. We then construct a multiscale hierarchical prior whose posterior adapts to unknown regularity parameters and contracts at the minimax rate. These rates are two-sided analogues of those in nonparametric regression, and our results therefore contribute to bringing together operator learning and Bayesian nonparametrics.",
+    "path": "papers/26/12/2612.14302.json",
+    "total_tokens": 853,
+    "translated_title": "线性算子的自适应贝叶斯学习",
+    "translated_abstract": "本文从贝叶斯视角研究Sobolev空间之间有界线性算子的学习问题。我们首先在算子上的自然高斯先验下建立了后验收缩率，量化了先验与真实正则性不匹配所带来的影响。随后，我们构造了一个多尺度分层先验，其后验能够自适应于未知的正则性参数，并以极小化极大（minimax）最优速率进行收缩。这些速率是非参数回归中相应结果的双边类比，因此我们的成果有助于将算子学习与贝叶斯非参数统计这两个领域联系起来。",
+    "tldr": "本文提出一种贝叶斯方法学习Sobolev空间间的有界线性算子，通过多尺度分层先验自适应未知正则性并达到极小化极大最优的后验收缩率，从而将算子学习与贝叶斯非参数统计联系起来。",
+    "en_tdlr": "This paper develops a Bayesian framework for learning bounded linear operators between Sobolev spaces, where a multiscale hierarchical prior adapts to unknown regularity and achieves minimax posterior contraction rates, thereby bridging operator learning and Bayesian nonparametrics."
+}

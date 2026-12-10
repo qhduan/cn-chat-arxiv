@@ -1,0 +1,12 @@
+{
+    "title": "One Point of View: Evaluative Homogenization of Pictorial Space in Vision-Language Models",
+    "abstract": "arXiv:2612.15029v1 Announce Type: cross  Abstract: Cultural homogenization in AI concerns not only what models generate, but also the standards by which they evaluate cultural expressions. We present, to our knowledge, the first controlled study of this problem in pictorial space, where traditions have developed distinct conventions for representing depth. We introduce PictoSpace, the first dataset to label artworks by projection independently of cultural tradition (308 works), which allows matched pairs, rendering interventions and geometric controls to disentangle projection, rendering and cultural origin. Across nine open-weight and proprietary vision-language models (VLMs), Western works are judged more spatially accurate in 85% of responses even when both use linear perspective. The preference follows rendering rather than geometry: removing rendering reverses it for Japanese linear prints (89% -> 45%), and East Asian works painted in a European realist manner are preferred far mo",
+    "link": "https://arxiv.org/abs/2612.15029",
+    "context": "Title: One Point of View: Evaluative Homogenization of Pictorial Space in Vision-Language Models\nAbstract: arXiv:2612.15029v1 Announce Type: cross  Abstract: Cultural homogenization in AI concerns not only what models generate, but also the standards by which they evaluate cultural expressions. We present, to our knowledge, the first controlled study of this problem in pictorial space, where traditions have developed distinct conventions for representing depth. We introduce PictoSpace, the first dataset to label artworks by projection independently of cultural tradition (308 works), which allows matched pairs, rendering interventions and geometric controls to disentangle projection, rendering and cultural origin. Across nine open-weight and proprietary vision-language models (VLMs), Western works are judged more spatially accurate in 85% of responses even when both use linear perspective. The preference follows rendering rather than geometry: removing rendering reverses it for Japanese linear prints (89% -> 45%), and East Asian works painted in a European realist manner are preferred far mo",
+    "path": "papers/26/12/2612.15029.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

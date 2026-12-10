@@ -1,0 +1,12 @@
+{
+    "title": "FLEKHS: Flexible Knowledge Harvesting with Human-in-the-Loop for Clinical Applications",
+    "abstract": "arXiv:2612.14567v1 Announce Type: cross  Abstract: We present FLEKHS, which harvests a knowledge base for clinical trial applications inside a MongoDB database without a large language model. Sensitive data never leave the server, and humans keep oversight, as clinical settings require. From collections that are flat, partly nested or fully nested, FLEKHS infers containment and associative relationships through heuristics and semantic similarity, and stores them as a pseudo-graph with an inference state that records every proposal and every human decision. The inference is explainable, and the user can change thresholds, edit relationships and re-infer before validating each step. Users can then use the validated knowledge base to convert a set of attributes and conditions into a MongoDB read-only query.",
+    "link": "https://arxiv.org/abs/2612.14567",
+    "context": "Title: FLEKHS: Flexible Knowledge Harvesting with Human-in-the-Loop for Clinical Applications\nAbstract: arXiv:2612.14567v1 Announce Type: cross  Abstract: We present FLEKHS, which harvests a knowledge base for clinical trial applications inside a MongoDB database without a large language model. Sensitive data never leave the server, and humans keep oversight, as clinical settings require. From collections that are flat, partly nested or fully nested, FLEKHS infers containment and associative relationships through heuristics and semantic similarity, and stores them as a pseudo-graph with an inference state that records every proposal and every human decision. The inference is explainable, and the user can change thresholds, edit relationships and re-infer before validating each step. Users can then use the validated knowledge base to convert a set of attributes and conditions into a MongoDB read-only query.",
+    "path": "papers/26/12/2612.14567.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

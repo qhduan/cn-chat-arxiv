@@ -1,0 +1,12 @@
+{
+    "title": "Electoral Competition with Disagreement",
+    "abstract": "arXiv:2612.14265v1 Announce Type: new  Abstract: What happens when candidates disagree about the preferences of voters in a spatial model of electoral competition? Even a small amount of disagreement allows for a large policy gap between the candidates in equilibrium. This is studied for office-motivated candidates and policy-motivated candidates.",
+    "link": "https://arxiv.org/abs/2612.14265",
+    "context": "Title: Electoral Competition with Disagreement\nAbstract: arXiv:2612.14265v1 Announce Type: new  Abstract: What happens when candidates disagree about the preferences of voters in a spatial model of electoral competition? Even a small amount of disagreement allows for a large policy gap between the candidates in equilibrium. This is studied for office-motivated candidates and policy-motivated candidates.",
+    "path": "papers/26/12/2612.14265.json",
+    "total_tokens": 661,
+    "translated_title": "存在分歧的选举竞争",
+    "translated_abstract": "在选举竞争的空间模型中，当候选人对选民偏好存在分歧时会发生什么？研究表明，即使只有少量的分歧，也足以使均衡状态下候选人之间产生巨大的政策差距。本文分别针对以获得职位为动机的候选人和以实现政策为动机的候选人研究了这一问题。",
+    "tldr": "本文证明，在选举竞争的空间模型中，候选人对选民偏好即使只有少量分歧，也会导致均衡状态下候选人之间出现巨大的政策差距，且该结论对以职位为动机和以政策为动机的候选人均成立。",
+    "en_tdlr": "In a spatial model of electoral competition, even a small amount of disagreement among candidates about voter preferences leads to a large policy gap in equilibrium, for both office-motivated and policy-motivated candidates."
+}

@@ -1,0 +1,12 @@
+{
+    "title": "Lattice operations and negations on dual hesitant fuzzy sets and intuitionistic hesitant fuzzy sets",
+    "abstract": "arXiv:2612.14855v1 Announce Type: new  Abstract: Dual hesitant fuzzy sets provide a natural model to represent uncertainty by allowing several possible values for both membership and non-membership degrees. However, the usual operations defined on these sets do not generate a lattice structure, which limits their algebraic treatment and may lead to undesirable behaviour in practical applications. In this paper, we address this problem by embedding dual hesitant fuzzy sets into a larger lattice, namely intuitionistic hesitant fuzzy sets. This approach allows us to define operations on dual hesitant fuzzy sets by restriction from the extended structure, ensuring that the resulting operations are well defined and compatible with their defining constraints. The construction is carried out over an arbitrary bounded lattice and is related to the lattice of intervals of the underlying structure. When restricted to the hesitant case, it provides a natural setting in which different fuzzy model",
+    "link": "https://arxiv.org/abs/2612.14855",
+    "context": "Title: Lattice operations and negations on dual hesitant fuzzy sets and intuitionistic hesitant fuzzy sets\nAbstract: arXiv:2612.14855v1 Announce Type: new  Abstract: Dual hesitant fuzzy sets provide a natural model to represent uncertainty by allowing several possible values for both membership and non-membership degrees. However, the usual operations defined on these sets do not generate a lattice structure, which limits their algebraic treatment and may lead to undesirable behaviour in practical applications. In this paper, we address this problem by embedding dual hesitant fuzzy sets into a larger lattice, namely intuitionistic hesitant fuzzy sets. This approach allows us to define operations on dual hesitant fuzzy sets by restriction from the extended structure, ensuring that the resulting operations are well defined and compatible with their defining constraints. The construction is carried out over an arbitrary bounded lattice and is related to the lattice of intervals of the underlying structure. When restricted to the hesitant case, it provides a natural setting in which different fuzzy model",
+    "path": "papers/26/12/2612.14855.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

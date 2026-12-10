@@ -1,0 +1,12 @@
+{
+    "title": "Structural density estimation under endogeneity",
+    "abstract": "arXiv:2612.13858v1 Announce Type: new  Abstract: We develop techniques for estimation and inference on the structural density, the derivative of the distribution structural function, in a triangular model. We compare two estimators built on the same distribution regression: one smooths the estimated distribution structural function with local polynomials, the other differentiates the moment conditions. Both estimators coincide asymptotically for the local cubic specifications for which robust bias correction yields uniform confidence bands with asymptotically exact coverage. Simulations and applications to Engel curves and to a distributional Mincer earnings equation show the usefulness in finite samples.",
+    "link": "https://arxiv.org/abs/2612.13858",
+    "context": "Title: Structural density estimation under endogeneity\nAbstract: arXiv:2612.13858v1 Announce Type: new  Abstract: We develop techniques for estimation and inference on the structural density, the derivative of the distribution structural function, in a triangular model. We compare two estimators built on the same distribution regression: one smooths the estimated distribution structural function with local polynomials, the other differentiates the moment conditions. Both estimators coincide asymptotically for the local cubic specifications for which robust bias correction yields uniform confidence bands with asymptotically exact coverage. Simulations and applications to Engel curves and to a distributional Mincer earnings equation show the usefulness in finite samples.",
+    "path": "papers/26/12/2612.13858.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

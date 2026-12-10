@@ -1,0 +1,12 @@
+{
+    "title": "Super-P is the algorithmic complexity class of large language model training",
+    "abstract": "arXiv:2612.13731v1 Announce Type: cross  Abstract: Complexity theory measures how the cost of a fixed program grows with the length of its input. Training a large language model breaks that frame. The task description stays fixed; the program grows instead. Parameters rise from 10^8 to 10^12, and each is updated trillions of times. An NP-hard objective becomes reliably solvable along the way. No existing class states this, because no machine model treats program size as a resource.   We add that resource. A scale-indexed Turing machine has a uniform generator emitting a machine of declared size P, and a fixed local rule that updates it T times. Classical machines are the slice on which P is held constant. Within this model we define Super-P. It classifies algorithms, not problems. A process is in Super-P if its objective is NP-hard, its update rule costs polynomial time, and it has a critical scale below which it fails and above which it succeeds.   We prove that exact-fit training of ",
+    "link": "https://arxiv.org/abs/2612.13731",
+    "context": "Title: Super-P is the algorithmic complexity class of large language model training\nAbstract: arXiv:2612.13731v1 Announce Type: cross  Abstract: Complexity theory measures how the cost of a fixed program grows with the length of its input. Training a large language model breaks that frame. The task description stays fixed; the program grows instead. Parameters rise from 10^8 to 10^12, and each is updated trillions of times. An NP-hard objective becomes reliably solvable along the way. No existing class states this, because no machine model treats program size as a resource.   We add that resource. A scale-indexed Turing machine has a uniform generator emitting a machine of declared size P, and a fixed local rule that updates it T times. Classical machines are the slice on which P is held constant. Within this model we define Super-P. It classifies algorithms, not problems. A process is in Super-P if its objective is NP-hard, its update rule costs polynomial time, and it has a critical scale below which it fails and above which it succeeds.   We prove that exact-fit training of ",
+    "path": "papers/26/12/2612.13731.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

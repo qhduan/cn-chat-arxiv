@@ -1,0 +1,12 @@
+{
+    "title": "Inference on Variable Importance for Treatment Effect Heterogeneity: Shapley Values and Beyond",
+    "abstract": "arXiv:2510.18843v3 Announce Type: replace-cross  Abstract: We provide an inferential framework to assess variable importance for heterogeneous treatment effects. This assessment is especially useful in high-risk domains such as medicine, where decision makers hesitate to rely on black-box treatment recommendation algorithms. The variable importance measures we consider are local in that they may differ across individuals, while the inference is global in that it tests whether a given variable is important for any individual. Our approach builds on recent developments in semiparametric theory for function-valued parameters, and is valid even when statistical machine learning algorithms are employed to quantify treatment effect heterogeneity. We demonstrate the applicability of our method to infectious disease prevention strategies.",
+    "link": "https://arxiv.org/abs/2510.18843",
+    "context": "Title: Inference on Variable Importance for Treatment Effect Heterogeneity: Shapley Values and Beyond\nAbstract: arXiv:2510.18843v3 Announce Type: replace-cross  Abstract: We provide an inferential framework to assess variable importance for heterogeneous treatment effects. This assessment is especially useful in high-risk domains such as medicine, where decision makers hesitate to rely on black-box treatment recommendation algorithms. The variable importance measures we consider are local in that they may differ across individuals, while the inference is global in that it tests whether a given variable is important for any individual. Our approach builds on recent developments in semiparametric theory for function-valued parameters, and is valid even when statistical machine learning algorithms are employed to quantify treatment effect heterogeneity. We demonstrate the applicability of our method to infectious disease prevention strategies.",
+    "path": "papers/25/10/2510.18843.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

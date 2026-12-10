@@ -1,0 +1,12 @@
+{
+    "title": "Joint Selection of Cross-Section Averages and Predictors in Factor-Augmented Forecasts",
+    "abstract": "arXiv:2612.15204v1 Announce Type: new  Abstract: We develop the Information Criteria, which consistently select estimated factors used in factor-augmented forecasts. Instead of extracting factors by principal components, we use cross-sectional averages to proxy them, which is a natural choice in large macroeconomic databases. Data driven selection is important because practitioners typically face too large a number of factor proxies, which does not guarantee improvements in forecast accuracy. Also, factor-augmented forecasts usually treat the baseline observed variables as known, which is unrealistic in practice. We introduce uncertainty around this set of variables so that our criteria conduct a consistent joint selection by properly taking factor approximation error into account and demonstrate gains in forecasting accuracy in practice.",
+    "link": "https://arxiv.org/abs/2612.15204",
+    "context": "Title: Joint Selection of Cross-Section Averages and Predictors in Factor-Augmented Forecasts\nAbstract: arXiv:2612.15204v1 Announce Type: new  Abstract: We develop the Information Criteria, which consistently select estimated factors used in factor-augmented forecasts. Instead of extracting factors by principal components, we use cross-sectional averages to proxy them, which is a natural choice in large macroeconomic databases. Data driven selection is important because practitioners typically face too large a number of factor proxies, which does not guarantee improvements in forecast accuracy. Also, factor-augmented forecasts usually treat the baseline observed variables as known, which is unrealistic in practice. We introduce uncertainty around this set of variables so that our criteria conduct a consistent joint selection by properly taking factor approximation error into account and demonstrate gains in forecasting accuracy in practice.",
+    "path": "papers/26/12/2612.15204.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

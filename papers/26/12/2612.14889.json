@@ -1,0 +1,11 @@
+{
+    "title": "Sparse Vocabulary-Grounded Representations for Lexical Semantics",
+    "abstract": "arXiv:2612.14889v1 Announce Type: new  Abstract: Contextualized encoders are the standard tool for deciding whether two usages of a word share a sense, but they answer in a latent space: we learn \\emph{that} two usages differ, never \\emph{in what terms}. We present \\textbf{LexSPLADE}, a lexical adaptation of learned sparse retrieval that represents a marked word in context as a sparse, non-negative activation over the model's own vocabulary. Across four backbones and three seeds, LexSPLADE reaches $97.6$ average precision on English MCL-WiC and $95.5$ on held-out cross-lemma pairs.",
+    "link": "https://arxiv.org/abs/2612.14889",
+    "context": "Title: Sparse Vocabulary-Grounded Representations for Lexical Semantics\nAbstract: arXiv:2612.14889v1 Announce Type: new  Abstract: Contextualized encoders are the standard tool for deciding whether two usages of a word share a sense, but they answer in a latent space: we learn \\emph{that} two usages differ, never \\emph{in what terms}. We present \\textbf{LexSPLADE}, a lexical adaptation of learned sparse retrieval that represents a marked word in context as a sparse, non-negative activation over the model's own vocabulary. Across four backbones and three seeds, LexSPLADE reaches $97.6$ average precision on English MCL-WiC and $95.5$ on held-out cross-lemma pairs.",
+    "path": "papers/26/12/2612.14889.json",
+    "total_tokens": 986,
+    "translated_title": "面向词汇语义的稀疏词汇表接地表示",
+    "translated_abstract": "上下文编码器是判断一个词的两个用法是否共享同一义项的标准工具，但它们在隐空间中给出答案：我们只能得知两个用法存在差异，却永远无法知道差异具体体现在哪些词汇上。我们提出了LexSPLADE，这是一种对学习型稀疏检索的词汇化改造，它将上下文中标记的词表示为模型自身词汇表上的稀疏、非负激活。在四个骨干模型和三个随机种子上，LexSPLADE在英语MCL-WiC数据集上达到97.6的平均精度，在留出的跨词条对上达到95.5。",
+    "tldr": "该论文提出LexSPLADE，将上下文中的词表示为模型自身词汇表上的稀疏非负激活，使词汇语义判断具有可解释性，并在英语MCL-WiC基准上取得97.6的平均精度。"
+}

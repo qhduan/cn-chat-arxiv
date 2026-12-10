@@ -1,0 +1,12 @@
+{
+    "title": "Strategic Prize Allocation in Team Contests with Pairwise Battles: Equilibrium and Optimal Design",
+    "abstract": "arXiv:2605.25349v4 Announce Type: replace  Abstract: Rival managers divide bonuses among players who collect only if their team wins a majority of pairwise battles. Under regularity conditions including concavity of each player's winning odds in her effort, the allocation game has a unique Nash equilibrium, which is pure. Despite different budgets, costs, and technologies, opposing players receive identical shares of their teams' pools. Each battle's share is proportional to its discriminatory power times closeness times pivotality. These equilibrium results hold for any count threshold, under which one team must win a given number of battles; raising the threshold shifts bonuses toward battles that team is less likely to win. They rest on our main analytical result: for independent battles, the probability of meeting any win threshold is strictly log-concave in battle odds. For majoritarian Blotto, we establish existence and uniqueness with heterogeneous battle technologies under equa",
+    "link": "https://arxiv.org/abs/2605.25349",
+    "context": "Title: Strategic Prize Allocation in Team Contests with Pairwise Battles: Equilibrium and Optimal Design\nAbstract: arXiv:2605.25349v4 Announce Type: replace  Abstract: Rival managers divide bonuses among players who collect only if their team wins a majority of pairwise battles. Under regularity conditions including concavity of each player's winning odds in her effort, the allocation game has a unique Nash equilibrium, which is pure. Despite different budgets, costs, and technologies, opposing players receive identical shares of their teams' pools. Each battle's share is proportional to its discriminatory power times closeness times pivotality. These equilibrium results hold for any count threshold, under which one team must win a given number of battles; raising the threshold shifts bonuses toward battles that team is less likely to win. They rest on our main analytical result: for independent battles, the probability of meeting any win threshold is strictly log-concave in battle odds. For majoritarian Blotto, we establish existence and uniqueness with heterogeneous battle technologies under equa",
+    "path": "papers/26/05/2605.25349.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

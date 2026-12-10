@@ -1,0 +1,12 @@
+{
+    "title": "Selectable Headroom: How Much Best-of-N Can Gain in World Action Models and Where to Find It",
+    "abstract": "arXiv:2610.37196v2 Announce Type: replace-cross  Abstract: World action models (WAMs) enable test-time action selection by predicting the consequences of candidate actions. But how much can selection improve a fixed policy? Standard oracle estimates execute each candidate once and select the best realized outcome, mixing candidate quality with continuation randomness. We introduce a denoised counterfactual protocol that uses reproducible branching and held-out continuations to measure selectable headroom. Across four WAMs and two benchmarks, single-continuation estimates overstate the headroom of native samples: even an in-sample oracle using 17 continuations retains only 52-66% of the original estimate. Structured axis perturbations instead yield up to 16 percentage points of headroom over the policy chunk. For both WAMs with action-conditioned imagination, linear probes recover candidate-ranking information from imagined futures, whereas the Cosmos Policy value head captures little o",
+    "link": "https://arxiv.org/abs/2610.37196",
+    "context": "Title: Selectable Headroom: How Much Best-of-N Can Gain in World Action Models and Where to Find It\nAbstract: arXiv:2610.37196v2 Announce Type: replace-cross  Abstract: World action models (WAMs) enable test-time action selection by predicting the consequences of candidate actions. But how much can selection improve a fixed policy? Standard oracle estimates execute each candidate once and select the best realized outcome, mixing candidate quality with continuation randomness. We introduce a denoised counterfactual protocol that uses reproducible branching and held-out continuations to measure selectable headroom. Across four WAMs and two benchmarks, single-continuation estimates overstate the headroom of native samples: even an in-sample oracle using 17 continuations retains only 52-66% of the original estimate. Structured axis perturbations instead yield up to 16 percentage points of headroom over the policy chunk. For both WAMs with action-conditioned imagination, linear probes recover candidate-ranking information from imagined futures, whereas the Cosmos Policy value head captures little o",
+    "path": "papers/26/10/2610.37196.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

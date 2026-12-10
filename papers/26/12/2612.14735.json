@@ -1,0 +1,12 @@
+{
+    "title": "Governing AI Agent Swarms via Cost-Aware Multi-Task Peer Prediction",
+    "abstract": "arXiv:2612.14735v1 Announce Type: cross  Abstract: Governing large AI swarms requires rewarding useful computation without verifying every answer. Multi-task peer prediction offers a route by paying agents from relationships among answers across tasks. To our knowledge, we provide the first empirical study of controllers choosing provider-supplied LLM reasoning settings under these payments. We model a game where utility is reward times peer score minus token cost and evaluate six models. A five-run online comparison finds no clear accuracy advantage over raw-agreement or flat payments. In a symmetric signal model, large rewards sustain maximum-effort equilibria in which agents systematically merge distinct answers.",
+    "link": "https://arxiv.org/abs/2612.14735",
+    "context": "Title: Governing AI Agent Swarms via Cost-Aware Multi-Task Peer Prediction\nAbstract: arXiv:2612.14735v1 Announce Type: cross  Abstract: Governing large AI swarms requires rewarding useful computation without verifying every answer. Multi-task peer prediction offers a route by paying agents from relationships among answers across tasks. To our knowledge, we provide the first empirical study of controllers choosing provider-supplied LLM reasoning settings under these payments. We model a game where utility is reward times peer score minus token cost and evaluate six models. A five-run online comparison finds no clear accuracy advantage over raw-agreement or flat payments. In a symmetric signal model, large rewards sustain maximum-effort equilibria in which agents systematically merge distinct answers.",
+    "path": "papers/26/12/2612.14735.json",
+    "total_tokens": 1023,
+    "translated_title": "通过成本感知的多任务同行预测机制治理AI智能体集群",
+    "translated_abstract": "治理大规模AI智能体集群需要在不逐一验证每个答案的情况下奖励有用的计算。多任务同行预测提供了一条可行路径，即根据智能体在不同任务间答案之间的关系向其支付报酬。据我们所知，本工作首次对控制者在这种支付机制下选择模型提供商提供的LLM推理设置进行了实证研究。我们建模了一个博弈，其中智能体的效用等于奖励乘以同行得分再减去token成本，并评估了六个模型。一项五次运行的在线比较实验发现，该方法与原始一致性支付或固定支付相比没有明显的准确性优势。在对称信号模型中，大额奖励会维持最大努力均衡，在这种均衡状态下，智能体会系统性地合并彼此不同的答案。",
+    "tldr": "本论文首次实证研究了基于多任务同行预测的支付机制在治理AI智能体集群中的效果，发现其相比简单的原始一致性或固定支付并无明显准确性优势，且大额奖励会导致智能体系统性地合并不同答案。",
+    "en_tdlr": "This paper presents the first empirical study of cost-aware multi-task peer prediction for governing AI agent swarms, finding no clear accuracy advantage over raw-agreement or flat payments and showing that large rewards sustain equilibria where agents systematically merge distinct answers."
+}

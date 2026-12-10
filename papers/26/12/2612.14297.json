@@ -1,0 +1,12 @@
+{
+    "title": "Closed-Upper-Half-Plane Mode Stability for the Linearized Einstein--Maxwell Equations on Subextremal Kerr--Newman Black Holes",
+    "abstract": "arXiv:2612.14297v1 Announce Type: cross  Abstract: We study linear mode stability of the Einstein--Maxwell equations on a subextremal charged Kerr--Newman black hole exterior ($M>0$, $Q\\neq 0$, $a^2+Q^20$ by keeping the non-self-adjoint angular operator un-diagonalized and combining a radial Laplace transform, a positive operator-pencil identity, and a static spectral gap. Second, for every $\\omega\\neq 0$, we prove a Wald-type reconstruction theorem showing that vanishing spin systems imply a pure-gauge perturbation via a first-order Killing spinor built from the aligned Maxwell field. Third, at $\\omega=0$ under $O(r^{-1})$ asymptotically flat decay, we classify stationary modes modulo gauge via the principal conformal Killing--Yano two-form: they are precisely linearized Kerr--Newman mass, electric charge, and spin variations (a three-dimensional spin vector at $a=0$), plus magnetic charge in the field-strength formulation. Combined with Hintz's real-axis theorem, this establishes clo",
+    "link": "https://arxiv.org/abs/2612.14297",
+    "context": "Title: Closed-Upper-Half-Plane Mode Stability for the Linearized Einstein--Maxwell Equations on Subextremal Kerr--Newman Black Holes\nAbstract: arXiv:2612.14297v1 Announce Type: cross  Abstract: We study linear mode stability of the Einstein--Maxwell equations on a subextremal charged Kerr--Newman black hole exterior ($M>0$, $Q\\neq 0$, $a^2+Q^20$ by keeping the non-self-adjoint angular operator un-diagonalized and combining a radial Laplace transform, a positive operator-pencil identity, and a static spectral gap. Second, for every $\\omega\\neq 0$, we prove a Wald-type reconstruction theorem showing that vanishing spin systems imply a pure-gauge perturbation via a first-order Killing spinor built from the aligned Maxwell field. Third, at $\\omega=0$ under $O(r^{-1})$ asymptotically flat decay, we classify stationary modes modulo gauge via the principal conformal Killing--Yano two-form: they are precisely linearized Kerr--Newman mass, electric charge, and spin variations (a three-dimensional spin vector at $a=0$), plus magnetic charge in the field-strength formulation. Combined with Hintz's real-axis theorem, this establishes clo",
+    "path": "papers/26/12/2612.14297.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "title": "Flash-GDN2 (Part 1): Fast and Spectrally Bounded Gated DeltaNet-2 on Blackwell",
+    "abstract": "arXiv:2612.14177v1 Announce Type: new  Abstract: Gated DeltaNet-2 (GDN-2) achieves strong linear-attention quality by decoupling per-channel erase and write gates, but suffers from non-normal transient amplification (causing training divergence) and Triton kernels trailing FlashAttention-4 (FA4) through 16K. Prior fixes either re-couple writes (KDA+) or use scalar projections (beta_guard, Su's perpendicular projection) that flatten erase selectivity. This paper introduces Flash-GDN2: (1) kkt_frob, a warp-register secular solver for fixed-$D$ nearest-point ellipsoid projection paired with a BF16 $Q_\\tau$ certificate ($\\|M_t\\|_2 \\le 1 + \\tau$ on $b_q$) and linear-time implicit VJP; and (2) a Python-JIT Blackwell (SM100) kernel suite in CuTe DSL and Triton spanning dense (512-128K), varlen, GVA, TP proxy, simulated CP, streaming/tiled-16 decode, Light-First DFS tree verification, and FP8 state pooling (0 spills). On a public 1.45B (95.1B-tok) GDN-2 checkpoint, kkt_frob cuts zero-retrain 6",
+    "link": "https://arxiv.org/abs/2612.14177",
+    "context": "Title: Flash-GDN2 (Part 1): Fast and Spectrally Bounded Gated DeltaNet-2 on Blackwell\nAbstract: arXiv:2612.14177v1 Announce Type: new  Abstract: Gated DeltaNet-2 (GDN-2) achieves strong linear-attention quality by decoupling per-channel erase and write gates, but suffers from non-normal transient amplification (causing training divergence) and Triton kernels trailing FlashAttention-4 (FA4) through 16K. Prior fixes either re-couple writes (KDA+) or use scalar projections (beta_guard, Su's perpendicular projection) that flatten erase selectivity. This paper introduces Flash-GDN2: (1) kkt_frob, a warp-register secular solver for fixed-$D$ nearest-point ellipsoid projection paired with a BF16 $Q_\\tau$ certificate ($\\|M_t\\|_2 \\le 1 + \\tau$ on $b_q$) and linear-time implicit VJP; and (2) a Python-JIT Blackwell (SM100) kernel suite in CuTe DSL and Triton spanning dense (512-128K), varlen, GVA, TP proxy, simulated CP, streaming/tiled-16 decode, Light-First DFS tree verification, and FP8 state pooling (0 spills). On a public 1.45B (95.1B-tok) GDN-2 checkpoint, kkt_frob cuts zero-retrain 6",
+    "path": "papers/26/12/2612.14177.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

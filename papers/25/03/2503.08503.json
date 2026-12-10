@@ -1,0 +1,12 @@
+{
+    "title": "Classical Value Function Regularity in Optimal Contract Design with Quadratic Effort Cost",
+    "abstract": "arXiv:2503.08503v4 Announce Type: replace  Abstract: We study a continuous-time principal-agent problem with drift control and quadratic effort cost. Following the approach in Cvitani\\'c, Possama\\\"i, and Touzi [8], we reformulate the principal's problem for a given promised utility as a stochastic control problem. Our main contribution is establishing the classical regularity of this value function by analyzing the associated Hamilton-Jacobi-Bellman equation, which is degenerate and fully nonlinear. Our approach works due to the violation of H\\\"ormander's condition [16], which results in a foliation of the solvency set.",
+    "link": "https://arxiv.org/abs/2503.08503",
+    "context": "Title: Classical Value Function Regularity in Optimal Contract Design with Quadratic Effort Cost\nAbstract: arXiv:2503.08503v4 Announce Type: replace  Abstract: We study a continuous-time principal-agent problem with drift control and quadratic effort cost. Following the approach in Cvitani\\'c, Possama\\\"i, and Touzi [8], we reformulate the principal's problem for a given promised utility as a stochastic control problem. Our main contribution is establishing the classical regularity of this value function by analyzing the associated Hamilton-Jacobi-Bellman equation, which is degenerate and fully nonlinear. Our approach works due to the violation of H\\\"ormander's condition [16], which results in a foliation of the solvency set.",
+    "path": "papers/25/03/2503.08503.json",
+    "total_tokens": 1078,
+    "translated_title": "二次努力成本下最优契约设计中的经典值函数正则性",
+    "translated_abstract": "我们研究了带漂移控制和二次努力成本的连续时间委托代理问题。遵循 Cvitanić、Possamaï 和 Touzi [8] 的方法，我们将委托人在给定承诺效用下的问题重新表述为一个随机控制问题。我们的主要贡献是通过分析相关的哈密顿-雅可比-贝尔曼（HJB）方程，建立了该值函数的经典正则性，而该方程是退化的且完全非线性的。我们的方法之所以可行，是因为 Hörmander 条件 [16] 不成立，这使得偿付能力集呈现叶状结构。",
+    "tldr": "该论文通过分析退化和完全非线性的哈密顿-雅可比-贝尔曼方程，证明了二次努力成本下连续时间委托代理问题的值函数具有经典正则性，其关键在于 Hörmander 条件不成立导致偿付能力集呈现叶状分层结构。",
+    "en_tdlr": "This paper establishes the classical regularity of the value function for a continuous-time principal-agent problem with quadratic effort cost by analyzing the degenerate, fully nonlinear Hamilton-Jacobi-Bellman equation, exploiting the violation of Hörmander's condition which induces a foliation of the solvency set."
+}

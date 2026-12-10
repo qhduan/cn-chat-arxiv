@@ -1,0 +1,12 @@
+{
+    "title": "Evaluating human-AI safety: A framework for measuring harmful capability uplift",
+    "abstract": "arXiv:2603.26676v2 Announce Type: replace-cross  Abstract: Current AI safety evaluations emphasize static benchmarks, third-party annotations, and red teaming. In this paper, we argue that AI safety research should prioritize human-centered evaluations that measure harmful capability uplift: how much AI increases a user's ability to cause harm. We ground this concept in prior social science research, develop a methodological framework for measuring it, and propose approaches to generalize findings across different tasks and AI models. We conclude by discussing how developers, researchers, and regulators can use harmful capability uplift evaluations to inform decisions about AI deployment and oversight.",
+    "link": "https://arxiv.org/abs/2603.26676",
+    "context": "Title: Evaluating human-AI safety: A framework for measuring harmful capability uplift\nAbstract: arXiv:2603.26676v2 Announce Type: replace-cross  Abstract: Current AI safety evaluations emphasize static benchmarks, third-party annotations, and red teaming. In this paper, we argue that AI safety research should prioritize human-centered evaluations that measure harmful capability uplift: how much AI increases a user's ability to cause harm. We ground this concept in prior social science research, develop a methodological framework for measuring it, and propose approaches to generalize findings across different tasks and AI models. We conclude by discussing how developers, researchers, and regulators can use harmful capability uplift evaluations to inform decisions about AI deployment and oversight.",
+    "path": "papers/26/03/2603.26676.json",
+    "total_tokens": 859,
+    "translated_title": "评估人类-AI安全：衡量有害能力提升的框架",
+    "translated_abstract": "当前的AI安全评估主要强调静态基准测试、第三方标注和红队测试。在本文中，我们认为AI安全研究应当优先考虑以人为中心的评估，即衡量“有害能力提升”：AI在多大程度上增强了用户造成伤害的能力。我们将这一概念建立在已有社会科学研究的基础上，开发了衡量它的方法论框架，并提出了在不同任务和AI模型之间推广研究结果的方法。最后，我们讨论了开发者、研究人员和监管者如何利用有害能力提升评估来为AI部署和监管决策提供依据。",
+    "tldr": "该论文提出AI安全研究应转向以人为中心的评估框架，通过衡量AI对用户造成伤害能力的提升程度，来指导AI的部署与监管决策。",
+    "en_tdlr": "This paper argues that AI safety research should prioritize human-centered evaluations measuring harmful capability uplift—how much AI increases a user's ability to cause harm—to inform decisions about AI deployment and oversight."
+}

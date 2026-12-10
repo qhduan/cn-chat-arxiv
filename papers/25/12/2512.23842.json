@@ -1,0 +1,12 @@
+{
+    "title": "RepoMech: A Method to Reduce the Balance-Sheet Impact of Repo Intermediation",
+    "abstract": "arXiv:2512.23842v3 Announce Type: replace  Abstract: A repo trade involves the sale of a security coupled with a contract to repurchase at a later time. Following the 2008 financial crisis, accounting standards were updated to require repo intermediaries, who are mostly banks, to increase recorded assets at the time of the first transaction. Concurrently, US bank regulators implemented a supplementary leverage ratio constraint that limits the volume of assets a bank is allowed record. The interaction of the new accounting rules and bank regulations constrains the volume of repo trades that banks can intermediate. To reduce the balance-sheet impact of repo, the SEC has mandated banks to centrally clear most Treasuries trades. This achieves multilateral netting but mutualizes and shifts counterparty risk onto the clearinghouse, which can distort monitoring incentives and raise trading cost through the imposition of fees. RepoMech avoids these pitfalls by multilaterally netting repo trade",
+    "link": "https://arxiv.org/abs/2512.23842",
+    "context": "Title: RepoMech: A Method to Reduce the Balance-Sheet Impact of Repo Intermediation\nAbstract: arXiv:2512.23842v3 Announce Type: replace  Abstract: A repo trade involves the sale of a security coupled with a contract to repurchase at a later time. Following the 2008 financial crisis, accounting standards were updated to require repo intermediaries, who are mostly banks, to increase recorded assets at the time of the first transaction. Concurrently, US bank regulators implemented a supplementary leverage ratio constraint that limits the volume of assets a bank is allowed record. The interaction of the new accounting rules and bank regulations constrains the volume of repo trades that banks can intermediate. To reduce the balance-sheet impact of repo, the SEC has mandated banks to centrally clear most Treasuries trades. This achieves multilateral netting but mutualizes and shifts counterparty risk onto the clearinghouse, which can distort monitoring incentives and raise trading cost through the imposition of fees. RepoMech avoids these pitfalls by multilaterally netting repo trade",
+    "path": "papers/25/12/2512.23842.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

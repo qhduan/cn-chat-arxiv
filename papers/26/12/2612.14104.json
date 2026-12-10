@@ -1,0 +1,12 @@
+{
+    "title": "On Instrument Selection Under Heterogeneity",
+    "abstract": "arXiv:2612.14104v1 Announce Type: new  Abstract: A number of methods are designed to select valid instruments and estimate causal quantities when an unknown, but sufficiently large, subset of available instruments are valid. These include plurality voting, the median of IV estimates, and Lasso-based approaches. These methods are usually motivated by models in which causal effects are homogeneous, which raises the question of whether these methods still estimate meaningful causal quantities when causal effects differ between individuals. We fill this gap by providing a number of positive and negative results. We show that plurality-vote approaches and the Lasso method of Kang et. al. (2016) can fail to recover positively weighted averages of causal effects even when a strict majority of instruments are valid and satisfy first-stage monotonicity. However, we establish that the median of IV estimates of Han (2008) and (with some caveats) the adaptive Lasso method of Windmeijer et. al. (20",
+    "link": "https://arxiv.org/abs/2612.14104",
+    "context": "Title: On Instrument Selection Under Heterogeneity\nAbstract: arXiv:2612.14104v1 Announce Type: new  Abstract: A number of methods are designed to select valid instruments and estimate causal quantities when an unknown, but sufficiently large, subset of available instruments are valid. These include plurality voting, the median of IV estimates, and Lasso-based approaches. These methods are usually motivated by models in which causal effects are homogeneous, which raises the question of whether these methods still estimate meaningful causal quantities when causal effects differ between individuals. We fill this gap by providing a number of positive and negative results. We show that plurality-vote approaches and the Lasso method of Kang et. al. (2016) can fail to recover positively weighted averages of causal effects even when a strict majority of instruments are valid and satisfy first-stage monotonicity. However, we establish that the median of IV estimates of Han (2008) and (with some caveats) the adaptive Lasso method of Windmeijer et. al. (20",
+    "path": "papers/26/12/2612.14104.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "title": "Uncertain-Input Wiener-Laguerre Models",
+    "abstract": "arXiv:2612.13740v1 Announce Type: cross  Abstract: We study predictive uncertainty quantification for nonlinear system identification with noisy inputs. A Gaussian- process posterior for the latent input is propagated through a Wiener-Laguerre model with a random-feature nonlinearity and Bayesian linear readout. The resulting feature moments provide closed-form predictive moments and a decomposition of uncertainty into coefficient, input, interaction, and residual terms. Numerical experiments on Wiener, Hammerstein, and parallel Wiener-Hammerstein systems show accurate estimation of both predictive mean and variance, including under structural model mismatch.",
+    "link": "https://arxiv.org/abs/2612.13740",
+    "context": "Title: Uncertain-Input Wiener-Laguerre Models\nAbstract: arXiv:2612.13740v1 Announce Type: cross  Abstract: We study predictive uncertainty quantification for nonlinear system identification with noisy inputs. A Gaussian- process posterior for the latent input is propagated through a Wiener-Laguerre model with a random-feature nonlinearity and Bayesian linear readout. The resulting feature moments provide closed-form predictive moments and a decomposition of uncertainty into coefficient, input, interaction, and residual terms. Numerical experiments on Wiener, Hammerstein, and parallel Wiener-Hammerstein systems show accurate estimation of both predictive mean and variance, including under structural model mismatch.",
+    "path": "papers/26/12/2612.13740.json",
+    "total_tokens": 942,
+    "translated_title": "含不确定输入的维纳-拉盖尔模型",
+    "translated_abstract": "我们研究针对含噪声输入的非线性系统辨识中的预测不确定性量化问题。方法上，将潜变量输入的高斯过程后验传播至一个具有随机特征非线性和贝叶斯线性读出层的维纳-拉盖尔模型。由此得到的特征矩提供了闭式（closed-form）的预测矩，并能将不确定性分解为系数项、输入项、交互项和残差项四个部分。在维纳、哈默斯坦以及并联维纳-哈默斯坦系统上的数值实验表明，即使在存在结构性模型失配的情况下，该方法也能对预测均值和方差实现准确估计。",
+    "tldr": "该论文提出了一种针对含噪声输入的非线性系统辨识的不确定性量化方法，通过将高斯过程后验传播至随机特征维纳-拉盖尔模型，获得闭式预测矩，并将不确定性分解为系数、输入、交互和残差四个组成部分。",
+    "en_tdlr": "This paper proposes an uncertainty quantification approach for nonlinear system identification with noisy inputs, which propagates a Gaussian-process posterior through a random-feature Wiener-Laguerre model to obtain closed-form predictive moments and decompose uncertainty into coefficient, input, interaction, and residual terms."
+}
