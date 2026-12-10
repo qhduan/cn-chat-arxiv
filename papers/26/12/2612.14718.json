@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.14718",
     "context": "Title: Graph Neural Networks versus Gated Recurrent Units Only for approximate bayesian MU-MIMO detectors\nAbstract: arXiv:2612.14718v1 Announce Type: new  Abstract: Multi-User Multiple-Input Multiple-Output (MU-MIMO) communications is one of the technological cornerstones of cellular systems, starting from 4G, up to 5G and beyond. Representation of this kind of transmission via a factor graph has been proven to be an effective way to define message-passing algorithms for detection. These algorithms may be classified into two main categories. The first class relies on vector message passing algorithms such as Vector Expectation Propagation (VEP), Vector Approximate Message Passing (VAMP) for example. This approach offers great performance at the cost of high computational complexity. The second class is composed of scalar message-passing algorithms on the graph that aim to reduce the complexity at the cost of performance degradation. Both of these approaches use some approximations during inference to estimate the posterior symbol distribution. Machine learning has received growing attention to cope ",
     "path": "papers/26/12/2612.14718.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1085,
+    "translated_title": "图神经网络与门控循环单元在近似贝叶斯MU-MIMO检测器中的对比",
+    "translated_abstract": "多用户多输入多输出（MU-MIMO）通信是蜂窝系统的技术基石之一，从4G到5G乃至未来的系统中都扮演着重要角色。通过因子图来表示这类传输已被证明是定义检测消息传递算法的有效方式。这些算法可分为两大类：第一类依赖于向量消息传递算法，例如向量期望传播（VEP）和向量近似消息传递（VAMP），这类方法以高计算复杂度为代价提供了出色的性能；第二类由图上的标量消息传递算法组成，旨在降低计算复杂度，但代价是性能下降。这两种方法在推理过程中都使用某些近似来估计后验符号分布。机器学习在这一领域受到了越来越多的关注，以应对……（原文摘要在此处被截断）",
+    "tldr": "该论文对比研究了图神经网络（GNN）与门控循环单元（GRU）在构建近似贝叶斯MU-MIMO检测器中的应用，旨在以较低的计算复杂度实现高性能的信号检测。",
+    "en_tdlr": "This paper compares Graph Neural Networks and Gated Recurrent Units for building approximate Bayesian MU-MIMO detectors, aiming to achieve high detection performance at reduced computational complexity."
 }

@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.14567",
     "context": "Title: FLEKHS: Flexible Knowledge Harvesting with Human-in-the-Loop for Clinical Applications\nAbstract: arXiv:2612.14567v1 Announce Type: cross  Abstract: We present FLEKHS, which harvests a knowledge base for clinical trial applications inside a MongoDB database without a large language model. Sensitive data never leave the server, and humans keep oversight, as clinical settings require. From collections that are flat, partly nested or fully nested, FLEKHS infers containment and associative relationships through heuristics and semantic similarity, and stores them as a pseudo-graph with an inference state that records every proposal and every human decision. The inference is explainable, and the user can change thresholds, edit relationships and re-infer before validating each step. Users can then use the validated knowledge base to convert a set of attributes and conditions into a MongoDB read-only query.",
     "path": "papers/26/12/2612.14567.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1060,
+    "translated_title": "FLEKHS：面向临床应用的、人在回路中的灵活知识采集系统",
+    "translated_abstract": "我们提出了FLEKHS，它无需大语言模型即可在MongoDB数据库内为临床试验应用构建知识库。正如临床环境所要求的那样，敏感数据绝不离开服务器，并由人类始终保持监督。FLEKHS能够从扁平、部分嵌套或完全嵌套的集合中，通过启发式方法和语义相似度推断包含关系和关联关系，并将其存储为伪图，其中带有记录每一条推理提议和每一个人工决策的推理状态。推理过程是可解释的，用户可以在验证每一步之前更改阈值、编辑关系并重新推断。随后，用户可以使用经过验证的知识库，将一组属性和条件转换为MongoDB只读查询。",
+    "tldr": "FLEKHS是一种无需大语言模型、在本地MongoDB中利用启发式方法与语义相似度构建临床知识库的系统，通过人在回路的可解释推理保障数据安全与人工监督，并可将验证后的属性和条件转换为MongoDB只读查询。",
+    "en_tdlr": "FLEKHS builds clinical knowledge bases in a local MongoDB without large language models, using heuristics and semantic similarity with explainable human-in-the-loop inference, and converts validated attributes and conditions into read-only MongoDB queries."
 }

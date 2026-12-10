@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.14406",
     "context": "Title: Near-Balanced Signed Graph Learning & Filtering for Depression Score Prediction\nAbstract: arXiv:2612.14406v1 Announce Type: new  Abstract: Recent studies have shown that strongly anti-correlated signals often induce nearly balanced signed graphs containing only a small number of inconsistent negative cycles (frustrations). However, existing methods do not learn such statistics as near-balanced signed graphs nor exploit this graph structure for signal filtering. We formulate an optimization that jointly learns a near-balanced signed graph and filters signals by alternating between balanced and frustrated graph components. Specifically, we build a generalized expectation maximization (GEM) framework that alternates between graph learning (M-step) and signal estimation (E-step). The M-step constructs a near-balanced graph from learned features and then regulates frustration, while the E-step denoises a signal by minimizing a graph Laplacian regularizer, alternating between low-pass filtering on the balanced component and solving a linear system for the frustrated component. Un",
     "path": "papers/26/12/2612.14406.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1169,
+    "translated_title": "面向抑郁评分预测的近平衡符号图学习与滤波",
+    "translated_abstract": "近期研究表明，强反相关信号往往会形成近似平衡的符号图，其中仅包含少量不一致的负环（即“挫折”结构）。然而，现有方法既没有将此类统计特性学习为近平衡符号图，也没有利用这种图结构进行信号滤波。我们提出了一个优化问题，通过在平衡图分量与受挫图分量之间交替，联合学习近平衡符号图并对信号进行滤波。具体而言，我们构建了一个广义期望最大化（GEM）框架，在图学习（M步）与信号估计（E步）之间交替进行。M步根据学习到的特征构建近平衡图，并对挫折结构进行调控；E步则通过最小化图拉普拉斯正则项对信号去噪，交替地在平衡分量上执行低通滤波，并为受挫分量求解线性系统。",
+    "tldr": "该论文提出了一种广义期望最大化（GEM）框架，通过交替处理平衡与受挫图分量，联合学习近平衡符号图并实现信号滤波，从而提升抑郁评分预测的效果。",
+    "en_tdlr": "This paper proposes a generalized expectation maximization (GEM) framework that jointly learns a near-balanced signed graph and filters signals by alternating between balanced and frustrated graph components, enabling improved depression score prediction."
 }

@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.15434",
     "context": "Title: Six Pitfalls in Measuring the Cost of Coding Agents: Evidence from a Cross-provider Study of Code Mode\nAbstract: arXiv:2612.15434v1 Announce Type: new  Abstract: Agent benchmarks now report dollars beside accuracy, but cost is usually estimated from token counts and one provider's price list, on one task suite, in one run and one execution order. We compared code mode (programmatic tool calling) against native tool calling across six models from five providers, plus four other open-source harnesses, on two task suites (8,520 planned cells), under a pre-registered protocol. Every request was metered at a gateway that records each provider's usage and cache accounting. On the second suite, code mode was cheaper per task for DeepSeek (-21.8%) and gpt-6-luna (-16.6%); both intervals exclude zero, both survive Holm correction, and a counterbalanced re-run reproduced them. Neither saving appears on batch 1. We use the study to quantify six pitfalls. (1) Token volume is not cost: pricing tokens without cache accounting reverses the sign of the code-mode effect for three of six models. (2) Cache configur",
     "path": "papers/26/12/2612.15434.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1756,
+    "translated_title": "衡量编码智能体成本的六大陷阱：来自代码模式跨供应商研究的证据",
+    "translated_abstract": "arXiv:2612.15434v1 公告类型：新论文 摘要：智能体基准测试如今在准确率旁同时报告美元成本，但成本通常基于 token 数量和单一供应商的价格表、在单一任务套件、单次运行和单一执行顺序下估算。我们在预注册协议下，比较了来自五个供应商的六个模型以及另外四个开源测试框架，在两个任务套件（8,520 个计划单元）上的代码模式（程序化工具调用）与原生工具调用。每个请求均在网关处进行计量，该网关记录每个供应商的用量与缓存核算。在第二个套件上，代码模式对 DeepSeek（-21.8%）和 gpt-6-luna（-16.6%）的每任务成本更低；两个置信区间均不包含零，均通过 Holm 校正，且经过平衡处理的重跑复现了这些结果。而在第一批中，这两种节省均未出现。我们利用这项研究来量化六个陷阱：(1) Token 数量不等于成本：不考虑缓存核算的 token 定价会使六个模型中三个的代码模式效应符号反转；(2) 缓存配置……",
+    "tldr": "这项预注册的跨供应商网关计量研究量化了衡量编码智能体成本的六大陷阱，发现忽略缓存核算的 token 计价会颠倒代码模式效应的符号，且代码模式的显著成本节省（DeepSeek -21.8%、gpt-6-luna -16.6%）仅在特定任务套件上可复现。",
+    "en_tdlr": "A pre-registered, gateway-metered cross-provider study quantifies six pitfalls in measuring coding-agent costs, showing that token pricing without cache accounting reverses the sign of the code-mode effect, and that significant code-mode savings (DeepSeek -21.8%, gpt-6-luna -16.6%) are reproducible only on one task suite."
 }

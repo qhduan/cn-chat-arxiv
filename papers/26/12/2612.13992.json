@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.13992",
     "context": "Title: ANIMACT: What Breaks When Characters Meet? A Capability Taxonomy for Multi-Reference Animated Video Generation\nAbstract: arXiv:2612.13992v1 Announce Type: cross  Abstract: Reference-conditioned animated video generation requires models to preserve visually specified characters and props while executing a short story with the correct actions, interactions, and bindings. Animation makes this evaluation particularly challenging: stylized deformation and exaggerated motion may be intentional, while identity, contact, weight, and who-acted-on-whom must remain visually clear. Existing benchmarks capture parts of this problem, but do not jointly evaluate reference-grounded story execution within a single generated clip. We introduce ANIMACT, a human evaluation benchmark that combines 14 overall criteria with eight targeted capability probes, covering reference fidelity, action execution, role assignment, interaction, identity preservation, and temporal, spatial, and physical stability. The benchmark contains 317 human-verified stories spanning 64 characters and 13 props; 95% are multi-character, and each condit",
     "path": "papers/26/12/2612.13992.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1336,
+    "translated_title": "ANIMACT：当角色相遇时什么会出错？面向多参考动画视频生成的能力分类体系",
+    "translated_abstract": "参考条件化的动画视频生成要求模型在执行一段包含正确动作、交互与绑定关系的短篇故事的同时，保持视觉上所指定角色和道具的一致性。动画使这一评估尤为困难：风格化的形变与夸张的动作可能是有意为之，而身份、接触、重量感以及“谁对谁施加了动作”必须在视觉上保持清晰。现有基准仅覆盖了这一问题的一部分，并未能在单个生成片段内对基于参考的故事执行进行联合评估。我们提出ANIMACT，一个人工评估基准，它将14项总体标准与8项针对性能力探针相结合，涵盖参考保真度、动作执行、角色分配、交互、身份保持，以及时间、空间和物理稳定性。该基准包含317个经人工验证的故事，涉及64个角色和13个道具；其中95%为多角色故事，每个条件……",
+    "tldr": "提出ANIMACT——首个将14项总体标准与8项针对性能力探针相结合的人工评估基准，用于在单个生成片段内联合评估多参考动画视频生成中的参考保真、动作执行、角色分配、交互与身份保持等能力，基准包含317个经人工验证的故事（95%为多角色）。",
+    "en_tdlr": "ANIMACT is a human evaluation benchmark combining 14 overall criteria with eight targeted capability probes to jointly assess reference-grounded story execution in multi-reference animated video generation—covering reference fidelity, action execution, role assignment, interaction, and identity preservation—based on 317 human-verified stories (95% multi-character)."
 }

@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.13894",
     "context": "Title: git-signoff: Bringing Human Accountability Back to Agent-Powered Research\nAbstract: arXiv:2612.13894v1 Announce Type: new  Abstract: As coding agents author a growing share of research and production code, traditional code review risks degrading into agent-led adversarial testing and human rubber-stamping. While future models may reliably catch bugs that currently require human oversight, improved capability does not override two fundamental principles: (1) human practitioners remain accountable for the correctness of the final artifact, and (2) justified confidence in a system requires genuine comprehension of it. Yet the volume and speed of agent-generated code make thorough human review prohibitively slow, and short-term financial and academic incentives do little to reward the effort. To begin addressing this gap, we present git-signoff, a harness-agnostic protocol that inverts the review relationship, requiring the reviewer to demonstrate what changed and why. Prior to merging, the agent interviews the human across four fixed axes: mechanics and intent, trade-off",
     "path": "papers/26/12/2612.13894.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1246,
+    "translated_title": "git-signoff：让人类问责回归智能体驱动的研究",
+    "translated_abstract": "随着编码智能体编写的代码在研究与生产代码中所占份额日益增长，传统代码审查正面临退化为由智能体主导的对抗性测试、而人类只是走过场式批准的风险。尽管未来的模型或许能够可靠地捕捉目前仍需人工监督才能发现的缺陷，但能力的提升并不能推翻两条基本原则：（1）人类从业者仍需对最终产物的正确性负责；（2）对一个系统的合理信心必须建立在对它的真正理解之上。然而，智能体生成代码的数量与速度使得彻底的人工审查在时间上难以承受，而短期的经济与学术激励也几乎无法奖励这种付出。为着手弥合这一差距，我们提出了 git-signoff——一个与具体工具框架无关的协议，它颠倒了审查关系，要求审查者展示改动了什么以及为何改动。在合并代码之前，智能体会围绕四个固定维度对人类进行访谈：机制与意图、权衡取舍……（原文摘要在此处截断）",
+    "tldr": "该论文提出 git-signoff 协议，通过颠倒代码审查关系——由智能体在合并前向人类提问、证明审查者真正理解改动的内容与原因——将人类问责与真正理解重新带回智能体驱动的研究。",
+    "en_tdlr": "This paper introduces git-signoff, a harness-agnostic protocol that inverts the code review relationship by having the agent interview the human before merging, restoring human accountability and genuine comprehension to agent-powered research."
 }

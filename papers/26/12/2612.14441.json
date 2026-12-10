@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.14441",
     "context": "Title: Decoupling Preconditioning from Prioritization: Covariance-Aligned Flow Matching for Representation Autoencoders\nAbstract: arXiv:2612.14441v1 Announce Type: new  Abstract: Representation autoencoders (RAEs) expose diffusion models to semantically rich but strongly anisotropic latents. We show that the linear shaping transforms applied to such latents act twice: they set the coordinate preconditioning the network trains under, and they set the metric that prioritizes its prediction errors. Every constant positive-definite metric preserves the population-optimal velocity field; finite models learn its metric-weighted projection, at rates set by learnability times metric weight. This yields a feature-priority criterion: weight the directions that are learnable, still wrong, and valuable after decoding. A coordinate-metric factorial on a DINOv2 RAE pipeline confirms the account--restoring only the metric inside ZCA coordinates recovers 93% of the whitening FID gap--and decoder-band probes locate decoded value almost entirely in the covariance head. These measurements motivate the latent covariance as a zero-pa",
     "path": "papers/26/12/2612.14441.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1812,
+    "translated_title": "解耦预条件化与优先级排序：面向表征自编码器的协方差对齐流匹配",
+    "translated_abstract": "表征自编码器（RAE）使扩散模型面对语义丰富但强各向异性的潜在表示。我们证明，施加于此类潜在表示的线性整形变换具有双重作用：既设定了网络训练所依赖的坐标预条件化，又设定了对其预测误差进行优先级排序的度量。任何常数正定度量都能保持总体最优速度场不变；有限容量模型学习到的是其按度量加权的投影，学习速率由可学习性与度量权重共同决定。由此得到一个特征优先级准则：应对那些可学习、当前仍预测错误、且解码后具有价值的方向赋予更高权重。在DINOv2 RAE流水线上进行的坐标-度量因子实验证实了这一论断——仅在ZCA坐标内部恢复度量即可挽回93%的白化FID差距——而解码器频带探测表明，解码价值几乎完全集中于协方差头部。这些测量结果促使将潜在协方差作为零参（原文摘要在此处截断）……",
+    "tldr": "该论文揭示线性变换对表征自编码器潜在空间的作用可解耦为“坐标预条件化”与“误差度量优先级”两个独立因素，并提出协方差对齐的流匹配方法，仅恢复ZCA坐标内的度量即可挽回93%的白化FID性能差距。",
+    "en_tdlr": "This paper decouples the effect of linear shaping transforms on representation autoencoder latents into coordinate preconditioning and error-prioritization metric, proposing covariance-aligned flow matching that recovers 93% of the whitening FID gap by restoring only the metric within ZCA coordinates."
 }

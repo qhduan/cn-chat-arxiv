@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.13759",
     "context": "Title: Next-Generation ETA Prediction: Uncertainty-Aware Probabilistic Multi-Task Modeling for On-Demand Delivery\nAbstract: arXiv:2612.13759v1 Announce Type: new  Abstract: Accurate estimated time of arrival (ETA) prediction is central to on-demand delivery platforms, yet it must operate under rapid distribution shifts, heterogeneous geographies, merchant partners, and consumers, as well as long-tailed operational edge cases. At marketplace scale, ETAs represent a promise, where even small errors can compound into substantial impacts on consumer experience and operational efficiency.   We present DoorDash's next-generation ETA system, built on four contributions. First, a Feature-wise Linear Modulation (FiLM) based Base Model supporting point and probabilistic output heads. Second, a multi-task architecture that jointly produces consistent ETAs across surfaces and geographies. Third, we cast consumer-facing ETA window generation as a constrained optimization problem and decompose it into a two-layer architecture that separates accuracy-focused modeling from business-aware policy. Fourth, we pair probabilist",
     "path": "papers/26/12/2612.13759.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1149,
+    "translated_title": "下一代ETA预测：面向按需配送的不确定性感知概率多任务建模",
+    "translated_abstract": "准确的预计到达时间（ETA）预测是按需配送平台的核心，然而它必须在快速的分布变化、异构的地理区域、商户合作伙伴与消费者，以及长尾运营边缘场景下运行。在市场规模下，ETA代表着一种承诺，即使是微小的误差也可能对消费者体验和运营效率产生显著的累积影响。我们提出了DoorDash的下一代ETA系统，该系统建立在四项贡献之上。第一，一个基于特征级线性调制（FiLM）的基础模型，支持点估计和概率输出头。第二，一个多任务架构，能够在不同产品和地理区域之间联合产生一致的ETA。第三，我们将面向消费者的ETA时间窗口生成转化为一个约束优化问题，并将其分解为两层架构，将注重准确性的建模与业务感知的策略相分离。第四，我们将概率建模与……（原文摘要在此处截断）",
+    "tldr": "本文提出DoorDash下一代ETA系统，通过基于FiLM的概率化基础模型、跨区域一致的多任务架构，以及将ETA窗口生成建模为约束优化的两层架构，实现了不确定性感知的精准配送时间预测。",
+    "en_tdlr": "DoorDash's next-generation ETA system combines a FiLM-based probabilistic multi-task model with a two-layer constrained-optimization architecture to deliver accurate, consistent, and uncertainty-aware delivery time predictions."
 }

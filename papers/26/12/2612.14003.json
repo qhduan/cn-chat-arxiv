@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.14003",
     "context": "Title: RubricShift: How Observing Outputs Changes Visual Generation Evaluation\nAbstract: arXiv:2612.14003v1 Announce Type: new  Abstract: Generation instructions describe what an image or video should depict, but often leave implicit how faithfully, consistently, or plausibly that content should be rendered. Rubrics constructed from instructions and source media may therefore overlook important visual failures, even when every specified criterion is correctly evaluated. Inspecting generated outputs can reveal missing requirements, but may also introduce criteria tailored to the observed generations. We introduce RubricShift, a paired human study examining how output exposure changes evaluation requirements and whether the discovered criteria improve visual generation evaluation. Across 259 tasks spanning five image and video generation settings, annotators first construct output-blind rubrics and then add criteria after inspecting outputs from three generators, yielding 860 additions and 23,034 criterion--output judgments. We identify a substantial specification--discovery",
     "path": "papers/26/12/2612.14003.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1111,
+    "translated_title": "RubricShift：观察生成输出如何改变视觉生成评估",
+    "translated_abstract": "生成指令描述了图像或视频应当描绘的内容，但往往未明确说明这些内容应当以何种忠实度、一致性和合理性被呈现。因此，仅基于指令和源媒体构建的评分标准可能会忽略重要的视觉缺陷，即使每一条指定的准则都被正确评估。检查生成的输出可以揭示被遗漏的要求，但也可能引入针对所观察到的生成结果而定制的准则。我们提出了RubricShift，这是一项配对人类研究，旨在考察接触模型输出如何改变评估要求，以及由此发现的准则能否改进视觉生成评估。在涵盖五种图像和视频生成场景的259个任务中，标注者首先构建“输出盲”评分标准，然后在检查来自三个生成器的输出之后添加准则，共产生了860条新增准则和23,034次准则—输出判断。我们发现存在显著的规范性与发现性……",
+    "tldr": "RubricShift通过一项配对人类研究发现，观察生成模型的输出会改变评分标准的构建——既能揭示指令中隐含遗漏的要求，也可能引入针对特定输出定制的准则，从而显著影响视觉生成的评估方式。",
+    "en_tdlr": "RubricShift is a paired human study showing that observing generated outputs shifts rubric construction in visual generation evaluation, uncovering implicitly omitted requirements while also risking criteria tailored to the specific generations being judged."
 }

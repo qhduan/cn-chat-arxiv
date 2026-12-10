@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.14104",
     "context": "Title: On Instrument Selection Under Heterogeneity\nAbstract: arXiv:2612.14104v1 Announce Type: new  Abstract: A number of methods are designed to select valid instruments and estimate causal quantities when an unknown, but sufficiently large, subset of available instruments are valid. These include plurality voting, the median of IV estimates, and Lasso-based approaches. These methods are usually motivated by models in which causal effects are homogeneous, which raises the question of whether these methods still estimate meaningful causal quantities when causal effects differ between individuals. We fill this gap by providing a number of positive and negative results. We show that plurality-vote approaches and the Lasso method of Kang et. al. (2016) can fail to recover positively weighted averages of causal effects even when a strict majority of instruments are valid and satisfy first-stage monotonicity. However, we establish that the median of IV estimates of Han (2008) and (with some caveats) the adaptive Lasso method of Windmeijer et. al. (20",
     "path": "papers/26/12/2612.14104.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1228,
+    "translated_title": "论异质性下的工具变量选择",
+    "translated_abstract": "许多方法被设计用来在可用工具变量中存在一个未知但足够大的有效子集时，选择有效的工具变量并估计因果量。这些方法包括多数投票法、工具变量估计的中位数法以及基于Lasso的方法。这些方法通常是在因果效应同质的模型框架下提出的，这就引出了一个问题：当因果效应在个体之间存在差异时，这些方法是否仍能估计出有意义的因果量。我们通过提供一系列正面和负面的结果来填补这一空白。我们证明，多数投票方法和Kang等人(2016)的Lasso方法，即使在严格多数的工具变量有效且满足第一阶段单调性的情况下，也可能无法恢复因果效应的正加权平均值。然而，我们证明了Han(2008)的工具变量估计中位数方法以及（附带一些限制条件的）Windmeijer等人(2016)的自适应Lasso方法（摘要在此处截断）",
+    "tldr": "本文研究了当因果效应存在个体异质性时各类工具变量选择方法的有效性，证明多数投票法和标准Lasso方法可能无法恢复因果效应的正加权平均，而中位数法和自适应Lasso方法（附条件）仍可得到有意义的因果估计。",
+    "en_tdlr": "This paper studies whether instrument selection methods remain valid under heterogeneous causal effects, showing that plurality voting and standard Lasso can fail to recover positively weighted averages of causal effects, while the median of IV estimates and adaptive Lasso (with caveats) still yield meaningful causal quantities."
 }

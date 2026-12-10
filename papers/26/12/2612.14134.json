@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.14134",
     "context": "Title: Separating Route Choice from Feasibility in Graph-Constrained Path Prediction\nAbstract: arXiv:2612.14134v1 Announce Type: new  Abstract: Graph-constrained path predictors often mask infeasible next nodes during training and decoding. This guarantees feasible predictions, but removes excluded nodes from softmax normalization and therefore leaves their logits without direct task supervision. We study how this design choice separates estimation of route choice conditional on a feasible set from learning the feasible set itself. Across three road networks and three architectures, masked and full-vocabulary objectives attain high accuracy when decoding is constrained. Without the mask, however, masked-trained models assign their highest scores predominantly to infeasible nodes, whereas full-vocabulary models preserve substantially greater feasibility and predictive accuracy. Graph-agnostic reference models and objective-level controls, including gradient diagnostics, structural pretraining, tied decoders, and soft masks, attribute this contrast to which logits enter the learni",
     "path": "papers/26/12/2612.14134.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1122,
+    "translated_title": "图约束路径预测中路径选择与可行性的分离",
+    "translated_abstract": "图约束路径预测器通常在训练和解码阶段屏蔽不可行的下一节点。这保证了预测结果的可行性，但同时也将排除的节点从softmax归一化中移除，导致这些节点的logits缺乏直接的任务监督。我们研究了这种设计选择如何将“在给定可行集合条件下估计路径选择”与“学习可行集合本身”分离开来。在三个路网和三种架构上的实验表明，当解码受约束时，掩码目标与全词表目标都能达到较高的准确率。然而在没有掩码的情况下，掩码训练的模型主要将其最高分数分配给不可行节点，而全词表模型则保持了显著更高的可行性与预测准确率。通过图无关的参考模型以及目标层面的对照实验（包括梯度诊断、结构预训练、绑定解码器和软掩码），我们将这种对比归因于哪些logits参与了学习过程。",
+    "tldr": "该论文揭示了图约束路径预测中掩码训练导致“路径选择”与“可行性学习”相分离——在无掩码解码时，掩码训练模型主要预测不可行节点，而全词表训练模型能同时保持可行性与预测准确率。",
+    "en_tdlr": "Masked training in graph-constrained path prediction decouples route-choice estimation from feasibility learning: when decoded without a mask, masked-trained models overwhelmingly favor infeasible nodes, whereas full-vocabulary models retain both feasibility and predictive accuracy."
 }

@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.15204",
     "context": "Title: Joint Selection of Cross-Section Averages and Predictors in Factor-Augmented Forecasts\nAbstract: arXiv:2612.15204v1 Announce Type: new  Abstract: We develop the Information Criteria, which consistently select estimated factors used in factor-augmented forecasts. Instead of extracting factors by principal components, we use cross-sectional averages to proxy them, which is a natural choice in large macroeconomic databases. Data driven selection is important because practitioners typically face too large a number of factor proxies, which does not guarantee improvements in forecast accuracy. Also, factor-augmented forecasts usually treat the baseline observed variables as known, which is unrealistic in practice. We introduce uncertainty around this set of variables so that our criteria conduct a consistent joint selection by properly taking factor approximation error into account and demonstrate gains in forecasting accuracy in practice.",
     "path": "papers/26/12/2612.15204.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 972,
+    "translated_title": "因子增广预测中截面均值与预测变量的联合选择",
+    "translated_abstract": "我们开发了信息准则，能够一致地选择用于因子增广预测的估计因子。与通过主成分方法提取因子不同，我们使用截面均值来代理因子，这在大型宏观经济数据库中是一种自然的选择。数据驱动的选择至关重要，因为从业者通常面临数量过多的因子代理变量，而这并不能保证预测精度的提升。此外，因子增广预测通常将基准观测变量视为已知，这在实际应用中并不现实。我们围绕这组变量引入了不确定性，使得我们的准则能够通过适当考虑因子近似误差来进行一致性的联合选择，并在实践中展示了预测精度的提升。",
+    "tldr": "该论文提出了新的信息准则，以截面均值作为因子代理变量，并同时考虑因子近似误差和基准变量的不确定性，实现了因子增广预测中因子与预测变量的一致性联合选择，从而提升了预测精度。",
+    "en_tdlr": "This paper develops information criteria that jointly and consistently select cross-sectional average factor proxies and predictors in factor-augmented forecasts by accounting for factor approximation error and uncertainty in baseline variables, demonstrating improved forecasting accuracy."
 }

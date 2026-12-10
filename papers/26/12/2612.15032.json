@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.15032",
     "context": "Title: Heterogeneous Dose-Response Surface Estimation via Blockwise Decomposition under Limited Overlap\nAbstract: arXiv:2612.15032v1 Announce Type: new  Abstract: Estimating heterogeneous treatment effects under multiple continuous treatments is challenging but important across domains. Under multiple continuous treatments, the target estimand is the heterogeneous dose-response surface (HDRS), a high-dimensional causal surface over the joint treatment space. Existing methods mainly aim at improving estimation accuracy while still relying on sufficient overlap over the full treatment space. However, under limited overlap, learning the HDRS is difficult not only because estimating a high-dimensional surface is statistically challenging, but also because the corresponding parts of the surface are not identifiable from observational data. To address this, we propose a structured solution based on blockwise projected causal surfaces defined on low-dimensional treatment subsets. These projected surfaces induce an exact decomposition of the global HDRS. By imposing a structural prior on the active treatm",
     "path": "papers/26/12/2612.15032.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1463,
+    "translated_title": "有限重叠下基于分块分解的异质剂量-反应曲面估计",
+    "translated_abstract": "在多个连续处理下估计异质性处理效应具有挑战性，但在各个领域中都十分重要。在多个连续处理下，目标估计量是异质剂量-反应曲面（HDRS），即定义在联合处理空间上的高维因果曲面。现有方法主要致力于提高估计精度，但仍然依赖于整个处理空间上的充分重叠。然而，在有限重叠条件下，学习HDRS之所以困难，不仅是因为估计高维曲面在统计上具有挑战性，还因为曲面的相应部分无法从观测数据中识别出来。为解决这一问题，我们提出了一种结构化的解决方案，该方案基于定义在低维处理子集上的分块投影因果曲面。这些投影曲面实现了对全局HDRS的精确分解。通过对活跃处理施加结构先验……",
+    "tldr": "本文提出基于低维处理子集的分块投影因果曲面方法，实现对全局异质剂量-反应曲面的精确分解，从而克服有限重叠下高维曲面估计困难与部分区域不可识别的问题。",
+    "en_tdlr": "This paper proposes blockwise projected causal surfaces defined on low-dimensional treatment subsets, which induce an exact decomposition of the global heterogeneous dose-response surface, enabling estimation under limited overlap where the high-dimensional surface is statistically challenging and partially unidentifiable."
 }

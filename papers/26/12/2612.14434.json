@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.14434",
     "context": "Title: SATO: A Scheduling Harness for Turning SOPs into Single-Worker Work Orders\nAbstract: arXiv:2612.14434v1 Announce Type: new  Abstract: Standard operating procedures (SOPs) describe individual processes, but assigning work across batches requires decisions about when a worker can switch tasks and where each batch can safely pause. In this work, we developed SOPs through AI To Orders (SATO), a scheduling harness for general-purpose large language models that assigns one worker's setup phase across batches. From reviewed SOP nodes and requested batch counts, the harness identifies shift options that preserve a feasible continuation, then translates model selections into batch-specific work orders. Using solid-state fermentation setup as an example, we scheduled eleven batches comprising 241 node instances and 37 h 40 min of hands-on labor. Under an eight-hour shift limit, an approved overnight pause reduced the schedule from six shifts to five. Finishing before the weekend also shortened the window over which setup electricity is attributed, re-distributing the same contin",
     "path": "papers/26/12/2612.14434.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1291,
+    "translated_title": "SATO：将标准作业程序转化为单人工作单的调度框架",
+    "translated_abstract": "标准作业程序（SOP）描述的是单个流程，但在多个批次之间分配工作时，需要决策工人何时可以切换任务，以及每个批次可以在哪里安全暂停。在这项工作中，我们开发了\"SOPs through AI To Orders\"（SATO），这是一个面向通用大语言模型的调度框架，用于在多个批次间分配单个工人的准备阶段工作。该框架根据审核过的SOP节点和请求的批次数量，识别出能够保持可行延续的班次选项，然后将模型的选择转化为针对各批次的具体工作单。以固态发酵准备为例，我们调度了十一个批次，包含241个节点实例和37小时40分钟的动手劳动。在八小时班次限制下，经批准的过夜暂停将排程从六个班次减少到五个班次。在周末前完成还缩短了准备用电的分摊时间窗口，重新分配了相同的持续……（原文摘要在此处截断）",
+    "tldr": "SATO是一个利用通用大语言模型将标准作业程序转化为单人工作单的调度框架，能在八小时班次限制下智能安排批次间的任务切换与安全暂停点，将固态发酵准备的排程从六个班次优化压缩到五个。",
+    "en_tdlr": "SATO is a scheduling harness that leverages general-purpose large language models to turn SOPs into single-worker work orders, intelligently arranging task switches and safe pause points across batches under an eight-hour shift limit, compressing the solid-state fermentation setup schedule from six shifts to five."
 }

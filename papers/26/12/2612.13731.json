@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.13731",
     "context": "Title: Super-P is the algorithmic complexity class of large language model training\nAbstract: arXiv:2612.13731v1 Announce Type: cross  Abstract: Complexity theory measures how the cost of a fixed program grows with the length of its input. Training a large language model breaks that frame. The task description stays fixed; the program grows instead. Parameters rise from 10^8 to 10^12, and each is updated trillions of times. An NP-hard objective becomes reliably solvable along the way. No existing class states this, because no machine model treats program size as a resource.   We add that resource. A scale-indexed Turing machine has a uniform generator emitting a machine of declared size P, and a fixed local rule that updates it T times. Classical machines are the slice on which P is held constant. Within this model we define Super-P. It classifies algorithms, not problems. A process is in Super-P if its objective is NP-hard, its update rule costs polynomial time, and it has a critical scale below which it fails and above which it succeeds.   We prove that exact-fit training of ",
     "path": "papers/26/12/2612.13731.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1410,
+    "translated_title": "Super-P 是大型语言模型训练的算法复杂度类",
+    "translated_abstract": "复杂度理论衡量的是固定程序的成本如何随输入长度的增长而变化。训练大型语言模型打破了这一框架：任务描述保持不变，增长的反而是程序本身。参数规模从10^8上升到10^12，每个参数被更新数万亿次，在此过程中一个NP难的目标函数变得可以被可靠求解。现有的复杂度类都无法描述这一现象，因为没有任何机器模型将程序规模视为一种计算资源。我们补充了这一资源：尺度索引图灵机拥有一个统一生成器，可生成声明规模为P的机器，并用固定的局部规则对其进行T次更新；经典机器正是该模型中P保持不变的切片。在这一模型内，我们定义了Super-P。它分类的是算法而非问题：如果一个过程的目标函数是NP难的，其更新规则的成本为多项式时间，并且存在一个临界尺度——低于该尺度时失败、高于该尺度时成功——那么该过程属于Super-P。我们证明了……的精确拟合训练（摘要在此处截断）。",
+    "tldr": "该论文提出将程序规模作为新的计算资源，引入“尺度索引图灵机”模型并定义了Super-P复杂度类，用以刻画大型语言模型训练中NP难目标函数在参数规模超过临界尺度后变得可靠可解的独特现象。",
+    "en_tdlr": "This paper introduces scale-indexed Turing machines that treat program size as a computational resource and defines the Super-P complexity class, characterizing LLM training as a process whose NP-hard objective becomes reliably solvable once parameters exceed a critical scale."
 }

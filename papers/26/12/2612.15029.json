@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.15029",
     "context": "Title: One Point of View: Evaluative Homogenization of Pictorial Space in Vision-Language Models\nAbstract: arXiv:2612.15029v1 Announce Type: cross  Abstract: Cultural homogenization in AI concerns not only what models generate, but also the standards by which they evaluate cultural expressions. We present, to our knowledge, the first controlled study of this problem in pictorial space, where traditions have developed distinct conventions for representing depth. We introduce PictoSpace, the first dataset to label artworks by projection independently of cultural tradition (308 works), which allows matched pairs, rendering interventions and geometric controls to disentangle projection, rendering and cultural origin. Across nine open-weight and proprietary vision-language models (VLMs), Western works are judged more spatially accurate in 85% of responses even when both use linear perspective. The preference follows rendering rather than geometry: removing rendering reverses it for Japanese linear prints (89% -> 45%), and East Asian works painted in a European realist manner are preferred far mo",
     "path": "papers/26/12/2612.15029.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1317,
+    "translated_title": "单一视角：视觉语言模型中绘画空间的评价同质化",
+    "translated_abstract": "人工智能中的文化同质化不仅涉及模型生成的内容，还涉及模型评价文化表达时所采用的标准。据我们所知，我们首次在绘画空间中对这一问题进行了受控研究——在绘画空间中，不同艺术传统发展出了各自独特的深度表现惯例。我们推出了PictoSpace，这是首个独立于文化传统、按投影方式对艺术品进行标注的数据集（308件作品），它使得匹配对比较、渲染干预和几何控制成为可能，从而能够将投影、渲染与文化来源三个因素分离开来。在九个开源与专有的视觉语言模型（VLM）中，西方作品在85%的回答中被判定为空间上更准确，即使两者都使用线性透视法也是如此。这种偏好跟随的是渲染方式而非几何结构：移除渲染后，对日本线性版画的偏好发生逆转（89%降至45%），而以欧洲现实主义风格绘制的东亚作品则受到明显更多的偏好……",
+    "tldr": "该研究首次发现视觉语言模型在评价绘画空间准确性时存在评价同质化：模型系统性偏好西方渲染风格而非几何投影本身，即使作品同样采用线性透视法。",
+    "en_tdlr": "Vision-language models systematically judge Western-rendered artworks as more spatially accurate regardless of geometric projection, revealing an evaluative cultural homogenization in how AI assesses pictorial space."
 }

@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.14393",
     "context": "Title: Adaptive Policy Orchestration Across Temporal Boundaries in BVR Air-Combat Simulation\nAbstract: arXiv:2612.14393v1 Announce Type: new  Abstract: Adaptive control in multi-agent domains faces a fundamental design choice: whether to switch policies mid-episode for rapid tactical responsiveness, or between episodes in a repeated match once full-trajectory evidence is available. Switching mid-episode is notoriously brittle when candidate policies maintain private temporal state and early sensor histories remain ambiguous. We present a paired study of both temporal boundaries in a partially observed beyond-visual-range (BVR) air-combat simulator, where engagements couple radar tracking, missile employment, and defensive maneuvering. For within-episode adaptation, we distill learned and scripted policies into timed hierarchical finite-state machines (T-HFSMs) bound by an explicit shared state contract, enabling state-preserving handoffs governed by a causal sequence router and an out-of-distribution (OOD) uncertainty gate. For cross-episode adaptation, we pair episode-level Bayesian op",
     "path": "papers/26/12/2612.14393.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1413,
+    "translated_title": "超视距空战仿真中跨时间边界的自适应策略编排",
+    "translated_abstract": "多智能体领域中的自适应控制面临一个根本性的设计选择：是选择在回合中途切换策略以获得快速的战术响应能力，还是在重复对抗的回合之间、待完整轨迹证据可用后再进行切换。当候选策略维护各自的私有时间状态且早期传感器历史仍不明确时，回合中途切换往往非常脆弱。我们在一个部分可观测的超视距（BVR）空战仿真器中对这两种时间边界进行了配对研究，其中的交战耦合了雷达跟踪、导弹使用和防御机动。对于回合内自适应，我们将学习得到的策略和脚本策略蒸馏为受显式共享状态契约约束的定时分层有限状态机（T-HFSM），从而实现由因果序列路由器和分布外（OOD）不确定性门控管理的、保持状态的策略交接。对于回合间自适应，我们将回合级的贝叶斯方法……",
+    "tldr": "本文在部分可观测的超视距空战仿真器中对回合内与回合间两种时间边界的自适应策略切换进行了配对研究，通过定时分层有限状态机（T-HFSM）与显式共享状态契约实现回合内保持状态的策略交接，并采用贝叶斯方法实现回合间策略适配。",
+    "en_tdlr": "This paper presents a paired study of adaptive policy switching at both temporal boundaries (within-episode and cross-episode) in partially observed BVR air-combat simulation, using timed hierarchical finite-state machines bound by a shared state contract for state-preserving mid-episode handoffs and Bayesian operators for cross-episode adaptation."
 }

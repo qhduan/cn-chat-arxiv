@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2607.08495",
     "context": "Title: The Context Access Divide: Interaction-Level Architecture as a Complementary Dimension of Agentic Inequality\nAbstract: arXiv:2607.08495v2 Announce Type: replace-cross  Abstract: Sharp et al. (2025) introduce \"agentic inequality\" as a framework for analyzing disparities in access to AI agents across three dimensions: availability, quality, and quantity. These person- and organization-level dimensions characterize who can access agents and at what capability, but do not address a structurally important divide operating at a finer level: the individual interaction. Two users with nominally equivalent agent access may experience qualitatively different AI utility depending on whether the system can autonomously retrieve context from the user's knowledge corpus (Dynamic Context Retrieval) or requires the user to manually identify and attach relevant documents at each query (Manual Attachment). We term this the Context Access Divide (CAD). For knowledge-intensive workers whose intellectual capital spans tens of thousands of files, the CAD constitutes a qualitative threshold in AI usefulness: below it, the co",
     "path": "papers/26/07/2607.08495.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1903,
+    "translated_title": "上下文访问鸿沟：交互层面的架构作为智能体不平等的补充维度",
+    "translated_abstract": "Sharp等人（2025）提出了“智能体不平等”这一框架，用于从可用性、质量和数量三个维度分析人们在获取AI智能体方面的差异。这些个人和组织层面的维度刻画了谁能访问智能体以及以何种能力访问，但并未涉及一个在更细粒度层面运作、具有结构性重要意义的鸿沟：个体交互。两名名义上拥有同等智能体访问权限的用户，可能体验到质量截然不同的AI效用，这取决于系统能够自主地从用户的知识库中检索上下文（动态上下文检索），还是需要用户在每次查询时手动识别并附加相关文档（手动附加）。我们将这一现象称为“上下文访问鸿沟”（Context Access Divide，CAD）。对于其智力资本分布于数万个文件的知识密集型工作者而言，CAD构成了AI实用性的一个定性门槛：低于该门槛，……（原文摘要在此处截断）",
+    "tldr": "本文提出“上下文访问鸿沟”（CAD）这一新概念，指出除可用性、质量和数量之外，智能体能否自主检索用户知识库上下文（而非要求用户手动附加文档）这一交互层面的架构差异，构成了智能体不平等的补充维度，并对知识密集型工作者的AI实用性形成定性门槛。",
+    "en_tdlr": "This paper proposes the \"Context Access Divide\" (CAD), a complementary dimension of agentic inequality operating at the interaction level: whether an AI agent can autonomously retrieve context from a user's knowledge corpus versus requiring manual document attachment yields qualitatively different AI utility, forming a critical threshold for knowledge-intensive workers."
 }

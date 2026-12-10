@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.14349",
     "context": "Title: Sharp Nonexistence Threshold and Constant-Surplus Lifting for Pairwise Maximin Share\nAbstract: arXiv:2612.14349v1 Announce Type: cross  Abstract: Pairwise maximin share (PMMS) requires each agent to value her bundle at least as much as the best value she can guarantee on the less valuable side of a bipartition of her bundle with any rival's. For normalised monotone, submodular and weighted-coverage valuations ($n\\ge2$) the exact threshold is $m^\\star(n)=n+2$: singleton drafting gives PMMS for $m\\le n+1$, whereas balanced pair cuts break it for strictly monotone coverage at every $m\\ge n+2$, separating coverage from additivity. Positive powers drop the normalised monotone infimum from $1$ to $0$ at $m=n+2$, attained by a weakly monotone profile at $n=2, m\\ge4$ yet unattained even weakly at $n\\ge3, m=n+2$. For strictly positive additive valuations ($n\\ge3$), cloning yields $m^\\star_{\\mathcal{V}_{\\mathrm{add}}^{>0}}(n)\\le n+6$, while a full-rank family with distinct strict rankings keeps a uniform barrier below $1$ for all $n\\ge3, m\\ge n+6$. Our cut guard $c_0^{(n_0)}\\le\\theta$ lif",
     "path": "papers/26/12/2612.14349.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 3114,
+    "translated_title": "成对最大最小份额的精确不存在阈值与常数盈余提升",
+    "translated_abstract": "成对最大最小份额要求每位智能体对自己所得物品束的估值，不低于她在将自身物品束与任一对手的物品束合并进行二划分时，能在价值较低一侧所保证获得的最优价值。对于归一化的单调、次模及加权覆盖估值，精确阈值为 m*(n)=n+2：当 m≤n+1 时，单例挑选方法即可保证 PMMS；而当 m≥n+2 时，平衡对分割会在严格单调覆盖估值下破坏 PMMS，从而将覆盖估值与可加估值区分开来。正幂次估值使归一化单调估值下 PMMS 保证值的下确界在 m=n+2 处从 1 骤降为 0：该下界在 n=2、m≥4 时可由某个弱单调估值实例达到，但在 n≥3、m=n+2 时即使放宽到弱单调估值也无法达到。对于严格正的可加估值（n≥3），克隆技术给出上界 m*_{严格正可加}(n)≤n+6；与此同时，一个具有互不相同严格排序的满秩估值族在所有 n≥3、m≥n+6 的情形下均保持一致低于 1 的障碍。我们提出的割保障条件 c_0^(n_0)≤θ 提升……（原文摘要至此截断）",
+    "tldr": "该论文精确刻画了成对最大最小份额（PMMS）的不存在阈值——归一化单调、次模与加权覆盖估值为 m=n+2、严格正可加估值不超过 n+6——并通过克隆与“割保障”技术实现常数盈余的提升。",
+    "en_tdlr": "This paper sharply pins down the nonexistence thresholds for pairwise maximin share (m=n+2 for normalized monotone, submodular and weighted-coverage valuations, and at most n+6 for strictly positive additive valuations) and develops constant-surplus lifting via cloning and cut guards."
 }

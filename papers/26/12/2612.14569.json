@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.14569",
     "context": "Title: Dynamic Discriminative Residual Experts for Continual Adversarial Defense\nAbstract: arXiv:2612.14569v1 Announce Type: new  Abstract: Adversarial robustness in continual learning remains a challenging problem because new attack distributions arrive sequentially, previous adversarial data are typically unavailable, and test-time attack identities are unknown. Existing adversarial defense methods often assume a fixed threat model or require joint access to multiple attack domains, making them insufficient for continual adversarial defense. In this paper, we propose the Dynamic Discriminative Residual Expert (DDRE) framework, a parameter-efficient mixture-of-experts approach for continual adversarial defense. The key idea is to optimize the base expert to capture stable clean representations at the early stage of training and incrementally creates new experts as residual adaptation components to model adversarial domains. To encourage different experts to capture discriminative and non-redundant perturbation-induced representations, we introduce Multi-Expert Co-Decoupling",
     "path": "papers/26/12/2612.14569.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1078,
+    "translated_title": "面向持续对抗防御的动态判别残差专家",
+    "translated_abstract": "持续学习中的对抗鲁棒性仍然是一个具有挑战性的问题，因为新的攻击分布会依次到来、先前的对抗数据通常不可用，且测试时的攻击身份是未知的。现有的对抗防御方法通常假设固定的威胁模型，或需要联合访问多个攻击域，这使它们不足以应对持续对抗防御。在本文中，我们提出了动态判别残差专家（DDRE）框架，这是一种参数高效的混合专家方法，用于持续对抗防御。其核心思想是在训练早期优化基础专家以捕获稳定的干净表示，并增量地创建新专家作为残差适应组件来建模对抗域。为了促使不同专家捕获具有判别性且非冗余的扰动诱导表示，我们引入了多专家协同解耦",
+    "tldr": "提出动态判别残差专家（DDRE）框架，通过基础专家捕获稳定的干净表示并增量创建残差专家来建模对抗域，实现参数高效的持续对抗防御。",
+    "en_tdlr": "Proposes the Dynamic Discriminative Residual Expert (DDRE) framework, which captures stable clean representations with a base expert and incrementally creates residual experts to model adversarial domains, achieving parameter-efficient continual adversarial defense."
 }

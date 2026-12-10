@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.15334",
     "context": "Title: Level-Dependent Disappointment Preferences\nAbstract: arXiv:2612.15334v1 Announce Type: new  Abstract: We axiomatize preferences over monetary lotteries in which the relative weight on utility shortfalls can vary with the certainty equivalent. A substitution axiom aligns the local indices supplied by betweenness on a common Bernoulli scale. Binary choices identify the unique normalized Bernoulli index and the best-prize probability in the best-worst lottery that matches each sure payoff. We characterize increasing and decreasing disappointment sensitivity and show that Gul's Weak Independence holds exactly when sensitivity is constant. A bonus-plan example shows how raising a common payout can reverse the ranking at a fixed probability of disappointment, with the same branches classified as shortfalls.",
     "path": "papers/26/12/2612.15334.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1046,
+    "translated_title": "水平依赖的失望偏好",
+    "translated_abstract": "我们对货币彩票上的偏好进行了公理化刻画，其中效用缺口的相对权重可以随确定性等价而变化。一个替换公理将由中值性提供的局部指数统一到一个共同的伯努利尺度上。二元选择识别出唯一的规范化伯努利指数，以及与每个确定收益相匹配的最好-最差彩票中最高奖的概率。我们刻画了递增和递减的失望敏感性，并证明Gul的弱独立性恰好当敏感性为常数时成立。一个奖金计划的例子表明，在固定的失望概率下，提高共同支付可能会逆转排序，且相同的分支被归类为效用缺口。",
+    "tldr": "本文公理化刻画了失望权重随确定性等价水平变化的货币彩票偏好，证明Gul的弱独立性当且仅当失望敏感性为常数时成立，并通过奖金计划例子展示了在固定失望概率下提高共同支付如何逆转偏好排序。",
+    "en_tdlr": "This paper axiomatizes preferences over monetary lotteries in which disappointment weight varies with the certainty equivalent, showing Gul's Weak Independence holds exactly when disappointment sensitivity is constant."
 }

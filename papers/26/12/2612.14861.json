@@ -4,9 +4,8 @@
     "link": "https://arxiv.org/abs/2612.14861",
     "context": "Title: SpreadRAG: Evidence Spread as a Difficulty Axis for Multi-Evidence Retrieval\nAbstract: arXiv:2612.14861v1 Announce Type: new  Abstract: Multi-hop retrieval-augmented generation requires retrieving complementary passages within a limited top-K budget. A single-vector dense retriever ranks all passages from one query direction, even when the required evidence lies far apart in embedding space. We quantify this dispersion using evidence spread, the minimum angular radius of a spherical cap enclosing the gold-passage embeddings for a given encoder. Across existing multi-hop benchmarks and dense retrievers, Recall@K generally declines as spread increases. However, existing benchmarks sparsely cover high-spread cases and unevenly represent spread levels. We therefore introduce SpreadRAG, a Wikipedia-based stress test with 31,089 audited queries and broad spread variation within each evidence count. Experiments across retrievers, corpus scales, and retrieval interventions show that performance degrades systematically along this axis, with dense single-vector retrievers particul",
     "path": "papers/26/12/2612.14861.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1306,
+    "translated_title": "SpreadRAG：证据散布作为多证据检索的难度轴",
+    "translated_abstract": "多跳检索增强生成需要在有限的 top-K 预算内检索出互补的段落。单向量稠密检索器从单一的查询方向对所有段落进行排序，即使所需的证据在嵌入空间中相距甚远也是如此。我们使用“证据散布”来量化这种分散程度，即对于给定编码器而言，能够包住所⾦标准段落嵌入的球冠的最小角半径。在现有的多跳基准测试和稠密检索器上，随着散布的增大，Recall@K 通常会下降。然而，现有基准对高散布情形的覆盖较为稀疏，且对散布水平的表示不均衡。因此，我们提出了 SpreadRAG，一个基于 Wikipedia 的压力测试基准，包含 31,089 条经过审核的查询，并在每个证据数量内具有广泛的散布变化。跨检索器、语料库规模和检索干预的实验表明，检索性能沿该难度轴系统性下降，其中稠密单向量检索器的表现尤为明显。",
+    "tldr": "该论文提出用“证据散布”（金标准证据在嵌入空间中的分散程度）作为衡量多证据检索难度的轴，并构建了包含 31,089 条审核查询的 Wikipedia 压力测试基准 SpreadRAG，实验证明检索性能随散布增大而系统性下降，单向量稠密检索器受影响尤为严重。"
 }

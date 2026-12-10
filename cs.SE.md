@@ -2,43 +2,59 @@
 
 | Ref | Title | Summary |
 | --- | --- | --- |
-| [^1] | [Diffo: Differential Auditing of Formalizations of Code](https://arxiv.org/abs/2612.15219) | 该论文提出了形式化验证中的“定理迁移问题”，给出已证明定理可排除模型与原程序差异的三个条件及五种证明与缺陷共存的原因，并揭示绝大多数公开 Lean 形式化仓库缺乏验证迁移的证据。 |
-| [^2] | [A Human in the Loop LLM Expert Pipeline for Formulating Operations Research Problems](https://arxiv.org/abs/2612.14832) | 该论文提出了一种人机协同的LLM-专家混合流水线，通过五个阶段和基于错误分类的显式交接规则，将人类时间作为给定精度下需最小化的量，使运筹学建模中准确性与人力成本之间的权衡首次变得可量化衡量。 |
-| [^3] | [The Shelf Life of LLM Findings](https://arxiv.org/abs/2612.14811) | 本研究对来自八家开发商的20个LLM模型的50项已发表实证发现进行了纵向重新评估，发现其中44%的结论已失效、34%已减弱，揭示了LLM实证研究结论会随模型快速迭代而过时的现象。 |
-| [^4] | [Preserving Developer Intent in AI-Assisted Software Engineering: A Vision and a Research Roadmap](https://arxiv.org/abs/2612.14807) | 该论文提出“意图工程”这一新学科，主张将开发者意图作为一等公民的可版本化制品加以持久化保存和管理，使AI智能体的计划、代码和行动能够持续依据意图进行验证，从而解决意图在会话结束后丢失的问题。 |
-| [^5] | [From Software Engineer to Vibe Coder: How LLMs are Redefining Computer Programming](https://arxiv.org/abs/2612.14747) | 本文提出多模态大语言模型编程代理引发了程序员角色的本质性转变，并建立了以认知科学为基础的认知软件工程框架，以应对氛围编程带来的安全性、可维护性与问责制等新挑战。 |
-| [^6] | [The EU Cyber Resilience Act and OEM-Based Smart Devices - Why Top-Level SBOMs Are Not Enough](https://arxiv.org/abs/2612.14705) | 在欧盟《网络弹性法案》下，以自有品牌销售OEM智能设备的企业承担全部制造商网络安全义务，但法律要求的最低SBOM覆盖范围不足以支持可靠的漏洞评估，为此本文提出两个互补的概念框架来刻画SBOM质量与产品特定的漏洞暴露。 |
-| [^7] | [Which Rules Govern Which Actions: Specification Modeling of Agent Skills](https://arxiv.org/abs/2612.14628) | 提出 Remit 规范建模方法，结合静态代码分析、LLM 与人工审查来建模智能体技能的声明规则及其适用范围，使 LLM 在 20 个真实技能包上的回答准确率从约 70% 提升到 86% 以上。 |
-| [^8] | [Automated Diagnosis and Repair of Failing Tests in Continuous Integration: A Production System](https://arxiv.org/abs/2612.14604) | 该论文提出了一个在生产持续集成环境中利用LLM代理自动诊断并修复失败端到端测试的系统，通过置信度评估和统计规则确认修复有效性，成功解决了流水线中220个不同的测试失败。 |
-| [^9] | [Mentaid OS: a declarative architecture for wearable embedded systems](https://arxiv.org/abs/2612.14534) | Mentaid OS提出了一种声明式嵌入式架构，研究人员只需三个配置文件即可描述实验并自动生成无需主机、可独立运行的Zephyr固件，从而免去了为每个可穿戴实验反复重写固件的负担，且扩展新传感器几乎不增加资源开销。 |
-| [^10] | [ProbeFuse: Probing-Guided Fusion of Functional Modules from Code Pre-Trained Models for Classification Tasks](https://arxiv.org/abs/2612.14450) | 提出ProbeFuse方法，通过探测引导的方式融合代码预训练模型中的词汇、句法和结构等功能模块，在代码分类任务上以更少的模块达到甚至超越完整模型的性能，同时降低部署时的硬件资源消耗。 |
-| [^11] | [Transformal: Towards Semantically Faithful Formal Repository Translation in the Wild](https://arxiv.org/abs/2612.14408) | 该论文提出了无需参考答案的基于反例的忠实性度量方法（CEF），并构建了由四阶段程序分析工具支持的 LLM 智能体 Transformal，用于检验形式化仓库在不同证明系统之间翻译的语义忠实性。 |
-| [^12] | [Four-Boundary Assurance for Authorization Compilation Across Data Platforms](https://arxiv.org/abs/2612.14398) | 该论文提出 4BAC 框架，通过在 Cedar 语义、可执行目标模型、运行中求值器以及随时间演化的已部署授权状态这四个边界上进行一致性验证，确保授权策略在跨平台编译翻译与部署权限漂移过程中语义保持不变。 |
-| [^13] | [Developing Baseline Training for Responsible AI-Assisted Coding at the HEP Software Foundation](https://arxiv.org/abs/2612.14090) | 本文介绍了高能物理软件基金会通过社区调查识别培训需求，为高能物理和核物理社区开发负责任AI辅助编程基础培训的持续努力。 |
-| [^14] | [JSIR: A Reversible Intermediate Representation for JavaScript Analysis and Transformation](https://arxiv.org/abs/2612.14022) | JSIR 是一种基于 MLIR 的可逆 JavaScript 中间表示，通过与 AST 近乎一一对应的映射，同时支持还原可读源代码和精确的数据流分析，解决了现有工具只能在两者之间取其一的矛盾。 |
-| [^15] | [MiniMax Code: Harness Engineering for Agent Efficiency](https://arxiv.org/abs/2612.13801) | 提出涵盖Token效率、注意力效率与杠杆效率三层面的“全系统效率”框架，据此构建的MiniMax Code以减少57%的token消耗达到与Claude Code相当的质量，站上帕累托前沿。 |
-| [^16] | [DBCooker: A Database Kernel-Specialized Coding Agent Harness](https://arxiv.org/abs/2612.13739) | DBCooker是一个专门面向数据库内核的编码智能体框架，通过内核依赖检查器和交互式合成规划器等核心功能，解决了通用LLM编码智能体难以应对庞大且高度耦合的数据库内核代码库、无法高效合成内置函数的问题。 |
-| [^17] | [SpecBench: Evaluating Coding Agents on Specification-Driven Repository Generation](https://arxiv.org/abs/2612.13254) | 提出SpecBench基准，通过五种编程语言的150个任务和16,597个测试用例，评估语言模型仅凭行为规范从空工作区从零生成完整软件仓库的能力。 |
-| [^18] | [From LLM Reasoning to Verified Behavior: Execution-Grounded Specification Induction for Compatibility Auditing](https://arxiv.org/abs/2612.12648) | SysAudit是一个LLM智能体框架，它通过基于实际执行来归纳规约并用探针验证每个候选差异，确保兼容性审计只报告真实可复现的行为分歧，从而避免LLM直接审计的误报。 |
-| [^19] | [Rosetta: Reinforcement Learning for Binary Decompilation via Differential Execution](https://arxiv.org/abs/2612.12500) | Rosetta 是一个通过四阶段强化学习训练的 LLM 反编译优化模型家族，其利用沙箱内结合差分模糊测试与内存安全检查的四门验证器进行奖励评分，能将反编译伪代码重写为行为一致、可读且不掩盖安全漏洞的 C 代码。 |
-| [^20] | [ADAGE: Automated Discovery of Auto-Bidding via Blueprint Graph Evolution with a Wiki Knowledge Base](https://arxiv.org/abs/2612.10949) | 该论文提出ADAGE，首次将LLM驱动的算法发现端到端应用于自动出价领域，以蓝图图（元设计与计算图的结合）作为演化候选在图层面进行修改，并利用维基知识库系统化组织与复用搜索经验，从而实现自动出价算法的自动化发现。 |
-| [^21] | [ReviewBench-M: Evaluating Repository-Level Maintainability Agents from Real Code Reviews](https://arxiv.org/abs/2612.07307) | 该论文提出了ReviewBench-M，首个基于真实GitHub代码评审构建的可维护性评估基准，通过让智能体在离线环境中完成解耦模块、简化逻辑等评审任务，并用多LLM评判与静态分析相结合的方式弥补现有基准只关注测试通过率而忽视代码可维护性的缺陷。 |
-| [^22] | [OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant](https://arxiv.org/abs/2612.04826) | 本文提出OverReach测量方法，发现即使MCP网关按照最小权限策略放行了工具调用，后端因解析关联对象仍可能导致“越权”，在四个真实后端上验证了该漏洞，例如在Gitea上读取到其他用户的私有议题。 |
-| [^23] | [Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance](https://arxiv.org/abs/2612.03493) | 该论文提出智能体控制即代码（ACaC），一种独立于实现的声明式治理契约，通过硬性策略、强制指令、可废止准则和事后义务四个原语统一分散的智能体运行规则，并从理论上证明了其覆盖性与安全性保证。 |
-| [^24] | [Freehand: The Bitter Lesson Comes to Agent Harnesses](https://arxiv.org/abs/2612.02442) | Freehand提出一种极简“放手”式智能体框架，只给模型一个shell、专属记忆和用量计量器，让模型自主决定其余一切，从而在五个领域的11项设置中全面超越各模型自带的框架，并同时实现更好、更省、更快。 |
-| [^25] | [Wait...what was I doing? A Case Analysis of How Compaction Methods Shape a Coding Agent's Continuity in Task and Metacognitive Stance](https://arxiv.org/abs/2611.38421) | 该论文提出以“压缩后智能体能否延续压缩前的任务方向与元认知立场”这一新视角来评估上下文压缩方法，并通过分叉会话、每组35次运行的控制实验证明，其设计的透明压缩方法（TC）相比默认模型摘要及其他方案能显著更好地保持编码智能体的任务连续性。 |
-| [^26] | [How Much Evidence Should a Coding Agent's Self-Correction Carry? Adaptive Dirichlet Evidence for Self-Distillation](https://arxiv.org/abs/2610.08514) | 该论文提出有效证据自蒸馏（EESD），利用Dirichlet后验将执行相关性与证据量分开建模，为编码智能体的自我纠正生成经不确定性惩罚的学习权重，在八个观测下相比固定质量方法显著降低了未来结果的NLL。 |
-| [^27] | [CASPER-Change-Aware Slice Prioritization for Efficient Regression Testing of LLM-based systems in software issue resolution domain](https://arxiv.org/abs/2608.00378) | 本文提出CASPER框架，利用切片大小受限的K-means聚类将回归实例聚合成行为相关的测试套件切片，并按变更感知方式对切片进行优先级排序，从而实现对基于LLM系统中提示级与模型级变更的高效回归测试。 |
-| [^28] | [VulAgentRL: Detecting Interprocedural Vulnerabilities via Agentic Reinforcement Learning over Code Property Graphs](https://arxiv.org/abs/2607.26656) | VulAgentRL让代码属性图在推理时提供跨过程上下文、在训练时精确验证证据引用，从而为智能体强化学习提供可靠的奖励，实现可靠的跨过程漏洞检测。 |
-| [^29] | [Enabling Performant and Flexible Model-Internal Observability for LLM Inference](https://arxiv.org/abs/2605.11093) | DMI-Lib通过Ring²的GPU-CPU内存抽象与可让位于服务流量的流水线数据通路，在不影响推理服务性能的前提下，实现了对LLM内部状态的广泛、灵活且可跨后端移植的可观测性。 |
-| [^30] | [MARGIN: Margin-Aware Regularized Geometry for Imbalanced Vulnerability Detection](https://arxiv.org/abs/2605.10240) | 该论文提出MARGIN框架，通过自适应边际度量学习和超球面原型建模来纠正数据不平衡在超球面表示空间中造成的几何畸变，从而提升软件漏洞检测的性能与决策边界稳定性。 |
-| [^31] | [Proxics: an efficient multiprogramming model for far memory accelerators](https://arxiv.org/abs/2604.18120) | Proxics提出了一种面向近数据处理（NDP）远内存加速器的新编程模型，通过远程进程和轻量级管道两个关键抽象与操作系统紧密集成，在批处理和图处理等工作负载中展现出显著优势。 |
-| [^32] | [Generative AI adoption in software engineering practice: An international survey](https://arxiv.org/abs/2512.23327) | 本研究通过对38个国家204名软件工程从业者的国际问卷调查，揭示了生成式AI工具已广泛融入软件工程日常活动（如代码实现、验证确认、个人辅助和维护），带来缩短开发周期、提升软件质量等收益，并系统分析了其采纳模式、面临的挑战、组织制度化及预期长期影响。 |
-| [^33] | [Decision Models for Selecting Architecture Patterns and Strategies in Quantum Software Systems](https://arxiv.org/abs/2507.11671) | 本文提出了用于在量子软件系统中选择合适架构模式与架构策略的决策模型，以应对量子-经典混合系统复杂设计带来的挑战。 |
+| [^1] | [Six Pitfalls in Measuring the Cost of Coding Agents: Evidence from a Cross-provider Study of Code Mode](https://arxiv.org/abs/2612.15434) | 这项预注册的跨供应商网关计量研究量化了衡量编码智能体成本的六大陷阱，发现忽略缓存核算的 token 计价会颠倒代码模式效应的符号，且代码模式的显著成本节省（DeepSeek -21.8%、gpt-6-luna -16.6%）仅在特定任务套件上可复现。 |
+| [^2] | [Diffo: Differential Auditing of Formalizations of Code](https://arxiv.org/abs/2612.15219) | 该论文提出了形式化验证中的“定理迁移问题”，给出已证明定理可排除模型与原程序差异的三个条件及五种证明与缺陷共存的原因，并揭示绝大多数公开 Lean 形式化仓库缺乏验证迁移的证据。 |
+| [^3] | [A Human in the Loop LLM Expert Pipeline for Formulating Operations Research Problems](https://arxiv.org/abs/2612.14832) | 该论文提出了一种人机协同的LLM-专家混合流水线，通过五个阶段和基于错误分类的显式交接规则，将人类时间作为给定精度下需最小化的量，使运筹学建模中准确性与人力成本之间的权衡首次变得可量化衡量。 |
+| [^4] | [The Shelf Life of LLM Findings](https://arxiv.org/abs/2612.14811) | 本研究对来自八家开发商的20个LLM模型的50项已发表实证发现进行了纵向重新评估，发现其中44%的结论已失效、34%已减弱，揭示了LLM实证研究结论会随模型快速迭代而过时的现象。 |
+| [^5] | [Preserving Developer Intent in AI-Assisted Software Engineering: A Vision and a Research Roadmap](https://arxiv.org/abs/2612.14807) | 该论文提出“意图工程”这一新学科，主张将开发者意图作为一等公民的可版本化制品加以持久化保存和管理，使AI智能体的计划、代码和行动能够持续依据意图进行验证，从而解决意图在会话结束后丢失的问题。 |
+| [^6] | [From Software Engineer to Vibe Coder: How LLMs are Redefining Computer Programming](https://arxiv.org/abs/2612.14747) | 本文提出多模态大语言模型编程代理引发了程序员角色的本质性转变，并建立了以认知科学为基础的认知软件工程框架，以应对氛围编程带来的安全性、可维护性与问责制等新挑战。 |
+| [^7] | [The EU Cyber Resilience Act and OEM-Based Smart Devices - Why Top-Level SBOMs Are Not Enough](https://arxiv.org/abs/2612.14705) | 在欧盟《网络弹性法案》下，以自有品牌销售OEM智能设备的企业承担全部制造商网络安全义务，但法律要求的最低SBOM覆盖范围不足以支持可靠的漏洞评估，为此本文提出两个互补的概念框架来刻画SBOM质量与产品特定的漏洞暴露。 |
+| [^8] | [Which Rules Govern Which Actions: Specification Modeling of Agent Skills](https://arxiv.org/abs/2612.14628) | 提出 Remit 规范建模方法，结合静态代码分析、LLM 与人工审查来建模智能体技能的声明规则及其适用范围，使 LLM 在 20 个真实技能包上的回答准确率从约 70% 提升到 86% 以上。 |
+| [^9] | [Automated Diagnosis and Repair of Failing Tests in Continuous Integration: A Production System](https://arxiv.org/abs/2612.14604) | 该论文提出了一个在生产持续集成环境中利用LLM代理自动诊断并修复失败端到端测试的系统，通过置信度评估和统计规则确认修复有效性，成功解决了流水线中220个不同的测试失败。 |
+| [^10] | [Mentaid OS: a declarative architecture for wearable embedded systems](https://arxiv.org/abs/2612.14534) | Mentaid OS提出了一种声明式嵌入式架构，研究人员只需三个配置文件即可描述实验并自动生成无需主机、可独立运行的Zephyr固件，从而免去了为每个可穿戴实验反复重写固件的负担，且扩展新传感器几乎不增加资源开销。 |
+| [^11] | [ProbeFuse: Probing-Guided Fusion of Functional Modules from Code Pre-Trained Models for Classification Tasks](https://arxiv.org/abs/2612.14450) | 提出ProbeFuse方法，通过探测引导的方式融合代码预训练模型中的词汇、句法和结构等功能模块，在代码分类任务上以更少的模块达到甚至超越完整模型的性能，同时降低部署时的硬件资源消耗。 |
+| [^12] | [Transformal: Towards Semantically Faithful Formal Repository Translation in the Wild](https://arxiv.org/abs/2612.14408) | 该论文提出了无需参考答案的基于反例的忠实性度量方法（CEF），并构建了由四阶段程序分析工具支持的 LLM 智能体 Transformal，用于检验形式化仓库在不同证明系统之间翻译的语义忠实性。 |
+| [^13] | [Four-Boundary Assurance for Authorization Compilation Across Data Platforms](https://arxiv.org/abs/2612.14398) | 该论文提出 4BAC 框架，通过在 Cedar 语义、可执行目标模型、运行中求值器以及随时间演化的已部署授权状态这四个边界上进行一致性验证，确保授权策略在跨平台编译翻译与部署权限漂移过程中语义保持不变。 |
+| [^14] | [Developing Baseline Training for Responsible AI-Assisted Coding at the HEP Software Foundation](https://arxiv.org/abs/2612.14090) | 本文介绍了高能物理软件基金会通过社区调查识别培训需求，为高能物理和核物理社区开发负责任AI辅助编程基础培训的持续努力。 |
+| [^15] | [Mutation Testing and Fuzzing at Scale: Growing the WebGPU Conformance Test Suite](https://arxiv.org/abs/2612.14035) | 本文提出将模糊测试与变异测试相结合的方法，通过向Mesa着色器编译器注入故障并采用“仅检查低覆盖变异体存活情况”的策略大幅降低计算成本，从而系统性地发现并填补WebGPU一致性测试套件中着色器测试的覆盖空白。 |
+| [^16] | [JSIR: A Reversible Intermediate Representation for JavaScript Analysis and Transformation](https://arxiv.org/abs/2612.14022) | JSIR 是一种基于 MLIR 的可逆 JavaScript 中间表示，通过与 AST 近乎一一对应的映射，同时支持还原可读源代码和精确的数据流分析，解决了现有工具只能在两者之间取其一的矛盾。 |
+| [^17] | [MiniMax Code: Harness Engineering for Agent Efficiency](https://arxiv.org/abs/2612.13801) | 提出涵盖Token效率、注意力效率与杠杆效率三层面的“全系统效率”框架，据此构建的MiniMax Code以减少57%的token消耗达到与Claude Code相当的质量，站上帕累托前沿。 |
+| [^18] | [DBCooker: A Database Kernel-Specialized Coding Agent Harness](https://arxiv.org/abs/2612.13739) | DBCooker是一个专门面向数据库内核的编码智能体框架，通过内核依赖检查器和交互式合成规划器等核心功能，解决了通用LLM编码智能体难以应对庞大且高度耦合的数据库内核代码库、无法高效合成内置函数的问题。 |
+| [^19] | [SpecBench: Evaluating Coding Agents on Specification-Driven Repository Generation](https://arxiv.org/abs/2612.13254) | 提出SpecBench基准，通过五种编程语言的150个任务和16,597个测试用例，评估语言模型仅凭行为规范从空工作区从零生成完整软件仓库的能力。 |
+| [^20] | [From LLM Reasoning to Verified Behavior: Execution-Grounded Specification Induction for Compatibility Auditing](https://arxiv.org/abs/2612.12648) | SysAudit是一个LLM智能体框架，它通过基于实际执行来归纳规约并用探针验证每个候选差异，确保兼容性审计只报告真实可复现的行为分歧，从而避免LLM直接审计的误报。 |
+| [^21] | [Rosetta: Reinforcement Learning for Binary Decompilation via Differential Execution](https://arxiv.org/abs/2612.12500) | Rosetta 是一个通过四阶段强化学习训练的 LLM 反编译优化模型家族，其利用沙箱内结合差分模糊测试与内存安全检查的四门验证器进行奖励评分，能将反编译伪代码重写为行为一致、可读且不掩盖安全漏洞的 C 代码。 |
+| [^22] | [ADAGE: Automated Discovery of Auto-Bidding via Blueprint Graph Evolution with a Wiki Knowledge Base](https://arxiv.org/abs/2612.10949) | 该论文提出ADAGE，首次将LLM驱动的算法发现端到端应用于自动出价领域，以蓝图图（元设计与计算图的结合）作为演化候选在图层面进行修改，并利用维基知识库系统化组织与复用搜索经验，从而实现自动出价算法的自动化发现。 |
+| [^23] | [ReviewBench-M: Evaluating Repository-Level Maintainability Agents from Real Code Reviews](https://arxiv.org/abs/2612.07307) | 该论文提出了ReviewBench-M，首个基于真实GitHub代码评审构建的可维护性评估基准，通过让智能体在离线环境中完成解耦模块、简化逻辑等评审任务，并用多LLM评判与静态分析相结合的方式弥补现有基准只关注测试通过率而忽视代码可维护性的缺陷。 |
+| [^24] | [OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant](https://arxiv.org/abs/2612.04826) | 本文提出OverReach测量方法，发现即使MCP网关按照最小权限策略放行了工具调用，后端因解析关联对象仍可能导致“越权”，在四个真实后端上验证了该漏洞，例如在Gitea上读取到其他用户的私有议题。 |
+| [^25] | [Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance](https://arxiv.org/abs/2612.03493) | 该论文提出智能体控制即代码（ACaC），一种独立于实现的声明式治理契约，通过硬性策略、强制指令、可废止准则和事后义务四个原语统一分散的智能体运行规则，并从理论上证明了其覆盖性与安全性保证。 |
+| [^26] | [Freehand: The Bitter Lesson Comes to Agent Harnesses](https://arxiv.org/abs/2612.02442) | Freehand提出一种极简“放手”式智能体框架，只给模型一个shell、专属记忆和用量计量器，让模型自主决定其余一切，从而在五个领域的11项设置中全面超越各模型自带的框架，并同时实现更好、更省、更快。 |
+| [^27] | [Wait...what was I doing? A Case Analysis of How Compaction Methods Shape a Coding Agent's Continuity in Task and Metacognitive Stance](https://arxiv.org/abs/2611.38421) | 该论文提出以“压缩后智能体能否延续压缩前的任务方向与元认知立场”这一新视角来评估上下文压缩方法，并通过分叉会话、每组35次运行的控制实验证明，其设计的透明压缩方法（TC）相比默认模型摘要及其他方案能显著更好地保持编码智能体的任务连续性。 |
+| [^28] | [How Much Evidence Should a Coding Agent's Self-Correction Carry? Adaptive Dirichlet Evidence for Self-Distillation](https://arxiv.org/abs/2610.08514) | 该论文提出有效证据自蒸馏（EESD），利用Dirichlet后验将执行相关性与证据量分开建模，为编码智能体的自我纠正生成经不确定性惩罚的学习权重，在八个观测下相比固定质量方法显著降低了未来结果的NLL。 |
+| [^29] | [CASPER-Change-Aware Slice Prioritization for Efficient Regression Testing of LLM-based systems in software issue resolution domain](https://arxiv.org/abs/2608.00378) | 本文提出CASPER框架，利用切片大小受限的K-means聚类将回归实例聚合成行为相关的测试套件切片，并按变更感知方式对切片进行优先级排序，从而实现对基于LLM系统中提示级与模型级变更的高效回归测试。 |
+| [^30] | [VulAgentRL: Detecting Interprocedural Vulnerabilities via Agentic Reinforcement Learning over Code Property Graphs](https://arxiv.org/abs/2607.26656) | VulAgentRL让代码属性图在推理时提供跨过程上下文、在训练时精确验证证据引用，从而为智能体强化学习提供可靠的奖励，实现可靠的跨过程漏洞检测。 |
+| [^31] | [Enabling Performant and Flexible Model-Internal Observability for LLM Inference](https://arxiv.org/abs/2605.11093) | DMI-Lib通过Ring²的GPU-CPU内存抽象与可让位于服务流量的流水线数据通路，在不影响推理服务性能的前提下，实现了对LLM内部状态的广泛、灵活且可跨后端移植的可观测性。 |
+| [^32] | [MARGIN: Margin-Aware Regularized Geometry for Imbalanced Vulnerability Detection](https://arxiv.org/abs/2605.10240) | 该论文提出MARGIN框架，通过自适应边际度量学习和超球面原型建模来纠正数据不平衡在超球面表示空间中造成的几何畸变，从而提升软件漏洞检测的性能与决策边界稳定性。 |
+| [^33] | [Proxics: an efficient multiprogramming model for far memory accelerators](https://arxiv.org/abs/2604.18120) | Proxics提出了一种面向近数据处理（NDP）远内存加速器的新编程模型，通过远程进程和轻量级管道两个关键抽象与操作系统紧密集成，在批处理和图处理等工作负载中展现出显著优势。 |
+| [^34] | [Generative AI adoption in software engineering practice: An international survey](https://arxiv.org/abs/2512.23327) | 本研究通过对38个国家204名软件工程从业者的国际问卷调查，揭示了生成式AI工具已广泛融入软件工程日常活动（如代码实现、验证确认、个人辅助和维护），带来缩短开发周期、提升软件质量等收益，并系统分析了其采纳模式、面临的挑战、组织制度化及预期长期影响。 |
+| [^35] | [Decision Models for Selecting Architecture Patterns and Strategies in Quantum Software Systems](https://arxiv.org/abs/2507.11671) | 本文提出了用于在量子软件系统中选择合适架构模式与架构策略的决策模型，以应对量子-经典混合系统复杂设计带来的挑战。 |
 
 # 详细
 
-[^1]: Diffo：代码形式化表示的差分审计
+[^1]: 衡量编码智能体成本的六大陷阱：来自代码模式跨供应商研究的证据
+
+    Six Pitfalls in Measuring the Cost of Coding Agents: Evidence from a Cross-provider Study of Code Mode
+
+    [https://arxiv.org/abs/2612.15434](https://arxiv.org/abs/2612.15434)
+
+    这项预注册的跨供应商网关计量研究量化了衡量编码智能体成本的六大陷阱，发现忽略缓存核算的 token 计价会颠倒代码模式效应的符号，且代码模式的显著成本节省（DeepSeek -21.8%、gpt-6-luna -16.6%）仅在特定任务套件上可复现。
+
+    
+
+    arXiv:2612.15434v1 公告类型：新论文 摘要：智能体基准测试如今在准确率旁同时报告美元成本，但成本通常基于 token 数量和单一供应商的价格表、在单一任务套件、单次运行和单一执行顺序下估算。我们在预注册协议下，比较了来自五个供应商的六个模型以及另外四个开源测试框架，在两个任务套件（8,520 个计划单元）上的代码模式（程序化工具调用）与原生工具调用。每个请求均在网关处进行计量，该网关记录每个供应商的用量与缓存核算。在第二个套件上，代码模式对 DeepSeek（-21.8%）和 gpt-6-luna（-16.6%）的每任务成本更低；两个置信区间均不包含零，均通过 Holm 校正，且经过平衡处理的重跑复现了这些结果。而在第一批中，这两种节省均未出现。我们利用这项研究来量化六个陷阱：(1) Token 数量不等于成本：不考虑缓存核算的 token 定价会使六个模型中三个的代码模式效应符号反转；(2) 缓存配置……
+
+    arXiv:2612.15434v1 Announce Type: new  Abstract: Agent benchmarks now report dollars beside accuracy, but cost is usually estimated from token counts and one provider's price list, on one task suite, in one run and one execution order. We compared code mode (programmatic tool calling) against native tool calling across six models from five providers, plus four other open-source harnesses, on two task suites (8,520 planned cells), under a pre-registered protocol. Every request was metered at a gateway that records each provider's usage and cache accounting. On the second suite, code mode was cheaper per task for DeepSeek (-21.8%) and gpt-6-luna (-16.6%); both intervals exclude zero, both survive Holm correction, and a counterbalanced re-run reproduced them. Neither saving appears on batch 1. We use the study to quantify six pitfalls. (1) Token volume is not cost: pricing tokens without cache accounting reverses the sign of the code-mode effect for three of six models. (2) Cache configur
+    
+[^2]: Diffo：代码形式化表示的差分审计
 
     Diffo: Differential Auditing of Formalizations of Code
 
@@ -52,7 +68,7 @@
 
     arXiv:2612.15219v1 Announce Type: cross  Abstract: Developers and coding agents increasingly label existing software "verified in Lean" after writing a formal verification model in a proof assistant and proving theorems about the model. Yet "verified in Lean" does not mean the program is correct: Lean checks only the model, and without evidence that theorems transfer, valid proofs routinely coexist with bugs in both the model and the original program. We formulate this transfer problem: a theorem about a model transfers to the original at an input if its statement holds of the original's outcome there. We give three conditions under which proved theorems rule out a discrepancy between the model and the original, derive five exhaustive, minimal reasons why proved theorems and a discrepancy can coexist (mechanized in Lean), and characterize what proofs, translators, and tests establish. We survey 279 public Lean repositories that formalize software and find that only 20 (7.2%) run the or
     
-[^2]: 一种用于运筹学问题建模的人机协同大语言模型-专家流水线
+[^3]: 一种用于运筹学问题建模的人机协同大语言模型-专家流水线
 
     A Human in the Loop LLM Expert Pipeline for Formulating Operations Research Problems
 
@@ -66,7 +82,7 @@
 
     arXiv:2612.14832v1 Announce Type: cross  Abstract: Large Language Models (LLMs) can now automate part of the formulation of Operations Research problems, but a structural limitation remains: a plausible, executable output does not guarantee that the mathematical model represents the original problem. We design and evaluate a hybrid LLM-expert pipeline that treats human time as a quantity to be minimized at a given level of accuracy, rather than as an implicit variable. The framework organizes the process into five stages (text enrichment, modeling and review, code generation with self-repair, independent programmatic validation, and learning through dual memory) and governs the transfer of control to the expert through explicit handoff rules derived from error taxonomies in the literature. Accuracy, human time, efficiency, stage-specific handoff rate and correction cost make the trade-off measurable. The evaluation uses twenty original IP and MILP problems with certified optimum, spann
     
-[^3]: LLM研究发现的“保质期”
+[^4]: LLM研究发现的“保质期”
 
     The Shelf Life of LLM Findings
 
@@ -80,7 +96,7 @@
 
     arXiv:2612.14811v1 Announce Type: new  Abstract: Published findings about large language models (LLMs) shape research, deployment decisions, and public perception about LLM capabilities. Empirical LLM research has often focused on characterizing specific failure modes to track capabilities, risks, and biases, but these studies rarely follow up on such claims as new model generations are released. In this work, we present a longitudinal re-evaluation of 50 findings across 20 models from eight developers, released between July 2024 and September 2026. We implement paper-specific tests, check reproduction against original results, and measure how much of each reference effect remains across model releases. We standardize the re-evaluation of empirical claims about LLMs across a variety of claim types, allowing us to map their persistence over successive model releases. Of the 50 findings, 22 (44%) have expired, 17 (34%) have weakened, eight (16%) persist, and three (6%) have strengthened.
     
-[^4]: 在AI辅助软件工程中保留开发者意图：愿景与研究路线图
+[^5]: 在AI辅助软件工程中保留开发者意图：愿景与研究路线图
 
     Preserving Developer Intent in AI-Assisted Software Engineering: A Vision and a Research Roadmap
 
@@ -94,7 +110,7 @@
 
     arXiv:2612.14807v1 Announce Type: new  Abstract: AI coding agents are changing what developers produce: instead of code, developers increasingly express intent, i.e., goals, requirements, constraints, and trade-offs that agents turn into software. Intent thus becomes the system specification, the source of oracles for judging the work of agents, the memory of why the system is as it is, and the basis for accountability. Yet it is still handled as a prompt that is lost when the session ends or, at best, as free text against which nothing is checked. Incidents in which agents destroyed production data despite a rule in their context show the cost of this intent debt. Prompt and context engineering improve how intent is phrased and persisted. However, what happens to intent after it has been expressed? We propose intent engineering, a discipline that treats intent as a first-class, versioned artifact against which the plans, code, and actions of AI agents are continuously verified and val
     
-[^5]: 从软件工程师到氛围程序员：大语言模型如何重新定义计算机编程
+[^6]: 从软件工程师到氛围程序员：大语言模型如何重新定义计算机编程
 
     From Software Engineer to Vibe Coder: How LLMs are Redefining Computer Programming
 
@@ -108,7 +124,7 @@
 
     arXiv:2612.14747v1 Announce Type: cross  Abstract: This perspective article reframes computer programming in response to multi-modal large language model (MLLM) coding agents. Past definitions of the programmer emphasized analytical reasoning, pattern recognition, and logical understanding, and these definitions shaped how software engineers are educated and how teams organize their work. Earlier shifts in software engineering, such as the move from machine code to high-level languages, changed which skills were valued, but they did not displace the human author of the program. We argue that MLLM coding agents are different in kind, not only in degree, and that the rise of vibe coding makes this difference clearly visible. Vibe coding has introduced new concerns about security, maintainability, and accountability. We propose the Cognitive Software Engineering (CogSE) framework that provides a novel research agenda by grounding AI coding tools in cognitive science. The concrete contribu
     
-[^6]: 欧盟《网络弹性法案》与基于OEM的智能设备——为什么顶层SBOM还不够
+[^7]: 欧盟《网络弹性法案》与基于OEM的智能设备——为什么顶层SBOM还不够
 
     The EU Cyber Resilience Act and OEM-Based Smart Devices - Why Top-Level SBOMs Are Not Enough
 
@@ -122,7 +138,7 @@
 
     arXiv:2612.14705v1 Announce Type: cross  Abstract: European companies often buy smart devices from original equipment manufacturers (OEMs) outside the EU and sell them under their own brand. Under the Cyber Resilience Act (CRA), such a company is the manufacturer, even if the OEM develops and maintains the product. This creates a particular challenge because the manufacturer depends on technical information from its suppliers to fulfil its cybersecurity obligations. A software bill of materials (SBOM) provides an important basis for this purpose, but its legally required minimum coverage may not be sufficient for reliable vulnerability assessment. This paper examines the resulting information gap by combining a regulatory analysis with selected empirical studies on SBOM generation, firmware composition and vulnerability detection. Based on these findings, we derive two complementary conceptual frameworks that describe SBOM quality in three dimensions and product-specific vulnerability 
     
-[^7]: 哪些规则管辖哪些行动：智能体技能的规范建模
+[^8]: 哪些规则管辖哪些行动：智能体技能的规范建模
 
     Which Rules Govern Which Actions: Specification Modeling of Agent Skills
 
@@ -136,7 +152,7 @@
 
     arXiv:2612.14628v1 Announce Type: cross  Abstract: Agent Skills package instructions, scripts, and configuration that direct an agent's external actions. Checking compliance requires identifying the Skill's declared rules and determining which actions they govern and under what conditions. We present Remit, a specification modeling method that combines static code analysis, large language models (LLMs), and human review to model interactions, declared rules, and rule applicability with source evidence. An action is recorded as ungoverned only when every declared rule in the reviewed model is judged not to apply. We evaluate whether the models support answers to questions derived from the source and whether their statements have source support. Across 20 real Skill packages, two answering LLMs using the reviewed models achieved macro-averaged accuracies of 86.4% and 87.3%, compared with 69.2% and 72.5% when the same LLMs answered directly from source. Automatic and reviewed models also 
     
-[^8]: 持续集成中失败测试的自动化诊断与修复：一个生产系统
+[^9]: 持续集成中失败测试的自动化诊断与修复：一个生产系统
 
     Automated Diagnosis and Repair of Failing Tests in Continuous Integration: A Production System
 
@@ -150,7 +166,7 @@
 
     arXiv:2612.14604v1 Announce Type: cross  Abstract: Coding agents built on large language models (LLMs) propose fixes for failing tests. Industrial reports count merged fixes. For an intermittent test, one pass after a fix is weak evidence. We present a system that diagnoses and repairs failing end-to-end tests in production continuous integration (CI). An LLM agent diagnoses each failure and states its confidence. A commercial coding agent checks each confident diagnosis and opens a pull request for review. A statistical rule confirms a merged fix once the test passes enough later runs without its original error. The system tried to repair 441 distinct failures, each one test failing with one error. Engineers merged 186 of its 280 pull requests, which addressed 220 distinct failures in the monitored pipeline. Of the merged pull requests, 76 changed product code. The rule confirmed 154 fixes, 18 failed again, and 48 still need more runs. For the fixes whose test ran at least 100 more ti
     
-[^9]: Mentaid OS：一种面向可穿戴嵌入式系统的声明式架构
+[^10]: Mentaid OS：一种面向可穿戴嵌入式系统的声明式架构
 
     Mentaid OS: a declarative architecture for wearable embedded systems
 
@@ -164,7 +180,7 @@
 
     arXiv:2612.14534v1 Announce Type: cross  Abstract: Wearable health research needs devices that combine sensing, stimulation, storage and wireless links, but rewriting the firmware that ties them together for each experiment repeatedly consumes researchers' resources. Declaring the experiment, instead of programming it, solves this problem. Here we report Mentaid OS, an embedded framework in which a researcher declares an experiment in three files: one for the device and its data, one for the phone interface and one for the timeline. The build checks the files against each other and against the board, then generates Zephyr firmware that runs the experiment on the device without a host. In bench tests on an nRF5340 wearable, nine faulty configurations were rejected before compilation. The framework used 48 kB more flash and 46 kB more RAM than a hand-written equivalent, and adding an optical pulse sensor then took 56 configuration lines, 13 kB of flash and no C code. A schedule combining
     
-[^10]: ProbeFuse：探测引导的代码预训练模型功能模块融合方法及其在分类任务中的应用
+[^11]: ProbeFuse：探测引导的代码预训练模型功能模块融合方法及其在分类任务中的应用
 
     ProbeFuse: Probing-Guided Fusion of Functional Modules from Code Pre-Trained Models for Classification Tasks
 
@@ -178,7 +194,7 @@
 
     arXiv:2612.14450v1 Announce Type: new  Abstract: Recent exploratory studies have found that using only part layers can achieve performance comparable to the complete model and different layers of code PTMs capture distinct types of code knowledge, e.g., syntactic and structural information, which triggers our thinking: Is it possible to achieve comparable performance simply by retaining these layers containing the information and recombining them? Therefore, we first conduct a preliminary study to analyze the impact of fusing multiple functional modules from code PTMs on code classification tasks. The result shows that code PTMs can outperform their full model by retaining only lexical, syntactic, and structural modules and fusing functional modules from different code PTMs has the potential to combine the advantages of different PTMs, improving the performance while reducing hardware resource consumption during actual deployment. However, we also found that different module combinatio
     
-[^11]: Transformal：迈向真实场景下语义忠实的形式化仓库翻译
+[^12]: Transformal：迈向真实场景下语义忠实的形式化仓库翻译
 
     Transformal: Towards Semantically Faithful Formal Repository Translation in the Wild
 
@@ -192,7 +208,7 @@
 
     arXiv:2612.14408v1 Announce Type: cross  Abstract: Large verified developments are scattered across proof systems with different logics, such as Coq, Isabelle, and Lean. Formal repository translation enables their reuse across systems, but checking translation faithfulness, i.e., whether a translation preserves the meaning of its source, is difficult. Most existing faithfulness metrics check a statement against a reference or an informal description within a single logic, so they do not directly apply to translation. To bridge this gap, we propose counterexample-based faithfulness (CEF), a reference-free metric that reduces faithfulness checking to counterexample finding. A counterexample consists of source and target inputs that semantically represent the same object but lead to incompatible observations. To make counterexample search more reliable and efficient, we build Transformal, an LLM agent supported by four stages of program-analysis tools. The stages extract dependencies and 
     
-[^12]: 跨数据平台授权编译的四边界保障
+[^13]: 跨数据平台授权编译的四边界保障
 
     Four-Boundary Assurance for Authorization Compilation Across Data Platforms
 
@@ -206,7 +222,7 @@
 
     arXiv:2612.14398v1 Announce Type: cross  Abstract: An authorization policy can change meaning when a compiler translates it for a new data platform or when deployed privileges drift. We present Four-Boundary Assurance for Authorization Compilation (4BAC). For a finite set of requests, it checks intended decisions against Cedar semantics, an executable target model, and a running evaluator. It also compares installed authorization state with the checked deployment plan over time. Our implementation, authz-verify, uses Lean-verified validators for structural policy translation and grant-based enforcement, with an extension for typed row policies. The proof starts at the admitted Cedar abstract syntax tree and trusts the text parser. Apache Ranger agreed with the expected decisions on all 122,880 generated requests. Pinned PostgreSQL and open-source Unity Catalog fixtures agreed on eight and four decisions, respectively. Snowflake and managed Databricks results are development evidence be
     
-[^13]: 高能物理软件基金会面向负责任AI辅助编程的基础培训开发
+[^14]: 高能物理软件基金会面向负责任AI辅助编程的基础培训开发
 
     Developing Baseline Training for Responsible AI-Assisted Coding at the HEP Software Foundation
 
@@ -220,7 +236,21 @@
 
     arXiv:2612.14090v1 Announce Type: new  Abstract: Artificial Intelligence (AI)-assisted software development is rapidly changing how code is written and reviewed. High Energy Physics (HEP) and Nuclear Physics (NP) can benefit from productivity gains similar to those seen in industry, particularly in rapid prototyping, modernization of legacy code, and documentation. However, large adoption of AI tools in scientific software presents challenges that differ substantially from those of industrial applications, driven by the strong requirement of scientific correctness that frequently requires domain expertise. Addressing the potential benefits and challenges stemming from AI adoption requires substantial effort to develop training materials for a shifting scientific software landscape. This paper describes the ongoing effort by the HEP Software Foundation to identify training needs for responsible AI-assisted coding in HEP and NP communities. We present findings from a survey circulated am
     
-[^14]: JSIR：一种用于 JavaScript 分析与转换的可逆中间表示
+[^15]: 大规模变异测试与模糊测试：扩展WebGPU一致性测试套件
+
+    Mutation Testing and Fuzzing at Scale: Growing the WebGPU Conformance Test Suite
+
+    [https://arxiv.org/abs/2612.14035](https://arxiv.org/abs/2612.14035)
+
+    本文提出将模糊测试与变异测试相结合的方法，通过向Mesa着色器编译器注入故障并采用“仅检查低覆盖变异体存活情况”的策略大幅降低计算成本，从而系统性地发现并填补WebGPU一致性测试套件中着色器测试的覆盖空白。
+
+    
+
+    我们研究将模糊测试与变异测试相结合，以发现并填补生产环境端到端（E2E）测试套件中的空白。此类测试套件通过系统的外部接口进行测试，因此一个套件可以测试开放标准的任何实现，但也必须深入测试接口下方多层的行为；维护者需要一种自动化方法来找出覆盖不足之处。我们研究了WebGPU——一种用于浏览器内GPU计算的JavaScript API，旨在加强WebGPU一致性测试套件（CTS）中的着色器测试，每个WebGPU实现都需要通过该套件。我们向开源Mesa图形栈的着色器编译器注入人工故障，该图形栈被Mesa的软件渲染器及其面向多种GPU的驱动程序共享。如果将所有着色器测试针对每个变异体都运行一遍，将需要数百机器年的计算量，因此我们记录哪些测试能够到达每个变异体，并仅对被少数测试到达的变异体检查其是否存活，从而识别出潜在的薄弱环节。
+
+    arXiv:2612.14035v1 Announce Type: new  Abstract: We investigate combining fuzzing and mutation testing to find and fill gaps in production end-to-end (E2E) test suites. Such suites test a system through its external interface, so one suite can test any implementation of an open standard, but must also exercise behaviour several layers below it; maintainers need an automated way to find where they do not. We study WebGPU, a JavaScript API for in-browser GPU computing, aiming to strengthen the shader tests of the WebGPU Conformance Test Suite (CTS), which every WebGPU implementation is expected to pass. We inject synthetic faults into the shader compiler of the open-source Mesa graphics stack, which is shared by Mesa's software renderer and its drivers for a range of GPUs. Running every shader test against every mutant would take hundreds of machine years, so we record which tests reach each mutant and check survival only for mutants reached by few tests, identifying potential weaknesses
+    
+[^16]: JSIR：一种用于 JavaScript 分析与转换的可逆中间表示
 
     JSIR: A Reversible Intermediate Representation for JavaScript Analysis and Transformation
 
@@ -234,7 +264,7 @@
 
     arXiv:2612.14022v1 Announce Type: cross  Abstract: Many JavaScript analysis use cases, such as deobfuscation and decompilation, must produce readable JavaScript while relying on precise dataflow analyses such as constant propagation and taint analysis. This puts two seemingly conflicting requirements on the program representation: it should be high-level enough to be lifted back to readable source code, and low-level enough to support fixpoint dataflow analysis. Existing tools choose one side: AST-based transformers lack dataflow precision, while compiler IRs discard the syntactic structure needed to regenerate source. We present JSIR, an MLIR-based intermediate representation for JavaScript that achieves both goals. JSIR maps nearly one-to-one to the JavaScript AST: expressions and simple statements are flattened into SSA form, exposing use-def chains, while control-flow constructs are modeled as operations holding MLIR regions, preserving the original nesting, source locations, and c
     
-[^15]: MiniMax Code：面向智能体效率的框架工程
+[^17]: MiniMax Code：面向智能体效率的框架工程
 
     MiniMax Code: Harness Engineering for Agent Efficiency
 
@@ -248,7 +278,7 @@
 
     arXiv:2612.13801v1 Announce Type: cross  Abstract: Agent harnesses are often dismissed as thin wrappers around a model, yet running the same M4 checkpoint across eight mainstream coding harnesses on 230 tasks shows that while top-tier scores converge, per-task token cost varies nearly threefold. Because an agent that saves compute by exhausting its user merely shifts the bill into a human attention tax, we formulate whole-system efficiency -- accepted work per unit of scarce resource under a non-inferiority quality gate -- across three human-centered layers: Token Efficiency (eliminating quadratic context re-reading), Attention Efficiency (freeing developers from multi-window supervision via asymmetric model coordination), and Leverage Efficiency (packaging proven workflows into reusable skills, plugins, and Mini Apps that compound across tasks). Engineered across all three layers, MiniMax Code stands on the Pareto frontier -- matching Claude Code's frontier quality using 57% fewer tok
     
-[^16]: DBCooker：一个数据库内核专用的编码智能体框架
+[^18]: DBCooker：一个数据库内核专用的编码智能体框架
 
     DBCooker: A Database Kernel-Specialized Coding Agent Harness
 
@@ -262,7 +292,7 @@
 
     arXiv:2612.13739v1 Announce Type: cross  Abstract: Database kernels continuously incorporate new built-in functions to support diverse applications. Synthesizing these native functions is highly complex, as it requires identifying multiple internal units, placing them in the correct source files, and reusing specific internal references. Although recent advancement in LLM-based coding agent frameworks (harnesses) exhibit superior capability, they are typically general-purpose and struggle with the massive and highly coupled database kernel repositories. To address this, we demonstrate DBCooker, a database kernel-specialized coding agent harness. DBCooker offers three core functionalities: (1) Kernel Dependency Inspector, which enables users to inspect internal units and cross-file references via hybrid declaration collection, distinctive unit identification, and cross-unit reference analysis; (2) Interactive Synthesis Planner, which constructs high-level implementation plans through pr
     
-[^17]: SpecBench：评估编码代理在规范驱动仓库生成上的能力
+[^19]: SpecBench：评估编码代理在规范驱动仓库生成上的能力
 
     SpecBench: Evaluating Coding Agents on Specification-Driven Repository Generation
 
@@ -276,7 +306,7 @@
 
     arXiv:2612.13254v1 Announce Type: new  Abstract: Coding agents are increasingly expected to build software from scratch, working from a natural language description of the program and making every design decision themselves. A benchmark in this setting should leave the design to the agent and use unit tests to check the correctness of the code. Existing benchmarks for code generation at the repository level include the module layout or the function signature and types in the input document, or check the correctness of a submission against a reference solution. We introduce SpecBench to evaluate the ability of language models to generate code for a software repository across 150 tasks in five programming languages from a behavioral specification and an empty workspace. The test suite contains a total of 16,597 test cases to verify the correctness of a submission through the declared public interface alone, checking requirements individually and across components. Grouping the test cases
     
-[^18]: 从大语言模型推理到已验证行为：面向兼容性审计的基于执行的规约归纳
+[^20]: 从大语言模型推理到已验证行为：面向兼容性审计的基于执行的规约归纳
 
     From LLM Reasoning to Verified Behavior: Execution-Grounded Specification Induction for Compatibility Auditing
 
@@ -290,7 +320,7 @@
 
     arXiv:2612.12648v1 Announce Type: new  Abstract: Large language models (LLMs) can reason about software behavior from documentation and source code, but their conclusions are difficult to check when requirements are implicit. In compatibility auditing, test suites encode behavioral expectations in individual tests, while direct LLM auditing can report differences that the systems do not exhibit.   We present SysAudit, an LLM-agent framework for execution-grounded specification induction and compatibility auditing. SysAudit independently infers a specification for each implementation, expressing each claim as a condition and an expected observable outcome. It generates probes to test and refine claims on the corresponding system, then aligns the supported claims under a shared schema to identify candidate differences. For each candidate, SysAudit checks that the preconditions hold on both systems and reports a divergence only if the probes reproduce the predicted difference.   We evalua
     
-[^19]: Rosetta：通过差分执行实现二进制反编译的强化学习
+[^21]: Rosetta：通过差分执行实现二进制反编译的强化学习
 
     Rosetta: Reinforcement Learning for Binary Decompilation via Differential Execution
 
@@ -304,7 +334,7 @@
 
     arXiv:2612.12500v1 Announce Type: new  Abstract: LLM decompiler refiners rewrite noisy static-decompiler pseudocode into cleaner C, yet models trained with supervised cross-entropy or sparse unit tests often fail agreement on verifier-tested behaviour, hallucinate symbols, and silently erase memory-safety vulnerabilities (Crash Absence). We introduce Rosetta, a 3.4B-active rank-32 LoRA family on Inkling-2-Mini (Rosetta, zero-thinking Rosetta-Fast, and an optional blind repair loop Rosetta-Repair on the same weights) trained over free Ghidra 12.2 inputs via four-stage reinforcement learning (GSPO, privileged-teacher Decomp-SDPO, and KL-anchored GSPO) on 5,908 tasks with no duplicate or near-duplicate rows detected by our audit. Every rollout is graded inside a bubblewrap sandbox by a four-gate verifier combining differential fuzzing, AddressSanitizer/UBSan, explicit Crash Parity, behaviour-gated readability, and AST anti-invention checks. On HumanEval-Decompile Track B, Rosetta's output
     
-[^20]: ADAGE：基于蓝图图演化与维基知识库的自动出价算法自动发现
+[^22]: ADAGE：基于蓝图图演化与维基知识库的自动出价算法自动发现
 
     ADAGE: Automated Discovery of Auto-Bidding via Blueprint Graph Evolution with a Wiki Knowledge Base
 
@@ -318,7 +348,7 @@
 
     arXiv:2612.10949v1 Announce Type: new  Abstract: Auto-bidding requires sequential decisions under limited budgets, and developing effective algorithms remains labor-intensive. LLM-based approaches can automate this process by treating each algorithm as a candidate and evolving candidates across generations. Existing methods, however, usually evolve source code directly, requiring every design change to be implemented as executable code. Moreover, knowledge from different search branches is not systematically organized, making prior search experience difficult to reuse. To address these limitations, we present ADAGE, the first end-to-end application of LLM-driven algorithm discovery to auto-bidding. ADAGE treats the blueprint graph itself as the evolutionary candidate, integrating a meta-and-design description with a computation graph. The meta-and-design description guides modifications to computational operators and their connections at the graph level. By linking design rationale wit
     
-[^21]: ReviewBench-M：基于真实代码评审评估仓库级可维护性智能体
+[^23]: ReviewBench-M：基于真实代码评审评估仓库级可维护性智能体
 
     ReviewBench-M: Evaluating Repository-Level Maintainability Agents from Real Code Reviews
 
@@ -332,7 +362,7 @@
 
     arXiv:2612.07307v1 Announce Type: cross  Abstract: LLMs increasingly write production code, yet most benchmarks only check expected test outputs. Selected on test pass rates, models grow strong at passing tests while code maintainability goes unmeasured. In real pull requests, reviewers ask authors to decouple modules, clean up APIs, simplify logic, or remove duplicate code on branches where tests already pass. We present ReviewBench-M, a benchmark of 100 code-review tasks across 91 GitHub repositories, 13 languages, and 7 offline Docker lanes spanning modularity, API design, duplication, complexity, testability, and readability. In offline containers without later Git history, agents edit code to address the review. Patches that compile and pass existing tests are graded by three LLM judges from distinct model families (given downstream callers and the human merged fix to check completeness while allowing alternative designs) and static complexity and duplication checks. Across 13 mod
     
-[^22]: OverReach：越过授权范围的被允许MCP工具调用
+[^24]: OverReach：越过授权范围的被允许MCP工具调用
 
     OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant
 
@@ -346,7 +376,7 @@
 
     arXiv:2612.04826v1 Announce Type: cross  Abstract: AI agents reach issue trackers and other multi-user systems through Model Context Protocol (MCP) servers, and operators restrict them with gateways that check each tool call, by its name and arguments, against a least-privilege policy. The backend, however, resolves related objects: a permitted read of one issue can return the issue that blocks it, and a permitted comment can append a cross-reference to another issue. We call such a permitted call an over-reach. We present OverReach, a method for measuring what a permitted call returns or changes: policy authors do not see the test cases, benign and violating calls are compared at the policy decision point, and a database oracle decides the outcome. Behind ToolHive and agentgateway, blind policies permitted over-reach on four backends: two issue trackers, a wiki and a calendar. On Gitea, reads delivered another user's private issue in 10 of 10 repetitions per gateway, and the benign an
     
-[^23]: 智能体控制即代码：一种跨平面智能体治理的声明式规范
+[^25]: 智能体控制即代码：一种跨平面智能体治理的声明式规范
 
     Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance
 
@@ -360,7 +390,7 @@
 
     arXiv:2612.03493v1 Announce Type: new  Abstract: Autonomous AI systems often scatter operational rules across reasoning harnesses, authorization gateways, coordination services, and execution targets. This normative fragmentation breaks cross-plane alignment, causing authority drift (admitting unauthorized actions) or discretion loss (blocking delegated ones). We introduce Agent Control as Code (ACaC), an implementation-independent contract over four primitives $N = (H, M, T, O)$: hard policies, mandates, defeasible tenets, and post-action obligations. ACaC unifies partial-observability correctness, compositional coverage, and scoped reasoning reuse with AST-derived contrastive refusals; under stated assumptions, we prove commitment-boundary coverage, draining safety, unified mode-indexed global safety, and conditional behavioral autonomy-loss reduction under preflight envelopes. Against independent oracles, native Cedar evaluation matches across 6,144 bounded states (5/5 defects caugh
     
-[^24]: Freehand：苦涩的教训降临智能体框架
+[^26]: Freehand：苦涩的教训降临智能体框架
 
     Freehand: The Bitter Lesson Comes to Agent Harnesses
 
@@ -374,7 +404,7 @@
 
     arXiv:2612.02442v1 Announce Type: new  Abstract: The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch; for frontier models they become a cage. We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else. Across five domains and three frontier model families, Freehand is better, cheaper, and faster at the same time. It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49
     
-[^25]: 等等……我刚才在做什么？压缩方法如何塑造编码智能体在任务与元认知立场上的连续性——一项案例分析
+[^27]: 等等……我刚才在做什么？压缩方法如何塑造编码智能体在任务与元认知立场上的连续性——一项案例分析
 
     Wait...what was I doing? A Case Analysis of How Compaction Methods Shape a Coding Agent's Continuity in Task and Metacognitive Stance
 
@@ -388,7 +418,7 @@
 
     arXiv:2611.38421v1 Announce Type: new  Abstract: When an LLM coding agent's context window fills, compaction replaces its history with something shorter. Compaction (context compression) methods are usually judged by whether relevant information survives or how a compacted agent performs on benchmarks. We instead ask whether the agent carried on in its task as it was doing before compaction. In the Pi coding-agent harness, we compare Pi's default model summary with two alternatives: transparent-compact-pi (TC), our own design, and pi-vcc, a third-party extension taking a similar approach. We tested them on a natural case from an agentic-coding session, in which an agent using a local model (Qwen3.8-27B) settled on a solution to its task, but after its first compaction, before building anything, changed course and produced a workaround. We forked the session just before compaction and varied the compactor over 35 runs per arm. TC continued the pre-compaction direction significantly more
     
-[^26]: 编码智能体的自我纠正应承载多少证据？面向自蒸馏的自适应Dirichlet证据
+[^28]: 编码智能体的自我纠正应承载多少证据？面向自蒸馏的自适应Dirichlet证据
 
     How Much Evidence Should a Coding Agent's Self-Correction Carry? Adaptive Dirichlet Evidence for Self-Distillation
 
@@ -402,7 +432,7 @@
 
     arXiv:2610.08514v1 Announce Type: new  Abstract: Execution feedback lets coding agents revise programs and learn from their own corrections. A correction's learning weight should reflect both the transitions supported by its executions and the amount of evidence behind that support. We introduce Effective-Evidence Self-Distillation (EESD), which represents these quantities separately. Normalized execution relevance determines relative transition support and an effective pseudo-count mass; a Dirichlet posterior then produces an uncertainty-penalized weight for KL-anchored correction learning. Under a symmetric prior, changing mass preserves category ordering, and effective mass yields a supervised coefficient bounded by its matched fixed-mass counterpart. Across four model-domain history sweeps, increasing visible observations from one to eight reduces future-outcome NLL by 55.0-59.3%. At eight observations, effective mass achieves lower NLL than fixed mass in all four comparisons. In t
     
-[^27]: CASPER：面向软件问题解决领域中基于LLM系统高效回归测试的变更感知切片优先级排序
+[^29]: CASPER：面向软件问题解决领域中基于LLM系统高效回归测试的变更感知切片优先级排序
 
     CASPER-Change-Aware Slice Prioritization for Efficient Regression Testing of LLM-based systems in software issue resolution domain
 
@@ -416,7 +446,7 @@
 
     arXiv:2608.00378v2 Announce Type: replace  Abstract: Regression testing for LLM-based systems poses challenges because regression instances provide limited information about system-level regressions. A failure in a single instance does not necessarily indicate a meaningful regression or provide sufficient information to diagnose affected behaviors. Conversely, detecting regressions based only on overall system performance changes is too coarse-grained, as it does not identify which behaviors are affected. This motivates analyzing regression instances at an intermediate level through test suite slices. To address this challenge, we propose CASPER, a change-aware slice prioritization framework for efficient regression testing of prompt-level and model-level changes in LLM-based systems. CASPER first identifies regression slices by grouping behaviorally related instances with consistent performance characteristics using a slice-size-constrained K-means clustering approach. Given a change 
     
-[^28]: VulAgentRL：基于代码属性图的智能体强化学习跨过程漏洞检测
+[^30]: VulAgentRL：基于代码属性图的智能体强化学习跨过程漏洞检测
 
     VulAgentRL: Detecting Interprocedural Vulnerabilities via Agentic Reinforcement Learning over Code Property Graphs
 
@@ -430,7 +460,7 @@
 
     arXiv:2607.26656v2 Announce Type: replace-cross  Abstract: Real-world vulnerabilities often span multiple functions, yet most learning-based detectors classify each function in isolation: on a sample of real CVEs, we find that 71.7% of vulnerable functions require evidence from outside the function to be classified correctly. Agentic reinforcement learning (RL) could close this gap by enabling a model to gather that evidence itself, but it lacks a reliable reward, since a reward defined on the final verdict alone can be obtained without performing any investigation. We propose VulAgentRL, an agentic RL framework for interprocedural vulnerability detection built on a Code Property Graph (CPG). The CPG serves two roles: at inference time the policy queries it for callers, callees, dataflow, and other context, and at training time the same graph verifies the evidence the policy cites. Because every CPG node carries a persistent integer identifier, this verification is an exact comparison 
     
-[^29]: 为LLM推理实现高性能且灵活的模型内部可观测性
+[^31]: 为LLM推理实现高性能且灵活的模型内部可观测性
 
     Enabling Performant and Flexible Model-Internal Observability for LLM Inference
 
@@ -444,7 +474,7 @@
 
     arXiv:2605.11093v2 Announce Type: replace-cross  Abstract: Inference-time workloads increasingly need a model's internal states, not just its outputs. Today's tools force a tradeoff: framework hooks can expose a broad range of tensors but without a data path to preserve serving performance, while engine-bound APIs return only what the engine chooses to expose. We present DMI-Lib, a deep model inspection system that collects, analyzes, and stores a broad range of model-internal data. DMI-Lib pulls data off the inference hot path with $Ring^2$, a GPU--CPU memory abstraction that stages captured tensors apart from serving buffers, then drains them through a pipelined path that yields to serving traffic under PCIe contention. Users select observation sites via a configurator, portable across inference backends, without touching the engine or losing its optimizations. Across 4--14B models, DMI-Lib captures up to 280 hook points with 3.6\% average overhead in offline batch inference and unde
     
-[^30]: MARGIN：面向不平衡漏洞检测的边际感知正则化几何
+[^32]: MARGIN：面向不平衡漏洞检测的边际感知正则化几何
 
     MARGIN: Margin-Aware Regularized Geometry for Imbalanced Vulnerability Detection
 
@@ -458,7 +488,7 @@
 
     arXiv:2605.10240v4 Announce Type: replace-cross  Abstract: Software vulnerability detection is critical for ensuring software security and reliability. Despite recent advances in deep learning, real-world vulnerability datasets suffer from two severe challenges: frequency imbalance and difficulty imbalance. We reinterpret these challenges from an embedding geometry perspective, observing that such imbalances induce geometric distortions in hyperspherical representation space. To address this issue, we propose MARGIN, a metric-based framework that learns discriminative vulnerability representations through adaptive margin metric learning and hyperspherical prototype modeling. MARGIN dynamically adjusts geometric regularization according to the distribution structure estimated by the von Mises-Fisher concentration, aligning the probability mass of embedding distributions with their corresponding Voronoi cells, thereby reducing geometric distortion and yielding more stable decision bounda
     
-[^31]: Proxics：一种面向远内存加速器的高效多道程序设计模型
+[^33]: Proxics：一种面向远内存加速器的高效多道程序设计模型
 
     Proxics: an efficient multiprogramming model for far memory accelerators
 
@@ -472,7 +502,7 @@
 
     arXiv:2604.18120v2 Announce Type: replace-cross  Abstract: Disaggregated or far memory pools have renewed interest in Near-Data Processing (NDP): situating cores near memory to reduce data movement to and from the CPU. NDP accelerator products are appearing. These 1st-generation platforms use proprietary, hardware-specific SDKs, modeling them as devices relatively decoupled from the OS.   Proxics is a new programming model for NDP accelerators which facilitates fine-grained interaction on emerging memory fabrics and integrates with the OS closely using a few key abstractions: remote processes running on NDP cores, and efficient, lightweight pipes between remote and host processes.   These abstractions support a range of NDP applications with diverse communication patterns, and we show a real prototype of Proxics. Despite modest capacity in our NDP cores, we show clear benefits both for traditional batch workloads and also applications like graph processing which exploit close coordinat
     
-[^32]: 生成式人工智能在软件工程实践中的采纳：一项国际调查
+[^34]: 生成式人工智能在软件工程实践中的采纳：一项国际调查
 
     Generative AI adoption in software engineering practice: An international survey
 
@@ -486,7 +516,7 @@
 
     arXiv:2512.23327v4 Announce Type: replace  Abstract: Generative Artificial Intelligence (GenAI) is increasingly being adopted in software engineering (SE), yet evidence on its practical use, benefits, challenges, and broader implications remains limited. This study examines the current state of GenAI adoption in SE, focusing on adoption patterns, perceived benefits and challenges, organizational institutionalization, and anticipated long-term impacts. We conducted a questionnaire-based survey of 204 SE practitioners from 38 countries. The survey combined closed-ended and open-ended questions, with qualitative responses analyzed through systematic coding. The results show widespread adoption of GenAI tools and their integration into daily SE activities, particularly implementation, verification and validation, personal assistance, and maintenance tasks. Practitioners report benefits including reduced development cycle time, improved software quality, enhanced support for knowledge work,
     
-[^33]: 量子软件系统中架构模式与策略选择的决策模型
+[^35]: 量子软件系统中架构模式与策略选择的决策模型
 
     Decision Models for Selecting Architecture Patterns and Strategies in Quantum Software Systems
 

@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.14035",
     "context": "Title: Mutation Testing and Fuzzing at Scale: Growing the WebGPU Conformance Test Suite\nAbstract: arXiv:2612.14035v1 Announce Type: new  Abstract: We investigate combining fuzzing and mutation testing to find and fill gaps in production end-to-end (E2E) test suites. Such suites test a system through its external interface, so one suite can test any implementation of an open standard, but must also exercise behaviour several layers below it; maintainers need an automated way to find where they do not. We study WebGPU, a JavaScript API for in-browser GPU computing, aiming to strengthen the shader tests of the WebGPU Conformance Test Suite (CTS), which every WebGPU implementation is expected to pass. We inject synthetic faults into the shader compiler of the open-source Mesa graphics stack, which is shared by Mesa's software renderer and its drivers for a range of GPUs. Running every shader test against every mutant would take hundreds of machine years, so we record which tests reach each mutant and check survival only for mutants reached by few tests, identifying potential weaknesses",
     "path": "papers/26/12/2612.14035.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1261,
+    "translated_title": "大规模变异测试与模糊测试：扩展WebGPU一致性测试套件",
+    "translated_abstract": "我们研究将模糊测试与变异测试相结合，以发现并填补生产环境端到端（E2E）测试套件中的空白。此类测试套件通过系统的外部接口进行测试，因此一个套件可以测试开放标准的任何实现，但也必须深入测试接口下方多层的行为；维护者需要一种自动化方法来找出覆盖不足之处。我们研究了WebGPU——一种用于浏览器内GPU计算的JavaScript API，旨在加强WebGPU一致性测试套件（CTS）中的着色器测试，每个WebGPU实现都需要通过该套件。我们向开源Mesa图形栈的着色器编译器注入人工故障，该图形栈被Mesa的软件渲染器及其面向多种GPU的驱动程序共享。如果将所有着色器测试针对每个变异体都运行一遍，将需要数百机器年的计算量，因此我们记录哪些测试能够到达每个变异体，并仅对被少数测试到达的变异体检查其是否存活，从而识别出潜在的薄弱环节。",
+    "tldr": "本文提出将模糊测试与变异测试相结合的方法，通过向Mesa着色器编译器注入故障并采用“仅检查低覆盖变异体存活情况”的策略大幅降低计算成本，从而系统性地发现并填补WebGPU一致性测试套件中着色器测试的覆盖空白。",
+    "en_tdlr": "This paper combines fuzzing and mutation testing at scale—injecting synthetic faults into Mesa's shader compiler and checking survival only for mutants reached by few tests—to identify and fill coverage gaps in the WebGPU Conformance Test Suite's shader tests."
 }

@@ -25,10 +25,11 @@
 | [^21] | [Randomness in large language models: What researchers need to know (and report)](https://arxiv.org/abs/2607.24372) | 本文系统梳理了大语言模型输出中随机性的多种来源（包括有意的采样、隐式模型更新、数值舍入和专家路由），指出即使将温度设为零或本地运行开放权重模型也难以实现完全复现，并提醒研究者需要了解并在研究中报告这些随机性问题。 |
 | [^22] | [Grow and Pollute but Invest and Clean: Dynamic Associations between Parent Firm Characteristics and Facility Toxic Releases](https://arxiv.org/abs/2605.22994) | 本文发现母公司销售额增长与设施有毒排放增加相关，而投资强度增加与排放减少相关，揭示了运营扩张与清洁投资之间的动态权衡。 |
 | [^23] | [A Theory of Covenant Accounting Adjustment](https://arxiv.org/abs/2604.15661) | 本文提出契约会计调整理论，发现签约前知情的借款人（管理者）总是主动纠正对己不利的“虚假警报”类会计错误却选择性披露“过度乐观”类错误，而知情的贷款人披露行为恰好相反，且未来重新谈判成本越高，知情方越可能提出规则更正。 |
-| [^24] | [Who is using AI to code? Global diffusion and impact of generative AI](https://arxiv.org/abs/2506.08945) | 该研究利用神经分类器分析3000万次GitHub提交，发现AI已编写美国约29%的Python函数并带来3.6%的产出增长，但经验丰富的程序员几乎独占了这些生产力和探索收益，导致而非缩小了开发者之间的技能差距。 |
-| [^25] | [Classical Value Function Regularity in Optimal Contract Design with Quadratic Effort Cost](https://arxiv.org/abs/2503.08503) | 该论文通过分析退化和完全非线性的哈密顿-雅可比-贝尔曼方程，证明了二次努力成本下连续时间委托代理问题的值函数具有经典正则性，其关键在于 Hörmander 条件不成立导致偿付能力集呈现叶状分层结构。 |
-| [^26] | [Quantiles under ambiguity and risk sharing](https://arxiv.org/abs/2412.19546) | 该论文提出Choquet分位数理论，证明了其下确界卷积仍是Choquet分位数，从而为模糊环境下分位数代理人的风险分担给出显式最优配置和竞争均衡福利定理，并引入了新的风险度量——Choquet预期短缺。 |
-| [^27] | [Equilibrium control theory for Kihlstrom-Mirman preferences in continuous time](https://arxiv.org/abs/2407.16525) | 该论文针对Kihlstrom-Mirman偏好导致的动态不一致问题，建立了连续时间下的均衡控制理论，将均衡策略和值函数刻画为扩展HJB偏微分方程组的解，并通过CRRA-CES效用示例揭示了与Epstein-Zin递归效用的联系。 |
+| [^24] | [RepoMech: A Method to Reduce the Balance-Sheet Impact of Repo Intermediation](https://arxiv.org/abs/2512.23842) | 提出RepoMech方法，通过对回购交易进行多边净额结算来降低回购中介对银行资产负债表的影响，同时避免了SEC中央清算机制带来的交易对手风险转移和交易成本上升问题。 |
+| [^25] | [Who is using AI to code? Global diffusion and impact of generative AI](https://arxiv.org/abs/2506.08945) | 该研究利用神经分类器分析3000万次GitHub提交，发现AI已编写美国约29%的Python函数并带来3.6%的产出增长，但经验丰富的程序员几乎独占了这些生产力和探索收益，导致而非缩小了开发者之间的技能差距。 |
+| [^26] | [Classical Value Function Regularity in Optimal Contract Design with Quadratic Effort Cost](https://arxiv.org/abs/2503.08503) | 该论文通过分析退化和完全非线性的哈密顿-雅可比-贝尔曼方程，证明了二次努力成本下连续时间委托代理问题的值函数具有经典正则性，其关键在于 Hörmander 条件不成立导致偿付能力集呈现叶状分层结构。 |
+| [^27] | [Quantiles under ambiguity and risk sharing](https://arxiv.org/abs/2412.19546) | 该论文提出Choquet分位数理论，证明了其下确界卷积仍是Choquet分位数，从而为模糊环境下分位数代理人的风险分担给出显式最优配置和竞争均衡福利定理，并引入了新的风险度量——Choquet预期短缺。 |
+| [^28] | [Equilibrium control theory for Kihlstrom-Mirman preferences in continuous time](https://arxiv.org/abs/2407.16525) | 该论文针对Kihlstrom-Mirman偏好导致的动态不一致问题，建立了连续时间下的均衡控制理论，将均衡策略和值函数刻画为扩展HJB偏微分方程组的解，并通过CRRA-CES效用示例揭示了与Epstein-Zin递归效用的联系。 |
 
 # 详细
 
@@ -354,7 +355,21 @@
 
     arXiv:2604.15661v2 Announce Type: replace  Abstract: We study when a borrower or lender that privately discovers an error in a default covenant accounting rule will propose a correction before signing the loan contract. Standard accounting rules (e.g., GAAP) may generate either false alarm errors that transfer control to lenders too often or undue optimism errors that allow borrowers (managers) to retain control too often. An informed party can propose a verifiable adjustment that corrects the error. An informed manager always proposes corrections for false-alarm errors but does so only selectively for undue-optimism errors. The disclosure asymmetry reverses for an informed lender, who always proposes corrections for undue-optimism errors but does so only selectively for false-alarm errors. Higher costs of future renegotiation make the informed party more likely to propose a correction.
     
-[^24]: 谁在使用AI编程？生成式AI的全球扩散与影响
+[^24]: RepoMech：一种降低回购中介资产负债表影响的方法
+
+    RepoMech: A Method to Reduce the Balance-Sheet Impact of Repo Intermediation
+
+    [https://arxiv.org/abs/2512.23842](https://arxiv.org/abs/2512.23842)
+
+    提出RepoMech方法，通过对回购交易进行多边净额结算来降低回购中介对银行资产负债表的影响，同时避免了SEC中央清算机制带来的交易对手风险转移和交易成本上升问题。
+
+    
+
+    回购交易涉及出售证券并同时签订在将来某个时间回购的合同。2008年金融危机之后，会计准则进行了更新，要求回购中介机构（主要是银行）在首次交易时增加记录的资产。与此同时，美国银行监管机构实施了补充杠杆率约束，限制银行可以记录的资产规模。新会计规则与银行监管的相互作用限制了银行可以中介的回购交易规模。为了降低回购对资产负债表的影响，美国证券交易委员会（SEC）已强制要求银行对大多数国债交易进行中央清算。这实现了多边净额结算，但将交易对手风险共同化并转移至清算所，这可能扭曲监督激励，并通过收取费用提高交易成本。RepoMech通过对回购交易进行多边净额结算来避免这些缺陷。
+
+    arXiv:2512.23842v3 Announce Type: replace  Abstract: A repo trade involves the sale of a security coupled with a contract to repurchase at a later time. Following the 2008 financial crisis, accounting standards were updated to require repo intermediaries, who are mostly banks, to increase recorded assets at the time of the first transaction. Concurrently, US bank regulators implemented a supplementary leverage ratio constraint that limits the volume of assets a bank is allowed record. The interaction of the new accounting rules and bank regulations constrains the volume of repo trades that banks can intermediate. To reduce the balance-sheet impact of repo, the SEC has mandated banks to centrally clear most Treasuries trades. This achieves multilateral netting but mutualizes and shifts counterparty risk onto the clearinghouse, which can distort monitoring incentives and raise trading cost through the imposition of fees. RepoMech avoids these pitfalls by multilaterally netting repo trade
+    
+[^25]: 谁在使用AI编程？生成式AI的全球扩散与影响
 
     Who is using AI to code? Global diffusion and impact of generative AI
 
@@ -368,7 +383,7 @@
 
     arXiv:2506.08945v2 Announce Type: cross  Abstract: Generative coding tools promise big productivity gains, but uneven uptake could widen skill and income gaps. We train a neural classifier to spot AI-generated Python functions in over 30 million GitHub commits by 170,000 developers, tracking how fast -- and where -- these tools take hold. Today, AI writes an estimated 29% of Python functions in the US, a modest and shrinking lead over other countries. We estimate that quarterly output, measured in online code contributions, has increased by 3.6% because of this. Our evidence suggests that programmers using AI may also more readily expand into new domains of software development. However, experienced programmers capture nearly all of these productivity and exploration gains, widening rather than closing the skill gap.
     
-[^25]: 二次努力成本下最优契约设计中的经典值函数正则性
+[^26]: 二次努力成本下最优契约设计中的经典值函数正则性
 
     Classical Value Function Regularity in Optimal Contract Design with Quadratic Effort Cost
 
@@ -382,7 +397,7 @@
 
     arXiv:2503.08503v4 Announce Type: replace  Abstract: We study a continuous-time principal-agent problem with drift control and quadratic effort cost. Following the approach in Cvitani\'c, Possama\"i, and Touzi [8], we reformulate the principal's problem for a given promised utility as a stochastic control problem. Our main contribution is establishing the classical regularity of this value function by analyzing the associated Hamilton-Jacobi-Bellman equation, which is degenerate and fully nonlinear. Our approach works due to the violation of H\"ormander's condition [16], which results in a foliation of the solvency set.
     
-[^26]: 模糊环境下的分位数与风险分担
+[^27]: 模糊环境下的分位数与风险分担
 
     Quantiles under ambiguity and risk sharing
 
@@ -396,7 +411,7 @@
 
     arXiv:2412.19546v2 Announce Type: replace  Abstract: Choquet quantiles, which are a subclass of Choquet integrals, generalize the usual (probabilistic) quantiles, also known as Value-at-Risk in finance, from probabilities to capacities. Choquet quantiles share many features with probabilistic quantiles, in terms of axiomatic representation, optimization formulas, and risk sharing. We characterize Choquet quantiles via only one axiom, called ordinality. We prove that the inf-convolution of Choquet quantiles is again a Choquet quantile, leading to explicit optimal allocations in risk sharing problems for quantile agents under ambiguity, as well as welfare theorems for competitive equilibria. A new class of risk measures, Choquet Expected Shortfall, is introduced, which enjoys most properties of the coherent risk measure Expected Shortfall. For some common ambiguity sets, explicit results are obtained for risk sharing among worst-case quantile agents. Our theory is complemented by computa
     
-[^27]: 连续时间下Kihlstrom-Mirman偏好的均衡控制理论
+[^28]: 连续时间下Kihlstrom-Mirman偏好的均衡控制理论
 
     Equilibrium control theory for Kihlstrom-Mirman preferences in continuous time
 

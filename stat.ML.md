@@ -41,11 +41,12 @@
 | [^37] | [Does Weight Decay Enhance Training Stability?](https://arxiv.org/abs/2605.16622) | 本文基于稳定边缘分析证明权重衰减能稳健地减缓渐进锐化，并揭示其稳定训练的机制依赖于架构——在CNN中阻尼稳定边缘振荡，而在MLP中引发锐度相变并稳定在远低于理论2/η边界的阈值。 |
 | [^38] | [Why $\beta_1 = \beta_2$ Is Dynamically Special in Adam](https://arxiv.org/abs/2601.21739) | 本文揭示了Adam优化器中 $\beta_1 = \beta_2$ 在动力学上特殊的具体机制：连续时间极限下，归一化更新中与两个记忆时间差成正比的幅度滞后项恰好在两参数相等时消失，使得对角线区域成为结构上不存在失配诱发响应的唯一情形。 |
 | [^39] | [Projection-based filtering in high dimensions via score-based diffusions](https://arxiv.org/abs/2510.23197) | 该论文的核心贡献是提出了一种基于分数匹配扩散模型的方法来估计观测值向低维流形的度量投影，从而在高维空间中实现对潜在信号的去噪与滤波。 |
-| [^40] | [A Collectivist, Economic Vision for AI](https://arxiv.org/abs/2507.06268) | 该论文提出人工智能的发展不应仅以人类个体认知为基准去追求更多数据和算力，而应在算法设计层面将经济与社会概念同计算与推理概念深度融合，正视智能的社会与文化根源。 |
-| [^41] | [One-Shot Learning for k-SAT](https://arxiv.org/abs/2502.07135) | 本文研究了能否从单个满足赋值样本中高效学习 k-SAT 公式的温度参数 β 的问题，探讨并改进了单样本学习的可行性阈值条件。 |
-| [^42] | [Marginal and Conditional Importance Measures from Machine Learning Models and Their Relationship with Conditional Average Treatment Effect](https://arxiv.org/abs/2501.16988) | 本文提出了基于真实条件期望函数的边际变量重要性度量（MVIM）和条件变量重要性度量（CVIM）两种模型无关的黑箱模型解释方法，通过偏差-方差分解分析了高相关预测变量下MVIM估计偏差的来源，并探讨了这些重要性度量与条件平均处理效应（CATE）之间的关系。 |
-| [^43] | [Quantifying the effect of distribution shift on minimum norm interpolation](https://arxiv.org/abs/2406.13944) | 该论文首次刻画了训练阶段包含少量测试分布样本时，合并最小范数插值在协变量偏移和模型偏移下的偏差与方差，并揭示出低信噪比下增加数据总是有害、高信噪比下满足一定条件时迁移学习才有益的现象。 |
-| [^44] | [Transfer Operators from Batches of Unpaired Points via Entropic Transport Kernels](https://arxiv.org/abs/2402.08425) | 本文提出了一种通过熵传输核从批次的未配对点估计随机变量$X$和$Y$的联合概率的方法，并在理论上证明了其收敛性质。 |
+| [^40] | [Inference on Variable Importance for Treatment Effect Heterogeneity: Shapley Values and Beyond](https://arxiv.org/abs/2510.18843) | 该论文基于函数值参数的半参数理论，提出了一个利用Shapley值评估异质性处理效应中变量重要性的推断框架，在使用机器学习算法时依然有效，并成功应用于传染病预防策略。 |
+| [^41] | [A Collectivist, Economic Vision for AI](https://arxiv.org/abs/2507.06268) | 该论文提出人工智能的发展不应仅以人类个体认知为基准去追求更多数据和算力，而应在算法设计层面将经济与社会概念同计算与推理概念深度融合，正视智能的社会与文化根源。 |
+| [^42] | [One-Shot Learning for k-SAT](https://arxiv.org/abs/2502.07135) | 本文研究了能否从单个满足赋值样本中高效学习 k-SAT 公式的温度参数 β 的问题，探讨并改进了单样本学习的可行性阈值条件。 |
+| [^43] | [Marginal and Conditional Importance Measures from Machine Learning Models and Their Relationship with Conditional Average Treatment Effect](https://arxiv.org/abs/2501.16988) | 本文提出了基于真实条件期望函数的边际变量重要性度量（MVIM）和条件变量重要性度量（CVIM）两种模型无关的黑箱模型解释方法，通过偏差-方差分解分析了高相关预测变量下MVIM估计偏差的来源，并探讨了这些重要性度量与条件平均处理效应（CATE）之间的关系。 |
+| [^44] | [Quantifying the effect of distribution shift on minimum norm interpolation](https://arxiv.org/abs/2406.13944) | 该论文首次刻画了训练阶段包含少量测试分布样本时，合并最小范数插值在协变量偏移和模型偏移下的偏差与方差，并揭示出低信噪比下增加数据总是有害、高信噪比下满足一定条件时迁移学习才有益的现象。 |
+| [^45] | [Transfer Operators from Batches of Unpaired Points via Entropic Transport Kernels](https://arxiv.org/abs/2402.08425) | 本文提出了一种通过熵传输核从批次的未配对点估计随机变量$X$和$Y$的联合概率的方法，并在理论上证明了其收敛性质。 |
 
 # 详细
 
@@ -595,7 +596,21 @@
 
     arXiv:2510.23197v2 Announce Type: replace-cross  Abstract: We consider the problem of recovering a latent signal $X$ from its noisy observation $Y$. The unknown law $\mathbb{P}^X$ of $X$, and in particular its support $\mathscr{M}$, are accessible only through a large sample of i.i.d.\ observations. We further assume $\mathscr{M}$ to be a low-dimensional submanifold of a high-dimensional Euclidean space $\mathbb{R}^d$. As a filter or denoiser $\widehat X$, we suggest an estimator of the metric projection $\pi_{\mathscr{M}}(Y)$ of $Y$ onto the manifold $\mathscr{M}$. To compute this estimator, we study an auxiliary semiparametric model in which $Y$ is obtained by adding isotropic Laplace noise to $X$. Using score matching within a corresponding diffusion model, we obtain an estimator of the Bayesian posterior $\mathbb{P}^{X \mid Y}$ in this setup. Our main theoretical results show that, in the limit of high dimension $d$, this posterior $\mathbb{P}^{X\mid Y}$ is concentrated near the de
     
-[^40]: 一种集体主义的、经济视角的人工智能愿景
+[^40]: 关于处理效应异质性变量重要性的推断：Shapley值及其他方法
+
+    Inference on Variable Importance for Treatment Effect Heterogeneity: Shapley Values and Beyond
+
+    [https://arxiv.org/abs/2510.18843](https://arxiv.org/abs/2510.18843)
+
+    该论文基于函数值参数的半参数理论，提出了一个利用Shapley值评估异质性处理效应中变量重要性的推断框架，在使用机器学习算法时依然有效，并成功应用于传染病预防策略。
+
+    
+
+    我们提供了一个推断框架，用于评估异质性处理效应中的变量重要性。这种评估在医学等高风险领域尤为有用，因为在这些领域中，决策者往往不愿依赖黑箱式的治疗推荐算法。我们所考虑的变量重要性度量是局部性的，即它们可能因个体而异，而推断则是全局性的，即检验某一给定变量是否对任何个体都重要。我们的方法建立在函数值参数半参数理论的最新进展之上，即使采用统计机器学习算法来量化处理效应异质性时也依然有效。我们展示了该方法在传染病预防策略中的适用性。
+
+    arXiv:2510.18843v3 Announce Type: replace-cross  Abstract: We provide an inferential framework to assess variable importance for heterogeneous treatment effects. This assessment is especially useful in high-risk domains such as medicine, where decision makers hesitate to rely on black-box treatment recommendation algorithms. The variable importance measures we consider are local in that they may differ across individuals, while the inference is global in that it tests whether a given variable is important for any individual. Our approach builds on recent developments in semiparametric theory for function-valued parameters, and is valid even when statistical machine learning algorithms are employed to quantify treatment effect heterogeneity. We demonstrate the applicability of our method to infectious disease prevention strategies.
+    
+[^41]: 一种集体主义的、经济视角的人工智能愿景
 
     A Collectivist, Economic Vision for AI
 
@@ -609,7 +624,7 @@
 
     arXiv:2507.06268v4 Announce Type: replace-cross  Abstract: Information technology is in the midst of a revolution in which omnipresent data collection and machine learning are impacting the human world as never before. The word ``intelligence'' is being used as a North Star for the development of this technology, with human cognition viewed as a baseline. This view neglects the fact that humans are social animals and that much of our intelligence is social and cultural in origin. Moreover, failing to properly situate aspects of intelligence at the social level contributes to the treatment of the societal consequences of technology as an afterthought. The path forward is not merely more data and compute, and not merely more attention paid to cognitive or symbolic representations, but a thorough blending of economic and social concepts with computational and inferential concepts at the level of algorithm design.
     
-[^41]: k-SAT 的单样本学习
+[^42]: k-SAT 的单样本学习
 
     One-Shot Learning for k-SAT
 
@@ -623,7 +638,7 @@
 
     arXiv:2502.07135v4 Announce Type: replace-cross  Abstract: Consider a $k$-SAT formula $\Phi$ where every variable appears at most $d$ times, and let $\sigma$ be a satisfying assignment of $\Phi$ sampled proportionally to $e^{\beta m(\sigma)}$ where $m(\sigma)$ is the number of variables set to true and $\beta$ is a real parameter. Given $\Phi$ and $\sigma$, can we learn the value of $\beta$ efficiently?   This problem falls into a recent line of work about single-sample (``one-shot'') learning of Markov random fields. The $k$-SAT setting we consider here was recently studied by Galanis, Kalavasis, and Kandiros (SODA'24), who showed that single-sample learning is possible when roughly $d\leq 2^{k/6.45}$ (as $\beta\to0$) and impossible when $d\geq (k+1) 2^{k-1}$. Crucially, for their impossibility results they used the existence of unsatisfiable instances which, aside from the gap in $d$, left open the question of whether the feasibility threshold for one-shot learning is dictated by the
     
-[^42]: 基于机器学习模型的边际与条件重要性度量及其与条件平均处理效应的关系
+[^43]: 基于机器学习模型的边际与条件重要性度量及其与条件平均处理效应的关系
 
     Marginal and Conditional Importance Measures from Machine Learning Models and Their Relationship with Conditional Average Treatment Effect
 
@@ -637,7 +652,7 @@
 
     arXiv:2501.16988v3 Announce Type: replace-cross  Abstract: Interpreting black-box machine learning models is challenging due to their strong dependence on data and their inherently non-parametric nature. This paper reintroduces the concept of importance through the ``Marginal Variable Importance Metric" (MVIM), a model-agnostic measure of predictor importance based on the true conditional expectation function. The MVIM evaluates predictors' influence on continuous or discrete outcomes. A permutation-based estimation approach, inspired by \citet{breiman2001random} and \citet{fisher2019all}, is proposed to estimate MVIM. The MVIM estimator is biased when predictors are highly correlated, as black-box models struggle to extrapolate in low-probability regions. To address this, we investigate the bias-variance decomposition of MVIM to understand the source and pattern of the bias under high correlation. A Conditional Variable Importance Metric (CVIM), adapted from \citet{strobl2008condition
     
-[^43]: 量化分布偏移对最小范数插值的影响
+[^44]: 量化分布偏移对最小范数插值的影响
 
     Quantifying the effect of distribution shift on minimum norm interpolation
 
@@ -651,7 +666,7 @@
 
     arXiv:2406.13944v3 Announce Type: replace-cross  Abstract: This paper establishes the generalization error of pooled min-norm interpolation in transfer learning with data from diverse distributions. Min-norm interpolators arise naturally as implicitly regularized limits of modern machine learning algorithms, and prior work has characterized their out-of-distribution risk when samples from the test distribution are unavailable during training. In many applications, however, a limited number of test samples may be available during training, yet the behavior of min-norm interpolation in this regime remains poorly understood. We address this gap by characterizing the bias and variance of pooled min-norm interpolation under both covariate shift and model shift. Our results hold for general covariate distributions. For isotropic designs under model shift, we show that adding data always hurts when the signal-to-noise ratio (SNR) is low. At higher SNR, transfer learning is beneficial provided
     
-[^44]: 通过熵传输核将未配对点的批次转移算子进行估计
+[^45]: 通过熵传输核将未配对点的批次转移算子进行估计
 
     Transfer Operators from Batches of Unpaired Points via Entropic Transport Kernels
 

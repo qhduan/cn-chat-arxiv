@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.14985",
     "context": "Title: TreeSweeper: Expected Permutation Feature Importance for Decision Tree Ensembles\nAbstract: arXiv:2612.14985v1 Announce Type: new  Abstract: Permutation feature importance (PFI) is a widely used explainability method for decision tree ensembles. It estimates feature importance by measuring the decrease in predictive performance after randomly permuting a feature. As the process involves random permutations, practitioners often repeat the computation several times and average the results. Ideally, one would instead compute the Expected Permutation Feature Importance (EPFI), the average over all possible permutations. Our TreeSweeper algorithm does exactly that efficiently for decision tree ensembles.   TreeSweeper performs a left-to-right sweep over the model: starting with every split on feature $f$ going left and gradually switching them to the right. This sweep computes all possible predictions obtained by changing the value of $f$. For evaluation metrics like accuracy, MSE, and $R^2$, and an ensemble with $T$ trees, $K$ nodes per tree, and depth $D$, TreeSweeper computes t",
     "path": "papers/26/12/2612.14985.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1258,
+    "translated_title": "TreeSweeper：面向决策树集成的期望置换特征重要性算法",
+    "translated_abstract": "置换特征重要性（PFI）是一种广泛用于决策树集成的可解释性方法。它通过测量随机置换某个特征后预测性能的下降程度来估计该特征的重要性。由于该过程涉及随机置换，实践者通常需要重复计算多次并对结果取平均。理想情况下，应当直接计算期望置换特征重要性（EPFI），即对所有可能置换取平均值。我们的TreeSweeper算法正是高效地针对决策树集成精确完成这一计算。TreeSweeper对模型执行从左到右的扫描：从特征f的所有分裂节点都走左分支开始，逐步将其切换到右分支。这种扫描能够计算出改变特征f的取值后所得到的所有可能预测结果。对于准确率、MSE和R²等评估指标，以及包含T棵树、每棵树K个节点、深度为D的集成模型，TreeSweeper计算……（原文摘要在此处截断）",
+    "tldr": "提出TreeSweeper算法，通过对决策树集成进行从左到右的扫描，高效精确地计算期望置换特征重要性（EPFI），避免了传统随机置换方法需重复多次计算再取平均的做法。",
+    "en_tdlr": "TreeSweeper efficiently computes the exact Expected Permutation Feature Importance (EPFI) for decision tree ensembles through a left-to-right sweep over the model, eliminating the need for repeated random permutation sampling."
 }

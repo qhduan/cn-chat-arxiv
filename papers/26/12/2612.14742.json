@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.14742",
     "context": "Title: GRIPS: Evidence-grounded RAG for Sustainable Public Procurement\nAbstract: arXiv:2612.14742v1 Announce Type: new  Abstract: Sustainable public procurement requires evidence-based sustainability criteria, yet drafting them remains manual, time-consuming, and difficult to standardize across groups of goods and services. We present GRIPS (Grounded Retrieval In Procurement Sustainability), an accessible retrieval-augmented generation framework that assists procurement experts in drafting criteria grounded in authoritative documents. GRIPS integrates hierarchical document ingestion, hybrid retrieval, cross-encoder re-ranking, and adaptive evidence verification. We compare eight generation strategies spanning direct in-context prompting, Chain-of-Thought reasoning, and Tree-of-Thought search, including retrieval-grounded planning tailored to hierarchical procurement criteria. We evaluate this framework through a case study using Swiss national sustainability recommendations. Our evaluation combines LLM-as-a-Judge with assessment by native German-speaking procuremen",
     "path": "papers/26/12/2612.14742.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1001,
+    "translated_title": "GRIPS：面向可持续公共采购的证据支撑型检索增强生成框架",
+    "translated_abstract": "可持续公共采购需要基于证据的可持续性标准，然而起草这些标准目前仍是手动、耗时的，且难以在不同商品和服务类别之间实现标准化。我们提出了GRIPS（Grounded Retrieval In Procurement Sustainability，采购可持续性证据支撑检索），这是一个易于使用的检索增强生成框架，可帮助采购专家起草以权威文件为依据的标准。GRIPS集成了层次化文档摄取、混合检索、交叉编码器重排序以及自适应证据验证。我们比较了八种生成策略，涵盖直接的上下文提示、思维链推理和思维树搜索，其中包括针对层次化采购标准量身定制的证据支撑式规划方法。我们通过一项基于瑞士国家可持续性建议的案例研究对该框架进行了评估。评估结合了大模型评审（LLM-as-a-Judge）与德语母语采购专家的人工评估。",
+    "tldr": "GRIPS是一个证据支撑的检索增强生成框架，通过层次化文档摄取、混合检索、重排序和自适应证据验证等技术，帮助采购专家高效起草以权威文件为依据的可持续公共采购标准，并系统比较了八种生成策略。",
+    "en_tdlr": "GRIPS is an accessible evidence-grounded RAG framework that integrates hierarchical document ingestion, hybrid retrieval, cross-encoder re-ranking, and adaptive evidence verification to help procurement experts draft sustainability criteria, evaluated across eight generation strategies in a Swiss national case study."
 }

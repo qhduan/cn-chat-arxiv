@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.13712",
     "context": "Title: Large Multimodal Model-based V2X Communication with Quantized Feature Enhancement\nAbstract: arXiv:2612.13712v1 Announce Type: cross  Abstract: Recent advances in large multimodal models (LMMs) have significantly enhanced the integration of vehicle-to-everything (V2X) communication systems with diverse sensing data, such as RGB images and LiDAR point clouds. In this paper, we propose a novel quantized feature-enhanced LMM framework for V2X communications (QF-LMMV2X). The key idea of QF-LMMV2X is to use a state-of-the-art LMM to interpret vehicular sensing data and then generate control commands for vehicular tasks. To reduce sensing data feedback overhead, vehicular user equipment (VUE) captures multimodal sensing data, extracts high-level task-relevant features, and transmits compact representations to a roadside unit (RSU). In particular, we propose a foreground-background separation (FBS) technique that transmits decision-making foreground objects more frequently than background information, reducing the feedback overhead by more than 60%. The RSU processes these features w",
     "path": "papers/26/12/2612.13712.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1289,
+    "translated_title": "基于大型多模态模型的量化特征增强车联网（V2X）通信",
+    "translated_abstract": "大型多模态模型的最新进展显著促进了车联网通信系统与多种感知数据（如RGB图像和激光雷达点云）的融合。在本文中，我们提出了一种新颖的面向车联网通信的量化特征增强大型多模态模型框架（QF-LMMV2X）。QF-LMMV2X的核心思想是利用最先进的大型多模态模型来解读车辆感知数据，进而为车辆任务生成控制命令。为了降低感知数据反馈的开销，车载用户设备（VUE）捕获多模态感知数据，提取高层任务相关特征，并将紧凑的表示传输至路侧单元（RSU）。特别地，我们提出了一种前景-背景分离（FBS）技术，该技术对用于决策的前景物体的传输频率高于背景信息，从而将反馈开销降低60%以上。RSU对这些特征进行处理（摘要原文在此处被截断）。",
+    "tldr": "本文提出了一种用于车联网通信的量化特征增强大型多模态模型框架QF-LMMV2X，通过前景-背景分离技术将感知数据反馈开销降低60%以上，实现了车辆感知数据解读与车辆任务控制命令生成的高效融合。",
+    "en_tdlr": "This paper proposes QF-LMMV2X, a quantized feature-enhanced large multimodal model framework for V2X communications that leverages foreground-background separation to reduce sensing data feedback overhead by over 60%."
 }

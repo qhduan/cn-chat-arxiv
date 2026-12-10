@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2608.01867",
     "context": "Title: CRISP: Critical Step Perception for Training Efficient Deep Search Agents\nAbstract: arXiv:2608.01867v3 Announce Type: replace  Abstract: Large language models (LLMs) are increasingly extended into deep search agents that solve complex questions through multi-step interaction with external search and browsing tools. However, existing agents often incur substantial computational and interaction costs, generating lengthy trajectories that contain redundant queries, inefficient exploration, and irrelevant observations. Existing efficiency-oriented methods usually encourage agents to use tools less frequently, but treating all tool interactions uniformly may also suppress steps that gather necessary evidence. In this paper, we propose CRISP, a framework for training efficient deep search agents through critical step perception. Unlike prior efficiency methods that uniformly penalize tool use, CRISP distinguishes interactions that gather necessary evidence from redundant ones and shapes the training reward to preserve the former while pruning the latter, improving efficienc",
     "path": "papers/26/08/2608.01867.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 912,
+    "translated_title": "CRISP：面向高效深度搜索智能体训练的关键步骤感知",
+    "translated_abstract": "大型语言模型（LLMs）正日益被扩展为深度搜索智能体，通过与外部搜索和浏览工具的多步交互来解决复杂问题。然而，现有智能体往往会产生大量的计算和交互成本，生成包含冗余查询、低效探索和无关观察的冗长轨迹。现有的效率导向方法通常鼓励智能体减少工具使用频率，但将所有工具交互一视同仁地处理，也可能抑制收集必要证据的关键步骤。在本文中，我们提出了CRISP，一个通过关键步骤感知来训练高效深度搜索智能体的框架。与以往统一惩罚工具使用的效率方法不同，CRISP能够区分收集必要证据的交互与冗余交互，并通过塑造训练奖励来保留前者、剪除后者，从而提升效率。",
+    "tldr": "CRISP通过关键步骤感知区分必要证据收集与冗余工具交互，并据此设计训练奖励，在保留关键步骤的同时剪除冗余步骤，从而训练出更高效的深度搜索智能体。",
+    "en_tdlr": "CRISP perceives critical steps to distinguish evidence-gathering interactions from redundant ones, shaping training rewards to preserve the former while pruning the latter, thereby training more efficient deep search agents."
 }

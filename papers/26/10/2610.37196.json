@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2610.37196",
     "context": "Title: Selectable Headroom: How Much Best-of-N Can Gain in World Action Models and Where to Find It\nAbstract: arXiv:2610.37196v2 Announce Type: replace-cross  Abstract: World action models (WAMs) enable test-time action selection by predicting the consequences of candidate actions. But how much can selection improve a fixed policy? Standard oracle estimates execute each candidate once and select the best realized outcome, mixing candidate quality with continuation randomness. We introduce a denoised counterfactual protocol that uses reproducible branching and held-out continuations to measure selectable headroom. Across four WAMs and two benchmarks, single-continuation estimates overstate the headroom of native samples: even an in-sample oracle using 17 continuations retains only 52-66% of the original estimate. Structured axis perturbations instead yield up to 16 percentage points of headroom over the policy chunk. For both WAMs with action-conditioned imagination, linear probes recover candidate-ranking information from imagined futures, whereas the Cosmos Policy value head captures little o",
     "path": "papers/26/10/2610.37196.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1407,
+    "translated_title": "可选择的提升空间：世界动作模型中Best-of-N能获得多少收益以及从何处寻找",
+    "translated_abstract": "世界动作模型通过预测候选动作的后果，使测试时的动作选择成为可能。但选择机制究竟能将一个固定策略提升多少？标准的oracle估计方法会对每个候选动作执行一次并选取最佳的实际结果，这混淆了候选动作的质量与后续轨迹的随机性。我们提出了一种去噪的反事实测量协议，利用可复现的分支和留出的后续轨迹来衡量可选择的真实提升空间。在四个世界动作模型和两个基准测试上，基于单一后续轨迹的估计高估了原生样本的提升空间：即使是使用17条后续轨迹的样本内oracle，也只能保留原始估计的52-66%。相比之下，结构化的轴扰动方法能带来高达16个百分点的提升空间。对于两个具备动作条件想象能力的模型，线性探针能够从想象出的未来中恢复候选动作的排序信息，而Cosmos Policy的价值头几乎无法捕捉到这些信息。",
+    "tldr": "本文提出一种去噪的反事实测量协议，发现世界动作模型中Best-of-N的真实提升空间远低于单一轨迹估计（仅保留52-66%），而结构化轴扰动和利用线性探针从想象未来中提取候选排序信息能更有效地挖掘这一提升空间。",
+    "en_tdlr": "This paper introduces a denoised counterfactual protocol showing that single-continuation estimates overstate Best-of-N headroom in world action models (retaining only 52-66%), while structured axis perturbations and linear probes extracting candidate-ranking information from imagined futures offer more effective ways to unlock selectable headroom."
 }

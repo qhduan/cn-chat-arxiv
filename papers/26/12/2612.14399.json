@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.14399",
     "context": "Title: Can Language Models Learn When to Draw Scalar Implicatures?\nAbstract: arXiv:2612.14399v1 Announce Type: new  Abstract: Recent work trains language models to draw pragmatic inferences, such as reading \"some\" as \"not all\", and reports that they draw them more often. We test whether training also teaches models when such an inference is not warranted. We study scalar implicature, whose interpretation depends on the speaker's knowledge, and build a contrast set in which the utterance stays fixed and only the speaker's knowledge changes. We fine-tune four models (Qwen3 1.7B, 4B and 8B and OLMo-2 7B) under up to six training conditions, including counterfactual rationales and minimal pairs with matched controls, and test them on transfer sets that remove the surface cues of the training data. We find that balanced and counterfactual training make every model selective on held-out scenarios, but this selectivity does not generalize reliably when access cues change. When the access description mentions a second set of objects, mean selectivity falls below 30% in",
     "path": "papers/26/12/2612.14399.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1370,
+    "translated_title": "语言模型能否学会何时进行标量含义推理？",
+    "translated_abstract": "近期的研究通过训练语言模型进行语用推理，例如将“some（一些）”理解为“并非全部”，并报告称模型进行此类推理的频率有所提高。我们测试的是：训练是否也能教会模型在何种情况下不应进行此类推理。我们研究标量含义——其解读取决于说话者的知识状态——并构建了一个对比数据集，其中话语保持不变，只有说话者的知识发生变化。我们在多达六种训练条件下微调了四个模型（Qwen3 1.7B、4B、8B 以及 OLMo-2 7B），训练条件包括反事实理由和带有匹配对照的最小对立对，并在移除了训练数据表面线索的迁移集上进行测试。我们发现，平衡训练和反事实训练使每个模型在保留场景中都具有选择性，但当访问线索发生变化时，这种选择性无法可靠地泛化。当访问描述提到第二组对象时，平均选择性降至30%以下。",
+    "tldr": "该论文通过构建话语不变、仅改变说话者知识的对比数据集，发现平衡与反事实训练能让语言模型学会有选择性地进行标量含义推理，但这种选择性在面对访问线索变化时无法可靠泛化。",
+    "en_tdlr": "By building contrast sets where the utterance stays fixed and only the speaker's knowledge varies, this paper shows that balanced and counterfactual training teach language models to draw scalar implicatures selectively, but this selectivity fails to generalize reliably when access cues change."
 }

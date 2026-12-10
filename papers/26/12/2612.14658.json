@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.14658",
     "context": "Title: AI That Belongs to Us: Finding Common Ground in a Swiss Public Dialogue\nAbstract: arXiv:2612.14658v1 Announce Type: new  Abstract: AI systems increasingly shape how people access information and make decisions. This has motivated growing efforts to give the public a greater voice in how these systems behave and are governed. Yet public input is not self-interpreting: apparent majorities may reflect shared views, depend on who participates, or mask systematic differences across groups. We examine these tensions through the Swiss National AI Dialogue (SNAD), an open, multilingual consultation developed alongside Apertus to explore how public preferences can inform a sovereign, publicly funded foundation model. The dialogue was available in four national languages plus English and included 1,314 participants. Respondents converged on several priorities, including Swiss control over AI, local control of user data, and human authority in consequential decisions; these conclusions were stable to reweighting for age and region. Most disagreement occurred within rather than",
     "path": "papers/26/12/2612.14658.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1255,
+    "translated_title": "属于我们的AI：在瑞士公众对话中寻找共识",
+    "translated_abstract": "AI系统日益影响着人们获取信息和做出决策的方式。这促使人们不断努力，让公众对这些系统的行为方式及其治理拥有更大的话语权。然而，公众意见并不会自我诠释：表面上的多数意见可能反映的是共同观点，可能取决于参与者是谁，也可能掩盖了不同群体之间系统性的差异。我们通过“瑞士国家AI对话”（SNAD）来审视这些张力——这是一项与Apertus一同开发的开放、多语种公众咨询，旨在探索公众偏好如何为一项主权性的、由公共资金资助的基础模型提供依据。该对话以四种国家语言加英语提供，共有1,314名参与者。受访者在若干优先事项上达成一致，包括瑞士对AI的控制权、用户数据的本地化管理，以及在重大决策中由人类掌握最终决定权；这些结论在按年龄和地区重新加权后依然稳定。大多数分歧发生在内部而非……（摘要原文在此处截断）",
+    "tldr": "瑞士国家AI对话（SNAD）通过1,314名多语言参与者的公众咨询发现，公众在AI主权控制、用户数据本地化和重大决策的人类权威等议题上达成了稳定共识，而大多数分歧存在于群体内部而非群体之间。",
+    "en_tdlr": "The Swiss National AI Dialogue (SNAD), with 1,314 multilingual participants, reveals stable public consensus on sovereign AI control, local data governance, and human authority in consequential decisions, with most disagreement occurring within rather than across groups."
 }

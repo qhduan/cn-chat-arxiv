@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2609.35244",
     "context": "Title: Horizontal or Vertical? Managerial Attention and Organizational Structure\nAbstract: arXiv:2609.35244v2 Announce Type: replace  Abstract: This paper analyzes horizontal and vertical organizational structures in a team-theoretic framework in which all agents share a common objective and there are no incentive conflicts. It isolates how limited managerial attention and heterogeneous communication abilities shape information aggregation. Workers receive noisy signals about the state of the world and communicate reports to a decision-maker whose meeting time is relatively more constrained. The clarity of each report depends endogenously on meeting lengths and the workers' heterogeneous communication and processing abilities. When workers possess identical communication abilities, the horizontal structure is always preferred because it allows the decision-maker to weight signals optimally without compounding transmission noise. Conversely, when workers have asymmetric communication abilities and the best communicator acts as an intermediary, then for workers with sufficient",
     "path": "papers/26/09/2609.35244.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1057,
+    "translated_title": "横向还是纵向？管理者注意力与组织结构",
+    "translated_abstract": "本文在一个团队理论的框架下分析了横向与纵向组织结构，在该框架中所有代理人共享共同目标，不存在激励冲突。论文分离出了有限的管理者注意力以及异质性的沟通能力如何塑造信息聚合。员工接收关于世界状态的含噪信号，并向决策者传达报告，而决策者的会议时间相对更为受限。每份报告的清晰程度内生地取决于会议时长以及员工异质性的沟通与处理能力。当员工拥有相同的沟通能力时，横向结构总是更优，因为它使决策者能够对信号进行最优加权，而不会叠加传递噪声。相反，当员工具有不对称的沟通能力且最佳沟通者充当中介时，那么对于具有足够……（原文摘要在此处截断）",
+    "tldr": "该论文在无利益冲突的团队理论框架下研究了管理者有限注意力与员工异质沟通能力对组织结构选择的影响，发现当员工沟通能力相同时横向结构更优，而当能力不对称且最佳沟通者充当中介时纵向结构可能更优。",
+    "en_tdlr": "This paper shows that in a team-theoretic framework with limited managerial attention, the horizontal structure is always preferred when workers have identical communication abilities, whereas a vertical structure may be favored when the best communicator acts as an intermediary among workers with asymmetric abilities."
 }

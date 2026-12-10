@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.13986",
     "context": "Title: MaxSim Is Not One Function: LIRK-Bench, a Benchmark of CPU Late-Interaction Kernels for ColBERT-Style Reranking\nAbstract: arXiv:2612.13986v1 Announce Type: new  Abstract: Late-interaction (MaxSim) libraries for ColBERT-style reranking differ in normalization, clamping and padding, so a latency comparison without a correctness check compares different functions. We present LIRK-Bench (Late-Interaction Reranking Kernels), which checks each implementation against a float64 reference of its own scoring contract on rerank calls from the open-source code-search engine sweet-search and two BEIR datasets. It compares the engine's int4 kernel, sweet-maxsim, with NumPy, PyTorch, maxsim-cpu, NextPlaid and NumKong on five CPUs under a recorded freeze. The checks found two new defects, including invalid NumKong scores on Intel AMX CPUs, and confirmed a known one. Choices almost harmless on ColBERTv2 are costly on answerai-colbert-small, whose candidate scores lie close together: the int4 rule loses up to 21% of its nDCG@10, and NumKong reaches about half of its exact score. For ColBERTv2, a test fixed before the held-",
     "path": "papers/26/12/2612.13986.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1697,
+    "translated_title": "MaxSim 并非单一函数：LIRK-Bench——面向 ColBERT 风格重排序的 CPU 后期交互内核基准测试",
+    "translated_abstract": "用于 ColBERT 风格重排序的后期交互（MaxSim）库在归一化、截断和填充方式上各不相同，因此缺乏正确性检查的延迟比较实际上是在比较不同的函数。我们提出了 LIRK-Bench（后期交互重排序内核基准），它在来自开源代码搜索引擎 sweet-search 和两个 BEIR 数据集的重排序调用上，将每个实现与其自身评分契约对应的 float64 参考实现进行对比检验。该基准在五个 CPU 上、在记录的代码冻结版本下，将该引擎的 int4 内核 sweet-maxsim 与 NumPy、PyTorch、maxsim-cpu、NextPlaid 和 NumKong 进行了比较。这些检验发现了两个新缺陷（包括 NumKong 在 Intel AMX CPU 上产生无效分数），并证实了一个已知缺陷。在 ColBERTv2 上几乎无害的实现选择，在候选分数彼此接近的 answerai-colbert-small 上代价高昂：int4 规则最多损失 21% 的 nDCG@10，NumKong 的得分仅达到其精确分数的一半左右。对于 ColBERTv2，在冻结前固定……（摘要原文在此处截断）",
+    "tldr": "本文提出 LIRK-Bench，首个对 ColBERT 风格重排序的 CPU 后期交互（MaxSim）内核进行正确性校验的基准，发现了包括 NumKong 在 Intel AMX CPU 上产生无效分数在内的两个新缺陷，并揭示了在 answerai-colbert-small 等分数接近的场景下不精确实现会导致高达 21% 的 nDCG@10 损失。",
+    "en_tdlr": "LIRK-Bench is a correctness-verified benchmark of CPU late-interaction (MaxSim) kernels for ColBERT-style reranking that uncovers two new defects (including invalid NumKong scores on Intel AMX CPUs) and shows that choices nearly harmless on ColBERTv2 can cost up to 21% nDCG@10 on answerai-colbert-small."
 }

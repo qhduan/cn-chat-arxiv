@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.14168",
     "context": "Title: LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels\nAbstract: arXiv:2612.14168v1 Announce Type: new  Abstract: While custom TPU Pallas kernels are widely deployed to drive the performance of large-scale machine learning workloads, they are vulnerable to subtle defects in block tiling, output-block revisits, asynchronous Direct Memory Access (DMA) synchronization, or discrepancies with JAX references. We present LePallas, a Lean 4 formal verification framework that verifies TPU Pallas kernels against these defects directly on their Mosaic MLIR through two complementary workflows. First, for standalone execution safety, LePallas parses the lowered IR into an AST and proves, against a Lean 4 execution model of TPU grids, VMEM memory, and asynchronous DMA, that the kernel respects tiling and on-chip memory rules and that its DMA transfers are race-free. Second, for functional equivalence against a JAX reference, LePallas encodes the kernel's Mosaic MLIR and the reference program through two independent translators into a common Lean 4 value model, an",
     "path": "papers/26/12/2612.14168.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1388,
+    "translated_title": "LePallas：基于 Lean 辅助的 TPU Pallas 内核形式化验证",
+    "translated_abstract": "尽管定制的 TPU Pallas 内核被广泛部署以提升大规模机器学习工作负载的性能，但它们容易受到分块、输出块重复访问、异步直接内存访问（DMA）同步或与 JAX 参考实现不一致等方面的细微缺陷的影响。我们提出了 LePallas，这是一个 Lean 4 形式化验证框架，通过两个互补的工作流程，直接在 TPU Pallas 内核的 Mosaic MLIR 上针对这些缺陷进行验证。首先，针对独立执行的安全性，LePallas 将降级后的 IR 解析为 AST，并基于 TPU 网格、VMEM 内存和异步 DMA 的 Lean 4 执行模型，证明内核遵守分块和片上内存规则，且其 DMA 传输是无数据竞争的。其次，针对与 JAX 参考实现的函数等价性，LePallas 通过两个独立的翻译器将内核的 Mosaic MLIR 和参考程序编码到一个通用的 Lean 4 值模型中……（原文摘要在此处截断）",
+    "tldr": "LePallas 是一个基于 Lean 4 的形式化验证框架，通过“独立执行安全验证”和“与 JAX 参考实现的功能等价验证”两个互补工作流程，直接在 Mosaic MLIR 层面对 TPU Pallas 内核中的分块、DMA 同步等细微缺陷进行证明。",
+    "en_tdlr": "LePallas is a Lean 4 formal verification framework that proves TPU Pallas kernels free of subtle defects directly on their Mosaic MLIR through two complementary workflows: standalone execution safety and functional equivalence against JAX reference programs."
 }

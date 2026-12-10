@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2407.19509",
     "context": "Title: Approximate Grouping Structures in Panel Data\nAbstract: arXiv:2407.19509v2 Announce Type: replace  Abstract: In this paper, we consider approximate grouping structures in a linear panel data model with heterogeneous slope coefficients, allowing the regressor and error processes to be geometrically $\\alpha$-mixing. We characterise the asymptotic behaviour of the exponent estimator under different relative growth rates of $N$ and $T$, establish its convergence rate of $1/\\log N$ under suitable growth conditions, without requiring group separation or consistent classification, and derive a minimax lower bound for exponent estimation when the scale constant is unknown and the panel is observed at a single cross-sectional dimension. We develop a test of exact grouping and establish its asymptotic size control and consistency without requiring group separation or consistent classification. We further consider testing whether the population approximation loss is below a given tolerance. The test is based on an asymptotically valid upper confidence",
     "path": "papers/24/07/2407.19509.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1191,
+    "translated_title": "面板数据中的近似分组结构",
+    "translated_abstract": "在本文中，我们研究了具有异质斜率系数的线性面板数据模型中的近似分组结构，允许回归量和误差过程为几何α-混合过程。我们刻画了在不同N与T相对增长率下指数估计量的渐近行为，在适当的增长条件下建立了其1/log N的收敛速度，且无需要求分组分离或一致分类；并在尺度常数未知且面板仅在单一截面维度上观测的情形下，推导了指数估计的极小极大下界。我们发展了一种精确分组检验，并在无需分组分离或一致分类的条件下建立了该检验的渐近水平控制与一致性。我们进一步考虑了检验总体近似损失是否低于给定容差的问题。该检验基于渐近有效的置信上界。",
+    "tldr": "本文研究具有异质斜率系数的线性面板数据模型中的近似分组结构，在无需分组分离或一致分类的条件下建立了指数估计量的收敛速度与极小极大下界，并提出了精确分组检验和近似损失容差检验。",
+    "en_tdlr": "This paper studies approximate grouping structures in linear panel data models with heterogeneous slope coefficients, establishing the convergence rate and minimax lower bound for the exponent estimator without requiring group separation or consistent classification, and proposing tests for exact grouping and for whether the approximation loss is below a given tolerance."
 }

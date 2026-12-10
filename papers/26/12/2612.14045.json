@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.14045",
     "context": "Title: Equilibrium with Differentiated Products as the Quantile Function of the Economy\nAbstract: arXiv:2612.14045v1 Announce Type: new  Abstract: A continuum of consumers spends a budget on differentiated products in fixed supply. With homothetic preferences, the equilibrium allocation is a quantile function: the optimal-transport map, for a logarithmic cost, from the distribution of consumer characteristics (the reference) to the supply, with the price system as its potential. Homothetic preferences and Shephard's duality are the multiplicative counterparts of quasilinear utility and the Legendre transform, respectively. The reference is identified, not chosen: a consumer's choice depends only on her budget shares, which household surveys record. The quantile regions, centered at equal budget shares, consist of the products bought by the consumers with the least dispersed shares. Market clearing prescribes the Gauss curvature of a convex set, and existence, uniqueness and comparative statics of prices follow. The model is testable, and relative prices after counterfactual changes",
     "path": "papers/26/12/2612.14045.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1359,
+    "translated_title": "将差异化产品均衡视为经济的分位数函数",
+    "translated_abstract": "连续统的消费者在固定供给的差异化产品上花费预算。在位似偏好下，均衡配置是一个分位数函数：即以对数成本、从消费者特征分布（参考分布）到供给的最优传输映射，而价格系统正是其势函数。位似偏好与谢泼德对偶性分别是拟线性效用与勒让德变换的乘法对应物。参考分布是可识别的，而非被选定的：消费者的选择仅取决于其预算份额，而这一份额可由家庭调查数据记录。以等预算份额为中心的分位数区域，由预算份额最不分散的消费者所购买的产品组成。市场出清规定了凸集的高斯曲率，由此可推出价格的存在性、唯一性以及比较静态性质。该模型是可检验的，且在反事实变化后的相对价格……",
+    "tldr": "该论文证明在位似偏好下，差异化产品市场的均衡配置可刻画为经济的分位数函数——即以价格系统为势函数、从消费者特征分布到供给的对数成本最优传输映射，从而得出价格的存在性、唯一性与比较静态结果，并可利用家庭调查中的预算份额数据进行实证检验。",
+    "en_tdlr": "This paper shows that under homothetic preferences, the equilibrium allocation of differentiated products is a quantile function—an optimal-transport map with logarithmic cost from the distribution of consumer characteristics to supply, with prices as its potential—yielding existence, uniqueness, and comparative statics of prices while making the model testable through household survey budget shares."
 }

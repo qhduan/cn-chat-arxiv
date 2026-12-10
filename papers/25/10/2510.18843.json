@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2510.18843",
     "context": "Title: Inference on Variable Importance for Treatment Effect Heterogeneity: Shapley Values and Beyond\nAbstract: arXiv:2510.18843v3 Announce Type: replace-cross  Abstract: We provide an inferential framework to assess variable importance for heterogeneous treatment effects. This assessment is especially useful in high-risk domains such as medicine, where decision makers hesitate to rely on black-box treatment recommendation algorithms. The variable importance measures we consider are local in that they may differ across individuals, while the inference is global in that it tests whether a given variable is important for any individual. Our approach builds on recent developments in semiparametric theory for function-valued parameters, and is valid even when statistical machine learning algorithms are employed to quantify treatment effect heterogeneity. We demonstrate the applicability of our method to infectious disease prevention strategies.",
     "path": "papers/25/10/2510.18843.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 969,
+    "translated_title": "关于处理效应异质性变量重要性的推断：Shapley值及其他方法",
+    "translated_abstract": "我们提供了一个推断框架，用于评估异质性处理效应中的变量重要性。这种评估在医学等高风险领域尤为有用，因为在这些领域中，决策者往往不愿依赖黑箱式的治疗推荐算法。我们所考虑的变量重要性度量是局部性的，即它们可能因个体而异，而推断则是全局性的，即检验某一给定变量是否对任何个体都重要。我们的方法建立在函数值参数半参数理论的最新进展之上，即使采用统计机器学习算法来量化处理效应异质性时也依然有效。我们展示了该方法在传染病预防策略中的适用性。",
+    "tldr": "该论文基于函数值参数的半参数理论，提出了一个利用Shapley值评估异质性处理效应中变量重要性的推断框架，在使用机器学习算法时依然有效，并成功应用于传染病预防策略。",
+    "en_tdlr": "This paper proposes an inferential framework, built on semiparametric theory for function-valued parameters, that uses Shapley values to assess variable importance for heterogeneous treatment effects, remaining valid even with machine learning algorithms and demonstrated on infectious disease prevention strategies."
 }

@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.14630",
     "context": "Title: Conditioning on Control: A Latent World Model for Cross-Plant Anomaly Detection\nAbstract: arXiv:2612.14630v1 Announce Type: cross  Abstract: A change in water level or flow can be a routine response to a controller action. Its significance for monitoring depends on what the plant was doing and how it should have responded. This paper proposes a latent world model for transferring such expectations between industrial plants that share a measurable process loop. The model learns multi-step sensor predictions conditioned on recorded actuation. It uses medoids of normal operating histories to identify regimes, matches source and target regimes through their observed sensor responses, and uses the matched source dynamics as a prior for fitting target dynamics. A calibrated forecast-surprise score converts discrepancies into alarms. In a scalar transition model, we derive when a transferred prior reduces estimation error and when it causes negative transfer. We specify a bidirectional evaluation on the Secure Water Treatment and Water Distribution testbeds to distinguish the cont",
     "path": "papers/26/12/2612.14630.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1557,
+    "translated_title": "条件化于控制：一种用于跨工厂异常检测的潜在世界模型",
+    "translated_abstract": "水位或流量的变化可能是控制器动作引发的常规响应，其对监控的意义取决于工厂当时正在做什么以及它本应如何响应。本文提出一种潜在世界模型，用于在共享可测量过程回路的工业工厂之间迁移此类预期。该模型学习以记录的执行器动作为条件的多步传感器预测；它利用正常运行历史的中心点识别运行状态，通过观测到的传感器响应匹配源工厂与目标工厂的运行状态，并将匹配到的源动力学作为拟合目标动力学的先验。经过校准的预测惊讶度得分将预测差异转化为告警。在标量转移模型中，我们推导了迁移先验何时能够降低估计误差、何时会导致负迁移。我们在安全水处理与水分配两个测试平台上开展了双向评估，以区分控制……",
+    "tldr": "该论文提出一种以记录的执行器动作为条件的潜在世界模型，通过识别与匹配跨工厂的运行状态、并将源工厂动力学作为先验迁移到目标工厂，实现了跨工业工厂的异常检测，并从理论上分析了迁移先验何时有效、何时产生负迁移。",
+    "en_tdlr": "This paper proposes a latent world model conditioned on recorded actuation that enables cross-plant anomaly detection by identifying and matching operating regimes across plants and transferring source dynamics as a prior for target dynamics, with theoretical analysis of when the transferred prior reduces error versus causes negative transfer."
 }

@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.14855",
     "context": "Title: Lattice operations and negations on dual hesitant fuzzy sets and intuitionistic hesitant fuzzy sets\nAbstract: arXiv:2612.14855v1 Announce Type: new  Abstract: Dual hesitant fuzzy sets provide a natural model to represent uncertainty by allowing several possible values for both membership and non-membership degrees. However, the usual operations defined on these sets do not generate a lattice structure, which limits their algebraic treatment and may lead to undesirable behaviour in practical applications. In this paper, we address this problem by embedding dual hesitant fuzzy sets into a larger lattice, namely intuitionistic hesitant fuzzy sets. This approach allows us to define operations on dual hesitant fuzzy sets by restriction from the extended structure, ensuring that the resulting operations are well defined and compatible with their defining constraints. The construction is carried out over an arbitrary bounded lattice and is related to the lattice of intervals of the underlying structure. When restricted to the hesitant case, it provides a natural setting in which different fuzzy model",
     "path": "papers/26/12/2612.14855.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1137,
+    "translated_title": "对偶犹豫模糊集与直觉犹豫模糊集上的格运算与否定算子",
+    "translated_abstract": "对偶犹豫模糊集通过允许隶属度和非隶属度均取多个可能值，为表示不确定性提供了一种自然的模型。然而，在这些集合上通常定义的运算并不产生格结构，这限制了其代数处理方式，并可能在实际应用中导致不良行为。本文通过将对偶犹豫模糊集嵌入到一个更大的格——即直觉犹豫模糊集——中来解决这一问题。该方法使我们能够通过从扩展结构中取限制来定义对偶犹豫模糊集上的运算，从而确保所得运算定义良好并与原集合的定义约束相容。该构造建立在任意有界格之上，并与底层结构的区间格相关联。当限制到犹豫模糊情形时，它为不同的模糊模型提供了一个自然的研究框架……",
+    "tldr": "本文通过将对偶犹豫模糊集嵌入直觉犹豫模糊集这一更大的格结构中，解决了其常规运算不构成格的问题，从而在任意有界格上定义了与其约束相容的格运算与否定算子。",
+    "en_tdlr": "This paper resolves the lack of lattice structure in dual hesitant fuzzy sets by embedding them into intuitionistic hesitant fuzzy sets, enabling well-defined lattice operations and negations compatible with their defining constraints over arbitrary bounded lattices."
 }

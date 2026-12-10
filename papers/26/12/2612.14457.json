@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.14457",
     "context": "Title: Beyond Closed Vocabularies:A Benchmark for Continual Knowledge Tracing\nAbstract: arXiv:2612.14457v1 Announce Type: new  Abstract: Knowledge tracing estimates learner knowledge from educational interaction sequences. Online platforms continually introduce new exercises, yet standard benchmarks rarely specify when an exercise identity becomes directly addressable over time. Under the same chronological split, building a global item index in advance versus expanding the vocabulary through training history alters identity exposure at each evaluation boundary. We formalize this distinction through a dynamic item-incremental benchmark that expands the visible item vocabulary only through permitted training history and audits old, newly visible, and unseen target items at each task boundary. Comparisons holding item inputs, model capacity, and training schedules fixed show near-zero aggregate differences between global and shared Out-Of-Vocabulary (OOV) policies, establishing that item-identity visibility is a protocol contract to declare explicitly rather than infer from",
     "path": "papers/26/12/2612.14457.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1202,
+    "translated_title": "超越封闭词表：持续知识追踪基准",
+    "translated_abstract": "知识追踪旨在从教育交互序列中估计学习者的知识状态。在线平台会不断推出新的练习题目，然而标准基准很少明确规定练习的身份在时间推移中何时变得可直接访问。在相同的时间顺序数据划分下，提前构建全局题目索引与通过训练历史逐步扩展词表，会在每个评估边界上改变题目身份的暴露程度。我们通过一个动态的题目增量基准来形式化这一区别，该基准仅通过允许的训练历史来扩展可见的题目词表，并在每个任务边界上对旧题目、新可见题目和未见过的目标题目进行审查。在保持题目输入、模型容量和训练计划不变的比较实验中，全局词表策略与共享的词表外（OOV）策略之间的总体差异几乎为零，这表明题目身份的可见性是一个需要显式声明的协议约定，而不应从实验设置中推断得出。",
+    "tldr": "该论文提出了一个动态题目增量的持续知识追踪基准，将题目词表的可见性形式化为需要显式声明的评测协议约定，并证明在控制条件下全局词表策略与共享OOV策略的性能差异几乎为零。",
+    "en_tdlr": "This paper introduces a dynamic item-incremental benchmark for continual knowledge tracing that formalizes item-vocabulary visibility as an explicit protocol contract, showing near-zero aggregate differences between global and shared OOV policies under controlled conditions."
 }

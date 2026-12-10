@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.13809",
     "context": "Title: Factor-Augmented Local Projections with External Instruments\nAbstract: arXiv:2612.13809v1 Announce Type: new  Abstract: This paper studies factor-augmented local projections with external instruments (FA-LP-IV) in a dynamic factor model in which the outcome, the policy variable, and the controls are all measured with error. The two-step FA-LP-IV estimator, based on principal components and two-stage least squares, is consistent and asymptotically normal, unaffected in the limit by factor estimation error. Relative to standard LP-IV, factor augmentation weakens the exogeneity condition required for identification, makes the heteroskedasticity-robust standard error sufficient for inference without lag augmentation while improving efficiency, and increases effective instrument strength. These results hold even when the LP-IV controls, if measured without error, carry the same information as the factors and thus go beyond the usual informational motivation for factor augmentation. Monte Carlo simulations demonstrate these advantages at a realistic sample size",
     "path": "papers/26/12/2612.13809.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1214,
+    "translated_title": "基于外部工具变量的因子增广局部投影",
+    "translated_abstract": "本文研究了动态因子模型框架下的因子增广外部工具变量局部投影（FA-LP-IV）方法，其中结果变量、政策变量和控制变量均存在测量误差。基于主成分分析和两阶段最小二乘法的两步FA-LP-IV估计量具有一致性和渐近正态性，且在极限意义上不受因子估计误差的影响。与标准LP-IV相比，因子增广减弱了识别所需的外生性条件，使得异方差稳健标准误在无需滞后增广的情况下即可进行有效推断，同时提升了估计效率并增强了工具变量的有效强度。即使当LP-IV的控制变量（在无测量误差的情况下）与因子携带相同信息时，这些结论依然成立，因此超越了因子增广通常的信息补充动机。蒙特卡洛模拟在现实样本量下验证了这些优势。",
+    "tldr": "该论文提出FA-LP-IV估计方法，证明在变量存在测量误差时，相比标准LP-IV，因子增广能减弱外生性要求、简化统计推断、提高估计效率并增强工具变量有效强度。",
+    "en_tdlr": "This paper proposes the FA-LP-IV estimator, showing that factor augmentation is robust to measurement error and, relative to standard LP-IV, weakens the exogeneity requirement, simplifies inference, improves efficiency, and strengthens the effective instrument."
 }

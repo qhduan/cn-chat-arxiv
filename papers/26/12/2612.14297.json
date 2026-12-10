@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.14297",
     "context": "Title: Closed-Upper-Half-Plane Mode Stability for the Linearized Einstein--Maxwell Equations on Subextremal Kerr--Newman Black Holes\nAbstract: arXiv:2612.14297v1 Announce Type: cross  Abstract: We study linear mode stability of the Einstein--Maxwell equations on a subextremal charged Kerr--Newman black hole exterior ($M>0$, $Q\\neq 0$, $a^2+Q^20$ by keeping the non-self-adjoint angular operator un-diagonalized and combining a radial Laplace transform, a positive operator-pencil identity, and a static spectral gap. Second, for every $\\omega\\neq 0$, we prove a Wald-type reconstruction theorem showing that vanishing spin systems imply a pure-gauge perturbation via a first-order Killing spinor built from the aligned Maxwell field. Third, at $\\omega=0$ under $O(r^{-1})$ asymptotically flat decay, we classify stationary modes modulo gauge via the principal conformal Killing--Yano two-form: they are precisely linearized Kerr--Newman mass, electric charge, and spin variations (a three-dimensional spin vector at $a=0$), plus magnetic charge in the field-strength formulation. Combined with Hintz's real-axis theorem, this establishes clo",
     "path": "papers/26/12/2612.14297.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1616,
+    "translated_title": "亚极端Kerr-Newman黑洞上线性化爱因斯坦-麦克斯韦方程的闭上半平面模稳定性",
+    "translated_abstract": "我们研究了亚极端带电Kerr-Newman黑洞外部区域（M>0, Q≠0, a²+Q²<M²）上爱因斯坦-麦克斯韦方程的线性模稳定性。首先，通过保持非自伴角算符不被对角化，并结合径向拉普拉斯变换、正算符束恒等式以及静态谱隙，证明了……；其次，对于每个ω≠0，我们证明了一个Wald型重构定理，表明自旋系统为零即可通过由对齐麦克斯韦场构造的一阶Killing旋量得到纯规范扰动；第三，在ω=0处且在O(r⁻¹)渐近平坦衰减条件下，我们借助主共形Killing-Yano二形式对平稳模（在规范等价意义下）进行了分类：它们恰好对应于线性化的Kerr-Newman质量、电荷和自旋变化（在a=0时表现为三维自旋向量），以及在场强表述中的磁荷。结合Hintz的实轴定理，这建立了闭上半平面模稳定性……（原文摘要此处截断）",
+    "tldr": "该论文证明了亚极端Kerr-Newman黑洞上线性化爱因斯坦-麦克斯韦方程在闭上半平面内的模稳定性，并将零频平稳模分类为对应黑洞质量、电荷和自旋参数的线性化变化。",
+    "en_tdlr": "This paper establishes closed-upper-half-plane mode stability for the linearized Einstein-Maxwell equations on subextremal Kerr-Newman black holes, and classifies stationary zero-frequency modes as precisely the linearized variations of the black hole's mass, electric charge, and spin."
 }

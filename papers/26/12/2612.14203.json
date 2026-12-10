@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.14203",
     "context": "Title: HeteroMix: Dominance-Aware Time-Frequency Fusion for Heterogeneous Multivariate Time Series Forecasting\nAbstract: arXiv:2612.14203v1 Announce Type: new  Abstract: In multivariate forecasting, channels may follow different patterns, and the balance between trend and periodic behavior may change over time within a channel. HeteroMix addresses this variation through parallel temporal and spectral forecasts without imposing a fixed additive decomposition. Both branches process channels independently with shared parameters. A gate derived from autocorrelation, spectral peak concentration, and entropy assigns a mixing weight to each channel and input window. A structural consistency loss penalizes errors in cross-period changes and forecast-horizon shape. We evaluate the model on seven long-horizon datasets, four traffic datasets, and controlled synthetic series. HeteroMix has the lowest reported average mean squared error (MSE) and mean absolute error (MAE) on four of the seven long-horizon datasets. At prediction horizon 96, it also has the lowest reported MSE and MAE on all four traffic datasets, alt",
     "path": "papers/26/12/2612.14203.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1357,
+    "translated_title": "HeteroMix：面向异构多变量时间序列预测的主导性感知时频融合方法",
+    "translated_abstract": "在多变量时间序列预测中，不同通道可能遵循不同的模式，且同一通道内趋势与周期性行为之间的平衡也可能随时间发生变化。HeteroMix 通过并行的时域与频域预测分支来应对这种变化，而无需强加固定的加性分解。两个分支采用共享参数、各通道独立处理的方式运行。由自相关、频谱峰值集中度和熵导出的门控机制为每个通道和输入窗口分配混合权重。此外，结构一致性损失对跨周期变化和预测时域形状上的误差进行惩罚。研究者在七个长时程数据集、四个交通数据集以及受控合成序列上对该模型进行了评估。HeteroMix 在七个长时程数据集中的四个上取得了已报道的最低平均均方误差（MSE）和平均绝对误差（MAE）；在预测时域为 96 时，它在全部四个交通数据集上也取得了已报道的最低 MSE 和 MAE。",
+    "tldr": "HeteroMix 提出了一种主导性感知的时频融合框架，利用基于自相关、频谱峰值集中度和熵的门控机制动态混合并行的时域与频域预测分支，并结合结构一致性损失，在异构多变量时间序列长时程预测上取得了领先的精度表现。",
+    "en_tdlr": "HeteroMix introduces a dominance-aware time-frequency fusion framework that dynamically mixes parallel temporal and spectral forecasting branches via a gating mechanism derived from autocorrelation, spectral peak concentration, and entropy, together with a structural consistency loss, achieving state-of-the-art accuracy on heterogeneous multivariate long-horizon time series forecasting."
 }

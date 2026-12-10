@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.13858",
     "context": "Title: Structural density estimation under endogeneity\nAbstract: arXiv:2612.13858v1 Announce Type: new  Abstract: We develop techniques for estimation and inference on the structural density, the derivative of the distribution structural function, in a triangular model. We compare two estimators built on the same distribution regression: one smooths the estimated distribution structural function with local polynomials, the other differentiates the moment conditions. Both estimators coincide asymptotically for the local cubic specifications for which robust bias correction yields uniform confidence bands with asymptotically exact coverage. Simulations and applications to Engel curves and to a distributional Mincer earnings equation show the usefulness in finite samples.",
     "path": "papers/26/12/2612.13858.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 901,
+    "translated_title": "内生性下的结构密度估计",
+    "translated_abstract": "我们在三角模型中发展了针对结构密度的估计与推断技术，结构密度是分布结构函数的导数。我们比较了基于同一分布回归构建的两种估计量：一种是用局部多项式对估计出的分布结构函数进行平滑，另一种是对矩条件求导。在局部三次多项式设定下，两种估计量渐近一致，且稳健的偏差修正方法能够给出具有渐近精确覆盖率的联合置信带。模拟研究以及在恩格尔曲线和分布型明瑟工资方程中的应用表明了该方法在有限样本中的实用性。",
+    "tldr": "该论文在内生性三角模型中提出了基于分布回归的两种结构密度估计量（局部多项式平滑与矩条件求导），二者在局部三次设定下渐近一致，并通过稳健偏差修正实现了覆盖率渐近精确的联合置信带。",
+    "en_tdlr": "This paper develops two estimators for the structural density under endogeneity in a triangular model—one smoothing the estimated distribution structural function with local polynomials and the other differentiating moment conditions—which coincide asymptotically for local cubic specifications and, with robust bias correction, deliver uniform confidence bands with asymptotically exact coverage."
 }

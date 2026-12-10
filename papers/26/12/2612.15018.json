@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.15018",
     "context": "Title: Aligning Denoising Generative Models with Reinforcement Learning for Structure-based Drug Design\nAbstract: arXiv:2612.15018v1 Announce Type: new  Abstract: Denoising generative models have been proven effective in structure-based drug design (SBDD), yet aligning them with molecular properties via gradient guidance or direct preference optimization often suffers from biased value estimation, inefficient data utilization, and off-policy issues. In this paper, we introduce RL4SBDD, a reinforcement learning framework that provides theoretical unification of existing alignment methods and formalization of their limitations. To address these limitations, we propose RL4SBDD-M, comprising (1) a reward-conditioned policy to avoid value estimations and fully leverage training data, (2) iterative self-distillation to mitigate the off-policy problem, and (3) a sampling strategy with mixed guidance and noise reduction to improve generation quality and efficiency. Optimizing for both binding affinity and synthesizability, RL4SBDD-M achieves a state-of-the-art success rate of 58.1\\% on the CrossDocked2020",
     "path": "papers/26/12/2612.15018.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1245,
+    "translated_title": "基于强化学习对齐去噪生成模型用于基于结构的药物设计",
+    "translated_abstract": "去噪生成模型已被证明在基于结构的药物设计（SBDD）中非常有效，然而通过梯度引导或直接偏好优化将其与分子性质对齐时，往往存在价值估计偏差、数据利用效率低下以及离策略等问题。在本文中，我们提出了RL4SBDD，这是一个强化学习框架，从理论上统一了现有的对齐方法，并对它们的局限性进行了形式化刻画。为解决这些局限性，我们提出了RL4SBDD-M，其包含：（1）奖励条件化策略，以避免价值估计并充分利用训练数据；（2）迭代自蒸馏，以缓解离策略问题；（3）混合引导与降噪的采样策略，以提高生成质量与效率。在同时优化结合亲和力和可合成性的情况下，RL4SBDD-M在CrossDocked2020基准上实现了58.1%的最先进成功率。",
+    "tldr": "提出RL4SBDD-M强化学习框架，通过奖励条件化策略、迭代自蒸馏和混合引导采样策略，在基于结构的药物设计中同时优化结合亲和力与可合成性，取得58.1%的最先进成功率。",
+    "en_tdlr": "RL4SBDD-M is a reinforcement learning framework that aligns denoising generative models for structure-based drug design via a reward-conditioned policy, iterative self-distillation, and mixed-guidance sampling, achieving a state-of-the-art 58.1% success rate on CrossDocked2020."
 }

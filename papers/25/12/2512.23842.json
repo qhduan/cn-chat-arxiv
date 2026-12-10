@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2512.23842",
     "context": "Title: RepoMech: A Method to Reduce the Balance-Sheet Impact of Repo Intermediation\nAbstract: arXiv:2512.23842v3 Announce Type: replace  Abstract: A repo trade involves the sale of a security coupled with a contract to repurchase at a later time. Following the 2008 financial crisis, accounting standards were updated to require repo intermediaries, who are mostly banks, to increase recorded assets at the time of the first transaction. Concurrently, US bank regulators implemented a supplementary leverage ratio constraint that limits the volume of assets a bank is allowed record. The interaction of the new accounting rules and bank regulations constrains the volume of repo trades that banks can intermediate. To reduce the balance-sheet impact of repo, the SEC has mandated banks to centrally clear most Treasuries trades. This achieves multilateral netting but mutualizes and shifts counterparty risk onto the clearinghouse, which can distort monitoring incentives and raise trading cost through the imposition of fees. RepoMech avoids these pitfalls by multilaterally netting repo trade",
     "path": "papers/25/12/2512.23842.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1169,
+    "translated_title": "RepoMech：一种降低回购中介资产负债表影响的方法",
+    "translated_abstract": "回购交易涉及出售证券并同时签订在将来某个时间回购的合同。2008年金融危机之后，会计准则进行了更新，要求回购中介机构（主要是银行）在首次交易时增加记录的资产。与此同时，美国银行监管机构实施了补充杠杆率约束，限制银行可以记录的资产规模。新会计规则与银行监管的相互作用限制了银行可以中介的回购交易规模。为了降低回购对资产负债表的影响，美国证券交易委员会（SEC）已强制要求银行对大多数国债交易进行中央清算。这实现了多边净额结算，但将交易对手风险共同化并转移至清算所，这可能扭曲监督激励，并通过收取费用提高交易成本。RepoMech通过对回购交易进行多边净额结算来避免这些缺陷。",
+    "tldr": "提出RepoMech方法，通过对回购交易进行多边净额结算来降低回购中介对银行资产负债表的影响，同时避免了SEC中央清算机制带来的交易对手风险转移和交易成本上升问题。",
+    "en_tdlr": "RepoMech reduces the balance-sheet impact of repo intermediation through multilateral netting of repo trades, avoiding the counterparty risk mutualization and increased trading costs associated with SEC-mandated central clearing."
 }
