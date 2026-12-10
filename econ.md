@@ -2,39 +2,55 @@
 
 | Ref | Title | Summary |
 | --- | --- | --- |
-| [^1] | [Level-Dependent Disappointment Preferences](https://arxiv.org/abs/2612.15334) | 本文公理化刻画了失望权重随确定性等价水平变化的货币彩票偏好，证明Gul的弱独立性当且仅当失望敏感性为常数时成立，并通过奖金计划例子展示了在固定失望概率下提高共同支付如何逆转偏好排序。 |
-| [^2] | [Would Firms Adopt LLM Pricing Agents? Algorithm-Choice Equilibria, Punishment Tests and Finite-Horizon Play](https://arxiv.org/abs/2612.15329) | 该研究通过估计企业间的算法选择博弈并计算其全部纳什均衡，发现在同质产品重复伯特兰双寡头竞争中，双方相互采用逐期读取市场历史的Gemini LLM定价智能体是唯一的纳什均衡，且这使实现的垄断加成份额从约0.35–0.39大幅提升至0.88，揭示了LLM定价智能体可能带来的默契合谋效应。 |
-| [^3] | [Unlocking AI Usage Data for Labor Market Research: Design Choices and Tradeoffs](https://arxiv.org/abs/2612.15240) | 本文综述了主要AI公司发布的使用数据分析在劳动力市场政策研究中的价值与局限，指出了八项关键问题，并提出一个包含两个报告层级的框架以提升跨平台数据的可比性与可用性。 |
-| [^4] | [Joint Selection of Cross-Section Averages and Predictors in Factor-Augmented Forecasts](https://arxiv.org/abs/2612.15204) | 该论文提出了新的信息准则，以截面均值作为因子代理变量，并同时考虑因子近似误差和基准变量的不确定性，实现了因子增广预测中因子与预测变量的一致性联合选择，从而提升了预测精度。 |
-| [^5] | [Functional Difference-in-Differences](https://arxiv.org/abs/2612.15145) | 该论文提出了针对面板数据中曲线值结果变量的函数型双重差分方法，建立了函数值中心极限定理和同时置信带的渐近理论，并将预趋势等价性检验从标量扩展到曲线，且理论在离散网格带测量误差观测下依然有效。 |
-| [^6] | [Approximately Parallel Trends](https://arxiv.org/abs/2612.15087) | 该论文将事件研究重新解释为函数逼近问题，提出了利用处理前数据考虑逼近误差不确定性、在平行趋势仅近似成立时依然有效的推断方法。 |
-| [^7] | [Lim-Average Equilibrium in Stochastic Games](https://arxiv.org/abs/2612.15000) | 该论文提出了随机博弈中的“极限平均 $\varepsilon$-均衡”这一新概念，并证明在参与者与状态有限、行动集为有界凸半代数集且收益与转移概率为仿射的随机博弈中，该均衡对任意 $\varepsilon>0$ 均存在，且在四种经典收益准则下都构成 $\varepsilon$-均衡。 |
-| [^8] | [When Does Hindsight Supervision Help Commodity Futures Forecasting? Evidence from Matched Neural Controls, Latent Factor Audits, and Signal-to-Noise Transitions](https://arxiv.org/abs/2612.14486) | 该研究通过匹配神经对照实验发现，基于事后教师的特权信息学习虽能大幅降低期货市场潜在编码的重构误差，但在实际部署的商品期货预测中并不优于直接监督和持久性基线，甚至其学习到的潜在信号可能是噪声，且基准选择会完全逆转模型排名结论。 |
-| [^9] | [Sharp Nonexistence Threshold and Constant-Surplus Lifting for Pairwise Maximin Share](https://arxiv.org/abs/2612.14349) | 该论文精确刻画了成对最大最小份额（PMMS）的不存在阈值——归一化单调、次模与加权覆盖估值为 m=n+2、严格正可加估值不超过 n+6——并通过克隆与“割保障”技术实现常数盈余的提升。 |
-| [^10] | [Electoral Competition with Disagreement](https://arxiv.org/abs/2612.14265) | 本文证明，在选举竞争的空间模型中，候选人对选民偏好即使只有少量分歧，也会导致均衡状态下候选人之间出现巨大的政策差距，且该结论对以职位为动机和以政策为动机的候选人均成立。 |
-| [^11] | [Structural Macroeconomics with AI Agents](https://arxiv.org/abs/2612.14106) | 该论文提出用冻结的预训练大语言模型替代理性预期决策规则来估计和模拟动态结构宏观经济模型，发现前沿语言模型既能匹配标准的生命周期矩，又能再现理性基准模型无法解释的实证消费谜题。 |
-| [^12] | [On Instrument Selection Under Heterogeneity](https://arxiv.org/abs/2612.14104) | 本文研究了当因果效应存在个体异质性时各类工具变量选择方法的有效性，证明多数投票法和标准Lasso方法可能无法恢复因果效应的正加权平均，而中位数法和自适应Lasso方法（附条件）仍可得到有意义的因果估计。 |
-| [^13] | [Equilibrium with Differentiated Products as the Quantile Function of the Economy](https://arxiv.org/abs/2612.14045) | 该论文证明在位似偏好下，差异化产品市场的均衡配置可刻画为经济的分位数函数——即以价格系统为势函数、从消费者特征分布到供给的对数成本最优传输映射，从而得出价格的存在性、唯一性与比较静态结果，并可利用家庭调查中的预算份额数据进行实证检验。 |
-| [^14] | [Quantile Treatment Effects by Propensity Score Matching](https://arxiv.org/abs/2612.14032) | 该论文首次为基于倾向得分最近邻匹配的分位数处理效应估计量建立极限理论，刻画了其方差构成，并揭示了估计倾向得分以及处理分配概率的局部变化（尤其在处理组效应中）对方差的影响。 |
-| [^15] | [Structural density estimation under endogeneity](https://arxiv.org/abs/2612.13858) | 该论文在内生性三角模型中提出了基于分布回归的两种结构密度估计量（局部多项式平滑与矩条件求导），二者在局部三次设定下渐近一致，并通过稳健偏差修正实现了覆盖率渐近精确的联合置信带。 |
-| [^16] | [Factor-Augmented Local Projections with External Instruments](https://arxiv.org/abs/2612.13809) | 该论文提出FA-LP-IV估计方法，证明在变量存在测量误差时，相比标准LP-IV，因子增广能减弱外生性要求、简化统计推断、提高估计效率并增强工具变量有效强度。 |
-| [^17] | [A Comment on "Revision Games" by Kamada and Kandori](https://arxiv.org/abs/2612.13804) | 本文通过反例指出Kamada和Kandori提出的有限时间条件（FTC）单独并不足以保证修订博弈中的合作，并在更弱的假设下给出了合作可能性的一般性刻画，进而证明合作可持续需要FTC成立且最大偏离收益在纳什行动处右连续。 |
-| [^18] | [Correlated Risk in Agentic Liability](https://arxiv.org/abs/2612.13783) | 本文在奈特不确定性下对索赔与证据生产者补偿进行联合定价，证明随着评估尾部收窄，可负担的可执行证据单位成本以反对数速率下降，由此给出私人证据生产的线性上界，并揭示共同损失模糊性会在填补尾部前耗尽证据预算、而CARA参与下的采购上限存在正的内部最大值。 |
-| [^19] | [Determinants of Wealth Inequality in the Game of Diplomacy: An economic and computational perspective](https://arxiv.org/abs/2612.13711) | 本文首次基于超过100万条游戏记录计算基尼系数，揭示《外交》博弈中的财富不平等程度（0.52–0.56）堪比西班牙、韩国等现实经济体，且主要由制度规则、沟通机制和路径依赖等结构性因素而非个人技能所塑造。 |
-| [^20] | [Inequality on the Circle: A Bounded Gini for All Incomes](https://arxiv.org/abs/2612.03973) | 本文提出“圆形基尼系数”，通过制度阈值缩放收入并利用球极投影将其映射到圆上，以平均弧距度量福利位置的不平等，从而对所有收入（含负值）均有界，且无需矩条件即可推断。 |
-| [^21] | [Free to Leave, Choosing to Stay: Websites and Google's AI Overviews Opt-Out](https://arxiv.org/abs/2611.37645) | 该研究发现，尽管Google在英国监管命令后推出了允许网站在不损失搜索流量的情况下退出AI Overviews的设置，但在推出的前十一周内极少有网站——甚至包括那些屏蔽AI爬虫的网站——选择使用该退出选项。 |
-| [^22] | [Horizontal or Vertical? Managerial Attention and Organizational Structure](https://arxiv.org/abs/2609.35244) | 该论文在无利益冲突的团队理论框架下研究了管理者有限注意力与员工异质沟通能力对组织结构选择的影响，发现当员工沟通能力相同时横向结构更优，而当能力不对称且最佳沟通者充当中介时纵向结构可能更优。 |
-| [^23] | [The Race for Elite Destinations: Education Competition and Low Fertility in Korea](https://arxiv.org/abs/2608.27980) | 韩国低生育率的根源是教育竞争产生的“分配外部性”——用抽签取代分数录取可使每对夫妇的生育率提高0.24个孩子，远超现金补贴的效果，而教育税几乎无效。 |
-| [^24] | [Randomness in large language models: What researchers need to know (and report)](https://arxiv.org/abs/2607.24372) | 本文系统梳理了大语言模型输出中随机性的多种来源（包括有意的采样、隐式模型更新、数值舍入和专家路由），指出即使将温度设为零或本地运行开放权重模型也难以实现完全复现，并提醒研究者需要了解并在研究中报告这些随机性问题。 |
-| [^25] | [Grow and Pollute but Invest and Clean: Dynamic Associations between Parent Firm Characteristics and Facility Toxic Releases](https://arxiv.org/abs/2605.22994) | 本文发现母公司销售额增长与设施有毒排放增加相关，而投资强度增加与排放减少相关，揭示了运营扩张与清洁投资之间的动态权衡。 |
-| [^26] | [A Theory of Covenant Accounting Adjustment](https://arxiv.org/abs/2604.15661) | 本文提出契约会计调整理论，发现签约前知情的借款人（管理者）总是主动纠正对己不利的“虚假警报”类会计错误却选择性披露“过度乐观”类错误，而知情的贷款人披露行为恰好相反，且未来重新谈判成本越高，知情方越可能提出规则更正。 |
-| [^27] | [RepoMech: A Method to Reduce the Balance-Sheet Impact of Repo Intermediation](https://arxiv.org/abs/2512.23842) | 提出RepoMech方法，通过对回购交易进行多边净额结算来降低回购中介对银行资产负债表的影响，同时避免了SEC中央清算机制带来的交易对手风险转移和交易成本上升问题。 |
-| [^28] | [Who is using AI to code? Global diffusion and impact of generative AI](https://arxiv.org/abs/2506.08945) | 该研究利用神经分类器分析3000万次GitHub提交，发现AI已编写美国约29%的Python函数并带来3.6%的产出增长，但经验丰富的程序员几乎独占了这些生产力和探索收益，导致而非缩小了开发者之间的技能差距。 |
-| [^29] | [Approximate Grouping Structures in Panel Data](https://arxiv.org/abs/2407.19509) | 本文研究具有异质斜率系数的线性面板数据模型中的近似分组结构，在无需分组分离或一致分类的条件下建立了指数估计量的收敛速度与极小极大下界，并提出了精确分组检验和近似损失容差检验。 |
+| [^1] | [Learning to Compete: Intellectual~Property and Generative AI](https://arxiv.org/abs/2612.15389) | 本文构建了将生成式人工智能视为从现有作品中学习的提示响应式生产技术的微观经济框架，揭示了个体投入权、集体投入权与产出保护三种知识产权制度对人工智能学习能力和人类创作激励的不同影响。 |
+| [^2] | [Level-Dependent Disappointment Preferences](https://arxiv.org/abs/2612.15334) | 本文公理化刻画了失望权重随确定性等价水平变化的货币彩票偏好，证明Gul的弱独立性当且仅当失望敏感性为常数时成立，并通过奖金计划例子展示了在固定失望概率下提高共同支付如何逆转偏好排序。 |
+| [^3] | [Would Firms Adopt LLM Pricing Agents? Algorithm-Choice Equilibria, Punishment Tests and Finite-Horizon Play](https://arxiv.org/abs/2612.15329) | 该研究通过估计企业间的算法选择博弈并计算其全部纳什均衡，发现在同质产品重复伯特兰双寡头竞争中，双方相互采用逐期读取市场历史的Gemini LLM定价智能体是唯一的纳什均衡，且这使实现的垄断加成份额从约0.35–0.39大幅提升至0.88，揭示了LLM定价智能体可能带来的默契合谋效应。 |
+| [^4] | [Unlocking AI Usage Data for Labor Market Research: Design Choices and Tradeoffs](https://arxiv.org/abs/2612.15240) | 本文综述了主要AI公司发布的使用数据分析在劳动力市场政策研究中的价值与局限，指出了八项关键问题，并提出一个包含两个报告层级的框架以提升跨平台数据的可比性与可用性。 |
+| [^5] | [Joint Selection of Cross-Section Averages and Predictors in Factor-Augmented Forecasts](https://arxiv.org/abs/2612.15204) | 该论文提出了新的信息准则，以截面均值作为因子代理变量，并同时考虑因子近似误差和基准变量的不确定性，实现了因子增广预测中因子与预测变量的一致性联合选择，从而提升了预测精度。 |
+| [^6] | [Functional Difference-in-Differences](https://arxiv.org/abs/2612.15145) | 该论文提出了针对面板数据中曲线值结果变量的函数型双重差分方法，建立了函数值中心极限定理和同时置信带的渐近理论，并将预趋势等价性检验从标量扩展到曲线，且理论在离散网格带测量误差观测下依然有效。 |
+| [^7] | [Approximately Parallel Trends](https://arxiv.org/abs/2612.15087) | 该论文将事件研究重新解释为函数逼近问题，提出了利用处理前数据考虑逼近误差不确定性、在平行趋势仅近似成立时依然有效的推断方法。 |
+| [^8] | [Lim-Average Equilibrium in Stochastic Games](https://arxiv.org/abs/2612.15000) | 该论文提出了随机博弈中的“极限平均 $\varepsilon$-均衡”这一新概念，并证明在参与者与状态有限、行动集为有界凸半代数集且收益与转移概率为仿射的随机博弈中，该均衡对任意 $\varepsilon>0$ 均存在，且在四种经典收益准则下都构成 $\varepsilon$-均衡。 |
+| [^9] | [When Does Hindsight Supervision Help Commodity Futures Forecasting? Evidence from Matched Neural Controls, Latent Factor Audits, and Signal-to-Noise Transitions](https://arxiv.org/abs/2612.14486) | 该研究通过匹配神经对照实验发现，基于事后教师的特权信息学习虽能大幅降低期货市场潜在编码的重构误差，但在实际部署的商品期货预测中并不优于直接监督和持久性基线，甚至其学习到的潜在信号可能是噪声，且基准选择会完全逆转模型排名结论。 |
+| [^10] | [Sharp Nonexistence Threshold and Constant-Surplus Lifting for Pairwise Maximin Share](https://arxiv.org/abs/2612.14349) | 该论文精确刻画了成对最大最小份额（PMMS）的不存在阈值——归一化单调、次模与加权覆盖估值为 m=n+2、严格正可加估值不超过 n+6——并通过克隆与“割保障”技术实现常数盈余的提升。 |
+| [^11] | [Electoral Competition with Disagreement](https://arxiv.org/abs/2612.14265) | 本文证明，在选举竞争的空间模型中，候选人对选民偏好即使只有少量分歧，也会导致均衡状态下候选人之间出现巨大的政策差距，且该结论对以职位为动机和以政策为动机的候选人均成立。 |
+| [^12] | [Structural Macroeconomics with AI Agents](https://arxiv.org/abs/2612.14106) | 该论文提出用冻结的预训练大语言模型替代理性预期决策规则来估计和模拟动态结构宏观经济模型，发现前沿语言模型既能匹配标准的生命周期矩，又能再现理性基准模型无法解释的实证消费谜题。 |
+| [^13] | [On Instrument Selection Under Heterogeneity](https://arxiv.org/abs/2612.14104) | 本文研究了当因果效应存在个体异质性时各类工具变量选择方法的有效性，证明多数投票法和标准Lasso方法可能无法恢复因果效应的正加权平均，而中位数法和自适应Lasso方法（附条件）仍可得到有意义的因果估计。 |
+| [^14] | [Equilibrium with Differentiated Products as the Quantile Function of the Economy](https://arxiv.org/abs/2612.14045) | 该论文证明在位似偏好下，差异化产品市场的均衡配置可刻画为经济的分位数函数——即以价格系统为势函数、从消费者特征分布到供给的对数成本最优传输映射，从而得出价格的存在性、唯一性与比较静态结果，并可利用家庭调查中的预算份额数据进行实证检验。 |
+| [^15] | [Quantile Treatment Effects by Propensity Score Matching](https://arxiv.org/abs/2612.14032) | 该论文首次为基于倾向得分最近邻匹配的分位数处理效应估计量建立极限理论，刻画了其方差构成，并揭示了估计倾向得分以及处理分配概率的局部变化（尤其在处理组效应中）对方差的影响。 |
+| [^16] | [Structural density estimation under endogeneity](https://arxiv.org/abs/2612.13858) | 该论文在内生性三角模型中提出了基于分布回归的两种结构密度估计量（局部多项式平滑与矩条件求导），二者在局部三次设定下渐近一致，并通过稳健偏差修正实现了覆盖率渐近精确的联合置信带。 |
+| [^17] | [Factor-Augmented Local Projections with External Instruments](https://arxiv.org/abs/2612.13809) | 该论文提出FA-LP-IV估计方法，证明在变量存在测量误差时，相比标准LP-IV，因子增广能减弱外生性要求、简化统计推断、提高估计效率并增强工具变量有效强度。 |
+| [^18] | [A Comment on "Revision Games" by Kamada and Kandori](https://arxiv.org/abs/2612.13804) | 本文通过反例指出Kamada和Kandori提出的有限时间条件（FTC）单独并不足以保证修订博弈中的合作，并在更弱的假设下给出了合作可能性的一般性刻画，进而证明合作可持续需要FTC成立且最大偏离收益在纳什行动处右连续。 |
+| [^19] | [Correlated Risk in Agentic Liability](https://arxiv.org/abs/2612.13783) | 本文在奈特不确定性下对索赔与证据生产者补偿进行联合定价，证明随着评估尾部收窄，可负担的可执行证据单位成本以反对数速率下降，由此给出私人证据生产的线性上界，并揭示共同损失模糊性会在填补尾部前耗尽证据预算、而CARA参与下的采购上限存在正的内部最大值。 |
+| [^20] | [Determinants of Wealth Inequality in the Game of Diplomacy: An economic and computational perspective](https://arxiv.org/abs/2612.13711) | 本文首次基于超过100万条游戏记录计算基尼系数，揭示《外交》博弈中的财富不平等程度（0.52–0.56）堪比西班牙、韩国等现实经济体，且主要由制度规则、沟通机制和路径依赖等结构性因素而非个人技能所塑造。 |
+| [^21] | [Inequality on the Circle: A Bounded Gini for All Incomes](https://arxiv.org/abs/2612.03973) | 本文提出“圆形基尼系数”，通过制度阈值缩放收入并利用球极投影将其映射到圆上，以平均弧距度量福利位置的不平等，从而对所有收入（含负值）均有界，且无需矩条件即可推断。 |
+| [^22] | [Free to Leave, Choosing to Stay: Websites and Google's AI Overviews Opt-Out](https://arxiv.org/abs/2611.37645) | 该研究发现，尽管Google在英国监管命令后推出了允许网站在不损失搜索流量的情况下退出AI Overviews的设置，但在推出的前十一周内极少有网站——甚至包括那些屏蔽AI爬虫的网站——选择使用该退出选项。 |
+| [^23] | [Horizontal or Vertical? Managerial Attention and Organizational Structure](https://arxiv.org/abs/2609.35244) | 该论文在无利益冲突的团队理论框架下研究了管理者有限注意力与员工异质沟通能力对组织结构选择的影响，发现当员工沟通能力相同时横向结构更优，而当能力不对称且最佳沟通者充当中介时纵向结构可能更优。 |
+| [^24] | [The Race for Elite Destinations: Education Competition and Low Fertility in Korea](https://arxiv.org/abs/2608.27980) | 韩国低生育率的根源是教育竞争产生的“分配外部性”——用抽签取代分数录取可使每对夫妇的生育率提高0.24个孩子，远超现金补贴的效果，而教育税几乎无效。 |
+| [^25] | [Randomness in large language models: What researchers need to know (and report)](https://arxiv.org/abs/2607.24372) | 本文系统梳理了大语言模型输出中随机性的多种来源（包括有意的采样、隐式模型更新、数值舍入和专家路由），指出即使将温度设为零或本地运行开放权重模型也难以实现完全复现，并提醒研究者需要了解并在研究中报告这些随机性问题。 |
+| [^26] | [Strategic Prize Allocation in Team Contests with Pairwise Battles: Equilibrium and Optimal Design](https://arxiv.org/abs/2605.25349) | 本文证明了在成对对决的团队竞赛中，奖金分配博弈存在唯一的纯策略纳什均衡——双方队员获得相同份额，且每场对决的份额与判别力、接近程度和关键性成正比，其核心分析工具是独立对决中达到任意胜利门槛的概率在胜负概率上严格对数凹这一结论。 |
+| [^27] | [Grow and Pollute but Invest and Clean: Dynamic Associations between Parent Firm Characteristics and Facility Toxic Releases](https://arxiv.org/abs/2605.22994) | 本文发现母公司销售额增长与设施有毒排放增加相关，而投资强度增加与排放减少相关，揭示了运营扩张与清洁投资之间的动态权衡。 |
+| [^28] | [A Theory of Covenant Accounting Adjustment](https://arxiv.org/abs/2604.15661) | 本文提出契约会计调整理论，发现签约前知情的借款人（管理者）总是主动纠正对己不利的“虚假警报”类会计错误却选择性披露“过度乐观”类错误，而知情的贷款人披露行为恰好相反，且未来重新谈判成本越高，知情方越可能提出规则更正。 |
+| [^29] | [RepoMech: A Method to Reduce the Balance-Sheet Impact of Repo Intermediation](https://arxiv.org/abs/2512.23842) | 提出RepoMech方法，通过对回购交易进行多边净额结算来降低回购中介对银行资产负债表的影响，同时避免了SEC中央清算机制带来的交易对手风险转移和交易成本上升问题。 |
+| [^30] | [Who is using AI to code? Global diffusion and impact of generative AI](https://arxiv.org/abs/2506.08945) | 该研究利用神经分类器分析3000万次GitHub提交，发现AI已编写美国约29%的Python函数并带来3.6%的产出增长，但经验丰富的程序员几乎独占了这些生产力和探索收益，导致而非缩小了开发者之间的技能差距。 |
+| [^31] | [Approximate Grouping Structures in Panel Data](https://arxiv.org/abs/2407.19509) | 本文研究具有异质斜率系数的线性面板数据模型中的近似分组结构，在无需分组分离或一致分类的条件下建立了指数估计量的收敛速度与极小极大下界，并提出了精确分组检验和近似损失容差检验。 |
 
 # 详细
 
-[^1]: 水平依赖的失望偏好
+[^1]: 学会竞争：知识产权与生成式人工智能
+
+    Learning to Compete: Intellectual~Property and Generative AI
+
+    [https://arxiv.org/abs/2612.15389](https://arxiv.org/abs/2612.15389)
+
+    本文构建了将生成式人工智能视为从现有作品中学习的提示响应式生产技术的微观经济框架，揭示了个体投入权、集体投入权与产出保护三种知识产权制度对人工智能学习能力和人类创作激励的不同影响。
+
+    
+
+    本文开发了一个微观经济框架，将生成式人工智能视为一种能够响应提示词的生产技术，其生产能力是从现有的知识作品中学习获得的。训练语料的数量和构成决定了该技术能够以何种准确度生产具有特定特征的作品。通过将统计学习与差异化产品竞争模型相结合，本文研究了知识产权的经济基础及其最优设计。在个体投入权制度下，来自人工智能的竞争可能大幅减少智力生产，从而反过来限制人工智能自身的学习。集体投入权能够维持创作激励，但可能使训练信息的获取在商业上变得不可行。而产出保护则可以通过诱导产生具有信息含量的作品，同时提高人类创作产量并改善人工智能的准确性。知识产权的最优配置……（摘要原文在此处截断）
+
+    arXiv:2612.15389v1 Announce Type: new  Abstract: This paper develops a microeconomic framework for generative AI as a prompt-responsive production technology whose productive capabilities are learned from existing intellectual works. The quantity and composition of the training corpus determine how accurately the technology can produce works with particular characteristics. By integrating statistical learning with a model of differentiated-product competition, the paper examines the economic foundations and optimal design of intellectual property rights. Under individual input rights, competition from AI can reduce intellectual production sufficiently to constrain its own learning. Collective input rights sustain production incentives but can make the acquisition of training information commercially infeasible. Output protection can simultaneously increase human production and improve AI accuracy by inducing the production of informative works. The optimal assignment of intellectual pr
+    
+[^2]: 水平依赖的失望偏好
 
     Level-Dependent Disappointment Preferences
 
@@ -48,7 +64,7 @@
 
     arXiv:2612.15334v1 Announce Type: new  Abstract: We axiomatize preferences over monetary lotteries in which the relative weight on utility shortfalls can vary with the certainty equivalent. A substitution axiom aligns the local indices supplied by betweenness on a common Bernoulli scale. Binary choices identify the unique normalized Bernoulli index and the best-prize probability in the best-worst lottery that matches each sure payoff. We characterize increasing and decreasing disappointment sensitivity and show that Gul's Weak Independence holds exactly when sensitivity is constant. A bonus-plan example shows how raising a common payout can reverse the ranking at a fixed probability of disappointment, with the same branches classified as shortfalls.
     
-[^2]: 企业会采用大语言模型定价智能体吗？算法选择均衡、惩罚检验与有限期博弈
+[^3]: 企业会采用大语言模型定价智能体吗？算法选择均衡、惩罚检验与有限期博弈
 
     Would Firms Adopt LLM Pricing Agents? Algorithm-Choice Equilibria, Punishment Tests and Finite-Horizon Play
 
@@ -62,7 +78,7 @@
 
     arXiv:2612.15329v1 Announce Type: cross  Abstract: Large language model (LLM) agents are entering algorithmic pricing. We study specific LLM deployments, each defined by a model, an objective prompt and a market-history format, in repeated Bertrand duopolies with homogeneous goods, and ask three game-theoretic questions. First, would firms choose them? We estimate a game in which firms choose among twelve pricing algorithms, four deployments and eight tuned standard methods, and compute all its Nash equilibria. Replacing a standard method by Gemini reading period-by-period histories (GR) raises profit significantly only if the replaced method is a rule-based repricer. Yet GR is a best reply to itself, and mutual adoption is the unique equilibrium of the estimated game. Making GR available raises the equilibrium price elevation, the realized share of the monopoly markup, from 0.35-0.39 to 0.88; under resampling, GR is played in some equilibrium in every replicate, while uniqueness holds
     
-[^3]: 解锁AI使用数据用于劳动力市场研究：设计选择与权衡
+[^4]: 解锁AI使用数据用于劳动力市场研究：设计选择与权衡
 
     Unlocking AI Usage Data for Labor Market Research: Design Choices and Tradeoffs
 
@@ -76,7 +92,7 @@
 
     arXiv:2612.15240v1 Announce Type: cross  Abstract: Governments are under pressure to set policy on AI and jobs, as use of frontier AI has grown rapidly in the few years since these systems became widely available. Anthropic, OpenAI, Microsoft, and Google have begun to analyze and publish findings from usage data: anonymized records of what people ask AI systems to do. A review finds these studies promising, but identifies eight limitations that currently restrict how reliably their findings can inform policy, the most important being the lack of comparability across platforms and the inability to combine their statistics. Two are mainly reporting problems, which a common reporting standard could largely address, and six are mainly measurement problems, which a standard can only contain: progress on them requires further research and external data. We propose a framework of two reporting tiers: public releases based on shared definitions and comparable across developers, which would mea
     
-[^4]: 因子增广预测中截面均值与预测变量的联合选择
+[^5]: 因子增广预测中截面均值与预测变量的联合选择
 
     Joint Selection of Cross-Section Averages and Predictors in Factor-Augmented Forecasts
 
@@ -90,7 +106,7 @@
 
     arXiv:2612.15204v1 Announce Type: new  Abstract: We develop the Information Criteria, which consistently select estimated factors used in factor-augmented forecasts. Instead of extracting factors by principal components, we use cross-sectional averages to proxy them, which is a natural choice in large macroeconomic databases. Data driven selection is important because practitioners typically face too large a number of factor proxies, which does not guarantee improvements in forecast accuracy. Also, factor-augmented forecasts usually treat the baseline observed variables as known, which is unrealistic in practice. We introduce uncertainty around this set of variables so that our criteria conduct a consistent joint selection by properly taking factor approximation error into account and demonstrate gains in forecasting accuracy in practice.
     
-[^5]: 函数型双重差分
+[^6]: 函数型双重差分
 
     Functional Difference-in-Differences
 
@@ -104,7 +120,7 @@
 
     arXiv:2612.15145v1 Announce Type: new  Abstract: We develop difference-in-differences methods for panel data with curve-valued outcomes. In the canonical simultaneous-adoption design, the functional average treatment effect on the treated is identified under parallel trends imposed pointwise along the curve, and the estimator coincides with the usual two-way fixed effects event-study regression run at every point of the curve. We establish a function-valued central limit theorem for the multi-period event-study process and construct multiplier-bootstrap simultaneous confidence bands. To assess parallel trends, we extend equivalence tests for pre-trends from scalars to curves, allowing researchers to test whether placebo deviations are negligible in the supremum, mean, or root-mean-square norm. The asymptotic theory remains valid when curves are observed on a discrete grid with measurement error after Nadaraya-Watson smoothing. Monte Carlo experiments and an application to London househ
     
-[^6]: 近似平行趋势
+[^7]: 近似平行趋势
 
     Approximately Parallel Trends
 
@@ -118,7 +134,7 @@
 
     arXiv:2612.15087v1 Announce Type: new  Abstract: Canonical event study designs require parallel trends but are also applied when this assumption is hard to defend or pre-trend tests show economically small but significant violations. To rationalize this practice, we reinterpret event studies as function approximation: rather than assuming exact parallel trends, researchers treat the control group's outcome path as a local approximation to the treatment group's counterfactual outcome path. Standard inference is invalid under this interpretation because it ignores uncertainty about the implied approximation error. We develop inference procedures that use pre-treatment data to account for this uncertainty and remain valid when parallel trends hold only approximately.
     
-[^7]: 随机博弈中的极限平均均衡
+[^8]: 随机博弈中的极限平均均衡
 
     Lim-Average Equilibrium in Stochastic Games
 
@@ -132,7 +148,7 @@
 
     arXiv:2612.15000v1 Announce Type: new  Abstract: We introduce a notion of long-run average equilibrium for stochastic games, called a lim-average $\varepsilon$-equilibrium. We prove existence for every $\varepsilon>0$ in stochastic games with finitely many players and states, bounded convex semialgebraic action sets in finite-dimensional Euclidean spaces, and stage payoffs and transition probabilities that are affine in each player's action. In particular, the result applies to finite stochastic games with observable mixed actions.   Every lim-average $\varepsilon$-equilibrium is an $\varepsilon$-equilibrium under each of four familiar payoff criteria. One may take the expectation of the limit inferior or the limit superior of the realized average payoffs, or take the limit inferior or the limit superior of the expected average payoffs. For every player and every unilateral deviation, the limit superior, as $n\to\infty$, of the gain in expected $n$-stage average payoff is at most $\var
     
-[^8]: 事后监督何时有助于商品期货预测？来自匹配神经对照、潜在因子审计与信噪比转变的证据
+[^9]: 事后监督何时有助于商品期货预测？来自匹配神经对照、潜在因子审计与信噪比转变的证据
 
     When Does Hindsight Supervision Help Commodity Futures Forecasting? Evidence from Matched Neural Controls, Latent Factor Audits, and Signal-to-Noise Transitions
 
@@ -146,7 +162,7 @@
 
     arXiv:2612.14486v1 Announce Type: cross  Abstract: Training a neural forecaster with a hindsight teacher -- refining a sparse latent code from realized future targets while an amortized encoder predicts it from history -- instantiates privileged-information learning in time series. We test whether this improves deployed commodity futures forecasts or yields valid latent factors across 15 public daily futures markets (2007-2026; 3 development, 12 transfer) using purged splits, matched direct controls, and exact diagnostics. On copper, WTI, and gold, revealing targets cuts reconstruction RMSE by 67.6-74.8% (within 1.22-1.47% of the convex optimum). At deployment, matched direct supervision beats the compact teacher in 8/9 historical cells, persistence beats both in all 18 historical and 2026 cells, and zeroing the code lowers error in 7/9 historical and 9/9 later cells. Benchmark choices reverse rankings: the teacher beats joint-channel patch attention in 9/9 cells but loses to channel-i
     
-[^9]: 成对最大最小份额的精确不存在阈值与常数盈余提升
+[^10]: 成对最大最小份额的精确不存在阈值与常数盈余提升
 
     Sharp Nonexistence Threshold and Constant-Surplus Lifting for Pairwise Maximin Share
 
@@ -160,7 +176,7 @@
 
     arXiv:2612.14349v1 Announce Type: cross  Abstract: Pairwise maximin share (PMMS) requires each agent to value her bundle at least as much as the best value she can guarantee on the less valuable side of a bipartition of her bundle with any rival's. For normalised monotone, submodular and weighted-coverage valuations ($n\ge2$) the exact threshold is $m^\star(n)=n+2$: singleton drafting gives PMMS for $m\le n+1$, whereas balanced pair cuts break it for strictly monotone coverage at every $m\ge n+2$, separating coverage from additivity. Positive powers drop the normalised monotone infimum from $1$ to $0$ at $m=n+2$, attained by a weakly monotone profile at $n=2, m\ge4$ yet unattained even weakly at $n\ge3, m=n+2$. For strictly positive additive valuations ($n\ge3$), cloning yields $m^\star_{\mathcal{V}_{\mathrm{add}}^{>0}}(n)\le n+6$, while a full-rank family with distinct strict rankings keeps a uniform barrier below $1$ for all $n\ge3, m\ge n+6$. Our cut guard $c_0^{(n_0)}\le\theta$ lif
     
-[^10]: 存在分歧的选举竞争
+[^11]: 存在分歧的选举竞争
 
     Electoral Competition with Disagreement
 
@@ -174,7 +190,7 @@
 
     arXiv:2612.14265v1 Announce Type: new  Abstract: What happens when candidates disagree about the preferences of voters in a spatial model of electoral competition? Even a small amount of disagreement allows for a large policy gap between the candidates in equilibrium. This is studied for office-motivated candidates and policy-motivated candidates.
     
-[^11]: 基于AI智能体的结构宏观经济学
+[^12]: 基于AI智能体的结构宏观经济学
 
     Structural Macroeconomics with AI Agents
 
@@ -188,7 +204,7 @@
 
     arXiv:2612.14106v1 Announce Type: new  Abstract: We propose a method for estimating and simulating dynamic structural models in which the rational-expectations decision rule is replaced by the forward pass of a pre-trained large language model. We consider a calibrated two-asset life-cycle model of consumption and saving with unemployment risk. We hold the economic environment and estimation targets strictly fixed, while replacing the optimizing policy of a rational household with that of a frozen, pre-trained language model, which we call an AI agent. We benchmark the resulting estimation against the model's rational-expectations solution. Frontier language models match standard life-cycle and cross-sectional untargeted moments, while jointly reproducing a set of empirical consumption puzzles that the rational benchmark misses. These include the spending cliff at unemployment-benefit exhaustion, large marginal propensities to consume out of large windfalls, excess sensitivity to antic
     
-[^12]: 论异质性下的工具变量选择
+[^13]: 论异质性下的工具变量选择
 
     On Instrument Selection Under Heterogeneity
 
@@ -202,7 +218,7 @@
 
     arXiv:2612.14104v1 Announce Type: new  Abstract: A number of methods are designed to select valid instruments and estimate causal quantities when an unknown, but sufficiently large, subset of available instruments are valid. These include plurality voting, the median of IV estimates, and Lasso-based approaches. These methods are usually motivated by models in which causal effects are homogeneous, which raises the question of whether these methods still estimate meaningful causal quantities when causal effects differ between individuals. We fill this gap by providing a number of positive and negative results. We show that plurality-vote approaches and the Lasso method of Kang et. al. (2016) can fail to recover positively weighted averages of causal effects even when a strict majority of instruments are valid and satisfy first-stage monotonicity. However, we establish that the median of IV estimates of Han (2008) and (with some caveats) the adaptive Lasso method of Windmeijer et. al. (20
     
-[^13]: 将差异化产品均衡视为经济的分位数函数
+[^14]: 将差异化产品均衡视为经济的分位数函数
 
     Equilibrium with Differentiated Products as the Quantile Function of the Economy
 
@@ -216,7 +232,7 @@
 
     arXiv:2612.14045v1 Announce Type: new  Abstract: A continuum of consumers spends a budget on differentiated products in fixed supply. With homothetic preferences, the equilibrium allocation is a quantile function: the optimal-transport map, for a logarithmic cost, from the distribution of consumer characteristics (the reference) to the supply, with the price system as its potential. Homothetic preferences and Shephard's duality are the multiplicative counterparts of quasilinear utility and the Legendre transform, respectively. The reference is identified, not chosen: a consumer's choice depends only on her budget shares, which household surveys record. The quantile regions, centered at equal budget shares, consist of the products bought by the consumers with the least dispersed shares. Market clearing prescribes the Gauss curvature of a convex set, and existence, uniqueness and comparative statics of prices follow. The model is testable, and relative prices after counterfactual changes
     
-[^14]: 基于倾向得分匹配的分位数处理效应
+[^15]: 基于倾向得分匹配的分位数处理效应
 
     Quantile Treatment Effects by Propensity Score Matching
 
@@ -230,7 +246,7 @@
 
     arXiv:2612.14032v1 Announce Type: new  Abstract: Propensity-score matching is among the most widely used tools in applied causal inference, but its sampling theory has largely focused on average effects, while many empirical questions concern how treatment shifts different parts of the outcome distribution. We derive limit theory for nearest-neighbor matching estimators of quantile treatment effects and quantile treatment effects on the treated by using propensity-score matches to estimate counterfactual distribution functions and then inverting these estimates. With a fixed number of matches, we characterize the variance and show how estimating the propensity score changes it. For effects on the treated, local changes in treatment-assignment probabilities also change the composition of the treated population and hence its target quantiles. The resulting additional variance term is absent from the overall quantile effect, so estimating the propensity score may either increase or decrea
     
-[^15]: 内生性下的结构密度估计
+[^16]: 内生性下的结构密度估计
 
     Structural density estimation under endogeneity
 
@@ -244,7 +260,7 @@
 
     arXiv:2612.13858v1 Announce Type: new  Abstract: We develop techniques for estimation and inference on the structural density, the derivative of the distribution structural function, in a triangular model. We compare two estimators built on the same distribution regression: one smooths the estimated distribution structural function with local polynomials, the other differentiates the moment conditions. Both estimators coincide asymptotically for the local cubic specifications for which robust bias correction yields uniform confidence bands with asymptotically exact coverage. Simulations and applications to Engel curves and to a distributional Mincer earnings equation show the usefulness in finite samples.
     
-[^16]: 基于外部工具变量的因子增广局部投影
+[^17]: 基于外部工具变量的因子增广局部投影
 
     Factor-Augmented Local Projections with External Instruments
 
@@ -258,7 +274,7 @@
 
     arXiv:2612.13809v1 Announce Type: new  Abstract: This paper studies factor-augmented local projections with external instruments (FA-LP-IV) in a dynamic factor model in which the outcome, the policy variable, and the controls are all measured with error. The two-step FA-LP-IV estimator, based on principal components and two-stage least squares, is consistent and asymptotically normal, unaffected in the limit by factor estimation error. Relative to standard LP-IV, factor augmentation weakens the exogeneity condition required for identification, makes the heteroskedasticity-robust standard error sufficient for inference without lag augmentation while improving efficiency, and increases effective instrument strength. These results hold even when the LP-IV controls, if measured without error, carry the same information as the factors and thus go beyond the usual informational motivation for factor augmentation. Monte Carlo simulations demonstrate these advantages at a realistic sample size
     
-[^17]: 对Kamada与Kandori《修订博弈》一文的评论
+[^18]: 对Kamada与Kandori《修订博弈》一文的评论
 
     A Comment on "Revision Games" by Kamada and Kandori
 
@@ -272,7 +288,7 @@
 
     arXiv:2612.13804v1 Announce Type: new  Abstract: Kamada and Kandori (2020) establish the finite-time condition (FTC) as a necessary and sufficient condition for cooperation in revision games under Assumptions A1-A6. We provide a counterexample to this result, showing that FTC alone is not sufficient for cooperation. We then derive a general characterization of the possibility of cooperation under Assumptions A1-A4 alone. As a corollary, we show that under A1-A6, cooperation is sustainable if and only if FTC holds and the maximal deviation gain is right-continuous at the Nash action. Finally, we discuss new economic implications of our generalized characterization.
     
-[^18]: 智能体责任中的相关风险
+[^19]: 智能体责任中的相关风险
 
     Correlated Risk in Agentic Liability
 
@@ -286,7 +302,7 @@
 
     arXiv:2612.13783v1 Announce Type: new  Abstract: Insurance finances evidence from premium savings. We price claims and producer compensation jointly for a fixed covered portfolio under Knightian uncertainty. As the assessed tail narrows, the affordable unit cost of enforceable evidence falls at an inverse-logarithmic rate. Nonnegative compensation and a uniform cost-reduction bound give a linear upper bound on private production; an example attains this rate. An expected-loss threshold extends the bound to unequal means. Common-loss ambiguity exhausts the evidence budget before filling the tail. Under CARA participation, the procurement ceiling has a positive interior maximum and tends to zero at high risk aversion. A finite comparison bounds the affordable fee for enforceable delivery.
     
-[^19]: 《外交》博弈中财富不平等的决定因素：经济学与计算视角
+[^20]: 《外交》博弈中财富不平等的决定因素：经济学与计算视角
 
     Determinants of Wealth Inequality in the Game of Diplomacy: An economic and computational perspective
 
@@ -300,7 +316,7 @@
 
     arXiv:2612.13711v1 Announce Type: new  Abstract: This paper presents the first comprehensive analysis of wealth inequality within the strategic game of Diplomacy, addressing a significant gap in existing literature, which typically focuses on tactics, cooperation, and deception rather than distributional outcomes. Utilizing an anonymized dataset of over 1 million records corresponding to players winnings (supply centers and all territories) at the end of the game, we calculate Gini coefficients to quantify inequality. The analysis reveals that Diplomacy exhibits moderate-to-high inequality (Gini of 0.56 for supply centers and 0.52 for all territories), comparable to real-world economies such as Spain or South Korea. Fractional logit and beta regressions reveal that wealth inequality in strategic environments is not merely a result of individual skills but is structurally shaped by institutional rules, communication, and path-dependent accumulation. In particular, higher player count an
     
-[^20]: 圆上的不平等：适用于所有收入的有界基尼系数
+[^21]: 圆上的不平等：适用于所有收入的有界基尼系数
 
     Inequality on the Circle: A Bounded Gini for All Incomes
 
@@ -314,7 +330,7 @@
 
     arXiv:2612.03973v1 Announce Type: new  Abstract: Inequality measures either read a monetary gap identically wherever it falls, as the Gini coefficient does, or locate their sensitivity by the mean and an aversion parameter, as welfare-based indices do, and many are undefined once incomes or net worth turn negative. This paper measures the inequality of welfare positions rather than of incomes. Incomes are scaled by an institutional threshold and mapped onto a circle by stereographic projection; inequality is the average arc distance between positions, normalised by the largest value a population can attain. The circular Gini is bounded for all incomes, positive or negative, because that normalising constant is fixed by the geometry rather than the mean. It is jointly scale-invariant in income and threshold, satisfies the Pigou--Dalton principle in welfare positions, and admits inference without moment conditions. An empirical application to LIS, LWS, and CPS data illustrates the proper
     
-[^21]: 自由离开，选择留下：网站与Google AI Overviews的退出选项
+[^22]: 自由离开，选择留下：网站与Google AI Overviews的退出选项
 
     Free to Leave, Choosing to Stay: Websites and Google's AI Overviews Opt-Out
 
@@ -328,7 +344,7 @@
 
     arXiv:2611.37645v1 Announce Type: new  Abstract: Until 2026, a website could keep its content out of Google's AI Overviews only by giving up search traffic. Publishers and regulators called this a tie. After a UK competition order, Google added a setting, open to every site by August 31, 2026, that removes a site from AI Overviews with no penalty in ordinary search. We provide some of the earliest evidence on whether websites opted out in the first eleven weeks. Combining two data sets on Google search results pages and the AI Overviews on them, we report three pieces of evidence that very few sites did. First, at the end of the first week, more than 99.5 percent of sites, including those that block AI crawlers, were still being cited in Google AI Overview. Second, by mid-November the share of sites that go uncited in AI Overviews had not risen, across website types and sizes. Third, a difference-in-differences design compares sites that block AI crawlers, which have more reason to use
     
-[^22]: 横向还是纵向？管理者注意力与组织结构
+[^23]: 横向还是纵向？管理者注意力与组织结构
 
     Horizontal or Vertical? Managerial Attention and Organizational Structure
 
@@ -342,7 +358,7 @@
 
     arXiv:2609.35244v2 Announce Type: replace  Abstract: This paper analyzes horizontal and vertical organizational structures in a team-theoretic framework in which all agents share a common objective and there are no incentive conflicts. It isolates how limited managerial attention and heterogeneous communication abilities shape information aggregation. Workers receive noisy signals about the state of the world and communicate reports to a decision-maker whose meeting time is relatively more constrained. The clarity of each report depends endogenously on meeting lengths and the workers' heterogeneous communication and processing abilities. When workers possess identical communication abilities, the horizontal structure is always preferred because it allows the decision-maker to weight signals optimally without compounding transmission noise. Conversely, when workers have asymmetric communication abilities and the best communicator acts as an intermediary, then for workers with sufficient
     
-[^23]: 精英之赛：韩国的教育竞争与低生育率
+[^24]: 精英之赛：韩国的教育竞争与低生育率
 
     The Race for Elite Destinations: Education Competition and Low Fertility in Korea
 
@@ -356,7 +372,7 @@
 
     arXiv:2608.27980v1 Announce Type: new  Abstract: South Korea has the world's lowest fertility and an intense education race. Families devote nine percent of lifetime income to education, mostly to private tutoring with near-zero measured returns. I show that competition for coveted careers generates an assignment externality: when all families spend more, the admission bar rises and children become costly. In a quantitative model calibrated to this mechanism, replacing score-based assignment with a capacity-preserving lottery raises completed fertility by 0.24 children per couple. Pronatal transfers deliver one eighth of that increase. Education taxes deliver almost none. Preference shifts, not a fiercer race, explain the decline across cohorts.
     
-[^24]: 大语言模型中的随机性：研究者需要了解（并报告）的内容
+[^25]: 大语言模型中的随机性：研究者需要了解（并报告）的内容
 
     Randomness in large language models: What researchers need to know (and report)
 
@@ -370,7 +386,21 @@
 
     arXiv:2607.24372v2 Announce Type: replace  Abstract: Large language models (LLMs) are increasingly used to generate data for research. Typical use cases are classifications, annotations, information extraction, and generation of numerical scores. Unlike conventional measurements, LLM outputs can vary across repeated requests even when the prompt and apparent model settings remain unchanged. This variation arises from deliberate sampling, silent model updates, numerical rounding, or expert routing. Setting a dedicated temperature parameter to zero removes deliberate sampling when that option is available, but it does not eliminate the other sources of randomness. Exact reproduction is therefore generally not possible when using proprietary application programming interfaces. Local execution of open-weight models offers greater control, but reproducibility still depends on the complete hardware and software stack. We illustrate these issues through sentiment classifications of corporate 
     
-[^25]: 成长与污染，投资与清洁：母公司特征与设施有毒排放之间的动态关联
+[^26]: 具有成对对决的团队竞赛中的策略性奖金分配：均衡与最优设计
+
+    Strategic Prize Allocation in Team Contests with Pairwise Battles: Equilibrium and Optimal Design
+
+    [https://arxiv.org/abs/2605.25349](https://arxiv.org/abs/2605.25349)
+
+    本文证明了在成对对决的团队竞赛中，奖金分配博弈存在唯一的纯策略纳什均衡——双方队员获得相同份额，且每场对决的份额与判别力、接近程度和关键性成正比，其核心分析工具是独立对决中达到任意胜利门槛的概率在胜负概率上严格对数凹这一结论。
+
+    
+
+    竞争的经理们将奖金分配给队员，只有当其团队赢得多数成对对决时，队员才能获得奖金。在包括每名队员获胜概率对其努力程度呈凹性等正则性条件下，该分配博弈存在唯一的纳什均衡，且为纯策略均衡。尽管双方的预算、成本和技术各不相同，对阵双方的队员却获得其团队奖金池中相同的份额。每场对决的份额与其判别力、接近程度和关键性的乘积成正比。这些均衡结果适用于任意胜利门槛数（即一支队伍必须赢得指定数量的对决）；提高门槛会使奖金向该队伍更可能输掉的对决转移。这些结果建立在我们的核心分析结论之上：对于独立对决，达到任意胜利门槛的概率在单场胜负概率上是严格对数凹的。对于多数制的布洛托博弈，我们在等预算条件下证明了具有异质对决技术时均衡的存在性与唯一性。
+
+    arXiv:2605.25349v4 Announce Type: replace  Abstract: Rival managers divide bonuses among players who collect only if their team wins a majority of pairwise battles. Under regularity conditions including concavity of each player's winning odds in her effort, the allocation game has a unique Nash equilibrium, which is pure. Despite different budgets, costs, and technologies, opposing players receive identical shares of their teams' pools. Each battle's share is proportional to its discriminatory power times closeness times pivotality. These equilibrium results hold for any count threshold, under which one team must win a given number of battles; raising the threshold shifts bonuses toward battles that team is less likely to win. They rest on our main analytical result: for independent battles, the probability of meeting any win threshold is strictly log-concave in battle odds. For majoritarian Blotto, we establish existence and uniqueness with heterogeneous battle technologies under equa
+    
+[^27]: 成长与污染，投资与清洁：母公司特征与设施有毒排放之间的动态关联
 
     Grow and Pollute but Invest and Clean: Dynamic Associations between Parent Firm Characteristics and Facility Toxic Releases
 
@@ -384,7 +414,7 @@
 
     arXiv:2605.22994v2 Announce Type: replace  Abstract: This paper examines how relationships between parent-firm characteristics and facility-level toxic releases evolve over time. Using 238,304 observations for 7,447 U.S. manufacturing facilities from 1992 to 2023, we link on-site releases from the Toxics Release Inventory to financial, managerial, and macroeconomic data. A time-varying mean-group estimator accommodates changes in average coefficients over time and heterogeneity across facilities. The main result is a persistent contrast between operating scale and investment-related adjustment: sales is positively associated with release growth, whereas investment intensity is negatively associated. This pattern remains in joint specifications, parsimonious models, and the main robustness exercises. Other financial and managerial associations are identified as well. These findings suggest that environmental policy evaluation may benefit from distinguishing release changes associated wi
     
-[^26]: 违约契约会计调整理论
+[^28]: 违约契约会计调整理论
 
     A Theory of Covenant Accounting Adjustment
 
@@ -398,7 +428,7 @@
 
     arXiv:2604.15661v2 Announce Type: replace  Abstract: We study when a borrower or lender that privately discovers an error in a default covenant accounting rule will propose a correction before signing the loan contract. Standard accounting rules (e.g., GAAP) may generate either false alarm errors that transfer control to lenders too often or undue optimism errors that allow borrowers (managers) to retain control too often. An informed party can propose a verifiable adjustment that corrects the error. An informed manager always proposes corrections for false-alarm errors but does so only selectively for undue-optimism errors. The disclosure asymmetry reverses for an informed lender, who always proposes corrections for undue-optimism errors but does so only selectively for false-alarm errors. Higher costs of future renegotiation make the informed party more likely to propose a correction.
     
-[^27]: RepoMech：一种降低回购中介资产负债表影响的方法
+[^29]: RepoMech：一种降低回购中介资产负债表影响的方法
 
     RepoMech: A Method to Reduce the Balance-Sheet Impact of Repo Intermediation
 
@@ -412,7 +442,7 @@
 
     arXiv:2512.23842v3 Announce Type: replace  Abstract: A repo trade involves the sale of a security coupled with a contract to repurchase at a later time. Following the 2008 financial crisis, accounting standards were updated to require repo intermediaries, who are mostly banks, to increase recorded assets at the time of the first transaction. Concurrently, US bank regulators implemented a supplementary leverage ratio constraint that limits the volume of assets a bank is allowed record. The interaction of the new accounting rules and bank regulations constrains the volume of repo trades that banks can intermediate. To reduce the balance-sheet impact of repo, the SEC has mandated banks to centrally clear most Treasuries trades. This achieves multilateral netting but mutualizes and shifts counterparty risk onto the clearinghouse, which can distort monitoring incentives and raise trading cost through the imposition of fees. RepoMech avoids these pitfalls by multilaterally netting repo trade
     
-[^28]: 谁在使用AI编程？生成式AI的全球扩散与影响
+[^30]: 谁在使用AI编程？生成式AI的全球扩散与影响
 
     Who is using AI to code? Global diffusion and impact of generative AI
 
@@ -426,7 +456,7 @@
 
     arXiv:2506.08945v2 Announce Type: cross  Abstract: Generative coding tools promise big productivity gains, but uneven uptake could widen skill and income gaps. We train a neural classifier to spot AI-generated Python functions in over 30 million GitHub commits by 170,000 developers, tracking how fast -- and where -- these tools take hold. Today, AI writes an estimated 29% of Python functions in the US, a modest and shrinking lead over other countries. We estimate that quarterly output, measured in online code contributions, has increased by 3.6% because of this. Our evidence suggests that programmers using AI may also more readily expand into new domains of software development. However, experienced programmers capture nearly all of these productivity and exploration gains, widening rather than closing the skill gap.
     
-[^29]: 面板数据中的近似分组结构
+[^31]: 面板数据中的近似分组结构
 
     Approximate Grouping Structures in Panel Data
 

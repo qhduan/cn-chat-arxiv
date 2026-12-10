@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.14177",
     "context": "Title: Flash-GDN2 (Part 1): Fast and Spectrally Bounded Gated DeltaNet-2 on Blackwell\nAbstract: arXiv:2612.14177v1 Announce Type: new  Abstract: Gated DeltaNet-2 (GDN-2) achieves strong linear-attention quality by decoupling per-channel erase and write gates, but suffers from non-normal transient amplification (causing training divergence) and Triton kernels trailing FlashAttention-4 (FA4) through 16K. Prior fixes either re-couple writes (KDA+) or use scalar projections (beta_guard, Su's perpendicular projection) that flatten erase selectivity. This paper introduces Flash-GDN2: (1) kkt_frob, a warp-register secular solver for fixed-$D$ nearest-point ellipsoid projection paired with a BF16 $Q_\\tau$ certificate ($\\|M_t\\|_2 \\le 1 + \\tau$ on $b_q$) and linear-time implicit VJP; and (2) a Python-JIT Blackwell (SM100) kernel suite in CuTe DSL and Triton spanning dense (512-128K), varlen, GVA, TP proxy, simulated CP, streaming/tiled-16 decode, Light-First DFS tree verification, and FP8 state pooling (0 spills). On a public 1.45B (95.1B-tok) GDN-2 checkpoint, kkt_frob cuts zero-retrain 6",
     "path": "papers/26/12/2612.14177.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 2037,
+    "translated_title": "Flash-GDN2（第一部分）：Blackwell架构上快速且谱有界的Gated DeltaNet-2",
+    "translated_abstract": "Gated DeltaNet-2（GDN-2）通过解耦逐通道的擦除门与写入门，实现了出色的线性注意力质量，但其存在非正规瞬时放大问题（会导致训练发散），且其Triton内核在16K长度范围内落后于FlashAttention-4（FA4）。以往的修复方案要么重新耦合写入操作（KDA+），要么使用标量投影（beta_guard、Su的垂直投影），而这些方法会削弱擦除选择性。本文提出Flash-GDN2：（1）kkt_frob，一个用于固定D维最近点椭球投影的warp寄存器级长期求解器，配有BF16 Q_τ证书（在b_q上保证‖M_t‖₂ ≤ 1 + τ）以及线性时间隐式VJP；（2）基于CuTe DSL与Triton的Python-JIT Blackwell（SM100）内核套件，涵盖稠密（512-128K）、变长、GVA、TP代理、模拟CP、流式/分块16解码、Light-First DFS树验证以及FP8状态池化（零溢出）。在公开的1.45B（95.1B token）GDN-2检查点上，kkt_frob将零重训练6（原文在此处截断）",
+    "tldr": "本文提出Flash-GDN2，通过warp寄存器级的kkt_frob椭球投影求解器抑制GDN-2的非正规瞬时放大以解决训练发散问题，并在Blackwell GPU上构建了覆盖稠密、变长、解码等多种场景的高性能内核套件。",
+    "en_tdlr": "This paper proposes Flash-GDN2, which suppresses GDN-2's non-normal transient amplification to eliminate training divergence via a warp-register kkt_frob ellipsoid projection solver, and delivers a high-performance Python-JIT Blackwell kernel suite covering dense, varlen, GVA, and decode scenarios."
 }

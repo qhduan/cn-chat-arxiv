@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2605.25349",
     "context": "Title: Strategic Prize Allocation in Team Contests with Pairwise Battles: Equilibrium and Optimal Design\nAbstract: arXiv:2605.25349v4 Announce Type: replace  Abstract: Rival managers divide bonuses among players who collect only if their team wins a majority of pairwise battles. Under regularity conditions including concavity of each player's winning odds in her effort, the allocation game has a unique Nash equilibrium, which is pure. Despite different budgets, costs, and technologies, opposing players receive identical shares of their teams' pools. Each battle's share is proportional to its discriminatory power times closeness times pivotality. These equilibrium results hold for any count threshold, under which one team must win a given number of battles; raising the threshold shifts bonuses toward battles that team is less likely to win. They rest on our main analytical result: for independent battles, the probability of meeting any win threshold is strictly log-concave in battle odds. For majoritarian Blotto, we establish existence and uniqueness with heterogeneous battle technologies under equa",
     "path": "papers/26/05/2605.25349.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1297,
+    "translated_title": "具有成对对决的团队竞赛中的策略性奖金分配：均衡与最优设计",
+    "translated_abstract": "竞争的经理们将奖金分配给队员，只有当其团队赢得多数成对对决时，队员才能获得奖金。在包括每名队员获胜概率对其努力程度呈凹性等正则性条件下，该分配博弈存在唯一的纳什均衡，且为纯策略均衡。尽管双方的预算、成本和技术各不相同，对阵双方的队员却获得其团队奖金池中相同的份额。每场对决的份额与其判别力、接近程度和关键性的乘积成正比。这些均衡结果适用于任意胜利门槛数（即一支队伍必须赢得指定数量的对决）；提高门槛会使奖金向该队伍更可能输掉的对决转移。这些结果建立在我们的核心分析结论之上：对于独立对决，达到任意胜利门槛的概率在单场胜负概率上是严格对数凹的。对于多数制的布洛托博弈，我们在等预算条件下证明了具有异质对决技术时均衡的存在性与唯一性。",
+    "tldr": "本文证明了在成对对决的团队竞赛中，奖金分配博弈存在唯一的纯策略纳什均衡——双方队员获得相同份额，且每场对决的份额与判别力、接近程度和关键性成正比，其核心分析工具是独立对决中达到任意胜利门槛的概率在胜负概率上严格对数凹这一结论。",
+    "en_tdlr": "This paper proves that the prize allocation game in team contests with pairwise battles admits a unique pure-strategy Nash equilibrium in which opposing players receive identical shares, with each battle's share proportional to its discriminatory power, closeness, and pivotality, resting on the key result that the probability of meeting any win threshold is strictly log-concave in battle odds."
 }

@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.15389",
     "context": "Title: Learning to Compete: Intellectual~Property and Generative AI\nAbstract: arXiv:2612.15389v1 Announce Type: new  Abstract: This paper develops a microeconomic framework for generative AI as a prompt-responsive production technology whose productive capabilities are learned from existing intellectual works. The quantity and composition of the training corpus determine how accurately the technology can produce works with particular characteristics. By integrating statistical learning with a model of differentiated-product competition, the paper examines the economic foundations and optimal design of intellectual property rights. Under individual input rights, competition from AI can reduce intellectual production sufficiently to constrain its own learning. Collective input rights sustain production incentives but can make the acquisition of training information commercially infeasible. Output protection can simultaneously increase human production and improve AI accuracy by inducing the production of informative works. The optimal assignment of intellectual pr",
     "path": "papers/26/12/2612.15389.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1144,
+    "translated_title": "学会竞争：知识产权与生成式人工智能",
+    "translated_abstract": "本文开发了一个微观经济框架，将生成式人工智能视为一种能够响应提示词的生产技术，其生产能力是从现有的知识作品中学习获得的。训练语料的数量和构成决定了该技术能够以何种准确度生产具有特定特征的作品。通过将统计学习与差异化产品竞争模型相结合，本文研究了知识产权的经济基础及其最优设计。在个体投入权制度下，来自人工智能的竞争可能大幅减少智力生产，从而反过来限制人工智能自身的学习。集体投入权能够维持创作激励，但可能使训练信息的获取在商业上变得不可行。而产出保护则可以通过诱导产生具有信息含量的作品，同时提高人类创作产量并改善人工智能的准确性。知识产权的最优配置……（摘要原文在此处截断）",
+    "tldr": "本文构建了将生成式人工智能视为从现有作品中学习的提示响应式生产技术的微观经济框架，揭示了个体投入权、集体投入权与产出保护三种知识产权制度对人工智能学习能力和人类创作激励的不同影响。",
+    "en_tdlr": "This paper develops a microeconomic framework modeling generative AI as a prompt-responsive production technology learned from existing works, showing how individual input rights, collective input rights, and output protection differently affect both AI learning and human creative incentives."
 }
