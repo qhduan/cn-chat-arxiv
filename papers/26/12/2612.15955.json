@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.15955",
     "context": "Title: rwa-lens: Web Provenance and Reader Verification for Address Roles in Tokenized Real-World Asset Analytics\nAbstract: arXiv:2612.15955v1 Announce Type: cross  Abstract: On-chain measurements of tokenized real-world assets, such as tokenized Treasury funds, depend on knowing which addresses belong to the issuer. That knowledge does not come from the chain. It comes from Web pages: the issuer's list of contracts, a block explorer's name tag, or an archived copy of a page that has since changed. Analyses cite such a page once, at the date someone looked at it, and the reader has no way to see what the page said during the months being measured or to recompute the published figures. We study this gap for a public panel of 16 tokens. We define an evidence record for every address role, with its Web source, its kind and the months for which Internet Archive captures attest it, and we collect the live and archived history of the four issuer pages behind the panel's 15 documented issuer roles: 97 distinct archived versions between February 2024 and November 2026. The pages change during the measurement window",
     "path": "papers/26/12/2612.15955.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1290,
+    "translated_title": "rwa-lens：代币化真实世界资产分析中地址角色的网页来源追溯与读者验证",
+    "translated_abstract": "对代币化真实世界资产（如代币化国债基金）的链上测量，依赖于知道哪些地址属于发行方。这种知识并非来自链上，而是来自网页：发行方的合约清单、区块浏览器的名称标签，或是页面此后发生变更的存档副本。现有分析仅在某人查看该页面的那一天引用一次，而读者既无法看到在测量所涵盖的几个月里该页面说了什么，也无法重新计算已发表的数字。我们针对一个包含16个代币的公开面板研究了这一空白。我们为每个地址角色定义了证据记录，包括其网页来源、类型以及互联网档案馆（Internet Archive）捕获数据所证明的月份，并收集了该面板15个已记录发行方角色背后四个发行方页面的实时与存档历史：2024年2月至2026年11月间的97个不同存档版本。页面在测量窗口期间发生了变化。",
+    "tldr": "该论文提出rwa-lens框架，通过为代币化真实世界资产分析中的每个地址角色建立网页证据记录并系统收集互联网档案馆的页面历史存档，使读者能够验证发行方地址归属依据并复核已发表的数据。",
+    "en_tdlr": "rwa-lens introduces web-provenance evidence records and archived page histories from the Internet Archive, enabling readers to verify issuer address attributions and recompute published figures in tokenized real-world asset analytics."
 }

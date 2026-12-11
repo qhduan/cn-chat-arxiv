@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.17139",
     "context": "Title: Validating the Decision Basis of LLM Resume Screeners\nAbstract: arXiv:2612.17139v1 Announce Type: new  Abstract: Large language models (LLMs) are increasingly used to screen job applicants, raising concerns about their efficacy and fairness. Existing audits of LLM hiring examine decisions: whether outcomes differ across demographic groups, or whether more qualified candidates are preferred in aggregate. Such audits cannot reveal how a model weighs each qualification, or whether it weighs them the same way for different applicants, both of which bear on legal requirements to demonstrate whether a screening procedure is job-related. We introduce a framework for validating an LLM's decision basis: how much each job-relevant qualification counts toward the model's evaluation score of an individual applicant, measured through controlled changes to resumes. Applying the framework to ten models, synthetic and real resumes, and seven job postings, we find improving a single qualification on a resume leaves its score effectively unchanged or even lower in 2",
     "path": "papers/26/12/2612.17139.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1868,
+    "translated_title": "验证大语言模型简历筛选器的决策依据",
+    "translated_abstract": "大语言模型正被越来越多地用于筛选求职者，这引发了人们对其有效性和公平性的担忧。现有的LLM招聘审计仅考察决策结果：不同人口群体之间的结果是否存在差异，或在总体上更合格的候选人是否更受青睐。这类审计无法揭示模型如何权衡每一项资历条件，也无法揭示其是否对不同申请者采用相同的权衡方式——而这两点都关系到证明筛选程序是否与工作相关的法律要求。我们提出了一个验证LLM决策依据的框架：即每项与工作相关的资历条件对模型给单个申请者评分的贡献有多大，该贡献通过对简历进行受控修改来测量。将该框架应用于十个模型、合成与真实简历以及七个职位发布信息后，我们发现，提升简历中的单项资历条件，其评分在2……（原文摘要在此处截断）",
+    "tldr": "该论文提出了一个验证LLM简历筛选器“决策依据”的新框架，通过受控修改简历来量化每项工作相关资历对评分的贡献，从而检验模型的评估是否基于工作相关条件且对不同申请者一致适用。",
+    "en_tdlr": "This paper introduces a novel framework for validating the decision basis of LLM resume screeners, quantifying each job-relevant qualification's contribution to evaluation scores through controlled resume modifications, in order to test whether the model's judgments are job-related and consistently applied across applicants."
 }

@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.16107",
     "context": "Title: Language Denoising Objectives Extend the Value of Limited Data\nAbstract: arXiv:2612.16107v1 Announce Type: new  Abstract: Causal language modeling (CLM) became the dominant pretraining objective when high-quality training data was abundant relative to compute. Now that compute outpaces the supply of unique data, modern training recipes routinely repeat data, and under repetition CLM is prone to overfitting. In this work, we propose to supplement CLM with denoising objectives, such as span masking, which resample corruptions on every pass to resist overfitting. Through a scaling study across model sizes, unique data budgets, and repetition counts, we show that supplementing CLM with denoising objectives reduces overfitting by nearly half at a negligible cost in single-epoch training. Models can therefore train for more epochs on the same data and reach lower loss than with CLM alone. These gains carry over to downstream math reasoning when a small domain corpus is repeated during pretraining or midtraining. Supplementing CLM with denoising is a drop-in chang",
     "path": "papers/26/12/2612.16107.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1268,
+    "translated_title": "语言去噪目标延长有限数据的价值",
+    "translated_abstract": "当高质量训练数据相对于算力而言充裕时，因果语言建模（CLM）成为主导的预训练目标。如今算力的增长已超过独特数据的供给，现代训练方案通常会重复使用数据，而在数据重复的情况下，CLM容易过拟合。在这项工作中，我们提出用去噪目标（如片段遮罩）来补充CLM，这些目标在每次数据遍历时重新采样损坏，从而抵抗过拟合。通过跨越模型规模、独特数据预算和重复次数的缩放研究，我们表明用去噪目标补充CLM可以在单轮训练中以可忽略不计的代价将过拟合减少近一半。因此，模型可以在相同数据上训练更多轮次，并达到比单独使用CLM更低的损失。当在预训练或中期训练中重复使用小型领域语料库时，这些收益可以延续到下游的数学推理任务中。用去噪目标补充CLM是一种即插即用的改动。",
+    "tldr": "提出用去噪目标（如span masking）补充因果语言建模，在数据重复训练时可将过拟合减少近一半，使模型能在有限数据上训练更多轮次、获得更低损失，并提升下游数学推理能力。",
+    "en_tdlr": "Supplementing causal language modeling with denoising objectives (e.g., span masking) nearly halves overfitting under data repetition, enabling models to train more epochs on limited data, achieve lower loss, and improve downstream math reasoning."
 }

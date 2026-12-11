@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.17164",
     "context": "Title: Analytical Average Treatment Effect Bounds with Outcome-Dependent Instruments\nAbstract: arXiv:2612.17164v1 Announce Type: new  Abstract: We study instruments that are independent of latent treatment resistance but remain associated with potential outcomes within resistance type. Known directional restrictions then yield outer bounds on the average treatment effect. With continuous variation, the treated and untreated local instrumental variable components bound diagonal marginal responses and hence the marginal treatment effect from above or below. With discrete variation, average potential outcomes are additionally assumed to move in a known direction with resistance, extending local response bounds to the full population. The analytical bounds are explicit and require neither copula specification nor functional set optimization; an optional refinement imposes all observed discrete outcome levels.",
     "path": "papers/26/12/2612.17164.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 947,
+    "translated_title": "具有结果相关工具变量的平均处理效应解析界",
+    "translated_abstract": "本文研究一类工具变量，它们与潜在的处理耐受性相互独立，但在同一耐受性类型内部仍与潜在结果相关联。在此条件下，已知的方向性约束可以给出平均处理效应的外部界。在连续变化的情形下，接受处理与未接受处理的局部工具变量成分可约束对角边际响应，从而从上方或下方界定边际处理效应。在离散变化的情形下，进一步假设平均潜在结果随耐受性按已知方向变化，从而将局部响应界扩展至全体总体。这些解析界是显式的，既不需要 copula 设定，也不需要对函数集进行优化；一种可选的改进方式是施加所有观测到的离散结果水平的约束。",
+    "tldr": "本文提出了一种基于与潜在处理耐受性独立但与结果相关的工具变量构造显式解析外部界的方法，无需copula设定或函数集优化即可界定平均处理效应。",
+    "en_tdlr": "This paper derives explicit analytical outer bounds on the average treatment effect using instruments independent of latent treatment resistance yet associated with potential outcomes, requiring neither copula specification nor functional set optimization."
 }

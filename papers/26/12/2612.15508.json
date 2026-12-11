@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.15508",
     "context": "Title: A List a Model May Read Is Not a Lookup: In-Context Tool Registries Fix Over-Refusal but Not Fabrication\nAbstract: arXiv:2612.15508v1 Announce Type: new  Abstract: Every production tool-calling stack validates tool names against a registry, so \"check   the list\" sounds like a solved problem. We show it is not, on a deployed drug-discovery   agent over an authoritative 41-tool registry. Putting the complete registry in the   context window, together with an explicit statement that it is exhaustive, removes false   denial of real tools (71% -> 0% for the base model, 76% -> 5% for its domain fine-tune,   p <= 2e-11) -- and leaves fabrication of non-existent tools statistically unchanged   (43% -> 54%, p = 0.14; 3% -> 5%, p = 0.72). The information is present, legible and   declared complete, and the model does not use it for the one operation that requires it.   A list a model may read is not a lookup. We establish this against the alternative of   training. Across four rounds of contrastive SFT and one DPO round, abstention on   plausible fakes plateaus at 4-14% against 43% [33,52] for the un-special",
     "path": "papers/26/12/2612.15508.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1704,
+    "translated_title": "模型可读的列表并非查找表：上下文内工具注册表可修复过度拒答但无法修复捏造",
+    "translated_abstract": "每个生产级工具调用系统都会根据注册表验证工具名称，因此“检查列表”听起来像是一个已经解决的问题。我们基于一个部署在权威的41个工具注册表之上的药物发现智能体证明，事实并非如此。将完整的注册表放入上下文窗口，并明确声明它是穷尽的，可以消除对真实工具的错误拒绝（基础模型从71%降至0%，其领域微调模型从76%降至5%，p <= 2e-11）——而对不存在工具的捏造在统计上保持不变（43% -> 54%，p = 0.14；3% -> 5%，p = 0.72）。信息是存在的、清晰可读的、且被声明为完整的，但模型在唯一需要它的操作上却没有使用它。模型可读的列表并非查找表。我们通过与训练这一替代方案进行对比来确立这一结论。经过四轮对比式SFT和一轮DPO训练，模型对看似合理的假工具的拒用率在4-14%处趋于平稳，而未专门训练的模型基准为43% [33,52]。",
+    "tldr": "研究发现，在真实的药物发现智能体中，将完整的工具注册表放入上下文窗口能彻底消除模型对真实工具的错误拒答，但无论是提供上下文信息还是进行对比式微调训练，都无法有效降低模型对不存在工具的捏造倾向。",
+    "en_tdlr": "On a deployed drug-discovery agent, placing the complete tool registry in context eliminates false denial of real tools, but neither in-context information nor contrastive SFT/DPO training reduces the model's fabrication of non-existent tools."
 }

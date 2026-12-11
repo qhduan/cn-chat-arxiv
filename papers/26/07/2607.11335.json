@@ -4,9 +4,8 @@
     "link": "https://arxiv.org/abs/2607.11335",
     "context": "Title: Minimizing the Time Spent in Critical Benchmark-Relative Drawdown\nAbstract: arXiv:2607.11335v2 Announce Type: replace  Abstract: We minimize the probability that benchmark-relative drawdown exceeds a prescribed tolerance at an independent exponential evaluation date. Equivalently, we minimize expected discounted time above the tolerance. A scalar ODE determines the value function. The optimal exposure is a state-dependent projection below the tolerance and is constant above it. The resulting reflected diffusion has a unique strong solution even if the feedback jumps at the threshold. We also solve the long-run average problem over all admissible controls. Its value is strictly below one if and only if the maximal attainable relative log-growth rate is positive. Both the optimized fixed-window fractions and the normalized discounted values converge to this long-run value.",
     "path": "papers/26/07/2607.11335.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1114,
+    "translated_title": "最小化处于临界基准相对回撤的时间",
+    "translated_abstract": "我们最小化在独立指数分布的评估日期上，基准相对回撤超过规定容差的概率；等价地，即最小化超过容差的期望折扣时间。价值函数由一个标量常微分方程确定。最优敞口在容差以下表现为状态相关的投影，而在容差以上保持恒定。即使反馈控制在阈值处发生跳跃，所得的反射扩散过程仍具有唯一强解。我们还求解了所有容许控制下的长期平均问题：当且仅当最大可达相对对数增长率严格为正时，其值才严格小于一。优化后的固定窗口比例与归一化的折扣值均收敛于该长期值。",
+    "tldr": "该论文将最小化基准相对回撤超限的概率等价转化为最小化期望折扣超限时间，证明最优敞口是容差以下的状态相关投影并在阈值以上保持恒定，同时完整求解了长期平均问题并给出其价值严格小于一的充要条件。"
 }

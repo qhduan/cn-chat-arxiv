@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.15529",
     "context": "Title: Capacity-Law Serving of a 235B Mixture-of-Experts Model on 32 GB Host Memory: Routing Traces and Union Demand on a Consumer SSD\nAbstract: arXiv:2612.15529v1 Announce Type: cross  Abstract: Qwen3-235B-A22B stores 235B parameters and activates about 22B per token. In 4-bit GGUF form the checkpoint is 133 GB -- larger than a 32 GB desktop's RAM. We serve it on one Windows/WSL2 workstation (RTX 3070 8 GB idle; CPU-only llama.cpp) by streaming MoE experts from NVMe with O_DIRECT. Random 3.5/10/16 MB O_DIRECT QD8 reads on the ext4 VHDX measure 2.34-2.37 GB/s. CPU decode with an 8-slot expert cache is 0.29 tok/s; a 12-slot cache that still fits in 21 Gi of WSL RAM reaches 0.38 tok/s (peak RSS 16.70 GiB). Full CPU mmap dies allocating a 105 GB CPU_REPACK buffer.   We release 94-layer top-8 routing traces (4 x 2048 tokens). Mean unique experts over a 4-token window is U(4)=18.98, so mean unique demand exceeds 16 slots (naive k=4 still fits 23% of 16-slot windows). Identical lag-1 expert sets occur 0.26% of the time; an 8-slot admission cap has mean admitted length T=1.003. Causal lag-2 prefetch recovers 0% of the LRU-OPT gap on t",
     "path": "papers/26/12/2612.15529.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 2065,
+    "translated_title": "在32 GB主机内存上服务2350亿参数混合专家模型的容量定律：消费级SSD上的路由轨迹与并集需求",
+    "translated_abstract": "Qwen3-235B-A22B存储了2350亿参数，每个token激活约220亿参数。以4位GGUF格式存储时，模型检查点大小为133 GB——超过了32 GB桌面电脑的内存容量。我们在一台Windows/WSL2工作站上（RTX 3070 8 GB空闲；仅使用CPU的llama.cpp）通过O_DIRECT方式从NVMe流式加载MoE专家来运行该模型。在ext4 VHDX上，3.5/10/16 MB随机O_DIRECT QD8读取的速度为2.34-2.37 GB/s。使用8槽专家缓存的CPU解码速度为0.29 tok/s；一个仍能装进21 Gi WSL内存的12槽缓存达到0.38 tok/s（峰值RSS为16.70 GiB）。完全使用CPU mmap则在分配105 GB CPU_REPACK缓冲区时失败。我们发布了94层top-8路由轨迹（4 x 2048个token）。4-token窗口内的平均唯一专家数为U(4)=18.98，因此平均唯一需求超过了16个槽位（朴素的k=4策略仍能在23%的16槽窗口内装下）。相同的滞后1步专家集合仅在0.26%的时间里出现；8槽准入上限的平均准入长度T=1.003。因果性滞后2步预取在……上恢复了0%的LRU-OPT差距（摘要在此处截断）。",
+    "tldr": "该研究通过O_DIRECT从消费级SSD流式加载专家权重，在仅32 GB内存的桌面机上成功运行2350亿参数的MoE大模型，并发布94层路由轨迹，证明4-token窗口内唯一专家的并集需求（约19个）超过缓存容量，从而揭示了缓存与预取无法消除访存瓶颈的“容量定律”。",
+    "en_tdlr": "The study serves a 235B MoE model on a 32 GB desktop by streaming experts from a consumer SSD via O_DIRECT, and releases 94-layer routing traces showing that the union demand of unique experts (~19 per 4-token window) exceeds cache capacity, establishing a capacity law under which caching and prefetching cannot close the LRU-OPT gap."
 }

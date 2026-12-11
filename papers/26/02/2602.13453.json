@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2602.13453",
     "context": "Title: Post-Matching Two-Way Fixed Effects Estimation\nAbstract: arXiv:2602.13453v2 Announce Type: replace  Abstract: Identification in difference-in-differences (DiD) settings is often justified under a conditional parallel trends assumption, under which units with similar observed covariates are expected to have followed similar outcome trends in the absence of treatment. In such settings, researchers often combine matching with two-way fixed effects (2WFE) methods. Specifically, in a first step, each treated unit is matched to one or more never-treated units based on observed pre-treatment covariates. In the second step, treatment effects are estimated with a 2WFE regression in the matched sample, reweighting the never-treated units by the number of times they are matched. We formally analyze this common practice and highlight three problems. First, with variation in treatment timing, the post-matching 2WFE estimator that pools all treated cohorts has an asymptotic ``pooling'' bias, even when the treatment effect is constant across units and over",
     "path": "papers/26/02/2602.13453.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1255,
+    "translated_title": "匹配后的双向固定效应估计",
+    "translated_abstract": "在双重差分（DiD）的设定中，识别通常建立在条件平行趋势假设之上，即具有相似观测协变量的单位在未受处理的情况下预期会遵循相似的结果趋势。在这类设定中，研究者常常将匹配方法与双向固定效应（2WFE）方法结合使用。具体而言，第一步，基于观测到的处理前协变量，将每个处理组单位匹配到一个或多个从未处理的单位；第二步，在匹配后的样本中用双向固定效应回归估计处理效应，并按从未处理单位被匹配的次数对其重新加权。本文正式分析了这一常见做法，并指出三个问题。首先，在处理时点存在差异的情况下，汇集所有处理组的匹配后双向固定效应估计量存在渐近的“汇集”偏差，即使处理效应在各单位和各时期保持恒定……",
+    "tldr": "本文正式分析了双重差分研究中“先匹配、后进行双向固定效应回归”这一常见做法，指出当处理时点存在差异时，该估计量会产生渐近的“汇集”偏差。",
+    "en_tdlr": "This paper formally analyzes the common practice of combining matching with two-way fixed effects regression in DiD settings, showing that when treatment timing varies, the post-matching 2WFE estimator suffers from an asymptotic \"pooling\" bias."
 }

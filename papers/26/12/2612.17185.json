@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.17185",
     "context": "Title: Benchmark Gains in End-of-Turn Detection Only Partly Transfer: Seven Training Sources Tested on Independent Calls\nAbstract: arXiv:2612.17185v1 Announce Type: cross  Abstract: End-of-turn detectors decide when a caller has finished speaking. We train one architecture, a fine-tuned Whisper-tiny encoder fused with the Smart Turn v3.2 score, on seven sources (eot-bench's own calls in other languages, task-call, casual, meeting and synthetic corpora), which also differ in labels and channel. We test on eot-bench and on 4,303 customer turns from independent, role-played call-centre dialogues (AppTek), with a decision rule fixed in advance. In English, the model trained on eot-bench's source beats all four outside sources on eot-bench (SpokenWOZ +388 ms [86, 675] at a 5% false-cutoff budget). On AppTek at 5% its lead over task-call speech is not detectable (-48 ms [-192, 13]), so our pre-declared hypothesis is not supported; at 10% the lead is small but detectable (+47 ms [24, 79]). Casual and meeting corpora trail by 222 to 252 ms at 5%, less for two of them in a post-hoc rerun with a matched recipe and three see",
     "path": "papers/26/12/2612.17185.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1631,
+    "translated_title": "轮次结束检测的基准收益仅部分迁移：在独立通话上测试七种训练数据来源",
+    "translated_abstract": "轮次结束检测器用于判断通话者何时结束说话。我们使用同一种架构——微调后的Whisper-tiny编码器与Smart Turn v3.2分数相融合——在七种数据来源上进行训练（包括eot-bench自身的其他语言通话、任务型通话、闲聊、会议以及合成语料），这些来源在标签和信道上也各不相同。我们在eot-bench以及来自独立的角色扮演呼叫中心对话（AppTek）的4,303条客户语音上进行测试，决策规则事先固定。在英语中，基于eot-bench来源训练的模型在eot-bench上优于所有四个外部来源（在5%误切断预算下，SpokenWOZ提升388毫秒 [86, 675]）。而在AppTek上，5%预算下其相对task-call语音的优势无法被检测到（-48毫秒 [-192, 13]），因此我们预先声明的假设未获支持；在10%预算下，优势虽小但可被检测到（+47毫秒 [24, 79]）。闲聊和会议语料在5%预算下落后222至252毫秒，但在采用匹配配方及三个……（此处原文截断）的事后重跑中，其中两个语料的差距有所缩小。",
+    "tldr": "本研究用统一架构在七种训练数据来源上训练轮次结束检测器，发现在基准测试上取得的性能提升只能部分迁移到独立的真实呼叫中心通话数据上。",
+    "en_tdlr": "Using a single end-of-turn detection architecture trained on seven data sources, this study shows that performance gains on benchmarks only partly transfer to independent call-center dialogues."
 }

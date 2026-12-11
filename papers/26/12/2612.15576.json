@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.15576",
     "context": "Title: Darija Transformer: A From-Scratch Transformer Encoder for Algerian Dialect Sentiment Classification\nAbstract: arXiv:2612.15576v1 Announce Type: new  Abstract: Algerian Darija is a low-resource language for NLP: it has no standardized orthography and is written with a constant mix of Arabic script, French, and arabizi (Latin-script Arabic with digits standing in for letters), often within a single message. We implement a Transformer encoder entirely from scratch in PyTorch and train it, without any pretraining, for binary sentiment classification of Algerian social-media comments, then place it between two controlled reference points evaluated on the identical split: a TF-IDF linear SVM and a fine-tuned DziriBERT. Before training, we audit candidate corpora quantitatively and reject two commonly used \"Algerian dialect\" datasets, one of which contains no Latin-script text at all. On the retained corpus (11,658 comments), the 4.65M-parameter from-scratch model reaches 79.4% test accuracy (macro-F1 0.794). This is well above the neural baselines published with the corpus, but below a character n-g",
     "path": "papers/26/12/2612.15576.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1469,
+    "translated_title": "Darija Transformer：一个从零构建的Transformer编码器用于阿尔及利亚方言情感分类",
+    "translated_abstract": "阿尔及利亚Darija方言是一种面向NLP的低资源语言：它没有标准化的书写规范，书写中常常在同一条消息内混用阿拉伯文字、法语和arabizi（用数字代替字母的拉丁字母阿拉伯语）。我们在PyTorch中完全从零实现了一个Transformer编码器，并在没有任何预训练的情况下对其进行训练，用于阿尔及利亚社交媒体评论的二分类情感分类任务，随后将其与在完全相同数据划分上评估的两个受控参考基准进行对比：TF-IDF线性SVM和微调后的DziriBERT。在训练之前，我们对候选语料库进行了定量审查，并剔除了两个常用的“阿尔及利亚方言”数据集，其中一个完全不包含拉丁字母文本。在保留的语料库（11,658条评论）上，这个465万参数的从零构建模型达到了79.4%的测试准确率（宏平均F1为0.794）。这一结果远高于随语料库一同发布的神经基线，但低于字符n-gram（原文摘要在此处截断）。",
+    "tldr": "研究者完全从零构建并训练了一个465万参数的Transformer编码器，无需任何预训练即在阿尔及利亚方言情感分类任务上达到79.4%的准确率，超越了随语料发布的神经基线，同时通过定量审查剔除了两个存在质量问题的常用“阿尔及利亚方言”数据集。",
+    "en_tdlr": "The authors implement and train a 4.65M-parameter Transformer encoder entirely from scratch without any pretraining, achieving 79.4% test accuracy on Algerian Darija sentiment classification—outperforming the neural baselines released with the corpus—while quantitatively auditing and rejecting two flawed commonly-used \"Algerian dialect\" datasets."
 }

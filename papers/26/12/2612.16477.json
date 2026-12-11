@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.16477",
     "context": "Title: When the Gate Fails: Failure Semantics and the Limits of Pre-Tool Mediation in AI Agents\nAbstract: arXiv:2612.16477v1 Announce Type: new  Abstract: Production AI agent harnesses interpose a pre-tool gate (an external hook or in-process plugin) before executing each tool call. Security work treats this gate as a binary classifier, yet a gate is software: it can crash, time out, emit malformed or schema-incomplete output, register a mismatched pattern, or fail to start. When no verdict is rendered, the harness decides whether the action proceeds.   We model a pre-tool gate as a three-valued map into {Allow, Deny} U {bot_e} and define 2D failure semantics FS: E_h -> {open, closed} x {live, stalled}, separating enforcement from liveness. Measuring FS at the side-effect level across six primary harnesses (Claude Code, CodeBuddy, Codex CLI, Qwen Code, Pi, OpenCode) plus two cross-architecture held-out harnesses (Kilo CLI 7.8.40, Factory Droid CLI 1.28.0) over 1,498 deduplicated runs (Windows and Linux), FS matches host logic across 11/11 DeepSeek-V4-Pro cells, 14/14 observed valid Linux c",
     "path": "papers/26/12/2612.16477.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 2363,
+    "translated_title": "当门禁失效时：AI智能体中工具前置中介的失效语义与局限性",
+    "translated_abstract": "生产级AI智能体执行框架（harness）会在执行每次工具调用之前插入一个前置工具门禁（pre-tool gate，即外部钩子或进程内插件）。安全研究通常将此门禁视为二元分类器，然而门禁本质上是软件：它可能崩溃、超时、输出格式错误或不符合架构（schema不完整）的结果、注册不匹配的模式，甚至无法启动。当门禁未能给出裁决时，执行框架将自行决定该操作是否继续进行。本文将前置工具门禁建模为一个三值映射，其值域为 {Allow, Deny} ∪ {bot_e}（引入失效值），并定义了二维失效语义 FS: E_h -> {open, closed} × {live, stalled}，将“强制执行”与“活性”两个维度分离开来。研究在副作用层面测量了FS，涵盖六个主流执行框架（Claude Code、CodeBuddy、Codex CLI、Qwen Code、Pi、OpenCode），以及两个跨架构保留测试框架（Kilo CLI 7.8.40、Factory Droid CLI 1.28.0），共1,498次去重运行（Windows和Linux平台）。结果显示，FS在11/11个DeepSeek-V4-Pro测试单元以及14/14个观测到的有效Linux……（原文摘要在此处截断）",
+    "tldr": "该论文首次将AI智能体的前置工具门禁建模为包含失效值的三值判定映射，并提出分离“强制执行”与“活性”的二维失效语义框架，通过对8个执行框架、1,498次运行的系统性测量，揭示了门禁软件自身崩溃、超时或输出畸形等失效模式下执行框架兜底决策所带来的安全局限。",
+    "en_tdlr": "This paper models AI agents' pre-tool gates as three-valued verdict maps and introduces two-dimensional failure semantics that separate enforcement from liveness, systematically measuring across eight harnesses and 1,498 runs how gate software failures—crashes, timeouts, or malformed outputs—undermine security through harness-level fallback decisions."
 }

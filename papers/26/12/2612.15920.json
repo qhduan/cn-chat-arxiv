@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.15920",
     "context": "Title: Two-commodity kinetic exchange: suppressed condensation, heavy tails\nAbstract: arXiv:2612.15920v1 Announce Type: cross  Abstract: We introduce an autonomous two-commodity kinetic exchange model. A simple geometric condition couples two conserved inventories, suppressing the wealth condensation of one-dimensional models and yielding a bounded, non-ergodic stationary state. The same rule generates heavy-tailed fluctuations without external driving. The impact-volume relation has a robust effective exponent {\\delta} = 0.35, systematically distinct from the empirical {\\delta} = 1/2. This shows that the square-root law is not universal: it requires microscopic ingredients beyond a minimal conservative exchange.",
     "path": "papers/26/12/2612.15920.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 953,
+    "translated_title": "双商品动力学交换：被抑制的凝聚现象与重尾分布",
+    "translated_abstract": "我们提出了一个自主的双商品动力学交换模型。一个简单的几何条件将两个守恒的库存耦合起来，抑制了一维模型中出现的财富凝聚现象，并产生了一个有界的、非遍历的平稳态。同一规则在无需外部驱动的情况下即可生成重尾波动。冲击-成交量关系具有稳健的有效指数 δ = 0.35，与经验值 δ = 1/2 存在系统性差异。这表明平方根定律并非普适：它需要超越最小守恒交换的微观要素。",
+    "tldr": "该论文提出双商品动力学交换模型，通过简单几何条件耦合两个守恒库存，抑制财富凝聚并产生重尾波动，且冲击-成交量有效指数 δ=0.35 与经验平方根定律 δ=1/2 系统性偏离，证明平方根定律并非普适。",
+    "en_tdlr": "The paper introduces an autonomous two-commodity kinetic exchange model in which a simple geometric condition suppresses wealth condensation and generates heavy-tailed fluctuations, finding a robust impact-volume exponent δ=0.35 that systematically deviates from the empirical square-root law δ=1/2, thereby showing the law is not universal."
 }

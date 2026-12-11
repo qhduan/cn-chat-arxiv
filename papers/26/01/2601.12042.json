@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2601.12042",
     "context": "Title: Cutting Tokens, Creating Threats: Evaluating Token Compression-Induced Vulnerabilities in Large Vision-Language Models\nAbstract: arXiv:2601.12042v2 Announce Type: replace-cross  Abstract: Visual token compression accelerates large vision-language models (LVLMs) by retaining informative visual tokens, enabling deployment in latency-sensitive and resource-constrained settings. We show that these efficiency gains introduce an overlooked security risk: adversarial perturbations can induce incorrect or unsafe outputs under token compression while leaving full-token inference largely intact. We trace this compression-specific vulnerability to fragile token-importance rankings, which cause compression to discard task-critical evidence while retaining less relevant tokens. Existing adversarial attacks are unreliable probes of this vulnerability: some perturbations are suppressed by compression, creating a false sense of security, whereas others remain effective under both full-token and compressed inference, conflating compression-induced failures with vulnerabilities of the underlying LVLM. To expose this blind spot, w",
     "path": "papers/26/01/2601.12042.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1381,
+    "translated_title": "削减令牌，制造威胁：评估大型视觉语言模型中令牌压缩引发的漏洞",
+    "translated_abstract": "视觉令牌压缩通过保留信息丰富的视觉令牌来加速大型视觉语言模型（LVLMs），使其能够在延迟敏感和资源受限的环境中进行部署。我们证明，这些效率提升引入了一个被忽视的安全风险：对抗性扰动可以在令牌压缩下诱导错误或不安全的输出，而全令牌推理基本不受影响。我们将这种压缩特有的漏洞归因于脆弱的令牌重要性排序，它导致压缩在丢弃任务关键证据的同时保留了相关性较低的令牌。现有的对抗性攻击是探测这一漏洞的不可靠手段：一些扰动会被压缩抑制，从而造成虚假的安全感；而另一些扰动在全令牌推理和压缩推理下均保持有效，这混淆了压缩引发的故障与底层LVLM自身的漏洞。为了揭示这一盲点，我们……",
+    "tldr": "该研究首次揭示视觉令牌压缩会给大型视觉语言模型引入新的安全漏洞——对抗性扰动可利用脆弱的令牌重要性排序使压缩推理产生错误或不安全输出，而全令牌推理不受影响，且现有对抗攻击无法可靠探测此类压缩特有的漏洞。",
+    "en_tdlr": "This paper reveals that visual token compression introduces a previously overlooked security vulnerability in LVLMs, where adversarial perturbations exploit fragile token-importance rankings to induce incorrect outputs under compression while full-token inference remains intact, and existing adversarial attacks are unreliable probes of this compression-specific vulnerability."
 }

@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.16002",
     "context": "Title: Physiological Parameter Recovery from Few-Qubit Quantum Encodings of Biosignals\nAbstract: arXiv:2612.16002v1 Announce Type: new  Abstract: Quantum machine learning models for biosignals encode signal descriptors into a few qubits, but it is unclear how accurately physiological parameters can be recovered after this step. We compared five quantum encoders across voice, electrocardiography (ECG), photoplethysmography (PPG) and electroencephalography (EEG). Synthetic signals with 33 known generating parameters enabled recovery assessment. Separate analyses evaluated prediction changes on four clinical datasets. At 12 qubits, half-range product encoding kept 85\\% of raw-descriptor recovery for voice and at least 95\\% for ECG, PPG and EEG. Classical principal component analysis (PCA) matched to the product-state dimension bound lost at most 6\\%. Angle encoding after PCA kept 33--80\\%. Halving the rotation range raised mean recovery in all four signals. Moving qubits towards the vocal-tract register increased F1 and F3 recovery by 8\\% and 19\\% but reduced speed-quotient and retur",
     "path": "papers/26/12/2612.16002.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1493,
+    "translated_title": "从生物信号的少量量子比特量子编码中恢复生理参数",
+    "translated_abstract": "摘要：用于生物信号的量子机器学习模型将信号描述符编码到少量量子比特中，但尚不清楚在这一步骤之后生理参数能以多高的精度被恢复。我们比较了五种量子编码器在语音、心电图（ECG）、光电容积脉搏波（PPG）和脑电图（EEG）信号上的表现。具有33个已知生成参数的合成信号使得恢复评估成为可能。单独的分析评估了四个临床数据集上预测结果的变化。在12个量子比特的条件下，半程乘积编码对语音保留了85%的原始描述符恢复率，对ECG、PPG和EEG至少保留了95%。与乘积态维度界限相匹配的经典主成分分析（PCA）最多损失6%。PCA之后的角度编码保留了33%–80%。将旋转范围减半提高了所有四种信号的平均恢复率。将量子比特向声道频率区域移动使F1和F3的恢复率分别提高了8%和19%，但降低了速度商和回归（原文在此处截断）。",
+    "tldr": "该研究系统评估了五种量子编码器在语音、ECG、PPG和EEG生物信号上的生理参数恢复精度，发现12量子比特的半程乘积编码能保留85%–95%以上的原始描述符信息，其恢复精度甚至优于匹配维度的经典PCA降维，且旋转范围与量子比特频率位置的选择对恢复效果有显著影响。",
+    "en_tdlr": "This study systematically evaluates five quantum encoders for recovering physiological parameters from voice, ECG, PPG, and EEG biosignals, showing that 12-qubit half-range product encoding preserves 85%–95%+ of raw-descriptor recovery—outperforming dimension-matched classical PCA—with rotation range and qubit frequency placement significantly affecting recovery accuracy."
 }

@@ -4,9 +4,8 @@
     "link": "https://arxiv.org/abs/2603.12375",
     "context": "Title: DeepHJM: Pricing Interest Rate Derivatives without Monte Carlo\nAbstract: arXiv:2603.12375v2 Announce Type: replace  Abstract: This paper introduces DeepHJM, a Finance-Informed Neural Network that prices interest rate derivatives without Monte Carlo simulation. The Heath-Jarrow-Morton model gives arbitrage-free prices but is infinite-dimensional, making simulation expensive. I cast the stochastic pricing problem as a deterministic partial differential equation (PDE). DeepHJM solves this PDE by minimizing violations of the equation, the terminal condition, and the price at zero strike, which the current forward curve determines exactly. Training uses no option prices. One network prices LIBOR caplets, SOFR caplets, payer swaptions and Bermudan swaptions with mean absolute errors of 0.3 to 1.8 basis points of notional against Monte Carlo. Once trained, DeepHJM prices a contract within a book in about two microseconds, 15,000 to 530,000 times faster than an equally accurate simulation when each contract has its own curve. The Greeks follow by automatic differen",
     "path": "papers/26/03/2603.12375.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1319,
+    "translated_title": "DeepHJM：无需蒙特卡洛模拟的利率衍生品定价",
+    "translated_abstract": "本文提出了DeepHJM，一种金融知识驱动的神经网络，能够在无需蒙特卡洛模拟的情况下为利率衍生品定价。Heath-Jarrow-Morton（HJM）模型可以给出无套利价格，但其无限维特性使得模拟成本高昂。作者将这一随机定价问题转化为一个确定性偏微分方程（PDE）。DeepHJM通过最小化对该偏微分方程、终端条件以及零执行价格（可由当前远期曲线精确确定）的违反来求解该方程。整个训练过程无需使用任何期权价格数据。仅用一个网络即可为LIBOR利率上限单元、SOFR利率上限单元、支付方互换期权和百慕大式互换期权定价，与蒙特卡洛方法相比，平均绝对误差仅为名义本金的0.3至1.8个基点。训练完成后，DeepHJM可在约两微秒内为账簿中的单个合约定价，当每个合约拥有各自的远期曲线时，其速度比同等精度的模拟快15,000至530,000倍。希腊字母（风险敏感度）可通过自动微分获得。",
+    "tldr": "DeepHJM将HJM模型的随机定价问题转化为确定性偏微分方程，并用无需期权价格数据训练的金融知识驱动神经网络求解，实现了误差仅0.3至1.8个基点、比蒙特卡洛模拟快最高53万倍的利率衍生品定价。"
 }

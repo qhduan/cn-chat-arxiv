@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.16400",
     "context": "Title: B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents\nAbstract: arXiv:2612.16400v1 Announce Type: new  Abstract: LLM agents can act more reliably and efficiently by reusing procedural knowledge from past experience or expert demonstrations. This knowledge is distilled into skills and retrieved at inference time to guide task execution. However, directly adding retrieved skills to the context, as in conventional RAG, can lead agents to follow unnecessary or infeasible procedures. We introduce B-MEM, to our knowledge the first framework that grounds skill use in an explicit belief state. B-MEM maintains a natural-language belief about the environment and task progress, inferred from past actions and observations, and uses it to assess each retrieved skill's applicability and utility and to adapt its useful content into execution guidance. As an inference framework, B-MEM achieves the highest success rates among the compared methods on ALFWorld and WebShop while using the fewest environment steps on average. When used to train agents through reinforce",
     "path": "papers/26/12/2612.16400.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1186,
+    "translated_title": "B-MEM：面向LLM智能体的基于信念的程序性知识使用框架",
+    "translated_abstract": "LLM智能体可以通过复用来自过去经验或专家演示的程序性知识，从而更可靠、更高效地执行任务。这些知识被提炼为技能，并在推理时检索出来以指导任务执行。然而，像传统RAG那样直接将检索到的技能添加到上下文中，可能导致智能体遵循不必要或不可行的程序。我们提出了B-MEM，据我们所知，这是第一个将技能使用建立在显式信念状态之上的框架。B-MEM维护一个关于环境和任务进度的自然语言信念（从过去的动作和观察中推断得出），并利用该信念来评估每个检索到的技能的适用性和效用，并将其有用的内容适配转化为执行指导。作为一个推理框架，B-MEM在ALFWorld和WebShop上取得了所有对比方法中最高的成功率，同时平均使用最少的环境步数。当用于通过强化学习训练智能体时……",
+    "tldr": "B-MEM是首个将技能使用建立在显式信念状态之上的LLM智能体框架，通过自然语言信念评估并适配检索到的技能，在ALFWorld和WebShop上以最少的环境步数取得了最高成功率。",
+    "en_tdlr": "B-MEM is the first framework that grounds skill use in an explicit belief state for LLM agents, assessing and adapting retrieved skills with a natural-language belief to achieve the highest success rates on ALFWorld and WebShop while using the fewest environment steps."
 }

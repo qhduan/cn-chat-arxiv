@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.15542",
     "context": "Title: Verdicts, Not Traces: Cross-Layer Profiling of Language-Model Training with an In-Process Rules Engine\nAbstract: arXiv:2612.15542v1 Announce Type: cross  Abstract: Profiling large-model training forces a choice between heavyweight trace capture, impractical to leave enabled, and node-level telemetry that cannot see inside the training loop. We present torchguard, an in-process PyTorch profiler that evaluates operator-authored YAML rules against always-on per-step signals and emits verdicts, diagnoses with evidence, rather than traces, integrated into a cross-layer stack with stallscope, a node-level GPU/RDMA telemetry agent, and nccl-doctor, a post-hoc NCCL log analyzer. Training three structurally different 125M-parameter language-model architectures (autoregressive transformer, masked diffusion LM, and Mamba) under one shared rule file on an 8-GPU node, the verdict stream alone cleanly separates all three with no per-model tuning, at a wall-clock cost indistinguishable from an unprofiled run in a 125M A/B comparison; a 1.3B run checks the stack holds at realistic step times. Controlled fault in",
     "path": "papers/26/12/2612.15542.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1830,
+    "translated_title": "裁决而非追踪：基于进程内规则引擎的语言模型训练跨层剖析",
+    "translated_abstract": "对大模型训练进行性能剖析时，人们往往被迫在两者之间做选择：要么使用重量级的追踪捕获（实际上无法长期保持开启），要么使用节点级遥测（但无法窥见训练循环内部）。我们提出了 torchguard，一个进程内的 PyTorch 剖析器，它针对始终开启的每步信号评估由运维人员编写的 YAML 规则，并输出“裁决”——即附带证据的诊断结果——而非追踪数据。torchguard 被集成到一个跨层技术栈中，其中包括 stallscope（节点级 GPU/RDMA 遥测代理）和 nccl-doctor（事后 NCCL 日志分析器）。在单节点 8-GPU 环境下，使用同一份共享规则文件对三种结构迥异的 125M 参数语言模型架构（自回归 Transformer、掩码扩散语言模型和 Mamba）进行训练，仅凭裁决流即可清晰区分这三种模型，且无需针对每个模型进行调优；在 125M 的 A/B 对比实验中，其挂钟时间开销与未开启剖析的运行无法区分；1.3B 的运行验证了该技术栈在真实步长时间下依然有效。受控故障注入实验……",
+    "tldr": "提出进程内 PyTorch 剖析器 torchguard，通过持续评估运维自定义的 YAML 规则，输出带证据的“裁决”而非重量级追踪，并与 stallscope 和 nccl-doctor 构成跨层诊断栈，能以近乎零开销、无需逐模型调优地清晰区分三种不同架构的语言模型训练。",
+    "en_tdlr": "torchguard is an in-process PyTorch profiler that emits evidence-backed verdicts instead of traces by evaluating operator-authored YAML rules against always-on per-step signals, and together with stallscope and nccl-doctor forms a cross-layer diagnostic stack that cleanly separates three architecturally different 125M-parameter LM trainings with negligible wall-clock overhead and no per-model tuning."
 }

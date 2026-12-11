@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2605.18752",
     "context": "Title: Benchmarking Expertise Retrieval for Peer Review: Evaluating Statistical and Neural Representations for the Reviewer Assignment Problem\nAbstract: arXiv:2605.18752v2 Announce Type: replace  Abstract: The exponential growth of scientific submissions has strained the peer review system. Despite the rapidly expanding global pool of researchers, this scale has rendered the previous approach of manual reviewer identification impractical. In response, scientific institutions have adopted automated reviewer-matching systems based on statistical, neural, and generative representations. However, the reliability of automated systems in accurately identifying domain experts lacks rigorous evaluation. We conduct an empirical evaluation of statistical and neural representation methods to benchmark their reliability and limitations. Framing reviewer assignment as an information retrieval problem, we utilize four Distributed Peer Review cycles from the European Southern Observatory (P110--P113). We evaluate retrieval using two complementary signals: proposal authorship as a known positive label for topical similarity and post-hoc self-reported ",
     "path": "papers/26/05/2605.18752.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1037,
+    "translated_title": "同行评审中的专长检索基准测试：针对审稿人分配问题的统计与神经表示方法评估",
+    "translated_abstract": "科学投稿数量的指数级增长使同行评审系统承受了巨大压力。尽管全球研究人员队伍迅速扩大，但如此庞大的规模使得以往依靠人工识别审稿人的方式已不再可行。为此，科研机构采用了基于统计、神经和生成表示的自动化审稿人匹配系统。然而，这些自动化系统在准确识别领域专家方面的可靠性尚未得到严格评估。我们对统计和神经表示方法进行了实证评估，以衡量其可靠性与局限性。我们将审稿人分配问题构建为一个信息检索问题，并利用欧洲南方天文台（ESO）的四轮分布式同行评审周期（P110–P113）开展研究。我们使用两个互补的信号来评估检索效果：将提案作者身份作为主题相似性的已知正标签，以及事后自我报告的专长信息（原文在此处截断）。",
+    "tldr": "该论文首次基于欧洲南方天文台四轮分布式同行评审的真实数据，通过提案作者身份与事后自我报告专长两个互补信号，系统性地基准评估了统计与神经表示方法在审稿人专长检索中的可靠性与局限性。",
+    "en_tdlr": "This paper conducts the first systematic benchmark of statistical and neural representation methods for expertise retrieval in reviewer assignment, using four Distributed Peer Review cycles from the European Southern Observatory and two complementary signals—proposal authorship and post-hoc self-reported expertise—to evaluate their reliability and limitations."
 }

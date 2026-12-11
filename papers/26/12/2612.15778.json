@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.15778",
     "context": "Title: Learning Curves: Mathematics, Psychology, Cybernetics, Machine Learning\nAbstract: arXiv:2612.15778v1 Announce Type: new  Abstract: The monograph is devoted to mathematical models of iterative learning - the repeated performance, by a learning system (natural or artificial), of the same actions under constant external conditions and an unchanging goal. It systematizes more than thirty models of learning curves proposed over the past century in psychology, cybernetics, control theory, and machine learning. The core of the book is a general mathematical model of activity and experience formation, within which these approaches turn out to be special cases of a single construction: the shape of the learning curve is determined by the probability distribution of the states of the uncertainty factor, by the probabilities of mastering and forgetting, and by the structure of interaction among the components of activity. Exponential, logistic, and power-law curves are obtained as special cases of this model; problems of optimal learning and models of fatigue, rest, and self-r",
     "path": "papers/26/12/2612.15778.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1189,
+    "translated_title": "学习曲线：数学、心理学、控制论、机器学习",
+    "translated_abstract": "该专著致力于迭代学习的数学模型——即学习系统（自然或人工的）在外部条件恒定且目标不变的情况下重复执行相同的行为。本书系统化了过去一个世纪中在心理学、控制论、控制理论与机器学习领域提出的三多种学习曲线模型。全书的核心是活动与经验形成的通用数学模型，在此框架下，上述各种方法均可被视为同一结构的特例：学习曲线的形状由不确定性因素状态的概率分布、掌握与遗忘的概率，以及活动各组成部分之间的相互作用结构所决定。指数曲线、逻辑斯蒂曲线和幂律曲线均可作为该模型的特例导出；书中还讨论了最优学习问题以及疲劳、休息与自我调节的模型。",
+    "tldr": "该专著提出了活动与经验形成的统一数学模型，将过去百年间心理学、控制论与机器学习中的三余种学习曲线模型纳入同一框架，使指数、逻辑斯蒂和幂律曲线成为其特例。",
+    "en_tdlr": "This monograph develops a unified mathematical model of activity and experience formation that subsumes over thirty learning curve models from psychology, cybernetics, and machine learning, yielding exponential, logistic, and power-law curves as special cases."
 }

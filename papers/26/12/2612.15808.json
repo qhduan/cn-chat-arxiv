@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.15808",
     "context": "Title: CellDev-LLM: A Multimodal Large Language Model Framework for Predicting Cellular Dynamics during Caenorhabditis elegans Embryogenesis\nAbstract: arXiv:2612.15808v1 Announce Type: cross  Abstract: Here we ask whether representations from a pretrained multimodal large language model can predict the behavior of individual cells during Caenorhabditis elegans embryogenesis. Our framework, CellDev-LLM, serializes a short window of a cell's history (cell size, age and reporter-based gene expression assigned by cell identity) as text, optionally adds an image of the cell, extracts frozen embeddings from Gemma 3 4B and trains lightweight predictors on them. Using cell-resolved time-lapse data from one wild-type embryo and five cell-level train-test splits, we evaluated prediction of terminal fate, time to division and future measurements. Given the same measurements, CellDev-LLM performed comparably to the best conventional baselines: averaged over the five splits, its seven-class fate accuracy was 73.9% (baseline, 73.0%) and its mean absolute error for time to division was 5.50 time points (baseline, 5.55). Adding a segmented image rai",
     "path": "papers/26/12/2612.15808.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1685,
+    "translated_title": "CellDev-LLM：一个用于预测秀丽隐杆线虫胚胎发生过程中细胞动态的多模态大语言模型框架",
+    "translated_abstract": "在此，我们探究预训练多模态大语言模型的表征能否预测秀丽隐杆线虫胚胎发生过程中单个细胞的行为。我们的框架 CellDev-LLM 将细胞的一段短历史窗口（细胞大小、年龄以及按细胞身份分配的基于报告基因的基因表达）序列化为文本，可选择性地加入细胞图像，从 Gemma 3 4B 中提取冻结的嵌入表示，并在此基础上训练轻量级预测器。利用来自一个野生型胚胎的细胞分辨率延时成像数据以及五个细胞层面的训练-测试划分，我们评估了对终末命运、分裂时间以及未来测量的预测。在给定相同测量的情况下，CellDev-LLM 的表现与最佳传统基线方法相当：在五个划分上取平均，其七分类命运预测准确率为 73.9%（基线为 73.0%），分裂时间的平均绝对误差为 5.50 个时间点（基线为 5.55）。添加分割图像后……（摘要原文在此处截断）",
+    "tldr": "CellDev-LLM 将线虫胚胎中单个细胞的尺寸、年龄与基因表达历史窗口序列化为文本（可选结合细胞图像），利用冻结的 Gemma 3 嵌入训练轻量级预测器，可在与最佳传统基线相当的水平上预测细胞的终末命运、分裂时间及未来测量。",
+    "en_tdlr": "CellDev-LLM serializes short windows of single-cell history (size, age, gene expression, and optionally images) during C. elegans embryogenesis as text, extracts frozen Gemma 3 4B embeddings to train lightweight predictors, and achieves terminal fate, division-timing, and future-measurement predictions comparable to the best conventional baselines."
 }

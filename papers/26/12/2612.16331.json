@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.16331",
     "context": "Title: AIpocalypse Now? Software Adoption When AI Accelerates Vulnerability Discovery\nAbstract: arXiv:2612.16331v1 Announce Type: cross  Abstract: In 2026, vulnerability disclosures multiplied as AI-assisted search spread, while AI coding promised software nearly free for anyone to build; we find neither apocalypse nor paradise. In our model attackers and defenders share one discovery capability, early users' incidents produce the repairs that protect later users, and we compare environments differing only in that capability. Software in use stays safe if repair keeps pace. When fixes ship as fast as flaws are found, more capable attackers compress incidents into a component's early life and lifetime losses grow only logarithmically in capability; when rollout or fix capacity does not scale, losses grow in proportion to capability. For new components the wave arrives before any repairs exist. Above a launch cutoff nobody adopts without a sponsor, and the attack surface that can launch bottom-up shrinks in proportion to capability. A sponsor's audit bill has a finite ceiling, but ",
     "path": "papers/26/12/2612.16331.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1453,
+    "translated_title": "AI末日将至？当AI加速漏洞发现时的软件采用问题",
+    "translated_abstract": "2026年，随着AI辅助搜索的普及，漏洞披露数量成倍增长，与此同时AI编程承诺让任何人都能以近乎零成本构建软件；我们发现这既非末日也非天堂。在我们的模型中，攻击者与防御者共享同一种漏洞发现能力，早期用户遭遇的安全事件会产生保护后续用户的修复补丁，我们比较的各个环境仅在该能力上有所不同。对于正在使用的软件，只要修复能跟上发现速度就能保持安全。当修复发布速度与漏洞发现速度同样快时，能力更强的攻击者只是将安全事件压缩到组件生命周期的早期，其终身损失仅随能力呈对数增长；而当部署或修复能力无法相应扩展时，损失则与能力成正比增长。对于新组件，攻击浪潮会在任何修复措施存在之前就已到来。超过某个发布临界值后，没有赞助者就不会有人采用软件，而能够自下而上发布的攻击面随能力成比例缩小。赞助者的审计费用存在一个有限的上限，但……",
+    "tldr": "本文通过攻击者与防御者共享同一AI漏洞发现能力的模型表明，只要修复速度跟上发现速度，能力提升带来的损失仅呈对数增长，否则损失与能力成正比，且超过发布临界点后新软件必须有赞助者才能被安全采用。",
+    "en_tdlr": "This paper models attackers and defenders as sharing a single AI-driven vulnerability discovery capability, showing that lifetime losses grow only logarithmically when fixes keep pace with discovery but proportionally when rollout or repair capacity fails to scale, and that above a launch cutoff new software cannot be adopted without a sponsor."
 }

@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.16224",
     "context": "Title: Residual Proposal Pursuit for Pre-Semantic Auditory Object Individuation of Music Mixtures\nAbstract: arXiv:2612.16224v1 Announce Type: cross  Abstract: Music source separation is commonly formulated as conditioned extraction, where descriptions or aligned references specify what to be recovered. This paradigm is powerful, but leaves a fundamental problem: how should a scene be organized before any of its components is named or described? We study this as pre-semantic auditory object individuation, the formation of coherent sound-producing units in a mixture before semantic binding. We introduce TriP, a Tri-stage Perceive-Propose-Pick framework that realizes residual proposal pursuit. At each recursive iteration of TriP, Perceive encodes the current mixture residual as scene, Propose forms an overcomplete bank of candidate feature representations, Pick selects one dominant proposal by explanatory utility and then updates residual for next cycle. Finally, the model produces a variable-cardinality set of extracted auditory objects. This delayed-commitment design separates proposal recall",
     "path": "papers/26/12/2612.16224.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1386,
+    "translated_title": "面向音乐混合信号语义前听觉对象个体化的残差提议追踪",
+    "translated_abstract": "音乐源分离通常被表述为条件化提取，即通过描述或对齐的参考来指定需要恢复的内容。这一范式虽然强大，但留下了一个根本性问题：在场景中的任何成分被命名或描述之前，应当如何组织该场景？我们将这一问题作为“语义前听觉对象个体化”来研究，即在语义绑定之前，混合信号中连贯发声单元的形成过程。我们提出了TriP，一个实现残差提议追踪的三阶段“感知-提议-选择”框架。在TriP的每次递归迭代中，感知阶段将当前的混合残差编码为场景，提议阶段构建一个超完备的候选特征表示库，选择阶段依据解释效用挑选出一个主导提议，随后更新残差以进入下一轮循环。最终，模型输出一个数量可变的已提取听觉对象集合。这种延迟承诺的设计将提议召回与……（摘要原文在此处截断）",
+    "tldr": "提出TriP三阶段“感知-提议-选择”框架，通过残差提议追踪在语义标注之前从音乐混合信号中递归地个体化出数量可变的听觉对象。",
+    "en_tdlr": "TriP, a tri-stage Perceive-Propose-Pick framework, recursively individuates a variable-cardinality set of auditory objects from music mixtures via residual proposal pursuit before any semantic labeling."
 }

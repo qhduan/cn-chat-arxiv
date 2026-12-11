@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.15785",
     "context": "Title: Running a Lap Until LLMs Output the Same Word: Language Models Converge Faster and More Directly Than Humans in As One\nAbstract: arXiv:2612.15785v1 Announce Type: new  Abstract: We ask whether language models live in the same semantic world as humans, a question As One makes observable, since two players must converge on the same word with no direct communication. We had three large language models, Sol, DeepSeek, and GLM-5.3, play against copies of themselves and against each other, in free-choice games and on the 83 nonidentical starting pairs from the Cazalets human baseline, and we measured convergence in rounds and directness with path efficiency in MiniLM, Word2Vec, and GloVe. Model pairs matched in nearly every game and in two to three rounds where humans took about eight, with cross-play slower than self-play but still faster than humans. Paired by starting pair, model trajectories were more efficient than human trajectories in 26 of 27 population-by-embedding comparisons. The results support the Platonic Representation Hypothesis as a behavioral finding and leave the causal mechanism open for a player t",
     "path": "papers/26/12/2612.15785.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1794,
+    "translated_title": "《跑一圈直到大语言模型输出同一个词：在“As One”游戏中，语言模型比人类收敛得更快、更直接》",
+    "translated_abstract": "我们探讨语言模型是否与人类生活在同一个语义世界中——这一问题借助“As One”游戏变得可观测，因为两名玩家必须在没有任何直接沟通的情况下收敛到同一个词。我们让三个大语言模型（Sol、DeepSeek 和 GLM-5.3）分别与自身的副本以及彼此进行对弈，测试既包括自由选择的游戏，也包括来自 Cazalets 人类基线的 83 个非相同起始词对；我们以轮数衡量收敛速度，并以 MiniLM、Word2Vec 和 GloVe 中的路径效率衡量收敛的直接性。模型组合几乎在每一局游戏中都能匹配成功，并在两到三轮内达成收敛，而人类大约需要八轮；跨模型对弈比自对弈更慢，但仍快于人类。按起始词对逐一配对比较，在 27 项“模型群体×嵌入空间”的对比中，有 26 项显示模型轨迹比人类轨迹更高效。这些结果支持将柏拉图表征假说作为一种行为学发现，但其因果机制仍留待探索。（原文摘要在此处截断）",
+    "tldr": "通过“As One”词语收敛游戏实验发现，大语言模型无论自我对弈还是相互对弈，都能在2-3轮内（人类约需8轮）收敛到同一个词，且语义轨迹在27项对比中有26项比人类更高效，为柏拉图表征假说提供了行为学证据。",
+    "en_tdlr": "Playing As One, large language models converge on the same word within 2–3 rounds (versus ~8 for humans) with more direct semantic trajectories in 26 of 27 comparisons, providing behavioral evidence for the Platonic Representation Hypothesis."
 }

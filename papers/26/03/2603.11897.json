@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2603.11897",
     "context": "Title: Deriving the term-structure of loan write-off risk under IFRS 9 by using survival analysis: A benchmark study\nAbstract: arXiv:2603.11897v2 Announce Type: replace  Abstract: The estimation of marginal loan write-off probabilities is a non-trivial task when modelling the loss given default (LGD) risk parameter in credit risk. We explore two types of survival models in estimating the overall write-off probability over spell time, where these probabilities form the term-structure of write-off risk in aggregate. These survival models include a discrete-time hazard (DtH) model and a conditional inference (CI) survival tree. Both models are estimated across two settings: a classical single-risk setting and a competing risks setting. All of these (first-stage) write-off risk models are then ensconced in a broader two-stage LGD-modelling strategy, wherein a loss severity model is estimated in the second stage. A benchmark study is conducted using residential mortgage data. We find that the single-risk DtH-model outperforms competitors, whilst the competing risks DtH-model is the best-in-class. However, a single-",
     "path": "papers/26/03/2603.11897.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1334,
+    "translated_title": "利用生存分析推导IFRS 9下贷款核销风险的期限结构：一项基准研究",
+    "translated_abstract": "在信用风险中对违约损失率（LGD）风险参数进行建模时，边际贷款核销概率的估计是一项非平凡的任务。我们探索了两类生存模型来估计存续期内的总体核销概率，这些概率在总体上构成了核销风险的期限结构。这些生存模型包括离散时间风险（DtH）模型和条件推断（CI）生存树。两种模型均在两种设置下进行估计：经典的单风险设置和竞争风险设置。所有这些（第一阶段的）核销风险模型随后被纳入一个更广泛的两阶段LGD建模策略中，其中在第二阶段估计损失严重程度模型。我们使用住宅抵押贷款数据进行了基准研究。我们发现单风险DtH模型优于其他竞争模型，而竞争风险DtH模型则是同类中最优的。然而，单",
+    "tldr": "本文在IFRS 9框架下，通过基准研究发现离散时间风险（DtH）生存模型（包括单风险和竞争风险两种设置）在估计贷款核销概率期限结构并嵌入两阶段LGD建模策略时表现最佳。",
+    "en_tdlr": "This benchmark study finds that discrete-time hazard survival models—under both single-risk and competing-risks settings—perform best for estimating the term-structure of loan write-off probabilities within a two-stage LGD modelling strategy under IFRS 9, using residential mortgage data."
 }

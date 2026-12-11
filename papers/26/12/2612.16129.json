@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.16129",
     "context": "Title: Generative Clustering of Irregularly Sampled Time Series with Latent ODEs\nAbstract: arXiv:2612.16129v1 Announce Type: new  Abstract: Clustering irregularly sampled time series is challenging due to sparse, noisy, and variable-length observations. We propose Latent Ordinary Differential Equation with Gaussian Mixture (L-ODE-GM), a generative framework that integrates continuous-time latent dynamics with a Gaussian-mixture prior for joint trajectory clustering and reconstruction. We evaluate L-ODE-GM on synthetic toy trajectories, MuJoCo locomotion dynamics, and real-world speech sequences across clustering, interpolation, and extrapolation tasks. Experimental results demonstrate improved clustering and reconstruction performance over recurrent and post-hoc clustering baselines, particularly under irregular temporal sampling. We also investigate different encoder--decoder architectures and robustness to varying sampling irregularity, observation noise, and limited observation contexts. We further demonstrate the effectiveness of cross-fold clustering stability for unsup",
     "path": "papers/26/12/2612.16129.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1399,
+    "translated_title": "基于潜在常微分方程的不规则采样时间序列生成式聚类",
+    "translated_abstract": "对不规则采样的时间序列进行聚类具有挑战性，原因在于观测数据稀疏、含噪且长度不一。我们提出了带高斯混合的潜在常微分方程（L-ODE-GM），这是一个将连续时间潜在动力学与高斯混合先验相结合的生成式框架，可用于轨迹的联合聚类与重建。我们在合成玩具轨迹、MuJoCo运动动力学以及真实世界语音序列上，对L-ODE-GM在聚类、插值和外推任务上进行了评估。实验结果表明，相较于循环神经网络基线和事后聚类基线，该方法在聚类与重建性能上均有提升，尤其是在不规则时间采样条件下。我们还研究了不同的编码器-解码器架构，以及该方法对不同程度采样不规则性、观测噪声和有限观测上下文的鲁棒性。此外，我们进一步证明了交叉折叠聚类稳定性在无监督评估中的有效性。",
+    "tldr": "该论文提出L-ODE-GM生成式框架，将连续时间潜在ODE动力学与高斯混合先验相结合，实现不规则采样时间序列的联合聚类与重建，在多个真实与合成数据集上优于现有基线方法。",
+    "en_tdlr": "This paper proposes L-ODE-GM, a generative framework that integrates continuous-time latent ODE dynamics with a Gaussian-mixture prior to jointly cluster and reconstruct irregularly sampled time series, outperforming existing baselines across multiple synthetic and real-world datasets."
 }

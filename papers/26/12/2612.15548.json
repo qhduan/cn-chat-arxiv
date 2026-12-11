@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.15548",
     "context": "Title: Plausible but Not Valid: Why Negotiation Evaluation Needs Counterparties That Respond\nAbstract: arXiv:2612.15548v1 Announce Type: cross  Abstract: Agents are increasingly negotiating on behalf of their users, and negotiation is relational i.e., how well it goes depends on what the counterpart does next. Yet these agents are evaluated against scripted counterparties rather than adaptive peers they encounter in reality. We run both arms in a single six-player bargaining environment, holding everything but this opponent class fixed, over 91 games and 118,758 events. The scripted arm passes its standard sanity check while measuring different consequences. It supplies a seventh of the negotiation per agent-seat, 9.2 inbound offers against 62.2, and never counters: zero across 1,531 bot proposals, with no bot having a counter path. It also changes which move the agent uses its turn on, opening more and countering less against the fixture, but the total per-episode count looks balanced, hiding this reallocation. It provides no response gradient either: at a fixed one-card request, four ",
     "path": "papers/26/12/2612.15548.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 2633,
+    "translated_title": "看似合理却并不有效：为什么谈判评估需要会回应的对手方",
+    "translated_abstract": "智能体正越来越多地代表其用户进行谈判，而谈判本质上是关系性的，即谈判的成败取决于对手方接下来如何回应。然而，这些智能体目前是针对脚本化的固定对手进行评估，而非它们在现实中会遇到的具有适应性的同伴。我们在单一的六方讨价还价环境中同时运行两种实验条件，除对手类型外保持其他一切因素不变，共进行了91场对局、涵盖118,758个事件。脚本化对手这一组虽然通过了标准的合理性检验，但其测量的却是不同的后果：它为每个智能体席位提供的谈判量仅为七分之一（收到9.2个入站报价，而自适应对手条件下为62.2个），且从不还价——在1,531个机器人提案中还价次数为零，也没有任何机器人具备还价路径。它还改变了智能体在回合中所采取的行动：面对固定脚本对手时，智能体更多地选择开盘而更少还价，但每局的总行动次数看起来是平衡的，从而掩盖了这种行动上的重新分配。它同样不提供任何响应梯度：在固定的单卡请求下，四个……（原文摘要在此截断）",
+    "tldr": "该论文通过在六方讨价还价环境中对比脚本对手与自适应对手证明，脚本化固定对手会使谈判交互量骤减至七分之一、完全缺失还价行为，并在看似平衡的总行动次数下掩盖智能体策略的重新分配，因此对谈判智能体的评估必须采用能够即时回应的适应性对手。",
+    "en_tdlr": "This paper demonstrates that scripted counterparties cut negotiation interaction to one-seventh, never counter-offer, and mask reallocations of agent moves behind seemingly balanced turn counts, showing that negotiation evaluation requires counterparties that actually respond."
 }

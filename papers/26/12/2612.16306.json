@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.16306",
     "context": "Title: Optimal time to sell a stock in the presence of gap, default and volatility risks\nAbstract: arXiv:2612.16306v1 Announce Type: new  Abstract: Consider a small investor who holds a stock that is subject to default risk and seeks to identify the optimal time to sell the asset in the sense of minimizing the ``prophet's drawdown'', which is the ratio of the ultimate maximum of the stock price at the time default and the value of the stock price at the moment of sale. Assuming that default occurs at a constant rate and that at the moment of default there is a random recovery value, we solve this stochastic optimisation problem explicitly in the case the log-price of the stock prior to default is modelled by a general spectrally negative L\\'{e}vy process. We provide an algorithm for the computation of the optimal exercise policy in terms of the L\\'evy measure, volatility and drift parameters of the L\\'evy process and apply this algorithm to a number of widely used models in the literature.",
     "path": "papers/26/12/2612.16306.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1169,
+    "translated_title": "在存在跳空、违约和波动率风险情况下的股票最优卖出时机",
+    "translated_abstract": "考虑一个持有受违约风险影响的股票的小投资者，他试图确定最优的资产出售时机，以最小化“先知回撤”，即违约时股票价格的最终最大值与出售时刻股票价格之比。假设违约以恒定速率发生，且在违约时刻存在随机的回收价值，我们在违约前股票对数价格由一般谱负Lévy过程建模的情形下，显式地求解了这一随机优化问题。我们提供了一种以Lévy测度、Lévy过程的波动率和漂移参数来计算最优执行策略的算法，并将该算法应用于文献中广泛使用的多个模型。",
+    "tldr": "本文在股票对数价格服从一般谱负Lévy过程且存在违约风险与随机回收价值的条件下，显式求解了最小化“先知回撤”的最优卖出时机问题，并给出了基于Lévy测度、波动率和漂移参数计算最优执行策略的算法。",
+    "en_tdlr": "This paper explicitly solves the optimal stock-selling time problem of minimizing the \"prophet's drawdown\" under default and gap risks, modeling the pre-default log-price as a general spectrally negative Lévy process, and provides an algorithm to compute the optimal exercise policy in terms of the Lévy measure, volatility and drift parameters."
 }

@@ -4,9 +4,8 @@
     "link": "https://arxiv.org/abs/2612.16291",
     "context": "Title: Covariance Weighting and the Low Cross-Run Linkability of Motor EEG Decoder Scores, with Cross-Day Tests\nAbstract: arXiv:2612.16291v1 Announce Type: cross  Abstract: A receiver that sees only the continuous outputs of a motor EEG decoder can still try to tell whether two scored trials came from the same person. We asked why such scores are much harder to link than the band-power features they are computed from, and whether this holds across recording days. In the EEG Motor Movement/Imagery Dataset (109 participants; same-person pairs from different runs), participant-macro pairing AUC was 0.906 for band power and 0.563 for a regularized Fisher score. Under an analysis protocol fixed in advance, discriminants refitted to labels shuffled within each person gave 0.558-0.591 (central 95% of 100 refits), Gaussian directions weighted by the inverse covariance gave 0.557-0.589, and unweighted ones 0.642-0.765 (1,000 each). Four-class scores behaved the same way. Task information thus had no detectable effect of its own, and we attribute the low linkability to the covariance weighting built into the discri",
     "path": "papers/26/12/2612.16291.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1963,
+    "translated_title": "协方差加权与运动脑电（EEG）解码器分数的低跨轮次可链接性——附跨日测试验证",
+    "translated_abstract": "一个仅能看到运动EEG解码器连续输出的接收方，仍可尝试判断两个被评分的试次是否来自同一个人。我们探究了为什么这类分数比计算它们所用的频带功率特征更难进行个体链接，以及这一现象是否在不同记录日期间依然成立。在EEG运动运动/想象数据集（109名参与者；同人配对来自不同run）中，以参与者为宏观单位的配对AUC：频带功率为0.906，正则化Fisher分数仅为0.563。在预先固定的分析协议下，对每个人内部打乱标签后重新拟合的判别器给出0.558–0.591（100次重拟合的中央95%区间），按逆协方差加权的高斯方向给出0.557–0.589，而未加权方向则给出0.642–0.765（各1000次）。四分类分数表现出同样的规律。因此，任务信息本身没有可检测到的独立影响，我们将这种低可链接性归因于判别器中内置的协方差加权。",
+    "tldr": "本文在109人的运动想象EEG数据上发现，解码器分数的跨轮次个体可链接性（AUC 0.563）远低于频带功率特征（AUC 0.906），并通过标签置换、逆协方差加权与未加权方向的对照实验证明，这种低可链接性源于判别器内置的协方差加权，且该结论在不同记录日之间保持稳定。"
 }

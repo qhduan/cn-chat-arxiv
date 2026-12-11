@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.15931",
     "context": "Title: How to Train a Frontier LLM-based ASR Model\nAbstract: arXiv:2612.15931v1 Announce Type: new  Abstract: Public Automatic Speech Recognition (ASR) leaderboards are dominated by systems that attach an acoustic encoder to a pre-trained large language model (LLM). These models' training stages mirror those of LLMs: pre-training, supervised fine-tuning (SFT), and reinforcement learning (RL). Yet progress in state-of-the-art (SoTA) ASR models is almost exclusively documented through technical reports that omit many training and ablation details, leaving it unclear which decisions drive frontier performance. To address this gap in the literature, we build one such system end to end: CTC pre-training of the acoustic encoder, SFT of an adapter and language model decoder, and RL post-training of the decoder with GRPO. At each stage, we ablate and sweep the design space, reporting which architecture and training choices improve or degrade word error rate. The resulting model achieves SoTA performance on English ASR among competing systems in the 1-bi",
     "path": "papers/26/12/2612.15931.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1599,
+    "translated_title": "如何训练一个基于前沿大语言模型的语音识别模型",
+    "translated_abstract": "公共自动语音识别（ASR）排行榜目前被将声学编码器连接到预训练大语言模型（LLM）的系统所主导。这些模型的训练阶段与大语言模型类似：预训练、监督微调（SFT）和强化学习（RL）。然而，最先进（SoTA）ASR模型的进展几乎完全通过技术报告来记录，这些报告省略了许多训练和消融实验的细节，使得哪些决策真正驱动前沿性能仍不清楚。为了填补文献中的这一空白，我们端到端地构建了这样一个系统：声学编码器的CTC预训练、适配器与语言模型解码器的SFT，以及使用GRPO对解码器进行强化学习后训练。在每个阶段，我们对该设计空间进行消融实验和扫描，报告哪些架构和训练选择会改善或恶化词错误率。所得到的模型在英语ASR任务上，于1-bi（摘要在此处截断，推测为十亿参数量级）的竞争系统中达到了SoTA性能。",
+    "tldr": "该论文端到端构建并训练了一个基于大语言模型的前沿ASR系统（声学编码器CTC预训练、适配器与解码器SFT、GRPO强化学习后训练），并通过系统性消融实验公开了各阶段中哪些架构与训练决策真正驱动了最先进的词错误率表现。",
+    "en_tdlr": "This paper builds an LLM-based frontier ASR system end to end (CTC pre-training of the acoustic encoder, SFT of the adapter and decoder, and GRPO RL post-training) and systematically ablates the design space at each stage, revealing which architectural and training choices drive state-of-the-art word error rate performance."
 }

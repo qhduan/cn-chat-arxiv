@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.15797",
     "context": "Title: SER-RS: Selection-Evidence Recycling for Randomized Smoothing\nAbstract: arXiv:2612.15797v1 Announce Type: new  Abstract: Randomized smoothing (RS) certifies that a classifier's prediction is unchanged within an $\\ell_2$ radius, but requires many forward passes under Gaussian noise. Standard RS uses one set of noisy predictions to select a class and a fresh set to certify it, and discards the selection set because a bound for a class chosen from the data would be biased. Sequential methods shorten certification to a few thousand samples on average but still discard the selection set, which can make up half of all forward passes. We propose SER-RS, which stops early like sequential methods and also reuses the selection set. For a target radius fixed in advance, SER-RS accumulates evidence that stays valid at every sample size and stops once it can claim that the radius is certified or that it cannot be. To make this reuse valid, it corrects the evidence for the choice of class by a factor that depends only on the number of classes. A false claim then has pro",
     "path": "papers/26/12/2612.15797.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1306,
+    "translated_title": "SER-RS：针对随机平滑的选择-证据回收方法",
+    "translated_abstract": "随机平滑能够证明分类器的预测在某一半径内保持不变，但需要在高斯噪声下进行大量前向传播。标准的随机平滑使用一组带噪声的预测来选择类别，再使用一组全新的预测来证明该类别，并丢弃选择集合，因为针对从数据中选出的类别所建立的界会产生偏差。序贯方法平均可将认证过程缩短至几千个样本，但仍然会丢弃选择集合，而选择集合可能占全部前向传播的一半。我们提出SER-RS，它像序贯方法一样提前停止，同时还复用选择集合。对于预先固定的目标半径，SER-RS累积在每个样本数量下都保持有效的证据，并在能够断言该半径已被认证或无法被认证时停止。为了使这种复用有效，它通过一个仅取决于类别数量的因子来校正类别选择对证据造成的偏差。由此，错误断言的概率…",
+    "tldr": "SER-RS通过复用序贯随机平滑中原本被丢弃的选择集合证据，并仅用依赖于类别数的因子校正选择偏差，在保证认证有效性的同时实现提前停止、将前向传播次数近乎减半。",
+    "en_tdlr": "SER-RS recycles the selection set evidence that sequential randomized smoothing discards, correcting for class-selection bias with a factor depending only on the number of classes, enabling early stopping with roughly half the forward passes while keeping certification valid."
 }

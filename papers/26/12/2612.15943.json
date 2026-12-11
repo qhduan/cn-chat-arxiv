@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.15943",
     "context": "Title: Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles\nAbstract: arXiv:2612.15943v1 Announce Type: new  Abstract: Vision-language agents solve long-horizon visual puzzles better when they reason before acting, but explicit reasoning incurs thousands of tokens per move, and fine-tuning agents to write out their reasoning generalizes poorly. Latent reasoning is far cheaper, yet it is unclear what latent steps should contain, and agents often ignore them. In puzzles and games, however, the correct reasoning is available during training: the game engine knows the true state, and an exact solver knows the optimal plan. We introduce PLAR, which distills this privileged reasoner into the latent reasoning of a visual agent. Each group of latents is trained to decode the board after one more planned move, forming a multi-step lookahead. A latent bottleneck, an attention mask that lets the action attend only to the latents, forces the agent to act through it. For puzzles that show the full board only on the first screen, such as a maze whose map is visible at",
     "path": "papers/26/12/2612.15943.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1457,
+    "translated_title": "向前看，只说一次：从特权求解器计划中蒸馏潜在推理以解决长时程视觉谜题",
+    "translated_abstract": "视觉-语言智能体在行动前先进行推理时，能更好地解决长时程视觉谜题，但显式推理每走一步就要消耗数千个token，而通过微调让智能体写出推理过程的方式泛化能力较差。潜在推理的成本要低得多，然而潜在步骤应当包含什么内容尚不明确，且智能体常常会忽略它们。但在谜题和游戏中，正确的推理在训练期间是可以获得的：游戏引擎知道真实状态，精确求解器知道最优计划。我们提出了PLAR，它将这种特权推理器蒸馏到视觉智能体的潜在推理中。每组潜在表示被训练用于解码再执行一个计划步骤之后的棋盘状态，从而形成多步前瞻。一个潜在瓶颈——即一种注意力掩码，使动作只能关注潜在表示——迫使智能体必须通过潜在表示来进行行动。对于仅在第一屏显示完整棋盘的谜题，例如地图仅在开局时可见的迷宫，（摘要在此处截断）",
+    "tldr": "PLAR通过将游戏引擎和精确求解器这类特权推理器的最优计划蒸馏为视觉智能体的潜在推理，并结合多步前瞻解码与潜在瓶颈注意力掩码，使智能体以极低的token成本实现“先推理、后行动”，从而高效解决长时程视觉谜题。",
+    "en_tdlr": "PLAR distills privileged reasoners (game engines and exact solvers) into a visual agent's latent reasoning via multi-step lookahead decoding and a latent bottleneck attention mask, enabling reasoning-before-acting at a fraction of the token cost for long-horizon visual puzzles."
 }

@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.15514",
     "context": "Title: ST-Crisis: A Diagnostic Benchmark for Spatiotemporal Grounding in Crisis Communication\nAbstract: arXiv:2612.15514v1 Announce Type: new  Abstract: During crisis events, large volumes of situational awareness (SA) information are shared across heterogeneous platforms, providing valuable insights into rapidly evolving conditions and needs. Current systems use such information through aggregation to generate insights for decision-making. However, few studies have systematically examined how this information can be leveraged to address users' specific information needs. Large language models (LLMs) have been applied to crisis information retrieval and response generation, but their ability to synthesize and reason with spatiotemporal signals in situational awareness information remains underexplored.   We introduce ST-Crisis, a benchmark dataset designed to evaluate spatiotemporal grounding and reasoning in crisis response. The dataset contains situational awareness posts paired with related crisis need queries. We conduct a diagnostic evaluation of vanilla LLMs and spatiotemporally gr",
     "path": "papers/26/12/2612.15514.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1008,
+    "translated_title": "ST-Crisis：危机传播中时空定位的诊断性基准",
+    "translated_abstract": "在危机事件期间，大量态势感知（SA）信息在异构平台上共享，为快速演变的情况和需求提供了有价值的洞察。当前系统通过聚合这些信息来生成用于决策的洞察，但很少有研究系统地检验如何利用这些信息来满足用户的特定信息需求。大型语言模型（LLM）已被应用于危机信息检索和响应生成，但其在态势感知信息中对时空信号进行综合与推理的能力仍未得到充分探索。我们推出了ST-Crisis，这是一个旨在评估危机响应中时空定位与推理能力的基准数据集。该数据集由态势感知帖子与相关的危机需求查询配对组成。我们对原生LLM以及具备时空定位能力的模型进行了诊断性评估。",
+    "tldr": "本文提出ST-Crisis基准数据集，用于诊断评估大语言模型在危机响应中基于态势感知信息进行时空定位与推理的能力。",
+    "en_tdlr": "This paper introduces ST-Crisis, a diagnostic benchmark dataset for evaluating the spatiotemporal grounding and reasoning capabilities of LLMs in crisis response using situational awareness information."
 }

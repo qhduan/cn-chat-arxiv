@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.15776",
     "context": "Title: Not All in One View: Bringing Evidence Together for Training-Free Chart and Table Question Answering\nAbstract: arXiv:2612.15776v1 Announce Type: cross  Abstract: Multimodal large language models struggle to read fine-grained evidence in charts and tables under constrained visual-token budgets. Training-free cropping can improve evidence access, but a single window must balance coverage of separated evidence against the detail needed to read it. We propose Component-wise Rank-1 Refinement (CR1R), which separates visually supported grounding responses into connected components and selects complementary crops without updating model parameters. CR1R adjusts the importance scores within each region to favor consistent row and column patterns, while leaving locations with zero scores unchanged. Experiments across ten chart and table benchmarks and four frozen backbones show downstream gains, with up to a 4.86-percentage-point improvement in table macro accuracy over the entropy-gradient grounding baseline, alongside better evidence alignment in all ten evaluated backbone-map pairings. Further results",
     "path": "papers/26/12/2612.15776.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1212,
+    "translated_title": "并非尽收一瞥：为免训练的图表与表格问答汇聚证据",
+    "translated_abstract": "多模态大语言模型在受限的视觉 token 预算下难以读取图表中的细粒度证据。免训练的裁剪方法可以改善证据获取，但单一窗口必须在覆盖分散的证据与读取证据所需的细节之间取得平衡。我们提出了组件级秩一精修（Component-wise Rank-1 Refinement, CR1R）方法，该方法将视觉支持的定位响应分离为连通分量，并在不更新模型参数的情况下选择互补的裁剪区域。CR1R 调整每个区域内部的重要性分数，以偏向一致的行列模式，同时保持分数为零的位置不变。在十个图表与表格基准以及四个冻结骨干模型上的实验显示了下游性能的提升：表格宏平均准确率相比熵梯度定位基线最高提升4.86个百分点，并且在全部十个评估的骨干-图组合中均表现出更好的证据对齐。更多结果",
+    "tldr": "提出免训练方法CR1R，将视觉定位响应分解为连通分量并选择互补裁剪区域，使多模态大模型在图表与表格问答中更精准地汇聚分散证据，表格准确率最高提升4.86个百分点。",
+    "en_tdlr": "CR1R, a training-free method that decomposes visual grounding responses into connected components and selects complementary crops, enables multimodal LLMs to gather scattered evidence for chart and table QA, improving table macro accuracy by up to 4.86 percentage points."
 }

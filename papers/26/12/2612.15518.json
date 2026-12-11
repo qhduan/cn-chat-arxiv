@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.15518",
     "context": "Title: Algorithmic Accuracy or Popular Parroting? Large Language Models and Crowd Bias in the FIFA World Cup 2026\nAbstract: arXiv:2612.15518v1 Announce Type: new  Abstract: With the FIFA World Cup 2026 now concluded, global focus has shifted from pre-tournament excitement to evaluating the predictive tools that attempted to forecast the tournament. This work investigates whether different LLMs produce distinct predictions or simply mirror one another when simulating sports tournaments. Our study was conducted in three experiments. In the first experiment, we used numerous LLMs to predict the winners of 104 individual group-stage matches. All 30 models chose the same winning team, achieving an inter-model agreement score above 90%. In the second experiment, we utilized the eight LLMs with a harder task of simulating an entire four-team group stage consisting of six matches to rank the four teams in each group. All eight models still generated the same final group standings shown in the first experiment with an inter-model agreement score of 80.35%. In the third experiment, we evaluated the LLMs with the most",
     "path": "papers/26/12/2612.15518.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1216,
+    "translated_title": "算法准确性还是人云亦云？大语言模型与2026年国际足联世界杯中的群体偏见",
+    "translated_abstract": "随着2026年国际足联世界杯的落幕，全球关注点已从赛前的兴奋转向对那些试图预测本届赛事的预测工具的评估。本研究探讨了不同的大语言模型（LLM）在模拟体育赛事时是会产生各自不同的预测，还是仅仅相互模仿。我们的研究通过三个实验展开。在第一个实验中，我们使用众多大语言模型预测104场小组赛单场比赛的获胜球队，全部30个模型都选择了相同的获胜球队，模型间一致性得分超过90%。在第二个实验中，我们让八个大语言模型完成一项更难的任务——模拟一个由六场比赛组成的完整四队小组赛，并对每组四支球队进行排名，所有八个模型仍然生成了与第一个实验相同的小组最终排名，模型间一致性得分为80.35%。在第三个实验中，我们评估了最……（原文摘要在此处截断）",
+    "tldr": "该研究发现30个大语言模型在预测2026年世界杯比赛结果时表现出超过90%的高度一致性，表明大语言模型的预测可能源于相互模仿的群体偏见而非独立的算法预测能力。",
+    "en_tdlr": "This study found that 30 large language models exhibited over 90% agreement when predicting FIFA World Cup 2026 match outcomes, suggesting LLM predictions may stem from herd-like imitation and crowd bias rather than independent algorithmic forecasting ability."
 }

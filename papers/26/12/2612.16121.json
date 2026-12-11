@@ -4,9 +4,8 @@
     "link": "https://arxiv.org/abs/2612.16121",
     "context": "Title: Understanding Neural Network Reparameterization in Geophysical Inversion from an Optimization Perspective\nAbstract: arXiv:2612.16121v1 Announce Type: new  Abstract: Neural network reparameterization methods, also called test-time learning (TTL) methods or implicit neural representation methods, have recently emerged as a promising approach for geophysical inversion. These methods provide implicit regularization effects, that can complement explicit regularization. Previous studies have focused on effective neural network architectures, but how these methods learn during an inversion has received little attention. Drawing on studies of implicit regularization in supervised learning, we show that the benefits of TTL come not only from the inductive bias of the network but also from the implicit bias of the optimizer. We find that the learning rate can be tuned to control smoothness of boundaries and compactness of target in inverted geophysical models. We compare sharpness values (curvature of the loss landscape at a limit) and show the catapult effect (loss increases at beginning of learning, before ",
     "path": "papers/26/12/2612.16121.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1161,
+    "translated_title": "从优化视角理解地球物理反演中的神经网络重参数化",
+    "translated_abstract": "神经网络重参数化方法，也称为测试时学习（TTL）方法或隐式神经表示方法，近年来已成为地球物理反演中一种颇有前景的方法。这些方法提供了隐式正则化效应，可以与显式正则化相互补充。以往的研究主要集中在有效的神经网络架构上，而这些方法在反演过程中如何学习却鲜少受到关注。借鉴监督学习中关于隐式正则化的研究，我们表明TTL的收益不仅来自网络的归纳偏置，还来自优化器的隐式偏置。我们发现可以通过调整学习率来控制反演地球物理模型中边界的光滑度和目标体的紧凑度。我们比较了锐度值（损失景观在极限处的曲率），并展示了“弹弓效应”（即学习开始阶段损失先上升，之后……）",
+    "tldr": "从优化视角揭示地球物理反演中测试时学习的收益不仅源于网络的归纳偏置，还源于优化器的隐式偏置，并且学习率可用于调控反演模型边界的光滑度与目标体的紧凑度。"
 }

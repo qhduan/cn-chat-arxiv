@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.16101",
     "context": "Title: ReTRY: Reusable Tree Representations Yielding Explanations across Interaction Orders and Indices\nAbstract: arXiv:2612.16101v1 Announce Type: new  Abstract: Explaining tree ensembles often requires multiple interaction attributions across indices and orders. Each choice yields a different view and reveals structure that feature-wise scores alone cannot. To obtain such explanations, existing methods such as TreeSHAP-IQ and Quadrature-TreeSHAP must be rerun for each index and order. This approach results in redundant recomputation. To address this gap, we formalize the Compile-Query problem. In this problem, order- and index-independent computations are compiled into a reusable state. We propose ReTRY, which builds a compiled state of minimal dimension that is sufficient for queries over all cardinal interaction indices. Empirically, even including compilation, ReTRY matches the runtime of baselines on the first query and answers each later query in less than 1 microsecond.",
     "path": "papers/26/12/2612.16101.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1269,
+    "translated_title": "ReTRY：跨交互阶数与指数生成解释的可复用树表示",
+    "translated_abstract": "arXiv:2612.16101v1 公告类型：新论文 摘要：解释树集成模型通常需要针对多个交互阶数和指数进行多次交互归因。每种选择都会产生不同的视角，并揭示仅靠特征级分数无法捕捉的结构。为了获得此类解释，现有方法（如 TreeSHAP-IQ 和 Quadrature-TreeSHAP）必须针对每个指数和阶数重新运行，这导致了冗余的重复计算。为填补这一空白，我们形式化了“编译-查询”问题：将与阶数和指数无关的计算编译成一个可复用的状态。我们提出了 ReTRY，它构建了一个最小维度的编译状态，足以支持对覆盖所有基数的交互指数的查询。实验表明，即使包含编译过程，ReTRY 在首次查询时的运行时间也与基线方法相当，而后续每次查询的回答时间不到 1 微秒。",
+    "tldr": "ReTRY 通过将与阶数和指数无关的计算编译为最小维度的可复用状态，实现了树集成交互解释的高效复用——首次查询运行时间与现有基线相当，而后续每次查询仅需不到 1 微秒。",
+    "en_tdlr": "ReTRY compiles order- and index-independent computations into a minimal-dimension reusable state, matching baseline runtime on the first query while answering each subsequent query in less than 1 microsecond."
 }

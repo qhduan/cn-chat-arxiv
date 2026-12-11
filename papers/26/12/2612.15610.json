@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.15610",
     "context": "Title: SafeDecontam: Risk-Controlled Benchmark Decontamination\nAbstract: arXiv:2612.15610v1 Announce Type: new  Abstract: Benchmark corpus filtering requires an explicit operating point: permissive rules leave leakage in place, whereas aggressive rules delete legitimate related material. SafeDecontam is a source-level deletion rule applied after an upstream retriever returns candidate documents for known benchmark items. Its evidence adapter combines lexical similarity, constraint agreement, answer support, chronology, and page-level pooling; the scorer is fixed before calibration. For each source item, calibration applies an exact one-sided tolerance procedure to the largest score among retain-labeled candidates, and the method abstains when the clean calibration reservoir cannot support the requested collateral-deletion budget. We evaluate SafeDecontam on constructed pairs from public benchmark artifacts and on raw web-search evidence; in a blinded and adjudicated Massive Multitask Language Understanding (MMLU) audit, it achieves 81.71 percent recall, 100",
     "path": "papers/26/12/2612.15610.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1512,
+    "translated_title": "SafeDecontam：风险可控的基准测试去污染方法",
+    "translated_abstract": "基准测试语料库过滤需要明确的操作点：宽松的规则会让数据泄露依然存在，而过于激进的规则则会删除正当的相关材料。SafeDecontam 是一种源级删除规则，在上游检索器针对已知基准测试条目返回候选文档之后应用。其证据适配器综合了词汇相似度、约束一致性、答案支持度、时间先后顺序以及页面级汇聚信息；评分器在校准之前即被固定。对于每个源条目，校准过程对保留标签候选中的最大分数应用精确的单侧容忍程序；当干净的校准样本库无法支持所请求的附带删除预算时，该方法会选择弃权。我们在由公开基准测试产物构建的配对数据以及原始网页搜索证据上对 SafeDecontam 进行了评估；在一项盲评且经裁决的大规模多任务语言理解（MMLU）审计中，该方法达到了 81.71% 的召回率、100%……（摘要原文在此处截断）",
+    "tldr": "SafeDecontam 提出了一种风险可控的源级基准数据去污染方法，利用校准后的单侧容忍程序在高召回率的同时严格控制误删正当材料的风险。",
+    "en_tdlr": "SafeDecontam introduces a risk-controlled, source-level benchmark decontamination rule that applies a calibrated one-sided tolerance procedure to achieve high recall while strictly limiting collateral deletion of legitimate material."
 }

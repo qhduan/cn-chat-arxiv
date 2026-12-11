@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.16740",
     "context": "Title: MEDA: Medical-Oriented Activation Editing for Hallucination Mitigation in Medical Large Vision-Language Model\nAbstract: arXiv:2612.16740v1 Announce Type: cross  Abstract: Despite notable advances in automated medical image interpretation, Medical Large Vision-Language Models (Med-LVLMs) continue to suffer from severe hallucinations, posing critical safety risks in clinical deployment. Editing LVLM activations has shown promise for mitigating hallucination with minimal cost. However, due to the requirements of medical domain expertise, existing methods struggle to capture imaging manifestations and diagnostic principles that are critical for clinical interpretation, thereby limiting their effectiveness. To address these limitations, we propose the first MEDical-oriented Activation Editing (MEDA) method by integrating Query-decisive Manifestation Steering (QMS) and Principle-driven Diagnosis Induction (PDI) to promote Med-LVLM's expertise elicitation. Specifically, QMS retrieves positive query-decisive imaging manifestations as trusted guidance for activation steering, while PDI constructs positive princi",
     "path": "papers/26/12/2612.16740.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1143,
+    "translated_title": "MEDA：面向医疗的激活编辑方法，用于缓解医学大型视觉语言模型中的幻觉",
+    "translated_abstract": "尽管自动化医学影像解读取得了显著进展，医学大型视觉语言模型（Med-LVLMs）仍然存在严重的幻觉问题，这在临床部署中带来了关键的安全风险。编辑LVLM的激活已被证明能以极低的成本有效缓解幻觉。然而，由于医学领域专业知识的要求，现有方法难以捕捉对临床解读至关重要的影像表现和诊断原则，从而限制了其有效性。为了解决这些局限性，我们提出了首个面向医疗的激活编辑方法（MEDA），通过整合查询决定性表现引导（QMS）和原则驱动诊断诱导（PDI）来促进Med-LVLM的专业知识激发。具体而言，QMS检索正向的查询决定性影像表现作为激活引导的可信指导，而PDI构建正向的原则（摘要在此处截断）……",
+    "tldr": "提出了首个面向医疗的激活编辑方法MEDA，通过查询决定性表现引导（QMS）和原则驱动诊断诱导（PDI）两种机制，有效缓解医学大型视觉语言模型的幻觉问题。",
+    "en_tdlr": "We propose MEDA, the first medical-oriented activation editing method that integrates Query-decisive Manifestation Steering (QMS) and Principle-driven Diagnosis Induction (PDI) to mitigate hallucinations in Medical Large Vision-Language Models."
 }

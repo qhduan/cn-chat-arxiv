@@ -29,8 +29,9 @@
 | [^25] | [FSGR: Mitigating Token Frequency Bias for Fair SID-Based Generative Recommendation](https://arxiv.org/abs/2608.12845) | 本文提出FSGR方法，针对基于SID的生成式推荐中因令牌频率偏差导致的公平性问题，通过缓解高频令牌过度预测和低频令牌预测不足，实现物品类别间的公平曝光。 |
 | [^26] | [Controlled Memory Interference in Continual LLM Agents](https://arxiv.org/abs/2608.07622) | 该论文提出可控记忆干扰（CMI）诊断框架，揭示在持续型LLM智能体的记忆演化中，良性积累影响有限，而关系特异性干扰会显著抑制记忆更新可塑性且几乎无稳定性收益。 |
 | [^27] | [Patcher: Post-Hoc Patching of Backdoored Large Language Models](https://arxiv.org/abs/2606.02995) | Patcher 是一种事后防御框架，仅凭一个报告的失败案例和模型参数，即可通过基于梯度的显著性定位与受约束微调，修复大语言模型中的越狱后门触发器。 |
-| [^28] | [AlbumFill: Album-Guided Reasoning and Retrieval for Personalized Image Completion](https://arxiv.org/abs/2605.02892) | 提出了无需训练的模块化系统AlbumFill，通过掩码视觉推理将不完整的视觉证据转化为图像检索提示词，从相册中自动发现参考图像，再结合基于参考的补全模型实现个性化图像补全。 |
-| [^29] | [When Should Retrieval Trust Its Imagination? From Generated Visual Queries to Retrieval Utility](https://arxiv.org/abs/2601.20391) | 该论文基于136万条的GA-VisDial语料库，提出文本锚定残差融合方法TARFuSE与可移植的多视角对齐目标，揭示了检索效用取决于图库中的竞争而非孤立的对话忠实度，并给出了在交互式文本到图像检索中何时融合生成视觉代理、何时回退文本或跳过生成的实用指导。 |
+| [^28] | [Benchmarking Expertise Retrieval for Peer Review: Evaluating Statistical and Neural Representations for the Reviewer Assignment Problem](https://arxiv.org/abs/2605.18752) | 该论文首次基于欧洲南方天文台四轮分布式同行评审的真实数据，通过提案作者身份与事后自我报告专长两个互补信号，系统性地基准评估了统计与神经表示方法在审稿人专长检索中的可靠性与局限性。 |
+| [^29] | [AlbumFill: Album-Guided Reasoning and Retrieval for Personalized Image Completion](https://arxiv.org/abs/2605.02892) | 提出了无需训练的模块化系统AlbumFill，通过掩码视觉推理将不完整的视觉证据转化为图像检索提示词，从相册中自动发现参考图像，再结合基于参考的补全模型实现个性化图像补全。 |
+| [^30] | [When Should Retrieval Trust Its Imagination? From Generated Visual Queries to Retrieval Utility](https://arxiv.org/abs/2601.20391) | 该论文基于136万条的GA-VisDial语料库，提出文本锚定残差融合方法TARFuSE与可移植的多视角对齐目标，揭示了检索效用取决于图库中的竞争而非孤立的对话忠实度，并给出了在交互式文本到图像检索中何时融合生成视觉代理、何时回退文本或跳过生成的实用指导。 |
 
 # 详细
 
@@ -412,7 +413,21 @@
 
     arXiv:2606.02995v3 Announce Type: replace-cross  Abstract: Large language models remain vulnerable to jailbreak backdoor attacks, where adversaries poison safety alignment data to embed hidden triggers that bypass safety mechanisms. Existing defenses often require comprehensive attack information or multiple triggered examples, making them impractical when defenders only observe a single reported failure case without knowing whether it stems from a backdoor attack or a natural alignment bug. This paper presents Patcher, a post-hoc defense framework that repairs backdoored language models using only a single reported failure case and the model parameters. Patcher operates in two stages. First, it localizes backdoor triggers by computing response-conditioned gradient-based saliency scores and applying adaptive clustering to separate triggers from benign context. Second, it patches the model through a constrained fine-tuning objective that breaks the trigger-response association while pre
     
-[^28]: AlbumFill：基于相册引导的推理与检索的个性化图像补全
+[^28]: 同行评审中的专长检索基准测试：针对审稿人分配问题的统计与神经表示方法评估
+
+    Benchmarking Expertise Retrieval for Peer Review: Evaluating Statistical and Neural Representations for the Reviewer Assignment Problem
+
+    [https://arxiv.org/abs/2605.18752](https://arxiv.org/abs/2605.18752)
+
+    该论文首次基于欧洲南方天文台四轮分布式同行评审的真实数据，通过提案作者身份与事后自我报告专长两个互补信号，系统性地基准评估了统计与神经表示方法在审稿人专长检索中的可靠性与局限性。
+
+    
+
+    科学投稿数量的指数级增长使同行评审系统承受了巨大压力。尽管全球研究人员队伍迅速扩大，但如此庞大的规模使得以往依靠人工识别审稿人的方式已不再可行。为此，科研机构采用了基于统计、神经和生成表示的自动化审稿人匹配系统。然而，这些自动化系统在准确识别领域专家方面的可靠性尚未得到严格评估。我们对统计和神经表示方法进行了实证评估，以衡量其可靠性与局限性。我们将审稿人分配问题构建为一个信息检索问题，并利用欧洲南方天文台（ESO）的四轮分布式同行评审周期（P110–P113）开展研究。我们使用两个互补的信号来评估检索效果：将提案作者身份作为主题相似性的已知正标签，以及事后自我报告的专长信息（原文在此处截断）。
+
+    arXiv:2605.18752v2 Announce Type: replace  Abstract: The exponential growth of scientific submissions has strained the peer review system. Despite the rapidly expanding global pool of researchers, this scale has rendered the previous approach of manual reviewer identification impractical. In response, scientific institutions have adopted automated reviewer-matching systems based on statistical, neural, and generative representations. However, the reliability of automated systems in accurately identifying domain experts lacks rigorous evaluation. We conduct an empirical evaluation of statistical and neural representation methods to benchmark their reliability and limitations. Framing reviewer assignment as an information retrieval problem, we utilize four Distributed Peer Review cycles from the European Southern Observatory (P110--P113). We evaluate retrieval using two complementary signals: proposal authorship as a known positive label for topical similarity and post-hoc self-reported 
+    
+[^29]: AlbumFill：基于相册引导的推理与检索的个性化图像补全
 
     AlbumFill: Album-Guided Reasoning and Retrieval for Personalized Image Completion
 
@@ -426,7 +441,7 @@
 
     arXiv:2605.02892v2 Announce Type: replace-cross  Abstract: Personalized image completion aims to restore occluded regions in personal photos while preserving person-specific appearance. Existing reference-based completion methods can use visual evidence from related images, but they typically assume that a suitable reference is explicitly provided. We study $\textit{album-guided personalized image completion}$, where the system must discover useful references from an album before completing the masked region. We introduce $\textit{AlbumFill}$, a modular training-free system that uses $\textit{masked visual reasoning}$ to generate manipulation instructions grounded in visible context. This reasoning can be viewed as a form of $\textit{text inpainting}$, converting incomplete visual evidence into composed image retrieval prompts. The retrieved album references are then used by reference-based completion models for personalized restoration. To support this setting, we construct an album-s
     
-[^29]: 检索何时该信任它的想象？从生成的视觉查询到检索效用
+[^30]: 检索何时该信任它的想象？从生成的视觉查询到检索效用
 
     When Should Retrieval Trust Its Imagination? From Generated Visual Queries to Retrieval Utility
 

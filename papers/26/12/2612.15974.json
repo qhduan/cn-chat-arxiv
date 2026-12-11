@@ -4,9 +4,8 @@
     "link": "https://arxiv.org/abs/2612.15974",
     "context": "Title: When Logits Lie: Attacking and Defending Federated LLM Distillation\nAbstract: arXiv:2612.15974v1 Announce Type: cross  Abstract: Federated distillation (FD) enables language models to collaborate by transferring knowledge without exchanging model parameters or private data. This supports heterogeneous federated learning while reducing communication overhead. However, this approach introduces a new attack surface: malicious clients can manipulate the logits they send to the server to promote an attacker-targeted token prediction. These poisoned submissions can remain statistically similar to benign submissions while altering the transferred knowledge, limiting the effectiveness of aggregation rules that rely on outlier detection.   In this paper, we introduce TrustDistill-Attack, a client-side logit poisoning attack that promotes attacker-targeted predictions while maintaining statistical similarity to benign submissions. To counter this threat, we propose TrustDistill-Guard, a two-stage server-side defense that combines lightweight statistical screening with an ",
     "path": "papers/26/12/2612.15974.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1116,
+    "translated_title": "当Logits说谎时：联邦大语言模型蒸馏的攻击与防御",
+    "translated_abstract": "联邦蒸馏使语言模型能够在不交换模型参数或私有数据的情况下通过传输知识进行协作，在降低通信开销的同时支持异构联邦学习。然而，这种方法引入了新的攻击面：恶意客户端可以操纵其发送到服务器的logits，以促进攻击者所针对的词元预测。这些被投毒的提交在统计上可以与良性提交保持相似，同时改变所传输的知识，从而限制了依赖异常值检测的聚合规则的有效性。在本文中，我们提出了TrustDistill-Attack，这是一种客户端logit投毒攻击，能够在保持与良性提交统计相似性的同时促进攻击者目标的预测。为了应对这一威胁，我们提出了TrustDistill-Guard，这是一种两阶段服务器端防御，结合了轻量级统计筛查与……",
+    "tldr": "本文提出了针对联邦大语言模型蒸馏的客户端logit投毒攻击TrustDistill-Attack，并设计了结合轻量级统计筛查的两阶段服务器端防御方法TrustDistill-Guard来应对该威胁。"
 }
