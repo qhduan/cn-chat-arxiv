@@ -1,0 +1,12 @@
+{
+    "title": "AIpocalypse Now? Software Adoption When AI Accelerates Vulnerability Discovery",
+    "abstract": "arXiv:2612.16331v1 Announce Type: cross  Abstract: In 2026, vulnerability disclosures multiplied as AI-assisted search spread, while AI coding promised software nearly free for anyone to build; we find neither apocalypse nor paradise. In our model attackers and defenders share one discovery capability, early users' incidents produce the repairs that protect later users, and we compare environments differing only in that capability. Software in use stays safe if repair keeps pace. When fixes ship as fast as flaws are found, more capable attackers compress incidents into a component's early life and lifetime losses grow only logarithmically in capability; when rollout or fix capacity does not scale, losses grow in proportion to capability. For new components the wave arrives before any repairs exist. Above a launch cutoff nobody adopts without a sponsor, and the attack surface that can launch bottom-up shrinks in proportion to capability. A sponsor's audit bill has a finite ceiling, but ",
+    "link": "https://arxiv.org/abs/2612.16331",
+    "context": "Title: AIpocalypse Now? Software Adoption When AI Accelerates Vulnerability Discovery\nAbstract: arXiv:2612.16331v1 Announce Type: cross  Abstract: In 2026, vulnerability disclosures multiplied as AI-assisted search spread, while AI coding promised software nearly free for anyone to build; we find neither apocalypse nor paradise. In our model attackers and defenders share one discovery capability, early users' incidents produce the repairs that protect later users, and we compare environments differing only in that capability. Software in use stays safe if repair keeps pace. When fixes ship as fast as flaws are found, more capable attackers compress incidents into a component's early life and lifetime losses grow only logarithmically in capability; when rollout or fix capacity does not scale, losses grow in proportion to capability. For new components the wave arrives before any repairs exist. Above a launch cutoff nobody adopts without a sponsor, and the attack surface that can launch bottom-up shrinks in proportion to capability. A sponsor's audit bill has a finite ceiling, but ",
+    "path": "papers/26/12/2612.16331.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "title": "Minimizing the Time Spent in Critical Benchmark-Relative Drawdown",
+    "abstract": "arXiv:2607.11335v2 Announce Type: replace  Abstract: We minimize the probability that benchmark-relative drawdown exceeds a prescribed tolerance at an independent exponential evaluation date. Equivalently, we minimize expected discounted time above the tolerance. A scalar ODE determines the value function. The optimal exposure is a state-dependent projection below the tolerance and is constant above it. The resulting reflected diffusion has a unique strong solution even if the feedback jumps at the threshold. We also solve the long-run average problem over all admissible controls. Its value is strictly below one if and only if the maximal attainable relative log-growth rate is positive. Both the optimized fixed-window fractions and the normalized discounted values converge to this long-run value.",
+    "link": "https://arxiv.org/abs/2607.11335",
+    "context": "Title: Minimizing the Time Spent in Critical Benchmark-Relative Drawdown\nAbstract: arXiv:2607.11335v2 Announce Type: replace  Abstract: We minimize the probability that benchmark-relative drawdown exceeds a prescribed tolerance at an independent exponential evaluation date. Equivalently, we minimize expected discounted time above the tolerance. A scalar ODE determines the value function. The optimal exposure is a state-dependent projection below the tolerance and is constant above it. The resulting reflected diffusion has a unique strong solution even if the feedback jumps at the threshold. We also solve the long-run average problem over all admissible controls. Its value is strictly below one if and only if the maximal attainable relative log-growth rate is positive. Both the optimized fixed-window fractions and the normalized discounted values converge to this long-run value.",
+    "path": "papers/26/07/2607.11335.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

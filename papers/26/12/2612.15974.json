@@ -1,0 +1,12 @@
+{
+    "title": "When Logits Lie: Attacking and Defending Federated LLM Distillation",
+    "abstract": "arXiv:2612.15974v1 Announce Type: cross  Abstract: Federated distillation (FD) enables language models to collaborate by transferring knowledge without exchanging model parameters or private data. This supports heterogeneous federated learning while reducing communication overhead. However, this approach introduces a new attack surface: malicious clients can manipulate the logits they send to the server to promote an attacker-targeted token prediction. These poisoned submissions can remain statistically similar to benign submissions while altering the transferred knowledge, limiting the effectiveness of aggregation rules that rely on outlier detection.   In this paper, we introduce TrustDistill-Attack, a client-side logit poisoning attack that promotes attacker-targeted predictions while maintaining statistical similarity to benign submissions. To counter this threat, we propose TrustDistill-Guard, a two-stage server-side defense that combines lightweight statistical screening with an ",
+    "link": "https://arxiv.org/abs/2612.15974",
+    "context": "Title: When Logits Lie: Attacking and Defending Federated LLM Distillation\nAbstract: arXiv:2612.15974v1 Announce Type: cross  Abstract: Federated distillation (FD) enables language models to collaborate by transferring knowledge without exchanging model parameters or private data. This supports heterogeneous federated learning while reducing communication overhead. However, this approach introduces a new attack surface: malicious clients can manipulate the logits they send to the server to promote an attacker-targeted token prediction. These poisoned submissions can remain statistically similar to benign submissions while altering the transferred knowledge, limiting the effectiveness of aggregation rules that rely on outlier detection.   In this paper, we introduce TrustDistill-Attack, a client-side logit poisoning attack that promotes attacker-targeted predictions while maintaining statistical similarity to benign submissions. To counter this threat, we propose TrustDistill-Guard, a two-stage server-side defense that combines lightweight statistical screening with an ",
+    "path": "papers/26/12/2612.15974.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

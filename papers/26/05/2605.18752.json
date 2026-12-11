@@ -1,0 +1,12 @@
+{
+    "title": "Benchmarking Expertise Retrieval for Peer Review: Evaluating Statistical and Neural Representations for the Reviewer Assignment Problem",
+    "abstract": "arXiv:2605.18752v2 Announce Type: replace  Abstract: The exponential growth of scientific submissions has strained the peer review system. Despite the rapidly expanding global pool of researchers, this scale has rendered the previous approach of manual reviewer identification impractical. In response, scientific institutions have adopted automated reviewer-matching systems based on statistical, neural, and generative representations. However, the reliability of automated systems in accurately identifying domain experts lacks rigorous evaluation. We conduct an empirical evaluation of statistical and neural representation methods to benchmark their reliability and limitations. Framing reviewer assignment as an information retrieval problem, we utilize four Distributed Peer Review cycles from the European Southern Observatory (P110--P113). We evaluate retrieval using two complementary signals: proposal authorship as a known positive label for topical similarity and post-hoc self-reported ",
+    "link": "https://arxiv.org/abs/2605.18752",
+    "context": "Title: Benchmarking Expertise Retrieval for Peer Review: Evaluating Statistical and Neural Representations for the Reviewer Assignment Problem\nAbstract: arXiv:2605.18752v2 Announce Type: replace  Abstract: The exponential growth of scientific submissions has strained the peer review system. Despite the rapidly expanding global pool of researchers, this scale has rendered the previous approach of manual reviewer identification impractical. In response, scientific institutions have adopted automated reviewer-matching systems based on statistical, neural, and generative representations. However, the reliability of automated systems in accurately identifying domain experts lacks rigorous evaluation. We conduct an empirical evaluation of statistical and neural representation methods to benchmark their reliability and limitations. Framing reviewer assignment as an information retrieval problem, we utilize four Distributed Peer Review cycles from the European Southern Observatory (P110--P113). We evaluate retrieval using two complementary signals: proposal authorship as a known positive label for topical similarity and post-hoc self-reported ",
+    "path": "papers/26/05/2605.18752.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

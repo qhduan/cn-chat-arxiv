@@ -1,0 +1,12 @@
+{
+    "title": "Residual Proposal Pursuit for Pre-Semantic Auditory Object Individuation of Music Mixtures",
+    "abstract": "arXiv:2612.16224v1 Announce Type: cross  Abstract: Music source separation is commonly formulated as conditioned extraction, where descriptions or aligned references specify what to be recovered. This paradigm is powerful, but leaves a fundamental problem: how should a scene be organized before any of its components is named or described? We study this as pre-semantic auditory object individuation, the formation of coherent sound-producing units in a mixture before semantic binding. We introduce TriP, a Tri-stage Perceive-Propose-Pick framework that realizes residual proposal pursuit. At each recursive iteration of TriP, Perceive encodes the current mixture residual as scene, Propose forms an overcomplete bank of candidate feature representations, Pick selects one dominant proposal by explanatory utility and then updates residual for next cycle. Finally, the model produces a variable-cardinality set of extracted auditory objects. This delayed-commitment design separates proposal recall",
+    "link": "https://arxiv.org/abs/2612.16224",
+    "context": "Title: Residual Proposal Pursuit for Pre-Semantic Auditory Object Individuation of Music Mixtures\nAbstract: arXiv:2612.16224v1 Announce Type: cross  Abstract: Music source separation is commonly formulated as conditioned extraction, where descriptions or aligned references specify what to be recovered. This paradigm is powerful, but leaves a fundamental problem: how should a scene be organized before any of its components is named or described? We study this as pre-semantic auditory object individuation, the formation of coherent sound-producing units in a mixture before semantic binding. We introduce TriP, a Tri-stage Perceive-Propose-Pick framework that realizes residual proposal pursuit. At each recursive iteration of TriP, Perceive encodes the current mixture residual as scene, Propose forms an overcomplete bank of candidate feature representations, Pick selects one dominant proposal by explanatory utility and then updates residual for next cycle. Finally, the model produces a variable-cardinality set of extracted auditory objects. This delayed-commitment design separates proposal recall",
+    "path": "papers/26/12/2612.16224.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

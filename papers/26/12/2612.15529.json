@@ -1,0 +1,12 @@
+{
+    "title": "Capacity-Law Serving of a 235B Mixture-of-Experts Model on 32 GB Host Memory: Routing Traces and Union Demand on a Consumer SSD",
+    "abstract": "arXiv:2612.15529v1 Announce Type: cross  Abstract: Qwen3-235B-A22B stores 235B parameters and activates about 22B per token. In 4-bit GGUF form the checkpoint is 133 GB -- larger than a 32 GB desktop's RAM. We serve it on one Windows/WSL2 workstation (RTX 3070 8 GB idle; CPU-only llama.cpp) by streaming MoE experts from NVMe with O_DIRECT. Random 3.5/10/16 MB O_DIRECT QD8 reads on the ext4 VHDX measure 2.34-2.37 GB/s. CPU decode with an 8-slot expert cache is 0.29 tok/s; a 12-slot cache that still fits in 21 Gi of WSL RAM reaches 0.38 tok/s (peak RSS 16.70 GiB). Full CPU mmap dies allocating a 105 GB CPU_REPACK buffer.   We release 94-layer top-8 routing traces (4 x 2048 tokens). Mean unique experts over a 4-token window is U(4)=18.98, so mean unique demand exceeds 16 slots (naive k=4 still fits 23% of 16-slot windows). Identical lag-1 expert sets occur 0.26% of the time; an 8-slot admission cap has mean admitted length T=1.003. Causal lag-2 prefetch recovers 0% of the LRU-OPT gap on t",
+    "link": "https://arxiv.org/abs/2612.15529",
+    "context": "Title: Capacity-Law Serving of a 235B Mixture-of-Experts Model on 32 GB Host Memory: Routing Traces and Union Demand on a Consumer SSD\nAbstract: arXiv:2612.15529v1 Announce Type: cross  Abstract: Qwen3-235B-A22B stores 235B parameters and activates about 22B per token. In 4-bit GGUF form the checkpoint is 133 GB -- larger than a 32 GB desktop's RAM. We serve it on one Windows/WSL2 workstation (RTX 3070 8 GB idle; CPU-only llama.cpp) by streaming MoE experts from NVMe with O_DIRECT. Random 3.5/10/16 MB O_DIRECT QD8 reads on the ext4 VHDX measure 2.34-2.37 GB/s. CPU decode with an 8-slot expert cache is 0.29 tok/s; a 12-slot cache that still fits in 21 Gi of WSL RAM reaches 0.38 tok/s (peak RSS 16.70 GiB). Full CPU mmap dies allocating a 105 GB CPU_REPACK buffer.   We release 94-layer top-8 routing traces (4 x 2048 tokens). Mean unique experts over a 4-token window is U(4)=18.98, so mean unique demand exceeds 16 slots (naive k=4 still fits 23% of 16-slot windows). Identical lag-1 expert sets occur 0.26% of the time; an 8-slot admission cap has mean admitted length T=1.003. Causal lag-2 prefetch recovers 0% of the LRU-OPT gap on t",
+    "path": "papers/26/12/2612.15529.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

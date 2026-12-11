@@ -1,0 +1,12 @@
+{
+    "title": "Post-Matching Two-Way Fixed Effects Estimation",
+    "abstract": "arXiv:2602.13453v2 Announce Type: replace  Abstract: Identification in difference-in-differences (DiD) settings is often justified under a conditional parallel trends assumption, under which units with similar observed covariates are expected to have followed similar outcome trends in the absence of treatment. In such settings, researchers often combine matching with two-way fixed effects (2WFE) methods. Specifically, in a first step, each treated unit is matched to one or more never-treated units based on observed pre-treatment covariates. In the second step, treatment effects are estimated with a 2WFE regression in the matched sample, reweighting the never-treated units by the number of times they are matched. We formally analyze this common practice and highlight three problems. First, with variation in treatment timing, the post-matching 2WFE estimator that pools all treated cohorts has an asymptotic ``pooling'' bias, even when the treatment effect is constant across units and over",
+    "link": "https://arxiv.org/abs/2602.13453",
+    "context": "Title: Post-Matching Two-Way Fixed Effects Estimation\nAbstract: arXiv:2602.13453v2 Announce Type: replace  Abstract: Identification in difference-in-differences (DiD) settings is often justified under a conditional parallel trends assumption, under which units with similar observed covariates are expected to have followed similar outcome trends in the absence of treatment. In such settings, researchers often combine matching with two-way fixed effects (2WFE) methods. Specifically, in a first step, each treated unit is matched to one or more never-treated units based on observed pre-treatment covariates. In the second step, treatment effects are estimated with a 2WFE regression in the matched sample, reweighting the never-treated units by the number of times they are matched. We formally analyze this common practice and highlight three problems. First, with variation in treatment timing, the post-matching 2WFE estimator that pools all treated cohorts has an asymptotic ``pooling'' bias, even when the treatment effect is constant across units and over",
+    "path": "papers/26/02/2602.13453.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

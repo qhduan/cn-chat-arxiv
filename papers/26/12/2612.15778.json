@@ -1,0 +1,12 @@
+{
+    "title": "Learning Curves: Mathematics, Psychology, Cybernetics, Machine Learning",
+    "abstract": "arXiv:2612.15778v1 Announce Type: new  Abstract: The monograph is devoted to mathematical models of iterative learning - the repeated performance, by a learning system (natural or artificial), of the same actions under constant external conditions and an unchanging goal. It systematizes more than thirty models of learning curves proposed over the past century in psychology, cybernetics, control theory, and machine learning. The core of the book is a general mathematical model of activity and experience formation, within which these approaches turn out to be special cases of a single construction: the shape of the learning curve is determined by the probability distribution of the states of the uncertainty factor, by the probabilities of mastering and forgetting, and by the structure of interaction among the components of activity. Exponential, logistic, and power-law curves are obtained as special cases of this model; problems of optimal learning and models of fatigue, rest, and self-r",
+    "link": "https://arxiv.org/abs/2612.15778",
+    "context": "Title: Learning Curves: Mathematics, Psychology, Cybernetics, Machine Learning\nAbstract: arXiv:2612.15778v1 Announce Type: new  Abstract: The monograph is devoted to mathematical models of iterative learning - the repeated performance, by a learning system (natural or artificial), of the same actions under constant external conditions and an unchanging goal. It systematizes more than thirty models of learning curves proposed over the past century in psychology, cybernetics, control theory, and machine learning. The core of the book is a general mathematical model of activity and experience formation, within which these approaches turn out to be special cases of a single construction: the shape of the learning curve is determined by the probability distribution of the states of the uncertainty factor, by the probabilities of mastering and forgetting, and by the structure of interaction among the components of activity. Exponential, logistic, and power-law curves are obtained as special cases of this model; problems of optimal learning and models of fatigue, rest, and self-r",
+    "path": "papers/26/12/2612.15778.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

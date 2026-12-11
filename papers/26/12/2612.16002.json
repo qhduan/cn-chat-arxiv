@@ -1,0 +1,12 @@
+{
+    "title": "Physiological Parameter Recovery from Few-Qubit Quantum Encodings of Biosignals",
+    "abstract": "arXiv:2612.16002v1 Announce Type: new  Abstract: Quantum machine learning models for biosignals encode signal descriptors into a few qubits, but it is unclear how accurately physiological parameters can be recovered after this step. We compared five quantum encoders across voice, electrocardiography (ECG), photoplethysmography (PPG) and electroencephalography (EEG). Synthetic signals with 33 known generating parameters enabled recovery assessment. Separate analyses evaluated prediction changes on four clinical datasets. At 12 qubits, half-range product encoding kept 85\\% of raw-descriptor recovery for voice and at least 95\\% for ECG, PPG and EEG. Classical principal component analysis (PCA) matched to the product-state dimension bound lost at most 6\\%. Angle encoding after PCA kept 33--80\\%. Halving the rotation range raised mean recovery in all four signals. Moving qubits towards the vocal-tract register increased F1 and F3 recovery by 8\\% and 19\\% but reduced speed-quotient and retur",
+    "link": "https://arxiv.org/abs/2612.16002",
+    "context": "Title: Physiological Parameter Recovery from Few-Qubit Quantum Encodings of Biosignals\nAbstract: arXiv:2612.16002v1 Announce Type: new  Abstract: Quantum machine learning models for biosignals encode signal descriptors into a few qubits, but it is unclear how accurately physiological parameters can be recovered after this step. We compared five quantum encoders across voice, electrocardiography (ECG), photoplethysmography (PPG) and electroencephalography (EEG). Synthetic signals with 33 known generating parameters enabled recovery assessment. Separate analyses evaluated prediction changes on four clinical datasets. At 12 qubits, half-range product encoding kept 85\\% of raw-descriptor recovery for voice and at least 95\\% for ECG, PPG and EEG. Classical principal component analysis (PCA) matched to the product-state dimension bound lost at most 6\\%. Angle encoding after PCA kept 33--80\\%. Halving the rotation range raised mean recovery in all four signals. Moving qubits towards the vocal-tract register increased F1 and F3 recovery by 8\\% and 19\\% but reduced speed-quotient and retur",
+    "path": "papers/26/12/2612.16002.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

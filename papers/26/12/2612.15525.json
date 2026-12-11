@@ -1,0 +1,11 @@
+{
+    "title": "SwiftMem: Towards Lightweight and Efficient Memory for LLM Agents",
+    "abstract": "arXiv:2612.15525v1 Announce Type: new  Abstract: Tool-based memory systems enable agents to autonomously manage long-term memories, but may introduce substantial token overhead through unnecessary retrieval and excessive memory returns. We propose SwiftMem, a lightweight and token-efficient memory system that uses plain text files and three simple memory tools. SwiftMem introduces memory probing to guide retrieval decisions, tag-based query enhancement to improve retrieval quality, and Adaptive Memory Subset Selection to balance retrieval utility and cost. Experiments on two benchmarks show that SwiftMem achieves superior memory performance while substantially reducing token consumption compared with existing tool-based memory systems (up to 1/2).",
+    "link": "https://arxiv.org/abs/2612.15525",
+    "context": "Title: SwiftMem: Towards Lightweight and Efficient Memory for LLM Agents\nAbstract: arXiv:2612.15525v1 Announce Type: new  Abstract: Tool-based memory systems enable agents to autonomously manage long-term memories, but may introduce substantial token overhead through unnecessary retrieval and excessive memory returns. We propose SwiftMem, a lightweight and token-efficient memory system that uses plain text files and three simple memory tools. SwiftMem introduces memory probing to guide retrieval decisions, tag-based query enhancement to improve retrieval quality, and Adaptive Memory Subset Selection to balance retrieval utility and cost. Experiments on two benchmarks show that SwiftMem achieves superior memory performance while substantially reducing token consumption compared with existing tool-based memory systems (up to 1/2).",
+    "path": "papers/26/12/2612.15525.json",
+    "total_tokens": 817,
+    "translated_title": "SwiftMem：面向大语言模型智能体的轻量高效记忆系统",
+    "translated_abstract": "基于工具的记忆系统能够让智能体自主管理长期记忆，但可能因不必要的检索和过多的记忆返回而引入大量的token开销。我们提出了SwiftMem，一种轻量级且节省token的记忆系统，它仅使用纯文本文件和三个简单的记忆工具。SwiftMem引入了记忆探查机制来指导检索决策、基于标签的查询增强来提升检索质量，以及自适应记忆子集选择来平衡检索效用与成本。在两个基准上的实验表明，与现有基于工具的记忆系统相比，SwiftMem在大幅降低token消耗（最高降至1/2）的同时，取得了更优的记忆性能。",
+    "tldr": "SwiftMem通过记忆探查、标签查询增强和自适应记忆子集选择三项轻量化设计，在token开销降低至现有工具型记忆系统一半以内的同时，实现了更优的智能体长期记忆管理性能。"
+}

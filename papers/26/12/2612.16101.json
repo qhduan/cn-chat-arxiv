@@ -1,0 +1,12 @@
+{
+    "title": "ReTRY: Reusable Tree Representations Yielding Explanations across Interaction Orders and Indices",
+    "abstract": "arXiv:2612.16101v1 Announce Type: new  Abstract: Explaining tree ensembles often requires multiple interaction attributions across indices and orders. Each choice yields a different view and reveals structure that feature-wise scores alone cannot. To obtain such explanations, existing methods such as TreeSHAP-IQ and Quadrature-TreeSHAP must be rerun for each index and order. This approach results in redundant recomputation. To address this gap, we formalize the Compile-Query problem. In this problem, order- and index-independent computations are compiled into a reusable state. We propose ReTRY, which builds a compiled state of minimal dimension that is sufficient for queries over all cardinal interaction indices. Empirically, even including compilation, ReTRY matches the runtime of baselines on the first query and answers each later query in less than 1 microsecond.",
+    "link": "https://arxiv.org/abs/2612.16101",
+    "context": "Title: ReTRY: Reusable Tree Representations Yielding Explanations across Interaction Orders and Indices\nAbstract: arXiv:2612.16101v1 Announce Type: new  Abstract: Explaining tree ensembles often requires multiple interaction attributions across indices and orders. Each choice yields a different view and reveals structure that feature-wise scores alone cannot. To obtain such explanations, existing methods such as TreeSHAP-IQ and Quadrature-TreeSHAP must be rerun for each index and order. This approach results in redundant recomputation. To address this gap, we formalize the Compile-Query problem. In this problem, order- and index-independent computations are compiled into a reusable state. We propose ReTRY, which builds a compiled state of minimal dimension that is sufficient for queries over all cardinal interaction indices. Empirically, even including compilation, ReTRY matches the runtime of baselines on the first query and answers each later query in less than 1 microsecond.",
+    "path": "papers/26/12/2612.16101.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

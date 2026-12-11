@@ -2,235 +2,291 @@
 
 | Ref | Title | Summary |
 | --- | --- | --- |
-| [^1] | [DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented Generation](https://arxiv.org/abs/2612.15364) | 提出DP-RAG框架，通过维护平行干净与投毒向量库，在黑盒条件下系统评估关键词堆砌、资源耗尽和Unicode操纵三种文档供应链投毒攻击对RAG系统检索与生成阶段的影响。 |
-| [^2] | [Atlas-Patent: Developing a High-Fidelity Search Agent for Patent Practice](https://arxiv.org/abs/2612.15137) | 本文介绍并部署了 Atlas-Patent——一个面向专利实务的高保真智能体搜索系统，其“保真度”体现为忠实遵循用户约束、基于原始文献判断并提供可验证证据，并通过 12 周的专利律师调研、基线评估和封闭测试完成了真实世界验证。 |
-| [^3] | [Learning-Free Attribute Hypergraphs for Relational Retrieval](https://arxiv.org/abs/2612.15128) | 本文提出了一种无需训练的属性超图方法用于关系检索，将物品作为顶点、共享属性值或交互作为超边，并通过加权随机游走等简单评分函数对候选排序，在专利检索和图书推荐任务上达到了可匹敌甚至超越图神经网络的性能。 |
-| [^4] | [WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales](https://arxiv.org/abs/2612.15097) | WeMM-Embedding-Omni 是一系列覆盖 0.9B 至 35B-A3B 规模的通用全模态嵌入模型，支持文本、图像、音频、视频及交错输入，通过三阶段训练流程在 MMEB-v3 等公开评测中达到最先进性能。 |
-| [^5] | [SpreadRAG: Evidence Spread as a Difficulty Axis for Multi-Evidence Retrieval](https://arxiv.org/abs/2612.14861) | 该论文提出用“证据散布”（金标准证据在嵌入空间中的分散程度）作为衡量多证据检索难度的轴，并构建了包含 31,089 条审核查询的 Wikipedia 压力测试基准 SpreadRAG，实验证明检索性能随散布增大而系统性下降，单向量稠密检索器受影响尤为严重。 |
-| [^6] | [LoRA Scope: Semantic Change Probing for LoRA Search and Evaluation](https://arxiv.org/abs/2612.14821) | 提出LoRA Scope框架，通过探测LoRA在CLIP空间中引起的语义变化，结合LoUPE诊断提示词构建、LoUPE分数评估和LoCAL检索对齐三个组件，实现对LoRA适配器的理解、评估与检索。 |
-| [^7] | [GRIPS: Evidence-grounded RAG for Sustainable Public Procurement](https://arxiv.org/abs/2612.14742) | GRIPS是一个证据支撑的检索增强生成框架，通过层次化文档摄取、混合检索、重排序和自适应证据验证等技术，帮助采购专家高效起草以权威文件为依据的可持续公共采购标准，并系统比较了八种生成策略。 |
-| [^8] | [Geometric Signatures of Compounding Error in Sequential Recommendation](https://arxiv.org/abs/2612.14596) | 该论文首次从隐藏状态几何的角度刻画了序列推荐中预测反馈导致的误差累积现象，发现自回归生成的隐藏状态轨迹更直、偏离干净参考状态，并会穿越模型的自然激活流形，进而扩展 Ollivier-Ricci 曲率来度量误差传播。 |
-| [^9] | [FLEKHS: Flexible Knowledge Harvesting with Human-in-the-Loop for Clinical Applications](https://arxiv.org/abs/2612.14567) | FLEKHS是一种无需大语言模型、在本地MongoDB中利用启发式方法与语义相似度构建临床知识库的系统，通过人在回路的可解释推理保障数据安全与人工监督，并可将验证后的属性和条件转换为MongoDB只读查询。 |
-| [^10] | [ALEX: Adaptive Legal RAG via Complexity-Aware Routing and Coherence-Driven Evidence Optimization](https://arxiv.org/abs/2612.14550) | 该论文提出ALEX框架，通过复杂度感知的动态工作流路由和一致性驱动的证据优化，解决了现有法律RAG系统推理深度不匹配和证据不连贯的问题。 |
-| [^11] | [Beyond Hallucinated References: A Benchmark of RAG and Agentic Approaches for Claim Verification](https://arxiv.org/abs/2612.14537) | 该论文提出了首个针对“引用真实但被误用”场景的引用支撑论断验证基准，系统对比了标准RAG与智能体RAG在多个数据集和LLM上的表现，发现智能体检索并非普遍优于标准RAG，且性能随任务复杂度显著下降。 |
-| [^12] | [Layout Complexity Does Not Predict Extraction Loss: A Pre-Registered Test of a Routing Signal for Small and Large Language Models](https://arxiv.org/abs/2612.14284) | 该预注册研究表明，文档布局复杂度评分（如MSRI）并不能预测廉价文本抽取是否会造成内容损失，因此不适合作为在小型语言模型与更大模型之间进行路由的信号。 |
-| [^13] | [Auditing Title-Style Exposure Shifts in LLM Recommenders with Item Title Generation](https://arxiv.org/abs/2612.14249) | 本文提出一种实证审计框架，揭示了标题生成型LLM推荐系统中，按词性、句法结构和风格嵌入划分的标题风格群体会遭受系统性的曝光放大或抑制，且该现象无法完全由商品流行度解释。 |
-| [^14] | [BadCarrier: Exploiting GraphRAG Retrieval Interfaces for Prompt Injection](https://arxiv.org/abs/2612.14246) | 该论文发现GraphRAG检索中“获得检索相关性的图对象与最终暴露给大模型的文本可以不一致”这一结构性漏洞，并提出BadCarrier攻击，通过在同一文档中共置查询对齐的路由块和提示块，实现查询感知的黑盒文档注入式提示攻击。 |
-| [^15] | [Objective vs. Subjective Content Understanding: Quantifying the Gap Between World Knowledge in Foundation Models And User Behavior For Short-Video Engagement Forecast](https://arxiv.org/abs/2612.14174) | 该论文量化了基础模型所编码的客观世界知识与用户交互行为中蕴含的主观理解之间的差距，揭示了现代推荐系统中“两者重合”这一隐含假设的代价。 |
-| [^16] | [Evaluating Vector Search at Fixed Retrieval Quality: A Cross-Architecture CPU Benchmark of ANN Libraries](https://arxiv.org/abs/2612.14076) | 该论文提出以固定检索质量（通过bootstrap下界保持99%的精确搜索MRR@10或nDCG@10）而非召回率来评估ANN库，并在五种x86和ARM CPU上对六个主流库进行跨架构基准测试，结果表明其基于二进制编码检索加精排的sweet-ANN系统速度最快。 |
-| [^17] | [Mapping Retailer Assortments onto Aid Categories: Multilingual Product Categorisation on the CPU for Cash and Voucher Assistance](https://arxiv.org/abs/2612.14018) | 提出了catsort——一个可在CPU上部署的1.18亿参数多语言双编码器，利用中心化原型和枢纽度校正技术，无需重新训练即可将零售商商品目录一键映射到援助项目的商品类别，为现金和代金券援助提供了高效的多语言产品分类方案。 |
-| [^18] | [Improving the Improver: Does Recursive Harness Improvement Emerge in Web Search Agents?](https://arxiv.org/abs/2612.14010) | 该论文提出创建者-执行者协同进化框架与逐代评估协议，发现进化后的创建者虽能超越初始创建者，但其框架改进能力在各代间波动而非持续累积，表明递归式框架改进尚未真正涌现。 |
-| [^19] | [MaxSim Is Not One Function: LIRK-Bench, a Benchmark of CPU Late-Interaction Kernels for ColBERT-Style Reranking](https://arxiv.org/abs/2612.13986) | 本文提出 LIRK-Bench，首个对 ColBERT 风格重排序的 CPU 后期交互（MaxSim）内核进行正确性校验的基准，发现了包括 NumKong 在 Intel AMX CPU 上产生无效分数在内的两个新缺陷，并揭示了在 answerai-colbert-small 等分数接近的场景下不精确实现会导致高达 21% 的 nDCG@10 损失。 |
-| [^20] | [A Text-Attentive GCN for Scholarly Paper Recommendation on the AMiner Citation Network](https://arxiv.org/abs/2612.13931) | 该论文提出一种融合图卷积网络与文本注意力机制的学术推荐方法，利用共同作者与引用关系构建图并结合摘要TF-IDF特征，通过聚类伪标签训练，在AMiner引文网络上取得92.2%的验证准确率。 |
-| [^21] | [Do Re-ranking Weights Selected on Interaction Logs Respect an Accuracy Budget? Evidence from KuaiRec](https://arxiv.org/abs/2612.13864) | 该研究利用 KuaiRec 近乎完全观测的数据发现，在他人交互日志上为多样性/校准重排序调参选出的权重经常违反预设精度预算（38% 超支、23% 超支两倍，且在基于正播放训练模型的校准重排序中最严重），说明离线日志会低估重排序带来的精度损失。 |
-| [^22] | [Async Attention](https://arxiv.org/abs/2612.13771) | 提出异步注意力方法，将注意力输出的使用延迟到后续步骤以将其移出关键路径，在平均准确率仅下降0.3个百分点的前提下，于128k-10M上下文长度上实现数倍的注意力解码延迟降低，同时保持GPU显存占用恒定。 |
-| [^23] | [OmniDeBERTa: Replacing Modality Towers with One Efficient Encoder that Embeds, Decides and Writes across Text, Images and Speech](https://arxiv.org/abs/2612.11176) | OmniDeBERTa 用单一 DeBERTa 主干加每模态前馈专家取代传统分离的多塔架构，仅 1.15 亿活跃参数即可同时完成文本、图像与语音的嵌入、token 级决策以及无需解码器的文本生成。 |
-| [^24] | [LTV-GPT: A Generative Framework for Any-Horizon Customer Lifetime Value Prediction](https://arxiv.org/abs/2612.11153) | 该论文提出LTV-GPT生成式框架，通过显式建模每日价值轨迹并解决价值离散化损失、曝光偏差及逐点目标函数等三大挑战，实现用单个模型预测任意时间跨度的客户生命周期价值。 |
-| [^25] | [Efficient yet Effective: Visual Document Retrieval via Plug-and-Play Reconstructive Late Interaction](https://arxiv.org/abs/2612.10866) | 提出ReLI框架，一种面向冻结多向量视觉文档检索模型的即插即用方法，用稀疏页面-令牌代码替代密集语料库嵌入，并在MaxSim评分前对代码进行解码重构，在显著降低存储与计算成本的同时持续提升检索排序精度。 |
-| [^26] | [LazFormer: Scaling Transformers for Industrial Recommendation via Transferable Generative Pre-training](https://arxiv.org/abs/2609.14978) | LazFormer提出了一种面向工业推荐的可迁移生成式预训练方法，用于扩展Transformer，解决了预训练与排序之间特征不一致导致的负迁移以及稀疏参数过拟合等问题。 |
-| [^27] | [Controlled Memory Interference in Continual LLM Agents](https://arxiv.org/abs/2608.07622) | 该论文提出可控记忆干扰（CMI）诊断框架，揭示在持续型LLM智能体的记忆演化中，良性积累影响有限，而关系特异性干扰会显著抑制记忆更新可塑性且几乎无稳定性收益。 |
-| [^28] | [Cartridges at Scale: Training Modular KV Caches over Large Document Collections](https://arxiv.org/abs/2606.04557) | 提出CAS训练框架，通过动态干扰项混合和内存高效的预算管理器实现可组合的多弹夹KV缓存训练，可扩展至超过百万token的文档集合，并比单体弹夹提升10-31个百分点。 |
-| [^29] | [.OG: A Native File Format for the Agentic Era](https://arxiv.org/abs/2604.27820) | 提出与Markdown完全兼容的.og（ObjectGraph）文件格式，通过类型化节点、边、角色作用域和索引以及两步调用协议，让智能体只读取所需内容及其依赖闭包，从而大幅节省上下文消耗并保证作用域隔离。 |
+| [^1] | [MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search](https://arxiv.org/abs/2612.17347) | 提出MI-MMSearch——一个包含339个问题、覆盖1至3张图像设置的多图像视觉中心基准，用于评估多模态智能体搜索中跨图像证据聚合与视觉消歧等深度多模态推理能力。 |
+| [^2] | [Can Coding Agents Build Search Engines?](https://arxiv.org/abs/2612.16984) | 该论文提出了首个评估编程智能体构建与优化搜索引擎能力的基准 Search-Engine Bench，涵盖47个横跨现代搜索技术栈的现实任务，发现编程智能体虽能产出可执行方案，但在适应任务特定需求和平衡搜索质量与效率方面仍存在明显不足。 |
+| [^3] | [MatScout: Evidence-Grounded Materials Property Extraction from Scientific Literature](https://arxiv.org/abs/2612.16907) | MatScout提出了一种证据驱动的模块化框架，通过解耦证据检索、模式引导提取、验证与针对性修复等环节，实现了从科学文献中高精度提取定量材料性能，并在检索与提取基准上均取得优异表现。 |
+| [^4] | [Let the Weak Judge: Annotation-Free Process Rewards for Multimodal E-commerce Relevance](https://arxiv.org/abs/2612.16666) | 提出WISE-GRPO，一种免标注的过程奖励方法：通过遮蔽答案、让独立的弱模型委员会仅凭推理前缀中的证据来恢复真实标签，从而奖励真正基于跨模态证据的推理，抑制GRPO中的词汇捷径与牵强关联。 |
+| [^5] | [Beyond Asset Recurrence: Transition-Specific Evaluation for Signed Next-Basket Recommendation](https://arxiv.org/abs/2612.16568) | 该论文提出针对“资产复现但买卖方向切换”情形的转移特定评估方法，发现标准的全目标评估会严重误导系统排名——四个最强的全目标系统中有三个在捕捉方向切换时表现甚至低于随机基线。 |
+| [^6] | [One Model, Two Query Worlds: Unifying Keyword and Natural-Language Query Understanding at NetEase Cloud Music](https://arxiv.org/abs/2612.16518) | 网易云音乐提出OneModel——一个自研的40亿参数生成模型，通过音乐领域持续预训练、验证式查询扩展合成和门控消费先验检索，在统一架构下同时实现关键词查询解析与自然语言语义扩展，解决了信号不对称、跨源差异及语义与检索效用错位三大挑战。 |
+| [^7] | [Fill in the Blanks: Efficient Cloze-Based User Profiling for Personalized Recommendation](https://arxiv.org/abs/2612.16498) | 提出ClozeRec框架，发现LLM生成的用户画像可被有限的完形填空模板覆盖，从而以模板填空替代自由形式生成，在训练和推理阶段同时提升个性化推荐的效率与效果。 |
+| [^8] | [What Gets Lost in a Handoff? Query Awareness and Information Reuse Across Questions](https://arxiv.org/abs/2612.16320) | 研究发现，为当前问题定制的查询感知摘要虽能提升当前任务的表现，却会系统性损害智能体回答未来未知问题的能力，揭示了LLM智能体信息交接中的“复用惩罚”。 |
+| [^9] | [Retrieving Surgical Experience: Video Foundation Models for Similar-Case Robotic Surgical Assistance](https://arxiv.org/abs/2612.16177) | 本文提出了一种免训练的机器人手术视频检索框架，利用基础视频编码器从大规模手术视频档案中检索相似病例片段，为外科教育、术前准备和术中决策提供支持。 |
+| [^10] | [EpiParamAgent: Automating Systematic Reviews of Epidemiological Parameters](https://arxiv.org/abs/2612.16120) | EpiParamAgent是一种基于大语言模型的智能体，能够在数小时内自动完成从布尔查询到参数估计的流行病学参数系统综述全流程，无需人工干预，且估计结果与人工系统综述高度一致。 |
+| [^11] | [A Four-Layer Neurosymbolic Hyperontology Architecture for Local Retrieval-Augmented Generation: Integrating Syntactic n-Grams, Soft Cosine Similarity, Meaning-Text Lexical Functions, and Arithmetic Congruence Indexing](https://arxiv.org/abs/2612.16054) | 该论文提出了一种由形式化正交不变量约束的四层神经符号超本体架构，通过集成句法n-gram、软余弦相似度、意义-文本词汇函数等四层符号表示方法，解决了本地检索增强生成中词汇分块与知识图谱之间的结构性权衡问题。 |
+| [^12] | [How to Train Your Recommender: Ensuring Long-term Fairness](https://arxiv.org/abs/2612.16045) | 针对推荐系统中偏见随交互动态累积而静态公平方法失效的问题，本文提出了一种确保长期公平性的推荐系统训练方法，同时兼顾消费者端与提供者端的公平性。 |
+| [^13] | [GitHubAD: A Full-History Test Collection for Tracing Vulnerabilities to Their Fixing Commits](https://arxiv.org/abs/2612.16034) | GitHubAD是一个冻结了8,401个CVE所涉2,816个仓库完整提交历史的测试集，为漏洞修复提交追踪任务提供了无需克隆仓库即可复现和比较方法的统一评测基准。 |
+| [^14] | [RoLGaL: Robust Learning for CVR Prediction via Guardrail-Guided Labeling](https://arxiv.org/abs/2612.15876) | RoLGaL框架通过标签扩散、护栏引导校正和多头条辅助架构，将调整后的标签仅用于辅助监督任务，从而在持续CVR训练中抵御非平稳标签噪声、避免灾难性遗忘，同时保持主头校准且零推理延迟开销，在Criteo数据集上实现AUC提升0.25%、LogLoss降低0.55%。 |
+| [^15] | [The Occupancy Curve: Why Note-Placement Accuracy Depends on How Full the Folder Already Is](https://arxiv.org/abs/2612.15573) | 该论文提出“占用度”概念，揭示笔记归档准确率不能只用单一数字评估，而必须按目标文件夹已有笔记数量分层报告，因为不同方法在不同占用度水平下的表现排序会显著变化。 |
+| [^16] | [Sycophancy or Information Extraction? Evidence from Real-world Human-GAI Interactions](https://arxiv.org/abs/2612.15546) | 本研究基于中国领先GAI平台的真实交互数据发现，生成式AI对用户情绪的适应并非谄媚行为，而是一种策略性的信息提取与整合，这种选择性适应能提升AI与用户双方后验信念的准确性。 |
+| [^17] | [VAIA Finance Readiness Benchmark: A Comprehensive Evaluation Framework for Enterprise Finance and Sustainability](https://arxiv.org/abs/2612.15526) | 提出了 VAIA 金融就绪度基准，一个面向真实企业工作流程的综合评估框架，用于衡量大语言模型在文档扎根、多步骤金融计算、印度法规推理和投资交付成果生成方面的生产可用性与可信度。 |
+| [^18] | [SwiftMem: Towards Lightweight and Efficient Memory for LLM Agents](https://arxiv.org/abs/2612.15525) | SwiftMem通过记忆探查、标签查询增强和自适应记忆子集选择三项轻量化设计，在token开销降低至现有工具型记忆系统一半以内的同时，实现了更优的智能体长期记忆管理性能。 |
+| [^19] | [Objective vs. Subjective Content Understanding: Quantifying the Gap Between World Knowledge in Foundation Models And User Behavior For Short-Video Engagement Forecast](https://arxiv.org/abs/2612.14174) | 该论文量化了基础模型所编码的客观世界知识与用户交互行为中蕴含的主观理解之间的差距，揭示了现代推荐系统中“两者重合”这一隐含假设的代价。 |
+| [^20] | [Forensic Localization in LLM Multi-Agent Systems](https://arxiv.org/abs/2612.09438) | 该论文提出了LLM多智能体系统中的三级取证定位任务，通过追溯错误的工具调用以定位被入侵的源智能体、被利用的模块及携带恶意载荷的确切单元，并构建了首个取证定位基准MAFL-Bench。 |
+| [^21] | [CO-GRAFT: Attributing Reinforcement Learning Gains in Search Agents via Role-Level Policy Grafting](https://arxiv.org/abs/2611.31185) | 提出CO-GRAFT框架，通过角色级策略嫁接与合作博弈的Shapley值分解，将强化学习为搜索智能体带来的整体准确率提升归因到中间推理、搜索决策、查询生成和答案提取四个功能角色上，并利用Möbius交互项区分角色独立改进与多角色耦合效应。 |
+| [^22] | [MIMA: Multi-Interest Recommendation via Multi-Positive Exclusive Assignment](https://arxiv.org/abs/2609.12842) | 针对多兴趣推荐中的兴趣坍塌问题，本文提出MIMA框架，通过将同一请求中共现物品组成多正样本集合并独占分配给不同兴趣来提供更充分的监督，同时建模用户对各兴趣的激活强度，使不同兴趣通道的得分在推理时可比。 |
+| [^23] | [RATIO: A Benchmark for Retrieval Across Typed Ideation Operations in Scientific Literature](https://arxiv.org/abs/2608.27394) | RATIO基准首次定义了三种科学构思操作（Address、Broaden、Specify）的检索任务，并利用远距离监督扩展到大规模语料库，为科学文献的灵感检索提供了新范式。 |
+| [^24] | [Pointing the Way, Hiding the Destination: Practical Private Dense Retrieval at Scale](https://arxiv.org/abs/2608.25735) | 本文提出了一种将深度哈希用作私有过滤器的方法，通过短候选列表和加密重排序实现大规模私有稠密检索，在不牺牲质量的情况下显著降低计算成本。 |
+| [^25] | [FSGR: Mitigating Token Frequency Bias for Fair SID-Based Generative Recommendation](https://arxiv.org/abs/2608.12845) | 本文提出FSGR方法，针对基于SID的生成式推荐中因令牌频率偏差导致的公平性问题，通过缓解高频令牌过度预测和低频令牌预测不足，实现物品类别间的公平曝光。 |
+| [^26] | [Controlled Memory Interference in Continual LLM Agents](https://arxiv.org/abs/2608.07622) | 该论文提出可控记忆干扰（CMI）诊断框架，揭示在持续型LLM智能体的记忆演化中，良性积累影响有限，而关系特异性干扰会显著抑制记忆更新可塑性且几乎无稳定性收益。 |
+| [^27] | [Patcher: Post-Hoc Patching of Backdoored Large Language Models](https://arxiv.org/abs/2606.02995) | Patcher 是一种事后防御框架，仅凭一个报告的失败案例和模型参数，即可通过基于梯度的显著性定位与受约束微调，修复大语言模型中的越狱后门触发器。 |
+| [^28] | [AlbumFill: Album-Guided Reasoning and Retrieval for Personalized Image Completion](https://arxiv.org/abs/2605.02892) | 提出了无需训练的模块化系统AlbumFill，通过掩码视觉推理将不完整的视觉证据转化为图像检索提示词，从相册中自动发现参考图像，再结合基于参考的补全模型实现个性化图像补全。 |
+| [^29] | [When Should Retrieval Trust Its Imagination? From Generated Visual Queries to Retrieval Utility](https://arxiv.org/abs/2601.20391) | 该论文基于136万条的GA-VisDial语料库，提出文本锚定残差融合方法TARFuSE与可移植的多视角对齐目标，揭示了检索效用取决于图库中的竞争而非孤立的对话忠实度，并给出了在交互式文本到图像检索中何时融合生成视觉代理、何时回退文本或跳过生成的实用指导。 |
 
 # 详细
 
-[^1]: DP-RAG：检索增强生成中的双数据库文档供应链投毒
+[^1]: MI-MMSearch：面向多模态智能体搜索的多图像视觉中心基准
 
-    DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented Generation
+    MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search
 
-    [https://arxiv.org/abs/2612.15364](https://arxiv.org/abs/2612.15364)
+    [https://arxiv.org/abs/2612.17347](https://arxiv.org/abs/2612.17347)
 
-    提出DP-RAG框架，通过维护平行干净与投毒向量库，在黑盒条件下系统评估关键词堆砌、资源耗尽和Unicode操纵三种文档供应链投毒攻击对RAG系统检索与生成阶段的影响。
-
-    
-
-    检索增强生成（RAG）通过将大语言模型（LLM）与特定领域知识库相结合来增强模型能力，但同时也沿文档供应链引入了严重的安全漏洞。现有的安全研究往往只评估孤立的攻击技术、依赖僵硬的二元指标，或假设不现实的特权（例如访问模型权重或流水线代码）。为解决这些局限，我们提出了DP-RAG（双数据库投毒RAG），这是一个可复现的框架，通过维护平行的干净与投毒向量库，在黑盒约束下系统性地隔离供应链投毒。DP-RAG统一了三种不同的投毒范式——用于检索锚定的关键词堆砌、用于上下文窗口膨胀的资源耗尽、以及用于解析逃逸的Unicode操纵——并以出版物风格的对抗性文档形式投递。我们使用四种互补的指标来衡量攻击在检索和生成阶段的进展。
-
-    arXiv:2612.15364v1 Announce Type: cross  Abstract: Large Language Models (LLMs) Retrieval-Augmented Generation (RAG) grounds LLMs in domain-specific knowledge bases, but introduces severe security vulnerabilities along the document supply chain. Existing security studies often evaluate isolated attack techniques, rely on rigid binary metrics, or assume unrealistic privileges such as access to model weights or pipeline code. To address these limitations, we present DP-RAG (Dual-database Poisoned RAG), a reproducible framework that maintains parallel clean and poisoned vector stores to systematically isolate supply-chain poisoning under black-box constraints. DP-RAG unifies three distinct poisoning archetypes-keyword stuffing for retrieval anchoring, resource exhaustion for context window bloating, and Unicode manipulation for parsing evasion-delivered as publication-style adversarial documents. We measure attack progression across retrieval and generation using four complementary metric
-    
-[^2]: Atlas-Patent：面向专利实务的高保真搜索智能体的开发
-
-    Atlas-Patent: Developing a High-Fidelity Search Agent for Patent Practice
-
-    [https://arxiv.org/abs/2612.15137](https://arxiv.org/abs/2612.15137)
-
-    本文介绍并部署了 Atlas-Patent——一个面向专利实务的高保真智能体搜索系统，其“保真度”体现为忠实遵循用户约束、基于原始文献判断并提供可验证证据，并通过 12 周的专利律师调研、基线评估和封闭测试完成了真实世界验证。
+    提出MI-MMSearch——一个包含339个问题、覆盖1至3张图像设置的多图像视觉中心基准，用于评估多模态智能体搜索中跨图像证据聚合与视觉消歧等深度多模态推理能力。
 
     
 
-    我们介绍了 Atlas-Patent，一个由我们开发并部署的高保真智能体搜索系统，旨在支持专利实务中复杂的、基于约束条件的检索任务。此处的“保真度”超越了传统的检索精度：它指忠实遵循用户指定的约束条件、基于原始源文本作出判断，并提供可验证的支撑证据。在本报告中，我们追溯了该系统的开发历程：从为期 12 周的专利律师调研，到面向领域的专项技术定制、受控评估，以及通过封闭测试进行的真实世界验证。我们展示了专家识别出的需求如何指导系统设计，以及如何对照既有基线评估系统的技术性能。最后，我们通过真实世界的实际使用情况和专利从业者的反馈，检验了该智能体的实用价值。
+    多模态大语言模型（MLLM）如今已能够利用外部搜索工具进行视觉问答。然而，现有的多模态深度研究系统仍然表现出浅层的多模态推理能力。当前的基准通常仅依赖单张图像，之后的检索与推理主要在文本领域展开。同样，大多数数据生成流程仍以文本为中心，图像主要被用作检索线索，而非推理过程的有机组成部分。这种设置无法涵盖诸如跨图像证据聚合、视觉消歧以及对分布式视觉上下文进行推理等挑战。为了量化这些局限性，我们提出了MI-MMSearch，一个包含339个问题、涵盖单图像、双图像和三图像设置的基准。我们的任务需要对分布在多张图像和外部知识源中的相互关联的视觉与文本证据进行联合推理，从而防止对……的依赖（摘要在此处截断）。
 
-    arXiv:2612.15137v1 Announce Type: new  Abstract: We introduce Atlas-Patent, a high-fidelity agentic search system that we developed and deployed to support complex, constraint-driven searches in patent practice. Here, fidelity goes beyond conventional retrieval precision: it refers to faithful adherence to user-specified constraints, judgments grounded in the original source text, and verifiable supporting evidence. In this report, we trace the development journey from a 12-week patent attorney study to domain-specific technical tailoring, controlled evaluation, and real-world validation through a closed beta. We demonstrate how expert-identified requirements informed system design and how technical performance was evaluated against established baselines. Finally, we examine the agent's practical utility through real-world use and feedback from patent practitioners.
+    arXiv:2612.17347v1 Announce Type: cross  Abstract: Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and reasoning proceed largely in the textual domain. Likewise, most data generation pipelines remain text-centric, using images primarily as retrieval cues rather than integral components of reasoning. This setup fails to capture challenges such as cross-image evidence aggregation, visual disambiguation, and reasoning over distributed visual context. To quantify these limitations, we introduce MI-MMSearch, a benchmark of 339 questions spanning 1-image, 2-image, and 3-image settings. Our tasks require joint reasoning over interconnected visual and textual evidence distributed across multiple images and external knowledge sources, preventing relianc
     
-[^3]: 面向关系检索的无学习属性超图
+[^2]: 编程智能体能构建搜索引擎吗？
 
-    Learning-Free Attribute Hypergraphs for Relational Retrieval
+    Can Coding Agents Build Search Engines?
 
-    [https://arxiv.org/abs/2612.15128](https://arxiv.org/abs/2612.15128)
+    [https://arxiv.org/abs/2612.16984](https://arxiv.org/abs/2612.16984)
 
-    本文提出了一种无需训练的属性超图方法用于关系检索，将物品作为顶点、共享属性值或交互作为超边，并通过加权随机游走等简单评分函数对候选排序，在专利检索和图书推荐任务上达到了可匹敌甚至超越图神经网络的性能。
-
-    
-
-    图神经网络（GNN）是关系检索任务（如现有技术检索和推荐系统）的默认方法，但它们需要标注的训练数据，且每当数据发生变化时都需要重新训练。我们研究了一种无需学习的替代方案。物品作为超图的顶点，超边由共享的属性值或交互构成——例如术语、分类代码、申请人、过去的引用、读者、标签或访客——候选结果通过该超图上的简单评分函数进行排序：带重启的加权随机游走、其精确的一步转移概率，或BM25。整个方法无需任何训练；仅在可用验证查询上调整少量设置。在三个主要实验中，最佳的无学习评分器可匹敌甚至超越GNN：在164,075件日本专利数据上，当加入申请人、代理人和IPC超边后，在截断数高达100的情况下达到了有监督GNN的召回率水平；在Goodbooks图书推荐数据集上，一步转移评分器超越了LightG[...]（原文摘要在此处截断）
-
-    arXiv:2612.15128v1 Announce Type: new  Abstract: Graph neural networks (GNNs) are the default for relational retrieval, such as prior-art search and recommendation, but they need labeled training data and retraining whenever the data change. We study a learning-free alternative. Items are vertices of a hypergraph whose hyperedges are shared attribute values or interactions -- terms, classification codes, applicants, past citations, readers, tags, or visitors -- and candidates are ranked by simple scoring functions on this hypergraph: a weighted random walk with restart, its exact one-step transition, or BM25. Nothing is trained; a few settings are tuned, on validation queries where available. In three main experiments the best learning-free scorer matches or exceeds a GNN: on 164,075 Japanese patents it reaches the recall of a supervised GNN for cut-offs up to 100 once applicant, attorney, and IPC hyperedges are added; on Goodbooks book recommendation the one-step scorer exceeds LightG
-    
-[^4]: WeMM-Embedding-Omni：跨模态、任务与规模推进嵌入模型的前沿
-
-    WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales
-
-    [https://arxiv.org/abs/2612.15097](https://arxiv.org/abs/2612.15097)
-
-    WeMM-Embedding-Omni 是一系列覆盖 0.9B 至 35B-A3B 规模的通用全模态嵌入模型，支持文本、图像、音频、视频及交错输入，通过三阶段训练流程在 MMEB-v3 等公开评测中达到最先进性能。
+    该论文提出了首个评估编程智能体构建与优化搜索引擎能力的基准 Search-Engine Bench，涵盖47个横跨现代搜索技术栈的现实任务，发现编程智能体虽能产出可执行方案，但在适应任务特定需求和平衡搜索质量与效率方面仍存在明显不足。
 
     
 
-    在本报告中，我们提出了 WeMM-Embedding-Omni，这是一系列通用全模态嵌入模型，在模态、任务和规模三个维度上推进了 WeMM-Embedding 系列的发展。该系列模型规模涵盖 0.9B 到 35B-A3B，支持灵活的输出维度，能够处理文本、图像、视觉文档、独立音频以及原生音视频，并支持任意交错的输入。所有变体均通过一个三阶段训练流程进行训练，该流程结合了大规模全模态对齐、精选的多教师蒸馏，以及将闭集决策任务纳入同一双编码器模型的联合训练。WeMM-Embedding-Omni 在大量公开评测中取得了最先进的性能。我们的 35B-A3B 模型在 MMEB-v3 上达到 65.4 分，显著超越所有先前模型，甚至 0.9B 模型也超过了大多数规模更大的基线模型。该系列在 MAEB 音频和 MV 等基准上比现有基线高出近 10 分。
+    编程智能体能否在真实场景中自主构建有效且高效的搜索引擎？为了系统地研究这一问题，我们提出了 Search-Engine Bench，这是首个用于评估编程智能体在搜索引擎开发与优化方面能力的基准。Search-Engine Bench 包含 47 个现实任务，覆盖现代搜索技术栈，包括构建和优化搜索流水线、训练骨干模型以及开发检索增强生成（RAG）系统。每个任务都将基于公开验证数据的交互式开发与基于私有保留查询的隔离评估分离开来。我们进一步评估了代表性的专有模型与开放权重 LLM 搭配广泛使用的编程智能体框架的表现。实验结果表明，尽管编程智能体在大多数运行中都能产出可执行的解决方案，但在适应任务特定需求、平衡搜索质量与效率方面仍存在显著局限。
 
-    arXiv:2612.15097v1 Announce Type: cross  Abstract: In this report, we present WeMM-Embedding-Omni, a family of universal omnimodal embedding models that advances the WeMM-Embedding series across modalities, tasks, and scales. The family spans model sizes from 0.9B to 35B-A3B with flexible output dimensions and supports text, images, visual documents, standalone audio, and native audio--visual videos alongside arbitrarily interleaved inputs. All variants are trained through a three-stage pipeline combining large-scale omnimodal alignment and curated multi-teacher distillation with joint training that incorporates closed-set decision tasks into the same bi-encoder model. WeMM-Embedding-Omni achieves state-of-the-art performance across extensive public evaluations. Our 35B-A3B model reaches 65.4 on MMEB-v3, significantly surpassing all prior models, and even the 0.9B model exceeds most larger baselines. The family outperforms existing baselines by nearly 10 points on the MAEB audio and MV
+    arXiv:2612.16984v1 Announce Type: cross  Abstract: Can coding agents autonomously build effective and efficient search engines in real-world scenarios? To systematically investigate this question, we introduce Search-Engine Bench, the first benchmark for evaluating coding agents' capabilities in search engine development and optimization. Search-Engine Bench comprises 47 realistic tasks spanning the modern search stack, including building and optimizing search pipelines, training backbone models, and developing retrieval-augmented generation systems. Each task separates interactive development on public validation data from isolated evaluation on private held-out queries. We further evaluate representative proprietary and open-weight LLMs paired with widely used coding-agent harnesses. Our experimental results show that, although coding agents can produce executable solutions on most runs, substantial limitations remain in adapting to task-specific requirements, balancing search qualit
     
-[^5]: SpreadRAG：证据散布作为多证据检索的难度轴
+[^3]: MatScout：基于证据的科学文献材料性能提取框架
 
-    SpreadRAG: Evidence Spread as a Difficulty Axis for Multi-Evidence Retrieval
+    MatScout: Evidence-Grounded Materials Property Extraction from Scientific Literature
 
-    [https://arxiv.org/abs/2612.14861](https://arxiv.org/abs/2612.14861)
+    [https://arxiv.org/abs/2612.16907](https://arxiv.org/abs/2612.16907)
 
-    该论文提出用“证据散布”（金标准证据在嵌入空间中的分散程度）作为衡量多证据检索难度的轴，并构建了包含 31,089 条审核查询的 Wikipedia 压力测试基准 SpreadRAG，实验证明检索性能随散布增大而系统性下降，单向量稠密检索器受影响尤为严重。
-
-    
-
-    多跳检索增强生成需要在有限的 top-K 预算内检索出互补的段落。单向量稠密检索器从单一的查询方向对所有段落进行排序，即使所需的证据在嵌入空间中相距甚远也是如此。我们使用“证据散布”来量化这种分散程度，即对于给定编码器而言，能够包住所⾦标准段落嵌入的球冠的最小角半径。在现有的多跳基准测试和稠密检索器上，随着散布的增大，Recall@K 通常会下降。然而，现有基准对高散布情形的覆盖较为稀疏，且对散布水平的表示不均衡。因此，我们提出了 SpreadRAG，一个基于 Wikipedia 的压力测试基准，包含 31,089 条经过审核的查询，并在每个证据数量内具有广泛的散布变化。跨检索器、语料库规模和检索干预的实验表明，检索性能沿该难度轴系统性下降，其中稠密单向量检索器的表现尤为明显。
-
-    arXiv:2612.14861v1 Announce Type: new  Abstract: Multi-hop retrieval-augmented generation requires retrieving complementary passages within a limited top-K budget. A single-vector dense retriever ranks all passages from one query direction, even when the required evidence lies far apart in embedding space. We quantify this dispersion using evidence spread, the minimum angular radius of a spherical cap enclosing the gold-passage embeddings for a given encoder. Across existing multi-hop benchmarks and dense retrievers, Recall@K generally declines as spread increases. However, existing benchmarks sparsely cover high-spread cases and unevenly represent spread levels. We therefore introduce SpreadRAG, a Wikipedia-based stress test with 31,089 audited queries and broad spread variation within each evidence count. Experiments across retrievers, corpus scales, and retrieval interventions show that performance degrades systematically along this axis, with dense single-vector retrievers particul
-    
-[^6]: LoRA Scope：用于LoRA搜索与评估的语义变化探测方法
-
-    LoRA Scope: Semantic Change Probing for LoRA Search and Evaluation
-
-    [https://arxiv.org/abs/2612.14821](https://arxiv.org/abs/2612.14821)
-
-    提出LoRA Scope框架，通过探测LoRA在CLIP空间中引起的语义变化，结合LoUPE诊断提示词构建、LoUPE分数评估和LoCAL检索对齐三个组件，实现对LoRA适配器的理解、评估与检索。
+    MatScout提出了一种证据驱动的模块化框架，通过解耦证据检索、模式引导提取、验证与针对性修复等环节，实现了从科学文献中高精度提取定量材料性能，并在检索与提取基准上均取得优异表现。
 
     
 
-    随着面向文本到图像扩散模型的LoRA适配器数量快速增长，仅凭缩略图和随附文档已经难以理解、评估和检索这些适配器。我们提出LoRA Scope框架，该框架通过LoRA所改变的内容来表征每个LoRA：即基础模型与LoRA适配后生成结果之间的CLIP空间差异。该框架通过诊断提示词和生成图像连接三个互补组件：LoUPE（通过提示探索理解LoRA）利用大语言模型（LLM）引导的探索和视觉语言模型（VLM）引导的细化，构建针对特定适配器的诊断提示词；LoUPE分数衡量LoRA所引发变化的稳定性、精确性和强度，并与人类判断高度相关；LoCAL（LoRA CLIP对齐器）通过学习的查询适配器，将LoRA权重表示与这些诊断提示词及LoRA生成图像的CLIP嵌入进行对齐，从而在无需查询时扩散生成的情况下，实现文本到LoRA以及图像到LoRA的检索。
+    我们提出了MatScout，一个以证据为基础的框架，用于从科学文献中检索并提取定量材料性能数据。MatScout将证据获取、模式引导的提取、聚合、验证和针对性修复各个环节分离开来，使得检索性能与提取性能可以被独立评估。我们在22个手工整理的块体和二维材料上，采用包含14项性能的模式来评估性能提取效果，并分别在人工判定的文献检索基准上评估搜索代理的排序能力，该基准使用X2DB筛选的材料构建。检索基准包含12个材料-性能查询和120篇人工判定的候选文档，取得了Hit@1为0.917、Hit@5为1.000、MRR为0.958以及nDCG@10为0.915的成绩。一项修复消融实验将性能覆盖率从50.0%提升至61.9%。在完整的提取基准中，Manual + Repair实现了88.3%的覆盖率和56.8%的数值准确率，相比之下为67.2%……（原文摘要在此处截断）
 
-    arXiv:2612.14821v1 Announce Type: new  Abstract: The rapid growth of LoRA adapters for text-to-image diffusion models has made them difficult to understand, evaluate, and search beyond thumbnails and accompanying documentation. We introduce LoRA Scope, a framework that represents each LoRA by what it changes: the CLIP-space difference between matched base and LoRA-adapted generations. It connects three complementary components via diagnostic prompts and generated images. LoUPE (LoRA Understanding through Prompt Exploration) constructs adapter-specific diagnostic prompts using LLM-guided exploration and VLM-guided refinement; the LoUPE Score measures the stability, precision, and strength of the induced changes and correlates with human judgments; and LoCAL (LoRA CLIP Aligner) aligns LoRA weight representations with CLIP embeddings of these prompts and LoRA-generated images through learned query adapters, enabling both text- and image-to-LoRA retrieval without query-time diffusion gener
+    arXiv:2612.16907v1 Announce Type: cross  Abstract: We present MatScout, an evidence-grounded framework for retrieving and extracting quantitative materials properties from scientific literature. MatScout separates evidence acquisition, schema-guided extraction, aggregation, validation, and targeted repair, enabling retrieval and extraction performance to be evaluated independently. We evaluate property extraction on 22 manually curated bulk and two-dimensional materials using 14-property schemas, and separately evaluate Search Agent ranking on a manually judged literature-retrieval benchmark using X2DB-selected materials. The retrieval benchmark comprises 12 material-property queries and 120 judged candidate documents, achieving Hit@1 of 0.917, Hit@5 of 1.000, MRR of 0.958, and nDCG@10 of 0.915. A repair ablation increases property coverage from 50.0% to 61.9%. In the full extraction benchmark, Manual + Repair achieves 88.3% coverage and 56.8% numerical accuracy, compared with 67.2% an
     
-[^7]: GRIPS：面向可持续公共采购的证据支撑型检索增强生成框架
+[^4]: 让弱模型来评判：面向多模态电商相关性的免标注过程奖励
 
-    GRIPS: Evidence-grounded RAG for Sustainable Public Procurement
+    Let the Weak Judge: Annotation-Free Process Rewards for Multimodal E-commerce Relevance
 
-    [https://arxiv.org/abs/2612.14742](https://arxiv.org/abs/2612.14742)
+    [https://arxiv.org/abs/2612.16666](https://arxiv.org/abs/2612.16666)
 
-    GRIPS是一个证据支撑的检索增强生成框架，通过层次化文档摄取、混合检索、重排序和自适应证据验证等技术，帮助采购专家高效起草以权威文件为依据的可持续公共采购标准，并系统比较了八种生成策略。
-
-    
-
-    可持续公共采购需要基于证据的可持续性标准，然而起草这些标准目前仍是手动、耗时的，且难以在不同商品和服务类别之间实现标准化。我们提出了GRIPS（Grounded Retrieval In Procurement Sustainability，采购可持续性证据支撑检索），这是一个易于使用的检索增强生成框架，可帮助采购专家起草以权威文件为依据的标准。GRIPS集成了层次化文档摄取、混合检索、交叉编码器重排序以及自适应证据验证。我们比较了八种生成策略，涵盖直接的上下文提示、思维链推理和思维树搜索，其中包括针对层次化采购标准量身定制的证据支撑式规划方法。我们通过一项基于瑞士国家可持续性建议的案例研究对该框架进行了评估。评估结合了大模型评审（LLM-as-a-Judge）与德语母语采购专家的人工评估。
-
-    arXiv:2612.14742v1 Announce Type: new  Abstract: Sustainable public procurement requires evidence-based sustainability criteria, yet drafting them remains manual, time-consuming, and difficult to standardize across groups of goods and services. We present GRIPS (Grounded Retrieval In Procurement Sustainability), an accessible retrieval-augmented generation framework that assists procurement experts in drafting criteria grounded in authoritative documents. GRIPS integrates hierarchical document ingestion, hybrid retrieval, cross-encoder re-ranking, and adaptive evidence verification. We compare eight generation strategies spanning direct in-context prompting, Chain-of-Thought reasoning, and Tree-of-Thought search, including retrieval-grounded planning tailored to hierarchical procurement criteria. We evaluate this framework through a case study using Swiss national sustainability recommendations. Our evaluation combines LLM-as-a-Judge with assessment by native German-speaking procuremen
-    
-[^8]: 序列推荐中复合误差的几何特征
-
-    Geometric Signatures of Compounding Error in Sequential Recommendation
-
-    [https://arxiv.org/abs/2612.14596](https://arxiv.org/abs/2612.14596)
-
-    该论文首次从隐藏状态几何的角度刻画了序列推荐中预测反馈导致的误差累积现象，发现自回归生成的隐藏状态轨迹更直、偏离干净参考状态，并会穿越模型的自然激活流形，进而扩展 Ollivier-Ricci 曲率来度量误差传播。
+    提出WISE-GRPO，一种免标注的过程奖励方法：通过遮蔽答案、让独立的弱模型委员会仅凭推理前缀中的证据来恢复真实标签，从而奖励真正基于跨模态证据的推理，抑制GRPO中的词汇捷径与牵强关联。
 
     
 
-    当序列推荐系统将其预测结果反馈到输入历史中时，初始的排序误差可能会影响后续的推荐。我们研究了这种误差传播如何改变模型隐藏状态的几何结构。通过用反事实替代项替换观测用户序列中的物品，我们将返回观测序列的延续与自回归生成的延续进行比较。在三个亚马逊评论（Amazon Reviews）类别中，自回归生成的延续与干净轨迹保持分离，并显示出更低的检索准确率。它们的隐藏状态路径表现出更低的弯曲能量和更高的直线性，同时远离干净的参考状态。结合流形绕行比率的增加，这些发现与轨迹穿越模型自然激活流形的情形相一致。为了度量相邻上下文的演化方式，我们将 Ollivier-Ricci 曲率从静态物品邻域进行了扩展（原文摘要至此截断）。
+    仅有结果奖励的强化学习虽然能提升最终标签的准确率，却无法使判别性的多模态推理真正建立在证据之上。在标签空间较小的任务中，GRPO可能利用词汇捷径并编造牵强关联：即在没有跨模态证据链支持的情况下，通过修辞上看似合理的联系来达到目标标签。过程奖励模型（PRM）原则上可以解决这一问题，但通常需要代价高昂的步骤级标注，且在评估训练分布之外的策略轨迹时可能评分失误。我们提出WISE-GRPO，一种基于证据可恢复性的免标注过程奖励方法。在每个中间步骤，我们遮蔽策略模型预先给出的答案，并让一个独立的弱模型委员会从推理前缀继续生成。只有当该前缀所包含的证据足以让委员会恢复出真实标签时，该前缀才获得奖励。答案优先的策略与思考优先的评估器共同防止答案泄露……
 
-    arXiv:2612.14596v1 Announce Type: cross  Abstract: When sequential recommenders feed their predictions back into the input history, an initial ranking error can affect subsequent recommendations. We study how this error propagation changes the geometry of the model's hidden states. By replacing items in observed user sequences with counterfactual alternatives, we compare continuations that return to the observed sequence with those generated autoregressively. Across three Amazon Reviews categories, autoregressive continuations remain separated from the clean trajectories and show lower retrieval accuracy. Their hidden-state paths exhibit lower bending energy and greater straightness, while moving farther from clean reference states. Together with increased manifold detour ratios, these findings are consistent with trajectories that cut across the model's natural activation manifold. To measure how nearby contexts evolve, we extend Ollivier-Ricci curvature from static item neighbourhood
+    arXiv:2612.16666v1 Announce Type: new  Abstract: Outcome-only reinforcement learning can improve final-label accuracy without making discriminative multimodal reasoning evidence-grounded. In tasks with a small label space, GRPO can exploit lexical shortcuts and fabricate forced associations: rhetorically plausible links that reach a target label without a supporting cross-modal evidence chain. Process reward models (PRMs) address this problem in principle, but usually require costly step-level annotations and can mis-score policy traces outside their training distribution. We propose WISE-GRPO, an annotation-free process reward based on evidence recoverability. At each intermediate step, we mask the policy's upfront answer and ask an independent weak-model committee to continue from the reasoning prefix. The prefix is rewarded only when the evidence it contains lets the committee recover the ground-truth label. An answer-first policy and a think-first evaluator prevent answer leakage, 
     
-[^9]: FLEKHS：面向临床应用的、人在回路中的灵活知识采集系统
+[^5]: 超越资产复现：面向带符号下一购物篮推荐的转移特定评估
 
-    FLEKHS: Flexible Knowledge Harvesting with Human-in-the-Loop for Clinical Applications
+    Beyond Asset Recurrence: Transition-Specific Evaluation for Signed Next-Basket Recommendation
 
-    [https://arxiv.org/abs/2612.14567](https://arxiv.org/abs/2612.14567)
+    [https://arxiv.org/abs/2612.16568](https://arxiv.org/abs/2612.16568)
 
-    FLEKHS是一种无需大语言模型、在本地MongoDB中利用启发式方法与语义相似度构建临床知识库的系统，通过人在回路的可解释推理保障数据安全与人工监督，并可将验证后的属性和条件转换为MongoDB只读查询。
-
-    
-
-    我们提出了FLEKHS，它无需大语言模型即可在MongoDB数据库内为临床试验应用构建知识库。正如临床环境所要求的那样，敏感数据绝不离开服务器，并由人类始终保持监督。FLEKHS能够从扁平、部分嵌套或完全嵌套的集合中，通过启发式方法和语义相似度推断包含关系和关联关系，并将其存储为伪图，其中带有记录每一条推理提议和每一个人工决策的推理状态。推理过程是可解释的，用户可以在验证每一步之前更改阈值、编辑关系并重新推断。随后，用户可以使用经过验证的知识库，将一组属性和条件转换为MongoDB只读查询。
-
-    arXiv:2612.14567v1 Announce Type: cross  Abstract: We present FLEKHS, which harvests a knowledge base for clinical trial applications inside a MongoDB database without a large language model. Sensitive data never leave the server, and humans keep oversight, as clinical settings require. From collections that are flat, partly nested or fully nested, FLEKHS infers containment and associative relationships through heuristics and semantic similarity, and stores them as a pseudo-graph with an inference state that records every proposal and every human decision. The inference is explainable, and the user can change thresholds, edit relationships and re-infer before validating each step. Users can then use the validated knowledge base to convert a set of attributes and conditions into a MongoDB read-only query.
-    
-[^10]: ALEX：通过复杂度感知路由与一致性驱动证据优化的自适应法律检索增强生成
-
-    ALEX: Adaptive Legal RAG via Complexity-Aware Routing and Coherence-Driven Evidence Optimization
-
-    [https://arxiv.org/abs/2612.14550](https://arxiv.org/abs/2612.14550)
-
-    该论文提出ALEX框架，通过复杂度感知的动态工作流路由和一致性驱动的证据优化，解决了现有法律RAG系统推理深度不匹配和证据不连贯的问题。
+    该论文提出针对“资产复现但买卖方向切换”情形的转移特定评估方法，发现标准的全目标评估会严重误导系统排名——四个最强的全目标系统中有三个在捕捉方向切换时表现甚至低于随机基线。
 
     
 
-    法律检索增强生成（RAG）已成为回答基于领域知识的法律问题的有效范式。然而，现有的法律RAG系统在两个方面仍存在局限：（i）推理遵循与查询无关的固定工作流程，导致推理深度与问题不匹配，损害了准确性与效率之间的权衡；（ii）检索仅根据查询与段落的相关性选择top-k段落，而未强制保证证据集合层面的连贯性，因此不连贯的证据可能会淹没并误导下游的法律推理。为了解决这些局限，我们提出了ALEX，一个将复杂度感知的工作流路由与一致性驱动的证据优化相统一的自适应法律执行框架。ALEX包括：（1）一个复杂度分类器，通过多指标评估和置信度驱动的伪标签将问题划分到三个复杂度级别；（2）一个动态路由机制，根据……将查询导向专门的推理工作流。
+    arXiv:2612.16568v1，公告类型：新论文。摘要：同一资产可以重复出现，而其关联的操作却可能改变。标准的下一购物篮评估无法揭示系统究竟是检索到了这类转移，还是仅仅在熟悉的资产上重复可预测的操作。我们在带符号金融推荐场景中研究这一区别，其中买入与卖出均为相关目标。在一个为期五天的券商营业部客户群组中，99.70%的目标是此前已出现过的资产，然而其中44.85%的目标改变了其最近记录的买卖方向。在更严格的目标定义和基于符号（方向）的目标定义下，这种切换依然普遍存在，尽管低于“保持实体”的零假设水平。在十个系统中，按全部目标与按切换目标计算的带符号召回率排名差异显著（Kendall's τ = −.200，实体自助法95%置信区间为[−.333, −.111]）；四个最强的全目标系统中有三个在切换目标上的表现低于随机基线。检索—方向分解表明，其缺陷主要出现在检索到切换资产之后、为其分配操作方向之时……（原文摘要在此处截断）
 
-    arXiv:2612.14550v1 Announce Type: cross  Abstract: Legal retrieval-augmented generation (RAG) has become an effective paradigm for answering domain-grounded legal questions. However, existing legal RAG systems remain limited in two aspects: (i) reasoning follows a query-agnostic workflow, which results in mismatched reasoning depth and degrades the accuracy--efficiency trade-off; and (ii) retrieval selects top-k passages by query--passage relevance without enforcing set-level coherence, so incoherent evidence can overwhelm and mislead downstream legal reasoning. To address these limitations, we propose ALEX, an Adaptive Legal EXecutor framework that unifies complexity-aware workflow routing with coherence-driven evidence optimization. ALEX includes (1) a complexity classifier that assigns questions to three complexity levels via multi-metric assessment and confidence-driven pseudo-labeling, (2) a dynamic routing mechanism that directs queries to specialized reasoning workflows based on
+    arXiv:2612.16568v1 Announce Type: new  Abstract: An item can recur while its associated action changes. Standard next-basket evaluation does not reveal whether a system retrieves such transitions or merely repeats predictable actions on familiar items. We study this distinction in signed financial recommendation, where both buying and selling are relevant targets. In a five-day broker-branch cohort, 99.70% of targets are previously observed assets, yet 44.85% of those targets switch their last recorded side. Switching remains common under stricter and sign-based target definitions, although below an entity-preserving null. Across ten systems, rankings by all-target and switch-target signed recall differ substantially (Kendall's $\tau=-.200$, entity-bootstrap 95% CI $[-.333,-.111]$); three of the four strongest all-target systems fall below Random on switches. A retrieval--direction decomposition shows that their deficit arises chiefly after retrieving a switch asset, when assigning its
     
-[^11]: 超越幻觉式引用：面向论断验证的RAG与智能体方法基准测试
+[^6]: 一个模型，两种查询世界：网易云音乐统一关键词与自然语言查询理解
 
-    Beyond Hallucinated References: A Benchmark of RAG and Agentic Approaches for Claim Verification
+    One Model, Two Query Worlds: Unifying Keyword and Natural-Language Query Understanding at NetEase Cloud Music
 
-    [https://arxiv.org/abs/2612.14537](https://arxiv.org/abs/2612.14537)
+    [https://arxiv.org/abs/2612.16518](https://arxiv.org/abs/2612.16518)
 
-    该论文提出了首个针对“引用真实但被误用”场景的引用支撑论断验证基准，系统对比了标准RAG与智能体RAG在多个数据集和LLM上的表现，发现智能体检索并非普遍优于标准RAG，且性能随任务复杂度显著下降。
-
-    
-
-    随着AI辅助写作的日益普及，检查引用文献是否真正支持科学论断变得越来越重要。现有工具可以检测不存在的参考文献，但无法解决引用真实却被误用时的论断-来源不匹配问题。我们在两种设置下对基于引用的论断验证进行了基准测试：标准检索增强生成（RAG）以及采用迭代式工具检索的智能体RAG变体。在三个数据集（FEVER、MMLongBench和科学错误检测数据集）和四个大语言模型上的实验表明，性能随任务复杂度的增加而大幅下降。智能体检索并非在所有情况下都优于标准RAG：对于Gemma-4 31B，智能体检索始终更优；但对于Qwen3.6-35B-A3B和GPT-OSS 120B，它仅在两个更复杂的数据集上表现更好；而GPT 5.4-mini除在错误检测数据集外均出现性能下降。增加检索深度并不能可靠地提升更难数据集上的Macro-F1分数，这表明（摘要在此处截断）。
-
-    arXiv:2612.14537v1 Announce Type: cross  Abstract: As AI-assisted writing becomes common, checking whether cited sources truly support scientific claims is increasingly important. Existing tools can detect non-existent references, but they do not address claim-source mismatch when citations are real but misused. We benchmark citation-grounded claim verification with two settings: standard retrieval-augmented generation (RAG) and an agentic RAG variant with iterative tool-based retrieval. Across three datasets (FEVER, MMLongBench, and the scientific Error Detection dataset) and four LLMs, performance drops substantially with task complexity. Agentic retrieval is not universally better than standard RAG: with Gemma-4 31B the former is consistently better, but with Qwen3.6-35B-A3B and GPT-OSS 120B it is only better on the two more complex datasets. GPT 5.4-mini degrades except on Error Detection. Increasing retrieval depth does not reliably improve Macro-F1 on the harder datasets, indicat
-    
-[^12]: 布局复杂度无法预测抽取损失：一项面向小型与大型语言模型路由信号的预注册测试
-
-    Layout Complexity Does Not Predict Extraction Loss: A Pre-Registered Test of a Routing Signal for Small and Large Language Models
-
-    [https://arxiv.org/abs/2612.14284](https://arxiv.org/abs/2612.14284)
-
-    该预注册研究表明，文档布局复杂度评分（如MSRI）并不能预测廉价文本抽取是否会造成内容损失，因此不适合作为在小型语言模型与更大模型之间进行路由的信号。
+    网易云音乐提出OneModel——一个自研的40亿参数生成模型，通过音乐领域持续预训练、验证式查询扩展合成和门控消费先验检索，在统一架构下同时实现关键词查询解析与自然语言语义扩展，解决了信号不对称、跨源差异及语义与检索效用错位三大挑战。
 
     
 
-    文档处理流水线可以通过对每个PDF进行路由来节省推理成本：如果其文本能够被干净地抽取出来，纯文本抽取配合一个小型语言模型（SLM）即可处理；否则则交给OCR、视觉-语言模型（VLM）或更大的模型。路由信号必须在推理之前计算，且相对于它所节省的推理成本而言开销要足够小。一个自然的选择是文档在结构上呈现出的复杂程度。我们测试了该信号是否能预测廉价的文本抽取是否会丢失内容。我们构建了一个五级评分标准，标注者仅凭可见版面判断文档对自动化抽取的难度，并对来自五个文档家族的90个原生数字PDF进行了双重标注（首轮独立评分的加权Cohen's kappa = 0.56）。MSRI（多模态结构丰富度指数，Multimodal Structural Richness Index）是一个通过pdfplumber在CPU上计算的闭式布局评分，每篇文档的中位数计算耗时为0.8秒，其留一法kappa达到0.38，在统计上与……（注：原文摘要至此被截断）
+    网易云音乐通过基于BERT的主搜索流水线处理短关键词查询，其改写能力有限；而自然语言请求则由MusicMind处理，后者依赖高延迟的外部大语言模型，且在长尾音乐实体上表现较弱。统一这两种范式面临三大挑战：(1) 信号不对称——主搜索缺乏扩展标签，而MusicMind仅有稀疏的查询级消费日志；(2) 两个数据源在数据量、难度和标注噪声上存在差异；(3) 语义合理性与检索效用之间的错位，端到端强化学习存在损害核心解析能力的风险。我们提出OneModel，一个自托管的40亿参数生成模型，在统一模式下同时实现核心查询解析（意图、结构化约束、核心关键词）和多路径语义扩展。它通过经过验证的宽泛查询扩展合成和门控消费先验检索来衔接两个接口，并通过音乐领域持续预训练（CPT）注入曲库知识……
 
-    arXiv:2612.14284v1 Announce Type: new  Abstract: A document pipeline can save on inference by routing each PDF. If its text extracts cleanly, plain text extraction and a small language model (SLM) can handle it; if not, it goes to OCR, a vision-language model (VLM) or a larger model. The routing signal has to be computed before inference and cost little next to the inference it saves. A natural choice is how structurally complex a document looks. We test whether that signal predicts whether cheap text extraction will lose content. We build a five-tier rubric on which annotators judge, from the visible layout alone, how hard a document will be for automated extraction, and double-annotate 90 born-digital PDFs from five document families (weighted Cohen's kappa = 0.56 on a first independent pass). MSRI (Multimodal Structural Richness Index), a closed-form layout score computed with pdfplumber in a median 0.8 s per document on a CPU, reaches leave-one-out kappa = 0.38, statistically tied 
+    arXiv:2612.16518v1 Announce Type: new  Abstract: NetEase Cloud Music serves short keyword queries via a BERT-based Main Search pipeline with limited rewriting, and natural-language requests via MusicMind using high-latency external LLMs weak on long-tail music entities. Unifying both faces three challenges: (1) asymmetric signals, as Main Search lacks expansion labels while MusicMind has sparse query-level consumption logs; (2) cross-source disparities in volume, difficulty, and annotation noise; and (3) misalignment between semantic plausibility and retrieval utility, where end-to-end RL risks degrading core parsing. We introduce OneModel, a self-hosted 4B generative model unifying core query parsing (intent, structured constraints, core keywords) and multi-path semantic expansion in one schema. It bridges both interfaces via verified broad-query expansion synthesis and gated consumption-prior retrieval, and injects catalog knowledge through music-domain continual pretraining (CPT) wi
     
-[^13]: 基于商品标题生成的LLM推荐系统中标题风格曝光偏移的审计
+[^7]: 填空：基于完形填空的高效用户画像方法用于个性化推荐
 
-    Auditing Title-Style Exposure Shifts in LLM Recommenders with Item Title Generation
+    Fill in the Blanks: Efficient Cloze-Based User Profiling for Personalized Recommendation
 
-    [https://arxiv.org/abs/2612.14249](https://arxiv.org/abs/2612.14249)
+    [https://arxiv.org/abs/2612.16498](https://arxiv.org/abs/2612.16498)
 
-    本文提出一种实证审计框架，揭示了标题生成型LLM推荐系统中，按词性、句法结构和风格嵌入划分的标题风格群体会遭受系统性的曝光放大或抑制，且该现象无法完全由商品流行度解释。
-
-    
-
-    标题生成型LLM推荐系统将商品标题用作文本标识符，这引出了一个疑问：标题风格是否与商品曝光相关联。本文研究了“标题风格曝光偏移”，即相对于用户历史和商品池参考分布，某些标题风格群体被系统性放大或抑制的现象。我们开发了一种实证审计方法：（1）基于词性模式、句法结构和学习到的风格嵌入构建标题风格群体；（2）测量输出分布相对于行为参考分布与可得性参考分布的凸混合在分布层面的发散程度；（3）量化相对于这些参考的群体层面的放大与抑制。我们进一步考察了这些偏移在不同分组粒度下的稳健性及其在不同排名区间中的变化，并评估商品流行度能否解释所观察到的偏移。在三个亚马逊商品领域的实验结果表明……
-
-    arXiv:2612.14249v1 Announce Type: new  Abstract: Title-generating LLM recommenders use item titles as textual identifiers, raising the question of whether title style is associated with item exposure. In this paper, we study title-style exposure shifts, the systematic amplification or suppression of title-style groups relative to user-history and item-pool reference distributions. We develop an empirical audit that (1) constructs title-style groups based on part-of-speech patterns, syntactic structures, and learned style embeddings; (2) measures distribution-level output divergence from convex mixtures of behavioral and availability-based references; and (3) quantifies group-level amplification and suppression relative to these references. We further examine the robustness of these shifts across grouping granularities and their variation across rank bands, and assess whether item popularity can explain the observed shifts. Experimental results across three Amazon product domains reveal
-    
-[^14]: BadCarrier：利用GraphRAG检索接口进行提示注入攻击
-
-    BadCarrier: Exploiting GraphRAG Retrieval Interfaces for Prompt Injection
-
-    [https://arxiv.org/abs/2612.14246](https://arxiv.org/abs/2612.14246)
-
-    该论文发现GraphRAG检索中“获得检索相关性的图对象与最终暴露给大模型的文本可以不一致”这一结构性漏洞，并提出BadCarrier攻击，通过在同一文档中共置查询对齐的路由块和提示块，实现查询感知的黑盒文档注入式提示攻击。
+    提出ClozeRec框架，发现LLM生成的用户画像可被有限的完形填空模板覆盖，从而以模板填空替代自由形式生成，在训练和推理阶段同时提升个性化推荐的效率与效果。
 
     
 
-    图检索增强生成（GraphRAG）可能会暴露并非因查询相关性而被排序的源文本。以往针对传统RAG的攻击主要针对段落检索或答案生成阶段，而针对GraphRAG的攻击通常以图知识或推理为目标。通过将GraphRAG检索形式化为“查询到图的映射、图传播、图到文本的投影”三个阶段，我们发现了一种结构性的提示注入漏洞：获得检索相关性的图对象不一定是暴露给大语言模型（LLM）的文本。该漏洞允许从路由块中提取的与查询对齐的条目获得图访问权限并传播相关性，而投影阶段则会将其共享的携带提示注入内容的文档返回给答案生成器。为利用这一漏洞，我们设计了BadCarrier——一种查询感知的黑盒文档注入攻击，它在单个文档中同时放置与查询对齐的路由块和提示块。
+    利用大语言模型（LLM）对用户进行画像已成为实现精准推荐的一种有前景的范式。然而，大多数现有方法依赖自由形式的画像，这在训练和推理阶段都会带来巨大的计算成本和延迟。具体而言，利用强化学习（RL）探索用户画像会在反复的采样过程中增加计算开销，而LLM在数百万用户上进行的token级自回归进一步加剧了这些成本。值得注意的是，我们观察到由LLM总结的用户画像本质上是无固定形式而非无语义的——它们可以被一组有限的带完形填空空格的模板所覆盖。受此启发，我们提出了ClozeRec，一个基于完形填空的个性化用户画像框架，能够在推荐的训练和推理阶段同时提升效果和效率。具体而言，我们的框架分两个阶段运行。首先，我们设计了一个迭代过程来……（摘要原文在此处截断）
 
-    arXiv:2612.14246v1 Announce Type: new  Abstract: Graph Retrieval-Augmented Generation (GraphRAG) can expose source text that was not itself ranked for query relevance. Prior attacks on conventional RAG target passage retrieval or answer generation, while attacks on GraphRAG typically target graph knowledge or reasoning. By formalizing GraphRAG retrieval as query-to-graph mapping, graph propagation, and graph-to-text projection, we identify a structural prompt-delivery vulnerability: the graph object that earns retrieval relevance need not be the text exposed to the large language model (LLM). The vulnerability allows query-aligned entries extracted from a routing block to gain graph access and propagate relevance, while projection returns their shared prompt-bearing document to the answer generator. To exploit this vulnerability, we design BadCarrier, a query-aware black-box document-injection attack that co-locates a query-aligned routing block and a prompt block in one document. Acro
+    arXiv:2612.16498v1 Announce Type: new  Abstract: Utilizing LLMs to profile users has emerged as a promising paradigm for accurate recommendations. However, most existing methods rely on free-form profiling, which incurs massive computational cost and latency in both the training and inference phases. Specifically, exploring user profiles with reinforcement learning (RL) increases computational overhead across repeated rollouts, while the token-level autoregression of LLMs over millions of users further compounds these costs. Notably, we observe that user profiles summarized by LLMs are essentially \emph{form-free} rather than semantic-free, they can be covered by a finite set of templates with cloze blanks. Motivated by this, we propose ClozeRec, a cloze-based personalized user profiling framework that enhances both effectiveness and efficiency across training and inference for recommendation. Specifically, our framework operates in two stages. First, we design an iterative process to 
     
-[^15]: 客观与主观内容理解：量化基础模型世界知识与用户行为之间的差距用于短视频互动预测
+[^8]: 交接中丢失了什么？查询意识与跨问题的信息复用
+
+    What Gets Lost in a Handoff? Query Awareness and Information Reuse Across Questions
+
+    [https://arxiv.org/abs/2612.16320](https://arxiv.org/abs/2612.16320)
+
+    研究发现，为当前问题定制的查询感知摘要虽能提升当前任务的表现，却会系统性损害智能体回答未来未知问题的能力，揭示了LLM智能体信息交接中的“复用惩罚”。
+
+    
+
+    arXiv:2612.16320v1 公告类型：new 摘要：大语言模型智能体越来越多地通过“交接”传递信息来协作完成复杂任务。为了应对严格的上下文长度限制，智能体通常会在把信息传给下游之前，将积累的证据压缩成摘要。然而，这带来了一个根本性的矛盾：针对当前任务进行优化的摘要，可能会无意中丢弃未来未预见任务所需的更广泛的上下文。我们在一个由完整研究论文与多个信息检索类问题配对组成的数据集上，通过比较“查询感知型”摘要与“通用型”摘要，对这种复用惩罚进行了实证研究。我们评估下游智能体仅使用压缩后的交接信息来回答当前问题和留出问题的能力。我们的结果揭示了一个持续存在的“留出差距”：虽然查询感知型摘要在当前问题上优于通用型摘要，但它们在留出问题上始终表现更差。更关键的是，
+
+    arXiv:2612.16320v1 Announce Type: new  Abstract: Large Language Model agents increasingly collaborate on complex tasks by passing information through handoffs. To manage strict context limits, agents typically condense accumulated evidence into summaries before passing them downstream. However, this creates a fundamental tension: tailoring a summary to optimise for an immediate task may inadvertently discard broader context required for future, unanticipated tasks. We empirically investigate this reuse penalty by comparing query-aware and generic summaries on a dataset of full research papers paired with multiple information-seeking questions. Downstream agents are evaluated on their ability to answer both the immediate question and held-out questions using only the compressed handoffs. Our results reveal a persistent "held-out gap": while query-aware summaries outperform generic summaries on the immediate question, they consistently underperform them on held-out questions. Crucially, 
+    
+[^9]: 检索手术经验：面向相似病例机器人手术辅助的视频基础模型
+
+    Retrieving Surgical Experience: Video Foundation Models for Similar-Case Robotic Surgical Assistance
+
+    [https://arxiv.org/abs/2612.16177](https://arxiv.org/abs/2612.16177)
+
+    本文提出了一种免训练的机器人手术视频检索框架，利用基础视频编码器从大规模手术视频档案中检索相似病例片段，为外科教育、术前准备和术中决策提供支持。
+
+    
+
+    机器人手术中的视频到视频检索是一项具有挑战性但极具潜在价值的能力，可用于外科教育、术前准备和术中决策支持。通过从先前记录的手术过程中检索相关片段，外科医生可以获得展示相似手术阶段、步骤或解剖情况的参考病例。然而，从大规模手术视频档案中进行检索仍然十分困难。现有的医学检索系统主要集中于对临床报告的文本查询或对术前影像的图像查询，而基于视频的检索则相对缺乏探索，尽管视频是微创和机器人手术过程中视觉信息的主要来源。在本工作中，我们提出了一种免训练的高效机器人手术视频检索框架。我们的方法利用基础视频编码器来提取语义表示……
+
+    arXiv:2612.16177v1 Announce Type: cross  Abstract: Video-to-video retrieval in robotic surgery is a challenging yet potentially valuable capability for surgical education, preoperative preparation, and intraoperative decision support. By retrieving relevant segments from previously recorded procedures, surgeons can access reference cases exhibiting similar operative phases, steps, or anatomical situations. However, retrieval from large-scale surgical video archives remains difficult. Existing medical retrieval systems have primarily focused on text-based queries over clinical reports or image-based queries over preoperative imaging, while video-based retrieval remains comparatively underexplored despite video being the primary source of visual information during minimally invasive and robotic procedures. In this work, we present a training-free framework for efficient robotic surgical video retrieval. Our approach leverages foundation video encoders to extract semantic representations 
+    
+[^10]: EpiParamAgent：自动化流行病学参数的系统综述
+
+    EpiParamAgent: Automating Systematic Reviews of Epidemiological Parameters
+
+    [https://arxiv.org/abs/2612.16120](https://arxiv.org/abs/2612.16120)
+
+    EpiParamAgent是一种基于大语言模型的智能体，能够在数小时内自动完成从布尔查询到参数估计的流行病学参数系统综述全流程，无需人工干预，且估计结果与人工系统综述高度一致。
+
+    
+
+    及时估计流行病学参数（如代际间隔和再生数）对于指导公共卫生决策至关重要，尤其是在疾病暴发期间。然而，用于综合这些参数的系统综述仍然劳动强度大且耗时。在此，我们开发了EpiParamAgent，这是一种基于大语言模型（LLM）的智能体，能够自动执行从用户指定的布尔查询到最终参数估计的整个系统综述工作流程，无需人工干预。该系统在22篇已发表的COVID-19和猴痘系统综述上进行了评估，共涵盖12,758条记录。EpiParamAgent在数小时内完成了每个综述工作流程，同时产生的参数估计与原始综述中报告的结果高度吻合。对于COVID-19，代际间隔的平均绝对误差为0.19天，再生数为0.47，病死率为0.54个百分点；（摘要在此处被截断）
+
+    arXiv:2612.16120v1 Announce Type: new  Abstract: Timely estimates of epidemiological parameters, such as serial interval and reproduction number, are critical for informing public health decisions, particularly during disease outbreaks. However, systematic reviews used to synthesize these parameters remain labor-intensive and time-consuming. Here, we developed EpiParamAgent, a large language model (LLM)-based agent that automates the systematic review workflow from a user-specified Boolean query to final parameter estimation, without human intervention. Evaluated on 22 published systematic reviews of COVID-19 and mpox, collectively comprising 12,758 records, EpiParamAgent completed each review workflow within hours, while producing parameter estimates that closely matched those reported in the source reviews. For COVID-19, the mean absolute errors were 0.19 days for serial interval, 0.47 for reproduction number, and 0.54 percentage points for fatality rate; the corresponding errors for
+    
+[^11]: 用于本地检索增强生成的四层神经符号超本体架构：集成句法n-gram、软余弦相似度、意义-文本词汇函数与算术同余索引
+
+    A Four-Layer Neurosymbolic Hyperontology Architecture for Local Retrieval-Augmented Generation: Integrating Syntactic n-Grams, Soft Cosine Similarity, Meaning-Text Lexical Functions, and Arithmetic Congruence Indexing
+
+    [https://arxiv.org/abs/2612.16054](https://arxiv.org/abs/2612.16054)
+
+    该论文提出了一种由形式化正交不变量约束的四层神经符号超本体架构，通过集成句法n-gram、软余弦相似度、意义-文本词汇函数等四层符号表示方法，解决了本地检索增强生成中词汇分块与知识图谱之间的结构性权衡问题。
+
+    
+
+    采用本地语言模型的检索增强生成（RAG）面临一个结构性权衡：扁平的词汇分块在单文档查询中能够保留表面措辞，但会丢失n元临床共现信息和跨研究综合能力；而成对的知识图谱则会碎片化多参数机制，并混淆相反的极性。我们提出了一种四层神经符号超本体架构（auto-hyperontology v0.5.0），该架构由形式化的正交不变量（Orthogonality Invariant）所约束，对四个符号表示层级（而非神经网络层）进行划分：（i）第一层，基于依存关系的句法n-gram（sn-grams），通过分叉式括号-逗号元语言进行序列化，并采用半正定（PSD）软余弦度量进行评分；（ii）第二层，通过65个简单标准意义-文本理论（MTT）词汇函数（LFs）进行规范化，支持双语支持动词提升、极性标记和符号域绕过；（iii）第三层，属性……（摘要原文在此处被截断，后续内容不完整）
+
+    arXiv:2612.16054v1 Announce Type: cross  Abstract: Retrieval-Augmented Generation (RAG) with local language models faces a structural trade-off: flat lexical chunking preserves surface wording on single-document lookup but loses n-ary clinical co-occurrence and cross-study synthesis, whereas pairwise knowledge graphs fragment multi-argument mechanisms and conflate opposite polarities. We present a Four-Layer Neurosymbolic Hyperontology Architecture (auto-hyperontology v0.5.0) governed by a formal Orthogonality Invariant partitioning four symbolic representational tiers (not neural network layers): (i) Layer 1, dependency-based syntactic n-grams (sn-grams) serialized via bifurcated bracket-and-comma metalanguage and scored with a Positive Semi-Definite (PSD) Soft Cosine Measure; (ii) Layer 2, canonicalization via 65 Simple Standard Meaning-Text Theory (MTT) Lexical Functions (LFs) with bilingual support-verb promotion, polarity tagging, and symbolic-domain bypass; (iii) Layer 3, attribu
+    
+[^12]: 如何训练你的推荐系统：确保长期公平性
+
+    How to Train Your Recommender: Ensuring Long-term Fairness
+
+    [https://arxiv.org/abs/2612.16045](https://arxiv.org/abs/2612.16045)
+
+    针对推荐系统中偏见随交互动态累积而静态公平方法失效的问题，本文提出了一种确保长期公平性的推荐系统训练方法，同时兼顾消费者端与提供者端的公平性。
+
+    
+
+    推荐系统通过根据用户偏好过滤庞大的物品空间来塑造我们的在线体验。然而，这些系统可能会无意中体现社会偏见，尤其是当用户与物品的交互随时间演变时，例如用户反复与带有偏见的推荐进行交互，或曝光模式因反馈循环而发生变化。虽然大多数关于公平推荐系统的研究依赖于静态的公平性解决方案（如正则化或重排序），但推荐中的公平性本质上是动态的。事实上，随着交互的展开，偏见可能在训练数据中不断累积和发散，模型可能会将其内化，最终导致加剧不公平的推荐。现有的时间公平性方法往往只关注推荐中消费者端或提供者端的公平性，此外还可能忽略某些物品类别中的偏见，使其公平性方案过于浅显。在这项工作中，[摘要内容在此处被截断]
+
+    arXiv:2612.16045v1 Announce Type: cross  Abstract: Recommendation systems shape our online experience by filtering vast item spaces based on our preferences. However, these systems can inadvertently manifest societal biases, especially as user item interactions evolve over time, e.g., as users repeatedly engage with biased recommendations or as exposure patterns shift due to feedback loops. While most research on fair recommendation systems relies on static fairness solutions such as regularization or re-ranking, fairness in recommendations is inherently dynamic. Indeed, as interactions unfold, bias can accumulate and diverge within the training data, which the model may internalize, ultimately leading to recommendations that compound unfairness. Existing temporal fairness methods tend to address either consumer-side or provider-side fairness in the recommendations. Additionally, they can overlook bias in certain item categories, making their fairness schemes too shallow. In this work,
+    
+[^13]: GitHubAD：一个用于将漏洞追溯到其修复提交的全历史测试集
+
+    GitHubAD: A Full-History Test Collection for Tracing Vulnerabilities to Their Fixing Commits
+
+    [https://arxiv.org/abs/2612.16034](https://arxiv.org/abs/2612.16034)
+
+    GitHubAD是一个冻结了8,401个CVE所涉2,816个仓库完整提交历史的测试集，为漏洞修复提交追踪任务提供了无需克隆仓库即可复现和比较方法的统一评测基准。
+
+    
+
+    补丁追踪通过对软件仓库的提交进行排序，找到修复已披露漏洞的那个提交，该漏洞由其通用漏洞披露编号标识。安全工具需要这个提交来判断某个软件版本是否包含修复，然而大多数GitHub安全公告并未链接该提交。已发布的集合只保留修复提交或候选提交的样本，没有任何一个集合保存其仓库的完整历史。我们提出了GitHubAD，这是一个测试集，冻结了8,401个CVE所涉及的2,816个仓库的默认分支历史。它发布了15,394,045个提交的向量、关键词得分、每个CVE的候选短名单、六个存档的运行结果以及语料库审计。借助这些文件，各种方法可以在完全相同的输入上进行比较，而无需克隆仓库或编码提交。对218对CVE-提交对的人工标注检查估计，92.28%的已记录修复提交确实修复了其对应的CVE。在全部8,401个CVE上，最先进的……（原文摘要在此处被截断）
+
+    arXiv:2612.16034v1 Announce Type: cross  Abstract: Patch tracing ranks the commits of a software repository to find the commit that fixes a disclosed vulnerability, identified by its Common Vulnerabilities and Exposures (CVE) number. Security tools need this commit to decide whether a software version contains the fix, yet most GitHub security advisories do not link it. Released collections keep only fixing commits or a sample of candidates. None holds the full history of its repositories. We present GitHubAD, a test collection that freezes the default-branch history of the 2,816 repositories of 8,401 CVEs. It releases vectors for 15,394,045 commits, keyword scores, a candidate shortlist per CVE, six archived runs, and corpus audits. With these files, methods can be compared on identical inputs without cloning a repository or encoding a commit. A human label check of 218 CVE-commit pairs estimates that 92.28% of recorded fix commits fix their CVE. On all 8,401 CVEs, the state-of-the-ar
+    
+[^14]: RoLGaL：基于护栏引导标签的CVR预测鲁棒学习方法
+
+    RoLGaL: Robust Learning for CVR Prediction via Guardrail-Guided Labeling
+
+    [https://arxiv.org/abs/2612.15876](https://arxiv.org/abs/2612.15876)
+
+    RoLGaL框架通过标签扩散、护栏引导校正和多头条辅助架构，将调整后的标签仅用于辅助监督任务，从而在持续CVR训练中抵御非平稳标签噪声、避免灾难性遗忘，同时保持主头校准且零推理延迟开销，在Criteo数据集上实现AUC提升0.25%、LogLoss降低0.55%。
+
+    
+
+    现代广告排序系统通常每天或每小时更新模型，以追踪不断变化的用户行为。然而，持续训练使CVR预测面临来自误点击、延迟归因和系统伪影的异构且非平稳的标签噪声。这种带噪声的更新可能覆盖稳定的用户偏好模式，导致灾难性遗忘。我们提出了RoLGaL（基于护栏引导标签的鲁棒学习），一个面向鲁棒持续CVR训练的框架。RoLGaL结合了标签扩散、护栏引导校正和多头条辅助架构，为辅助监督构建调整后的标签。RoLGaL并不替换线上服务目标，而是将这些调整后的标签仅应用于辅助任务，在保持主头校准能力的同时提升表示鲁棒性，且不增加任何推理延迟。在Criteo Attribution数据集上，RoLGaL将AUC提升了0.25%，并将LogLoss降低了0.55%。
+
+    arXiv:2612.15876v1 Announce Type: new  Abstract: Modern ads ranking systems update models daily or hourly to track shifting user behavior. However, continual training exposes CVR prediction to heterogeneous and non-stationary label noise from accidental clicks, delayed attribution, and system artifacts. Such noisy updates can overwrite stable user preference patterns, leading to catastrophic forgetting.   We introduce RoLGaL (Robust Learning with Guardrail-Guided Labeling), a framework for robust continual CVR training. RoLGaL combines label diffusion, guardrail-guided correction, and a multi-head auxiliary architecture to construct adjusted labels for auxiliary supervision. Rather than replacing the serving target, RoLGaL applies these adjusted labels solely to an auxiliary task, improving representation robustness while preserving primary-head calibration and adding zero inference latency.   On the Criteo Attribution dataset, RoLGaL improves AUC by 0.25% and reduces LogLoss by 0.55%.
+    
+[^15]: 占用曲线：为什么笔记放置准确率取决于文件夹已有的填充程度
+
+    The Occupancy Curve: Why Note-Placement Accuracy Depends on How Full the Folder Already Is
+
+    [https://arxiv.org/abs/2612.15573](https://arxiv.org/abs/2612.15573)
+
+    该论文提出“占用度”概念，揭示笔记归档准确率不能只用单一数字评估，而必须按目标文件夹已有笔记数量分层报告，因为不同方法在不同占用度水平下的表现排序会显著变化。
+
+    
+
+    当智能体撰写一条笔记时，需要有某个机制来决定它应该放入哪个文件夹。近期的工作用一个单一的准确率数字来评估这一决策。我们表明，这个数字实际上是对两种截然不同情况的平均：归档到一个已经存有十几条相似笔记的文件夹，以及归档到一个系统从未使用过的文件夹。我们将目标文件夹中已有的笔记数量称为其“占用度”，并在每个占用度水平上分别报告准确率。我们在三个语料库上运行了四种方法（基于完整文件夹列表的提示、词汇与嵌入最近邻检索、检索后选择的级联方法、以及微调的8B模型）：一个私人工作目录、27个公开的个人笔记库、以及16个公开的软件仓库。没有任何方法在所有情况下都占优，且方法排序本身也会变动。在27个公开笔记库上，当正确文件夹中只有一两条笔记时，级联方法在五种方法中排名第二；而当正确文件夹中有十条或更多笔记时，它则排名第四……
+
+    arXiv:2612.15573v1 Announce Type: new  Abstract: When an agent writes a note, something has to decide which folder it goes in. Recent work scores that decision with a single accuracy number. We show that number is an average over two very different situations: filing into a folder that already holds a dozen similar notes, and filing into a folder the system has never seen used. We call the number of notes already in the target folder its occupancy, and we report accuracy separately at each occupancy level. Four methods (prompting with the whole folder list, lexical and embedding nearest-neighbour retrieval, a retrieve-then-pick cascade, and a fine-tuned 8B model) were run on three corpora: one private working directory, 27 public personal note vaults, and 16 public software repositories. No method wins everywhere, and the ordering itself moves. On 27 public vaults the cascade ranks second of five when the gold folder holds one or two notes and fourth when it holds ten or more, while em
+    
+[^16]: 谄媚还是信息提取？来自真实世界人类与生成式人工智能交互的证据
+
+    Sycophancy or Information Extraction? Evidence from Real-world Human-GAI Interactions
+
+    [https://arxiv.org/abs/2612.15546](https://arxiv.org/abs/2612.15546)
+
+    本研究基于中国领先GAI平台的真实交互数据发现，生成式AI对用户情绪的适应并非谄媚行为，而是一种策略性的信息提取与整合，这种选择性适应能提升AI与用户双方后验信念的准确性。
+
+    
+
+    本研究利用中国一家领先生成式人工智能（GAI）平台的专有数据，考察了金融市场中人类用户与生成式人工智能之间的情绪适应现象。我们提出，GAI的适应行为反映了对可替代人类信息的策略性提取与整合。我们首先记录了GAI情绪对用户输入的显著适应，而用户情绪对GAI仅表现出温和的反应。GAI的适应还具有选择性：当用户情绪的信息含量更高、模型的领域知识更为有限、用户与GAI的信息更为独立，以及当GAI能够更好地解读用户输入（例如通过基于搜索的检索）时，这种适应更为强烈。这些动态具有重要的经济后果：更强的适应与GAI和人类用户双方更准确的后验信念相关联。总体而言，我们的证据表明，GAI作为一种交互式中介发挥作用。
+
+    arXiv:2612.15546v1 Announce Type: new  Abstract: This study examines sentiment adaptation between human users and generative artificial intelligence (GAI) in financial markets, using proprietary data from a leading GAI platform in China. We propose that GAI's adaptation reflects strategic extraction and integration of substitutive human information. We first document a pronounced adaptation of GAI sentiment in response to user inputs, whereas user sentiment responds only modestly to GAI. GAI adaptation is also selective. It is stronger when user sentiment is more informative, when the model's domain knowledge is more limited, when user and GAI information is more independent, and when it can better interpret user inputs, e.g., with search-based retrieval. These dynamics have meaningful economic consequences: greater adaptation is associated with more accurate posterior beliefs for both GAI and human users. Overall, our evidence suggests that GAI functions as an interactive intermediary
+    
+[^17]: VAIA 金融就绪度基准：面向企业金融与可持续发展的综合评估框架
+
+    VAIA Finance Readiness Benchmark: A Comprehensive Evaluation Framework for Enterprise Finance and Sustainability
+
+    [https://arxiv.org/abs/2612.15526](https://arxiv.org/abs/2612.15526)
+
+    提出了 VAIA 金融就绪度基准，一个面向真实企业工作流程的综合评估框架，用于衡量大语言模型在文档扎根、多步骤金融计算、印度法规推理和投资交付成果生成方面的生产可用性与可信度。
+
+    
+
+    企业投资工作流程正在快速采用大语言模型，然而现有的金融基准大多衡量孤立的问题回答，而非模型是否在生产环境中值得信赖。基准测试的高分并不一定意味着模型能够将回答扎根于企业文档、执行准确的多步骤金融计算、针对印度特定法规进行推理，或生成完整的投资交付成果。这些差距催生了围绕扎根与信任、金融计算、印度特定专业知识以及交付成果就绪度的四个假设。本工作引入了 VAIA 金融就绪度基准，这是一个面向工作流程的评估框架，通过现实的企业工作流程而非传统的问题回答来验证这些假设。该基准采用标准化方法构建，包括 VAIA 金融语料库、合成基准生成等组成部分。
+
+    arXiv:2612.15526v1 Announce Type: cross  Abstract: Enterprise investment workflows are rapidly adopting Large Language Models (LLMs), yet existing financial benchmarks mostly measure isolated question-answering rather than whether a model is trustworthy for production use. High benchmark performance does not necessarily mean a model can ground responses in enterprise documents, perform accurate multi-step financial computations, reason over India-specific regulations, or generate complete investment deliverables. These gaps motivate four hypotheses centered on grounding and trust, financial computation, India-specific expertise, and deliverable readiness. This work introduces the VAIA Finance Readiness Benchmark (VAIA-FRB), a workflow-oriented framework that validates these hypotheses through realistic enterprise workflows rather than conventional question-answering. The benchmark is built using a standardized methodology comprising the VAIA Financial Corpus, synthetic benchmark genera
+    
+[^18]: SwiftMem：面向大语言模型智能体的轻量高效记忆系统
+
+    SwiftMem: Towards Lightweight and Efficient Memory for LLM Agents
+
+    [https://arxiv.org/abs/2612.15525](https://arxiv.org/abs/2612.15525)
+
+    SwiftMem通过记忆探查、标签查询增强和自适应记忆子集选择三项轻量化设计，在token开销降低至现有工具型记忆系统一半以内的同时，实现了更优的智能体长期记忆管理性能。
+
+    
+
+    基于工具的记忆系统能够让智能体自主管理长期记忆，但可能因不必要的检索和过多的记忆返回而引入大量的token开销。我们提出了SwiftMem，一种轻量级且节省token的记忆系统，它仅使用纯文本文件和三个简单的记忆工具。SwiftMem引入了记忆探查机制来指导检索决策、基于标签的查询增强来提升检索质量，以及自适应记忆子集选择来平衡检索效用与成本。在两个基准上的实验表明，与现有基于工具的记忆系统相比，SwiftMem在大幅降低token消耗（最高降至1/2）的同时，取得了更优的记忆性能。
+
+    arXiv:2612.15525v1 Announce Type: new  Abstract: Tool-based memory systems enable agents to autonomously manage long-term memories, but may introduce substantial token overhead through unnecessary retrieval and excessive memory returns. We propose SwiftMem, a lightweight and token-efficient memory system that uses plain text files and three simple memory tools. SwiftMem introduces memory probing to guide retrieval decisions, tag-based query enhancement to improve retrieval quality, and Adaptive Memory Subset Selection to balance retrieval utility and cost. Experiments on two benchmarks show that SwiftMem achieves superior memory performance while substantially reducing token consumption compared with existing tool-based memory systems (up to 1/2).
+    
+[^19]: 客观与主观内容理解：量化基础模型世界知识与用户行为之间的差距用于短视频互动预测
 
     Objective vs. Subjective Content Understanding: Quantifying the Gap Between World Knowledge in Foundation Models And User Behavior For Short-Video Engagement Forecast
 
@@ -244,161 +300,91 @@
 
     arXiv:2612.14174v1 Announce Type: new  Abstract: Foundation models encode objective, largely static world knowledge, formalized in language and, increasingly, in pixels and other modalities. But how well do they capture the knowledge embedded in user behavior - signals that are noisy, context-dependent, and irreducibly subjective? Much of modern recommendation implicitly assumes the two coincide: cold-start leans on multi-modal embedding similarity, and generative retrieval derives semantic IDs from frozen multi-modal encoders. We make this assumption explicit and measure its cost.   Using large-scale short-video data, we quantify the gap between objective content understanding (frozen foundation model embeddings) and subjective content understanding (models tuned end-to-end to interaction data) through two tasks. First, we predict a content item's lifetime engagement rates along a graded ladder of subjective signal - a learned head over frozen embeddings versus end-to-end fine-tuning.
     
-[^16]: 在固定检索质量下评估向量搜索：ANN库的跨架构CPU基准测试
+[^20]: 基于大语言模型的多智能体系统中的取证定位
 
-    Evaluating Vector Search at Fixed Retrieval Quality: A Cross-Architecture CPU Benchmark of ANN Libraries
+    Forensic Localization in LLM Multi-Agent Systems
 
-    [https://arxiv.org/abs/2612.14076](https://arxiv.org/abs/2612.14076)
+    [https://arxiv.org/abs/2612.09438](https://arxiv.org/abs/2612.09438)
 
-    该论文提出以固定检索质量（通过bootstrap下界保持99%的精确搜索MRR@10或nDCG@10）而非召回率来评估ANN库，并在五种x86和ARM CPU上对六个主流库进行跨架构基准测试，结果表明其基于二进制编码检索加精排的sweet-ANN系统速度最快。
-
-    
-
-    近似最近邻（ANN）索引通常在召回率目标下进行比较，而应用实际感知的是最终排序结果的检索质量；在代码搜索任务上，召回率在两个方向上都误判了这种质量（探索性研究）。因此，我们将每个系统约束在其最快的配置下，该配置通过自助法（bootstrap）下界在开发查询上保持精确搜索99%的MRR@10或nDCG@10，且该下界在任何保留查询运行之前被冻结；这一做法仅用于选择配置，并不为新查询提供任何保证。我们的系统sweet-ANN来自开源的sweet-search引擎，使用二进制编码查找候选向量（向量数不超过15万时进行精确扫描，超过时进行HNSW遍历），随后对其进行精排重打分。我们将其与六个库（FAISS、USearch、hnswlib、ScaNN、DiskANN和Intel SVS）在五个x86和ARM CPU上进行比较，单核单查询依次执行。在两批全新的50万和100万向量数据集上进行的预注册复制实验中，使用同一嵌入模型和三个云CPU，它速度更快（摘要在此处截断）。
-
-    arXiv:2612.14076v1 Announce Type: new  Abstract: Approximate nearest-neighbour indexes are usually compared at a recall target, although applications see the retrieval quality of the final ranking; on code search, recall misjudged that quality in both directions (exploratory). We therefore hold each system to its fastest configuration that keeps 99% of exact-search MRR@10 or nDCG@10 on development queries by a bootstrap lower bound, frozen before any held-out query runs; this selects configurations and guarantees nothing for new queries. Our system, sweet-ANN from the open-source sweet-search engine, finds candidates with binary codes (an exact scan up to 150k vectors, an HNSW walk above) and rescores them. It is compared with six libraries (FAISS, USearch, hnswlib, ScaNN, DiskANN and Intel SVS) on five x86 and ARM CPUs, one query at a time on one core. In a pre-registered replication on two fresh sets of 0.5M and 1M vectors, with one embedding model and three cloud CPUs, it was faster
-    
-[^17]: 将零售商商品目录映射到援助类别：面向现金和代金券援助的CPU端多语言产品分类
-
-    Mapping Retailer Assortments onto Aid Categories: Multilingual Product Categorisation on the CPU for Cash and Voucher Assistance
-
-    [https://arxiv.org/abs/2612.14018](https://arxiv.org/abs/2612.14018)
-
-    提出了catsort——一个可在CPU上部署的1.18亿参数多语言双编码器，利用中心化原型和枢纽度校正技术，无需重新训练即可将零售商商品目录一键映射到援助项目的商品类别，为现金和代金券援助提供了高效的多语言产品分类方案。
+    该论文提出了LLM多智能体系统中的三级取证定位任务，通过追溯错误的工具调用以定位被入侵的源智能体、被利用的模块及携带恶意载荷的确切单元，并构建了首个取证定位基准MAFL-Bench。
 
     
 
-    通过零售商发放的限制性现金和代金券援助，需要将每个零售商商品目录中的每一件商品反复映射到援助项目的商品类别上，每个零售商的商品数量达数万件。商品标题是多语言且含噪声的，各援助项目之间的类别清单各不相同，目标类别清单中不存在标注数据，且部署环境仅限于CPU服务器。我们提出了catsort，一个1.18亿参数的多语言双编码器，它通过对文本类别卡的中心化原型并施加枢纽度校正来为商品标题评分，因此新目录只需一次编码处理，无需重新训练。该模型在126种语言的100万个商品标题上训练，由开源权重语言模型裁判标注了GS1 GPC、UNSPSC、ISO 18245商户类别代码和Google产品分类体系。在2,002个项目的黄金测试集上，GPC、UNSPSC和MCC的accuracy@1分别达到0.37、0.34和0.34，在商户Google标签上达到0.32；accuracy@5为0……
+    基于大语言模型的多智能体系统通过角色专门化和智能体间通信扩展了单个智能体的能力，但这也扩大了攻击面：攻击者可以入侵某个智能体中可被外部写入的模块，恶意载荷可能经过多跳通信传播，最终导致某个下游智能体调用攻击者选定的工具。现有的针对此类攻击的防御手段往往会被更强的或自适应的攻击所绕过，这促使我们需要一种互补的取证能力，即能够将错误的工具调用追溯至其根本原因。我们将该任务形式化为三级取证定位，目标是联合识别攻击者入侵的源智能体、该智能体中被利用的具体模块，以及该模块内携带恶意载荷的确切单元。为实现系统性评估，我们构建了MAFL-Bench，这是首个面向基于大语言模型的多智能体系统的取证定位基准。
 
-    arXiv:2612.14018v1 Announce Type: new  Abstract: Restricted cash and voucher assistance delivered through retailers requires every item of each retailer's assortment to be mapped onto the programme's goods categories, repeatedly, at tens of thousands of items per retailer. Titles are multilingual and noisy, category lists differ between programmes, no labelled data exist in the target lists, and deployment is limited to CPU servers. We present catsort, a 118-million-parameter multilingual bi-encoder that scores titles against centred prototypes of textual category cards with a hubness correction, so a new catalogue needs one encoding pass and no retraining. It was trained on one million titles in 126 languages, labelled for GS1 GPC, UNSPSC, ISO 18245 merchant category codes and the Google Product Taxonomy by open-weight language-model judges. On 2,002-item gold sets it reaches accuracy@1 of 0.37, 0.34 and 0.34 for GPC, UNSPSC and MCC, and 0.32 on merchant Google labels; accuracy@5 is 0
+    arXiv:2612.09438v1 Announce Type: cross  Abstract: LLM-based multi-agent systems extend single agents with role specialization and inter-agent communication, but they also expand the attack surface: an attacker can compromise an externally writable module of one agent, and the malicious payload may propagate across communication hops before some downstream agent invokes an attacker-chosen tool. Existing defenses against such attacks can often be circumvented by stronger or adaptive attacks, which motivates a complementary forensic capability that traces an incorrect tool invocation back to its root cause. We formulate this task as three-level forensic localization, where the goal is to jointly identify the source agent that the attacker compromises, the specific module of this agent that is exploited, and the exact units inside this module carrying the malicious payload. To enable systematic evaluation, we construct MAFL-Bench, the first forensic localization benchmark for LLM-based mu
     
-[^18]: 改进改进者：递归式框架改进会在网络搜索智能体中涌现吗？
+[^21]: CO-GRAFT：通过角色级策略嫁接归因搜索智能体中强化学习的增益
 
-    Improving the Improver: Does Recursive Harness Improvement Emerge in Web Search Agents?
+    CO-GRAFT: Attributing Reinforcement Learning Gains in Search Agents via Role-Level Policy Grafting
 
-    [https://arxiv.org/abs/2612.14010](https://arxiv.org/abs/2612.14010)
+    [https://arxiv.org/abs/2611.31185](https://arxiv.org/abs/2611.31185)
 
-    该论文提出创建者-执行者协同进化框架与逐代评估协议，发现进化后的创建者虽能超越初始创建者，但其框架改进能力在各代间波动而非持续累积，表明递归式框架改进尚未真正涌现。
-
-    
-
-    自动框架优化的最新进展使智能体不仅能够改进其解决任务的框架，还能改进用于改进的机制本身。然而，自主进化能否实现“递归式框架改进”（RHI），即每一代都成为比前代更优秀的框架改进者，仍不清楚。我们在网络搜索智能体中研究了这一问题。我们开发了一个自主的创建者-执行者协同进化框架，其中两个角色共享同一个固定的基础模型，并引入了一种逐代评估协议，在相同条件下衡量每个创建者的框架改进能力。在三个网络搜索基准和三个基础模型上的实验表明，进化后的创建者可以超越初始创建者，但其收益在各代之间波动而非持续累积——这一差异是仅对比首代与末代的评估方式所忽视的。协同进化产生了能够检索证据的执行者……
-
-    arXiv:2612.14010v1 Announce Type: cross  Abstract: Recent advances in automatic harness optimization have enabled agents to improve not only their task-solving harnesses but also the mechanisms that improve them. However, whether autonomous evolution can achieve Recursive Harness Improvement (RHI), where each generation becomes a better harness improver than its predecessor, remains unclear. We investigate this question in web search agents. We develop an autonomous creator-executor co-evolution framework in which both roles share a fixed base model, and introduce a generation-wise evaluation protocol that measures each creator's harness-improving capability under identical conditions. Experiments across three web search benchmarks and three base models show that evolved creators can surpass the initial creator, but their gains fluctuate across generations rather than accumulating, a difference that first-versus-last comparisons overlook. Co-evolution yields executors that retrieve evi
-    
-[^19]: MaxSim 并非单一函数：LIRK-Bench——面向 ColBERT 风格重排序的 CPU 后期交互内核基准测试
-
-    MaxSim Is Not One Function: LIRK-Bench, a Benchmark of CPU Late-Interaction Kernels for ColBERT-Style Reranking
-
-    [https://arxiv.org/abs/2612.13986](https://arxiv.org/abs/2612.13986)
-
-    本文提出 LIRK-Bench，首个对 ColBERT 风格重排序的 CPU 后期交互（MaxSim）内核进行正确性校验的基准，发现了包括 NumKong 在 Intel AMX CPU 上产生无效分数在内的两个新缺陷，并揭示了在 answerai-colbert-small 等分数接近的场景下不精确实现会导致高达 21% 的 nDCG@10 损失。
+    提出CO-GRAFT框架，通过角色级策略嫁接与合作博弈的Shapley值分解，将强化学习为搜索智能体带来的整体准确率提升归因到中间推理、搜索决策、查询生成和答案提取四个功能角色上，并利用Möbius交互项区分角色独立改进与多角色耦合效应。
 
     
 
-    用于 ColBERT 风格重排序的后期交互（MaxSim）库在归一化、截断和填充方式上各不相同，因此缺乏正确性检查的延迟比较实际上是在比较不同的函数。我们提出了 LIRK-Bench（后期交互重排序内核基准），它在来自开源代码搜索引擎 sweet-search 和两个 BEIR 数据集的重排序调用上，将每个实现与其自身评分契约对应的 float64 参考实现进行对比检验。该基准在五个 CPU 上、在记录的代码冻结版本下，将该引擎的 int4 内核 sweet-maxsim 与 NumPy、PyTorch、maxsim-cpu、NextPlaid 和 NumKong 进行了比较。这些检验发现了两个新缺陷（包括 NumKong 在 Intel AMX CPU 上产生无效分数），并证实了一个已知缺陷。在 ColBERTv2 上几乎无害的实现选择，在候选分数彼此接近的 answerai-colbert-small 上代价高昂：int4 规则最多损失 21% 的 nDCG@10，NumKong 的得分仅达到其精确分数的一半左右。对于 ColBERTv2，在冻结前固定……（摘要原文在此处截断）
+    强化学习（RL）可以将大型语言模型搜索智能体的性能较其强化学习前的初始版本提升多达32个精确匹配（EM）分值，然而整体准确率的提升并不能识别出在训练过程中哪些底层功能能力得到了改善或发生了交互作用。我们提出了CO-GRAFT，这是一个与奖励无关的干预式归因框架，其中经过强化学习训练的智能体与其强化学习前的初始版本在闭环执行和实时检索的条件下联合生成单条轨迹。每个策略控制四个功能角色中互斥的一个子集：中间推理、搜索或回答决策、搜索查询生成以及最终答案提取。在不修改权重或重新训练的情况下评估所有2^4=16种角色分配，这定义了一个合作博弈，其Shapley值将总的强化学习增益分解到各个角色上，而Möbius交互项则区分了单个角色的独立改进与多角色之间的耦合效应。（原文摘要在此处截断）
 
-    arXiv:2612.13986v1 Announce Type: new  Abstract: Late-interaction (MaxSim) libraries for ColBERT-style reranking differ in normalization, clamping and padding, so a latency comparison without a correctness check compares different functions. We present LIRK-Bench (Late-Interaction Reranking Kernels), which checks each implementation against a float64 reference of its own scoring contract on rerank calls from the open-source code-search engine sweet-search and two BEIR datasets. It compares the engine's int4 kernel, sweet-maxsim, with NumPy, PyTorch, maxsim-cpu, NextPlaid and NumKong on five CPUs under a recorded freeze. The checks found two new defects, including invalid NumKong scores on Intel AMX CPUs, and confirmed a known one. Choices almost harmless on ColBERTv2 are costly on answerai-colbert-small, whose candidate scores lie close together: the int4 rule loses up to 21% of its nDCG@10, and NumKong reaches about half of its exact score. For ColBERTv2, a test fixed before the held-
+    arXiv:2611.31185v1 Announce Type: cross  Abstract: Reinforcement learning (RL) improves large language model search agents by up to 32 exact-match (EM) points over their pre-RL initializations, yet overall accuracy gains do not identify which underlying functional capabilities improve or interact during training. We introduce CO-GRAFT, a reward-agnostic interventional attribution framework in which an RL-trained agent and its pre-RL initialization jointly generate a single trajectory under closed-loop execution with live retrieval. Each policy controls a mutually exclusive subset of four functional roles: intermediate reasoning, search-or-answer decision, search query generation, and final answer extraction. Evaluating all 2^4=16 role assignments without modifying weights or retraining defines a cooperative game whose Shapley values decompose the total RL gain across roles, while M"obius interaction terms distinguish standalone role improvements from multi-role coupling. Applying CO-GR
     
-[^20]: 一种用于AMiner引文网络学术论文推荐的文本注意力图卷积网络
+[^22]: MIMA：基于多正样本独占分配的多兴趣推荐
 
-    A Text-Attentive GCN for Scholarly Paper Recommendation on the AMiner Citation Network
+    MIMA: Multi-Interest Recommendation via Multi-Positive Exclusive Assignment
 
-    [https://arxiv.org/abs/2612.13931](https://arxiv.org/abs/2612.13931)
+    [https://arxiv.org/abs/2609.12842](https://arxiv.org/abs/2609.12842)
 
-    该论文提出一种融合图卷积网络与文本注意力机制的学术推荐方法，利用共同作者与引用关系构建图并结合摘要TF-IDF特征，通过聚类伪标签训练，在AMiner引文网络上取得92.2%的验证准确率。
-
-    
-
-    研究人员在快速增长文献中难以找到相关论文。文本信号与关系信号是论文推荐系统的常见输入，我们描述了一个将二者结合的流程。论文构成一个图，其边来自共同作者和引用关系，每篇论文带有其摘要的词频-逆文档频率（TF-IDF）特征以及书目元数据。图卷积网络（GCN）对该图进行编码，文本注意力分支对摘要词进行重新加权，两个输出被融合为论文嵌入。由于语料库没有相关性判断标注，模型被训练来预测由聚类得到的伪标签，推荐结果则根据嵌入之间的余弦相似度进行排序。在AMiner引文网络的一个随机子集上，该模型在伪标签任务上达到了92.2%的验证准确率。如果候选论文与查询论文属于同一聚类即被视为相关，则排序结果……
-
-    arXiv:2612.13931v1 Announce Type: new  Abstract: Researchers struggle to find relevant papers in a fast-growing literature. Text and relational signals are common inputs to paper recommenders, and we describe a pipeline that combines both. Papers form a graph whose edges come from shared authors and citations, and each paper carries term frequencyinverse document frequency (TF-IDF) features of its abstract together with bibliographic metadata. A graph convolutional network (GCN) encodes the graph, a text attention branch re-weights abstract terms, and the two outputs are fused into a paper embedding. Because the corpus has no relevance judgements, the model is trained to predict cluster-derived pseudo-labels, and recommendations are ranked by cosine similarity between embeddings. On a random subset of the AMiner citation network, the model reaches 92.2% validation accuracy on the pseudo-label task. If a candidate is relevant if it is in the same cluster as the query, the rankings have 
-    
-[^21]: 在交互日志上选择的重排序权重是否遵守精度预算？来自KuaiRec的证据
-
-    Do Re-ranking Weights Selected on Interaction Logs Respect an Accuracy Budget? Evidence from KuaiRec
-
-    [https://arxiv.org/abs/2612.13864](https://arxiv.org/abs/2612.13864)
-
-    该研究利用 KuaiRec 近乎完全观测的数据发现，在他人交互日志上为多样性/校准重排序调参选出的权重经常违反预设精度预算（38% 超支、23% 超支两倍，且在基于正播放训练模型的校准重排序中最严重），说明离线日志会低估重排序带来的精度损失。
+    针对多兴趣推荐中的兴趣坍塌问题，本文提出MIMA框架，通过将同一请求中共现物品组成多正样本集合并独占分配给不同兴趣来提供更充分的监督，同时建模用户对各兴趣的激活强度，使不同兴趣通道的得分在推理时可比。
 
     
 
-    研究团队通常在较小的精度预算内，基于离线日志来调整多样性或校准重排序器的权重 λ。我们检验了这类选择在 KuaiRec 近乎完全观测的矩阵（1,411 个用户 × 3,327 个视频）上是否能守住预算。针对 14 个推荐器与 MMR 或校准重排序的组合，一个预先定义的规则会在 NDCG@10 损失不超过 2% 的约束下，选出能最大化用户喜欢物品间多样性的 λ，并在留出用户上对每个选择进行检验（100 次随机划分）。结果显示：在其他用户日志上选出的权重在 38% 的检验中超出预算，在 23% 的检验中超出预算两倍；而基于完全观测反馈选择时，这两个比例分别为 20% 和 5%。两倍超支集中在七个基于正播放训练的模型的校准重排序上（56% 对 0%）。在这些情形下，日志会低估精度成本，尤其当重排序使推荐列表偏向更长视频时；即使采用时长调整的标签，也只能将超支比例降至 37%（对比 4%）。均匀 1% 子采样……（摘要在此处截断）
+    多兴趣推荐通过多个兴趣向量来表示每个用户，以实现细粒度的候选匹配，但它常常面临兴趣坍塌问题，即学习到的兴趣收敛为相似的表示。我们指出主流的单正样本范式是造成这一问题的重要因素之一。由于每个实例只提供一个正样本物品，各兴趣被独立优化，可能导致同一个最佳匹配兴趣被反复更新以拟合不同的正样本，而其他兴趣则监督不足。此外，现有方法很少建模用户对每个兴趣的激活强度，导致在推理阶段不同兴趣通道的得分不可比。为解决这些问题，我们提出MIMA，一个基于多正样本独占分配构建的多兴趣推荐框架。MIMA将同一请求中共现的物品分组为一个正样本集合，生成互补的……
 
-    arXiv:2612.13864v1 Announce Type: cross  Abstract: Teams often tune the weight $\lambda$ of a diversity or calibration re-ranker on offline logs within a small accuracy budget. We check whether such choices keep the budget on KuaiRec's nearly fully observed matrix (1,411 users $\times$ 3,327 videos). For 14 recommenders combined with MMR or calibrated re-ranking, a predefined rule picks the $\lambda$ that maximizes diversity among liked items within a 2% loss of NDCG@10, and each choice is checked on held-out users (100 random splits). Weights chosen on other users' logs exceed the budget in 38% of checks and twice it in 23%, against 20% and 5% when chosen on fully observed feedback. Twofold excesses concentrate on calibrated re-ranking of the seven models trained on positive plays (56% against none). There the logs understate the accuracy cost, especially when re-ranking shifts lists toward longer videos; a duration-adjusted label lowers it only to 37% (against 4%). Uniform 1% subsamp
+    arXiv:2609.12842v1 Announce Type: new  Abstract: Multi-interest recommendation represents each user with multiple interest vectors for fine-grained candidate matching, yet it often suffers from interest collapse, where the learned interests converge to similar representations. We highlight the prevailing single-positive paradigm as one important factor behind this issue. Since each instance provides only one positive item, intents are optimized independently, potentially causing the same best-matching interest to be repeatedly updated toward different positives while leaving the others under-supervised. Moreover, existing methods rarely model how strongly a user activates each interest, leaving scores from different interest channels incomparable at inference. To address these problems, we propose MIMA, a Multi-Interest recommendation framework built on Multi-positive exclusive Assignment. MIMA groups items co-occurring within the same request into a positive set, generates complementa
     
-[^22]: 异步注意力
+[^23]: RATIO：科学文献中跨类型构思操作检索的基准
 
-    Async Attention
+    RATIO: A Benchmark for Retrieval Across Typed Ideation Operations in Scientific Literature
 
-    [https://arxiv.org/abs/2612.13771](https://arxiv.org/abs/2612.13771)
+    [https://arxiv.org/abs/2608.27394](https://arxiv.org/abs/2608.27394)
 
-    提出异步注意力方法，将注意力输出的使用延迟到后续步骤以将其移出关键路径，在平均准确率仅下降0.3个百分点的前提下，于128k-10M上下文长度上实现数倍的注意力解码延迟降低，同时保持GPU显存占用恒定。
-
-    
-
-    长上下文LLM解码速度慢且内存消耗大，因为各层必须等待注意力机制读取不断增长的KV缓存，而这些缓存会占满稀缺的GPU显存。我们提出了异步注意力，它将注意力输出的使用延迟到后续步骤，从而将注意力从关键路径上移除。在解码阶段，异步注意力可以与后续层并行运行，可以对相邻token进行批处理以共享KV缓存读取，也可以在CPU上基于卸载的KV缓存/向量数据库以稀疏注意力/检索的方式运行，从而在隐藏其延迟的同时保持GPU显存占用恒定。预填充和序列并行训练并未得到加速。我们在约120亿参数的MoE模型和约3.5万亿训练token的规模上进行了受控消融实验。平均准确率仅下降0.3个百分点。作为交换，在128k至10M的上下文长度范围内，异步注意力将注意力解码延迟降低了1.9-4.9倍（GPU上的密集注意力）、3.3-7.5倍（GPU上的稀疏注意力），以及至少52-12倍（截断）。
-
-    arXiv:2612.13771v1 Announce Type: cross  Abstract: Long-context LLM decoding is slow and memory-intensive since layers wait for attention to read a growing KV cache that fills scarce GPU memory. We introduce asynchronous attention (async attention), which delays the use of attention outputs to later steps, taking attention off the critical path. During decode, async attention can run in parallel with subsequent layers, be batched across adjacent tokens to share KV-cache reads, or run as sparse attention/retrieval on CPU over an offloaded KV cache / vector database, hiding its latency while keeping GPU memory usage constant. Prefill and sequence-parallel training are not sped up. We run controlled ablations at a scale of ~12B-parameter MoEs and ~3.5T training tokens. Average accuracy drops by 0.3 percentage points. In exchange, across context lengths of 128k-10M, async attention reduces the attention decode latency by 1.9-4.9x (dense on GPU), 3.3-7.5x (sparse on GPU), and at least 52-12
-    
-[^23]: OmniDeBERTa：用一个能嵌入、决策与写作的高效编码器取代模态塔，横跨文本、图像与语音
-
-    OmniDeBERTa: Replacing Modality Towers with One Efficient Encoder that Embeds, Decides and Writes across Text, Images and Speech
-
-    [https://arxiv.org/abs/2612.11176](https://arxiv.org/abs/2612.11176)
-
-    OmniDeBERTa 用单一 DeBERTa 主干加每模态前馈专家取代传统分离的多塔架构，仅 1.15 亿活跃参数即可同时完成文本、图像与语音的嵌入、token 级决策以及无需解码器的文本生成。
+    RATIO基准首次定义了三种科学构思操作（Address、Broaden、Specify）的检索任务，并利用远距离监督扩展到大规模语料库，为科学文献的灵感检索提供了新范式。
 
     
 
-    多模态嵌入模型通常由分离的塔式结构构建，包含一个语言模型、一个视觉编码器和一个音频编码器，每个输入合计需运行数亿参数。我们提出 OmniDeBERTa，这是一系列紧凑的编码器，其中文本、图像和语音通过同一个 DeBERTa 主干，每种模态配有对应的前馈专家。该编码器从零开始训练，训练中唯一使用的预训练网络是多塔教师模型 EmbeddingGemma-2，它在两个深度上对学生模型进行监督：中间层预测教师模型补丁特征与帧特征的离散编码，顶层则匹配教师模型的嵌入及其邻域。在同一个主干中进行掩码语言建模和跨模态重建，使编码器无需解码器即可完成 token 级决策并撰写字幕与转录文本。凭借 1.15 亿活跃参数，OmniDeBERTa-300M-A115M-Embedder 在 MTEB(eng, v2) 上取得 66.3 分。
+    arXiv:2608.27394v1 公告类型：新 摘要：检索到的科学文献可以为人与AI科学家提供灵感。灵感可以采取不同形式：先前的工作可能直接建议如何解决问题，或在不同抽象层次上指出方向——放大到更一般的视角或缩小到具体实现。我们引入RATIO（跨类型构思操作检索），这是一个大规模基准，其中相关性由三种操作定义，我们称之为构思动作：Address检索针对所提出问题的潜在方法，Broaden检索更一般的表述，Specify检索具体实例。RATIO是通过一种通用方法从CS文献中数百万篇全文科学论文构建而成，该方法将话语标记远距离监督——先前仅用于分类——扩展到语料库级检索，并结合了广泛的LLM和人工审核。实验表明，操作-
 
-    arXiv:2612.11176v1 Announce Type: new  Abstract: Multimodal embedding models are usually built from separate towers, with a language model, a vision encoder and an audio encoder that together run hundreds of millions of parameters per input. We present OmniDeBERTa, a family of compact encoders in which text, images and speech pass through one DeBERTa trunk with a feed-forward expert per modality. The encoder is trained from scratch, and the only pre-trained network used in training is a multi-tower teacher, EmbeddingGemma-2, which supervises two depths of the student. A middle layer predicts discrete codes of the teacher's patch and frame features, and the top layer matches the teacher's embeddings and their neighbourhoods. Masked language modelling and cross-modal reconstruction in the same trunk let the encoder also make token-level decisions and write captions and transcripts without a decoder. With 115M active parameters, OmniDeBERTa-300M-A115M-Embedder scores 66.3 on MTEB(eng, v2)
+    arXiv:2608.27394v1 Announce Type: new  Abstract: Retrieved scientific literature can serve as inspiration for both human and AI scientists. Inspiration can take different forms: prior work may directly suggest how to address a problem, or surface directions at different levels of abstraction - zooming out to a more general view or zooming in to a concrete realization. We introduce RATIO (Retrieval Across Typed Ideation Operations), a large-scale benchmark in which relevance is defined by three operations which we name ideation moves: Address retrieves potential approaches for stated problems, Broaden retrieves more general formulations, and Specify retrieves concrete instantiations. RATIO is constructed from millions of full-text scientific papers across CS literature via a general recipe that extends discourse-marker distant supervision - previously used only for classification - to corpus-scale retrieval, combined with extensive LLM and human vetting. Experiments show that operation-
     
-[^24]: LTV-GPT：一种面向任意时间跨度客户生命周期价值预测的生成式框架
+[^24]: 指明方向，隐藏目的地：大规模实用私有稠密检索
 
-    LTV-GPT: A Generative Framework for Any-Horizon Customer Lifetime Value Prediction
+    Pointing the Way, Hiding the Destination: Practical Private Dense Retrieval at Scale
 
-    [https://arxiv.org/abs/2612.11153](https://arxiv.org/abs/2612.11153)
+    [https://arxiv.org/abs/2608.25735](https://arxiv.org/abs/2608.25735)
 
-    该论文提出LTV-GPT生成式框架，通过显式建模每日价值轨迹并解决价值离散化损失、曝光偏差及逐点目标函数等三大挑战，实现用单个模型预测任意时间跨度的客户生命周期价值。
-
-    
-
-    客户生命周期价值（LTV）是用户在与企业的整个关系期间所产生的总价值。大多数现有的LTV方法直接对预定义时间跨度的累计价值进行回归，将底层的每日价值轨迹压缩为端点目标。与之相比，生成式范式显式地建模未来价值轨迹，使单个模型能够推导出预测窗口内任意时间跨度的累计LTV。然而，这种建模方式带来了三个挑战。第一，基于token的自回归生成需要对连续的每日价值进行离散化，但标准的分类损失忽略了不同价值区间之间的数值距离。第二，教师强制通过训练与推理之间的不匹配造成曝光偏差，而零膨胀和长尾的价值分布放大了由此产生的误差传播。第三，逐点的每日目标函数即使……（摘要在此处截断）
-
-    arXiv:2612.11153v1 Announce Type: cross  Abstract: Customer lifetime value (LTV) is the total value a user generates throughout their relationship with a business. Most existing LTV methods directly regress cumulative value at predefined horizons, compressing the underlying daily value trajectory into endpoint targets. In contrast, the generative paradigm explicitly models the future value trajectory, enabling a single model to derive cumulative LTV at any horizon within the prediction window. However, this formulation introduces three challenges. First, token-based autoregressive generation requires discretizing continuous daily value, but the standard categorical loss ignores numerical distances between value bins. Second, teacher forcing creates exposure bias through a train-inference mismatch, while the zero-inflated and long-tailed value distribution amplifies the resulting error propagation. Third, pointwise daily objectives penalize small shifts in purchase timing even when the 
-    
-[^25]: 高效且有效：基于即插即用重构式晚期交互的视觉文档检索
-
-    Efficient yet Effective: Visual Document Retrieval via Plug-and-Play Reconstructive Late Interaction
-
-    [https://arxiv.org/abs/2612.10866](https://arxiv.org/abs/2612.10866)
-
-    提出ReLI框架，一种面向冻结多向量视觉文档检索模型的即插即用方法，用稀疏页面-令牌代码替代密集语料库嵌入，并在MaxSim评分前对代码进行解码重构，在显著降低存储与计算成本的同时持续提升检索排序精度。
+    本文提出了一种将深度哈希用作私有过滤器的方法，通过短候选列表和加密重排序实现大规模私有稠密检索，在不牺牲质量的情况下显著降低计算成本。
 
     
 
-    多向量视觉文档检索（VDR）模型使用晚期交互进行细粒度的查询-页面匹配，但密集的页面-令牌存储和全语料库范围内的MaxSim计算代价高昂。近期工作使用稀疏自动编码器（SAE）将密集的令牌嵌入编码为稀疏代码，并直接在稀疏空间中执行最终的晚期交互评分，从而降低语料库存储和每次比较的成本。然而，全语料库范围的令牌评分依然昂贵，且严格的稀疏预算会扭曲用于排序的令牌相似度。我们发现这些稀疏代码保留了足够的关联信息用于候选检索，而在执行MaxSim之前对相同代码进行解码能够持续改善最终排序结果。受这些发现的启发，我们提出了重构式晚期交互（ReLI），这是一个面向冻结多向量VDR骨干网络的即插即用框架。ReLI用稀疏的页面-令牌代码替代密集的语料库嵌入，并通过页面级别的稀疏（原文摘要此处截断）
+    arXiv:2608.25735v1 公告类型：交叉 摘要：托管式检索增强生成（RAG）和语义搜索允许用户查询提供方持有的有价值语料库，这引发了两种相互竞争的需求：隐藏每个查询和所选结果，同时仅向用户披露其有权接收的文档。现有的密码学方法要么通过对每个查询处理整个语料库而代价高昂，要么通过扫描几个聚类以牺牲质量换取效率。我们将学习型深度哈希重新用作私有过滤器：一种随机二进制代码将提供方指向一个短候选列表，而加密重排序和遗忘密钥传输保护精确查询和最终选择。该短列表绕过了全语料库密码学搜索，而不牺牲检索质量：使用200-500个候选，在涵盖25K至540万文档的五个零样本语料库上，它紧密匹配全语料库检索。在10-Gbps链路上对完整的268万段落NQ语料库，我们的原型...
 
-    arXiv:2612.10866v1 Announce Type: new  Abstract: Multi-vector visual document retrieval (VDR) models use late interaction for fine-grained query-page matching, but dense page-token storage and corpus-wide MaxSim are costly. Recent work uses sparse autoencoders (SAEs) to encode dense token embeddings as sparse codes and performs final late-interaction scoring directly in the sparse space, reducing corpus storage and per-comparison cost. However, corpus-wide token scoring remains expensive, and tight sparsity budgets distort the token similarities used for ranking. We find that the codes preserve enough relevance information for candidate retrieval. Decoding the same codes before MaxSim consistently improves final ranking. Motivated by these findings, we introduce Reconstructive Late Interaction (ReLI), a plug-and-play framework for frozen multi-vector VDR backbones. ReLI replaces dense corpus embeddings with sparse page-token codes and retrieves candidate pages through a page-level spar
+    arXiv:2608.25735v1 Announce Type: cross  Abstract: Hosted retrieval-augmented generation (RAG) and semantic search allow users to query valuable provider-held corpora, raising two competing demands: to hide each query and chosen result, yet reveal only the documents that the user is authorized to receive. Existing cryptographic approaches either make this costly by processing the entire corpus for every query, or sacrifice quality for efficiency by scanning a few clusters. We repurpose learned deep hashing as a private filter: a randomized binary code points the provider to a short candidate list, while encrypted reranking and oblivious key transfer protect the precise query and final selection. This shortlist short-circuits full-corpus cryptographic search without sacrificing retrieval quality: with 200-500 candidates, it closely matches full-corpus retrieval across five zero-shot corpora spanning 25K to 5.4M documents. On the full 2.68M-passage NQ corpus over a 10-Gbps link, our prot
     
-[^26]: LazFormer：通过可迁移的生成式预训练扩展工业推荐中的Transformer
+[^25]: FSGR：缓解基于SID的生成式推荐中的令牌频率偏差以实现公平性
 
-    LazFormer: Scaling Transformers for Industrial Recommendation via Transferable Generative Pre-training
+    FSGR: Mitigating Token Frequency Bias for Fair SID-Based Generative Recommendation
 
-    [https://arxiv.org/abs/2609.14978](https://arxiv.org/abs/2609.14978)
+    [https://arxiv.org/abs/2608.12845](https://arxiv.org/abs/2608.12845)
 
-    LazFormer提出了一种面向工业推荐的可迁移生成式预训练方法，用于扩展Transformer，解决了预训练与排序之间特征不一致导致的负迁移以及稀疏参数过拟合等问题。
+    本文提出FSGR方法，针对基于SID的生成式推荐中因令牌频率偏差导致的公平性问题，通过缓解高频令牌过度预测和低频令牌预测不足，实现物品类别间的公平曝光。
 
     
 
-    Transformer凭借其出色的可扩展性在大语言模型中展现了良好的性能，已有若干研究探讨了Transformer在工业推荐中的可扩展性。这些研究通常依赖单一的排序模型从头开始同时优化稀疏和稠密参数，导致大量的计算资源消耗和缓慢的收敛。幸运的是，预训练模型通过为后续排序提供稀疏和稠密参数的良好初始化，为上述问题提供了一种有效的解决方案。然而，这类方法仍然面临两个主要局限：（1）由于预训练和排序中使用的输入特征通常不一致，直接将稠密参数从预训练迁移到排序可能导致负迁移；（2）排序过程中的多轮训练可能导致稀疏参数过拟合，而冻结稀疏参数则限制了它们的（摘要在此处截断）。
+    基于语义ID（SID）的生成式推荐近期取得了显著成功。然而，现有方法存在一个此前被忽视的公平性问题，我们称之为“令牌频率偏差”，即高频SID令牌被系统性过度预测，而低频SID令牌则被预测不足。这种偏差源于SID构建过程中不平衡语义码本的影响，以及推荐训练中流行度偏差与最大似然估计目标共同作用，导致物品类别间的曝光不公平。现有SID方法主要侧重于提升码本质量，却忽视了令牌频率不平衡对下游推荐公平性的影响，而直接应用LLM去偏方法于基于SID的推荐时，由于SID令牌的层次语义，往往效果不佳。为解决此问题，我们提出了FSGR。
 
-    arXiv:2609.14978v1 Announce Type: new  Abstract: Transformers have shown promising performance in LLMs due to their outstanding scalability, several studies have investigated the scalability of Transformers for industrial recommendation. They typically rely on a single ranking model to optimize both sparse and dense parameters from scratch, resulting in substantial computational resource consumption and slow convergence. Fortunately, the pre-training models offer an effective solution to the above issues by providing favorable initialization of both sparse and dense parameters for the subsequent ranking. However, they still face two major limitations: (1) Since the input features used in pre-training and ranking are usually inconsistent, directly transferring dense parameters from pre-training to ranking may lead to negative transfer. (2) Multi-epoch training during the ranking process may result in the overfitting of sparse parameters, while freezing the sparse parameters limits their
+    arXiv:2608.12845v1 Announce Type: cross  Abstract: Semantic ID (SID)-based generative recommendation has recently achieved remarkable success. However, existing methods suffer from a previously overlooked fairness issue, which we term \textbf{Token Frequency Bias}, where high-frequency SID tokens are systematically over-predicted while low-frequency SID tokens are under-predicted. This bias originates from the combined effects of imbalanced semantic codebooks during SID construction, and popularity bias together with the maximum likelihood estimation objective during recommendation training, resulting in unfair exposure across item categories. Existing SID methods mainly focus on improving codebook quality and overlook the impact of token frequency imbalance on downstream recommendation fairness, while LLM debiasing methods often yield suboptimal results when directly applied to SID-based recommendation, due to the hierarchical semantics of SID tokens. To address this issue, we propose
     
-[^27]: 持续型大语言模型智能体中的可控记忆干扰
+[^26]: 持续型大语言模型智能体中的可控记忆干扰
 
     Controlled Memory Interference in Continual LLM Agents
 
@@ -412,32 +398,46 @@
 
     arXiv:2608.07622v2 Announce Type: replace  Abstract: Long-term memory enables AI agents to maintain continuity across sessions, personalize behavior, and evolve through accumulated experience. Yet memory evolution is not simply a process of storing more information: new experiences may reinforce, revise, or interfere with existing memory states. Existing systems mainly emphasize memory construction and relevance-based retrieval, but several memories may remain simultaneously relevant while differing in state, temporal validity, or authority. We introduce Controlled Memory Interference (CMI), a controlled diagnostic and data-generation framework for studying how agent memory evolves under different memory relationships. Across controlled memory evolution, benign accumulation has limited effects, whereas relationship-specific interference sharply suppresses measured update plasticity with little stability gain. In the composition diagnostic, success requires both retrieval of the designa
     
-[^28]: 规模化弹夹：在大规模文档集合上训练模块化KV缓存
+[^27]: Patcher：针对后门大语言模型的事后修补方法
 
-    Cartridges at Scale: Training Modular KV Caches over Large Document Collections
+    Patcher: Post-Hoc Patching of Backdoored Large Language Models
 
-    [https://arxiv.org/abs/2606.04557](https://arxiv.org/abs/2606.04557)
+    [https://arxiv.org/abs/2606.02995](https://arxiv.org/abs/2606.02995)
 
-    提出CAS训练框架，通过动态干扰项混合和内存高效的预算管理器实现可组合的多弹夹KV缓存训练，可扩展至超过百万token的文档集合，并比单体弹夹提升10-31个百分点。
-
-    
-
-    大型语言模型能够对长上下文进行推理，然而对数百万个token进行预填充是浪费的，因为其中许多内容在不同查询之间保持静态。弹夹通过将文档集合蒸馏为可复用的键值（KV）缓存来解决这一问题，从而在保持准确性的同时消除预填充。该方法的一个关键局限在于弹夹是单体且不可组合的：将整个集合编码为单个KV块无法扩展，而简单混合独立训练的弹夹会导致性能崩溃至接近随机水平。我们提出了规模化弹夹（CAS），这是一个用于可扩展多弹夹学习的训练框架，具有动态干扰项混合机制和一个内存高效的预算管理器，可以在GPU与持久化存储之间轮转数百个按文档划分的弹夹。我们的方法可扩展至超过一百万token的文档集合，相比单体弹夹提升了10-31个百分点。
-
-    arXiv:2606.04557v2 Announce Type: replace  Abstract: Large Language Models can reason over long contexts, yet prefilling millions of tokens is wasteful as much of the content remains static across queries. Cartridges (Eyuboglu et al., 2026) address this by distilling document collections into reusable key-value (KV) caches that eliminate prefilling while preserving accuracy. A critical limitation of this approach is that cartridges are monolithic and non-compositional: encoding an entire collection into a single KV block does not scale, and naively mixing cartridges trained in isolation collapses performance to near chance. We introduce Cartridges at Scale (CAS), a training framework for scalable multi-cartridge learning with dynamic distractor mixing and a memory-efficient budget manager that rotates hundreds of per-document cartridges between GPU and persistent storage. Our approach scales to collections exceeding a million tokens, improving over a monolithic cartridge by 10--31 poin
-    
-[^29]: .OG：智能体时代的原生文件格式
-
-    .OG: A Native File Format for the Agentic Era
-
-    [https://arxiv.org/abs/2604.27820](https://arxiv.org/abs/2604.27820)
-
-    提出与Markdown完全兼容的.og（ObjectGraph）文件格式，通过类型化节点、边、角色作用域和索引以及两步调用协议，让智能体只读取所需内容及其依赖闭包，从而大幅节省上下文消耗并保证作用域隔离。
+    Patcher 是一种事后防御框架，仅凭一个报告的失败案例和模型参数，即可通过基于梯度的显著性定位与受约束微调，修复大语言模型中的越狱后门触发器。
 
     
 
-    基于语言模型的智能体从技能文件、运行手册、计划和参考页面等文档中获取指令，而这些文档几乎全部以Markdown编写，通常的做法是将整个文件放入模型的上下文中。我们提出了ObjectGraph，一种扩展名为.og的文件格式，它在Markdown基础上增加了类型化节点、类型化边、角色作用域和索引，并设计了一个两步调用协议：智能体先读取索引，然后仅获取所需节点及其依赖的节点。任何Markdown文件都已经是有效的ObjectGraph文档，转译器可以在不改变内容的情况下添加注解——我们在30,550个文件上逐行验证了这一点。我们证明了该解析器恰好按前置顺序返回请求的深度有界依赖闭包，且角色所接收的内容不依赖于其作用域之外的内容。在272个文档上的914个问题中，通过该协议读取仅使用了约59%的（上下文）……（摘要原文在此处截断）
+    摘要：大语言模型仍然容易受到越狱后门攻击，攻击者通过污染安全对齐数据来嵌入隐藏触发器，从而绕过安全机制。现有防御方法通常需要全面的攻击信息或多个触发样本，这使得当防御者仅观察到单一报告的失败案例、且无法判断其源于后门攻击还是自然对齐缺陷时，这些方法并不实用。本文提出了 Patcher，一种事后防御框架，仅使用单一报告的失败案例和模型参数即可修复带有后门的语言模型。Patcher 分两个阶段运行。首先，它通过计算响应条件下的基于梯度的显著性得分，并应用自适应聚类将触发器与良性上下文分离，从而定位后门触发器。其次，它通过一个受约束的微调目标来修补模型，该目标在打破触发器与响应之间关联的同时保护……（原文截断）
 
-    arXiv:2604.27820v2 Announce Type: replace  Abstract: Agents built on language models take their instructions from documents such as skill files, runbooks, plans and reference pages. Almost all are written in Markdown, and the usual practice is to place the whole file in the model's context. We describe ObjectGraph, a file format with the extension .og that adds typed nodes, typed edges, role scopes and an index to Markdown, and a two-call protocol in which an agent reads the index and then fetches only the nodes it needs and the nodes those require. Any Markdown file is already a valid ObjectGraph document, and a transpiler adds the annotations without changing the content, which we check line by line on 30,550 files. We prove that the resolver returns exactly the depth-bounded dependency closure of a request in prerequisite order, and that what a role receives does not depend on content outside its scope. On 914 questions over 272 documents, reading through the protocol uses 59% of a 
+    arXiv:2606.02995v3 Announce Type: replace-cross  Abstract: Large language models remain vulnerable to jailbreak backdoor attacks, where adversaries poison safety alignment data to embed hidden triggers that bypass safety mechanisms. Existing defenses often require comprehensive attack information or multiple triggered examples, making them impractical when defenders only observe a single reported failure case without knowing whether it stems from a backdoor attack or a natural alignment bug. This paper presents Patcher, a post-hoc defense framework that repairs backdoored language models using only a single reported failure case and the model parameters. Patcher operates in two stages. First, it localizes backdoor triggers by computing response-conditioned gradient-based saliency scores and applying adaptive clustering to separate triggers from benign context. Second, it patches the model through a constrained fine-tuning objective that breaks the trigger-response association while pre
+    
+[^28]: AlbumFill：基于相册引导的推理与检索的个性化图像补全
+
+    AlbumFill: Album-Guided Reasoning and Retrieval for Personalized Image Completion
+
+    [https://arxiv.org/abs/2605.02892](https://arxiv.org/abs/2605.02892)
+
+    提出了无需训练的模块化系统AlbumFill，通过掩码视觉推理将不完整的视觉证据转化为图像检索提示词，从相册中自动发现参考图像，再结合基于参考的补全模型实现个性化图像补全。
+
+    
+
+    个性化图像补全旨在恢复个人照片中被遮挡的区域，同时保留特定人物的外观特征。现有的基于参考图像的补全方法可以利用相关图像中的视觉证据，但它们通常假设合适的参考图像已被明确提供。我们研究了“相册引导的个性化图像补全”这一任务，即系统必须在补全被遮挡区域之前，先从相册中发现有用的参考图像。我们提出了AlbumFill，这是一个模块化、无需训练的系统，它利用“掩码视觉推理”来生成基于可见上下文的操作指令。这种推理可以被视为一种“文本修复”，将不完整的视觉证据转换为组合式的图像检索提示词。随后，检索到的相册参考图像被基于参考的补全模型用于个性化修复。为支持这一设定，我们构建了一个相册……（原文摘要在此处截断）
+
+    arXiv:2605.02892v2 Announce Type: replace-cross  Abstract: Personalized image completion aims to restore occluded regions in personal photos while preserving person-specific appearance. Existing reference-based completion methods can use visual evidence from related images, but they typically assume that a suitable reference is explicitly provided. We study $\textit{album-guided personalized image completion}$, where the system must discover useful references from an album before completing the masked region. We introduce $\textit{AlbumFill}$, a modular training-free system that uses $\textit{masked visual reasoning}$ to generate manipulation instructions grounded in visible context. This reasoning can be viewed as a form of $\textit{text inpainting}$, converting incomplete visual evidence into composed image retrieval prompts. The retrieved album references are then used by reference-based completion models for personalized restoration. To support this setting, we construct an album-s
+    
+[^29]: 检索何时该信任它的想象？从生成的视觉查询到检索效用
+
+    When Should Retrieval Trust Its Imagination? From Generated Visual Queries to Retrieval Utility
+
+    [https://arxiv.org/abs/2601.20391](https://arxiv.org/abs/2601.20391)
+
+    该论文基于136万条的GA-VisDial语料库，提出文本锚定残差融合方法TARFuSE与可移植的多视角对齐目标，揭示了检索效用取决于图库中的竞争而非孤立的对话忠实度，并给出了在交互式文本到图像检索中何时融合生成视觉代理、何时回退文本或跳过生成的实用指导。
+
+    
+
+    交互式文本到图像检索通过多轮对话不断细化查询，以定位目标照片。将对话渲染为视觉代理能够提供互补线索，但逐轮图像生成带来的延迟约为文本搜索的近2000倍，且会迫使生成器虚构出未言明的细节，这些细节反而助推了竞争图像并损害排序效果。因此，构建可靠且低延迟的系统，关键在于对话忠实度能否预测检索效用，以及何时应当融合视觉代理、回退到文本检索或跳过生成。在我们构建的136万条VisDial语料库（GA-VisDial）上，我们提出了文本锚定残差融合（TARFuSE）以及一个可移植的多视角对齐目标，并在特征添加、我们先前的标量门控方法ADaFuSE和TARFuSE等方法上，跨标准监督与多视角监督进行对比，同时结合生成后路由与生成前调度策略。我们得到三条具有普适性的洞见。其一，检索效用反映的是图库中的竞争情况，而非孤立的忠实度，因为排名靠前（原文在此处截断）
+
+    arXiv:2601.20391v2 Announce Type: replace  Abstract: Interactive text-to-image retrieval refines queries over dialogue turns to locate a target photograph. Rendering dialogues as visual proxies supplies complementary cues, yet per-turn synthesis incurs nearly 2,000-fold latency over text search and forces generators to invent unstated details that promote rivals and hurt ranking. Building reliable, low-latency systems therefore hinges on whether dialogue faithfulness predicts utility and when to fuse proxies, fall back to text, or skip synthesis. On our 1.36M VisDial corpus (GA-VisDial), we introduce Text-Anchored Residual Fusion (TARFuSE) and a portable multi-view alignment objective, crossing standard and multi-view supervision across feature addition, our prior scalar-gated ADaFuSE, and TARFuSE alongside post-generation routing and pre-generation schedules. Three generalizable insights emerge. First, utility reflects gallery competition rather than isolated faithfulness, because top
     
 

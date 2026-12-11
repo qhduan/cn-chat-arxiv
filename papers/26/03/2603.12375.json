@@ -1,0 +1,12 @@
+{
+    "title": "DeepHJM: Pricing Interest Rate Derivatives without Monte Carlo",
+    "abstract": "arXiv:2603.12375v2 Announce Type: replace  Abstract: This paper introduces DeepHJM, a Finance-Informed Neural Network that prices interest rate derivatives without Monte Carlo simulation. The Heath-Jarrow-Morton model gives arbitrage-free prices but is infinite-dimensional, making simulation expensive. I cast the stochastic pricing problem as a deterministic partial differential equation (PDE). DeepHJM solves this PDE by minimizing violations of the equation, the terminal condition, and the price at zero strike, which the current forward curve determines exactly. Training uses no option prices. One network prices LIBOR caplets, SOFR caplets, payer swaptions and Bermudan swaptions with mean absolute errors of 0.3 to 1.8 basis points of notional against Monte Carlo. Once trained, DeepHJM prices a contract within a book in about two microseconds, 15,000 to 530,000 times faster than an equally accurate simulation when each contract has its own curve. The Greeks follow by automatic differen",
+    "link": "https://arxiv.org/abs/2603.12375",
+    "context": "Title: DeepHJM: Pricing Interest Rate Derivatives without Monte Carlo\nAbstract: arXiv:2603.12375v2 Announce Type: replace  Abstract: This paper introduces DeepHJM, a Finance-Informed Neural Network that prices interest rate derivatives without Monte Carlo simulation. The Heath-Jarrow-Morton model gives arbitrage-free prices but is infinite-dimensional, making simulation expensive. I cast the stochastic pricing problem as a deterministic partial differential equation (PDE). DeepHJM solves this PDE by minimizing violations of the equation, the terminal condition, and the price at zero strike, which the current forward curve determines exactly. Training uses no option prices. One network prices LIBOR caplets, SOFR caplets, payer swaptions and Bermudan swaptions with mean absolute errors of 0.3 to 1.8 basis points of notional against Monte Carlo. Once trained, DeepHJM prices a contract within a book in about two microseconds, 15,000 to 530,000 times faster than an equally accurate simulation when each contract has its own curve. The Greeks follow by automatic differen",
+    "path": "papers/26/03/2603.12375.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

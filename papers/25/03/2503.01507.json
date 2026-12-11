@@ -1,0 +1,12 @@
+{
+    "title": "Compare different SG-Schemes based on large least square problems",
+    "abstract": "arXiv:2503.01507v3 Announce Type: replace-cross  Abstract: This study reviews popular stochastic gradient-based schemes based on large least-square problems. These schemes, often called optimizers in machine learning, play a crucial role in finding better model parameters. Hence, this study focuses on viewing such optimizers with different hyper-parameters and analyzing them based on least square problems. Codes that produced results in this work are available on https://github.com/q-viper/gradients-based-methods-on-large-least-square.",
+    "link": "https://arxiv.org/abs/2503.01507",
+    "context": "Title: Compare different SG-Schemes based on large least square problems\nAbstract: arXiv:2503.01507v3 Announce Type: replace-cross  Abstract: This study reviews popular stochastic gradient-based schemes based on large least-square problems. These schemes, often called optimizers in machine learning, play a crucial role in finding better model parameters. Hence, this study focuses on viewing such optimizers with different hyper-parameters and analyzing them based on least square problems. Codes that produced results in this work are available on https://github.com/q-viper/gradients-based-methods-on-large-least-square.",
+    "path": "papers/25/03/2503.01507.json",
+    "total_tokens": 745,
+    "translated_title": "基于大规模最小二乘问题比较不同的随机梯度（SG）方案",
+    "translated_abstract": "本研究基于大规模最小二乘问题，回顾了流行的基于随机梯度的方案。这些方案在机器学习中通常被称为优化器，在寻找更优模型参数方面起着至关重要的作用。因此，本研究着重于从不同超参数设置的角度审视这些优化器，并在最小二乘问题的基础上对其进行分析。产生本文结果的代码已在 GitHub（https://github.com/q-viper/gradients-based-methods-on-large-least-square）上公开。",
+    "tldr": "本研究在大规模最小二乘问题框架下，以不同超参数系统地比较和分析了多种流行的随机梯度优化器，并公开了可复现的实验代码。",
+    "en_tdlr": "This study systematically compares and analyzes popular stochastic gradient-based optimizers under different hyper-parameter settings on large least-square problems, with reproducible code publicly available."
+}

@@ -1,0 +1,12 @@
+{
+    "title": "A List a Model May Read Is Not a Lookup: In-Context Tool Registries Fix Over-Refusal but Not Fabrication",
+    "abstract": "arXiv:2612.15508v1 Announce Type: new  Abstract: Every production tool-calling stack validates tool names against a registry, so \"check   the list\" sounds like a solved problem. We show it is not, on a deployed drug-discovery   agent over an authoritative 41-tool registry. Putting the complete registry in the   context window, together with an explicit statement that it is exhaustive, removes false   denial of real tools (71% -> 0% for the base model, 76% -> 5% for its domain fine-tune,   p <= 2e-11) -- and leaves fabrication of non-existent tools statistically unchanged   (43% -> 54%, p = 0.14; 3% -> 5%, p = 0.72). The information is present, legible and   declared complete, and the model does not use it for the one operation that requires it.   A list a model may read is not a lookup. We establish this against the alternative of   training. Across four rounds of contrastive SFT and one DPO round, abstention on   plausible fakes plateaus at 4-14% against 43% [33,52] for the un-special",
+    "link": "https://arxiv.org/abs/2612.15508",
+    "context": "Title: A List a Model May Read Is Not a Lookup: In-Context Tool Registries Fix Over-Refusal but Not Fabrication\nAbstract: arXiv:2612.15508v1 Announce Type: new  Abstract: Every production tool-calling stack validates tool names against a registry, so \"check   the list\" sounds like a solved problem. We show it is not, on a deployed drug-discovery   agent over an authoritative 41-tool registry. Putting the complete registry in the   context window, together with an explicit statement that it is exhaustive, removes false   denial of real tools (71% -> 0% for the base model, 76% -> 5% for its domain fine-tune,   p <= 2e-11) -- and leaves fabrication of non-existent tools statistically unchanged   (43% -> 54%, p = 0.14; 3% -> 5%, p = 0.72). The information is present, legible and   declared complete, and the model does not use it for the one operation that requires it.   A list a model may read is not a lookup. We establish this against the alternative of   training. Across four rounds of contrastive SFT and one DPO round, abstention on   plausible fakes plateaus at 4-14% against 43% [33,52] for the un-special",
+    "path": "papers/26/12/2612.15508.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

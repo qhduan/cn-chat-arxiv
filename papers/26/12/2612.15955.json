@@ -1,0 +1,12 @@
+{
+    "title": "rwa-lens: Web Provenance and Reader Verification for Address Roles in Tokenized Real-World Asset Analytics",
+    "abstract": "arXiv:2612.15955v1 Announce Type: cross  Abstract: On-chain measurements of tokenized real-world assets, such as tokenized Treasury funds, depend on knowing which addresses belong to the issuer. That knowledge does not come from the chain. It comes from Web pages: the issuer's list of contracts, a block explorer's name tag, or an archived copy of a page that has since changed. Analyses cite such a page once, at the date someone looked at it, and the reader has no way to see what the page said during the months being measured or to recompute the published figures. We study this gap for a public panel of 16 tokens. We define an evidence record for every address role, with its Web source, its kind and the months for which Internet Archive captures attest it, and we collect the live and archived history of the four issuer pages behind the panel's 15 documented issuer roles: 97 distinct archived versions between February 2024 and November 2026. The pages change during the measurement window",
+    "link": "https://arxiv.org/abs/2612.15955",
+    "context": "Title: rwa-lens: Web Provenance and Reader Verification for Address Roles in Tokenized Real-World Asset Analytics\nAbstract: arXiv:2612.15955v1 Announce Type: cross  Abstract: On-chain measurements of tokenized real-world assets, such as tokenized Treasury funds, depend on knowing which addresses belong to the issuer. That knowledge does not come from the chain. It comes from Web pages: the issuer's list of contracts, a block explorer's name tag, or an archived copy of a page that has since changed. Analyses cite such a page once, at the date someone looked at it, and the reader has no way to see what the page said during the months being measured or to recompute the published figures. We study this gap for a public panel of 16 tokens. We define an evidence record for every address role, with its Web source, its kind and the months for which Internet Archive captures attest it, and we collect the live and archived history of the four issuer pages behind the panel's 15 documented issuer roles: 97 distinct archived versions between February 2024 and November 2026. The pages change during the measurement window",
+    "path": "papers/26/12/2612.15955.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

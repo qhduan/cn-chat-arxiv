@@ -1,0 +1,12 @@
+{
+    "title": "SER-RS: Selection-Evidence Recycling for Randomized Smoothing",
+    "abstract": "arXiv:2612.15797v1 Announce Type: new  Abstract: Randomized smoothing (RS) certifies that a classifier's prediction is unchanged within an $\\ell_2$ radius, but requires many forward passes under Gaussian noise. Standard RS uses one set of noisy predictions to select a class and a fresh set to certify it, and discards the selection set because a bound for a class chosen from the data would be biased. Sequential methods shorten certification to a few thousand samples on average but still discard the selection set, which can make up half of all forward passes. We propose SER-RS, which stops early like sequential methods and also reuses the selection set. For a target radius fixed in advance, SER-RS accumulates evidence that stays valid at every sample size and stops once it can claim that the radius is certified or that it cannot be. To make this reuse valid, it corrects the evidence for the choice of class by a factor that depends only on the number of classes. A false claim then has pro",
+    "link": "https://arxiv.org/abs/2612.15797",
+    "context": "Title: SER-RS: Selection-Evidence Recycling for Randomized Smoothing\nAbstract: arXiv:2612.15797v1 Announce Type: new  Abstract: Randomized smoothing (RS) certifies that a classifier's prediction is unchanged within an $\\ell_2$ radius, but requires many forward passes under Gaussian noise. Standard RS uses one set of noisy predictions to select a class and a fresh set to certify it, and discards the selection set because a bound for a class chosen from the data would be biased. Sequential methods shorten certification to a few thousand samples on average but still discard the selection set, which can make up half of all forward passes. We propose SER-RS, which stops early like sequential methods and also reuses the selection set. For a target radius fixed in advance, SER-RS accumulates evidence that stays valid at every sample size and stops once it can claim that the radius is certified or that it cannot be. To make this reuse valid, it corrects the evidence for the choice of class by a factor that depends only on the number of classes. A false claim then has pro",
+    "path": "papers/26/12/2612.15797.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

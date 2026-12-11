@@ -1,0 +1,12 @@
+{
+    "title": "Possible Words: Morphological Productivity of LLM Italian Neologisms",
+    "abstract": "arXiv:2612.15722v1 Announce Type: new  Abstract: We assess morphological productivity of LLM Italian neologisms in a Reverse Dictionary task, using human evaluation to assess the plausibility of the generated words, in an attempt to correlate high plausibility ratings with the types of morphological word formation strategies most prevalent in an existing corpus of human neologisms. The results show that, even though plausibility ratings did not relate directly with word formation strategies, the significant difference in plausibility found between the generations of the two LLM models employed may shed light on possible factors of neologistic plausibility.",
+    "link": "https://arxiv.org/abs/2612.15722",
+    "context": "Title: Possible Words: Morphological Productivity of LLM Italian Neologisms\nAbstract: arXiv:2612.15722v1 Announce Type: new  Abstract: We assess morphological productivity of LLM Italian neologisms in a Reverse Dictionary task, using human evaluation to assess the plausibility of the generated words, in an attempt to correlate high plausibility ratings with the types of morphological word formation strategies most prevalent in an existing corpus of human neologisms. The results show that, even though plausibility ratings did not relate directly with word formation strategies, the significant difference in plausibility found between the generations of the two LLM models employed may shed light on possible factors of neologistic plausibility.",
+    "path": "papers/26/12/2612.15722.json",
+    "total_tokens": 883,
+    "translated_title": "可能的词汇：大语言模型意大利语新词的形态生产力",
+    "translated_abstract": "我们在逆向词典任务中评估大语言模型生成的意大利语新词的形态生产力，采用人工评估来判断生成词汇的合理性，并尝试将高合理性评分与现有的人类新词语料库中最普遍的形态构词策略类型相关联。结果表明，尽管合理性评分与构词策略之间没有直接关联，但所使用的两个大语言模型在生成结果之间发现的显著合理性差异，可能为揭示新词合理性的潜在因素提供线索。",
+    "tldr": "本研究通过逆向词典任务和人工评估考察大语言模型生成意大利语新词的形态合理性，发现两个模型生成的新词合理性存在显著差异，这一差异可能有助于揭示影响新词合理性的因素。",
+    "en_tdlr": "This study evaluates the morphological plausibility of LLM-generated Italian neologisms through a Reverse Dictionary task with human evaluation, finding significant plausibility differences between two LLM models that may shed light on factors influencing neologistic plausibility."
+}

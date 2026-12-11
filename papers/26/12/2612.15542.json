@@ -1,0 +1,12 @@
+{
+    "title": "Verdicts, Not Traces: Cross-Layer Profiling of Language-Model Training with an In-Process Rules Engine",
+    "abstract": "arXiv:2612.15542v1 Announce Type: cross  Abstract: Profiling large-model training forces a choice between heavyweight trace capture, impractical to leave enabled, and node-level telemetry that cannot see inside the training loop. We present torchguard, an in-process PyTorch profiler that evaluates operator-authored YAML rules against always-on per-step signals and emits verdicts, diagnoses with evidence, rather than traces, integrated into a cross-layer stack with stallscope, a node-level GPU/RDMA telemetry agent, and nccl-doctor, a post-hoc NCCL log analyzer. Training three structurally different 125M-parameter language-model architectures (autoregressive transformer, masked diffusion LM, and Mamba) under one shared rule file on an 8-GPU node, the verdict stream alone cleanly separates all three with no per-model tuning, at a wall-clock cost indistinguishable from an unprofiled run in a 125M A/B comparison; a 1.3B run checks the stack holds at realistic step times. Controlled fault in",
+    "link": "https://arxiv.org/abs/2612.15542",
+    "context": "Title: Verdicts, Not Traces: Cross-Layer Profiling of Language-Model Training with an In-Process Rules Engine\nAbstract: arXiv:2612.15542v1 Announce Type: cross  Abstract: Profiling large-model training forces a choice between heavyweight trace capture, impractical to leave enabled, and node-level telemetry that cannot see inside the training loop. We present torchguard, an in-process PyTorch profiler that evaluates operator-authored YAML rules against always-on per-step signals and emits verdicts, diagnoses with evidence, rather than traces, integrated into a cross-layer stack with stallscope, a node-level GPU/RDMA telemetry agent, and nccl-doctor, a post-hoc NCCL log analyzer. Training three structurally different 125M-parameter language-model architectures (autoregressive transformer, masked diffusion LM, and Mamba) under one shared rule file on an 8-GPU node, the verdict stream alone cleanly separates all three with no per-model tuning, at a wall-clock cost indistinguishable from an unprofiled run in a 125M A/B comparison; a 1.3B run checks the stack holds at realistic step times. Controlled fault in",
+    "path": "papers/26/12/2612.15542.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

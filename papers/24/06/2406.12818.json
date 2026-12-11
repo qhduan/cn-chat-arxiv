@@ -1,0 +1,12 @@
+{
+    "title": "Optimal Bailouts in Diversified Financial Networks",
+    "abstract": "arXiv:2406.12818v2 Announce Type: replace  Abstract: Widespread default involves substantial deadweight costs which could be countered by injecting capital into failing firms. Injections have positive spillovers that can trigger a repayment cascade. But which firms should a regulator bailout so as to minimize the total injection of capital while ensuring solvency of all firms? While the problem is, in general, NP-hard, for a wide range of networks that arise from a stochastic block model, we show that the optimal bailout can be implemented by a simple policy that targets firms based on their characteristics and position in the network. Specific examples of the setting include core-periphery networks.",
+    "link": "https://arxiv.org/abs/2406.12818",
+    "context": "Title: Optimal Bailouts in Diversified Financial Networks\nAbstract: arXiv:2406.12818v2 Announce Type: replace  Abstract: Widespread default involves substantial deadweight costs which could be countered by injecting capital into failing firms. Injections have positive spillovers that can trigger a repayment cascade. But which firms should a regulator bailout so as to minimize the total injection of capital while ensuring solvency of all firms? While the problem is, in general, NP-hard, for a wide range of networks that arise from a stochastic block model, we show that the optimal bailout can be implemented by a simple policy that targets firms based on their characteristics and position in the network. Specific examples of the setting include core-periphery networks.",
+    "path": "papers/24/06/2406.12818.json",
+    "total_tokens": 961,
+    "translated_title": "多元化金融网络中的最优救助",
+    "translated_abstract": "大范围违约会带来巨大的无谓损失，可以通过向濒临倒闭的企业注入资本来应对。资本注入具有正的外溢效应，能够引发还款的级联效应。但监管机构应该救助哪些企业，才能在确保所有企业具备偿付能力的同时，使资本注入总量最小化？尽管这一问题在一般情况下是NP难的，但对于由随机块模型产生的一类广泛的网络，我们证明了最优救助可以通过一项简单的政策来实现，该政策根据企业的特征及其在网络中的位置来选择救助对象。该设定下的具体例子包括核心-边缘网络。",
+    "tldr": "该论文证明，虽然最优救助问题在一般情况下是NP难的，但对于由随机块模型产生的一类广泛的金融网络（如核心-边缘网络），可以通过一项基于企业特征和网络位置的简单政策实现最优救助。",
+    "en_tdlr": "Although the optimal bailout problem is generally NP-hard, this paper shows that for a wide range of financial networks arising from stochastic block models (including core-periphery networks), the optimal bailout can be implemented by a simple policy that targets firms based on their characteristics and network position."
+}

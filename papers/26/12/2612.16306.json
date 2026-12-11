@@ -1,0 +1,12 @@
+{
+    "title": "Optimal time to sell a stock in the presence of gap, default and volatility risks",
+    "abstract": "arXiv:2612.16306v1 Announce Type: new  Abstract: Consider a small investor who holds a stock that is subject to default risk and seeks to identify the optimal time to sell the asset in the sense of minimizing the ``prophet's drawdown'', which is the ratio of the ultimate maximum of the stock price at the time default and the value of the stock price at the moment of sale. Assuming that default occurs at a constant rate and that at the moment of default there is a random recovery value, we solve this stochastic optimisation problem explicitly in the case the log-price of the stock prior to default is modelled by a general spectrally negative L\\'{e}vy process. We provide an algorithm for the computation of the optimal exercise policy in terms of the L\\'evy measure, volatility and drift parameters of the L\\'evy process and apply this algorithm to a number of widely used models in the literature.",
+    "link": "https://arxiv.org/abs/2612.16306",
+    "context": "Title: Optimal time to sell a stock in the presence of gap, default and volatility risks\nAbstract: arXiv:2612.16306v1 Announce Type: new  Abstract: Consider a small investor who holds a stock that is subject to default risk and seeks to identify the optimal time to sell the asset in the sense of minimizing the ``prophet's drawdown'', which is the ratio of the ultimate maximum of the stock price at the time default and the value of the stock price at the moment of sale. Assuming that default occurs at a constant rate and that at the moment of default there is a random recovery value, we solve this stochastic optimisation problem explicitly in the case the log-price of the stock prior to default is modelled by a general spectrally negative L\\'{e}vy process. We provide an algorithm for the computation of the optimal exercise policy in terms of the L\\'evy measure, volatility and drift parameters of the L\\'evy process and apply this algorithm to a number of widely used models in the literature.",
+    "path": "papers/26/12/2612.16306.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

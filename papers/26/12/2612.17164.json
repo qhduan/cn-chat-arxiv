@@ -1,0 +1,12 @@
+{
+    "title": "Analytical Average Treatment Effect Bounds with Outcome-Dependent Instruments",
+    "abstract": "arXiv:2612.17164v1 Announce Type: new  Abstract: We study instruments that are independent of latent treatment resistance but remain associated with potential outcomes within resistance type. Known directional restrictions then yield outer bounds on the average treatment effect. With continuous variation, the treated and untreated local instrumental variable components bound diagonal marginal responses and hence the marginal treatment effect from above or below. With discrete variation, average potential outcomes are additionally assumed to move in a known direction with resistance, extending local response bounds to the full population. The analytical bounds are explicit and require neither copula specification nor functional set optimization; an optional refinement imposes all observed discrete outcome levels.",
+    "link": "https://arxiv.org/abs/2612.17164",
+    "context": "Title: Analytical Average Treatment Effect Bounds with Outcome-Dependent Instruments\nAbstract: arXiv:2612.17164v1 Announce Type: new  Abstract: We study instruments that are independent of latent treatment resistance but remain associated with potential outcomes within resistance type. Known directional restrictions then yield outer bounds on the average treatment effect. With continuous variation, the treated and untreated local instrumental variable components bound diagonal marginal responses and hence the marginal treatment effect from above or below. With discrete variation, average potential outcomes are additionally assumed to move in a known direction with resistance, extending local response bounds to the full population. The analytical bounds are explicit and require neither copula specification nor functional set optimization; an optional refinement imposes all observed discrete outcome levels.",
+    "path": "papers/26/12/2612.17164.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

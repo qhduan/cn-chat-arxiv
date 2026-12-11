@@ -1,0 +1,12 @@
+{
+    "title": "A Protocol-Based XAI Framework for 5G Intrusion Detection",
+    "abstract": "arXiv:2612.15844v1 Announce Type: cross  Abstract: Machine learning intrusion detection in 5G networks needs explanations that analysts can trust. This work proposes an XAI framework based on interventional TreeSHAP in which each flow is explained against a background set of the same protocol, so that values of different protocols are never mixed. The framework is applied to the 5G-NIDD dataset under binary, multiclass and one-vs-rest formulations, and evaluated for descriptive accuracy, sparsity and stability. Decisions are explained by behavioural features, such as connection counts, destination ports and traffic volumes, rather than the protocol, and removing the top-ranked features degrades detection more than removing random ones.",
+    "link": "https://arxiv.org/abs/2612.15844",
+    "context": "Title: A Protocol-Based XAI Framework for 5G Intrusion Detection\nAbstract: arXiv:2612.15844v1 Announce Type: cross  Abstract: Machine learning intrusion detection in 5G networks needs explanations that analysts can trust. This work proposes an XAI framework based on interventional TreeSHAP in which each flow is explained against a background set of the same protocol, so that values of different protocols are never mixed. The framework is applied to the 5G-NIDD dataset under binary, multiclass and one-vs-rest formulations, and evaluated for descriptive accuracy, sparsity and stability. Decisions are explained by behavioural features, such as connection counts, destination ports and traffic volumes, rather than the protocol, and removing the top-ranked features degrades detection more than removing random ones.",
+    "path": "papers/26/12/2612.15844.json",
+    "total_tokens": 1076,
+    "translated_title": "一种基于协议的5G入侵检测可解释人工智能（XAI）框架",
+    "translated_abstract": "5G网络中的机器学习入侵检测需要分析师能够信任的解释。本工作提出了一种基于干预式TreeSHAP的XAI框架，其中每条流量流都是通过与相同协议的背景数据集进行对比来解释的，从而确保不同协议的取值不会被混淆。该框架应用于5G-NIDD数据集，在二分类、多分类和one-vs-rest等多种任务形式下进行评估，评估指标包括描述准确性、稀疏性和稳定性。研究结果表明，检测决策是由行为特征（如连接次数、目的端口和流量大小）而非协议本身来解释的，并且移除排名靠前的特征比随机移除特征对检测性能的损害更大。",
+    "tldr": "该论文提出了一种基于干预式TreeSHAP、按协议分层对比解释的可解释AI框架，确保5G入侵检测中不同协议的流量特征互不混淆，并通过实验验证了关键行为特征对检测决策的重要性。",
+    "en_tdlr": "This paper proposes a protocol-based interventional TreeSHAP XAI framework for 5G intrusion detection that explains each flow against a same-protocol background set to prevent cross-protocol feature mixing, demonstrating that removing top-ranked behavioral features degrades detection more than random removal."
+}

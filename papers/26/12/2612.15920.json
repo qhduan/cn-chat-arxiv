@@ -1,0 +1,12 @@
+{
+    "title": "Two-commodity kinetic exchange: suppressed condensation, heavy tails",
+    "abstract": "arXiv:2612.15920v1 Announce Type: cross  Abstract: We introduce an autonomous two-commodity kinetic exchange model. A simple geometric condition couples two conserved inventories, suppressing the wealth condensation of one-dimensional models and yielding a bounded, non-ergodic stationary state. The same rule generates heavy-tailed fluctuations without external driving. The impact-volume relation has a robust effective exponent {\\delta} = 0.35, systematically distinct from the empirical {\\delta} = 1/2. This shows that the square-root law is not universal: it requires microscopic ingredients beyond a minimal conservative exchange.",
+    "link": "https://arxiv.org/abs/2612.15920",
+    "context": "Title: Two-commodity kinetic exchange: suppressed condensation, heavy tails\nAbstract: arXiv:2612.15920v1 Announce Type: cross  Abstract: We introduce an autonomous two-commodity kinetic exchange model. A simple geometric condition couples two conserved inventories, suppressing the wealth condensation of one-dimensional models and yielding a bounded, non-ergodic stationary state. The same rule generates heavy-tailed fluctuations without external driving. The impact-volume relation has a robust effective exponent {\\delta} = 0.35, systematically distinct from the empirical {\\delta} = 1/2. This shows that the square-root law is not universal: it requires microscopic ingredients beyond a minimal conservative exchange.",
+    "path": "papers/26/12/2612.15920.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}
