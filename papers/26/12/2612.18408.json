@@ -1,0 +1,12 @@
+{
+    "title": "Memory-based Algorithmic Collusion",
+    "abstract": "arXiv:2612.18408v1 Announce Type: cross  Abstract: Two players in a repeated prisoner's dilemma use finite-precision Q-learning to estimate the returns to cooperation and defection after each action pair. We give conditions on payoffs, the discount factor, and the learning rate under which mutual cooperation has positive limiting stationary frequency as experimentation vanishes. This paper justifies \\cite{Calvano2020}'s concern on price history in algorithmic collusion.",
+    "link": "https://arxiv.org/abs/2612.18408",
+    "context": "Title: Memory-based Algorithmic Collusion\nAbstract: arXiv:2612.18408v1 Announce Type: cross  Abstract: Two players in a repeated prisoner's dilemma use finite-precision Q-learning to estimate the returns to cooperation and defection after each action pair. We give conditions on payoffs, the discount factor, and the learning rate under which mutual cooperation has positive limiting stationary frequency as experimentation vanishes. This paper justifies \\cite{Calvano2020}'s concern on price history in algorithmic collusion.",
+    "path": "papers/26/12/2612.18408.json",
+    "total_tokens": 777,
+    "translated_title": "基于记忆的算法合谋",
+    "translated_abstract": "在重复囚徒困境中，两名参与者使用有限精度的Q学习，在每个行动组合之后估计合作与背叛（背叛/背离）各自的收益。本文给出了关于收益结构、折现因子和学习率的条件，在这些条件下，随着探索行为逐渐消失，相互合作具有正的极限平稳频率。本文为Calvano等人（2020）关于价格历史在算法合谋中作用的担忧提供了理论依据。",
+    "tldr": "本文分析了重复囚徒困境中使用有限精度Q学习的智能体行为，给出了使相互合作在探索消失时仍具有正极限平稳频率的收益、折现因子和学习率条件，从而为算法合谋中价格历史的作用提供了理论依据。",
+    "en_tdlr": "This paper establishes conditions on payoffs, the discount factor, and the learning rate under which mutual cooperation sustains a positive limiting stationary frequency among Q-learning agents in a repeated prisoner's dilemma, providing theoretical justification for the role of price history in algorithmic collusion."
+}

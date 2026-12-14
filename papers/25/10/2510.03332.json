@@ -1,0 +1,12 @@
+{
+    "title": "Non-conservative optimal transport",
+    "abstract": "arXiv:2510.03332v2 Announce Type: replace  Abstract: Motivated by optimal rebalancing of a portfolio, we formalize an optimal transport problem in which the transported mass is scaled by a mass-change factor depending on the source and destination, allowing direct modeling of the creation or destruction of mass. We discuss applications and position the framework alongside unbalanced, entropic, and unnormalized optimal transport. On complete, separable metric spaces, we establish the existence of optimal plans and the equality of the primal and dual values; dual attainment and the existence of optimal maps -- in the perturbative and the quadratic mass-loss regimes -- are obtained under compactness. For power costs, we derive a dynamical-plan analogue of the Benamou-Brenier formulation.",
+    "link": "https://arxiv.org/abs/2510.03332",
+    "context": "Title: Non-conservative optimal transport\nAbstract: arXiv:2510.03332v2 Announce Type: replace  Abstract: Motivated by optimal rebalancing of a portfolio, we formalize an optimal transport problem in which the transported mass is scaled by a mass-change factor depending on the source and destination, allowing direct modeling of the creation or destruction of mass. We discuss applications and position the framework alongside unbalanced, entropic, and unnormalized optimal transport. On complete, separable metric spaces, we establish the existence of optimal plans and the equality of the primal and dual values; dual attainment and the existence of optimal maps -- in the perturbative and the quadratic mass-loss regimes -- are obtained under compactness. For power costs, we derive a dynamical-plan analogue of the Benamou-Brenier formulation.",
+    "path": "papers/25/10/2510.03332.json",
+    "total_tokens": 1018,
+    "translated_title": "非保守最优传输",
+    "translated_abstract": "受投资组合最优再平衡问题的启发，我们形式化了一类新的最优传输问题，其中被传输的质量会依据源点和目的地所决定的质量变化因子进行缩放，从而能够直接对质量的产生或消灭进行建模。我们讨论了相关应用，并将该框架与非平衡最优传输、熵正则化最优传输以及非归一化最优传输进行对比定位。在完备可分的度量空间上，我们证明了最优传输方案的存在性以及原始问题与对偶问题取值相等；在紧性条件下，我们在微扰情形和二次质量损失情形下获得了对偶可达性及最优映射的存在性。对于幂型代价函数，我们推导出了Benamou-Brenier公式的动态方案类比形式。",
+    "tldr": "该论文提出了“非保守最优传输”这一新框架，允许在传输过程中通过质量变化因子直接建模质量的产生与消灭，并建立了完整的对偶理论、最优映射存在性结果以及Benamou-Brenier动态形式。",
+    "en_tdlr": "This paper introduces a non-conservative optimal transport framework that directly models mass creation or destruction via mass-change factors, establishing duality theory, existence of optimal plans and maps, and a Benamou-Brenier dynamic formulation."
+}

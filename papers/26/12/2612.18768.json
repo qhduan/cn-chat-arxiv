@@ -1,0 +1,11 @@
+{
+    "title": "Failure of Correlation Filters in Selecting Contributing Features",
+    "abstract": "arXiv:2612.18768v1 Announce Type: new  Abstract: Many practitioners select features by thresholding their correlation with the target. However, a feature may sometimes not cross the threshold even when, after the data is split into partitions (groups), each partition has a correlation above the threshold. This could make us ignore a feature that plays a role in estimating the target. The pooled correlation can even take the opposite sign of every partition. This paper derives a condition for when this happens and experiments with 17 real datasets: 8 features change sign when the partitions are pooled, at every threshold tested, and adding the partition label to a linear model lowers the test error by 1.2 to 3.4 times.",
+    "link": "https://arxiv.org/abs/2612.18768",
+    "context": "Title: Failure of Correlation Filters in Selecting Contributing Features\nAbstract: arXiv:2612.18768v1 Announce Type: new  Abstract: Many practitioners select features by thresholding their correlation with the target. However, a feature may sometimes not cross the threshold even when, after the data is split into partitions (groups), each partition has a correlation above the threshold. This could make us ignore a feature that plays a role in estimating the target. The pooled correlation can even take the opposite sign of every partition. This paper derives a condition for when this happens and experiments with 17 real datasets: 8 features change sign when the partitions are pooled, at every threshold tested, and adding the partition label to a linear model lowers the test error by 1.2 to 3.4 times.",
+    "path": "papers/26/12/2612.18768.json",
+    "total_tokens": 982,
+    "translated_title": "相关性滤波器在筛选有效特征时的失效",
+    "translated_abstract": "许多从业者在进行特征选择时，会通过与目标变量的相关性设定阈值来筛选特征。然而，有时一个特征即使在被划分成多个分区（组）后，每个分区的相关性都高于阈值，其合并后的相关性却可能无法通过阈值。这可能使我们忽略一个对估计目标变量有实际作用的特征。合并后的相关性甚至可能与每个分区的相关性符号相反。本文推导了这种现象发生时的条件，并在17个真实数据集上进行了实验：在测试的所有阈值下，有8个特征在分区合并后符号发生改变，且将分区标签加入线性模型后，测试误差降低了1.2至3.4倍。",
+    "tldr": "本文揭示了基于相关性阈值筛选特征的缺陷——合并数据的相关性可能与每个分区的相关性符号相反，从而误删真正有效的特征，并推导出该现象发生的理论条件，在17个真实数据集上得到验证。"
+}

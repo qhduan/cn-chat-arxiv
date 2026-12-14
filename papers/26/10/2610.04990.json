@@ -1,0 +1,12 @@
+{
+    "title": "Buying at Support: The Entry Problem under Multi-Skew Brownian Motion",
+    "abstract": "arXiv:2610.04990v2 Announce Type: replace  Abstract: We study when to buy a share that will later be sold optimally, when the price follows a geometric multi-skew Brownian motion whose skew levels model support and resistance. The reward for buying is the exit premium of the liquidation problem solved in a companion paper. This premium is strictly $r$-subharmonic inside the exit continuation region, so buying is optimal only at levels where the price is pushed upward, and the entry problem reduces to a finite one whose value is an upper concave hull of finitely many points. With one support and one resistance, the optimal rule is to buy exactly at the support, in every exit regime, with an explicit value.",
+    "link": "https://arxiv.org/abs/2610.04990",
+    "context": "Title: Buying at Support: The Entry Problem under Multi-Skew Brownian Motion\nAbstract: arXiv:2610.04990v2 Announce Type: replace  Abstract: We study when to buy a share that will later be sold optimally, when the price follows a geometric multi-skew Brownian motion whose skew levels model support and resistance. The reward for buying is the exit premium of the liquidation problem solved in a companion paper. This premium is strictly $r$-subharmonic inside the exit continuation region, so buying is optimal only at levels where the price is pushed upward, and the entry problem reduces to a finite one whose value is an upper concave hull of finitely many points. With one support and one resistance, the optimal rule is to buy exactly at the support, in every exit regime, with an explicit value.",
+    "path": "papers/26/10/2610.04990.json",
+    "total_tokens": 1306,
+    "translated_title": "在支撑位买入：多偏斜布朗运动下的入场问题",
+    "translated_abstract": "我们研究当价格服从几何多偏斜布朗运动、其偏斜水平用以刻画支撑位与阻力位时，应当何时买入一股并随后将其最优卖出。买入的回报是配套论文中所求解的清算问题的退出溢价。该溢价在退出延续区域内是严格 r-次调和的，因此只有在价格被向上推起的水平处买入才是最优的，由此入场问题可化归为一个有限问题，其价值为有限多个点的上凹包络。在存在一个支撑位和一个阻力位的情形下，最优规则是在所有退出情形中都恰好在支撑位买入，并给出显式的价值。",
+    "tldr": "该文证明当价格服从刻画支撑与阻力位的几何多偏斜布朗运动时，最优买入策略是恰好在支撑位入场，入场价值为有限多个点的上凹包络，并在单支撑单阻力情形下给出显式解。",
+    "en_tdlr": "The paper proves that under a geometric multi-skew Brownian motion modeling support and resistance, the optimal entry rule is to buy exactly at support, with the entry value given by the upper concave hull of finitely many points and an explicit solution in the single support-resistance case."
+}

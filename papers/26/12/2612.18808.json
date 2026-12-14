@@ -1,0 +1,12 @@
+{
+    "title": "Workplace Injury Risk and the Gender Wage Gap",
+    "abstract": "arXiv:2612.18808v1 Announce Type: new  Abstract: Men suffer workplace injuries far more often than women. Is part of the gender wage gap compensation for this risk? Using Italian worker, firm, and injury data, we estimate two-way fixed effects models of pay and injuries across firms and broad occupations and decompose employer-occupation pay into pay-schedule and allocation components. Riskier jobs pay more, similarly for men and women, and workplace safety explains 5 percent of the employer-occupation pay gap or 2 percent of the overall gender wage gap, almost entirely through allocation.",
+    "link": "https://arxiv.org/abs/2612.18808",
+    "context": "Title: Workplace Injury Risk and the Gender Wage Gap\nAbstract: arXiv:2612.18808v1 Announce Type: new  Abstract: Men suffer workplace injuries far more often than women. Is part of the gender wage gap compensation for this risk? Using Italian worker, firm, and injury data, we estimate two-way fixed effects models of pay and injuries across firms and broad occupations and decompose employer-occupation pay into pay-schedule and allocation components. Riskier jobs pay more, similarly for men and women, and workplace safety explains 5 percent of the employer-occupation pay gap or 2 percent of the overall gender wage gap, almost entirely through allocation.",
+    "path": "papers/26/12/2612.18808.json",
+    "total_tokens": 947,
+    "translated_title": "职场工伤风险与性别工资差距",
+    "translated_abstract": "男性遭受职场工伤的频率远高于女性。性别工资差距的一部分是否是对这种风险的补偿？利用意大利的工人、企业和工伤数据，我们估计了跨企业和广泛职业的工资与工伤的双向固定效应模型，并将雇主-职业层面的工资分解为工资标准和职业配置两个组成部分。研究发现，风险较高的工作报酬更高，且对男性和女性而言程度相近；职场安全因素解释了雇主-职业工资差距的5%，即总体性别工资差距的2%，而这一解释几乎完全来自职业配置差异。",
+    "tldr": "该研究利用意大利数据发现，职场工伤风险的工资补偿约占总体性别工资差距的2%，且几乎完全源于男性更多被配置到高风险职业，而非工资标准本身的差异。",
+    "en_tdlr": "Using Italian data, this study finds that compensation for workplace injury risk explains about 2% of the overall gender wage gap, almost entirely through allocation—men sort into riskier jobs—rather than through differences in pay schedules."
+}

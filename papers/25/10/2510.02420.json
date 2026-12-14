@@ -1,0 +1,12 @@
+{
+    "title": "Higher-arity PAC learning, VC dimension and packing lemma",
+    "abstract": "arXiv:2510.02420v3 Announce Type: replace-cross  Abstract: The aim of this note is to overview some of our work in Chernikov, Towsner'20 (arXiv:2010.00726) developing higher arity VC theory (VC$_n$ dimension), including a generalization of Haussler packing lemma, and an associated tame (slice-wise) hypergraph regularity lemma; and to demonstrate that it characterizes a local strengthening of higher arity PAC learning (PAC$_n$ learning) in $n$-fold product spaces with respect to product measures introduced by Kobayashi, Kuriyama and Takeuchi'15. We also point out how some of the recent results in arXiv:2402.14294, arXiv:2505.15688, arXiv:2509.20404 follow from our work in arXiv:2010.00726.",
+    "link": "https://arxiv.org/abs/2510.02420",
+    "context": "Title: Higher-arity PAC learning, VC dimension and packing lemma\nAbstract: arXiv:2510.02420v3 Announce Type: replace-cross  Abstract: The aim of this note is to overview some of our work in Chernikov, Towsner'20 (arXiv:2010.00726) developing higher arity VC theory (VC$_n$ dimension), including a generalization of Haussler packing lemma, and an associated tame (slice-wise) hypergraph regularity lemma; and to demonstrate that it characterizes a local strengthening of higher arity PAC learning (PAC$_n$ learning) in $n$-fold product spaces with respect to product measures introduced by Kobayashi, Kuriyama and Takeuchi'15. We also point out how some of the recent results in arXiv:2402.14294, arXiv:2505.15688, arXiv:2509.20404 follow from our work in arXiv:2010.00726.",
+    "path": "papers/25/10/2510.02420.json",
+    "total_tokens": 1346,
+    "translated_title": "高元数PAC学习、VC维与填充引理",
+    "translated_abstract": "本文旨在综述我们在 Chernikov 与 Towsner 2020 年的工作（arXiv:2010.00726）中关于发展高元数 VC 理论（VC$_n$ 维）的部分成果，其中包括 Haussler 填充引理的一个推广，以及与之相关的驯顺（按切片）超图正则性引理；并证明该理论刻画了由 Kobayashi、Kuriyama 和 Takeuchi 于 2015 年引入的、在 $n$ 重乘积空间上关于乘积测度的高元数 PAC 学习（PAC$_n$ 学习）的一种局部强化。我们还指出 arXiv:2402.14294、arXiv:2505.15688、arXiv:2509.20404 中的一些近期结果可以从我们在 arXiv:2010.00726 的工作中推导得到。",
+    "tldr": "本文综述了高元数VC理论（VC$_n$维）的发展，包括Haussler填充引理的推广及驯顺超图正则性引理，并证明该理论恰好刻画了乘积空间上高元数PAC学习的一种局部强化。",
+    "en_tdlr": "This note overviews the development of higher-arity VC theory (VC$_n$ dimension), including a generalization of Haussler's packing lemma and a tame hypergraph regularity lemma, and demonstrates that it characterizes a local strengthening of higher-arity PAC learning in product spaces with respect to product measures."
+}

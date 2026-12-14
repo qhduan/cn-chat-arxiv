@@ -1,0 +1,12 @@
+{
+    "title": "From Prompt to Portfolio: Generative AI and Retail Investment",
+    "abstract": "arXiv:2612.17424v1 Announce Type: cross  Abstract: Generative AI has become one of the most rapidly adopted technologies, and this adoption extends to financial advice. Do individuals act on this advice? I study the staggered adoption of generative AI for financial advice by retail investors and its effects on their investment decisions and portfolio allocations. AI advice shifts new investment away from individual stocks and toward low-cost index funds, with corresponding changes in portfolio holdings. Using data linking investors' prompts and AI answers to their transactions and portfolio holdings, I find high rates of advice implementation.",
+    "link": "https://arxiv.org/abs/2612.17424",
+    "context": "Title: From Prompt to Portfolio: Generative AI and Retail Investment\nAbstract: arXiv:2612.17424v1 Announce Type: cross  Abstract: Generative AI has become one of the most rapidly adopted technologies, and this adoption extends to financial advice. Do individuals act on this advice? I study the staggered adoption of generative AI for financial advice by retail investors and its effects on their investment decisions and portfolio allocations. AI advice shifts new investment away from individual stocks and toward low-cost index funds, with corresponding changes in portfolio holdings. Using data linking investors' prompts and AI answers to their transactions and portfolio holdings, I find high rates of advice implementation.",
+    "path": "papers/26/12/2612.17424.json",
+    "total_tokens": 808,
+    "translated_title": "从提示词到投资组合：生成式AI与散户投资",
+    "translated_abstract": "生成式AI已成为采用速度最快的技术之一，这种应用已经延伸到金融咨询领域。个人是否会根据这些建议采取行动？本文研究了散户投资者逐步采用生成式AI获取金融咨询的过程，及其对投资决策和资产配置的影响。研究发现，AI建议使新投资从个股转向低成本的指数基金，投资组合持仓也随之发生相应变化。通过将投资者的提问和AI的回答与其交易记录及投资组合持仓数据相关联，本文发现AI建议的实施率很高。",
+    "tldr": "生成式AI的金融建议会显著改变散户投资者的行为——促使他们从个股投资转向低成本指数基金，且投资者对AI建议的实际执行率很高。",
+    "en_tdlr": "Generative AI financial advice significantly reshapes retail investors' behavior, shifting new investments from individual stocks toward low-cost index funds, with remarkably high rates of advice implementation."
+}

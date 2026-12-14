@@ -1,0 +1,12 @@
+{
+    "title": "\"Drunk Man\" Saves Our Lives: Route Planning by a Biased Random Walk Mode",
+    "abstract": "arXiv:2010.03365v2 Announce Type: replace-cross  Abstract: Based on the hurricane striking Puerto Rico in 2017, we developed a transportable disaster response system \"DroneGo\" featuring a drone fleet capable of delivering the medical package and videoing roads. Covering with a genetic algorithm and a biased random walk model mimicking a drunk man to explore feasible routes on a field with altitude and road information. A proposal mechanism guaranteeing stochasticity and an objective function biasing randomness are combined. The results showed high performance though time-consuming.",
+    "link": "https://arxiv.org/abs/2010.03365",
+    "context": "Title: \"Drunk Man\" Saves Our Lives: Route Planning by a Biased Random Walk Mode\nAbstract: arXiv:2010.03365v2 Announce Type: replace-cross  Abstract: Based on the hurricane striking Puerto Rico in 2017, we developed a transportable disaster response system \"DroneGo\" featuring a drone fleet capable of delivering the medical package and videoing roads. Covering with a genetic algorithm and a biased random walk model mimicking a drunk man to explore feasible routes on a field with altitude and road information. A proposal mechanism guaranteeing stochasticity and an objective function biasing randomness are combined. The results showed high performance though time-consuming.",
+    "path": "papers/20/10/2010.03365.json",
+    "total_tokens": 939,
+    "translated_title": "“醉汉”拯救生命：基于有偏随机游走模式的路径规划",
+    "translated_abstract": "基于2017年飓风袭击波多黎各的事件，我们开发了一套可迁移的灾害响应系统\"DroneGo\"，该系统配备无人机机队，能够投送医疗包裹并拍摄道路视频。系统采用遗传算法与模拟“醉汉”行走的有偏随机游走模型，在包含海拔和道路信息的场地上探索可行路线。该方法将保证随机性的提议机制与使随机性产生偏向的目标函数相结合。结果表明该方法性能优异，尽管计算耗时较长。",
+    "tldr": "本文针对2017年波多黎各飓风灾害开发了基于无人机机队的灾害响应系统DroneGo，创新性地将遗传算法与模拟醉汉行走的有偏随机游走模型相结合进行路径规划，在包含海拔和道路信息的场地上实现了高性能的可行路线探索。",
+    "en_tdlr": "This paper develops a drone-fleet-based disaster response system \"DroneGo\" for the 2017 Puerto Rico hurricane, innovatively combining a genetic algorithm with a biased random walk model mimicking a drunk man's movement to plan routes, achieving high-performance exploration of feasible routes on terrain with altitude and road information."
+}
