@@ -1,0 +1,12 @@
+{
+    "title": "Cheap Robots",
+    "abstract": "arXiv:2612.20346v1 Announce Type: new  Abstract: Ever cheaper robots can reduce lifetime welfare even when every generation becomes a capital owner. In a two-period overlapping-generations economy, labor and robots produce consumption goods and new robots, while land is in fixed supply. Improving robot production raises output and retirement consumption but lowers wages. Successive generations become worse off when households are sufficiently impatient or land's income share is sufficiently large. A permanent tax on land rents finances transfers to the young and raises long-run growth. However, in all but one calibration from prior literature, successive generations become better off even in the absence of intergenerational transfers.",
+    "link": "https://arxiv.org/abs/2612.20346",
+    "context": "Title: Cheap Robots\nAbstract: arXiv:2612.20346v1 Announce Type: new  Abstract: Ever cheaper robots can reduce lifetime welfare even when every generation becomes a capital owner. In a two-period overlapping-generations economy, labor and robots produce consumption goods and new robots, while land is in fixed supply. Improving robot production raises output and retirement consumption but lowers wages. Successive generations become worse off when households are sufficiently impatient or land's income share is sufficiently large. A permanent tax on land rents finances transfers to the young and raises long-run growth. However, in all but one calibration from prior literature, successive generations become better off even in the absence of intergenerational transfers.",
+    "path": "papers/26/12/2612.20346.json",
+    "total_tokens": 1324,
+    "translated_title": "廉价机器人",
+    "translated_abstract": "即使每一代人都成为资本所有者，日益廉价的机器人仍可能降低终身福利。在一个两期世代交叠经济中，劳动力与机器人共同生产消费品和新机器人，而土地供给是固定的。改进机器人生产会提高产出和退休期消费，但会压低工资。当家庭足够缺乏耐心（贴现率较高）或土地收入份额足够大时，后续各代人的境况会变差。对地租征收永久性税收可以为向年轻人的转移支付提供资金，并提高长期增长。然而，在既有文献的校准中，除一个例外情形外，即使没有代际转移支付，后续各代人的境况也会变得更好。",
+    "tldr": "该论文在一个土地固定供给的两期世代交叠经济模型中证明，即使机器人廉价到使每代人都成为资本所有者，机器人生产技术的进步仍可能通过压低工资降低后续世代的终身福利，而对地租征税以资助年轻人转移支付可提高长期增长，但绝大多数校准显示后代福利最终仍会改善。",
+    "en_tdlr": "In a two-period overlapping-generations economy with fixed land supply, ever-cheaper robots can reduce the lifetime welfare of successive generations by depressing wages, while a permanent land-rent tax financing transfers to the young raises long-run growth—yet in nearly all calibrations, successive generations still end up better off."
+}

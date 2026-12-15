@@ -1,0 +1,12 @@
+{
+    "title": "The role of failure and tacit knowledge in scientific research",
+    "abstract": "arXiv:2612.22026v1 Announce Type: cross  Abstract: This short essay discusses how the record of failure is captured in the corpus of scientific knowledge and how it is not (yet) available to train AI systems. We also touch on the implications for human and machine learning.",
+    "link": "https://arxiv.org/abs/2612.22026",
+    "context": "Title: The role of failure and tacit knowledge in scientific research\nAbstract: arXiv:2612.22026v1 Announce Type: cross  Abstract: This short essay discusses how the record of failure is captured in the corpus of scientific knowledge and how it is not (yet) available to train AI systems. We also touch on the implications for human and machine learning.",
+    "path": "papers/26/12/2612.22026.json",
+    "total_tokens": 572,
+    "translated_title": "失败与隐性知识在科学研究中的作用",
+    "translated_abstract": "这篇短文讨论了失败的记录如何被记录在科学知识语料库中，以及这些记录为何（目前还）无法用于训练人工智能系统。我们还探讨了这对人类学习和机器学习的影响与启示。",
+    "tldr": "论文指出失败的记录大多未能被科学知识语料库所捕获，因而无法用于训练AI系统，并探讨了这对人类学习与机器学习的深远影响。",
+    "en_tdlr": "The paper argues that records of failure are largely not captured in the corpus of scientific knowledge and are thus unavailable for training AI systems, discussing the implications for both human and machine learning."
+}

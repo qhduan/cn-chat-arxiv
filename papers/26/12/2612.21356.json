@@ -1,0 +1,11 @@
+{
+    "title": "Dividing the Rents",
+    "abstract": "arXiv:2612.21356v1 Announce Type: new  Abstract: Rent-sharing elasticities are widely used as measures of labor market imperfections. A common reading of the literature suggests that wages respond to productivity with a rent-sharing elasticity of around 0.1. We revisit this literature, finding that elasticities are reported inconsistently across studies involving different target parameters and shock normalizations, and show that these choices matter substantively. The normalization of demand shocks by firm size, as is often done in this literature, introduces a division bias that severely attenuates conventional estimates. Our findings suggest that the rent-sharing elasticities are two to five times the current consensus value.",
+    "link": "https://arxiv.org/abs/2612.21356",
+    "context": "Title: Dividing the Rents\nAbstract: arXiv:2612.21356v1 Announce Type: new  Abstract: Rent-sharing elasticities are widely used as measures of labor market imperfections. A common reading of the literature suggests that wages respond to productivity with a rent-sharing elasticity of around 0.1. We revisit this literature, finding that elasticities are reported inconsistently across studies involving different target parameters and shock normalizations, and show that these choices matter substantively. The normalization of demand shocks by firm size, as is often done in this literature, introduces a division bias that severely attenuates conventional estimates. Our findings suggest that the rent-sharing elasticities are two to five times the current consensus value.",
+    "path": "papers/26/12/2612.21356.json",
+    "total_tokens": 948,
+    "translated_title": "分配租金",
+    "translated_abstract": "租金分成弹性被广泛用作衡量劳动力市场不完善程度的指标。对文献的普遍解读表明，工资对生产率的响应表现为约0.1的租金分成弹性。我们重新审视了这一文献，发现各研究在报告弹性时并不一致，涉及不同的目标参数和冲击标准化方法，并证明这些选择对结果有实质性影响。该文献中常见的按企业规模对需求冲击进行标准化的做法，引入了一种除法偏差，严重削弱了传统估计值。我们的研究结果表明，租金分成弹性是当前共识值的二至五倍。",
+    "tldr": "本文重新审视租金分成弹性文献，发现按企业规模标准化需求冲击会引入除法偏差并严重低估弹性，指出真实的租金分成弹性应为当前共识值0.1的二至五倍。"
+}

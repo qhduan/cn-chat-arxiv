@@ -1,0 +1,12 @@
+{
+    "title": "Bayes Prior Selection by Alpha Divergence",
+    "abstract": "arXiv:2612.19966v1 Announce Type: cross  Abstract: In this paper, we consider the Bayes prior selection problem. To determine the Bayesian predictive density, we define a risk function by using the alpha divergence from a true density to a predictive density. We prove that, in the context of statistical decision theory, the family of Bayes rules is essentially complete in the family of predictive rules under the risk function.",
+    "link": "https://arxiv.org/abs/2612.19966",
+    "context": "Title: Bayes Prior Selection by Alpha Divergence\nAbstract: arXiv:2612.19966v1 Announce Type: cross  Abstract: In this paper, we consider the Bayes prior selection problem. To determine the Bayesian predictive density, we define a risk function by using the alpha divergence from a true density to a predictive density. We prove that, in the context of statistical decision theory, the family of Bayes rules is essentially complete in the family of predictive rules under the risk function.",
+    "path": "papers/26/12/2612.19966.json",
+    "total_tokens": 749,
+    "translated_title": "基于Alpha散度的贝叶斯先验选择",
+    "translated_abstract": "在本文中，我们考虑贝叶斯先验选择问题。为了确定贝叶斯预测密度，我们利用从真实密度到预测密度的alpha散度定义了一个风险函数。我们证明，在统计决策理论的框架下，在该风险函数下，贝叶斯规则族在预测规则族中是本质完备的。",
+    "tldr": "本文利用alpha散度定义风险函数，证明了在统计决策理论框架下贝叶斯规则族在预测规则族中是本质完备的，从而为贝叶斯先验选择提供了理论依据。",
+    "en_tdlr": "This paper defines a risk function via alpha divergence and proves that, under statistical decision theory, the family of Bayes rules is essentially complete in the family of predictive rules, providing a theoretical foundation for Bayes prior selection."
+}

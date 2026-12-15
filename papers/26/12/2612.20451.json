@@ -1,0 +1,12 @@
+{
+    "title": "How much can a short panel reveal about inefficiency? Inference in stochastic frontier models with fixed effects",
+    "abstract": "arXiv:2612.20451v1 Announce Type: new  Abstract: In short panels, random shocks can obscure transitory inefficiency. How precisely can efficiency gaps be measured once fixed effects absorb persistent productivity differences? Using Haar integration, this paper shows why a third period matters. Differencing two observations eliminates skewness, whereas contrasts across three or more periods can retain it. Under Gaussian noise and nonzero leading cumulants, the local lower bound on the diameter of confidence regions changes from order $N^{-1/4}$ to $N^{-1/3}$ for N producers. When inefficiency is small, a uniform prior on its relative scale can produce credible bounds with less than nominal coverage. Inverting Monte Carlo rank tests ensures finite-sample coverage under the specified laws. For the same 805 Vietnamese rice-farming households, the 95\\% confidence sets from three and five waves both allow equal efficiency across input benchmarks. The upper bound on the gap between the low an",
+    "link": "https://arxiv.org/abs/2612.20451",
+    "context": "Title: How much can a short panel reveal about inefficiency? Inference in stochastic frontier models with fixed effects\nAbstract: arXiv:2612.20451v1 Announce Type: new  Abstract: In short panels, random shocks can obscure transitory inefficiency. How precisely can efficiency gaps be measured once fixed effects absorb persistent productivity differences? Using Haar integration, this paper shows why a third period matters. Differencing two observations eliminates skewness, whereas contrasts across three or more periods can retain it. Under Gaussian noise and nonzero leading cumulants, the local lower bound on the diameter of confidence regions changes from order $N^{-1/4}$ to $N^{-1/3}$ for N producers. When inefficiency is small, a uniform prior on its relative scale can produce credible bounds with less than nominal coverage. Inverting Monte Carlo rank tests ensures finite-sample coverage under the specified laws. For the same 805 Vietnamese rice-farming households, the 95\\% confidence sets from three and five waves both allow equal efficiency across input benchmarks. The upper bound on the gap between the low an",
+    "path": "papers/26/12/2612.20451.json",
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

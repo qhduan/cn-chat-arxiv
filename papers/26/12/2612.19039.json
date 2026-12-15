@@ -1,0 +1,12 @@
+{
+    "title": "An Agentic Bug-Hunt in SymPy",
+    "abstract": "arXiv:2612.19039v1 Announce Type: cross  Abstract: The open-source computer algebra system SymPy is a core piece of mathematical infrastructure, widely trusted as an oracle for symbolic computation. In this work, we present an agentic harness, built on current coding agents, that audits such software: it searches for candidate correctness bugs, independently verifies them, checks for public duplicates, diagnoses likely source-level mechanisms, and emits reproducible artifact bundles. Applied to SymPy, the harness finds many silent correctness failures in routine algebra and calculus. We present a curated catalog of representative bugs, each accompanied by code that reproduces the failure and a likely explanation of the root cause.",
+    "link": "https://arxiv.org/abs/2612.19039",
+    "context": "Title: An Agentic Bug-Hunt in SymPy\nAbstract: arXiv:2612.19039v1 Announce Type: cross  Abstract: The open-source computer algebra system SymPy is a core piece of mathematical infrastructure, widely trusted as an oracle for symbolic computation. In this work, we present an agentic harness, built on current coding agents, that audits such software: it searches for candidate correctness bugs, independently verifies them, checks for public duplicates, diagnoses likely source-level mechanisms, and emits reproducible artifact bundles. Applied to SymPy, the harness finds many silent correctness failures in routine algebra and calculus. We present a curated catalog of representative bugs, each accompanied by code that reproduces the failure and a likely explanation of the root cause.",
+    "path": "papers/26/12/2612.19039.json",
+    "total_tokens": 954,
+    "translated_title": "SymPy中的智能体式缺陷搜寻",
+    "translated_abstract": "开源计算机代数系统SymPy是数学基础设施的核心组成部分，被广泛信任作为符号计算的权威参照（oracle）。在这项工作中，我们提出了一个基于当前编码智能体构建的智能体化审计框架，用于审计此类软件：它搜索候选的正确性缺陷，独立验证这些缺陷，检查是否与公开已知问题重复，诊断可能的源代码层面机制，并输出可复现的工件包。将该框架应用于SymPy后，它在常规代数和微积分运算中发现了许多静默的正确性失败。我们呈现了一份精心整理的代表性缺陷目录，每个缺陷都附有可复现该失败的代码以及对根本原因的可能解释。",
+    "tldr": "本文构建了一个基于编码智能体的自动化审计框架，能够搜寻、独立验证、去重并诊断SymPy中的正确性缺陷，在常规代数与微积分运算中发现了大量静默错误。",
+    "en_tdlr": "This paper builds an agentic harness on coding agents that automatically hunts for, verifies, deduplicates, and diagnoses correctness bugs in SymPy, uncovering many silent failures in routine algebra and calculus."
+}

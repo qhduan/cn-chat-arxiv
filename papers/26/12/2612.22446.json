@@ -1,0 +1,12 @@
+{
+    "title": "Robust Surplus Extraction with a Benevolent Agent",
+    "abstract": "arXiv:2612.22446v1 Announce Type: new  Abstract: In a robust monopoly pricing problem, how much more surplus can the monopolist extract by contracting with an agent who knows demand and cares about consumer surplus? We show that she can extract almost as much as if the agent revealed demand for free and paid the monopolist his full valuation of the resulting consumer surplus, for every demand curve and in every equilibrium. This payoff approaches the entire gains from trade as the agent's weight on consumer surplus approaches that on monetary transfers. Interestingly, the monopolist may refuse to learn demand before contracting, even if learning is free.",
+    "link": "https://arxiv.org/abs/2612.22446",
+    "context": "Title: Robust Surplus Extraction with a Benevolent Agent\nAbstract: arXiv:2612.22446v1 Announce Type: new  Abstract: In a robust monopoly pricing problem, how much more surplus can the monopolist extract by contracting with an agent who knows demand and cares about consumer surplus? We show that she can extract almost as much as if the agent revealed demand for free and paid the monopolist his full valuation of the resulting consumer surplus, for every demand curve and in every equilibrium. This payoff approaches the entire gains from trade as the agent's weight on consumer surplus approaches that on monetary transfers. Interestingly, the monopolist may refuse to learn demand before contracting, even if learning is free.",
+    "path": "papers/26/12/2612.22446.json",
+    "total_tokens": 1001,
+    "translated_title": "与仁慈代理人进行稳健的剩余提取",
+    "translated_abstract": "在一个稳健的垄断定价问题中，垄断者通过与一位了解需求且关心消费者剩余的代理人签订合同，能够多提取多少剩余？我们证明，对于每一条需求曲线和每一个均衡，她能够提取的剩余几乎相当于如下情形：代理人免费披露需求信息，并向垄断者支付其对由此产生的消费者剩余的全部估值。随着代理人对消费者剩余的权重逐渐接近其对货币转移支付的权重，这一收益将趋近全部贸易利得。有趣的是，即使在了解需求是免费的情况下，垄断者也可能拒绝在签约之前去了解需求。",
+    "tldr": "本文证明在稳健垄断定价问题中，垄断者通过与一位了解需求且关心消费者剩余的仁慈代理人签约，几乎可以提取与免费获得需求信息并获得消费者剩余全额估值时同样多的剩余，且当代理人对消费者剩余的权重足够高时，其收益趋近全部贸易利得。",
+    "en_tdlr": "The paper shows that in a robust monopoly pricing problem, a monopolist contracting with a benevolent agent who knows demand and cares about consumer surplus can extract almost as much surplus as if demand were revealed for free and the agent paid his full valuation of the resulting consumer surplus, with payoffs approaching all gains from trade as the agent's weight on consumer surplus approaches his weight on monetary transfers."
+}

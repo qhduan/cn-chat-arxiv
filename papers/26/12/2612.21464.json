@@ -1,0 +1,12 @@
+{
+    "title": "Delegated Bidding",
+    "abstract": "arXiv:2612.21464v1 Announce Type: new  Abstract: We study a situation in which principals hire agents to bid in an auction. The principals must induce their agents to (unobservably) acquire costly information about the value of the object, and then appropriately condition their bids on this information. The principals thus face a competing-mechanisms problem with interdependent valuations among agents subject to moral hazard. We establish the existence of an equilibrium. We characterize the distortions induced in the agents' bids by the principals' efforts to reduce the agents' rents, identifying circumstances under which these distortions induce underbidding and overbidding.",
+    "link": "https://arxiv.org/abs/2612.21464",
+    "context": "Title: Delegated Bidding\nAbstract: arXiv:2612.21464v1 Announce Type: new  Abstract: We study a situation in which principals hire agents to bid in an auction. The principals must induce their agents to (unobservably) acquire costly information about the value of the object, and then appropriately condition their bids on this information. The principals thus face a competing-mechanisms problem with interdependent valuations among agents subject to moral hazard. We establish the existence of an equilibrium. We characterize the distortions induced in the agents' bids by the principals' efforts to reduce the agents' rents, identifying circumstances under which these distortions induce underbidding and overbidding.",
+    "path": "papers/26/12/2612.21464.json",
+    "total_tokens": 879,
+    "translated_title": "委托竞价",
+    "translated_abstract": "我们研究了一种情形：委托人雇佣代理人代其参与拍卖竞价。委托人必须激励其代理人以（不可观测的方式）付出成本去获取关于标的物价值的信息，并促使代理人依据这些信息适当地调整其出价。因此，委托人面临一个在代理人估值相互依赖且存在道德风险条件下的竞争性机制设计问题。我们证明了均衡的存在性，并刻画了委托人为压缩代理人信息租金所作的努力在代理人出价中引发的扭曲，识别出在何种情况下这些扭曲会导致出价过低与出价过高。",
+    "tldr": "该论文研究了委托人雇佣代理人竞价拍卖中的激励问题，证明了均衡的存在性，并刻画了委托人为降低代理人租金而造成的出价扭曲，识别出导致出价过低或出价过高的具体情形。",
+    "en_tdlr": "This paper studies principals hiring agents to bid in auctions under moral hazard, establishes the existence of equilibrium, and characterizes the bid distortions induced by principals' efforts to reduce agents' rents, identifying conditions under which underbidding and overbidding arise."
+}

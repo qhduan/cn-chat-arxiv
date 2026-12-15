@@ -1,0 +1,12 @@
+{
+    "title": "Robust Advice from Artificial Intelligence",
+    "abstract": "arXiv:2612.19770v1 Announce Type: new  Abstract: We study how privately informed experts use AI advice. We model AI as a certified but under-specified recommender system: a black box with a minimum performance guarantee. Experts maximize worst-case expected payoffs using their private signals and AI advice. We characterize when they ignore AI, combine its advice with their signals, or delegate to it. Recasting this problem as a choice of reliance on AI, we derive optimal robust strategies and identify the best/worst expert matches. Equally-skilled experts can obtain different guaranteed gains from the same AI, so separate human and AI benchmarks need not predict their combined performance.",
+    "link": "https://arxiv.org/abs/2612.19770",
+    "context": "Title: Robust Advice from Artificial Intelligence\nAbstract: arXiv:2612.19770v1 Announce Type: new  Abstract: We study how privately informed experts use AI advice. We model AI as a certified but under-specified recommender system: a black box with a minimum performance guarantee. Experts maximize worst-case expected payoffs using their private signals and AI advice. We characterize when they ignore AI, combine its advice with their signals, or delegate to it. Recasting this problem as a choice of reliance on AI, we derive optimal robust strategies and identify the best/worst expert matches. Equally-skilled experts can obtain different guaranteed gains from the same AI, so separate human and AI benchmarks need not predict their combined performance.",
+    "path": "papers/26/12/2612.19770.json",
+    "total_tokens": 1019,
+    "translated_title": "来自人工智能的稳健建议",
+    "translated_abstract": "我们研究拥有私有信息的专家如何使用AI建议。我们将AI建模为一个经过认证但规格不完全的推荐系统：一个具有最低性能保证的黑盒。专家们利用自己的私有信号和AI建议来最大化最坏情况下的预期收益。我们刻画了专家何时忽略AI、何时将其建议与自身信号相结合、何时将决策委托给AI。通过将这一问题重新表述为对AI依赖程度的选择，我们推导出最优的稳健策略，并识别出专家与AI的最佳和最差匹配。能力相当的专家从同一个AI中获得的保证收益可能不同，因此单独评估人类和AI的基准指标未必能预测二者结合后的表现。",
+    "tldr": "本文将AI建模为有认证但规格不完全的黑盒推荐系统，研究拥有私有信息的专家在忽略、结合或委托AI之间的最优稳健策略，并揭示同等能力的专家从同一AI获得的保证收益可能不同，因而人类与AI各自的基准无法预测二者组合的表现。",
+    "en_tdlr": "This paper models AI as a certified but under-specified black-box recommender system, characterizes privately informed experts' optimal robust strategies to ignore, combine with, or delegate to AI advice, and shows that equally-skilled experts can obtain different guaranteed gains from the same AI, so separate human and AI benchmarks need not predict their combined performance."
+}

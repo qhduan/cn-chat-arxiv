@@ -1,0 +1,12 @@
+{
+    "title": "YOLOEZ: A Graphical Interface for Data Labeling, Training, and Inference with YOLO",
+    "abstract": "arXiv:2612.22727v1 Announce Type: cross  Abstract: YOLOEZ is an open-source, cross-platform desktop application that provides a complete, no-code pipeline for developing and deploying YOLO11 (You Only Look Once) computer vision models. The application guides users through three independent workflows, including dataset labeling, model training, and inference. All functionality is exposed through a graphical interface built with PyQt5, eliminating the need for command-line interaction or Python programming. YOLOEZ supports both bounding-box object detection and polygon-based instance segmentation tasks, and is distributed as a standalone executable for Windows and Linux that requires no Python installation.",
+    "link": "https://arxiv.org/abs/2612.22727",
+    "context": "Title: YOLOEZ: A Graphical Interface for Data Labeling, Training, and Inference with YOLO\nAbstract: arXiv:2612.22727v1 Announce Type: cross  Abstract: YOLOEZ is an open-source, cross-platform desktop application that provides a complete, no-code pipeline for developing and deploying YOLO11 (You Only Look Once) computer vision models. The application guides users through three independent workflows, including dataset labeling, model training, and inference. All functionality is exposed through a graphical interface built with PyQt5, eliminating the need for command-line interaction or Python programming. YOLOEZ supports both bounding-box object detection and polygon-based instance segmentation tasks, and is distributed as a standalone executable for Windows and Linux that requires no Python installation.",
+    "path": "papers/26/12/2612.22727.json",
+    "total_tokens": 1023,
+    "translated_title": "YOLOEZ：用于YOLO数据标注、训练与推理的图形界面",
+    "translated_abstract": "YOLOEZ是一款开源、跨平台的桌面应用程序，为开发和部署YOLO11（You Only Look Once）计算机视觉模型提供了完整的无代码流程。该应用引导用户完成三个独立的工作流程，包括数据集标注、模型训练和推理。所有功能均通过基于PyQt5构建的图形界面呈现，无需命令行交互或Python编程。YOLOEZ同时支持边界框目标检测和基于多边形的实例分割任务，并以独立可执行文件的形式发布于Windows和Linux平台，无需安装Python。",
+    "tldr": "YOLOEZ是一款开源跨平台桌面应用，通过PyQt5图形界面为YOLO11模型提供从数据标注、训练到推理的完整无代码流程，用户无需命令行或Python编程即可完成目标检测与实例分割任务。",
+    "en_tdlr": "YOLOEZ is an open-source, cross-platform desktop application that provides a complete no-code graphical pipeline for data labeling, training, and inference with YOLO11, supporting both object detection and instance segmentation without any programming requirements."
+}

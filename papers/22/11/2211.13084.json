@@ -4,7 +4,9 @@
     "link": "http://arxiv.org/abs/2211.13084",
     "context": "Title: Runtime Analysis for the NSGA-II: Proving, Quantifying, and Explaining the Inefficiency For Many Objectives. (arXiv:2211.13084v3 [cs.NE] UPDATED)\nAbstract: The NSGA-II is one of the most prominent algorithms to solve multi-objective optimization problems. Despite numerous successful applications, several studies have shown that the NSGA-II is less effective for larger numbers of objectives. In this work, we use mathematical runtime analyses to rigorously demonstrate and quantify this phenomenon. We show that even on the simple $m$-objective generalization of the discrete OneMinMax benchmark, where every solution is Pareto optimal, the NSGA-II also with large population sizes cannot compute the full Pareto front (objective vectors of all Pareto optima) in sub-exponential time when the number of objectives is at least three. The reason for this unexpected behavior lies in the fact that in the computation of the crowding distance, the different objectives are regarded independently. This is not a problem for two objectives, where any sorting of a pair-wise incomparable set of solutions according to one objective is also such a sorting accord",
     "path": "papers/22/11/2211.13084.json",
-    "total_tokens": 888,
-    "tldr": "运用数学运行时分析严格证明了 NSGA-II 处理多个目标时效果较差，原因在于在计算拥挤距离时，不同的目标是独立考虑的。",
-    "en_tdlr": "Our mathematical runtime analysis proves and quantifies that NSGA-II is less effective for larger numbers of objectives. This is because the different objectives are regarded independently when computing the crowding distance."
+    "total_tokens": 1275,
+    "tldr": "本文通过数学运行时间分析严格证明并量化了NSGA-II在目标数达到三个及以上时，即使采用大种群规模也无法在亚指数时间内计算出完整帕累托前沿的低效性，其根本原因在于拥挤距离计算中各目标被独立对待。",
+    "en_tdlr": "This paper rigorously proves and quantifies through mathematical runtime analysis that the NSGA-II cannot compute the full Pareto front in sub-exponential time when there are three or more objectives, even with large population sizes, due to the independent treatment of different objectives in the crowding distance computation.",
+    "translated_title": "NSGA-II的运行时间分析：证明、量化并解释其在多目标情况下的低效性",
+    "translated_abstract": "NSGA-II是解决多目标优化问题最著名的算法之一。尽管它有众多成功的应用，但多项研究表明，当目标数量较多时，NSGA-II的效果较差。在这项工作中，我们使用数学运行时间分析来严格地证明和量化这一现象。我们表明，即使在离散OneMinMax基准问题的简单$m$目标泛化上（其中每个解都是帕累托最优的），当目标数量至少为三个时，即使使用较大的种群规模，NSGA-II也无法在亚指数时间内计算出完整的帕累托前沿（所有帕累托最优解的目标向量）。这种意外行为的原因在于，在计算拥挤距离时，不同的目标是彼此独立看待的。对于两个目标的情况，这不是一个问题，因为对于一个两两不可比的解集合，按其中一个目标进行的任何排序同时也是按另一个目标的排序。"
 }

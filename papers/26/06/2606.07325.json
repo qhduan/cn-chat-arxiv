@@ -1,0 +1,12 @@
+{
+    "title": "Unavoidable Error in Forecasting Distributions from Tracked, Unlabeled, and Resampled Particles",
+    "abstract": "arXiv:2606.07325v2 Announce Type: replace-cross  Abstract: A time-conditioned generator can match every training distribution exactly. How accurately can it predict the distribution at a future time? We quantify the error that remains even with unlimited data at the training dates. Consider flows on the unit cube with densities bounded above and away from zero, gradient velocities tangent to the boundary, and bounded root mean square material acceleration. In dimension $d\\ge3$, for last gap $00$. At shorter gaps the earlier dates can matter. With the last two dates fixed, moving one earlier date can change the ratio of fresh to tracked risk from order one to order $N^{1/(2d)}$.edicted exponents.",
+    "link": "https://arxiv.org/abs/2606.07325",
+    "context": "Title: Unavoidable Error in Forecasting Distributions from Tracked, Unlabeled, and Resampled Particles\nAbstract: arXiv:2606.07325v2 Announce Type: replace-cross  Abstract: A time-conditioned generator can match every training distribution exactly. How accurately can it predict the distribution at a future time? We quantify the error that remains even with unlimited data at the training dates. Consider flows on the unit cube with densities bounded above and away from zero, gradient velocities tangent to the boundary, and bounded root mean square material acceleration. In dimension $d\\ge3$, for last gap $00$. At shorter gaps the earlier dates can matter. With the last two dates fixed, moving one earlier date can change the ratio of fresh to tracked risk from order one to order $N^{1/(2d)}$.edicted exponents.",
+    "path": "papers/26/06/2606.07325.json",
+    "total_tokens": 1586,
+    "translated_title": "从被追踪、未标记和重采样粒子预测分布的不可避免误差",
+    "translated_abstract": "一个时间条件化的生成器可以精确匹配每一个训练分布。那么它能多准确地预测未来时刻的分布呢？我们量化了即使在训练日期拥有无限数据时仍然存在的误差。考虑单位立方体上的流，其密度有上界且远离零，梯度速度与边界相切，且均方根物质加速度有界。在维度 d≥3 时，对于最后的间隔……（原文此处信息不完整）。在较短的间隔下，更早的日期可能会产生影响。在最后两个日期固定的情况下，移动一个更早的日期可以将新鲜样本风险与被追踪样本风险的比值从一阶量级改变为 N^{1/(2d)} 阶量级，与预测的指数相符。",
+    "tldr": "本文量化了时间条件生成器在预测未来时刻分布时、即使训练数据无限也不可避免的误差，并揭示移动更早的训练日期可使新鲜风险与被追踪风险的比值从一阶量级改变为 N^{1/(2d)} 阶量级。",
+    "en_tdlr": "This paper quantifies the unavoidable error in forecasting future distributions with time-conditioned generators even with unlimited training data, showing that moving one earlier training date can change the ratio of fresh to tracked risk from order one to order N^{1/(2d)}."
+}

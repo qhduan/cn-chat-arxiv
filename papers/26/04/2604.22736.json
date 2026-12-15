@@ -1,0 +1,12 @@
+{
+    "title": "An Undecidability Proof for the Plan Existence Problem",
+    "abstract": "arXiv:2604.22736v2 Announce Type: replace-cross  Abstract: The plan existence problem asks, given a goal in the form of a formula in modal logic, an initial epistemic state (a pointed Kripke model), and a set of epistemic actions, whether there exists a sequence of actions that can be applied to reach the goal. We prove that even in the case where the preconditions of the epistemic actions have modal depth at most 1, and there are no postconditions, the plan existence problem is undecidable. The (un)decidability of this problem was previously unknown.",
+    "link": "https://arxiv.org/abs/2604.22736",
+    "context": "Title: An Undecidability Proof for the Plan Existence Problem\nAbstract: arXiv:2604.22736v2 Announce Type: replace-cross  Abstract: The plan existence problem asks, given a goal in the form of a formula in modal logic, an initial epistemic state (a pointed Kripke model), and a set of epistemic actions, whether there exists a sequence of actions that can be applied to reach the goal. We prove that even in the case where the preconditions of the epistemic actions have modal depth at most 1, and there are no postconditions, the plan existence problem is undecidable. The (un)decidability of this problem was previously unknown.",
+    "path": "papers/26/04/2604.22736.json",
+    "total_tokens": 838,
+    "translated_title": "计划存在问题的不可判定性证明",
+    "translated_abstract": "计划存在问题是询问：给定一个以模态逻辑公式形式表示的目标、一个初始认知状态（一个指点的克里普克模型）以及一组认知动作，是否存在一个可以被应用以达成该目标的动作序列。我们证明，即使在认知动作的前提条件的模态深度至多为1且没有后置条件的情况下，计划存在问题也是不可判定的。该问题的（不）可判定性此前是未知的。",
+    "tldr": "本文证明了即使在认知动作的前提条件模态深度至多为1且不存在后置条件的受限情形下，计划存在问题依然是不可判定的，解决了此前悬而未决的可判定性问题。",
+    "en_tdlr": "This paper proves that the plan existence problem is undecidable even under restricted conditions where the preconditions of epistemic actions have modal depth at most 1 and there are no postconditions, resolving a previously open decidability question."
+}

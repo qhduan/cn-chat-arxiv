@@ -1,0 +1,12 @@
+{
+    "title": "Geometric Constraints on Hamiltonians in Affine Holonomy Group Quantization",
+    "abstract": "arXiv:2612.21462v1 Announce Type: new  Abstract: Affine Holonomy Group Quantization (AHGQ) separates the Hamiltonian of a pricing model into a fixed Gaussian contribution and a complementary contribution represented by scalar holonomy. We show how geometric conditions on this holonomy characterize different classes of Hamiltonians through their curvature structures.   These constructions accommodate different classes of financial dynamics within the same Gaussian group, central extension and spatial horizontality conditions. Their distinguishing geometric features are encoded in the complementary holonomy and its associated curvature.",
+    "link": "https://arxiv.org/abs/2612.21462",
+    "context": "Title: Geometric Constraints on Hamiltonians in Affine Holonomy Group Quantization\nAbstract: arXiv:2612.21462v1 Announce Type: new  Abstract: Affine Holonomy Group Quantization (AHGQ) separates the Hamiltonian of a pricing model into a fixed Gaussian contribution and a complementary contribution represented by scalar holonomy. We show how geometric conditions on this holonomy characterize different classes of Hamiltonians through their curvature structures.   These constructions accommodate different classes of financial dynamics within the same Gaussian group, central extension and spatial horizontality conditions. Their distinguishing geometric features are encoded in the complementary holonomy and its associated curvature.",
+    "path": "papers/26/12/2612.21462.json",
+    "total_tokens": 957,
+    "translated_title": "仿射和乐群量子化中哈密顿量的几何约束",
+    "translated_abstract": "仿射和乐群量子化（AHGQ）将定价模型的哈密顿量分离为一个固定的高斯部分和一个由标量和乐表示的补充部分。我们展示了如何通过对该和乐施加几何条件，借助其曲率结构来刻画不同类别的哈密顿量。这些构造能够在相同的高斯群、中心扩张和空间水平性条件下容纳不同类别的金融动力学。它们各自独特的几何特征被编码在补充和乐及其相关曲率之中。",
+    "tldr": "本文通过对标量和乐施加几何条件，利用其曲率结构在统一的高斯群、中心扩张与水平性框架下刻画并区分了不同类别的金融动力学哈密顿量。",
+    "en_tdlr": "This paper shows that geometric conditions on the scalar holonomy and its associated curvature characterize and distinguish different classes of financial Hamiltonians within the unified AHGQ framework of Gaussian group, central extension, and horizontality conditions."
+}

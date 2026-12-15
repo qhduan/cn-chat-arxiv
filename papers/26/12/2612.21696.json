@@ -1,0 +1,12 @@
+{
+    "title": "Return of the Graph: Cost-Effective Large-k ANNS for Production Search and Recommendation",
+    "abstract": "arXiv:2612.21696v1 Announce Type: cross  Abstract: Production search and recommendation return hundreds to thousands of results for downstream reranking. Existing disk-based ANNS systems then spend most I/Os fetching on-disk full-precision vectors of candidates already discovered, which lowers throughput and raises latency. Under typical search and recommendation settings, adjacency lists take most of a graph index's space. RevANN keeps vectors in DRAM and packs the adjacency lists of nearby vectors into shared SSD pages. At 90% recall it serves 4.8 to 10x the QPS per dollar of Helmsman and PipeANN, and matches in-memory HNSW's (0.7 to 1.1x) with 4 to 10x less DRAM.",
+    "link": "https://arxiv.org/abs/2612.21696",
+    "context": "Title: Return of the Graph: Cost-Effective Large-k ANNS for Production Search and Recommendation\nAbstract: arXiv:2612.21696v1 Announce Type: cross  Abstract: Production search and recommendation return hundreds to thousands of results for downstream reranking. Existing disk-based ANNS systems then spend most I/Os fetching on-disk full-precision vectors of candidates already discovered, which lowers throughput and raises latency. Under typical search and recommendation settings, adjacency lists take most of a graph index's space. RevANN keeps vectors in DRAM and packs the adjacency lists of nearby vectors into shared SSD pages. At 90% recall it serves 4.8 to 10x the QPS per dollar of Helmsman and PipeANN, and matches in-memory HNSW's (0.7 to 1.1x) with 4 to 10x less DRAM.",
+    "path": "papers/26/12/2612.21696.json",
+    "total_tokens": 1050,
+    "translated_title": "图的回归：面向生产搜索与推荐的高性价比大k值近似最近邻搜索（ANNS）",
+    "translated_abstract": "生产环境的搜索和推荐系统会返回数百到数千条结果供下游重排序使用。现有的基于磁盘的ANNS系统会将大部分I/O开销用于从磁盘获取已被发现的候选对象的全精度向量，这降低了吞吐量并增加了延迟。在典型的搜索和推荐场景下，邻接表占据了图索引的大部分空间。RevANN将向量保留在DRAM中，并将相邻向量的邻接表打包到共享的SSD页中。在90%召回率下，它每美元提供的QPS是Helmsman和PipeANN的4.8到10倍，并以少4到10倍的DRAM用量达到了内存版HNSW性能的0.7到1.1倍。",
+    "tldr": "RevANN通过将向量保留在DRAM、将邻接表打包进共享SSD页的设计，在大k值生产搜索与推荐场景下实现了比现有磁盘ANNS系统高4.8到10倍的性价比，并以少4到10倍的内存用量达到与内存HNSW相当的性能。",
+    "en_tdlr": "RevANN keeps vectors in DRAM and packs adjacency lists of nearby vectors into shared SSD pages, delivering 4.8-10x higher QPS per dollar than existing disk-based ANNS systems at 90% recall for large-k production search and recommendation, while matching in-memory HNSW's performance with 4-10x less DRAM."
+}

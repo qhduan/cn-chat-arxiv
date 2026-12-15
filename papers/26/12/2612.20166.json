@@ -1,0 +1,11 @@
+{
+    "title": "On some approximations of measures and of option prices",
+    "abstract": "arXiv:2612.20166v1 Announce Type: new  Abstract: With the aim of developing estimation procedures for the law of an asset price based on a finite set of prices of European options on the asset, we discuss approximations of measures, approximations of functionals of such measures, as well as corresponding convergence properties. An approximation scheme for densities of measures on the real line based on squared linear combinations of Hermite functions is considered in some detail.",
+    "link": "https://arxiv.org/abs/2612.20166",
+    "context": "Title: On some approximations of measures and of option prices\nAbstract: arXiv:2612.20166v1 Announce Type: new  Abstract: With the aim of developing estimation procedures for the law of an asset price based on a finite set of prices of European options on the asset, we discuss approximations of measures, approximations of functionals of such measures, as well as corresponding convergence properties. An approximation scheme for densities of measures on the real line based on squared linear combinations of Hermite functions is considered in some detail.",
+    "path": "papers/26/12/2612.20166.json",
+    "total_tokens": 724,
+    "translated_title": "关于测度与期权价格的若干逼近",
+    "translated_abstract": "为了基于有限个关于某资产的欧式期权价格建立该资产价格分布律的估计方法，我们讨论了测度的逼近、此类测度泛函的逼近，以及相应的收敛性质。文中较为详细地考虑了一种基于厄米特函数平方线性组合的、针对实直线上测度密度的逼近方案。",
+    "tldr": "本文旨在利用有限个欧式期权价格估计资产价格的分布律，提出并详细研究了基于厄米特函数平方线性组合的测度密度逼近方案及其收敛性质。"
+}

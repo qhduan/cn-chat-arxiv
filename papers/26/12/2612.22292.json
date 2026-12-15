@@ -1,0 +1,12 @@
+{
+    "title": "Unpacking Persistent Liquidity Traps",
+    "abstract": "arXiv:2612.22292v1 Announce Type: new  Abstract: We derive an analytical framework for persistent liquidity traps/interest rate pegs that nests a number of existing contributions as special cases. We use it to clarify that persistent liquidity traps in standard New Keynesian models are potentially unstable, unless a suitable inflation rate upon exit is selected. We show however that the ``reversal puzzle'' highlighted in Carlstrom, Fuerst & Paustian (2015) cannot be cured by a suitable inflation promise upon exit. To guide future work, we develop a model with inflation inertia and consumption habits to explicitly map the different possibilities that one can expect beyond those documented in the existing literature.",
+    "link": "https://arxiv.org/abs/2612.22292",
+    "context": "Title: Unpacking Persistent Liquidity Traps\nAbstract: arXiv:2612.22292v1 Announce Type: new  Abstract: We derive an analytical framework for persistent liquidity traps/interest rate pegs that nests a number of existing contributions as special cases. We use it to clarify that persistent liquidity traps in standard New Keynesian models are potentially unstable, unless a suitable inflation rate upon exit is selected. We show however that the ``reversal puzzle'' highlighted in Carlstrom, Fuerst & Paustian (2015) cannot be cured by a suitable inflation promise upon exit. To guide future work, we develop a model with inflation inertia and consumption habits to explicitly map the different possibilities that one can expect beyond those documented in the existing literature.",
+    "path": "papers/26/12/2612.22292.json",
+    "total_tokens": 935,
+    "translated_title": "拆解持续性流动性陷阱",
+    "translated_abstract": "我们推导出了一个用于分析持续性流动性陷阱/利率钉住的分析框架，该框架将许多现有研究作为特例纳入其中。我们利用该框架阐明，标准新凯恩斯模型中的持续性流动性陷阱可能是不稳定的，除非在退出时选择合适的通胀率。然而我们表明，Carlstrom、Fuerst 和 Paustian（2015）所强调的“逆转难题”无法通过在退出时作出合适的通胀承诺来解决。为指导未来研究，我们开发了一个包含通胀惯性和消费习惯的模型，以明确映射出超越现有文献所记录的各种可能性。",
+    "tldr": "本文构建了一个统一的分析框架来研究持续性流动性陷阱，揭示了标准新凯恩斯模型中此类陷阱的潜在不稳定性，并证明退出时的通胀承诺无法解决“逆转难题”。",
+    "en_tdlr": "This paper develops a unified analytical framework for persistent liquidity traps, showing they are potentially unstable in standard New Keynesian models and that the \"reversal puzzle\" cannot be cured by suitable inflation promises upon exit."
+}

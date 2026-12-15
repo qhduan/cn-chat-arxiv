@@ -1,0 +1,12 @@
+{
+    "title": "Quadratic Lower Bound for Recursive Teaching Dimension of Finite VC Classes",
+    "abstract": "arXiv:2612.20212v1 Announce Type: new  Abstract: For every sufficiently large $d$, we construct a finite class of VC dimension $d$ in which every concept has teaching dimension $\\Omega(d^2)$. Since recursive teaching dimension is at least the minimum teaching dimension, this matches the $O(d^2)$ upper bound of Hu et al. (2017). We thus answer the question of Simon and Zilles (2015) in the negative and establish the optimality of the greedy teaching algorithm.",
+    "link": "https://arxiv.org/abs/2612.20212",
+    "context": "Title: Quadratic Lower Bound for Recursive Teaching Dimension of Finite VC Classes\nAbstract: arXiv:2612.20212v1 Announce Type: new  Abstract: For every sufficiently large $d$, we construct a finite class of VC dimension $d$ in which every concept has teaching dimension $\\Omega(d^2)$. Since recursive teaching dimension is at least the minimum teaching dimension, this matches the $O(d^2)$ upper bound of Hu et al. (2017). We thus answer the question of Simon and Zilles (2015) in the negative and establish the optimality of the greedy teaching algorithm.",
+    "path": "papers/26/12/2612.20212.json",
+    "total_tokens": 845,
+    "translated_title": "有限VC类递归教学维度的二次下界",
+    "translated_abstract": "对于每个足够大的 $d$，我们构造了一个VC维度为 $d$ 的有限概念类，其中每个概念的教学维度为 $\\Omega(d^2)$。由于递归教学维度至少等于最小教学维度，这一结果与Hu等人（2017）给出的 $O(d^2)$ 上界相匹配。因此，我们对Simon和Zilles（2015）提出的问题给出了否定回答，并确立了贪心教学算法的最优性。",
+    "tldr": "本文构造了一个VC维度为d的有限概念类，证明其中每个概念的教学维度为Ω(d²)，从而否定了Simon和Zilles（2015）的猜想并证明了贪心教学算法的最优性。",
+    "en_tdlr": "This paper constructs a finite concept class of VC dimension d where every concept has teaching dimension Ω(d²), negatively resolving the open question of Simon and Zilles (2015) and establishing the optimality of the greedy teaching algorithm."
+}

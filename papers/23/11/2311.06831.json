@@ -1,0 +1,12 @@
+{
+    "title": "Quasi-Bayes in Latent Variable Models",
+    "abstract": "arXiv:2311.06831v4 Announce Type: replace  Abstract: Latent variable models are widely used to account for unobserved determinants of economic behavior. This paper introduces a quasi-Bayes approach to nonparametrically estimate a large class of latent variable models. As an application, we model U.S. individual log earnings from the Panel Study of Income Dynamics (PSID) as the sum of latent permanent and transitory components. Simulations illustrate the favorable performance of quasi-Bayes estimators relative to common alternatives.",
+    "link": "https://arxiv.org/abs/2311.06831",
+    "context": "Title: Quasi-Bayes in Latent Variable Models\nAbstract: arXiv:2311.06831v4 Announce Type: replace  Abstract: Latent variable models are widely used to account for unobserved determinants of economic behavior. This paper introduces a quasi-Bayes approach to nonparametrically estimate a large class of latent variable models. As an application, we model U.S. individual log earnings from the Panel Study of Income Dynamics (PSID) as the sum of latent permanent and transitory components. Simulations illustrate the favorable performance of quasi-Bayes estimators relative to common alternatives.",
+    "path": "papers/23/11/2311.06831.json",
+    "total_tokens": 805,
+    "translated_title": "潜变量模型中的准贝叶斯方法",
+    "translated_abstract": "潜变量模型被广泛用于解释经济行为中未被观测到的决定因素。本文提出了一种准贝叶斯方法，用于对一大类潜变量模型进行非参数估计。作为应用，我们将美国收入动态面板研究（PSID）中的个人对数收入建模为潜在持久成分和暂时成分之和。模拟结果表明，准贝叶斯估计量相对于常见的替代方法具有更优的表现。",
+    "tldr": "本文提出一种准贝叶斯方法对一大类潜变量模型进行非参数估计，并将其应用于PSID美国个人对数收入的持久与暂时成分建模，模拟显示其表现优于常见替代方法。",
+    "en_tdlr": "This paper introduces a quasi-Bayes approach for nonparametric estimation of a large class of latent variable models, applied to modeling U.S. individual log earnings as permanent and transitory components, with simulations showing favorable performance relative to common alternatives."
+}

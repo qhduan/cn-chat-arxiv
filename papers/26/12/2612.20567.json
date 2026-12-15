@@ -1,0 +1,12 @@
+{
+    "title": "Unlocking the Potential of Weighting Methods in Federated Learning Through Communication Compression",
+    "abstract": "arXiv:2612.20567v1 Announce Type: new  Abstract: Modern machine learning problems are frequently formulated in federated learning domain and incorporate inherently heterogeneous data. Weighting methods operate efficiently in terms of iteration complexity and represent a common direction in this setting. At the same time, they do not address directly one of the main obstacle in federated and distributed learning - communication bottleneck. We tackle this issue by incorporating compression into the weighting scheme. We establish the convergence considering both exact and stochastic oracles. Finally, we evaluate the practical performance of the proposed method on classification problems.",
+    "link": "https://arxiv.org/abs/2612.20567",
+    "context": "Title: Unlocking the Potential of Weighting Methods in Federated Learning Through Communication Compression\nAbstract: arXiv:2612.20567v1 Announce Type: new  Abstract: Modern machine learning problems are frequently formulated in federated learning domain and incorporate inherently heterogeneous data. Weighting methods operate efficiently in terms of iteration complexity and represent a common direction in this setting. At the same time, they do not address directly one of the main obstacle in federated and distributed learning - communication bottleneck. We tackle this issue by incorporating compression into the weighting scheme. We establish the convergence considering both exact and stochastic oracles. Finally, we evaluate the practical performance of the proposed method on classification problems.",
+    "path": "papers/26/12/2612.20567.json",
+    "total_tokens": 805,
+    "translated_title": "通过通信压缩释放联邦学习中加权方法的潜力",
+    "translated_abstract": "现代机器学习问题通常在联邦学习领域中进行建模，并涉及本质上异构的数据。加权方法在迭代复杂度方面运行高效，是该领域中一个常见的研究方向。然而，这些方法并未直接解决联邦和分布式学习中的主要障碍之一——通信瓶颈。我们通过在加权方案中引入压缩技术来解决这一问题。我们考虑了精确和随机两种预言机情况，并建立了方法的收敛性。最后，我们在分类问题上评估了所提方法的实际性能。",
+    "tldr": "该论文提出将通信压缩融入联邦学习的加权方案中，以解决通信瓶颈问题，并在精确和随机预言机情况下证明了收敛性，同时通过分类任务验证了方法的实际性能。",
+    "en_tdlr": "This paper incorporates communication compression into weighting schemes for federated learning to tackle the communication bottleneck, establishing convergence under both exact and stochastic oracles and validating practical performance on classification tasks."
+}
