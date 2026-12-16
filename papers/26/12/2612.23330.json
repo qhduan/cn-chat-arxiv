@@ -1,0 +1,11 @@
+{
+    "title": "Seeing Between the Lines: Measuring Visual Similarity from Text Alone",
+    "abstract": "arXiv:2612.23330v1 Announce Type: new  Abstract: Multimodal embedding models align images with their textual descriptions, suggesting that they should also capture visual similarity between texts. Surprisingly, we show that this is often not the case: existing models struggle to distinguish visually consequential changes from textually specific but perceptually minor details. We formalize this capability as a new task, visual similarity between texts, and introduce VISTA (Visual Similarity from Text Alone), a large-scale contrastive benchmark targeting common failure modes. We further present VISTA-CLIP, which substantially improves performance on the task while preserving CLIP's existing visual-semantic capabilities.",
+    "link": "https://arxiv.org/abs/2612.23330",
+    "context": "Title: Seeing Between the Lines: Measuring Visual Similarity from Text Alone\nAbstract: arXiv:2612.23330v1 Announce Type: new  Abstract: Multimodal embedding models align images with their textual descriptions, suggesting that they should also capture visual similarity between texts. Surprisingly, we show that this is often not the case: existing models struggle to distinguish visually consequential changes from textually specific but perceptually minor details. We formalize this capability as a new task, visual similarity between texts, and introduce VISTA (Visual Similarity from Text Alone), a large-scale contrastive benchmark targeting common failure modes. We further present VISTA-CLIP, which substantially improves performance on the task while preserving CLIP's existing visual-semantic capabilities.",
+    "path": "papers/26/12/2612.23330.json",
+    "total_tokens": 946,
+    "translated_title": "于字里行间洞察：仅凭文本测量视觉相似性",
+    "translated_abstract": "多模态嵌入模型能够将图像与其文本描述对齐，这暗示着它们也应该能够捕捉文本之间的视觉相似性。令人惊讶的是，我们发现情况往往并非如此：现有模型难以区分那些在视觉上产生重大影响的文本变化，以及那些文本描述看似具体但在感知上却微不足道的细节。我们将这种能力形式化为一个新任务——文本间视觉相似性，并引入了 VISTA（Visual Similarity from Text Alone，仅凭文本的视觉相似性），这是一个针对常见失败模式的大规模对比基准。我们进一步提出了 VISTA-CLIP，它在显著提升该任务性能的同时，保留了 CLIP 现有的视觉-语义能力。",
+    "tldr": "该论文提出了“文本间视觉相似性”这一新任务，构建了大规模对比基准 VISTA，并推出 VISTA-CLIP 模型，在显著提升仅凭文本判断视觉相似性的能力的同时保留了 CLIP 原有的视觉-语义能力。"
+}

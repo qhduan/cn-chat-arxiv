@@ -1,0 +1,12 @@
+{
+    "title": "Tractability of Multi-Scale Mereological Relations",
+    "abstract": "arXiv:2612.23278v1 Announce Type: new  Abstract: In this paper, we formalize multi-scale mereological relations and study the tractability of the satisfiability decision for qualitative constraint networks based on such relations.",
+    "link": "https://arxiv.org/abs/2612.23278",
+    "context": "Title: Tractability of Multi-Scale Mereological Relations\nAbstract: arXiv:2612.23278v1 Announce Type: new  Abstract: In this paper, we formalize multi-scale mereological relations and study the tractability of the satisfiability decision for qualitative constraint networks based on such relations.",
+    "path": "papers/26/12/2612.23278.json",
+    "total_tokens": 637,
+    "translated_title": "多尺度部分学关系的可解性",
+    "translated_abstract": "在本文中，我们对多尺度部分学关系进行了形式化，并研究了基于此类关系的定性约束网络的可满足性判定问题的计算易处理性。",
+    "tldr": "本文形式化了多尺度部分学关系，并研究了基于这些关系的定性约束网络可满足性判定问题的计算易处理性。",
+    "en_tdlr": "This paper formalizes multi-scale mereological relations and studies the tractability of the satisfiability decision for qualitative constraint networks based on such relations."
+}

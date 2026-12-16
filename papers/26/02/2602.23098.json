@@ -1,0 +1,11 @@
+{
+    "title": "Abusing Indifference: Private Preferences in Communication Games",
+    "abstract": "arXiv:2602.23098v3 Announce Type: replace  Abstract: I provide a simple proof using convex analysis that it is not incentive compatible for an agent to condition their strategy on private payoff-irrelevant information if their preference is even slightly private. Since precisely public preferences are unrealistic, I argue that this shows that recent models of (non-babbling) communication with state-independent preferences are incomplete (including mediated cheap talk and receiver commitment technologies). Model perturbations introducing state-dependence to the sender's preferences, or partially informing the receiver can restore (some) communicative equilibria.",
+    "link": "https://arxiv.org/abs/2602.23098",
+    "context": "Title: Abusing Indifference: Private Preferences in Communication Games\nAbstract: arXiv:2602.23098v3 Announce Type: replace  Abstract: I provide a simple proof using convex analysis that it is not incentive compatible for an agent to condition their strategy on private payoff-irrelevant information if their preference is even slightly private. Since precisely public preferences are unrealistic, I argue that this shows that recent models of (non-babbling) communication with state-independent preferences are incomplete (including mediated cheap talk and receiver commitment technologies). Model perturbations introducing state-dependence to the sender's preferences, or partially informing the receiver can restore (some) communicative equilibria.",
+    "path": "papers/26/02/2602.23098.json",
+    "total_tokens": 1272,
+    "translated_title": "滥用无差异性：沟通博弈中的私人偏好",
+    "translated_abstract": "我使用凸分析提供了一个简单的证明：如果代理人的偏好哪怕只有一点点私人性（非完全公共），那么代理人将其策略建立在私人但与收益无关的信息上就不再是激励相容的。由于偏好完全公共这一假设并不现实，我认为这表明近期那些基于状态无关偏好的（非“空谈 babbling”的）沟通模型是不完整的（包括有中介参与的廉价磋商模型和接收方承诺技术）。对模型进行扰动——例如给发送者的偏好引入状态依赖性，或部分告知接收者相关信息——可以恢复（部分）沟通均衡。",
+    "tldr": "本文用凸分析证明：只要发送者的偏好稍有私有性，将策略依赖于私人但与收益无关的信息就不再激励相容，因此基于状态无关偏好的沟通模型并不完整，而通过引入状态依赖偏好或部分告知接收者可以恢复部分沟通均衡。"
+}

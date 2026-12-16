@@ -1,0 +1,11 @@
+{
+    "title": "How Context Shapes Linguistic Judgment by Humans and Models",
+    "abstract": "arXiv:2612.23666v1 Announce Type: new  Abstract: We examine the influence of context on sentence relatedness judgment by manipulating two conditions (modality X relevance). We find that context raises sentence relatedness judgment by humans overall. Textual contexts raise relatedness judgments more than visual contexts, supporting a multi-channel model of working memory, described in the literature. Relevant contexts raise relatedness judgments for all sorts of sentence pairs, while irrelevant contexts only raise them for related pairs, supporting a discourse coherence effect, as identified in prior work. We find that proprietary models behave quite similarly to humans when integrating previous contexts, while open-source models do not, with irrelevant textual contexts being the strongest confusion case for them.",
+    "link": "https://arxiv.org/abs/2612.23666",
+    "context": "Title: How Context Shapes Linguistic Judgment by Humans and Models\nAbstract: arXiv:2612.23666v1 Announce Type: new  Abstract: We examine the influence of context on sentence relatedness judgment by manipulating two conditions (modality X relevance). We find that context raises sentence relatedness judgment by humans overall. Textual contexts raise relatedness judgments more than visual contexts, supporting a multi-channel model of working memory, described in the literature. Relevant contexts raise relatedness judgments for all sorts of sentence pairs, while irrelevant contexts only raise them for related pairs, supporting a discourse coherence effect, as identified in prior work. We find that proprietary models behave quite similarly to humans when integrating previous contexts, while open-source models do not, with irrelevant textual contexts being the strongest confusion case for them.",
+    "path": "papers/26/12/2612.23666.json",
+    "total_tokens": 932,
+    "translated_title": "语境如何塑造人类与模型的语言判断",
+    "translated_abstract": "我们通过操纵两个条件（模态×相关性）来考察语境对句子相关性判断的影响。我们发现，语境总体上提高了人类的句子相关性判断。文本语境比视觉语境更能提升相关性判断，这支持了文献中所描述的工作记忆多通道模型。相关语境会提高各类句子对的相关性判断，而无关语境只会提高相关句子对的判断，这支持了先前研究中发现的语篇连贯效应。我们还发现，专有模型在整合先前语境时的表现与人类非常相似，而开源模型则不然，无关的文本语境是它们最容易产生混淆的情形。",
+    "tldr": "本研究通过操纵语境的模态与相关性发现，语境会整体提升人类的句子相关性判断，其中文本语境的影响强于视觉语境，且专有语言模型与人类的语境整合行为高度相似，而开源模型则不然。"
+}

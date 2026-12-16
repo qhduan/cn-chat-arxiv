@@ -1,0 +1,12 @@
+{
+    "title": "Non-median outcomes in the subgame perfect equilibria of a model of sequential electoral competition: counterexamples to a conjecture",
+    "abstract": "arXiv:2612.23214v1 Announce Type: new  Abstract: In the mid-1980s, Osborne conjectured that in every subgame perfect equilibrium of an extensive game that models sequential entry into a one-dimensional electoral competition, only the first and the last players enter, both at the median of the distribution of the voters' favorite positions. We provide an example with four players that shows that the conjecture is false, and an example with five players that shows that the weaker conjecture that the game has such a subgame perfect equilibrium is also false.",
+    "link": "https://arxiv.org/abs/2612.23214",
+    "context": "Title: Non-median outcomes in the subgame perfect equilibria of a model of sequential electoral competition: counterexamples to a conjecture\nAbstract: arXiv:2612.23214v1 Announce Type: new  Abstract: In the mid-1980s, Osborne conjectured that in every subgame perfect equilibrium of an extensive game that models sequential entry into a one-dimensional electoral competition, only the first and the last players enter, both at the median of the distribution of the voters' favorite positions. We provide an example with four players that shows that the conjecture is false, and an example with five players that shows that the weaker conjecture that the game has such a subgame perfect equilibrium is also false.",
+    "path": "papers/26/12/2612.23214.json",
+    "total_tokens": 751,
+    "translated_title": "序贯选举竞争模型子博弈完美均衡中的非中位数结果：对一个猜想的反例",
+    "translated_abstract": "在20世纪80年代中期，Osborne猜想：在一个模拟序贯进入一维选举竞争的扩展式博弈的每个子博弈完美均衡中，只有第一个和最后一个参与者进入，且二者都位于选民理想位置分布的中位数处。我们提供了一个四个参与者的例子，证明该猜想是错误的；我们还给出了一个五个参与者的例子，证明一个更弱的猜想——即该博弈存在此类子博弈完美均衡——同样是错误的。",
+    "tldr": "本文通过四个和五个参与者的反例，推翻了Osborne关于序贯选举竞争博弈的子博弈完美均衡中只有首位和末位参与者在中位数进入的猜想及其弱化形式。",
+    "en_tdlr": "This paper disproves Osborne's conjecture that in every subgame perfect equilibrium of a sequential electoral competition game only the first and last players enter at the median, providing counterexamples with four and five players."
+}

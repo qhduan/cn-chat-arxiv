@@ -1,0 +1,12 @@
+{
+    "title": "Tractable Fragments of Topological Temporal Sequences of Constant-Size Moving Regions",
+    "abstract": "arXiv:2612.23274v1 Announce Type: new  Abstract: In this paper, we focus on qualitative temporal sequences of topological information about constant-size moving regions and on the multi-algebra framework from which it is de- fined. We start by identifying properties to simplify the ap- plication of tractability theorems of the multi-algebra frame- work. We then consider the context of topological temporal sequences describing the evolution of constant-size regions at consecutive time points. We show that unlike the context of variable-size regions, there are (large) algebraically tractable fragments containing all basic relations.",
+    "link": "https://arxiv.org/abs/2612.23274",
+    "context": "Title: Tractable Fragments of Topological Temporal Sequences of Constant-Size Moving Regions\nAbstract: arXiv:2612.23274v1 Announce Type: new  Abstract: In this paper, we focus on qualitative temporal sequences of topological information about constant-size moving regions and on the multi-algebra framework from which it is de- fined. We start by identifying properties to simplify the ap- plication of tractability theorems of the multi-algebra frame- work. We then consider the context of topological temporal sequences describing the evolution of constant-size regions at consecutive time points. We show that unlike the context of variable-size regions, there are (large) algebraically tractable fragments containing all basic relations.",
+    "path": "papers/26/12/2612.23274.json",
+    "total_tokens": 872,
+    "translated_title": "恒定大小移动区域拓扑时间序列的可处理片段",
+    "translated_abstract": "在本文中，我们关注关于恒定大小移动区域的拓扑信息的定性时间序列，以及定义该序列的多代数框架。我们首先确定了一些性质，以简化多代数框架中可处理性定理的应用。然后，我们考虑了描述恒定大小区域在连续时间点上演化的拓扑时间序列的情境。我们证明，与可变大小区域的情境不同，在该情境中存在包含所有基本关系的（大型）代数可处理片段。",
+    "tldr": "本文研究了恒定大小移动区域的拓扑时间序列，证明了与可变大小区域不同，该情境下存在包含所有基本关系的大型代数可处理片段。",
+    "en_tdlr": "This paper shows that, unlike the variable-size region context, topological temporal sequences of constant-size moving regions admit large algebraically tractable fragments containing all basic relations."
+}

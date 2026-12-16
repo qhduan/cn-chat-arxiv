@@ -1,0 +1,12 @@
+{
+    "title": "Samanvaya: A Common Grammatical Tagset for Indian Languages",
+    "abstract": "arXiv:2612.24850v1 Announce Type: new  Abstract: Samanvaya (which means \"harmony\" or \"coordination\") is a grammatical tagging scheme for Indian languages, which combines sentence-level descriptions of meaning, structure, and voice with word-level token types, morphology, and dependency relations. Grammatical word groups combine expressions whose written word boundaries differ across languages. The tagset contains 14 sentence-level values, 5 token types, 72 morphological values, and 64 dependency relations, with punctuation counted separately. Definitions and multilingual examples are available through the accompanying reference website.",
+    "link": "https://arxiv.org/abs/2612.24850",
+    "context": "Title: Samanvaya: A Common Grammatical Tagset for Indian Languages\nAbstract: arXiv:2612.24850v1 Announce Type: new  Abstract: Samanvaya (which means \"harmony\" or \"coordination\") is a grammatical tagging scheme for Indian languages, which combines sentence-level descriptions of meaning, structure, and voice with word-level token types, morphology, and dependency relations. Grammatical word groups combine expressions whose written word boundaries differ across languages. The tagset contains 14 sentence-level values, 5 token types, 72 morphological values, and 64 dependency relations, with punctuation counted separately. Definitions and multilingual examples are available through the accompanying reference website.",
+    "path": "papers/26/12/2612.24850.json",
+    "total_tokens": 896,
+    "translated_title": "Samanvaya：面向印度语言的通用语法标注集",
+    "translated_abstract": "Samanvaya（意为“和谐”或“协调”）是一套针对印度语言的语法标注方案，它将句子层面的意义、结构和语态描述与词级的标记类型、形态学和依存关系相结合。语法词组可将不同语言中书写时词边界不一致的表达组合在一起。该标注集包含14个句子级取值、5种标记类型、72个形态学取值和64种依存关系，其中标点符号单独计数。相关定义和多语言示例可通过随附的参考网站获取。",
+    "tldr": "该论文提出了Samanvaya——一套统一的印度语言语法标注集，将句子级的意义、结构和语态描述与词级的标记类型、形态学和依存关系整合在一起，为印度语言的语法标注提供了通用标准。",
+    "en_tdlr": "This paper proposes Samanvaya, a unified grammatical tagset for Indian languages that integrates sentence-level descriptions of meaning, structure, and voice with word-level token types, morphology, and dependency relations, providing a common annotation standard for Indian languages."
+}

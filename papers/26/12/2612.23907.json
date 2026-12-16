@@ -1,0 +1,11 @@
+{
+    "title": "The Logarithmic Threshold for Consensus Under Expanding Communication Epochs",
+    "abstract": "arXiv:2612.23907v1 Announce Type: new  Abstract: We study discrete-time consensus among (n) agents in time-varying directed networks in which the durations of strongly connected communication epochs grow without bound. In cut-balanced networks, including symmetric and doubly stochastic systems, consensus holds regardless of the rate at which (\\Delta_k) diverges. Without cut-balance, however, consensus depends on the growth rate of the epoch durations. Using elementary forward-reachability arguments over blocks of (n-1) consecutive epochs, we establish a summability criterion that guarantees consensus.",
+    "link": "https://arxiv.org/abs/2612.23907",
+    "context": "Title: The Logarithmic Threshold for Consensus Under Expanding Communication Epochs\nAbstract: arXiv:2612.23907v1 Announce Type: new  Abstract: We study discrete-time consensus among (n) agents in time-varying directed networks in which the durations of strongly connected communication epochs grow without bound. In cut-balanced networks, including symmetric and doubly stochastic systems, consensus holds regardless of the rate at which (\\Delta_k) diverges. Without cut-balance, however, consensus depends on the growth rate of the epoch durations. Using elementary forward-reachability arguments over blocks of (n-1) consecutive epochs, we establish a summability criterion that guarantees consensus.",
+    "path": "papers/26/12/2612.23907.json",
+    "total_tokens": 1217,
+    "translated_title": "扩张通信时段下共识的对数阈值",
+    "translated_abstract": "我们研究了时变有向网络中 n 个智能体之间的离散时间一致性问题，其中强连通通信时段的时长无界增长。在割平衡网络（包括对称系统和双随机系统）中，无论 Δ_k 以何种速率发散，一致性均成立。然而，在缺乏割平衡条件时，一致性取决于时段时长的增长率。通过在连续 n-1 个时段构成的块上运用初等的前向可达性论证，我们建立了一个保证一致性成立的可和性判据。",
+    "tldr": "本文建立了时变有向网络中保证一致性的可和性判据，揭示了在通信时段时长无界增长时，割平衡网络中一致性总能达成，而一般网络中一致性取决于时段时长的对数级增长阈值。"
+}

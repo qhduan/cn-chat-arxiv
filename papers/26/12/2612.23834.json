@@ -1,0 +1,11 @@
+{
+    "title": "A Theory of Grade Inflation",
+    "abstract": "arXiv:2612.23834v1 Announce Type: new  Abstract: A university observes its students' abilities and discloses grades to an employer, who uses them to screen students in the labor market. This is a market segmentation problem in the sense of Bergemann, Brooks and Morris (2015), but with a monotone partition constraint: higher-ability students must receive weakly higher grades. Such a constraint typically arises from fairness considerations in grading. We show that when the university places greater weight on students' surplus than on the employer's surplus, the optimal grading rule exhibits grade inflation for a broad class of type distributions: a large fraction of students receive the highest few grades. This result does not require a concentration of high-ability students.",
+    "link": "https://arxiv.org/abs/2612.23834",
+    "context": "Title: A Theory of Grade Inflation\nAbstract: arXiv:2612.23834v1 Announce Type: new  Abstract: A university observes its students' abilities and discloses grades to an employer, who uses them to screen students in the labor market. This is a market segmentation problem in the sense of Bergemann, Brooks and Morris (2015), but with a monotone partition constraint: higher-ability students must receive weakly higher grades. Such a constraint typically arises from fairness considerations in grading. We show that when the university places greater weight on students' surplus than on the employer's surplus, the optimal grading rule exhibits grade inflation for a broad class of type distributions: a large fraction of students receive the highest few grades. This result does not require a concentration of high-ability students.",
+    "path": "papers/26/12/2612.23834.json",
+    "total_tokens": 1032,
+    "translated_title": "分数通胀理论",
+    "translated_abstract": "一所大学观察学生的能力，并将成绩披露给雇主，雇主利用这些成绩在劳动力市场上对学生进行筛选。这本质上是Bergemann、Brooks和Morris（2015）意义上的市场细分问题，但附加了一个单调划分约束：能力较高的学生必须获得不低于能力较低学生的成绩。这种约束通常源于评分中的公平性考虑。我们证明，当大学对学生剩余的重视程度高于对雇主剩余的重视程度时，对于广泛的一类类型分布，最优评分规则会呈现分数通胀现象：大部分学生获得最高的几个等级成绩。这一结果并不需要以高能力学生的集中分布为前提。",
+    "tldr": "本文证明，在公平性要求（高能力学生成绩不能低于低能力学生）的单调划分约束下，当大学更重视学生利益而非雇主利益时，最优评分规则必然呈现分数通胀现象，即大量学生获得最高等级成绩，且该结论不依赖于高能力学生集中分布的假设。"
+}

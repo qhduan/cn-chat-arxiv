@@ -1,0 +1,12 @@
+{
+    "title": "Stochastic Boolean Satisfiability with Signed Weights",
+    "abstract": "arXiv:2612.24284v1 Announce Type: new  Abstract: We introduce a generalization of stochastic Boolean satisfiability (SSAT) that allows randomized quantifiers to carry negative values, enabling reasoning under non-standard, conflicting, and antagonistic probabilistic assumptions. This extension allows SSAT to natively model systems with adversarial behavior, contradictory evidence, or unconventional uncertainty measures. We formally define the semantics of SSAT with signed weights, analyze its theoretical properties, and develop sound solving techniques that handle signed weights while preserving correctness. Empirical results demonstrate the applicability and effectiveness of our approach in new problem domains that are hard to express under traditional SSAT frameworks.",
+    "link": "https://arxiv.org/abs/2612.24284",
+    "context": "Title: Stochastic Boolean Satisfiability with Signed Weights\nAbstract: arXiv:2612.24284v1 Announce Type: new  Abstract: We introduce a generalization of stochastic Boolean satisfiability (SSAT) that allows randomized quantifiers to carry negative values, enabling reasoning under non-standard, conflicting, and antagonistic probabilistic assumptions. This extension allows SSAT to natively model systems with adversarial behavior, contradictory evidence, or unconventional uncertainty measures. We formally define the semantics of SSAT with signed weights, analyze its theoretical properties, and develop sound solving techniques that handle signed weights while preserving correctness. Empirical results demonstrate the applicability and effectiveness of our approach in new problem domains that are hard to express under traditional SSAT frameworks.",
+    "path": "papers/26/12/2612.24284.json",
+    "total_tokens": 926,
+    "translated_title": "带符号权重的随机布尔可满足性",
+    "translated_abstract": "我们提出了随机布尔可满足性（SSAT）的一种推广形式，允许随机量词携带负值，从而能够在非标准、冲突性及对抗性的概率假设下进行推理。这一扩展使SSAT能够原生地对具有对抗行为、矛盾证据或非传统不确定性度量的系统进行建模。我们形式化地定义了带符号权重SSAT的语义，分析了其理论性质，并开发了在处理符号权重的同时保持正确性的可靠求解技术。实证结果表明，我们的方法在传统SSAT框架难以表达的新问题领域中具有适用性和有效性。",
+    "tldr": "该论文提出带符号权重的随机布尔可满足性（SSAT）扩展，允许随机量词取负值以支持对抗性和矛盾概率假设下的建模与推理，并提供了形式化语义、理论分析和可靠的求解技术。",
+    "en_tdlr": "This paper extends stochastic Boolean satisfiability (SSAT) with signed weights, allowing randomized quantifiers to take negative values to model adversarial and conflicting probabilistic assumptions, supported by formal semantics, theoretical analysis, and sound solving techniques."
+}

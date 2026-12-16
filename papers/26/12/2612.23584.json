@@ -1,0 +1,11 @@
+{
+    "title": "A Gated MLP Is a Mixture of Rank-1 Experts",
+    "abstract": "arXiv:2612.23584v1 Announce Type: cross  Abstract: We show that gated MLPs and mixture-of-experts (MoE) layers, two standard components of modern AI models, are more closely related than commonly recognized. In fact, a gated MLP is a special case of an MoE layer. To be precise, a gated MLP of hidden width $m$ is functionally equivalent to an MoE with $m$ rank-$1$ experts whose router uses the same gating function as the gated MLP. This equivalence holds for any activation function and with top-$k$ routing. Conversely, an MoE whose experts are gated MLPs can be computed with a single wide gated MLP and a router. In practice, the difference between gated MLPs and MoE layers is therefore a matter of design: how expressive to make each expert and how sparse to make the gating function.",
+    "link": "https://arxiv.org/abs/2612.23584",
+    "context": "Title: A Gated MLP Is a Mixture of Rank-1 Experts\nAbstract: arXiv:2612.23584v1 Announce Type: cross  Abstract: We show that gated MLPs and mixture-of-experts (MoE) layers, two standard components of modern AI models, are more closely related than commonly recognized. In fact, a gated MLP is a special case of an MoE layer. To be precise, a gated MLP of hidden width $m$ is functionally equivalent to an MoE with $m$ rank-$1$ experts whose router uses the same gating function as the gated MLP. This equivalence holds for any activation function and with top-$k$ routing. Conversely, an MoE whose experts are gated MLPs can be computed with a single wide gated MLP and a router. In practice, the difference between gated MLPs and MoE layers is therefore a matter of design: how expressive to make each expert and how sparse to make the gating function.",
+    "path": "papers/26/12/2612.23584.json",
+    "total_tokens": 1131,
+    "translated_title": "门控MLP是一种秩-1专家的混合专家模型",
+    "translated_abstract": "我们证明了门控MLP和专家混合层——现代AI模型的两个标准组件——之间的联系比人们通常认为的更为紧密。事实上，门控MLP是MoE层的一种特殊情况。准确地说，隐藏宽度为 $m$ 的门控MLP在功能上等价于一个拥有 $m$ 个秩-1专家的MoE，其路由器使用与门控MLP相同的门控函数。这种等价性对任何激活函数以及top-$k$路由均成立。反过来，一个由门控MLP作为专家的MoE也可以通过一个单一的宽门控MLP和一个路由器来计算。因此，在实践中，门控MLP与MoE层之间的差异本质上是一个设计问题：即如何设定每个专家的表达能力，以及门控函数应具有多大的稀疏性。",
+    "tldr": "论文证明了门控MLP在功能上等价于由秩-1专家构成的MoE层（反之亦然），因此两者的区别本质上是专家表达能力与门控稀疏程度之间的设计权衡问题。"
+}

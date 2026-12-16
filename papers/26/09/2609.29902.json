@@ -1,0 +1,12 @@
+{
+    "title": "Accurate Sampling from Diffusion Models",
+    "abstract": "arXiv:2609.29902v2 Announce Type: replace-cross  Abstract: A new proposal called DM-SMC (Diffusion Model - Sequential Monte Carlo) is investigated, which samples ensembles defined in terms of an action, using diffusion models trained on samples from the ensemble. The SMC setup allows for accurate sampling in spite of an approximate diffusion model and the finite stepsize used in the numerical solution of the stochastic process. Improved update strategies are also investigated. Results are presented for a $Z_2$ symmetric scalar field theory in 2 dimensions near its 2nd order phase transition.",
+    "link": "https://arxiv.org/abs/2609.29902",
+    "context": "Title: Accurate Sampling from Diffusion Models\nAbstract: arXiv:2609.29902v2 Announce Type: replace-cross  Abstract: A new proposal called DM-SMC (Diffusion Model - Sequential Monte Carlo) is investigated, which samples ensembles defined in terms of an action, using diffusion models trained on samples from the ensemble. The SMC setup allows for accurate sampling in spite of an approximate diffusion model and the finite stepsize used in the numerical solution of the stochastic process. Improved update strategies are also investigated. Results are presented for a $Z_2$ symmetric scalar field theory in 2 dimensions near its 2nd order phase transition.",
+    "path": "papers/26/09/2609.29902.json",
+    "total_tokens": 864,
+    "translated_title": "扩散模型的精确采样",
+    "translated_abstract": "本文研究了一种名为 DM-SMC（扩散模型 - 序贯蒙特卡洛）的新方法，该方法利用在系综样本上训练的扩散模型，对由作用量定义的系综进行采样。尽管扩散模型本身是近似的，且随机过程的数值求解采用了有限步长，SMC 的框架仍能实现精确采样。文中还研究了改进的更新策略。结果展示了一个处于二级相变附近的二维 $Z_2$ 对称标量场理论的采样效果。",
+    "tldr": "提出 DM-SMC 方法，将扩散模型与序贯蒙特卡洛相结合，即使在扩散模型近似且数值求解步长有限的情况下也能实现精确采样，并在二维 $Z_2$ 对称标量场理论的二级相变附近验证了其有效性。",
+    "en_tdlr": "Proposes DM-SMC, combining diffusion models with sequential Monte Carlo to achieve accurate sampling despite approximate diffusion models and finite numerical stepsize, demonstrated on a 2D Z2-symmetric scalar field theory near its second-order phase transition."
+}

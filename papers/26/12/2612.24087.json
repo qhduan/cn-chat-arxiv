@@ -1,0 +1,12 @@
+{
+    "title": "Criterion-Level LLM Judging Improves Human Alignment in Enterprise Evaluation",
+    "abstract": "arXiv:2612.24087v1 Announce Type: new  Abstract: For enterprises to adopt LLMs, repeatable and explainable evaluation is critical. We study LLM-as-a-judge evaluation with binary criteria, and compare four mechanisms by which a judge can score the same checklist: Aggregated-Score, Aggregated-Count, Batched and Per-Criterion. All four are run against the same frozen answers on an anonymized proprietary dataset from Ocado production quality gate (63 question-answer pairs, 182 Subject Matter Expert (SME)-authored criteria), with 100 runs per mechanism and two judges from different providers, Gemini and Sonnet.",
+    "link": "https://arxiv.org/abs/2612.24087",
+    "context": "Title: Criterion-Level LLM Judging Improves Human Alignment in Enterprise Evaluation\nAbstract: arXiv:2612.24087v1 Announce Type: new  Abstract: For enterprises to adopt LLMs, repeatable and explainable evaluation is critical. We study LLM-as-a-judge evaluation with binary criteria, and compare four mechanisms by which a judge can score the same checklist: Aggregated-Score, Aggregated-Count, Batched and Per-Criterion. All four are run against the same frozen answers on an anonymized proprietary dataset from Ocado production quality gate (63 question-answer pairs, 182 Subject Matter Expert (SME)-authored criteria), with 100 runs per mechanism and two judges from different providers, Gemini and Sonnet.",
+    "path": "papers/26/12/2612.24087.json",
+    "total_tokens": 987,
+    "translated_title": "标准级LLM评判提升企业评估中的人类一致性",
+    "translated_abstract": "对于企业采用大语言模型（LLM）而言，可重复且可解释的评估至关重要。我们研究了基于二元标准的“LLM作为裁判”评估方法，并比较了裁判对同一检查清单进行评分的四种机制：聚合评分、聚合计数、批量评估和逐标准评估。所有四种机制均在来自Ocado生产质量门控的匿名专有数据集（63个问答对，182条由领域专家（SME）撰写的标准）上对相同的固定答案进行运行，每种机制运行100次，并使用来自不同提供商的两个裁判模型：Gemini和Sonnet。",
+    "tldr": "该论文比较了四种LLM评判评分机制，发现逐标准评估方式比聚合评分等方式更能与企业领域专家的人工判断保持一致，提升了企业LLM评估的可重复性和可解释性。",
+    "en_tdlr": "This paper compares four LLM-as-a-judge scoring mechanisms and shows that per-criterion judging improves alignment with human expert judgments in enterprise LLM evaluation."
+}

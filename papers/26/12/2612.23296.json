@@ -1,0 +1,12 @@
+{
+    "title": "A Prediction Market Model with Continuous-Time Forecasts",
+    "abstract": "arXiv:2612.23296v1 Announce Type: new  Abstract: This paper considers a probabilistic model of a prediction market in continuous time, extending the existing discrete-time model: agents trade contracts whose payoffs are determined by the values of a sequence of random vectors, and may adjust their bets within each trading period as new information becomes available. We obtain a necessary and sufficient condition for the survival of an agent's strategy and show that, if the market contains an agent following a survival strategy, then contract prices converge (in an integral sense) to the conditional expectations of the payoffs, i.e., they are asymptotically accurate forecasts.",
+    "link": "https://arxiv.org/abs/2612.23296",
+    "context": "Title: A Prediction Market Model with Continuous-Time Forecasts\nAbstract: arXiv:2612.23296v1 Announce Type: new  Abstract: This paper considers a probabilistic model of a prediction market in continuous time, extending the existing discrete-time model: agents trade contracts whose payoffs are determined by the values of a sequence of random vectors, and may adjust their bets within each trading period as new information becomes available. We obtain a necessary and sufficient condition for the survival of an agent's strategy and show that, if the market contains an agent following a survival strategy, then contract prices converge (in an integral sense) to the conditional expectations of the payoffs, i.e., they are asymptotically accurate forecasts.",
+    "path": "papers/26/12/2612.23296.json",
+    "total_tokens": 911,
+    "translated_title": "基于连续时间预测的预测市场模型",
+    "translated_abstract": "本文考虑了一个连续时间下预测市场的概率模型，是对现有离散时间模型的扩展：智能体交易合约，其收益由一系列随机向量的取值决定，并且在每个交易期内可以随着新信息的出现调整自己的投注。我们得到了智能体策略存活的充要条件，并证明如果市场中存在遵循存活策略的智能体，那么合约价格（在积分意义上）收敛于收益的条件期望，即这些价格是渐近准确的预测。",
+    "tldr": "本文将预测市场模型从离散时间扩展到连续时间，得到了智能体策略存活的充要条件，并证明只要市场中存在存活策略的智能体，合约价格就会渐近收敛于收益的条件期望，从而成为渐近准确的预测。",
+    "en_tdlr": "This paper extends the prediction market model from discrete to continuous time, derives a necessary and sufficient condition for an agent's strategy to survive, and proves that if a survival-strategy agent exists, contract prices converge asymptotically to the conditional expectations of the payoffs, making them asymptotically accurate forecasts."
+}

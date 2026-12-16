@@ -1,0 +1,12 @@
+{
+    "title": "Generic Identification of Finite Luce Mixtures from Menu Variation",
+    "abstract": "arXiv:2612.24954v1 Announce Type: cross  Abstract: This paper studies the identification of finite mixtures of Luce rules from aggregate choice data. I consider a population of agents that consists of finitely many types with unknown utilities and unknown weights. An analyst observes only the aggregate choice probabilities of this population on a collection of menus. I show that, as long as the number of alternatives is large enough relative to the number of types, the model is identified for generic utilities and every strictly positive weight vector. The proof is constructive and provides a procedure that recovers the utilities and the weights from the data.",
+    "link": "https://arxiv.org/abs/2612.24954",
+    "context": "Title: Generic Identification of Finite Luce Mixtures from Menu Variation\nAbstract: arXiv:2612.24954v1 Announce Type: cross  Abstract: This paper studies the identification of finite mixtures of Luce rules from aggregate choice data. I consider a population of agents that consists of finitely many types with unknown utilities and unknown weights. An analyst observes only the aggregate choice probabilities of this population on a collection of menus. I show that, as long as the number of alternatives is large enough relative to the number of types, the model is identified for generic utilities and every strictly positive weight vector. The proof is constructive and provides a procedure that recovers the utilities and the weights from the data.",
+    "path": "papers/26/12/2612.24954.json",
+    "total_tokens": 1014,
+    "translated_title": "基于菜单变化的有限Luce混合模型的通有识别",
+    "translated_abstract": "本文研究了如何从加总选择数据中识别Luce规则的有限混合模型。我考虑一个由有限多个类型组成的智能体群体，这些类型具有未知的效用和未知的权重。分析者仅能观察到该群体在一组菜单集合上的加总选择概率。我证明，只要备择项的数量相对于类型的数量足够大，该模型在通有效用以及任意严格正的权重向量下都是可识别的。证明是构造性的，并提供了一种从数据中恢复效用和权重的程序。",
+    "tldr": "本文证明只要备择项数量相对于类型数量足够大，有限Luce混合模型即可从加总选择数据中被通有地识别，并给出了构造性地恢复效用与权重的具体程序。",
+    "en_tdlr": "This paper proves that finite Luce mixtures are generically identified from aggregate choice data whenever the number of alternatives is large enough relative to the number of types, and provides a constructive procedure for recovering the utilities and weights."
+}

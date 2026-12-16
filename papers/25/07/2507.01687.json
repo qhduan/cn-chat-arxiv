@@ -1,0 +1,12 @@
+{
+    "title": "Neural Measures for learning distributions of Random PDEs",
+    "abstract": "arXiv:2507.01687v3 Announce Type: replace-cross  Abstract: The integration of Scientific Machine Learning (SciML) techniques with uncertainty quantification (UQ) represents a rapidly evolving frontier in computational science. This work advances Physics-Informed Neural Networks (PINNs) by incorporating probabilistic frameworks to effectively model uncertainty in complex systems. Our approach enhances the representation of uncertainty in forward problems by combining generative modeling techniques with PINNs. This integration enables systematic uncertainty control while maintaining the predictive accuracy of the model. We demonstrate the utility of this method through applications to random differential equations and random partial differential equations (PDEs).",
+    "link": "https://arxiv.org/abs/2507.01687",
+    "context": "Title: Neural Measures for learning distributions of Random PDEs\nAbstract: arXiv:2507.01687v3 Announce Type: replace-cross  Abstract: The integration of Scientific Machine Learning (SciML) techniques with uncertainty quantification (UQ) represents a rapidly evolving frontier in computational science. This work advances Physics-Informed Neural Networks (PINNs) by incorporating probabilistic frameworks to effectively model uncertainty in complex systems. Our approach enhances the representation of uncertainty in forward problems by combining generative modeling techniques with PINNs. This integration enables systematic uncertainty control while maintaining the predictive accuracy of the model. We demonstrate the utility of this method through applications to random differential equations and random partial differential equations (PDEs).",
+    "path": "papers/25/07/2507.01687.json",
+    "total_tokens": 840,
+    "translated_title": "用于学习随机偏微分方程分布的神经测度方法",
+    "translated_abstract": "科学机器学习技术与不确定性量化的结合代表了计算科学中一个快速发展的前沿领域。本工作通过引入概率框架来有效建模复杂系统中的不确定性，从而推进了物理信息神经网络（PINNs）的发展。我们的方法通过将生成式建模技术与PINNs相结合，增强了正向问题中不确定性的表示能力。这种结合实现了系统性的不确定性控制，同时保持了模型的预测精度。我们通过对随机微分方程和随机偏微分方程的应用展示了该方法的有效性。",
+    "tldr": "该论文将生成式建模技术与物理信息神经网络（PINNs）相结合，提出了一种能够在保持预测精度的同时系统性控制和表示不确定性的方法，并在随机微分方程和随机偏微分方程上验证了其有效性。",
+    "en_tdlr": "This paper integrates generative modeling techniques with Physics-Informed Neural Networks (PINNs) to enable systematic uncertainty control while maintaining predictive accuracy, demonstrated through applications to random differential equations and random PDEs."
+}

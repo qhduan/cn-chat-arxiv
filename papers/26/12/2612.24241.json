@@ -1,0 +1,12 @@
+{
+    "title": "The Complexity of ReLU Network Surjectivity",
+    "abstract": "arXiv:2612.24241v1 Announce Type: cross  Abstract: A ReLU network is surjective if it attains every real vector in its output space. We prove that deciding surjectivity for a ReLU network with rational weights and biases, one hidden layer, an affine output layer, and equal, variable input and output dimension is $\\Pi_2^{\\mathsf P}$-complete. This confirms, for growing output dimension, the suggestion of Froese, Grillo, and Skutella (COLT 2025, full version) that surjectivity with multiple outputs is $\\Pi_2^{\\mathsf P}$-complete, whereas they proved $\\mathsf{NP}$-completeness for one output.",
+    "link": "https://arxiv.org/abs/2612.24241",
+    "context": "Title: The Complexity of ReLU Network Surjectivity\nAbstract: arXiv:2612.24241v1 Announce Type: cross  Abstract: A ReLU network is surjective if it attains every real vector in its output space. We prove that deciding surjectivity for a ReLU network with rational weights and biases, one hidden layer, an affine output layer, and equal, variable input and output dimension is $\\Pi_2^{\\mathsf P}$-complete. This confirms, for growing output dimension, the suggestion of Froese, Grillo, and Skutella (COLT 2025, full version) that surjectivity with multiple outputs is $\\Pi_2^{\\mathsf P}$-complete, whereas they proved $\\mathsf{NP}$-completeness for one output.",
+    "path": "papers/26/12/2612.24241.json",
+    "total_tokens": 1020,
+    "translated_title": "ReLU网络满射性的计算复杂度",
+    "translated_abstract": "如果一个ReLU网络能够达到其输出空间中的每一个实向量，则称该网络是满射的。我们证明，对于具有有理权重和偏置、单隐层、仿射输出层、且输入与输出维度相等但为变量的ReLU网络，判定其满射性是 $\\Pi_2^{\\mathsf P}$-完全的。这证实了Froese、Grillo和Skutella（COLT 2025，完整版本）所提出的猜想：随着输出维度的增长，多输出情形下的满射性判定是 $\\Pi_2^{\\mathsf P}$-完全的，而他们此前证明了单输出情形是 $\\mathsf{NP}$-完全的。",
+    "tldr": "本文证明了判定具有单隐层、输入输出维度相等且可变的ReLU网络满射性是 $\\Pi_2^{\\mathsf P}$-完全的，从而证实了多输出情形下满射性判定复杂度的猜想。",
+    "en_tdlr": "This paper proves that deciding surjectivity for single-hidden-layer ReLU networks with equal, variable input and output dimensions is $\\Pi_2^{\\mathsf P}$-complete, confirming the conjecture for the multi-output case."
+}
