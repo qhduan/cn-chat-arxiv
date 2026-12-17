@@ -1,0 +1,12 @@
+{
+    "title": "Defining Software Development Pipeline Code Attacks",
+    "abstract": "arXiv:2612.25355v1 Announce Type: new  Abstract: In this paper, we define software development pipeline code attacks; outline a threat model; and analyze several high-profile attacks.",
+    "link": "https://arxiv.org/abs/2612.25355",
+    "context": "Title: Defining Software Development Pipeline Code Attacks\nAbstract: arXiv:2612.25355v1 Announce Type: new  Abstract: In this paper, we define software development pipeline code attacks; outline a threat model; and analyze several high-profile attacks.",
+    "path": "papers/26/12/2612.25355.json",
+    "total_tokens": 454,
+    "translated_title": "软件开发流水线代码攻击的定义",
+    "translated_abstract": "本文定义了软件开发流水线代码攻击，构建了一个威胁模型，并对多起备受瞩目的攻击事件进行了分析。",
+    "tldr": "本文首次定义了软件开发流水线代码攻击这一概念，提出了相应的威胁模型，并通过分析多起知名攻击案例阐释了该威胁。",
+    "en_tdlr": "This paper defines software development pipeline code attacks, outlines a threat model, and analyzes several high-profile attack incidents."
+}

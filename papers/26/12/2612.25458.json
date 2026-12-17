@@ -1,0 +1,12 @@
+{
+    "title": "Multi-Shift Consensus Distillation for Single-Model Inference",
+    "abstract": "arXiv:2612.25458v1 Announce Type: new  Abstract: Test-time adaptation (TTA) for DHAuDS typically adapts models independently to individual corruption categories, requiring multiple models for multi-category deployment. We propose Multi-Shift Consensus Distillation (MSCD), which exploits correspondence among differently corrupted versions of the same test samples. MSCD uses category-specific teachers, weighted teacher consensus, and knowledge distillation to produce a single student model for inference across all corruption categories. Across 24 settings involving three audio models and four DHAuDS benchmarks, MSCD improves over 'CoNMix-based TTA' in 22 settings, achieving a mean performance improvement of 4.03 percentage points.",
+    "link": "https://arxiv.org/abs/2612.25458",
+    "context": "Title: Multi-Shift Consensus Distillation for Single-Model Inference\nAbstract: arXiv:2612.25458v1 Announce Type: new  Abstract: Test-time adaptation (TTA) for DHAuDS typically adapts models independently to individual corruption categories, requiring multiple models for multi-category deployment. We propose Multi-Shift Consensus Distillation (MSCD), which exploits correspondence among differently corrupted versions of the same test samples. MSCD uses category-specific teachers, weighted teacher consensus, and knowledge distillation to produce a single student model for inference across all corruption categories. Across 24 settings involving three audio models and four DHAuDS benchmarks, MSCD improves over 'CoNMix-based TTA' in 22 settings, achieving a mean performance improvement of 4.03 percentage points.",
+    "path": "papers/26/12/2612.25458.json",
+    "total_tokens": 1020,
+    "translated_title": "面向单模型推理的多偏移共识蒸馏",
+    "translated_abstract": "针对DHAuDS的测试时自适应（TTA）通常使模型独立地适应各个损坏类别，需要在多类别部署时使用多个模型。我们提出多偏移共识蒸馏（MSCD），利用同一测试样本在不同损坏版本之间的对应关系。MSCD使用类别特定的教师模型、加权教师共识以及知识蒸馏，产出一个能够在所有损坏类别上进行推理的单一学生模型。在涉及三个音频模型和四个DHAuDS基准的24个设置中，MSCD在22个设置中优于“基于CoNMix的TTA”，实现了平均4.03个百分点的性能提升。",
+    "tldr": "MSCD通过类别特定教师模型的加权共识蒸馏，将多个损坏类别的测试时自适应能力整合到单一学生模型中，避免了多模型部署，并在24个设置中的22个实现平均4.03个百分点的性能提升。",
+    "en_tdlr": "MSCD distills the weighted consensus of category-specific teachers into a single student model, enabling inference across all corruption categories without deploying multiple models, and achieves an average improvement of 4.03 percentage points in 22 out of 24 settings."
+}

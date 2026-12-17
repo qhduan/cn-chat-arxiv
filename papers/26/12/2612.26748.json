@@ -1,0 +1,12 @@
+{
+    "title": "Correlated Equilibrium: Anything Goes",
+    "abstract": "arXiv:2612.26748v1 Announce Type: new  Abstract: Almost every joint distribution is a strict correlated equilibrium of a common-interest game.",
+    "link": "https://arxiv.org/abs/2612.26748",
+    "context": "Title: Correlated Equilibrium: Anything Goes\nAbstract: arXiv:2612.26748v1 Announce Type: new  Abstract: Almost every joint distribution is a strict correlated equilibrium of a common-interest game.",
+    "path": "papers/26/12/2612.26748.json",
+    "total_tokens": 573,
+    "translated_title": "相关均衡：一切皆有可能",
+    "translated_abstract": "几乎每一个联合分布都是某个共同利益博弈的严格相关均衡。",
+    "tldr": "该论文证明几乎任意给定的联合分布都可以成为某个共同利益博弈的严格相关均衡，揭示了相关均衡概念极强的普遍性。",
+    "en_tdlr": "Almost every joint distribution can be realized as a strict correlated equilibrium of a common-interest game, revealing the remarkable generality of the correlated equilibrium concept."
+}

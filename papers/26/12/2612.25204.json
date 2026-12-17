@@ -1,0 +1,12 @@
+{
+    "title": "AI in IR: Replicating International Relations Experiments on Large Language Models",
+    "abstract": "arXiv:2612.25204v1 Announce Type: cross  Abstract: Researchers and foreign-policy practitioners increasingly use large language models. How do these models think about international politics? I address this question by administering six questions from a Teaching, Research, and International Policy (TRIP) survey and seven experiments adapted from classic IR literature to ten models from ten developers. The survey places all ten models on the status-quo and institutionalist sides. In six of the seven experiments, a majority of models change their binary choices in the direction found among human respondents. All ten respond to alliance commitments and casualty risks, while audience costs appear in only 3 models.",
+    "link": "https://arxiv.org/abs/2612.25204",
+    "context": "Title: AI in IR: Replicating International Relations Experiments on Large Language Models\nAbstract: arXiv:2612.25204v1 Announce Type: cross  Abstract: Researchers and foreign-policy practitioners increasingly use large language models. How do these models think about international politics? I address this question by administering six questions from a Teaching, Research, and International Policy (TRIP) survey and seven experiments adapted from classic IR literature to ten models from ten developers. The survey places all ten models on the status-quo and institutionalist sides. In six of the seven experiments, a majority of models change their binary choices in the direction found among human respondents. All ten respond to alliance commitments and casualty risks, while audience costs appear in only 3 models.",
+    "path": "papers/26/12/2612.25204.json",
+    "total_tokens": 1027,
+    "translated_title": "国际关系中的AI：在大语言模型上复现国际关系实验",
+    "translated_abstract": "研究人员和外交政策从业者越来越多地使用大语言模型。这些模型如何看待国际政治？我通过向来自十家开发商的十个模型施测“教学、研究与国际政策”（TRIP）调查中的六个问题以及改编自经典国际关系文献的七个实验来回答这一问题。调查显示，所有十个模型都处于现状派和制度主义一侧。在七个实验中的六个里，大多数模型按照人类受访者所呈现的方向改变了其二元选择。所有十个模型都会对联盟承诺和伤亡风险做出反应，而观众成本效应仅出现在3个模型中。",
+    "tldr": "该研究将TRIP调查问题与七个经典国际关系实验应用于十家开发商的十个大语言模型，发现模型总体倾向现状派与制度主义立场，并在多数实验中与人类受访者的选择方向一致，但仅少数模型表现出观众成本效应。",
+    "en_tdlr": "This study administers TRIP survey questions and seven classic IR experiments to ten LLMs from ten developers, finding that the models lean status-quo and institutionalist, align with human respondents' directional choices in most experiments, but only a few exhibit audience cost effects."
+}

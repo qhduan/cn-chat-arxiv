@@ -1,0 +1,12 @@
+{
+    "title": "Trained IQP Born machines are classically sampleable at their training precision",
+    "abstract": "arXiv:2612.25784v1 Announce Type: cross  Abstract: Classically trained, quantum deployed generative models built on instantaneous quantum polynomial (IQP) circuits now reach a thousand qubits, on the premise that quantum hardware is needed to sample from the trained circuit. For circuits with one- and two-body gates we give a closed-form classical sampler that reads only the trained parameters and needs neither data nor training. It matches every parity moment up to $4\\sum_{i",
+    "link": "https://arxiv.org/abs/2612.25784",
+    "context": "Title: Trained IQP Born machines are classically sampleable at their training precision\nAbstract: arXiv:2612.25784v1 Announce Type: cross  Abstract: Classically trained, quantum deployed generative models built on instantaneous quantum polynomial (IQP) circuits now reach a thousand qubits, on the premise that quantum hardware is needed to sample from the trained circuit. For circuits with one- and two-body gates we give a closed-form classical sampler that reads only the trained parameters and needs neither data nor training. It matches every parity moment up to $4\\sum_{i",
+    "path": "papers/26/12/2612.25784.json",
+    "total_tokens": 835,
+    "translated_title": "训练后的IQP玻恩机器在其训练精度下可被经典采样",
+    "translated_abstract": "基于瞬时量子多项式（IQP）电路构建的经典训练、量子部署的生成式模型目前已达到一千个量子比特的规模，其前提是需要量子硬件来从训练后的电路中进行采样。对于包含一元和二元门的电路，我们给出了一个闭式经典采样器，它只需读取训练后的参数，既不需要数据也不需要训练过程。该采样器能够匹配直到 $4\\sum_{i...",
+    "tldr": "该论文提出了一种闭式经典采样器，证明基于一元和二元门的IQP玻恩机器在训练精度下完全可以由经典硬件采样，从而无需使用量子硬件进行部署。",
+    "en_tdlr": "This paper introduces a closed-form classical sampler demonstrating that IQP Born machines with one- and two-body gates are classically sampleable at their training precision, eliminating the need for quantum hardware deployment."
+}

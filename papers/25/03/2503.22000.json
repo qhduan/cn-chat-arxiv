@@ -1,0 +1,12 @@
+{
+    "title": "Cluster automata",
+    "abstract": "arXiv:2503.22000v2 Announce Type: replace  Abstract: We introduce a new class of clustered Moore automata (CMA), investigate their temporal behavior, and describe some applications.",
+    "link": "https://arxiv.org/abs/2503.22000",
+    "context": "Title: Cluster automata\nAbstract: arXiv:2503.22000v2 Announce Type: replace  Abstract: We introduce a new class of clustered Moore automata (CMA), investigate their temporal behavior, and describe some applications.",
+    "path": "papers/25/03/2503.22000.json",
+    "total_tokens": 809,
+    "translated_title": "簇自动机",
+    "translated_abstract": "我们引入了一类新的聚类摩尔自动机（Clustered Moore Automata，CMA），研究了它们的时间行为，并描述了一些应用。",
+    "tldr": "本文提出了一类新的聚类摩尔自动机（CMA），研究了其时间行为，并展示了若干应用。",
+    "en_tdlr": "This paper introduces a new class of clustered Moore automata (CMA), investigates their temporal behavior, and describes some applications."
+}

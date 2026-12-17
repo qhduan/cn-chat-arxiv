@@ -1,0 +1,12 @@
+{
+    "title": "Fast Weight External Memory",
+    "abstract": "arXiv:2612.27029v1 Announce Type: cross  Abstract: Language models memorize vast amounts of world knowledge in their parameters during training. Yet they cannot form new memories or learn continually from experience. We propose a method for augmenting pretrained language models with an external neural memory via fast weight programming. Experiments on long-context benchmarks show that our fast weight memory allows fixed-window language models to recall evicted information across long horizons without test-time gradients, enabling efficient, constant-memory inference. We openly release our code and weights at https://github.com/sdkyuanpanda/FWEM",
+    "link": "https://arxiv.org/abs/2612.27029",
+    "context": "Title: Fast Weight External Memory\nAbstract: arXiv:2612.27029v1 Announce Type: cross  Abstract: Language models memorize vast amounts of world knowledge in their parameters during training. Yet they cannot form new memories or learn continually from experience. We propose a method for augmenting pretrained language models with an external neural memory via fast weight programming. Experiments on long-context benchmarks show that our fast weight memory allows fixed-window language models to recall evicted information across long horizons without test-time gradients, enabling efficient, constant-memory inference. We openly release our code and weights at https://github.com/sdkyuanpanda/FWEM",
+    "path": "papers/26/12/2612.27029.json",
+    "total_tokens": 781,
+    "translated_title": "快速权重外部记忆",
+    "translated_abstract": "语言模型在训练期间将大量世界知识记忆在其参数中。然而，它们无法形成新的记忆，也无法从经验中持续学习。我们提出一种方法，通过快速权重编程为预训练语言模型增加外部神经记忆。在长上下文基准测试上的实验表明，我们的快速权重记忆使固定窗口语言模型能够在长距离范围内回忆已被逐出的信息，而无需测试时的梯度，从而实现高效且内存占用恒定的推理。代码和权重已在开源平台发布。",
+    "tldr": "提出通过快速权重编程为预训练语言模型添加外部神经记忆，使固定窗口模型无需测试时梯度即可在长上下文中回忆信息，实现恒定内存的高效推理。",
+    "en_tdlr": "Proposes augmenting pretrained language models with an external neural memory via fast weight programming, enabling fixed-window models to recall information across long horizons without test-time gradients, achieving efficient constant-memory inference."
+}

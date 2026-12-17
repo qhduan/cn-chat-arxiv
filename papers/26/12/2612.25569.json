@@ -1,0 +1,12 @@
+{
+    "title": "Consumer Profiling via Information Design",
+    "abstract": "arXiv:2612.25569v1 Announce Type: new  Abstract: A platform profiles consumers using their purchase histories and selectively discloses information to successive short-lived sellers. By shaping sellers' prices, the platform generates new purchase data and improves its profiles. With short-lived consumers, the platform can learn valuations below a threshold but cannot distinguish valuations above it. The threshold is the lowest price that sellers would not want to raise for any consumer, even if they knew that all consumers would accept it. With long-lived consumers, the platform can learn every valuation. We also characterize attainable combinations of consumer and producer surplus as the platform becomes arbitrarily patient.",
+    "link": "https://arxiv.org/abs/2612.25569",
+    "context": "Title: Consumer Profiling via Information Design\nAbstract: arXiv:2612.25569v1 Announce Type: new  Abstract: A platform profiles consumers using their purchase histories and selectively discloses information to successive short-lived sellers. By shaping sellers' prices, the platform generates new purchase data and improves its profiles. With short-lived consumers, the platform can learn valuations below a threshold but cannot distinguish valuations above it. The threshold is the lowest price that sellers would not want to raise for any consumer, even if they knew that all consumers would accept it. With long-lived consumers, the platform can learn every valuation. We also characterize attainable combinations of consumer and producer surplus as the platform becomes arbitrarily patient.",
+    "path": "papers/26/12/2612.25569.json",
+    "total_tokens": 944,
+    "translated_title": "基于信息设计的消费者画像",
+    "translated_abstract": "一个平台利用消费者的购买历史对其进行画像，并有选择地向相继而来的短期卖家披露信息。通过塑造卖家的定价，平台能够生成新的购买数据并改进其画像。当消费者是短生命周期时，平台可以学习到低于某个阈值的估值，但无法区分高于该阈值的估值。该阈值是卖家对任何消费者都不愿意提高的最低价格，即使他们知道所有消费者都会接受该价格。当消费者是长生命周期时，平台则可以学习到每一个估值。此外，我们还刻画了当平台变得充分耐心时可实现的消费者剩余与生产者剩余的组合。",
+    "tldr": "该论文研究了平台如何通过有选择地向相继而来的短期卖家披露消费者信息来塑造定价、生成新的购买数据以完善消费者画像：当消费者为短生命周期时，平台只能学习到低于某一阈值的估值；而当消费者为长生命周期时，平台可以学习到全部估值。",
+    "en_tdlr": "This paper studies how a platform profiles consumers by selectively disclosing information to successive short-lived sellers to shape prices and generate new purchase data, learning valuations below a threshold with short-lived consumers and every valuation with long-lived consumers."
+}

@@ -1,0 +1,12 @@
+{
+    "title": "Local Coordination and the Geometry of Social Networks",
+    "abstract": "arXiv:2602.12571v3 Announce Type: replace  Abstract: We study agents playing a pure coordination game with their social network neighbors. Agents are restricted to coordinate locally, without access to a global coordination device, and so agents in different regions of the network will choose different actions, precluding perfect coordination. We show that the extent of this inefficiency depends on the network geometry: on some networks, near-perfect efficiency is achievable, while on others welfare is strictly bounded away from the optimum. We provide a geometric condition on the network structure that characterizes when near-efficiency is attainable, both in equilibrium, and for agents using a natural dynamic heuristic.",
+    "link": "https://arxiv.org/abs/2602.12571",
+    "context": "Title: Local Coordination and the Geometry of Social Networks\nAbstract: arXiv:2602.12571v3 Announce Type: replace  Abstract: We study agents playing a pure coordination game with their social network neighbors. Agents are restricted to coordinate locally, without access to a global coordination device, and so agents in different regions of the network will choose different actions, precluding perfect coordination. We show that the extent of this inefficiency depends on the network geometry: on some networks, near-perfect efficiency is achievable, while on others welfare is strictly bounded away from the optimum. We provide a geometric condition on the network structure that characterizes when near-efficiency is attainable, both in equilibrium, and for agents using a natural dynamic heuristic.",
+    "path": "papers/26/02/2602.12571.json",
+    "total_tokens": 882,
+    "translated_title": "局部协调与社会网络的几何结构",
+    "translated_abstract": "我们研究智能体与其社交网络中的邻居进行纯协调博弈的情形。智能体被限制为只能进行局部协调，无法借助全局协调机制，因此网络中不同区域的智能体会选择不同的行动，从而无法实现完美协调。我们证明这种低效率的程度取决于网络的几何结构：在某些网络上，接近完美的效率是可以实现的，而在另一些网络上，福利则严格地低于最优水平。我们给出了网络结构上的一个几何条件，用以刻画无论是在均衡状态下，还是在智能体使用自然动态启发式策略的情形下，何时能够实现接近有效的结果。",
+    "tldr": "该论文研究了社交网络上只能进行局部协调的纯协调博弈，证明协调低效程度取决于网络的几何结构，并给出了刻画何时能够实现接近有效结果的网络几何条件。",
+    "en_tdlr": "This paper studies pure coordination games on social networks where agents can only coordinate locally, showing that the resulting inefficiency depends on network geometry, and provides a geometric condition on network structure that characterizes when near-efficient outcomes are attainable."
+}

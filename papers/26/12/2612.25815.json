@@ -1,0 +1,12 @@
+{
+    "title": "Formalizing fundamentals of econometrics in Lean",
+    "abstract": "arXiv:2612.25815v1 Announce Type: new  Abstract: MetricsLib is a Lean 4 library of econometric results, developed while formalizing results from Chapters 2-13 of Bruce Hansen's Econometrics. It includes the Frisch-Waugh-Lovell theorem, central limit theorems, and consistency and inference results for generalized method of moments estimators. Research applications formalize the contamination-bias decomposition of Goldsmith-Pinkham et al. (2024), the ranking reversal condition of Lal (2024), and the identification characterization of Navjeevan et al. (2026). The development also records cases where printed theorems require additional assumptions or corrected conclusions.",
+    "link": "https://arxiv.org/abs/2612.25815",
+    "context": "Title: Formalizing fundamentals of econometrics in Lean\nAbstract: arXiv:2612.25815v1 Announce Type: new  Abstract: MetricsLib is a Lean 4 library of econometric results, developed while formalizing results from Chapters 2-13 of Bruce Hansen's Econometrics. It includes the Frisch-Waugh-Lovell theorem, central limit theorems, and consistency and inference results for generalized method of moments estimators. Research applications formalize the contamination-bias decomposition of Goldsmith-Pinkham et al. (2024), the ranking reversal condition of Lal (2024), and the identification characterization of Navjeevan et al. (2026). The development also records cases where printed theorems require additional assumptions or corrected conclusions.",
+    "path": "papers/26/12/2612.25815.json",
+    "total_tokens": 956,
+    "translated_title": "在 Lean 中形式化计量经济学的基础",
+    "translated_abstract": "MetricsLib 是一个 Lean 4 计量经济学结果库，是在形式化 Bruce Hansen 所著《计量经济学》第 2-13 章内容的过程中开发的。该库包含 Frisch-Waugh-Lovell 定理、中心极限定理，以及广义矩估计量的一致性和统计推断结果。在研究应用方面，该工作形式化了 Goldsmith-Pinkham 等人（2024）的污染偏差分解、Lal（2024）的排序逆转条件，以及 Navjeevan 等人（2026）的识别刻画。此外，该开发过程还记录了若干已发表定理需要附加假设或修正结论的情况。",
+    "tldr": "本文开发了 Lean 4 库 MetricsLib，形式化了 Bruce Hansen 计量经济学教材的核心结果及多项前沿研究应用，并记录了部分已发表定理需要附加假设或修正结论的案例。",
+    "en_tdlr": "This paper develops MetricsLib, a Lean 4 library formalizing core results from Bruce Hansen's Econometrics textbook along with several research applications, while documenting cases where published theorems require additional assumptions or corrected conclusions."
+}

@@ -1,0 +1,12 @@
+{
+    "title": "Sampling Rate Scaling in Automatic Modulation Classification",
+    "abstract": "arXiv:2612.27042v1 Announce Type: new  Abstract: Receiver oversampling increases the number of \\ac{IQ} samples within a fixed observation interval. We compare a Transformer and a bidirectional Mamba for \\ac{AMC} using paired \\ac{OTA} recordings collected over four days. At sampling rates from 0.5 to 20~MS/s, Mamba achieves 56.9--58.4\\% test accuracy, while Transformer accuracy ranges from 46.0\\% to 53.7\\%. Inference benchmarks cover sequence lengths from 250 to 10,000 tokens. The Transformer is faster on shorter sequences, while Mamba is faster at 10,000 tokens. Higher sampling rate shows no systematic accuracy gain, while inference latency depends on the architecture and sequence length.",
+    "link": "https://arxiv.org/abs/2612.27042",
+    "context": "Title: Sampling Rate Scaling in Automatic Modulation Classification\nAbstract: arXiv:2612.27042v1 Announce Type: new  Abstract: Receiver oversampling increases the number of \\ac{IQ} samples within a fixed observation interval. We compare a Transformer and a bidirectional Mamba for \\ac{AMC} using paired \\ac{OTA} recordings collected over four days. At sampling rates from 0.5 to 20~MS/s, Mamba achieves 56.9--58.4\\% test accuracy, while Transformer accuracy ranges from 46.0\\% to 53.7\\%. Inference benchmarks cover sequence lengths from 250 to 10,000 tokens. The Transformer is faster on shorter sequences, while Mamba is faster at 10,000 tokens. Higher sampling rate shows no systematic accuracy gain, while inference latency depends on the architecture and sequence length.",
+    "path": "papers/26/12/2612.27042.json",
+    "total_tokens": 881,
+    "translated_title": "自动调制分类中的采样率缩放研究",
+    "translated_abstract": "接收机过采样会在固定观测间隔内增加IQ样本的数量。我们使用在四天内采集的成对OTA（空中传输）实测记录，比较了Transformer和双向Mamba在自动调制分类（AMC）任务中的表现。在0.5至20 MS/s的采样率下，Mamba实现了56.9%至58.4%的测试准确率，而Transformer的准确率范围为46.0%至53.7%。推理基准测试涵盖了250至10,000个token的序列长度。Transformer在较短序列上速度更快，而Mamba在10,000个token时速度更快。更高的采样率并未带来系统性的准确率提升，推理延迟则取决于模型架构和序列长度。",
+    "tldr": "通过四天OTA实测数据对比发现，双向Mamba在自动调制分类中准确率优于Transformer且在长序列上推理更快，而提高采样率并不能带来系统性的准确率提升。",
+    "en_tdlr": "Using four days of paired OTA recordings, this study shows that bidirectional Mamba outperforms Transformer in automatic modulation classification with higher accuracy and faster inference on long sequences, while higher sampling rates yield no systematic accuracy gain."
+}

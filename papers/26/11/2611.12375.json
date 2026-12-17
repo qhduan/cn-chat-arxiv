@@ -1,0 +1,11 @@
+{
+    "title": "AudioCodex: Streaming Autoencoders for Live Audio",
+    "abstract": "arXiv:2611.12375v2 Announce Type: replace-cross  Abstract: We introduce AudioCodex, a fully causal autoencoder for live generative audio applications that compresses stereo audio into compact continuous latent sequences at ~10 Hz. It combines a Mean Flow magnitude autoencoder with latent hypersphere projection, bounded-noise augmentation, representation alignment, and adversarial phase recovery to learn representations that support both efficient downstream generation and high-quality reconstruction. Through extensive ablations, we show that AudioCodex outperforms the state-of-the-art in terms of generation-reconstruction trade-off, whilst remaining strictly causal in both encoding and decoding. This work paves the way towards truly real-time interactive and streaming generative audio applications.",
+    "link": "https://arxiv.org/abs/2611.12375",
+    "context": "Title: AudioCodex: Streaming Autoencoders for Live Audio\nAbstract: arXiv:2611.12375v2 Announce Type: replace-cross  Abstract: We introduce AudioCodex, a fully causal autoencoder for live generative audio applications that compresses stereo audio into compact continuous latent sequences at ~10 Hz. It combines a Mean Flow magnitude autoencoder with latent hypersphere projection, bounded-noise augmentation, representation alignment, and adversarial phase recovery to learn representations that support both efficient downstream generation and high-quality reconstruction. Through extensive ablations, we show that AudioCodex outperforms the state-of-the-art in terms of generation-reconstruction trade-off, whilst remaining strictly causal in both encoding and decoding. This work paves the way towards truly real-time interactive and streaming generative audio applications.",
+    "path": "papers/26/11/2611.12375.json",
+    "total_tokens": 1023,
+    "translated_title": "AudioCodex：面向实时音频的流式自编码器",
+    "translated_abstract": "我们提出了AudioCodex，一个面向实时生成式音频应用的全因果自编码器，它可将立体声音频压缩为约10 Hz的紧凑连续潜在序列。该方法将Mean Flow幅度自编码器与潜在超球面投影、有界噪声增强、表示对齐以及对抗性相位恢复相结合，学习到的表示既能支持高效的下游生成，又能支持高质量重建。通过大量消融实验，我们证明AudioCodex在生成-重建权衡方面超越了现有最先进方法，同时在编码和解码两端均保持严格的因果性。这项工作为真正实时的交互式和流式生成音频应用铺平了道路。",
+    "tldr": "AudioCodex是一个面向实时生成音频的全因果流式自编码器，通过结合Mean Flow幅度建模与超球面投影等技术，在严格因果性约束下实现了生成与重建质量的最优权衡，为实时交互式流式生成音频应用奠定了基础。"
+}

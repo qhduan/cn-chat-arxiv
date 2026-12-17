@@ -1,0 +1,12 @@
+{
+    "title": "Capturing High-Frequency Features Using HF-Boost Based Spectrally Adaptive Physics-Informed Neural Networks",
+    "abstract": "arXiv:2612.25426v1 Announce Type: new  Abstract: Neural networks are known to exhibit spectral bias, often learning low-frequency components faster than high-frequency components. This limitation is especially important in scientific machine learning, where sharp gradients, boundary layers, shocks, and oscillatory solutions may carry substantial high-frequency content. We propose HF-Boost, a spectrally adaptive physics-informed neural network (PINN) training strategy that monitors the PDE residual in Fourier bands and increases the PDE-loss weight when high-frequency residual energy is prominent. On Burgers' equation and additional benchmark PDEs, the method improves high-frequency-region accuracy relative to fixed-weight PINN baselines.",
+    "link": "https://arxiv.org/abs/2612.25426",
+    "context": "Title: Capturing High-Frequency Features Using HF-Boost Based Spectrally Adaptive Physics-Informed Neural Networks\nAbstract: arXiv:2612.25426v1 Announce Type: new  Abstract: Neural networks are known to exhibit spectral bias, often learning low-frequency components faster than high-frequency components. This limitation is especially important in scientific machine learning, where sharp gradients, boundary layers, shocks, and oscillatory solutions may carry substantial high-frequency content. We propose HF-Boost, a spectrally adaptive physics-informed neural network (PINN) training strategy that monitors the PDE residual in Fourier bands and increases the PDE-loss weight when high-frequency residual energy is prominent. On Burgers' equation and additional benchmark PDEs, the method improves high-frequency-region accuracy relative to fixed-weight PINN baselines.",
+    "path": "papers/26/12/2612.25426.json",
+    "total_tokens": 814,
+    "translated_title": "基于HF-Boost的频谱自适应物理信息神经网络捕获高频特征",
+    "translated_abstract": "神经网络被认为存在频谱偏差，通常学习低频分量的速度快于高频分量。这一限制在科学机器学习中尤为重要，因为尖锐梯度、边界层、激波和振荡解可能包含大量的高频内容。我们提出了HF-Boost，这是一种频谱自适应的物理信息神经网络（PINN）训练策略，它监测傅里叶频带中的PDE残差，并在高频残差能量显著时增加PDE损失权重。在Burgers方程和其他基准PDE上，该方法相对于固定权重的PINN基线提高了高频区域的精度。",
+    "tldr": "提出HF-Boost频谱自适应PINN训练策略，通过监测傅里叶频带中的PDE残差并动态提高损失权重，显著提升了神经网络对高频特征的捕捉能力。",
+    "en_tdlr": "Proposes HF-Boost, a spectrally adaptive PINN training strategy that monitors PDE residuals across Fourier bands and dynamically increases loss weights, significantly enhancing the capture of high-frequency features."
+}

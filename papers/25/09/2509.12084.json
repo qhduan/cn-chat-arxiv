@@ -1,0 +1,11 @@
+{
+    "title": "Geopolitical Barriers to Globalization",
+    "abstract": "arXiv:2509.12084v5 Announce Type: replace  Abstract: We show that since the mid-1990s, the trade-promoting effects of tariff liberalization have been increasingly offset by deteriorating geopolitical alignment, slowing trade globalization after 2007. We use large language models to compile 833,480 geopolitical events across 193 countries, 1950-2024, and construct a bilateral geopolitical alignment score. Using local projections, we estimate that a one-standard-deviation permanent improvement in alignment is followed by 22 percent higher bilateral trade in the long run. In a quantitative trade model, tariff reductions raised 2021 global trade by about 7.5 percent, while geopolitical deterioration reduced it by about 5.2 percent, with uneven welfare effects.",
+    "link": "https://arxiv.org/abs/2509.12084",
+    "context": "Title: Geopolitical Barriers to Globalization\nAbstract: arXiv:2509.12084v5 Announce Type: replace  Abstract: We show that since the mid-1990s, the trade-promoting effects of tariff liberalization have been increasingly offset by deteriorating geopolitical alignment, slowing trade globalization after 2007. We use large language models to compile 833,480 geopolitical events across 193 countries, 1950-2024, and construct a bilateral geopolitical alignment score. Using local projections, we estimate that a one-standard-deviation permanent improvement in alignment is followed by 22 percent higher bilateral trade in the long run. In a quantitative trade model, tariff reductions raised 2021 global trade by about 7.5 percent, while geopolitical deterioration reduced it by about 5.2 percent, with uneven welfare effects.",
+    "path": "papers/25/09/2509.12084.json",
+    "total_tokens": 1040,
+    "translated_title": "全球化的地缘政治壁垒",
+    "translated_abstract": "我们的研究表明，自20世纪90年代中期以来，关税自由化对贸易的促进作用日益被地缘政治关系的恶化所抵消，导致2007年后贸易全球化放缓。我们利用大语言模型汇编了1950年至2024年间193个国家的833,480个地缘政治事件，并构建了双边地缘政治关系评分。采用局部投影法，我们估计地缘政治关系每永久性改善一个标准差，长期来看双边贸易将增加22%。在一个定量贸易模型中，关税削减使2021年全球贸易提高了约7.5%，而地缘政治恶化使其降低了约5.2%，且福利效应分布不均。",
+    "tldr": "该研究利用大语言模型构建了1950-2024年193个国家的双边地缘政治关系评分，发现自20世纪90年代中期以来地缘政治恶化日益抵消了关税自由化的贸易促进作用，导致2007年后贸易全球化放缓。"
+}

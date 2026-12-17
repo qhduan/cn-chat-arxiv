@@ -1,0 +1,12 @@
+{
+    "title": "Causal Inference for Aggregated Treatment",
+    "abstract": "arXiv:2506.22885v3 Announce Type: replace  Abstract: We study causal inference when the treatment variable is an aggregation of multiple sub-treatments. Researchers often report marginal effects for the aggregated treatment, implicitly assuming the target parameter corresponds to a well-defined average of sub-treatment effects. We show that, even under ideal conditions such as random assignment, the weights underlying this average have key undesirable properties: they are not unique, can be negative, and these issues become exponentially more likely as the number of sub-treatments increases and their support grows. We propose diagnostics to detect these problems and introduce alternative approaches to circumvent them, depending on whether sub-treatments are observed.",
+    "link": "https://arxiv.org/abs/2506.22885",
+    "context": "Title: Causal Inference for Aggregated Treatment\nAbstract: arXiv:2506.22885v3 Announce Type: replace  Abstract: We study causal inference when the treatment variable is an aggregation of multiple sub-treatments. Researchers often report marginal effects for the aggregated treatment, implicitly assuming the target parameter corresponds to a well-defined average of sub-treatment effects. We show that, even under ideal conditions such as random assignment, the weights underlying this average have key undesirable properties: they are not unique, can be negative, and these issues become exponentially more likely as the number of sub-treatments increases and their support grows. We propose diagnostics to detect these problems and introduce alternative approaches to circumvent them, depending on whether sub-treatments are observed.",
+    "path": "papers/25/06/2506.22885.json",
+    "total_tokens": 1128,
+    "translated_title": "聚合处理的因果推断",
+    "translated_abstract": "我们研究当处理变量是多个子处理的聚合时的因果推断问题。研究者通常报告聚合处理的边际效应，并隐含地假设目标参数对应于子处理效应的一个良定义平均值。我们证明，即使在随机分配等理想条件下，该平均值背后的权重也存在关键的不良性质：权重不唯一、可能为负，且随着子处理数量的增加及其取值范围的扩大，这些问题出现的可能性呈指数级上升。我们提出了诊断这些问题的方法，并根据子处理是否可被观测，引入了规避这些问题的替代方法。",
+    "tldr": "本文揭示了聚合处理的因果推断中隐含的平均权重不唯一且可能为负（且随子处理数量增加呈指数级恶化），并针对子处理是否可观测分别提出了诊断方法与替代估计方案。",
+    "en_tdlr": "This paper shows that marginal effects for aggregated treatments implicitly average sub-treatment effects with weights that are non-unique and can be negative—problems that grow exponentially with the number of sub-treatments—and proposes diagnostics and alternative approaches depending on whether sub-treatments are observed."
+}

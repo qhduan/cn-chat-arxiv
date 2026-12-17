@@ -1,0 +1,12 @@
+{
+    "title": "Robust hedging of variance-budget claims with fixed-date variance options",
+    "abstract": "arXiv:2612.26659v1 Announce Type: new  Abstract: An equity claim pays when accumulated variance reaches a budget. Stock trading then ends, but variance options settle on fixed dates. We characterize attainable joint laws of maturity and terminal stock price and derive an exact recursion for finitely many maturities. For options settling at or after the latest maturity, we characterize compatible maturity laws and extend every admissible stock and clock model with such a law to fit the quotes. Under an interior condition on attainable quote vectors, calibrated expectations converge, whereas sampled variance-option portfolios give no reduction in superhedging prices on sufficiently fine grids.",
+    "link": "https://arxiv.org/abs/2612.26659",
+    "context": "Title: Robust hedging of variance-budget claims with fixed-date variance options\nAbstract: arXiv:2612.26659v1 Announce Type: new  Abstract: An equity claim pays when accumulated variance reaches a budget. Stock trading then ends, but variance options settle on fixed dates. We characterize attainable joint laws of maturity and terminal stock price and derive an exact recursion for finitely many maturities. For options settling at or after the latest maturity, we characterize compatible maturity laws and extend every admissible stock and clock model with such a law to fit the quotes. Under an interior condition on attainable quote vectors, calibrated expectations converge, whereas sampled variance-option portfolios give no reduction in superhedging prices on sufficiently fine grids.",
+    "path": "papers/26/12/2612.26659.json",
+    "total_tokens": 1440,
+    "translated_title": "基于固定日期方差期权的方差预算权益的稳健对冲",
+    "translated_abstract": "当累积方差达到某个预算时，一种权益（股权）索赔即进行支付，此时股票交易终止，但方差期权仍按固定日期结算。我们刻画了到期时刻与终端股价的可实现联合分布律，并针对有限个到期时刻推导出精确的递归公式。对于在最晚到期时刻或之后结算的期权，我们刻画了与之相容的到期分布律，并将每一个具有此类分布律的可容许股票与时钟模型加以扩展，以拟合市场报价。在可实现报价向量满足内部条件下，经校准的期望收敛；而在足够精细的网格上，采样的方差期权投资组合并不能降低超级对冲价格。",
+    "tldr": "本文研究累积方差达到预算即触发支付的权益索赔的稳健对冲问题，刻画了到期时刻与终端股价的可实现联合分布，并证明在足够精细的网格上，采样的方差期权组合无法降低超级对冲价格。",
+    "en_tdlr": "This paper characterizes robust superhedging of equity claims that pay when accumulated variance reaches a budget, deriving attainable joint laws of maturity and terminal stock price and showing that sampled variance-option portfolios yield no reduction in superhedging prices on sufficiently fine grids."
+}

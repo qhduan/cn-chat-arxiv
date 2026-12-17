@@ -1,0 +1,12 @@
+{
+    "title": "Sufficient Explanations in Databases and their Connections to Database Repairs",
+    "abstract": "arXiv:2511.15623v3 Announce Type: replace-cross  Abstract: We investigate the notion of sufficient explanation, and a sufficiency-degree as attribution score for database tuples in relation to query answering. We also investigate and exploit connections with database repairs as used for dealing with inconsistent databases; and with causality-based necessary explanations, obtaining new computational results. We show how to use answer-set programs to specify sufficient explanations and compute sufficiency-degrees.",
+    "link": "https://arxiv.org/abs/2511.15623",
+    "context": "Title: Sufficient Explanations in Databases and their Connections to Database Repairs\nAbstract: arXiv:2511.15623v3 Announce Type: replace-cross  Abstract: We investigate the notion of sufficient explanation, and a sufficiency-degree as attribution score for database tuples in relation to query answering. We also investigate and exploit connections with database repairs as used for dealing with inconsistent databases; and with causality-based necessary explanations, obtaining new computational results. We show how to use answer-set programs to specify sufficient explanations and compute sufficiency-degrees.",
+    "path": "papers/25/11/2511.15623.json",
+    "total_tokens": 791,
+    "translated_title": "数据库中的充分解释及其与数据库修复的联系",
+    "translated_abstract": "我们研究了充分解释的概念，以及作为与查询回答相关的数据库元组归因分数的充分度。我们还研究并利用了与用于处理不一致数据库的数据库修复之间的联系，以及与基于因果性的必要解释之间的联系，并由此获得了新的计算结果。我们展示了如何使用答案集程序来指定充分解释并计算充分度。",
+    "tldr": "该论文提出了数据库查询回答中充分解释与充分度归因分数的概念，揭示其与数据库修复及基于因果性的必要解释之间的联系，并展示了如何利用答案集程序来指定充分解释和计算充分度。",
+    "en_tdlr": "This paper introduces sufficient explanations and sufficiency-degrees as attribution scores for database tuples in query answering, establishes connections with database repairs and causality-based necessary explanations, and shows how to specify and compute them using answer-set programs."
+}

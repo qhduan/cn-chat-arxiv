@@ -1,0 +1,12 @@
+{
+    "title": "Reassessing the value of explainable AI (XAI) in medicine: Current and future perspective",
+    "abstract": "arXiv:2612.26658v1 Announce Type: new  Abstract: The rapid integration of artificial intelligence (AI) into healthcare has intensified debate over the role of explainable AI (XAI). In this Perspective, we connect the technical capabilities and validation requirements of XAI methods with the clinical and socio-technical contexts in which explanations are interpreted and used. This integrative view frames XAI utility as inherently context-dependent and examines how XAI may contribute to clinical safety, human-centered and calibrated AI adoption, and scientific understanding in medicine.",
+    "link": "https://arxiv.org/abs/2612.26658",
+    "context": "Title: Reassessing the value of explainable AI (XAI) in medicine: Current and future perspective\nAbstract: arXiv:2612.26658v1 Announce Type: new  Abstract: The rapid integration of artificial intelligence (AI) into healthcare has intensified debate over the role of explainable AI (XAI). In this Perspective, we connect the technical capabilities and validation requirements of XAI methods with the clinical and socio-technical contexts in which explanations are interpreted and used. This integrative view frames XAI utility as inherently context-dependent and examines how XAI may contribute to clinical safety, human-centered and calibrated AI adoption, and scientific understanding in medicine.",
+    "path": "papers/26/12/2612.26658.json",
+    "total_tokens": 861,
+    "translated_title": "重新评估可解释人工智能（XAI）在医学中的价值：当前与未来展望",
+    "translated_abstract": "人工智能（AI）在医疗保健领域的快速整合加剧了关于可解释人工智能（XAI）作用的争论。在这篇视角文章中，我们将XAI方法的技术能力和验证要求与解释被解读和使用的临床及社会技术背景联系起来。这种整合性观点将XAI的实用性界定为本质上依赖于具体情境，并探讨了XAI如何为临床安全、以人为中心且校准良好的AI应用以及医学中的科学理解做出贡献。",
+    "tldr": "本文提出XAI的效用本质上依赖于具体情境，并将其技术能力与临床及社会技术背景相结合，探讨了XAI在促进临床安全、以人为中心的AI应用和医学科学理解方面的价值。",
+    "en_tdlr": "This perspective argues that XAI utility is inherently context-dependent and examines how XAI may contribute to clinical safety, human-centered and calibrated AI adoption, and scientific understanding in medicine."
+}

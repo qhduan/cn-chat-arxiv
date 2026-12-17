@@ -1,0 +1,12 @@
+{
+    "title": "Agensh 1.5: Advancing the Cost-Performance Pareto Frontier with Multi-Agent Intelligence",
+    "abstract": "arXiv:2612.26966v1 Announce Type: new  Abstract: Releasing Agensh 1.5, our latest scalable, self-organized multi-agent harness. Our most exciting finding is that Agensh 1.5 pushes forward the cost-performance Pareto frontier at scale. This adds another perspective to the finding in Agensh 1.0: the number of agents is a new dimension of test-time scaling.",
+    "link": "https://arxiv.org/abs/2612.26966",
+    "context": "Title: Agensh 1.5: Advancing the Cost-Performance Pareto Frontier with Multi-Agent Intelligence\nAbstract: arXiv:2612.26966v1 Announce Type: new  Abstract: Releasing Agensh 1.5, our latest scalable, self-organized multi-agent harness. Our most exciting finding is that Agensh 1.5 pushes forward the cost-performance Pareto frontier at scale. This adds another perspective to the finding in Agensh 1.0: the number of agents is a new dimension of test-time scaling.",
+    "path": "papers/26/12/2612.26966.json",
+    "total_tokens": 832,
+    "translated_title": "Agensh 1.5：以多智能体智能推进成本-性能帕累托前沿",
+    "translated_abstract": "发布Agensh 1.5，这是我们最新的可扩展、自组织的多智能体框架。我们最令人兴奋的发现是，Agensh 1.5在大规模应用下推进了成本-性能帕累托前沿。这为Agensh 1.0中的发现提供了另一个视角：智能体的数量是测试时扩展的一个新维度。",
+    "tldr": "Agensh 1.5通过可扩展的自组织多智能体框架，在大规模下推进了成本-性能帕累托前沿，并表明智能体数量是测试时扩展的一个新维度。",
+    "en_tdlr": "Agensh 1.5, a scalable self-organized multi-agent harness, advances the cost-performance Pareto frontier at scale, showing that the number of agents is a new dimension of test-time scaling."
+}

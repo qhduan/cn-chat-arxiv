@@ -1,0 +1,12 @@
+{
+    "title": "Refining ARUQULA vs. Rebuilding It from Scratch at Text2SPARQL 2026: When Less Is Not (Yet) More",
+    "abstract": "arXiv:2612.26198v1 Announce Type: cross  Abstract: RDF Knowledge Graphs get more and more important, but querying them with SPARQL can get quite difficult. Thus the second Text2Sparql challenge evaluates systems to translate natural language questions into valid SPARQL queries for a given RDF Knowledge Graph. We submitted and discuss here two LLM agents with some tools for this challenge: an updated ARUQULA and a clean rewrite based on LangGraph and tool calls. The goal of this paper is not to provide a deep architectural analysis, but an honest engineering post-mortem.",
+    "link": "https://arxiv.org/abs/2612.26198",
+    "context": "Title: Refining ARUQULA vs. Rebuilding It from Scratch at Text2SPARQL 2026: When Less Is Not (Yet) More\nAbstract: arXiv:2612.26198v1 Announce Type: cross  Abstract: RDF Knowledge Graphs get more and more important, but querying them with SPARQL can get quite difficult. Thus the second Text2Sparql challenge evaluates systems to translate natural language questions into valid SPARQL queries for a given RDF Knowledge Graph. We submitted and discuss here two LLM agents with some tools for this challenge: an updated ARUQULA and a clean rewrite based on LangGraph and tool calls. The goal of this paper is not to provide a deep architectural analysis, but an honest engineering post-mortem.",
+    "path": "papers/26/12/2612.26198.json",
+    "total_tokens": 1097,
+    "translated_title": "在Text2SPARQL 2026上改进ARUQULA与从零重建：当“更少”还不是“更多”之时",
+    "translated_abstract": "RDF知识图谱正变得越来越重要，但使用SPARQL查询它们可能相当困难。因此，第二届Text2SPARQL挑战赛旨在评估将自然语言问题转换为针对给定RDF知识图谱的有效SPARQL查询的系统。我们为该挑战赛提交并在此讨论了两个配备若干工具的大语言模型（LLM）智能体：一个经过更新的ARUQULA，以及一个基于LangGraph和工具调用的全新重写版本。本文的目标并非提供深入的架构分析，而是一次坦诚的工程复盘。",
+    "tldr": "本文在Text2SPARQL 2026挑战赛中提交并对比了两个基于工具的LLM智能体——改进版ARUQULA与基于LangGraph的从零重写版本，以坦诚的工程复盘方式分享实践经验。",
+    "en_tdlr": "This paper presents two tool-augmented LLM agents submitted to the Text2SPARQL 2026 challenge—an updated ARUQULA and a clean rewrite based on LangGraph—sharing an honest engineering post-mortem rather than a deep architectural analysis."
+}

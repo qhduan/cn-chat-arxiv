@@ -1,0 +1,12 @@
+{
+    "title": "Conditioned energy density computation using unbalanced solutions to constraint satisfaction problems",
+    "abstract": "arXiv:2606.01329v2 Announce Type: replace  Abstract: We show that computing the log-partition function (free energy) of conditioned inhomogeneous Curie--Weiss spin Hamiltonians reduces to an unbalanced $2 \\to 1$ norm computation, and design a polynomial-time, convex-optimization-based algorithm for it with a provable lower bound on the unbalance achieved. Applied to Ubiquitin, the framework starts from a crystal structure, explores higher-energy backbone conformations across the free-energy landscape, and concentrates angle shifts in flexible regions while preserving the protein's native secondary structure.",
+    "link": "https://arxiv.org/abs/2606.01329",
+    "context": "Title: Conditioned energy density computation using unbalanced solutions to constraint satisfaction problems\nAbstract: arXiv:2606.01329v2 Announce Type: replace  Abstract: We show that computing the log-partition function (free energy) of conditioned inhomogeneous Curie--Weiss spin Hamiltonians reduces to an unbalanced $2 \\to 1$ norm computation, and design a polynomial-time, convex-optimization-based algorithm for it with a provable lower bound on the unbalance achieved. Applied to Ubiquitin, the framework starts from a crystal structure, explores higher-energy backbone conformations across the free-energy landscape, and concentrates angle shifts in flexible regions while preserving the protein's native secondary structure.",
+    "path": "papers/26/06/2606.01329.json",
+    "total_tokens": 982,
+    "translated_title": "使用约束满足问题的非平衡解进行条件化能量密度计算",
+    "translated_abstract": "我们证明，计算条件化非均匀居里-外斯自旋哈密顿量的配分函数对数（自由能）可以归结为一个非平衡 $2 \\to 1$ 范数计算问题，并为此设计了一种基于凸优化的多项式时间算法，该算法对所实现的非平衡度具有可证明的下界。将该框架应用于泛素蛋白时，它以晶体结构为起点，在自由能景观中探索更高能量的主链构象，并将角度偏移集中在柔性区域，同时保持蛋白质的天然二级结构。",
+    "tldr": "本文证明条件化非均匀居里-外斯自旋哈密顿量的自由能计算可归约为非平衡 $2 \\to 1$ 范数计算，并提出了一种具有可证明非平衡下界的多项式时间凸优化算法，成功应用于泛素蛋白的构象探索。",
+    "en_tdlr": "The paper proves that computing the free energy of conditioned inhomogeneous Curie-Weiss spin Hamiltonians reduces to an unbalanced 2→1 norm computation, and introduces a polynomial-time convex-optimization algorithm with provable unbalance lower bounds, applied to explore Ubiquitin's conformational free-energy landscape."
+}

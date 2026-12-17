@@ -1,0 +1,12 @@
+{
+    "title": "Inverse Comparative Statics",
+    "abstract": "arXiv:2612.26926v1 Announce Type: new  Abstract: An agent takes an action from a linearly ordered set, evaluating uncertainty by a functional that is monotone in certain payoffs. I assume various classical comparative statics patterns--e.g. for payoffs with increasing differences, optimal actions increase in first-order stochastic dominance--and show that they impose significant further structure on preferences.",
+    "link": "https://arxiv.org/abs/2612.26926",
+    "context": "Title: Inverse Comparative Statics\nAbstract: arXiv:2612.26926v1 Announce Type: new  Abstract: An agent takes an action from a linearly ordered set, evaluating uncertainty by a functional that is monotone in certain payoffs. I assume various classical comparative statics patterns--e.g. for payoffs with increasing differences, optimal actions increase in first-order stochastic dominance--and show that they impose significant further structure on preferences.",
+    "path": "papers/26/12/2612.26926.json",
+    "total_tokens": 666,
+    "translated_title": "逆向比较静态学",
+    "translated_abstract": "一个决策者从一个线性有序集合中选择行动，并通过一个在某些收益上单调的泛函来评估不确定性。我假设了各种经典的比较静态模式——例如，对于具有递增差异的收益，最优行动随一阶随机占优而增加——并证明这些模式对偏好施加了显著的进一步结构。",
+    "tldr": "本文研究“逆向比较静态学”问题，证明若决策问题呈现经典比较静态模式（如收益具有递增差异时最优行动随一阶随机占优递增），则这些模式会反过来对决策者的偏好结构施加显著约束。",
+    "en_tdlr": "This paper studies inverse comparative statics, showing that classical comparative statics patterns—such as optimal actions increasing in first-order stochastic dominance when payoffs have increasing differences—impose significant further structure on the decision-maker's preferences."
+}

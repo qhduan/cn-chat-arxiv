@@ -1,0 +1,12 @@
+{
+    "title": "Fundamentals of Topological Deep Learning: Domains, Operators, and Architectures",
+    "abstract": "arXiv:2612.26624v1 Announce Type: new  Abstract: Topological deep learning (TDL) is the mathematical and computational framework that studies representation learning on domains equipped with higher-order relational and topological structure. In this book, we establish its foundations as a learning model specified by three coupled mathematical components: the computational domain that encodes the entities and their multi-level relations, the signals (or cochains) defined as functions on the cells of that domain, and the operators or computation that transform and propagate those signals along the domain's structural incidences.",
+    "link": "https://arxiv.org/abs/2612.26624",
+    "context": "Title: Fundamentals of Topological Deep Learning: Domains, Operators, and Architectures\nAbstract: arXiv:2612.26624v1 Announce Type: new  Abstract: Topological deep learning (TDL) is the mathematical and computational framework that studies representation learning on domains equipped with higher-order relational and topological structure. In this book, we establish its foundations as a learning model specified by three coupled mathematical components: the computational domain that encodes the entities and their multi-level relations, the signals (or cochains) defined as functions on the cells of that domain, and the operators or computation that transform and propagate those signals along the domain's structural incidences.",
+    "path": "papers/26/12/2612.26624.json",
+    "total_tokens": 843,
+    "translated_title": "拓扑深度学习基础：域、算子与架构",
+    "translated_abstract": "拓扑深度学习是研究在具有高阶关系和拓扑结构的域上进行表示学习的数学与计算框架。在本书中，我们将其基础确立为一个由三个相互耦合的数学组件所规定的学习模型：编码实体及其多层次关系的计算域、定义为该域胞元上函数的信号（或上链），以及沿域的结构关联关系变换和传播这些信号的算子或计算。",
+    "tldr": "本书将拓扑深度学习的基础确立为一个由三个耦合数学组件——编码实体及其多层次关系的计算域、胞元上的信号（上链）以及沿结构关联变换与传播信号的算子——所构成的学习模型框架。",
+    "en_tdlr": "This book establishes the foundations of topological deep learning as a learning model defined by three coupled mathematical components: the computational domain encoding entities and their multi-level relations, signals (cochains) defined on the domain's cells, and operators that transform and propagate these signals along the domain's structural incidences."
+}

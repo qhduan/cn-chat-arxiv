@@ -1,0 +1,12 @@
+{
+    "title": "The Limit Undersells",
+    "abstract": "arXiv:2612.25863v1 Announce Type: new  Abstract: Extreme value theory, used to model productivity, markups and social networks, is applied in the limit of many draws. We study finite economies in which agents receive a mixed Poisson number of draws. A policy that raises the mean of search intensities while shifting mass to both ends, so that their distribution functions cross once, makes the distributions of the maximum cross at most once, and exactly once in large enough economies, before and at infinity. With Pareto draws, the asymptotic approximation errs in a known direction: whenever it predicts that the policy raises average outcomes, the policy does so strictly in every finite economy, and the curvature threshold for a gain rises monotonically to its limit.",
+    "link": "https://arxiv.org/abs/2612.25863",
+    "context": "Title: The Limit Undersells\nAbstract: arXiv:2612.25863v1 Announce Type: new  Abstract: Extreme value theory, used to model productivity, markups and social networks, is applied in the limit of many draws. We study finite economies in which agents receive a mixed Poisson number of draws. A policy that raises the mean of search intensities while shifting mass to both ends, so that their distribution functions cross once, makes the distributions of the maximum cross at most once, and exactly once in large enough economies, before and at infinity. With Pareto draws, the asymptotic approximation errs in a known direction: whenever it predicts that the policy raises average outcomes, the policy does so strictly in every finite economy, and the curvature threshold for a gain rises monotonically to its limit.",
+    "path": "papers/26/12/2612.25863.json",
+    "total_tokens": 1722,
+    "translated_title": "极限低估",
+    "translated_abstract": "极值理论常被用于建模生产率、加成率与社会网络，并通常在大量抽取的极限情形下应用。我们研究了有限经济，其中每个主体获得混合泊松数量的抽取机会。一项在提高搜索强度均值的同时将概率质量移向分布两端的政策——使得其分布函数恰好交叉一次——会使最大值的分布至多交叉一次，并且在足够大的经济中恰好交叉一次，无论在无穷远处之前还是恰在无穷远处。在帕累托抽取的情形下，渐近近似会朝一个已知方向出错：只要极限近似预测该政策会提高平均结果，该政策在每一个有限经济中都严格提高平均结果，并且实现收益的曲率阈值会单调上升至其极限值。",
+    "tldr": "本文证明极值理论的极限近似会系统性低估政策效果：在帕累托分布下，只要极限近似预测政策能提高平均结果，该政策在所有有限经济中都严格有效，且获利的曲率阈值单调收敛至其极限。",
+    "en_tdlr": "This paper shows that the limit approximation in extreme value theory systematically undersells policy effects: with Pareto draws, whenever the limit predicts a policy raises average outcomes, it does so strictly in every finite economy, with the curvature threshold for a gain rising monotonically to its limit."
+}
