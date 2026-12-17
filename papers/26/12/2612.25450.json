@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.25450",
     "context": "Title: When Agreement Breaks: How LLMs Handle Competing Nouns in Center Embedding\nAbstract: arXiv:2612.25450v1 Announce Type: new  Abstract: Does agreement at an embedded verb location depend on the number of a noun that precedes the noun it is supposed to match? And can we expect more grammatical accuracy as models scale? We created a benchmark (CE-Agree) consisting of sentences with double center embeddings (CE2) to test three potential agreement sites. We use a minimal pair completion task where verbs either agree or disagree in number with the controlling noun and compare critical-region likelihoods for eleven dense, open-weight autoregressive base models (124M-72B parameters). The eleven models are all least accurate at the middle verb (V2), whose controller is the second noun phrase, NP2. All eleven are more accurate when the first noun phrase matches the controller in number (averaging over the two cases where the noun nearest to V2 (NP3) either agrees or disagrees in number with the controller). The 95% bootstrap interval excludes zero for ten of the eleven models. In",
     "path": "papers/26/12/2612.25450.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1600,
+    "translated_title": "当一致性失效时：大语言模型如何处理中心嵌入中的竞争名词",
+    "translated_abstract": "嵌入动词位置上的一致性是否取决于其应匹配名词之前另一个名词的单复数？随着模型规模扩大，我们能否期待更高的语法准确性？我们构建了一个由双重中心嵌入（CE2）句子组成的基准测试集，用以测试三个潜在的一致性匹配位置。我们采用最小对立对补全任务，其中动词与控制名词在单复数上要么一致要么不一致，并比较了十一个稠密的开源自回归基础模型（参数量从1.24亿到720亿）在关键区域的似然值。这十一个模型在中间动词（V2）处的准确性都最低，该动词的控制者是第二个名词短语NP2。当第一个名词短语与控制名词的单复数一致时，所有十一个模型都表现得更准确（在对最接近V2的名词NP3与控制名词单复数一致或不一致这两种情况取平均后）。十一个模型中有十个的95%自助法置信区间不包含零。",
+    "tldr": "该论文提出CE-Agree基准，通过对双重中心嵌入句子的最小对立补全任务评估十一个不同规模的大语言模型，发现所有模型在中间动词处的主谓一致性判断最不准确，且当第一个名词短语与控制名词单复数一致时会系统性提升准确率。",
+    "en_tdlr": "Using a new CE-Agree benchmark of double center-embedded sentences, this study finds that eleven LLMs (124M–72B) are all least accurate at the middle verb's agreement site, and their accuracy systematically improves when the first noun phrase matches the controlling noun in number."
 }
