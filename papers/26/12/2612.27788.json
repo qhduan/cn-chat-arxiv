@@ -1,0 +1,12 @@
+{
+    "title": "Diagnosing Included Variable Bias from Mismeasured Confounders",
+    "abstract": "arXiv:2612.27788v1 Announce Type: new  Abstract: We study regressions with a binary confounder proxied by a binary classifier prediction. Omitting the proxy leaves omitted variable bias; including it can introduce included variable bias. If the proxy error is uncorrelated with treatment and the proxy is informative, inclusion does not increase bias or change its sign. If the error is correlated with treatment, inclusion bias can have the opposite sign and be larger. We propose a test of this correlation that requires no validation data. With binary treatment and three proxies, eigendecomposition within treatment cells identifies error rates. Simulations show good size and power.",
+    "link": "https://arxiv.org/abs/2612.27788",
+    "context": "Title: Diagnosing Included Variable Bias from Mismeasured Confounders\nAbstract: arXiv:2612.27788v1 Announce Type: new  Abstract: We study regressions with a binary confounder proxied by a binary classifier prediction. Omitting the proxy leaves omitted variable bias; including it can introduce included variable bias. If the proxy error is uncorrelated with treatment and the proxy is informative, inclusion does not increase bias or change its sign. If the error is correlated with treatment, inclusion bias can have the opposite sign and be larger. We propose a test of this correlation that requires no validation data. With binary treatment and three proxies, eigendecomposition within treatment cells identifies error rates. Simulations show good size and power.",
+    "path": "papers/26/12/2612.27788.json",
+    "total_tokens": 1067,
+    "translated_title": "诊断由误测混杂变量引起的纳入变量偏误",
+    "translated_abstract": "我们研究了以二元分类器预测作为二元混杂变量代理变量的回归问题。省略代理变量会导致遗漏变量偏误；而纳入代理变量则可能引入纳入变量偏误。如果代理误差与处理变量不相关且代理变量具有信息量，则纳入代理变量不会增加偏误或改变其符号。如果误差与处理变量相关，纳入偏误可能具有相反的符号且幅度更大。我们提出了一种检验这种相关性的方法，该方法不需要验证数据。在二元处理变量和三个代理变量的情形下，处理组内的特征值分解可以识别误差率。模拟结果表明该方法具有良好的检验水平和检验功效。",
+    "tldr": "该论文研究了用分类器预测作为混杂变量代理时产生的“纳入变量偏误”，证明当代理误差与处理变量不相关时纳入代理不会加重偏误，并提出了一种无需验证数据、基于特征值分解的相关性检验方法。",
+    "en_tdlr": "This paper analyzes included variable bias when using classifier predictions as confounder proxies, shows that inclusion does not worsen bias when proxy error is uncorrelated with treatment, and proposes a validation-data-free test for this correlation based on eigendecomposition."
+}

@@ -1,0 +1,12 @@
+{
+    "title": "Why can SGD prefer flatter minima? A pedagogical toy model",
+    "abstract": "arXiv:2612.27731v1 Announce Type: cross  Abstract: This note gives simple examples of how stochastic gradient descent (SGD) can favor flatter minima. In linear regression with noisy labels, the same curvature that gives stronger restoring forces also gives larger random kicks. The two effects nearly balance at small learning rates. At larger learning rates the balance changes, and a second example shows how SGD can leave a narrow ravine for a broader bowl of the same depth. I developed these examples while teaching Physics and AI at Emory University and found them useful in class. I have not encountered this particular pair of examples in other courses on the subject, so I share them here for students and instructors.",
+    "link": "https://arxiv.org/abs/2612.27731",
+    "context": "Title: Why can SGD prefer flatter minima? A pedagogical toy model\nAbstract: arXiv:2612.27731v1 Announce Type: cross  Abstract: This note gives simple examples of how stochastic gradient descent (SGD) can favor flatter minima. In linear regression with noisy labels, the same curvature that gives stronger restoring forces also gives larger random kicks. The two effects nearly balance at small learning rates. At larger learning rates the balance changes, and a second example shows how SGD can leave a narrow ravine for a broader bowl of the same depth. I developed these examples while teaching Physics and AI at Emory University and found them useful in class. I have not encountered this particular pair of examples in other courses on the subject, so I share them here for students and instructors.",
+    "path": "papers/26/12/2612.27731.json",
+    "total_tokens": 1095,
+    "translated_title": "为什么随机梯度下降（SGD）会偏好更平坦的极小值？一个教学用的玩具模型",
+    "translated_abstract": "本简报给出了几个简单的例子，说明随机梯度下降（SGD）如何能够偏好更平坦的极小值。在带噪声标签的线性回归中，产生更强恢复力的曲率同时也带来更大的随机扰动。在学习率较小时，这两种效应几乎相互平衡；而在学习率较大时，这种平衡会发生改变。第二个例子展示了SGD如何能够离开狭窄的峡谷，转而进入同等深度的更宽的碗状盆地。作者在埃默里大学教授“物理与人工智能”课程时开发了这些例子，并发现它们在课堂上很有用。由于没有在其他相关课程中遇到过这一对特定的例子，作者在此将其分享给学生和教师。",
+    "tldr": "本文通过两个简单的教学玩具模型阐释了SGD偏好平坦极小值的机制——曲率在增强恢复力的同时也放大了随机扰动，且在较大学习率下SGD会离开狭窄峡谷而进入同等深度的宽盆地。",
+    "en_tdlr": "This paper presents two simple pedagogical toy examples showing why SGD favors flatter minima: curvature amplifies both restoring forces and random kicks, and at larger learning rates SGD can escape a narrow ravine in favor of an equally deep but broader basin."
+}

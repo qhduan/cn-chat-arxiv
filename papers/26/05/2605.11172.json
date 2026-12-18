@@ -1,0 +1,12 @@
+{
+    "title": "Optimistic Dual Averaging Unifies Modern Optimizers",
+    "abstract": "arXiv:2605.11172v2 Announce Type: replace  Abstract: We introduce SODA, a generalization of Optimistic Dual Averaging, which provides a common perspective on state-of-the-art optimizers like Muon, Lion, AdEMAMix and NAdam, showing that they can all be viewed as optimistic instances of this framework. Based on this framing, we propose a practical SODA wrapper for any base optimizer that eliminates weight decay tuning through a theoretically-grounded $1/k$ decay schedule. Empirical results across various scales and training horizons show that SODA consistently improves performance without any additional hyperparameter tuning.",
+    "link": "https://arxiv.org/abs/2605.11172",
+    "context": "Title: Optimistic Dual Averaging Unifies Modern Optimizers\nAbstract: arXiv:2605.11172v2 Announce Type: replace  Abstract: We introduce SODA, a generalization of Optimistic Dual Averaging, which provides a common perspective on state-of-the-art optimizers like Muon, Lion, AdEMAMix and NAdam, showing that they can all be viewed as optimistic instances of this framework. Based on this framing, we propose a practical SODA wrapper for any base optimizer that eliminates weight decay tuning through a theoretically-grounded $1/k$ decay schedule. Empirical results across various scales and training horizons show that SODA consistently improves performance without any additional hyperparameter tuning.",
+    "path": "papers/26/05/2605.11172.json",
+    "total_tokens": 894,
+    "translated_title": "乐观对偶平均统一了现代优化器",
+    "translated_abstract": "我们提出了SODA，这是乐观对偶平均的一种泛化方法，它为Muon、Lion、AdEMAMix和NAdam等最先进的优化器提供了一个统一视角，表明它们都可以被视为该框架下的乐观实例。基于这一框架，我们提出了一种实用的SODA包装器，可应用于任何基础优化器，通过理论推导的1/k衰减计划消除了权重衰减调参的需要。在不同规模和训练时长的实验结果表明，SODA无需任何额外的超参数调整即可持续提升性能。",
+    "tldr": "本文提出SODA框架，将Muon、Lion等现代优化器统一为乐观对偶平均的实例，并提供了一个无需权重衰减调参、可持续提升性能的实用优化器包装器。",
+    "en_tdlr": "This paper introduces SODA, a generalization of Optimistic Dual Averaging that unifies modern optimizers like Muon and Lion under a common framework, and provides a practical wrapper that eliminates weight decay tuning while consistently improving performance."
+}

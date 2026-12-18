@@ -1,0 +1,12 @@
+{
+    "title": "Landau theory of regularized neural networks: critical exponents and initialization",
+    "abstract": "arXiv:2612.27377v1 Announce Type: new  Abstract: The weights of a trained neural network can go from non-zero values to zero as the strength of the regularization is varied beyond a critical threshold. This phase transition can be classified using Landau theory, with the order of the phase transition depending on the degree of the regularizer relative to the network depth. Continuous phase transitions occur when the degree of the regularizer equals depth, and related scaling exponents can be derived using mean-field theory and confirmed experimentally. This mean-field theory provides a novel approach to weight initialization, in some cases leading to faster and more effective training.",
+    "link": "https://arxiv.org/abs/2612.27377",
+    "context": "Title: Landau theory of regularized neural networks: critical exponents and initialization\nAbstract: arXiv:2612.27377v1 Announce Type: new  Abstract: The weights of a trained neural network can go from non-zero values to zero as the strength of the regularization is varied beyond a critical threshold. This phase transition can be classified using Landau theory, with the order of the phase transition depending on the degree of the regularizer relative to the network depth. Continuous phase transitions occur when the degree of the regularizer equals depth, and related scaling exponents can be derived using mean-field theory and confirmed experimentally. This mean-field theory provides a novel approach to weight initialization, in some cases leading to faster and more effective training.",
+    "path": "papers/26/12/2612.27377.json",
+    "total_tokens": 964,
+    "translated_title": "正则化神经网络的朗道理论：临界指数与初始化",
+    "translated_abstract": "随着正则化强度超过某个临界阈值，训练好的神经网络的权重可以从非零值变为零。这种相变可以利用朗道理论进行分类，相变的阶数取决于正则化项的次数相对于网络深度的关系。当正则化项的次数等于网络深度时，会发生连续相变，相关的标度指数可以通过平均场理论推导得出，并得到了实验验证。这一平均场理论提供了一种新颖的权重初始化方法，在某些情况下能够带来更快、更有效的训练。",
+    "tldr": "该论文利用朗道理论对神经网络权重随正则化强度变化而消失的相变进行分类，通过平均场理论推导出连续相变的临界标度指数，并据此提出一种新型权重初始化方法，可实现更快更有效的训练。",
+    "en_tdlr": "This paper uses Landau theory to classify the phase transition where neural network weights vanish as regularization strength increases, derives critical scaling exponents for continuous transitions via mean-field theory, and proposes a novel weight initialization method that can lead to faster and more effective training."
+}

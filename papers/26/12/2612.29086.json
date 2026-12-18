@@ -1,0 +1,12 @@
+{
+    "title": "The Estimated Benhabib-Bisin-Luo Model Has No Stationary Wealth Distribution",
+    "abstract": "arXiv:2612.29086v1 Announce Type: new  Abstract: Benhabib, Bisin, and Luo (2019) estimate a model of wealth inequality and social mobility by matching moments of its stationary wealth distribution. I prove that, at their estimates, this distribution does not exist. Because the rich consume a vanishing share of their wealth, sufficiently wealthy dynasties grow without bound, and almost every dynasty eventually becomes that wealthy. Normalizing by aggregate wealth does not help: aggregate wealth grows faster than the wealth of a typical dynasty, so the top 1 percent wealth share converges to 100 percent. The stationary model moments that they match therefore do not exist.",
+    "link": "https://arxiv.org/abs/2612.29086",
+    "context": "Title: The Estimated Benhabib-Bisin-Luo Model Has No Stationary Wealth Distribution\nAbstract: arXiv:2612.29086v1 Announce Type: new  Abstract: Benhabib, Bisin, and Luo (2019) estimate a model of wealth inequality and social mobility by matching moments of its stationary wealth distribution. I prove that, at their estimates, this distribution does not exist. Because the rich consume a vanishing share of their wealth, sufficiently wealthy dynasties grow without bound, and almost every dynasty eventually becomes that wealthy. Normalizing by aggregate wealth does not help: aggregate wealth grows faster than the wealth of a typical dynasty, so the top 1 percent wealth share converges to 100 percent. The stationary model moments that they match therefore do not exist.",
+    "path": "papers/26/12/2612.29086.json",
+    "total_tokens": 1012,
+    "translated_title": "被估计的Benhabib-Bisin-Luo模型不存在平稳财富分布",
+    "translated_abstract": "Benhabib、Bisin和Luo（2019）通过匹配其平稳财富分布的矩来估计一个财富不平等与社会流动性模型。我证明，在他们的估计参数下，该分布并不存在。由于富人消费的财富份额趋近于零，足够富有的家族（王朝）财富会无限增长，而几乎所有家族最终都会变得如此富有。用总财富进行标准化也无济于事：总财富的增长速度快于典型家族财富的增长速度，因此最富有的1%财富份额收敛于100%。因此，他们所匹配的平稳模型矩并不存在。",
+    "tldr": "本文证明Benhabib、Bisin和Luo（2019）所估计的财富不平等模型在其参数估计下不存在平稳财富分布，因为几乎所有家族的财富都会无限增长，导致其匹配的平稳矩并不存在。",
+    "en_tdlr": "This paper proves that the estimated Benhabib-Bisin-Luo (2019) wealth inequality model has no stationary wealth distribution at their parameter estimates, as almost all dynasties' wealth grows without bound, so the stationary moments they match do not exist."
+}

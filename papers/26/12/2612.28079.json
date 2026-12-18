@@ -1,0 +1,12 @@
+{
+    "title": "Intelligent Sensing-Aware Network Control: Joint Orchestration of SOP and DAS Monitoring in a ROADM Mesh Network",
+    "abstract": "arXiv:2612.28079v1 Announce Type: cross  Abstract: We demonstrate sensing-aware control of a four-ROADM mesh, combining SOP monitoring, shared DAS and link telemetry. A typed decision model coordinates sensing assignments with lightpath protection and restoration, with execution feedback informing subsequent decisions.",
+    "link": "https://arxiv.org/abs/2612.28079",
+    "context": "Title: Intelligent Sensing-Aware Network Control: Joint Orchestration of SOP and DAS Monitoring in a ROADM Mesh Network\nAbstract: arXiv:2612.28079v1 Announce Type: cross  Abstract: We demonstrate sensing-aware control of a four-ROADM mesh, combining SOP monitoring, shared DAS and link telemetry. A typed decision model coordinates sensing assignments with lightpath protection and restoration, with execution feedback informing subsequent decisions.",
+    "path": "papers/26/12/2612.28079.json",
+    "total_tokens": 1360,
+    "translated_title": "智能感知网络控制：ROADM网状网络中SOP与DAS监测的联合编排",
+    "translated_abstract": "我们演示了针对一个由四个ROADM组成的网状网络的感知驱动智能控制，将偏振态（SOP）监测、共享式分布式声学传感（DAS）与链路遥测相结合。系统采用类型化决策模型，将感知任务分配与光路的保护和恢复机制相协调，并通过执行反馈为后续决策提供信息。",
+    "tldr": "该论文提出了一种联合编排SOP监测与共享DAS的智能感知网络控制架构，通过类型化决策模型协调感知任务分配与光路保护恢复，并利用执行反馈实现闭环决策。",
+    "en_tdlr": "This paper demonstrates intelligent sensing-aware control of a four-ROADM mesh network by jointly orchestrating SOP monitoring, shared DAS, and link telemetry through a typed decision model that coordinates sensing assignments with lightpath protection and restoration, informed by execution feedback."
+}

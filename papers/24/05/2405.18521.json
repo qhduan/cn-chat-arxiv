@@ -1,0 +1,11 @@
+{
+    "title": "Learning and Communication Towards Mutual Agreement",
+    "abstract": "arXiv:2405.18521v4 Announce Type: replace  Abstract: A principal and an agent can launch a project if both agree, with payoffs governed by an unknown state. The principal publicly chooses a test to learn about the state, privately observes its result, and communicates through cheap talk. We identify when communication breakdown occurs. Breakdown requires an optimistic principal and a pessimistic agent, and is more likely with less aligned payoffs. Hence, the principal may strictly benefit from reduced payoffs in some states. Commitment to the test or to truthful reporting can benefit the principal without affecting the agent, whereas her veto benefits her exactly when harming the agent.",
+    "link": "https://arxiv.org/abs/2405.18521",
+    "context": "Title: Learning and Communication Towards Mutual Agreement\nAbstract: arXiv:2405.18521v4 Announce Type: replace  Abstract: A principal and an agent can launch a project if both agree, with payoffs governed by an unknown state. The principal publicly chooses a test to learn about the state, privately observes its result, and communicates through cheap talk. We identify when communication breakdown occurs. Breakdown requires an optimistic principal and a pessimistic agent, and is more likely with less aligned payoffs. Hence, the principal may strictly benefit from reduced payoffs in some states. Commitment to the test or to truthful reporting can benefit the principal without affecting the agent, whereas her veto benefits her exactly when harming the agent.",
+    "path": "papers/24/05/2405.18521.json",
+    "total_tokens": 1002,
+    "translated_title": "面向共识达成的学习与沟通",
+    "translated_abstract": "委托人和代理人若双方均同意，即可启动一个项目，其收益由一个未知的状态决定。委托人公开选择一项测试以了解该状态，私下观察测试结果，并通过廉价磋商与代理人沟通。本文识别了沟通何时会发生崩溃。沟通崩溃需要委托人持乐观态度而代理人持悲观态度，且当双方收益的一致性越低时，崩溃越可能发生。因此，委托人可能会因某些状态下收益的降低而严格受益。对测试或诚实报告的承诺可以在不影响代理人利益的情况下使委托人受益，而委托人的否决权恰恰在其损害代理人利益时才使她自身受益。",
+    "tldr": "本文研究了委托人与代理人通过公开测试与廉价磋商达成项目共识的博弈，揭示了沟通崩溃仅在乐观委托人遭遇悲观代理人时发生、且收益分歧越大越易发生，并阐明了测试承诺、诚实报告承诺与否决权对双方福利的不同影响。"
+}

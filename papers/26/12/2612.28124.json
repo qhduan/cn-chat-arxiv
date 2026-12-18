@@ -1,0 +1,12 @@
+{
+    "title": "Markov Perturbed Utility Route Choice",
+    "abstract": "arXiv:2612.28124v1 Announce Type: new  Abstract: The paper formulates a traveler's choice of network flow as a perturbed utility maximization problem. The problem has a Markovian representation that includes the recursive logit and the NGEV models as special cases. Other variants of the model accommodate endogenous sparsity, whereby less attractive links receive exactly zero flow, with no choice set specification required. Estimation minimizing a Fenchel--Young loss, available under sparsity, yields consistent and asymptotically normal estimates. The Markov structure makes both solution and estimation scalable to large networks. We demonstrate the model in examples and an empirical application.",
+    "link": "https://arxiv.org/abs/2612.28124",
+    "context": "Title: Markov Perturbed Utility Route Choice\nAbstract: arXiv:2612.28124v1 Announce Type: new  Abstract: The paper formulates a traveler's choice of network flow as a perturbed utility maximization problem. The problem has a Markovian representation that includes the recursive logit and the NGEV models as special cases. Other variants of the model accommodate endogenous sparsity, whereby less attractive links receive exactly zero flow, with no choice set specification required. Estimation minimizing a Fenchel--Young loss, available under sparsity, yields consistent and asymptotically normal estimates. The Markov structure makes both solution and estimation scalable to large networks. We demonstrate the model in examples and an empirical application.",
+    "path": "papers/26/12/2612.28124.json",
+    "total_tokens": 957,
+    "translated_title": "马尔可夫扰动效用路径选择",
+    "translated_abstract": "本文将出行者的网络流量选择问题表述为一个扰动效用最大化问题。该问题具有马尔可夫表示形式，将递归Logit模型和NGEV模型作为其特例包含在内。该模型的其他变体可以处理内生稀疏性，即吸引力较低的路段恰好获得零流量，而无需指定选择集。基于Fenchel-Young损失最小化的估计方法（在稀疏性条件下可用）能够产生一致且渐近正态的估计量。马尔可夫结构使得模型求解和参数估计均可扩展至大型路网。我们通过示例和实证应用对该模型进行了展示。",
+    "tldr": "本文提出马尔可夫扰动效用路径选择模型，将递归Logit和NGEV模型纳入为特例，支持无需选择集设定的内生稀疏性，并借助Fenchel-Young损失估计和马尔可夫结构实现对大型路网的可扩展求解与估计。",
+    "en_tdlr": "This paper proposes a Markov perturbed utility route choice model that generalizes recursive logit and NGEV models, accommodates endogenous sparsity without choice set specification, and enables scalable solution and estimation on large networks through Fenchel-Young loss minimization."
+}
