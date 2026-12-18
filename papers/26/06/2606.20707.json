@@ -4,10 +4,9 @@
     "link": "https://arxiv.org/abs/2606.20707",
     "context": "Title: GEOPHYS: The Geometry of Physical Plausibility\nAbstract: arXiv:2606.20707v2 Announce Type: replace-cross  Abstract: While humans can identify physically implausible events within milliseconds, machine learning approaches addressing the same problem are extremely slow and expensive. They either rely on external multimodal-LLM judges or require ad-hoc modifications to the training procedure. In this work, we argue that indicators of physical plausibility are implicitly captured by five geometric properties of the per-frame embeddings produced by frozen image encoders. In aggregate, we call them GEOPHYS. First, we show that these signals correlate with human EEG responses to unexpected changes in object number during permanence violation videos. Second, GEOPHYS robustly discriminates physically implausible videos from realistic ones, achieving state-of-the-art physics-violation detection: 92.2% on LikePhys and 90.1% on IntPhys2, whereas V-JEPA 2, GPT-4o, Gemini, and twelve modern video diffusion models perform near chance. Third, used as a best",
     "path": "papers/26/06/2606.20707.json",
-    "total_tokens": 1550,
-    "translated_title": "GEOPHYS：物理合理性的几何学",
-    "pending": [
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1420,
+    "translated_title": "GEOPHYS：物理合理性的几何特性",
+    "translated_abstract": "虽然人类能够在毫秒级时间内识别出物理上不合理的事件，但解决同一问题的机器学习方法却极其缓慢且昂贵，它们要么依赖于外部多模态大语言模型评判器，要么需要对训练过程进行临时的特殊修改。在本工作中，我们提出物理合理性的指标可以被冻结图像编码器所产生的逐帧嵌入的五个几何特性所隐式捕捉，我们将这些特性统称为GEOPHYS。首先，我们证明了这些信号与人类在观看永久性违背视频中物体数量发生意外变化时的脑电图（EEG）反应相关。其次，GEOPHYS能够稳健地区分物理上不合理的视频与真实视频，实现了最先进的物理违背检测性能：在LikePhys数据集上达到92.2%，在IntPhys2数据集上达到90.1%，而V-JEPA 2、GPT-4o、Gemini以及十二个现代视频扩散模型的表现都接近随机水平。第三，作为一种最佳……（摘要在此处截断）",
+    "tldr": "该论文提出通过冻结图像编码器逐帧嵌入的五个几何特性（GEOPHYS）来隐式捕捉物理合理性信号，无需额外模型评判或训练修改即可在LikePhys和IntPhys2上取得92.2%和90.1%的最先进物理违背检测性能，远超GPT-4o、V-JEPA 2及视频扩散模型等现有方法。",
+    "en_tdlr": "This paper shows that five geometric properties of per-frame embeddings from frozen image encoders (GEOPHYS) implicitly capture physical plausibility, achieving state-of-the-art physics-violation detection (92.2% on LikePhys, 90.1% on IntPhys2) and far surpassing GPT-4o, V-JEPA 2, and modern video diffusion models without external judges or training modifications."
 }
