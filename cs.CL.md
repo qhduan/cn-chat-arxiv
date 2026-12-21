@@ -156,12 +156,13 @@
 | [^152] | [Brain Score Tracks Shared Properties of Languages: Evidence from Many Natural Languages and Structured Sequences](https://arxiv.org/abs/2604.15503) | 该研究通过在多种类型学上不同的自然语言及其他结构化数据上训练语言模型并用脑评分进行评估，发现不同语言训练的模型脑评分表现高度相似，表明脑评分追踪的是语言共享的结构特性而非英语特有的信息。 |
 | [^153] | [MUSE: Multi-Domain Chinese User Simulation via Self-Evolving Profiles and Rubric-Guided Alignment](https://arxiv.org/abs/2604.13828) | MUSE是一个多领域中文用户仿真框架，通过迭代画像自进化、角色反转监督微调以及准则引导的多轮强化学习，生成类人、可控且行为一致的中文用户回复。 |
 | [^154] | [Omni-Safety under Cross-Modality Conflict: Vulnerabilities, Dynamics Mechanisms, and Efficient Alignment](https://arxiv.org/abs/2602.10161) | 该论文通过模态-语义解耦原则构建AdvBench-Omni数据集，揭示了全模态大语言模型在跨模态交互中的安全脆弱性及“中层消解”动态机制，并提出基于奇异值分解提取黄金拒绝向量、配合轻量级适配器的OmniSteer对齐方法，将拒绝成功率从69.9%提升至91.2%的同时有效保留了模型通用能力。 |
-| [^155] | [Toward Aligning Large Language Model Behavior with Human Citation Preferences](https://arxiv.org/abs/2602.05205) | 本研究利用真实用户-LLM交互数据，考察了大语言模型识别“值得引用”内容的行为与人类引用偏好之间的对齐程度，发现模型与人类判断的一致性在不同主题和句子特征上存在显著差异。 |
-| [^156] | [Decomposing and Quantifying Asymmetric Coupling Between Constraint Compliance and Semantic Accuracy Under Prompt Compression](https://arxiv.org/abs/2512.17920) | 该论文提出CDCT基准，首次将提示压缩下LLM的约束遵循与语义准确性解耦并独立量化，发现约束遵循在中等压缩水平（c=0.5）普遍出现U型骤降而两端保持高位，揭示了二者之间的非对称耦合关系。 |
-| [^157] | [Don't Tell the Answer, Truly Guide the Reasoning During RL Rollouts](https://arxiv.org/abs/2510.09388) | 该论文提出HINT自适应框架与首个量化指标Affinity，在强化学习训练中用抽象“元提示”替代部分答案泄露来引导模型推理，在保持外部引导与模型策略高兼容性的同时，有效提升大语言模型的长思维链推理能力。 |
-| [^158] | [DIVE-Bench: Codec-Style High-FPS Video Understanding](https://arxiv.org/abs/2509.14199) | 提出了首个高帧率视频理解任务及基准测试 DIVE-Bench，揭示了现有视频大语言模型因低帧率采样而丢弃密集时间信息的局限。 |
-| [^159] | [Pitfalls of Scale: Investigating the Inverse Task of Redefinition in Large Language Models](https://arxiv.org/abs/2502.12821) | 该研究发现，随着大语言模型规模扩大，其在重定义物理常数等逆向任务上的表现反而下降且虚假自信上升，提示策略和回复格式等手段均无法阻止模型锚定于记忆中的数值。 |
-| [^160] | [Let Models Speak Ciphers: Multiagent Debate through Embeddings.](http://arxiv.org/abs/2310.06272) | 本文引入了一种名为CIPHER的通信机制，通过去除LLMs中的标记采样步骤，让模型可以通过期望的原始Transformer输出嵌入来传达其信念，从而解决了在自然语言生成中可能存在的信息丢失风险，并提供了编码更广泛信息的优势。 |
+| [^155] | [R3S: Refining and Recovering Reinforcement Signals for Multilingual Understanding and Reasoning](https://arxiv.org/abs/2602.05940) | 提出R3S强化学习框架，将目标语言问题理解与目标语言推理这两个瓶颈的优化解耦，并通过英语可解性过滤精炼翻译奖励，从而有效提升多语言理解与推理能力。 |
+| [^156] | [Toward Aligning Large Language Model Behavior with Human Citation Preferences](https://arxiv.org/abs/2602.05205) | 本研究利用真实用户-LLM交互数据，考察了大语言模型识别“值得引用”内容的行为与人类引用偏好之间的对齐程度，发现模型与人类判断的一致性在不同主题和句子特征上存在显著差异。 |
+| [^157] | [Decomposing and Quantifying Asymmetric Coupling Between Constraint Compliance and Semantic Accuracy Under Prompt Compression](https://arxiv.org/abs/2512.17920) | 该论文提出CDCT基准，首次将提示压缩下LLM的约束遵循与语义准确性解耦并独立量化，发现约束遵循在中等压缩水平（c=0.5）普遍出现U型骤降而两端保持高位，揭示了二者之间的非对称耦合关系。 |
+| [^158] | [Don't Tell the Answer, Truly Guide the Reasoning During RL Rollouts](https://arxiv.org/abs/2510.09388) | 该论文提出HINT自适应框架与首个量化指标Affinity，在强化学习训练中用抽象“元提示”替代部分答案泄露来引导模型推理，在保持外部引导与模型策略高兼容性的同时，有效提升大语言模型的长思维链推理能力。 |
+| [^159] | [DIVE-Bench: Codec-Style High-FPS Video Understanding](https://arxiv.org/abs/2509.14199) | 提出了首个高帧率视频理解任务及基准测试 DIVE-Bench，揭示了现有视频大语言模型因低帧率采样而丢弃密集时间信息的局限。 |
+| [^160] | [Pitfalls of Scale: Investigating the Inverse Task of Redefinition in Large Language Models](https://arxiv.org/abs/2502.12821) | 该研究发现，随着大语言模型规模扩大，其在重定义物理常数等逆向任务上的表现反而下降且虚假自信上升，提示策略和回复格式等手段均无法阻止模型锚定于记忆中的数值。 |
+| [^161] | [Let Models Speak Ciphers: Multiagent Debate through Embeddings.](http://arxiv.org/abs/2310.06272) | 本文引入了一种名为CIPHER的通信机制，通过去除LLMs中的标记采样步骤，让模型可以通过期望的原始Transformer输出嵌入来传达其信念，从而解决了在自然语言生成中可能存在的信息丢失风险，并提供了编码更广泛信息的优势。 |
 
 # 详细
 
@@ -2321,7 +2322,21 @@
 
     arXiv:2602.10161v2 Announce Type: replace-cross  Abstract: Omni-modal Large Language Models (OLLMs) greatly expand LLMs' multimodal capabilities but also introduce cross-modal safety risks. However, a systematic understanding of vulnerabilities in omni-modal interactions remains lacking. To bridge this gap, we establish a modality-semantics decoupling principle and construct the AdvBench-Omni dataset, which reveals a significant vulnerability in OLLMs. Mechanistic analysis uncovers a Mid-layer Dissolution phenomenon driven by refusal vector magnitude shrinkage, alongside the existence of a modal-invariant pure refusal direction. Inspired by these insights, we extract a golden refusal vector using Singular Value Decomposition and propose OmniSteer, which utilizes lightweight adapters to modulate intervention intensity adaptively. Extensive experiments show that our method not only increases the Refusal Success Rate against harmful inputs from 69.9% to 91.2%, but also largely preserves g
     
-[^155]: 迈向大语言模型行为与人类引用偏好的对齐
+[^155]: R3S：面向多语言理解与推理的强化信号精炼与恢复
+
+    R3S: Refining and Recovering Reinforcement Signals for Multilingual Understanding and Reasoning
+
+    [https://arxiv.org/abs/2602.05940](https://arxiv.org/abs/2602.05940)
+
+    提出R3S强化学习框架，将目标语言问题理解与目标语言推理这两个瓶颈的优化解耦，并通过英语可解性过滤精炼翻译奖励，从而有效提升多语言理解与推理能力。
+
+    
+
+    大型推理模型在处理非英语问题时通常默认使用英语进行推理，然而当使用问题语言进行推理时，其性能会大幅下降。即使在相同的推理语言下，语义等价的英语与非英语问题之间仍然存在明显的性能差距。这些现象共同揭示了两个不同的瓶颈：目标语言的问题理解与目标语言的推理。现有方法通常只优化其中一种能力，然而简单地将两者结合可能不足以同时有效优化这两种能力，因为仅凭答案正确性无法区分问题理解的失败与推理的失败。我们提出R3S，一个将两种能力的优化解耦的强化学习框架。R3S通过英语可解性过滤来精炼源自下游推理准确率的翻译奖励，并恢复目标语言……（摘要在此处截断）
+
+    arXiv:2602.05940v3 Announce Type: replace  Abstract: Large reasoning models often default to English reasoning when processing non-English questions, yet their performance drops substantially when reasoning in the question language. Even with the same reasoning language, semantically equivalent English and non-English questions still exhibit a clear performance gap. Together, these phenomena reveal two distinct bottlenecks: target-language question understanding and target-language reasoning. Existing methods typically optimize only one of these capabilities. However, simply combining them may not be sufficient to optimize both effectively, as answer correctness alone cannot distinguish failures in question understanding from those in reasoning. We propose R3S, a reinforcement learning framework that disentangles the optimization of the two capabilities. R3S refines translation rewards derived from downstream reasoning accuracy through English-solvability filtering and recovers target-
+    
+[^156]: 迈向大语言模型行为与人类引用偏好的对齐
 
     Toward Aligning Large Language Model Behavior with Human Citation Preferences
 
@@ -2335,7 +2350,7 @@
 
     arXiv:2602.05205v2 Announce Type: replace-cross  Abstract: Most services built on powerful large language models (LLMs) add citations to their outputs to enhance credibility. Recent research has paid increasing attention to the question of which reference documents to link to an output. However, how LLMs recognize cite-worthiness and how this behavior should be controlled remain insufficiently explored. In this study, we focus on what kinds of content LLMs currently tend to flag as cite-worthy and how well that behavior aligns with human preferences. We mainly use assistant responses from real user-LLM interactions, approximating the setting in which citation decisions arise in deployed LLM services. Human annotators mark which individual sentences in each response require citations, and we compare model selections with the human vote distribution across topics and sentence features. In the paragraph setting, model-human agreement varies substantially by topic and feature. At the topic
     
-[^156]: 分解与量化提示压缩下约束遵循与语义准确性之间的非对称耦合
+[^157]: 分解与量化提示压缩下约束遵循与语义准确性之间的非对称耦合
 
     Decomposing and Quantifying Asymmetric Coupling Between Constraint Compliance and Semantic Accuracy Under Prompt Compression
 
@@ -2349,7 +2364,7 @@
 
     arXiv:2512.17920v2 Announce Type: replace-cross  Abstract: Large language models (LLMs) exhibit degraded performance under prompt compression, yet prior evaluations conflate constraint violations with semantic errors. We introduce the Compression-Decay Comprehension Test (CDCT), a benchmark that independently measures constraint compliance (CC), semantic accuracy (SA), and functional completeness (FC) across five compression levels ($c \in \{0.0, 0.25, 0.5, 0.75, 1.0\}$; mean context lengths 2.4 to 136.4 words). We evaluate 14 frontier and open LLMs across 8 concepts (112 model-concept conditions) plus a matched 112-condition ablation using a three-judge LLM jury (Qwen4-35B-A3B-Tinker, GPT-6.2, Grok-4.7) alongside deterministic word- and sentence-count audits.   Under the baseline compression_aware strategy, CC shows a universal U-curve (112/112 conditions) with a sharp trough at $c=0.5$ (mean CC 0.254 vs. 0.957 at $c=0.0$ and 0.956 at $c=1.0$). Between $c=0.25$ and $c=0.5$ (identical 
     
-[^157]: 不要直接告诉答案：在强化学习采样过程中真正引导推理
+[^158]: 不要直接告诉答案：在强化学习采样过程中真正引导推理
 
     Don't Tell the Answer, Truly Guide the Reasoning During RL Rollouts
 
@@ -2363,7 +2378,7 @@
 
     arXiv:2510.09388v3 Announce Type: replace-cross  Abstract: Reinforcement Learning (RL) has become a key driver for enhancing the long chain-of-thought (CoT) reasoning capabilities of Large Language Models (LLMs). However, prevalent methods like GRPO often fail when task difficulty exceeds model capacity, leading to reward sparsity and inefficient training. Prior work attempts to mitigate this with off-policy data, but such methods often induce severe distributional mismatches that destabilize policy updates. In this work, we identify a core issue underlying these failures, which we term low training affinity, and introduce Affinity, the first quantitative metric for monitoring the compatibility between external guidance and the model's intrinsic policy. To address this, we propose HINT, an adaptive framework designed to enhance reasoning capabilities while explicitly preserving high Affinity. First, instead of revealing partial answers, HINT supplies Meta-Hints, which act as abstract c
     
-[^158]: DIVE-Bench：编解码器风格的高帧率视频理解
+[^159]: DIVE-Bench：编解码器风格的高帧率视频理解
 
     DIVE-Bench: Codec-Style High-FPS Video Understanding
 
@@ -2377,7 +2392,7 @@
 
     arXiv:2509.14199v3 Announce Type: replace-cross  Abstract: High temporal resolution is essential for capturing fine-grained dynamics in video understanding, yet current video large language models (VLLMs) and benchmarks predominantly rely on low-frame-rate sampling, discarding dense temporal information. This design compromise is driven by the high cost of frame-wise tokenization, which incurs redundant computation and linear growth in token count with video length. While effective for slowly changing content, such engineering trade-offs severely limit tasks where information is distributed across nearly every frame, such as educational or high-motion videos that require frame-by-frame reasoning. To address this gap, we introduce High-FPS Video Understanding, the first task specifically designed to evaluate video comprehension at high frame rates. We further propose the first benchmark, DIVE-Bench (Dense Information Video Evaluation Benchmark), to expose the limitations of existing ben
     
-[^159]: 规模的陷阱：研究大语言模型中的重定义逆向任务
+[^160]: 规模的陷阱：研究大语言模型中的重定义逆向任务
 
     Pitfalls of Scale: Investigating the Inverse Task of Redefinition in Large Language Models
 
@@ -2391,7 +2406,7 @@
 
     arXiv:2502.12821v3 Announce Type: replace  Abstract: Inverse tasks can uncover potential reasoning gaps as Large Language Models (LLMs) scale up. In this work, we explore the redefinition task, in which we assign alternative values to well-known physical constants and units of measure, prompting LLMs to respond accordingly. Our findings show that not only does model performance degrade with scale, but its false confidence also rises. Moreover, while factors such as prompting strategies or response formatting are influential, they do not preclude LLMs from anchoring to memorized values.
     
-[^160]: 让模型说密文: 通过嵌入进行多智能体辩论
+[^161]: 让模型说密文: 通过嵌入进行多智能体辩论
 
     Let Models Speak Ciphers: Multiagent Debate through Embeddings. (arXiv:2310.06272v1 [cs.CL])
 

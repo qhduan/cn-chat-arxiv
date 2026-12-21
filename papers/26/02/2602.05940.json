@@ -4,10 +4,9 @@
     "link": "https://arxiv.org/abs/2602.05940",
     "context": "Title: R3S: Refining and Recovering Reinforcement Signals for Multilingual Understanding and Reasoning\nAbstract: arXiv:2602.05940v3 Announce Type: replace  Abstract: Large reasoning models often default to English reasoning when processing non-English questions, yet their performance drops substantially when reasoning in the question language. Even with the same reasoning language, semantically equivalent English and non-English questions still exhibit a clear performance gap. Together, these phenomena reveal two distinct bottlenecks: target-language question understanding and target-language reasoning. Existing methods typically optimize only one of these capabilities. However, simply combining them may not be sufficient to optimize both effectively, as answer correctness alone cannot distinguish failures in question understanding from those in reasoning. We propose R3S, a reinforcement learning framework that disentangles the optimization of the two capabilities. R3S refines translation rewards derived from downstream reasoning accuracy through English-solvability filtering and recovers target-",
     "path": "papers/26/02/2602.05940.json",
-    "total_tokens": 1229,
+    "total_tokens": 1217,
     "translated_title": "R3S：面向多语言理解与推理的强化信号精炼与恢复",
-    "pending": [
-        "translated_abstract",
-        "tldr"
-    ]
+    "translated_abstract": "大型推理模型在处理非英语问题时通常默认使用英语进行推理，然而当使用问题语言进行推理时，其性能会大幅下降。即使在相同的推理语言下，语义等价的英语与非英语问题之间仍然存在明显的性能差距。这些现象共同揭示了两个不同的瓶颈：目标语言的问题理解与目标语言的推理。现有方法通常只优化其中一种能力，然而简单地将两者结合可能不足以同时有效优化这两种能力，因为仅凭答案正确性无法区分问题理解的失败与推理的失败。我们提出R3S，一个将两种能力的优化解耦的强化学习框架。R3S通过英语可解性过滤来精炼源自下游推理准确率的翻译奖励，并恢复目标语言……（摘要在此处截断）",
+    "tldr": "提出R3S强化学习框架，将目标语言问题理解与目标语言推理这两个瓶颈的优化解耦，并通过英语可解性过滤精炼翻译奖励，从而有效提升多语言理解与推理能力。",
+    "en_tdlr": "R3S is a reinforcement learning framework that disentangles the optimization of target-language question understanding from target-language reasoning, refining translation rewards via English-solvability filtering to improve multilingual understanding and reasoning."
 }

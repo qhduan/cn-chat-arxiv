@@ -4,9 +4,9 @@
     "link": "https://arxiv.org/abs/2612.30076",
     "context": "Title: Loaded but Not Fixed: An Empirical Study of Livepatch Fidelity in Linux\nAbstract: arXiv:2612.30076v1 Announce Type: cross  Abstract: Linux distributions ship kernel security fixes as livepatches, which replace vulnerable functions without a reboot. A loaded livepatch reports itself enabled, but nothing checks that the running code is its fix, and to our knowledge no study has measured how often it is not. LPFid, our static checks of this property, livepatch fidelity, compare a livepatch with an independent compile of its source fix. We applied them to 681 livepatches from six distributions, 680 Oracle Ksplice updates, modules from 230 real kernel fixes, and 5,383 injected faults. Almost all shipped livepatches put their fix into effect, but four shipped security fixes do not. One is an openEuler hotpatch, since corrected by its vendor, and the details of the other three are withheld here while coordinated disclosure with their vendors is open. The openEuler hotpatch and two of the others carry the fixed code in a compiler-made clone that they never register. All thr",
     "path": "papers/26/12/2612.30076.json",
-    "pending": [
-        "translated_title",
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1204,
+    "translated_title": "已加载但未修复：Linux 内核热补丁保真度的实证研究",
+    "translated_abstract": "Linux 发行版以热补丁（livepatch）的形式发布内核安全修复，无需重启即可替换存在漏洞的函数。已加载的热补丁会报告自身已启用，但没有任何机制检查运行中的代码是否确实为其修复内容，据我们所知，此前没有研究测量过这种情况发生的频率。LPFid 是我们对这一属性——热补丁保真度——的静态检查方法，它将热补丁与其源码修复的独立编译结果进行比较。我们将这些方法应用于来自六个发行版的 681 个热补丁、680 个 Oracle Ksplice 更新、来自 230 个真实内核修复的模块，以及 5,383 个注入的故障。几乎所有发布的热补丁都使其修复生效，但有四个已发布的安全修复并未生效。其中一个是 openEuler 的热补丁，现已被其供应商更正；另外三个的细节由于与其供应商的协同披露仍在进行中而暂不公开。openEuler 热补丁和另外两个补丁将修复代码携带在一个从未注册的编译器生成的克隆函数中。",
+    "tldr": "该论文提出 LPFid 静态检查方法来验证 Linux 热补丁保真度，通过对六个发行版 681 个热补丁等的大规模实证研究，发现几乎所有热补丁均能生效，但首次发现了四个已发布却未实际生效的内核安全修复。",
+    "en_tdlr": "This paper introduces LPFid, a static approach for checking livepatch fidelity by comparing livepatches with independent compiles of their source fixes, and through a large-scale empirical study of 681 livepatches across six distributions, finds that while almost all shipped livepatches take effect, four shipped kernel security fixes do not."
 }
