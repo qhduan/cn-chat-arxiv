@@ -1,0 +1,12 @@
+{
+    "title": "SlotFlow-Max: Amortizing Source Discovery in the LISA Global Fit",
+    "abstract": "arXiv:2612.30837v1 Announce Type: cross  Abstract: LISA will observe millions of overlapping gravitational-wave signals, of which thousands are expected to be individually resolvable. We show that source discovery can be amortized: SlotFlow-Max uses simulation-trained networks to propose variable-size sets of Galactic binaries and massive-black-hole binary mergers, followed by likelihood-based refinement. On the public Sangria data challenge, it recovers all 15 mergers and produces a Galactic-binary catalog comparable to established global fits over 0.30-30 mHz, in 22 minutes on one four-GPU node (46 core-hour equivalents).",
+    "link": "https://arxiv.org/abs/2612.30837",
+    "context": "Title: SlotFlow-Max: Amortizing Source Discovery in the LISA Global Fit\nAbstract: arXiv:2612.30837v1 Announce Type: cross  Abstract: LISA will observe millions of overlapping gravitational-wave signals, of which thousands are expected to be individually resolvable. We show that source discovery can be amortized: SlotFlow-Max uses simulation-trained networks to propose variable-size sets of Galactic binaries and massive-black-hole binary mergers, followed by likelihood-based refinement. On the public Sangria data challenge, it recovers all 15 mergers and produces a Galactic-binary catalog comparable to established global fits over 0.30-30 mHz, in 22 minutes on one four-GPU node (46 core-hour equivalents).",
+    "path": "papers/26/12/2612.30837.json",
+    "total_tokens": 1033,
+    "translated_title": "SlotFlow-Max：在LISA全局拟合中摊销化源发现",
+    "translated_abstract": "LISA空间引力波探测器将观测到数百万个相互重叠的引力波信号，其中预计有数千个信号可以被单独分辨。我们证明源发现过程可以被“摊销”：SlotFlow-Max利用基于模拟训练的神经网络来提出规模可变的银河系双星与大质量黑洞双星并合候选集合，随后进行基于似然的精细化处理。在公开的Sangria数据挑战赛中，该方法在一个四GPU节点上仅用22分钟（相当于46个核时）便恢复了全部15个并合事件，并在0.30-30 mHz频段内生成了与现有全局拟合方法结果相当的银河系双星星表。",
+    "tldr": "SlotFlow-Max利用模拟训练的神经网络先提出候选源集合再进行似然精修，将LISA全局拟合中的源发现摊销化，仅需22分钟即可在四GPU节点上恢复全部15个大质量黑洞并合并生成与传统全局拟合相当的银河系双星星表。",
+    "en_tdlr": "SlotFlow-Max amortizes source discovery in the LISA global fit by using simulation-trained networks to propose variable-size candidate sets followed by likelihood refinement, recovering all 15 mergers and producing a comparable Galactic-binary catalog in just 22 minutes on one four-GPU node."
+}

@@ -1,0 +1,13 @@
+{
+    "title": "R3S: Refining and Recovering Reinforcement Signals for Multilingual Understanding and Reasoning",
+    "abstract": "arXiv:2602.05940v3 Announce Type: replace  Abstract: Large reasoning models often default to English reasoning when processing non-English questions, yet their performance drops substantially when reasoning in the question language. Even with the same reasoning language, semantically equivalent English and non-English questions still exhibit a clear performance gap. Together, these phenomena reveal two distinct bottlenecks: target-language question understanding and target-language reasoning. Existing methods typically optimize only one of these capabilities. However, simply combining them may not be sufficient to optimize both effectively, as answer correctness alone cannot distinguish failures in question understanding from those in reasoning. We propose R3S, a reinforcement learning framework that disentangles the optimization of the two capabilities. R3S refines translation rewards derived from downstream reasoning accuracy through English-solvability filtering and recovers target-",
+    "link": "https://arxiv.org/abs/2602.05940",
+    "context": "Title: R3S: Refining and Recovering Reinforcement Signals for Multilingual Understanding and Reasoning\nAbstract: arXiv:2602.05940v3 Announce Type: replace  Abstract: Large reasoning models often default to English reasoning when processing non-English questions, yet their performance drops substantially when reasoning in the question language. Even with the same reasoning language, semantically equivalent English and non-English questions still exhibit a clear performance gap. Together, these phenomena reveal two distinct bottlenecks: target-language question understanding and target-language reasoning. Existing methods typically optimize only one of these capabilities. However, simply combining them may not be sufficient to optimize both effectively, as answer correctness alone cannot distinguish failures in question understanding from those in reasoning. We propose R3S, a reinforcement learning framework that disentangles the optimization of the two capabilities. R3S refines translation rewards derived from downstream reasoning accuracy through English-solvability filtering and recovers target-",
+    "path": "papers/26/02/2602.05940.json",
+    "total_tokens": 1229,
+    "translated_title": "R3S：面向多语言理解与推理的强化信号精炼与恢复",
+    "pending": [
+        "translated_abstract",
+        "tldr"
+    ]
+}

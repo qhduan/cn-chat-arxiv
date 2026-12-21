@@ -1,0 +1,12 @@
+{
+    "title": "How Well Can LLMs Translate Emergency Warnings? An Evaluation of Translation Quality Using Human Error Annotations",
+    "abstract": "arXiv:2612.30044v1 Announce Type: new  Abstract: LLMs' capabilities for emergency warning translation and their evaluation remain understudied. We annotate translations of CrisiText dataset samples using MQM, identify common error categories, and meta-evaluate LLM-based metrics. We show that despite their high-quality translations, LLMs still struggle with emergency-critical information. We also show that while LLM-as-a-judge correlates best with humans, the correlation remains moderate for judging individual translations. Our work highlights opportunities to improve LLM-based machine translation of emergency warnings.",
+    "link": "https://arxiv.org/abs/2612.30044",
+    "context": "Title: How Well Can LLMs Translate Emergency Warnings? An Evaluation of Translation Quality Using Human Error Annotations\nAbstract: arXiv:2612.30044v1 Announce Type: new  Abstract: LLMs' capabilities for emergency warning translation and their evaluation remain understudied. We annotate translations of CrisiText dataset samples using MQM, identify common error categories, and meta-evaluate LLM-based metrics. We show that despite their high-quality translations, LLMs still struggle with emergency-critical information. We also show that while LLM-as-a-judge correlates best with humans, the correlation remains moderate for judging individual translations. Our work highlights opportunities to improve LLM-based machine translation of emergency warnings.",
+    "path": "papers/26/12/2612.30044.json",
+    "total_tokens": 1044,
+    "translated_title": "大语言模型能多好地翻译紧急警报？基于人工错误标注的翻译质量评估",
+    "translated_abstract": "大语言模型在紧急警报翻译方面的能力及其评估仍然缺乏充分研究。我们使用MQM（多维质量度量）方法对CrisiText数据集样本的翻译进行错误标注，识别出常见的错误类别，并对基于LLM的评估指标进行了元评估。我们的研究表明，尽管LLM能够生成高质量的翻译，但它们在处理紧急关键信息方面仍然存在困难。我们还发现，虽然LLM-as-a-judge（LLM作为评委）与人类评估的相关性最高，但在评判单个翻译时，这种相关性仍处于中等水平。我们的工作凸显了改进基于LLM的紧急警报机器翻译的机会。",
+    "tldr": "本研究通过对CrisiText数据集翻译样本进行MQM人工错误标注和元评估发现，尽管大语言模型翻译质量较高，但在紧急关键信息处理上仍有不足，且LLM-as-a-judge与人工评估在单个翻译评判上的相关性仅处于中等水平。",
+    "en_tdlr": "This study uses MQM-based human error annotations and meta-evaluation of LLM-based metrics to reveal that despite high-quality translations, LLMs still struggle with emergency-critical information, and LLM-as-a-judge shows only moderate correlation with human judgments on individual translations."
+}

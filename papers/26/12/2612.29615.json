@@ -1,0 +1,12 @@
+{
+    "title": "Selecting Weight Decay Parameters in a Single Pass",
+    "abstract": "arXiv:2612.29615v1 Announce Type: new  Abstract: We propose an algorithm that selects the parameter of Tikhonov regularization, or weight decay, in a single pass of gradient descent, instead of solving the regularized problem for many values. Taking inspiration from Morozov's discrepancy principle, we fix a threshold on the sub-optimality of the loss and look for the largest regularization parameter that satisfies it, alternately updating the model and the regularization parameters. We prove linear convergence to the optimal parameter for least squares, and show empirically that the method extends to general losses and mini-batch approximations. In machine learning, it efficiently matches a costly grid-searched weight decay and accelerates grokking without tuning.",
+    "link": "https://arxiv.org/abs/2612.29615",
+    "context": "Title: Selecting Weight Decay Parameters in a Single Pass\nAbstract: arXiv:2612.29615v1 Announce Type: new  Abstract: We propose an algorithm that selects the parameter of Tikhonov regularization, or weight decay, in a single pass of gradient descent, instead of solving the regularized problem for many values. Taking inspiration from Morozov's discrepancy principle, we fix a threshold on the sub-optimality of the loss and look for the largest regularization parameter that satisfies it, alternately updating the model and the regularization parameters. We prove linear convergence to the optimal parameter for least squares, and show empirically that the method extends to general losses and mini-batch approximations. In machine learning, it efficiently matches a costly grid-searched weight decay and accelerates grokking without tuning.",
+    "path": "papers/26/12/2612.29615.json",
+    "total_tokens": 1035,
+    "translated_title": "单次遍历中选择权重衰减参数",
+    "translated_abstract": "我们提出了一种算法，可以在单次梯度下降过程中选择Tikhonov正则化（即权重衰减）的参数，而无需针对多个取值反复求解正则化问题。受Morozov偏差原理的启发，我们为损失的次优性设定一个阈值，并寻找满足该阈值的最大正则化参数，交替更新模型参数和正则化参数。我们证明了对于最小二乘问题，该方法能够线性收敛到最优参数，并通过实验表明该方法可推广到一般损失函数和小批量近似。在机器学习中，该方法能够高效地匹配昂贵的网格搜索所得的权重衰减值，并且无需调参即可加速grokking（顿悟）现象的出现。",
+    "tldr": "提出了一种在单次梯度下降中交替更新模型和正则化参数、从而自动选择权重衰减参数的算法，可替代昂贵的网格搜索并无调参加速grokking。",
+    "en_tdlr": "Proposes an algorithm that selects the weight decay (Tikhonov regularization) parameter in a single pass of gradient descent by alternately updating model and regularization parameters, matching costly grid-search results and accelerating grokking without tuning."
+}

@@ -1,0 +1,12 @@
+{
+    "title": "P\\'olya Grammars",
+    "abstract": "arXiv:2612.31121v1 Announce Type: new  Abstract: A P\\'olya grammar is a stochastic process that generates strings in the language of a given context-free grammar (CFG) and can predict the output of any consistent probabilistic context-free grammar (PCFG). This construction is motivated by a desire to understand under which circumstances a learning system can recover compositional structures without supervision.   This paper defines P\\'olya grammars and proves that they halt with probability one, that is, the probabilities of their finite outputs sum to one. The proof is technically complex because the self-reinforcing dynamics of the process can drive it into the critical regime or arbitrarily close to the singular regime. Further uses of P\\'olya grammars will be discussed at length in a forthcoming paper.",
+    "link": "https://arxiv.org/abs/2612.31121",
+    "context": "Title: P\\'olya Grammars\nAbstract: arXiv:2612.31121v1 Announce Type: new  Abstract: A P\\'olya grammar is a stochastic process that generates strings in the language of a given context-free grammar (CFG) and can predict the output of any consistent probabilistic context-free grammar (PCFG). This construction is motivated by a desire to understand under which circumstances a learning system can recover compositional structures without supervision.   This paper defines P\\'olya grammars and proves that they halt with probability one, that is, the probabilities of their finite outputs sum to one. The proof is technically complex because the self-reinforcing dynamics of the process can drive it into the critical regime or arbitrarily close to the singular regime. Further uses of P\\'olya grammars will be discussed at length in a forthcoming paper.",
+    "path": "papers/26/12/2612.31121.json",
+    "total_tokens": 961,
+    "translated_title": "波利亚文法",
+    "translated_abstract": "波利亚文法是一种随机过程，它能够生成属于给定上下文无关文法（CFG）语言的字符串，并且可以预测任何一致的概率上下文无关文法（PCFG）的输出。这一构造的动机源于对以下问题的探索：学习系统在何种情况下能够在无监督条件下恢复组合结构。本文定义了波利亚文法，并证明了它们以概率一停机，也就是说，其有限输出的概率之和等于一。由于该过程的自增强动力学可能将其推入临界状态或任意接近奇异状态，因此该证明在技术上相当复杂。波利亚文法的进一步应用将在一篇即将发表的论文中详细讨论。",
+    "tldr": "本文定义了波利亚文法——一种能预测任何一致概率上下文无关文法输出的随机生成过程，并克服技术难题证明了其以概率一停机。",
+    "en_tdlr": "This paper defines Pólya grammars—stochastic processes that can predict the output of any consistent PCFG—and proves, through technically complex arguments, that they halt with probability one."
+}

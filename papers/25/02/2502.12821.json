@@ -1,0 +1,12 @@
+{
+    "title": "Pitfalls of Scale: Investigating the Inverse Task of Redefinition in Large Language Models",
+    "abstract": "arXiv:2502.12821v3 Announce Type: replace  Abstract: Inverse tasks can uncover potential reasoning gaps as Large Language Models (LLMs) scale up. In this work, we explore the redefinition task, in which we assign alternative values to well-known physical constants and units of measure, prompting LLMs to respond accordingly. Our findings show that not only does model performance degrade with scale, but its false confidence also rises. Moreover, while factors such as prompting strategies or response formatting are influential, they do not preclude LLMs from anchoring to memorized values.",
+    "link": "https://arxiv.org/abs/2502.12821",
+    "context": "Title: Pitfalls of Scale: Investigating the Inverse Task of Redefinition in Large Language Models\nAbstract: arXiv:2502.12821v3 Announce Type: replace  Abstract: Inverse tasks can uncover potential reasoning gaps as Large Language Models (LLMs) scale up. In this work, we explore the redefinition task, in which we assign alternative values to well-known physical constants and units of measure, prompting LLMs to respond accordingly. Our findings show that not only does model performance degrade with scale, but its false confidence also rises. Moreover, while factors such as prompting strategies or response formatting are influential, they do not preclude LLMs from anchoring to memorized values.",
+    "path": "papers/25/02/2502.12821.json",
+    "total_tokens": 869,
+    "translated_title": "规模的陷阱：研究大语言模型中的重定义逆向任务",
+    "translated_abstract": "逆向任务可以揭示大语言模型在规模扩大过程中潜在的推理缺陷。在这项工作中，我们探索了重定义任务，即为广为人知的物理常数和测量单位赋予替代值，并要求大语言模型据此作出回应。我们的研究结果表明，模型性能不仅随规模扩大而下降，其虚假自信也随之上升。此外，尽管提示策略或回复格式等因素会产生一定影响，但它们并不能阻止大语言模型锚定于其记忆中的数值。",
+    "tldr": "该研究发现，随着大语言模型规模扩大，其在重定义物理常数等逆向任务上的表现反而下降且虚假自信上升，提示策略和回复格式等手段均无法阻止模型锚定于记忆中的数值。",
+    "en_tdlr": "This study reveals that as LLMs scale up, their performance on inverse redefinition tasks (assigning alternative values to well-known physical constants) degrades while false confidence rises, and neither prompting strategies nor response formatting can prevent models from anchoring to memorized values."
+}
