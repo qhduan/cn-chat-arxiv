@@ -1,0 +1,12 @@
+{
+    "title": "Sharp $L^2$ approximation by shallow $\\text{ReLU}^k$ networks in isotropic Sobolev spaces",
+    "abstract": "arXiv:2612.32860v1 Announce Type: cross  Abstract: In this work, we determine the worst-case $L^2$ error of shallow $\\text{ReLU}^k$ networks on the unit ball of $H^s(\\mathbb B_1^d)$ for $d\\ge 2$. The error is at order of $n^{-s/d}$ for $sd(k+1)$, and $(\\log(2+n)/n)^{k+1}$ at $s=d(k+1)$.",
+    "link": "https://arxiv.org/abs/2612.32860",
+    "context": "Title: Sharp $L^2$ approximation by shallow $\\text{ReLU}^k$ networks in isotropic Sobolev spaces\nAbstract: arXiv:2612.32860v1 Announce Type: cross  Abstract: In this work, we determine the worst-case $L^2$ error of shallow $\\text{ReLU}^k$ networks on the unit ball of $H^s(\\mathbb B_1^d)$ for $d\\ge 2$. The error is at order of $n^{-s/d}$ for $sd(k+1)$, and $(\\log(2+n)/n)^{k+1}$ at $s=d(k+1)$.",
+    "path": "papers/26/12/2612.32860.json",
+    "total_tokens": 1421,
+    "translated_title": "各向同性 Sobolev 空间中浅层 $\\text{ReLU}^k$ 网络的锐 $L^2$ 逼近",
+    "translated_abstract": "在本工作中，我们针对 $d\\ge 2$ 的情形，确定了浅层 $\\text{ReLU}^k$ 网络在 Sobolev 空间 $H^s(\\mathbb B_1^d)$ 单位球上的最坏情形 $L^2$ 误差。当 $s<d(k+1)$ 时，误差的阶为 $n^{-s/d}$；当 $s=d(k+1)$ 时，误差的阶为 $(\\log(2+n)/n)^{k+1}$。",
+    "tldr": "该论文精确刻画了浅层 $\\text{ReLU}^k$ 网络在 $H^s(\\mathbb B_1^d)$ 单位球上的最坏情形 $L^2$ 逼近误差，证明其在 $s<d(k+1)$ 时为 $n^{-s/d}$ 阶、在临界光滑度 $s=d(k+1)$ 时为 $(\\log(2+n)/n)^{k+1}$ 阶。",
+    "en_tdlr": "This work sharply determines the worst-case $L^2$ approximation error of shallow $\\text{ReLU}^k$ networks on the unit ball of $H^s(\\mathbb B_1^d)$, showing it is of order $n^{-s/d}$ for $s<d(k+1)$ and of order $(\\log(2+n)/n)^{k+1}$ at the critical smoothness $s=d(k+1)$."
+}

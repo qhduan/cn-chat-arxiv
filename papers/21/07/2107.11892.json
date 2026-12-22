@@ -1,0 +1,11 @@
+{
+    "title": "A brief note on understanding neural networks as Gaussian processes",
+    "abstract": "arXiv:2107.11892v2 Announce Type: replace  Abstract: Building on Lee et al. (2018), we derive the Gaussian process prior induced by a fully connected neural network as its hidden layers become infinitely wide. The derivation allows for nonzero weight means. In Gaussian process regression, the difference between the posterior and prior mean functions lies in the reproducing kernel Hilbert space induced by the neural network kernel. For two-layer networks, we express a Barron space as a union of these Hilbert spaces.",
+    "link": "https://arxiv.org/abs/2107.11892",
+    "context": "Title: A brief note on understanding neural networks as Gaussian processes\nAbstract: arXiv:2107.11892v2 Announce Type: replace  Abstract: Building on Lee et al. (2018), we derive the Gaussian process prior induced by a fully connected neural network as its hidden layers become infinitely wide. The derivation allows for nonzero weight means. In Gaussian process regression, the difference between the posterior and prior mean functions lies in the reproducing kernel Hilbert space induced by the neural network kernel. For two-layer networks, we express a Barron space as a union of these Hilbert spaces.",
+    "path": "papers/21/07/2107.11892.json",
+    "total_tokens": 1004,
+    "translated_title": "关于将神经网络理解为高斯过程的简要说明",
+    "translated_abstract": "基于Lee等人（2018）的工作，我们推导了全连接神经网络在隐藏层变得无限宽时所诱导的高斯过程先验。该推导允许权重均值非零。在高斯过程回归中，后验均值函数与先验均值函数之差位于由神经网络核所诱导的再生核希尔伯特空间中。对于两层网络，我们将一个Barron空间表示为这些希尔伯特空间的并集。",
+    "tldr": "本文在允许权重均值非零的条件下，推广了无限宽全连接神经网络诱导高斯过程先验的推导，并证明高斯过程回归中后验与先验均值函数之差位于神经网络核诱导的再生核希尔伯特空间中，且对于两层网络可将Barron空间表示为这些希尔伯特空间的并集。"
+}

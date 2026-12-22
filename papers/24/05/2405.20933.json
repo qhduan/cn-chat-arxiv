@@ -1,0 +1,12 @@
+{
+    "title": "Concentration Bounds for Optimized Certainty Equivalent Risk Estimation",
+    "abstract": "arXiv:2405.20933v2 Announce Type: replace  Abstract: We consider the problem of estimating the Optimized Certainty Equivalent (OCE) risk from independent and identically distributed (i.i.d.) samples. For a constrained estimator of OCE, we derive mean-squared error as well as concentration bounds (assuming sub-Gaussianity). Further, we analyze an efficient stochastic approximation-based OCE estimator, and derive finite sample bounds for the same. To show the applicability of our bounds, we consider a risk-aware bandit problem with OCE as the risk, and provide a bound on the probability of mis-identification.",
+    "link": "https://arxiv.org/abs/2405.20933",
+    "context": "Title: Concentration Bounds for Optimized Certainty Equivalent Risk Estimation\nAbstract: arXiv:2405.20933v2 Announce Type: replace  Abstract: We consider the problem of estimating the Optimized Certainty Equivalent (OCE) risk from independent and identically distributed (i.i.d.) samples. For a constrained estimator of OCE, we derive mean-squared error as well as concentration bounds (assuming sub-Gaussianity). Further, we analyze an efficient stochastic approximation-based OCE estimator, and derive finite sample bounds for the same. To show the applicability of our bounds, we consider a risk-aware bandit problem with OCE as the risk, and provide a bound on the probability of mis-identification.",
+    "path": "papers/24/05/2405.20933.json",
+    "total_tokens": 925,
+    "translated_title": "优化确定性等价风险估计的集中界",
+    "translated_abstract": "我们考虑从独立同分布样本中估计优化确定性等价风险的问题。对于OCE的约束估计器，我们在假设次高斯性的条件下推导了均方误差界以及集中界。此外，我们分析了一种高效的基于随机逼近的OCE估计器，并为其推导了有限样本界。为了展示我们所得到的界的适用性，我们考虑了以OCE作为风险度量的风险感知老虎机问题，并给出了误识别概率的界。",
+    "tldr": "本文针对优化确定性等价（OCE）风险的估计问题，推导了约束估计器与基于随机逼近的估计器的均方误差界、集中界和有限样本界，并将这些界应用于风险感知老虎机问题，给出了误识别概率的界。",
+    "en_tdlr": "This paper derives mean-squared error, concentration, and finite-sample bounds for constrained and stochastic approximation-based estimators of Optimized Certainty Equivalent (OCE) risk, and demonstrates their applicability in a risk-aware bandit problem by bounding the probability of mis-identification."
+}

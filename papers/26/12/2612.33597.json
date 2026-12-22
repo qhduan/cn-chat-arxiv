@@ -1,0 +1,12 @@
+{
+    "title": "A Lexicographic Characterization of Admissibility",
+    "abstract": "arXiv:2612.33597v1 Announce Type: new  Abstract: Let $X$ be a nonempty convex set of decisions, $\\Theta$ be a nonempty finite set of states, and $u:X \\times \\Theta \\rightarrow \\mathbb{R}$ be a payoff function that is affine in its first argument. An admissible decision need not be a best-response to any single full support belief. This note shows, however, that a decision is admissible if and only if it maximizes lexicographic expected utility with respect to a full support lexicographic probability system with at most $|\\Theta|$ beliefs.",
+    "link": "https://arxiv.org/abs/2612.33597",
+    "context": "Title: A Lexicographic Characterization of Admissibility\nAbstract: arXiv:2612.33597v1 Announce Type: new  Abstract: Let $X$ be a nonempty convex set of decisions, $\\Theta$ be a nonempty finite set of states, and $u:X \\times \\Theta \\rightarrow \\mathbb{R}$ be a payoff function that is affine in its first argument. An admissible decision need not be a best-response to any single full support belief. This note shows, however, that a decision is admissible if and only if it maximizes lexicographic expected utility with respect to a full support lexicographic probability system with at most $|\\Theta|$ beliefs.",
+    "path": "papers/26/12/2612.33597.json",
+    "total_tokens": 1108,
+    "translated_title": "容许性的字典序刻画",
+    "translated_abstract": "设 $X$ 为一个非空的凸决策集，$\\Theta$ 为一个非空的有限状态集，$u:X \\times \\Theta \\rightarrow \\mathbb{R}$ 为一个在第一个自变量上呈仿射性的支付函数。一个可容许的决策未必是任何单一全支撑信念下的最优反应。然而，本短文证明：一个决策是可容许的，当且仅当它在某个至多包含 $|\\Theta|$ 个信念的全支撑字典序概率系统下最大化字典序期望效用。",
+    "tldr": "本文给出了决策理论中容许性的全新刻画：一个决策是可容许的，当且仅当它在某个至多包含状态数目那么多个信念的全支撑字典序概率系统下最大化字典序期望效用。",
+    "en_tdlr": "A decision is admissible if and only if it maximizes lexicographic expected utility with respect to a full support lexicographic probability system with at most $|\\Theta|$ beliefs."
+}

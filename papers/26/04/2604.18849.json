@@ -1,0 +1,12 @@
+{
+    "title": "From Exposure to Use: Who Takes Up AI at Work?",
+    "abstract": "arXiv:2604.18849v4 Announce Type: replace  Abstract: Occupational exposure indices measure the theoretical efficiency gains from AI; this study asks where, and by whom, AI was used at work. In the 2024 European Working Conditions Survey (35 countries), one standard deviation of exposure multiplied AI use by 2.6. Within jobs, women and workers aged 55+ used AI a third less, and non-graduates half as much; women did so despite holding more exposed jobs. Use was higher with direct employee participation, and in countries with more digital, cognitively demanding work. Later surveys show the gender gap largely closed by 2026, but the age and degree gaps had not.",
+    "link": "https://arxiv.org/abs/2604.18849",
+    "context": "Title: From Exposure to Use: Who Takes Up AI at Work?\nAbstract: arXiv:2604.18849v4 Announce Type: replace  Abstract: Occupational exposure indices measure the theoretical efficiency gains from AI; this study asks where, and by whom, AI was used at work. In the 2024 European Working Conditions Survey (35 countries), one standard deviation of exposure multiplied AI use by 2.6. Within jobs, women and workers aged 55+ used AI a third less, and non-graduates half as much; women did so despite holding more exposed jobs. Use was higher with direct employee participation, and in countries with more digital, cognitively demanding work. Later surveys show the gender gap largely closed by 2026, but the age and degree gaps had not.",
+    "path": "papers/26/04/2604.18849.json",
+    "total_tokens": 1084,
+    "translated_title": "从暴露到使用：谁在工作中使用人工智能？",
+    "translated_abstract": "职业暴露指数衡量的是人工智能带来的理论效率提升；本研究探讨的是人工智能在工作中在哪里、被谁使用。在2024年欧洲工作条件调查（涵盖35个国家）中，暴露程度每增加一个标准差，人工智能使用率提高2.6倍。在同一职业内部，女性和55岁以上工人使用人工智能的比例少三分之一，非大学毕业生仅为毕业生的一半；而女性尽管从事的岗位暴露程度更高，使用率却更低。当员工直接参与程度更高时，以及在工作数字化程度更高、认知要求更高的国家，人工智能使用率更高。后续调查显示，性别差距到2026年已基本消失，但年龄和学历差距依然存在。",
+    "tldr": "本研究利用2024年欧洲工作条件调查发现，职业暴露指数只能部分解释人工智能的实际使用——尽管女性所在岗位暴露程度更高，女性、年长者和非大学毕业生使用人工智能更少，而员工直接参与和数字化的认知型工作环境会提升使用率，且到2026年性别差距已基本消除，但年龄与学历差距依然存在。",
+    "en_tdlr": "Using the 2024 European Working Conditions Survey across 35 countries, this study shows that occupational exposure only partly explains actual AI uptake—women, workers aged 55+, and non-graduates use AI substantially less despite women holding more exposed jobs, while direct employee participation and digitally intensive cognitive work boost adoption, and the gender gap largely closed by 2026 even as age and education gaps persisted."
+}

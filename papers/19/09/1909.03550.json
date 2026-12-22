@@ -1,0 +1,12 @@
+{
+    "title": "Lecture Notes: Optimization for Machine Learning",
+    "abstract": "arXiv:1909.03550v2 Announce Type: replace  Abstract: Lecture notes on optimization for machine learning, derived from a course at Princeton University and tutorials given in MLSS, Buenos Aires, as well as Simons Foundation, Berkeley. Substantially revised edition with machine-checked Lean 4 proofs. Clickable links to the shared LeanRegret library throughout. https://www.ehazan.com/LeanRegret/",
+    "link": "https://arxiv.org/abs/1909.03550",
+    "context": "Title: Lecture Notes: Optimization for Machine Learning\nAbstract: arXiv:1909.03550v2 Announce Type: replace  Abstract: Lecture notes on optimization for machine learning, derived from a course at Princeton University and tutorials given in MLSS, Buenos Aires, as well as Simons Foundation, Berkeley. Substantially revised edition with machine-checked Lean 4 proofs. Clickable links to the shared LeanRegret library throughout. https://www.ehazan.com/LeanRegret/",
+    "path": "papers/19/09/1909.03550.json",
+    "total_tokens": 739,
+    "translated_title": "讲义：机器学习中的优化",
+    "translated_abstract": "本文是关于机器学习优化的讲义，内容源自普林斯顿大学的一门课程，以及在布宜诺斯艾利斯机器学习夏季学校（MLSS）和伯克利西蒙斯基金会所作的教程。本版为大幅修订版本，附有经机器验证的 Lean 4 形式化证明，全文贯穿提供了指向共享 LeanRegret 库的可点击链接。https://www.ehazan.com/LeanRegret/",
+    "tldr": "本论文是机器学习优化领域的讲义集，其核心贡献在于大幅修订版本中引入了经机器验证的 Lean 4 形式化证明，并通过全文链接共享的 LeanRegret 库来增强可验证性与可用性。",
+    "en_tdlr": "This paper presents lecture notes on optimization for machine learning, with its key contribution being a substantially revised edition featuring machine-checked Lean 4 proofs and clickable links to the shared LeanRegret library throughout."
+}

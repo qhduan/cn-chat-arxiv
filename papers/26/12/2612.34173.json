@@ -1,0 +1,12 @@
+{
+    "title": "Flow-assisted controlled transport (FACT): generative sampling with differentiable paths",
+    "abstract": "arXiv:2612.34173v1 Announce Type: cross  Abstract: We propose flow-assisted controlled transport (FACT), a learned nonequilibrium sampler moving configurations in lattice field theory along a schedule in action parameters. The path weights are differentiable in these parameters, giving derivatives of observables along the entire schedule. No pre-acquired training data are needed. Each step combines a stochastic move and a flow, which reduce different components of the weight variance and provide independent handles on the effective sample size. We test FACT in two-dimensional SU(2) and SU(3) gauge theory and show consistent estimates of observables.",
+    "link": "https://arxiv.org/abs/2612.34173",
+    "context": "Title: Flow-assisted controlled transport (FACT): generative sampling with differentiable paths\nAbstract: arXiv:2612.34173v1 Announce Type: cross  Abstract: We propose flow-assisted controlled transport (FACT), a learned nonequilibrium sampler moving configurations in lattice field theory along a schedule in action parameters. The path weights are differentiable in these parameters, giving derivatives of observables along the entire schedule. No pre-acquired training data are needed. Each step combines a stochastic move and a flow, which reduce different components of the weight variance and provide independent handles on the effective sample size. We test FACT in two-dimensional SU(2) and SU(3) gauge theory and show consistent estimates of observables.",
+    "path": "papers/26/12/2612.34173.json",
+    "total_tokens": 913,
+    "translated_title": "流辅助可控输运（FACT）：具有可微路径的生成式采样",
+    "translated_abstract": "我们提出了流辅助可控输运（FACT），这是一种学习型的非平衡采样器，它在格点场理论中使场组态沿着作用量参数的调度路径移动。路径权重对这些参数是可微的，从而能够给出可观测量沿整个调度路径的导数。该方法无需预先获取训练数据。每一步结合了一个随机移动和一个流，二者分别降低权重方差的不同分量，并为有效样本量提供独立的调控手段。我们在二维SU(2)和SU(3)规范理论中测试了FACT，并展示了对可观测量的自洽一致的估计。",
+    "tldr": "提出了一种学习型非平衡采样方法FACT，它使格点场组态沿作用量参数的可微调度路径移动，无需预训练数据即可自洽估计观测量并获得其导数。",
+    "en_tdlr": "FACT is a learned nonequilibrium sampler that transports lattice field configurations along differentiable schedules in action parameters, yielding self-consistent observable estimates and their derivatives without requiring pre-acquired training data."
+}

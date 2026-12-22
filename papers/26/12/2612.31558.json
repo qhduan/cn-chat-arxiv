@@ -1,0 +1,12 @@
+{
+    "title": "Simple dynamic hedging in the rough Heston model",
+    "abstract": "arXiv:2612.31558v1 Announce Type: new  Abstract: We explain that in the rough Heston model, dynamic hedging strategies are as easy to build as in conventional stochastic volatility models. Although the model is not Markovian, a combination of the stock and one liquid option is enough to eliminate all sources of risk. Compared to the traditional approach, hedging quantities are no longer obtained from standard Greeks but should be derived according to the rough volatility paradigm. We investigate in this setting the effect of time-discretization on hedging accuracy. We also show that frequent recalibration of a misspecified conventional stochastic volatility model can lead to significant hedging errors in a rough volatility market.",
+    "link": "https://arxiv.org/abs/2612.31558",
+    "context": "Title: Simple dynamic hedging in the rough Heston model\nAbstract: arXiv:2612.31558v1 Announce Type: new  Abstract: We explain that in the rough Heston model, dynamic hedging strategies are as easy to build as in conventional stochastic volatility models. Although the model is not Markovian, a combination of the stock and one liquid option is enough to eliminate all sources of risk. Compared to the traditional approach, hedging quantities are no longer obtained from standard Greeks but should be derived according to the rough volatility paradigm. We investigate in this setting the effect of time-discretization on hedging accuracy. We also show that frequent recalibration of a misspecified conventional stochastic volatility model can lead to significant hedging errors in a rough volatility market.",
+    "path": "papers/26/12/2612.31558.json",
+    "total_tokens": 985,
+    "translated_title": "粗糙Heston模型中的简单动态对冲",
+    "translated_abstract": "我们阐明，在粗糙Heston模型中，动态对冲策略的构建与传统随机波动率模型一样容易。尽管该模型不是马尔可夫的，但只需股票与一份流动期权的组合即可消除所有风险来源。与传统方法相比，对冲数量不再通过标准Greeks指标获得，而应根据粗糙波动率范式推导。我们在此框架下研究了时间离散化对对冲精度的影响。我们还证明，在粗糙波动率市场中，对设定错误的常规随机波动率模型进行频繁重新校准可能导致显著的对冲误差。",
+    "tldr": "论文证明在非马尔可夫的粗糙Heston模型中，仅用股票和一份流动期权即可像传统随机波动率模型那样轻松构建动态对冲策略，且频繁重校准设定错误的常规模型会造成显著对冲误差。",
+    "en_tdlr": "This paper shows that in the non-Markovian rough Heston model, dynamic hedging is as simple as in conventional stochastic volatility models—using only the stock and one liquid option—and that frequent recalibration of a misspecified conventional model can lead to significant hedging errors in a rough volatility market."
+}

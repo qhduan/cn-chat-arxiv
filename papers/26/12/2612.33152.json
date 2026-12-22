@@ -1,0 +1,12 @@
+{
+    "title": "Each complete lattice is a lattice of stable systems",
+    "abstract": "arXiv:2612.33152v1 Announce Type: new  Abstract: In the short note, we show that any complete lattice can be represented by the lattice of stable sets in the stability problem with a bipartite contract graph and Plott choice functions for participants.",
+    "link": "https://arxiv.org/abs/2612.33152",
+    "context": "Title: Each complete lattice is a lattice of stable systems\nAbstract: arXiv:2612.33152v1 Announce Type: new  Abstract: In the short note, we show that any complete lattice can be represented by the lattice of stable sets in the stability problem with a bipartite contract graph and Plott choice functions for participants.",
+    "path": "papers/26/12/2612.33152.json",
+    "total_tokens": 755,
+    "translated_title": "每一个完备格都是一个稳定系统格",
+    "translated_abstract": "在这篇短文中，我们证明了任何完备格都可以表示为一个稳定性问题中稳定集所构成的格，该问题具有二部合同图以及参与者的Plott选择函数。",
+    "tldr": "本文证明了任何完备格都可以表示为带有二部合同图和参与者Plott选择函数的稳定性问题中稳定集所构成的格。",
+    "en_tdlr": "The paper proves that any complete lattice can be represented as the lattice of stable sets in a stability problem with a bipartite contract graph and Plott choice functions for participants."
+}

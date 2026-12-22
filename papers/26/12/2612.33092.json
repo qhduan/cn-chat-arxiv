@@ -1,0 +1,12 @@
+{
+    "title": "The Dividing-the-Pie Order",
+    "abstract": "arXiv:2612.33092v1 Announce Type: new  Abstract: We introduce a new stochastic order, which characterizes universal improvements in problems in which a principal distributes rewards from a common pool. For moral hazard in teams, the order ranks monitoring structures; for allocation or procurement with verification, exogenous information structures about agents' types; and for production with a common resource, vectors of (expected) returns. This ``dividing-the-pie'' order is strictly weaker than the lower orthant order and the increasing convex order, and, for fixed equal marginals, is strictly weaker than the reversed supermodular or concordance orders.",
+    "link": "https://arxiv.org/abs/2612.33092",
+    "context": "Title: The Dividing-the-Pie Order\nAbstract: arXiv:2612.33092v1 Announce Type: new  Abstract: We introduce a new stochastic order, which characterizes universal improvements in problems in which a principal distributes rewards from a common pool. For moral hazard in teams, the order ranks monitoring structures; for allocation or procurement with verification, exogenous information structures about agents' types; and for production with a common resource, vectors of (expected) returns. This ``dividing-the-pie'' order is strictly weaker than the lower orthant order and the increasing convex order, and, for fixed equal marginals, is strictly weaker than the reversed supermodular or concordance orders.",
+    "path": "papers/26/12/2612.33092.json",
+    "total_tokens": 1040,
+    "translated_title": "“分饼”序",
+    "translated_abstract": "我们引入了一种新的随机序，它刻画了在委托人从公共池中分配奖励的一类问题中的普遍改进。对于团队中的道德风险问题，该序可对监督结构进行排序；对于带验证的分配或采购问题，可对关于代理人类型的外生信息结构进行排序；对于使用共同资源的生产问题，可对（期望）收益向量进行排序。这种“分饼”序严格弱于下象限序和递增凸序，并且在边际分布固定且相同的条件下，严格弱于反超模序和一致性序。",
+    "tldr": "本文提出了一种新的“分饼”随机序，能够统一刻画委托人从公共池分配奖励类问题中的普遍改进，可对监督结构、信息结构和收益向量进行排序，且严格弱于多种经典随机序。",
+    "en_tdlr": "This paper introduces a new \"dividing-the-pie\" stochastic order that characterizes universal improvements in problems where a principal distributes rewards from a common pool, ranking monitoring structures, information structures, and return vectors while being strictly weaker than the lower orthant, increasing convex, reversed supermodular, and concordance orders."
+}

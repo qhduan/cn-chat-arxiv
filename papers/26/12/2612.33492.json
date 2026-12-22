@@ -1,0 +1,12 @@
+{
+    "title": "Comment on \"Bayesian Learning in Social Networks\": Social Learning with Bounded Beliefs",
+    "abstract": "arXiv:2612.33492v1 Announce Type: new  Abstract: Theorems 3(c) and 4 of Acemoglu et al. (2011) concern whether asymptotic learning is possible with bounded private beliefs. Both are incorrect as stated, and we provide counterexamples. For Theorem 3(c), we construct a deterministic network in which asymptotic learning occurs although private beliefs are bounded and each agent observes a bounded number of predecessors. For Theorem 4, we construct a stochastic network in which asymptotic learning fails although infinitely many agents act on their own signals and the probability of observing the entire history tends to one. Alternative conditions are provided for both results.",
+    "link": "https://arxiv.org/abs/2612.33492",
+    "context": "Title: Comment on \"Bayesian Learning in Social Networks\": Social Learning with Bounded Beliefs\nAbstract: arXiv:2612.33492v1 Announce Type: new  Abstract: Theorems 3(c) and 4 of Acemoglu et al. (2011) concern whether asymptotic learning is possible with bounded private beliefs. Both are incorrect as stated, and we provide counterexamples. For Theorem 3(c), we construct a deterministic network in which asymptotic learning occurs although private beliefs are bounded and each agent observes a bounded number of predecessors. For Theorem 4, we construct a stochastic network in which asymptotic learning fails although infinitely many agents act on their own signals and the probability of observing the entire history tends to one. Alternative conditions are provided for both results.",
+    "path": "papers/26/12/2612.33492.json",
+    "total_tokens": 1017,
+    "translated_title": "对《社会网络中的贝叶斯学习》的评论：有界信念下的社会学习",
+    "translated_abstract": "Acemoglu等人（2011）的定理3(c)和定理4涉及在有界私人信念下渐近学习是否可能。这两个定理的原始表述均不正确，我们提供了反例。针对定理3(c)，我们构造了一个确定性网络，在该网络中尽管私人信念是有界的，且每个个体仅能观察到有界数量的前驱者，渐近学习仍然会发生。针对定理4，我们构造了一个随机网络，在该网络中尽管有无限多个个体基于自己的信号采取行动，且观察到完整历史的概率趋近于一，渐近学习仍然会失败。我们为这两个结果都提供了替代性条件。",
+    "tldr": "本文指出Acemoglu等人(2011)关于有界私人信念下渐近学习的定理3(c)和定理4的原始表述不成立，分别通过构造确定性网络和随机网络的反例加以反驳，并为两个结果提供了替代性条件。",
+    "en_tdlr": "This comment demonstrates that Theorems 3(c) and 4 of Acemoglu et al. (2011) on asymptotic learning with bounded private beliefs are incorrect as stated, provides counterexamples via deterministic and stochastic networks, and offers alternative conditions for both results."
+}

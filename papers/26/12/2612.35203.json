@@ -1,0 +1,12 @@
+{
+    "title": "Utilizing Explainable AI Concepts for Audio Emotion detection",
+    "abstract": "arXiv:2612.35203v1 Announce Type: new  Abstract: This paper proposes a novel approach of concept-based explainability for auditory artificial intelligence systems.Unlike conventional methods, our approach provides human-interpretable explanations by identifying explicit voice attributes that are both intuitive prosodic cues and also visually apparent in spectrograms. We demonstrate that our approach achieves definitive results. This interpretable framework offers actionable insights into model-latent decision making processes and can be extended to various speech processing tasks, help debug the system, enhancing transparency and fostering trust in automated systems.",
+    "link": "https://arxiv.org/abs/2612.35203",
+    "context": "Title: Utilizing Explainable AI Concepts for Audio Emotion detection\nAbstract: arXiv:2612.35203v1 Announce Type: new  Abstract: This paper proposes a novel approach of concept-based explainability for auditory artificial intelligence systems.Unlike conventional methods, our approach provides human-interpretable explanations by identifying explicit voice attributes that are both intuitive prosodic cues and also visually apparent in spectrograms. We demonstrate that our approach achieves definitive results. This interpretable framework offers actionable insights into model-latent decision making processes and can be extended to various speech processing tasks, help debug the system, enhancing transparency and fostering trust in automated systems.",
+    "path": "papers/26/12/2612.35203.json",
+    "total_tokens": 836,
+    "translated_title": "利用可解释人工智能概念进行音频情感检测",
+    "translated_abstract": "本文提出了一种针对听觉人工智能系统的基于概念的可解释性新方法。与传统方法不同，我们的方法通过识别明确的语音属性来提供人类可理解的解释，这些属性既是直观的韵律线索，也在频谱图中清晰可见。我们证明了我们的方法取得了明确的结果。这一可解释框架为模型的潜在决策过程提供了可操作的洞察，并可扩展到各种语音处理任务，帮助调试系统，提高透明度并增进对自动化系统的信任。",
+    "tldr": "本文提出一种基于概念的可解释AI新方法，通过识别频谱图中直观可见的语音韵律属性，为音频情感检测模型提供人类可理解的决策解释。",
+    "en_tdlr": "This paper proposes a novel concept-based explainability approach for audio emotion detection that provides human-interpretable explanations by identifying explicit prosodic voice attributes visually apparent in spectrograms."
+}

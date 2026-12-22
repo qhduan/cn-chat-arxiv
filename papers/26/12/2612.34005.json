@@ -1,0 +1,12 @@
+{
+    "title": "Market Unraveling and the Cost of Prevention",
+    "abstract": "arXiv:2612.34005v1 Announce Type: new  Abstract: Can an efficient, truthful clearinghouse prevent unraveling without an outside subsidy? We answer this question for a two-sided market in which a firm and a worker can sign outside the clearinghouse before learning their types, once each knows its own type, or once they know each other's types. We characterize the networks of feasible partnerships on which the clearinghouse never needs an outside subsidy. If partners sign before learning their types, these are the networks whose components are stars. Otherwise, whether or not partners know each other's types, the answer is the same: no two partnerships may share an agent.",
+    "link": "https://arxiv.org/abs/2612.34005",
+    "context": "Title: Market Unraveling and the Cost of Prevention\nAbstract: arXiv:2612.34005v1 Announce Type: new  Abstract: Can an efficient, truthful clearinghouse prevent unraveling without an outside subsidy? We answer this question for a two-sided market in which a firm and a worker can sign outside the clearinghouse before learning their types, once each knows its own type, or once they know each other's types. We characterize the networks of feasible partnerships on which the clearinghouse never needs an outside subsidy. If partners sign before learning their types, these are the networks whose components are stars. Otherwise, whether or not partners know each other's types, the answer is the same: no two partnerships may share an agent.",
+    "path": "papers/26/12/2612.34005.json",
+    "total_tokens": 888,
+    "translated_title": "市场解体与预防的成本",
+    "translated_abstract": "一个高效且真实的清算中心能否在没有外部补贴的情况下防止市场解体？我们针对一个双边市场回答了这个问题：在该市场中，企业和工人可以在了解自身类型之前在清算中心之外签约，也可以在各自了解自身类型之后签约，或者在了解彼此类型之后签约。我们刻画了清算中心从不需要外部补贴的可行伙伴关系网络。如果伙伴在了解自身类型之前签约，那么这些网络是其连通分量为星形的网络。否则，无论伙伴是否了解彼此的类型，答案都是相同的：任何两个伙伴关系不得共享同一个主体。",
+    "tldr": "本研究刻画了双边市场中无需外部补贴即可防止市场解体的高效真实清算中心所需的伙伴关系网络结构——若在了解类型前签约则网络的连通分量须为星形，否则任何两个伙伴关系不得共享同一主体。",
+    "en_tdlr": "This paper characterizes the networks of feasible partnerships on which an efficient, truthful clearinghouse can prevent market unraveling without outside subsidies—networks whose components are stars if partners sign before learning their types, and otherwise networks where no two partnerships share an agent."
+}

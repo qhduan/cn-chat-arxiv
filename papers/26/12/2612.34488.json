@@ -1,0 +1,12 @@
+{
+    "title": "What Can Be Built with Grid Foundation Models? Early Ideas from the GridFM Challenge",
+    "abstract": "arXiv:2612.34488v1 Announce Type: new  Abstract: What can be built with grid foundation models beyond emulating classical power-flow solvers? The 2026 GridFM Challenge invited the community to explore this question using GENCO and the OpenGridFM framework, attracting 36 open-source submissions. We summarize the breadth of these entries and examine five early application workflows spanning planning, operations, distribution grids, inverse problems, and markets, highlighting the potential advantages of each approach over classical methods and the evidence still needed to establish them.",
+    "link": "https://arxiv.org/abs/2612.34488",
+    "context": "Title: What Can Be Built with Grid Foundation Models? Early Ideas from the GridFM Challenge\nAbstract: arXiv:2612.34488v1 Announce Type: new  Abstract: What can be built with grid foundation models beyond emulating classical power-flow solvers? The 2026 GridFM Challenge invited the community to explore this question using GENCO and the OpenGridFM framework, attracting 36 open-source submissions. We summarize the breadth of these entries and examine five early application workflows spanning planning, operations, distribution grids, inverse problems, and markets, highlighting the potential advantages of each approach over classical methods and the evidence still needed to establish them.",
+    "path": "papers/26/12/2612.34488.json",
+    "total_tokens": 888,
+    "translated_title": "电网基础模型能构建什么？来自GridFM挑战赛的早期构想",
+    "translated_abstract": "电网基础模型除了模拟经典潮流求解器之外，还能用来构建什么？2026年GridFM挑战赛邀请社区使用GENCO和OpenGridFM框架探索这一问题，共吸引了36个开源提交作品。本文总结了这些参赛作品的广泛范围，并考察了涵盖规划、运行、配电网、逆问题以及电力市场五个方面的早期应用工作流程，重点阐述了每种方法相对于经典方法的潜在优势，以及要确立这些优势仍需进一步提供的证据。",
+    "tldr": "本文总结了2026年GridFM挑战赛的36个开源提交成果，考察了电网基础模型在规划、运行、配电网、逆问题和电力市场五个领域的早期应用工作流程，并分析了它们相对经典方法的潜在优势及尚需验证的证据。",
+    "en_tdlr": "This paper summarizes 36 open-source submissions from the 2026 GridFM Challenge and examines five early application workflows of grid foundation models across planning, operations, distribution grids, inverse problems, and markets, highlighting their potential advantages over classical methods and the evidence still needed."
+}

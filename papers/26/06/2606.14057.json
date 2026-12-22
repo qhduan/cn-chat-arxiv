@@ -1,0 +1,12 @@
+{
+    "title": "Granular Instrumental Variables: Estimation and Inference",
+    "abstract": "arXiv:2606.14057v2 Announce Type: replace  Abstract: We develop an estimation and inference framework for granular instrumental variables (GIVs) in models with latent aggregate shocks. Our key insight is that valid GIVs are characterized by the orthogonal complement of the factor-loading space. This characterization yields a feasible procedure for constructing GIVs when factor loadings are unknown and does not require a large cross-sectional dimension. We provide practical procedures for inference and specification testing, and apply the framework to estimate the aggregate equity market multiplier. Our empirical results reveal substantial heterogeneity in equity demand elasticities across investor sectors and may provide nuanced support for the inelastic-markets hypothesis.",
+    "link": "https://arxiv.org/abs/2606.14057",
+    "context": "Title: Granular Instrumental Variables: Estimation and Inference\nAbstract: arXiv:2606.14057v2 Announce Type: replace  Abstract: We develop an estimation and inference framework for granular instrumental variables (GIVs) in models with latent aggregate shocks. Our key insight is that valid GIVs are characterized by the orthogonal complement of the factor-loading space. This characterization yields a feasible procedure for constructing GIVs when factor loadings are unknown and does not require a large cross-sectional dimension. We provide practical procedures for inference and specification testing, and apply the framework to estimate the aggregate equity market multiplier. Our empirical results reveal substantial heterogeneity in equity demand elasticities across investor sectors and may provide nuanced support for the inelastic-markets hypothesis.",
+    "path": "papers/26/06/2606.14057.json",
+    "total_tokens": 939,
+    "translated_title": "颗粒工具变量：估计与推断",
+    "translated_abstract": "我们为含有潜在总量冲击的模型中的颗粒工具变量（GIVs）开发了一套估计与推断框架。我们的核心洞察是，有效的颗粒工具变量可以通过因子载荷空间的正交补来刻画。这一刻画提供了一种在因子载荷未知情况下构建颗粒工具变量的可行程序，且不需要较大的横截面维度。我们提供了实用的推断和设定检验程序，并将该框架应用于估计总体股票市场乘数。实证结果揭示了不同投资者部门之间股票需求弹性的显著异质性，并可能为“非弹性市场”假说提供细致的支持。",
+    "tldr": "该论文的核心创新在于发现有效的颗粒工具变量可由因子载荷空间的正交补来刻画，据此提出了在因子载荷未知且无需大横截面维度的条件下构建颗粒工具变量并进行估计、推断与设定检验的可行框架。",
+    "en_tdlr": "The key innovation is characterizing valid granular instrumental variables (GIVs) via the orthogonal complement of the factor-loading space, yielding a feasible estimation and inference framework that constructs GIVs without known factor loadings or a large cross-sectional dimension."
+}

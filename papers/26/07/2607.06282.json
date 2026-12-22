@@ -1,0 +1,12 @@
+{
+    "title": "Axioms for Correlated Equilibrium",
+    "abstract": "arXiv:2607.06282v2 Announce Type: replace  Abstract: We characterize correlated equilibrium in finite normal-form games. Interpreting correlated strategies as joint distributions over action recommendations, we show that correlated equilibrium is the unique total and continuous solution concept that never recommends a pure-strategy dominated action, treats payoff-equivalent actions interchangeably, and respects the sure-thing principle separately for uncertainty about payoffs and for uncertainty about the correlation device. A parallel characterization identifies coarse correlated equilibrium among solution concepts that recommend dominant actions whenever they exist and treat payoff-equivalent actions as strongly interchangeable.",
+    "link": "https://arxiv.org/abs/2607.06282",
+    "context": "Title: Axioms for Correlated Equilibrium\nAbstract: arXiv:2607.06282v2 Announce Type: replace  Abstract: We characterize correlated equilibrium in finite normal-form games. Interpreting correlated strategies as joint distributions over action recommendations, we show that correlated equilibrium is the unique total and continuous solution concept that never recommends a pure-strategy dominated action, treats payoff-equivalent actions interchangeably, and respects the sure-thing principle separately for uncertainty about payoffs and for uncertainty about the correlation device. A parallel characterization identifies coarse correlated equilibrium among solution concepts that recommend dominant actions whenever they exist and treat payoff-equivalent actions as strongly interchangeable.",
+    "path": "papers/26/07/2607.06282.json",
+    "total_tokens": 1063,
+    "translated_title": "相关均衡的公理化刻画",
+    "translated_abstract": "我们在有限标准式博弈中对相关均衡进行了公理化刻画。将相关策略解释为行动建议上的联合分布，我们证明了相关均衡是唯一满足以下性质的全域且连续的解概念：从不推荐被纯策略占优的行动、对收益等价的行动可互换对待，并且分别对收益的不确定性与对相关装置的不确定性各自满足确定性原则。一个平行的刻画结果表明，在那些只要存在占优行动就推荐占优行动、并将收益等价行动视为强可互换的解概念中，粗相关均衡是唯一被识别出的解概念。",
+    "tldr": "本文通过公理化方法证明，在有限标准式博弈中，相关均衡是唯一同时满足全域性、连续性、不推荐纯策略被占优行动、收益等价行动可互换、并分别对收益与相关装置不确定性满足确定性原则的解概念，并以类似方式刻画了粗相关均衡。",
+    "en_tdlr": "This paper axiomatically characterizes correlated equilibrium in finite normal-form games as the unique total and continuous solution concept that never recommends pure-strategy dominated actions, treats payoff-equivalent actions interchangeably, and respects the sure-thing principle separately for payoff and correlation-device uncertainty, with a parallel characterization identifying coarse correlated equilibrium."
+}

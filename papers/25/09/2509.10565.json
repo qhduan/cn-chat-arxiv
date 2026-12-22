@@ -1,0 +1,12 @@
+{
+    "title": "Assessing the Limits of Graph Neural Networks for Vapor-Liquid Equilibrium Prediction: A Cryogenic Mixture Case Study",
+    "abstract": "arXiv:2509.10565v2 Announce Type: replace-cross  Abstract: This study investigated the application of graph neural networks to vapor-liquid equilibrium prediction in cryogenic mixtures of carbon dioxide, methane and nitrogen. A subsequent methodological review identified errors that invalidate the original performance assessment. The affected conclusions are rescinded, as detailed in the accompanying correction notice. The observed absence of accepted GNN based equilibrium solutions does not establish the underlying cause of the failures or the suitability of the model.",
+    "link": "https://arxiv.org/abs/2509.10565",
+    "context": "Title: Assessing the Limits of Graph Neural Networks for Vapor-Liquid Equilibrium Prediction: A Cryogenic Mixture Case Study\nAbstract: arXiv:2509.10565v2 Announce Type: replace-cross  Abstract: This study investigated the application of graph neural networks to vapor-liquid equilibrium prediction in cryogenic mixtures of carbon dioxide, methane and nitrogen. A subsequent methodological review identified errors that invalidate the original performance assessment. The affected conclusions are rescinded, as detailed in the accompanying correction notice. The observed absence of accepted GNN based equilibrium solutions does not establish the underlying cause of the failures or the suitability of the model.",
+    "path": "papers/25/09/2509.10565.json",
+    "total_tokens": 1050,
+    "translated_title": "评估图神经网络在气液平衡预测中的局限性：低温混合物案例研究",
+    "translated_abstract": "本研究探讨了图神经网络在二氧化碳、甲烷和氮气低温混合物气液平衡预测中的应用。随后的方法论审查发现了使原始性能评估失效的错误，受影响的结论已被撤回，详细信息见随附的更正说明。所观察到的缺乏公认的基于图神经网络的平衡解，并不能确定失败的根本原因，也不能确定该模型的适用性。",
+    "tldr": "本文是对图神经网络用于低温混合物气液平衡预测局限性研究的更正说明，因方法论审查发现错误，原始性能评估的相关结论已被撤回。",
+    "en_tdlr": "This correction notice retracts the conclusions of a study assessing the limits of graph neural networks for vapor-liquid equilibrium prediction in cryogenic CO2-methane-nitrogen mixtures, as a methodological review identified errors that invalidated the original performance assessment."
+}

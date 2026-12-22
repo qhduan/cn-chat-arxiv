@@ -1,0 +1,12 @@
+{
+    "title": "Generalization Bounds in Geometric Machine Learning with Applications to Active Learning",
+    "abstract": "arXiv:2612.33968v1 Announce Type: cross  Abstract: Motivated by covering-based active learning algorithms, we prove generalization bounds for distance ball classifiers in Riemannian manifolds and graph approximations of Riemannian sub-manifolds of ambient Euclidean spaces under natural assumptions on the data distribution. In the sub-manifold setting, we additionally obtain generalization bounds for balls with respect to the ambient Euclidean distance which only rely on the intrinsic dimension of the data. The proofs build on covering arguments and we demonstrate that it is not generally possible to obtain analogous generalization guarantees relying only on VC-dimension bounds.",
+    "link": "https://arxiv.org/abs/2612.33968",
+    "context": "Title: Generalization Bounds in Geometric Machine Learning with Applications to Active Learning\nAbstract: arXiv:2612.33968v1 Announce Type: cross  Abstract: Motivated by covering-based active learning algorithms, we prove generalization bounds for distance ball classifiers in Riemannian manifolds and graph approximations of Riemannian sub-manifolds of ambient Euclidean spaces under natural assumptions on the data distribution. In the sub-manifold setting, we additionally obtain generalization bounds for balls with respect to the ambient Euclidean distance which only rely on the intrinsic dimension of the data. The proofs build on covering arguments and we demonstrate that it is not generally possible to obtain analogous generalization guarantees relying only on VC-dimension bounds.",
+    "path": "papers/26/12/2612.33968.json",
+    "total_tokens": 906,
+    "translated_title": "几何机器学习中的泛化界及其在主动学习中的应用",
+    "translated_abstract": "受基于覆盖的主动学习算法的启发，我们在对数据分布的自然假设下，证明了黎曼流形中距离球分类器的泛化界，以及环境欧几里得空间中黎曼子流形的图逼近的泛化界。在子流形设置中，我们还获得了关于环境欧几里得距离的球的泛化界，这些泛化界仅依赖于数据的内在维度。证明建立在覆盖论证的基础上，并且我们证明了一般情况下不可能仅依靠VC维界来获得类似的泛化保证。",
+    "tldr": "本文在自然数据分布假设下证明了黎曼流形中距离球分类器的泛化界，其仅依赖于数据的内在维度，并表明一般情况下无法仅通过VC维界获得类似的泛化保证。",
+    "en_tdlr": "This paper proves generalization bounds for distance ball classifiers on Riemannian manifolds that depend only on the intrinsic dimension of the data, and demonstrates that such guarantees cannot generally be obtained via VC-dimension bounds alone."
+}

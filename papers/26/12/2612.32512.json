@@ -1,0 +1,12 @@
+{
+    "title": "Interactive effects of seasonal-demand characteristics on manufacturing systems",
+    "abstract": "arXiv:2612.32512v1 Announce Type: new  Abstract: In this paper, we identify different characteristics of seasonal demands and analyze their impact on manufacturing systems. In particular, we consider a single-stage production facility that has flexibility to adjust its production rates or inventory target levels. Using Markov decision process formulation, we analyze a model that minimizes the total cost under infinite horizon discounted and average cost criteria. Through extensive numerical studies, we reveal several insights related to the individual and joint impact of seasonal demand characteristics that are of practical interests to manufacturers.",
+    "link": "https://arxiv.org/abs/2612.32512",
+    "context": "Title: Interactive effects of seasonal-demand characteristics on manufacturing systems\nAbstract: arXiv:2612.32512v1 Announce Type: new  Abstract: In this paper, we identify different characteristics of seasonal demands and analyze their impact on manufacturing systems. In particular, we consider a single-stage production facility that has flexibility to adjust its production rates or inventory target levels. Using Markov decision process formulation, we analyze a model that minimizes the total cost under infinite horizon discounted and average cost criteria. Through extensive numerical studies, we reveal several insights related to the individual and joint impact of seasonal demand characteristics that are of practical interests to manufacturers.",
+    "path": "papers/26/12/2612.32512.json",
+    "total_tokens": 776,
+    "translated_title": "季节性需求特征对制造系统的交互影响",
+    "translated_abstract": "本文识别了季节性需求的不同特征，并分析了它们对制造系统的影响。特别地，我们考虑了一个可以灵活调整生产率或库存目标水平的单阶段生产设施。通过马尔可夫决策过程建模，我们在无限期折扣成本和平均成本准则下分析了最小化总成本的模型。通过大量的数值研究，我们揭示了季节性需求特征的单独影响和联合影响方面的若干见解，这些见解对制造商具有实际意义。",
+    "tldr": "本文通过马尔可夫决策过程建模，系统分析了季节性需求的各种特征对制造系统成本的单独和联合影响，为制造商的生产率与库存目标调整提供了实用见解。",
+    "en_tdlr": "This paper uses a Markov decision process formulation to analyze the individual and joint effects of different seasonal demand characteristics on manufacturing system costs, providing practical insights for manufacturers on adjusting production rates and inventory targets."
+}

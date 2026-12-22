@@ -1,0 +1,12 @@
+{
+    "title": "Choosing the Right Evidence for Visual State Tracking",
+    "abstract": "arXiv:2612.31642v1 Announce Type: cross  Abstract: Visual state tracking requires models to follow objects and their changing attributes over time, a setting where open-weight vision-language models (VLMs) still struggle on the VSTAT benchmark. We study two approaches: (i) combining a VLM with segmentation-based tracking; and (ii) query-adaptive frame selection and counting by parts without external tools. Ablations confirm that frame selection and counting each matter.",
+    "link": "https://arxiv.org/abs/2612.31642",
+    "context": "Title: Choosing the Right Evidence for Visual State Tracking\nAbstract: arXiv:2612.31642v1 Announce Type: cross  Abstract: Visual state tracking requires models to follow objects and their changing attributes over time, a setting where open-weight vision-language models (VLMs) still struggle on the VSTAT benchmark. We study two approaches: (i) combining a VLM with segmentation-based tracking; and (ii) query-adaptive frame selection and counting by parts without external tools. Ablations confirm that frame selection and counting each matter.",
+    "path": "papers/26/12/2612.31642.json",
+    "total_tokens": 825,
+    "translated_title": "为视觉状态跟踪选择正确的证据",
+    "translated_abstract": "视觉状态跟踪要求模型能够跟随对象及其随时间变化的属性，在这一设置下，开放权重的视觉语言模型在 VSTAT 基准上仍然表现不佳。我们研究了两种方法：（i）将视觉语言模型与基于分割的跟踪相结合；（ii）在无需外部工具的情况下，采用查询自适应的帧选择和分部分计数。消融实验证实帧选择和分部分计数各自都很重要。",
+    "tldr": "针对视觉状态跟踪任务，本文研究了视觉语言模型结合分割跟踪，以及无需外部工具的查询自适应帧选择与分部分计数两种方法，消融实验证明帧选择和分部分计数均对提升开放权重视觉语言模型在 VSTAT 基准上的表现至关重要。",
+    "en_tdlr": "For visual state tracking, this paper studies two approaches—combining a VLM with segmentation-based tracking, and tool-free query-adaptive frame selection with counting by parts—and ablations confirm that both frame selection and counting each matter for improving open-weight VLMs on the VSTAT benchmark."
+}

@@ -1,0 +1,12 @@
+{
+    "title": "A Note on Robust Full-Surplus Extraction with Non-Expected-Utility Buyers",
+    "abstract": "arXiv:2612.32731v1 Announce Type: new  Abstract: We characterize robust full-surplus extraction from a non-expected-utility buyer using full-insurance mechanisms. The key property is first-order risk aversion near the outside option. Our result is robust to unknown risk and information preferences and extends to environments with context-dependent risk preferences. We also illustrate the possibility of full-surplus extraction under narrow bracketing.",
+    "link": "https://arxiv.org/abs/2612.32731",
+    "context": "Title: A Note on Robust Full-Surplus Extraction with Non-Expected-Utility Buyers\nAbstract: arXiv:2612.32731v1 Announce Type: new  Abstract: We characterize robust full-surplus extraction from a non-expected-utility buyer using full-insurance mechanisms. The key property is first-order risk aversion near the outside option. Our result is robust to unknown risk and information preferences and extends to environments with context-dependent risk preferences. We also illustrate the possibility of full-surplus extraction under narrow bracketing.",
+    "path": "papers/26/12/2612.32731.json",
+    "total_tokens": 852,
+    "translated_title": "关于与非期望效用买方进行稳健全额剩余提取的注记",
+    "translated_abstract": "我们刻画了使用全额保险机制从非期望效用买方那里稳健地提取全部剩余的条件。关键性质是买方在外部选项附近表现出的一阶风险厌恶。我们的结果对未知的风险偏好和信息偏好具有稳健性，并可扩展到具有情境依赖风险偏好的环境中。我们还说明了在窄框定（narrow bracketing）情况下实现全额剩余提取的可能性。",
+    "tldr": "该论文证明当非期望效用买方在外部选项附近具有一阶风险厌恶时，可通过全额保险机制稳健地提取全部剩余，且该结果对未知风险偏好及情境依赖偏好均成立。",
+    "en_tdlr": "This paper shows that robust full-surplus extraction from a non-expected-utility buyer is achievable via full-insurance mechanisms when the buyer exhibits first-order risk aversion near the outside option, with results robust to unknown and context-dependent risk preferences."
+}

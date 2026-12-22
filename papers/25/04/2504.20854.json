@@ -1,0 +1,12 @@
+{
+    "title": "Towards Easy and Realistic Network Infrastructure Testing for Large-scale Machine Learning",
+    "abstract": "arXiv:2504.20854v2 Announce Type: replace-cross  Abstract: This paper lays the foundation for Genie, a testing framework that captures the impact of real hardware network behavior on ML workload performance, without requiring expensive GPUs. Genie uses CPU-initiated traffic over a hardware testbed to emulate GPU to GPU communication, and adapts the ASTRA-sim simulator to model interaction between the network and the ML workload.",
+    "link": "https://arxiv.org/abs/2504.20854",
+    "context": "Title: Towards Easy and Realistic Network Infrastructure Testing for Large-scale Machine Learning\nAbstract: arXiv:2504.20854v2 Announce Type: replace-cross  Abstract: This paper lays the foundation for Genie, a testing framework that captures the impact of real hardware network behavior on ML workload performance, without requiring expensive GPUs. Genie uses CPU-initiated traffic over a hardware testbed to emulate GPU to GPU communication, and adapts the ASTRA-sim simulator to model interaction between the network and the ML workload.",
+    "path": "papers/25/04/2504.20854.json",
+    "total_tokens": 761,
+    "translated_title": "面向大规模机器学习的简易且真实的网络基础设施测试",
+    "translated_abstract": "本文为Genie测试框架奠定了基础，该框架能够在不需要昂贵GPU的情况下，捕捉真实硬件网络行为对机器学习工作负载性能的影响。Genie通过在硬件测试平台上使用CPU发起的流量来模拟GPU到GPU的通信，并对ASTRA-sim模拟器进行适配，以建模网络与机器学习工作负载之间的交互。",
+    "tldr": "Genie是一个无需昂贵GPU的网络测试框架，它利用CPU发起的流量在硬件测试平台上模拟GPU间通信，并结合适配后的ASTRA-sim模拟器，评估真实网络行为对大规模机器学习工作负载性能的影响。",
+    "en_tdlr": "Genie is a testing framework that emulates GPU-to-GPU communication using CPU-initiated traffic on a hardware testbed, integrated with an adapted ASTRA-sim simulator, to capture the impact of real network behavior on large-scale ML workload performance without requiring expensive GPUs."
+}

@@ -1,0 +1,12 @@
+{
+    "title": "ARBB: A Tool for Agentic Black-Box Testing of REST APIs with Metamorphic Oracles",
+    "abstract": "arXiv:2612.35107v1 Announce Type: cross  Abstract: ARBB (Agentic Rest Black Box) is an automated black-box testing tool for REST APIs. It derives tests from the OpenAPI specification and aims to maximize API operation coverage and fault detection. It employs LLM-based agents and reward-driven test generation to explore API behavior, while metamorphic relations are used to detect faults beyond HTTP server errors. Agent reasoning is performed asynchronously using a small, locally hosted language model, allowing test execution to proceed independently of model inference. ARBB received the Gold API Tester and Road Runner badges at the ICSE REST League 2027 competition.",
+    "link": "https://arxiv.org/abs/2612.35107",
+    "context": "Title: ARBB: A Tool for Agentic Black-Box Testing of REST APIs with Metamorphic Oracles\nAbstract: arXiv:2612.35107v1 Announce Type: cross  Abstract: ARBB (Agentic Rest Black Box) is an automated black-box testing tool for REST APIs. It derives tests from the OpenAPI specification and aims to maximize API operation coverage and fault detection. It employs LLM-based agents and reward-driven test generation to explore API behavior, while metamorphic relations are used to detect faults beyond HTTP server errors. Agent reasoning is performed asynchronously using a small, locally hosted language model, allowing test execution to proceed independently of model inference. ARBB received the Gold API Tester and Road Runner badges at the ICSE REST League 2027 competition.",
+    "path": "papers/26/12/2612.35107.json",
+    "total_tokens": 951,
+    "translated_title": "ARBB：一种结合蜕变式测试预言的REST API智能体黑盒测试工具",
+    "translated_abstract": "ARBB（Agentic Rest Black Box）是一种面向REST API的自动化黑盒测试工具。它从OpenAPI规范中派生测试用例，旨在最大化API操作覆盖率和故障检测能力。该工具采用基于大语言模型（LLM）的智能体和奖励驱动的测试生成方法来探索API行为，同时利用蜕变关系检测HTTP服务器错误之外的故障。智能体推理通过一个小型本地托管的语言模型异步执行，使测试执行能够独立于模型推理进行。ARBB在ICSE REST League 2027竞赛中获得了金级API测试者（Gold API Tester）和Road Runner徽章。",
+    "tldr": "ARBB结合基于LLM的智能体与蜕变关系预言，通过小型本地模型的异步推理实现高效自主的REST API黑盒测试，并在ICSE REST League 2027竞赛中获得金奖。",
+    "en_tdlr": "ARBB is an automated black-box testing tool that combines LLM-based agents with metamorphic oracles for REST APIs, leveraging asynchronous reasoning on a small local model to independently explore API behavior and detect faults."
+}

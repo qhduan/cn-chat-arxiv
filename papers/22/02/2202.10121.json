@@ -1,0 +1,12 @@
+{
+    "title": "A Dutch-Book Trap for Misspecification",
+    "abstract": "arXiv:2202.10121v4 Announce Type: replace  Abstract: We formulate Dutch-book arguments targeting misspecified Bayesian learners. In our model, an agent is offered bets while progressively learning about a fundamental state. We call \"deterministic\" a Dutch book where the agent accepts all bets but faces negative ex-post payoff in every state. A \"general\" Dutch book results in negative expected payoff in every state. We show that agents avoid deterministic Dutch books if and only if they follow Bayes' rule, regardless of misspecification. However, avoiding general Dutch books requires Bayesian updating with a lexicographic prior and the correct understanding of the data-generating process.",
+    "link": "https://arxiv.org/abs/2202.10121",
+    "context": "Title: A Dutch-Book Trap for Misspecification\nAbstract: arXiv:2202.10121v4 Announce Type: replace  Abstract: We formulate Dutch-book arguments targeting misspecified Bayesian learners. In our model, an agent is offered bets while progressively learning about a fundamental state. We call \"deterministic\" a Dutch book where the agent accepts all bets but faces negative ex-post payoff in every state. A \"general\" Dutch book results in negative expected payoff in every state. We show that agents avoid deterministic Dutch books if and only if they follow Bayes' rule, regardless of misspecification. However, avoiding general Dutch books requires Bayesian updating with a lexicographic prior and the correct understanding of the data-generating process.",
+    "path": "papers/22/02/2202.10121.json",
+    "total_tokens": 1025,
+    "translated_title": "错误设定下的荷兰赌陷阱",
+    "translated_abstract": "我们构建了针对错误设定的贝叶斯学习者的荷兰赌论证。在我们的模型中，智能体在逐步学习某一基本状态的过程中被提供各种赌注。我们将“确定性”荷兰赌定义为：智能体接受所有赌注，但在每种状态下事后收益均为负。“一般”荷兰赌则导致在每种状态下预期收益为负。我们证明，当且仅当智能体遵循贝叶斯法则时，才能避免确定性荷兰赌，且这一结论与模型设定是否错误无关。然而，要避免一般荷兰赌，则需要采用基于字典序先验的贝叶斯更新，并正确理解数据生成过程。",
+    "tldr": "本文证明错误设定的贝叶斯学习者只要遵循贝叶斯法则即可避免确定性荷兰赌，但要避免更一般化的荷兰赌，还需采用字典序先验并正确理解数据生成过程。",
+    "en_tdlr": "This paper shows that misspecified Bayesian learners can avoid deterministic Dutch books simply by following Bayes' rule, while avoiding general Dutch books additionally requires lexicographic priors and a correct understanding of the data-generating process."
+}

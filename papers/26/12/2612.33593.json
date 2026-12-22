@@ -1,0 +1,12 @@
+{
+    "title": "Stationary Process Scattering",
+    "abstract": "arXiv:2612.33593v1 Announce Type: cross  Abstract: Numerous constructions of scattering transforms, mathematical tools similar to convolutional neural networks, have been applied and studied for a wide range of data. However, in the case where the inputs are strictly stationary processes, scattering transforms which use wavelet-based convolutional filters have mainly been investigated. In this paper, we extend scattering transforms for strictly stationary processes to use more general kinds of filters and prove that these transforms exhibit properties similar to those in the deterministic case. In particular, we consider the case when time-frequency-based filters are used.",
+    "link": "https://arxiv.org/abs/2612.33593",
+    "context": "Title: Stationary Process Scattering\nAbstract: arXiv:2612.33593v1 Announce Type: cross  Abstract: Numerous constructions of scattering transforms, mathematical tools similar to convolutional neural networks, have been applied and studied for a wide range of data. However, in the case where the inputs are strictly stationary processes, scattering transforms which use wavelet-based convolutional filters have mainly been investigated. In this paper, we extend scattering transforms for strictly stationary processes to use more general kinds of filters and prove that these transforms exhibit properties similar to those in the deterministic case. In particular, we consider the case when time-frequency-based filters are used.",
+    "path": "papers/26/12/2612.33593.json",
+    "total_tokens": 778,
+    "translated_title": "平稳过程散射",
+    "translated_abstract": "散射变换是一种类似于卷积神经网络的数学工具，针对各种数据的众多散射变换构造已被应用和研究。然而，当输入为严平稳过程时，目前主要研究的是使用基于小波的卷积滤波器的散射变换。在本文中，我们将严平稳过程的散射变换扩展到使用更一般类型的滤波器，并证明这些变换表现出与确定性情形相似的性质。特别地，我们考虑了使用基于时频的滤波器的情形。",
+    "tldr": "本文将严平稳过程的散射变换从基于小波的滤波器扩展到更一般的滤波器（特别是基于时频的滤波器），并证明这些变换具有与确定性情形相似的性质。",
+    "en_tdlr": "This paper extends scattering transforms for strictly stationary processes beyond wavelet-based filters to more general filters, particularly time-frequency-based ones, and proves that these transforms exhibit properties similar to those in the deterministic case."
+}

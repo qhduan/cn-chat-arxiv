@@ -1,0 +1,12 @@
+{
+    "title": "A PDE approach for regret bounds under partial monitoring",
+    "abstract": "arXiv:2209.01256v2 Announce Type: replace-cross  Abstract: In this paper, we study a learning problem in which a forecaster only observes partial information. By properly rescaling the problem, we heuristically derive a limiting PDE on Wasserstein space which characterizes the asymptotic behavior of the regret of the forecaster. Using a verification type argument, we show that the problem of obtaining regret bounds and efficient algorithms can be tackled by finding appropriate smooth sub/supersolutions of this parabolic PDE.",
+    "link": "https://arxiv.org/abs/2209.01256",
+    "context": "Title: A PDE approach for regret bounds under partial monitoring\nAbstract: arXiv:2209.01256v2 Announce Type: replace-cross  Abstract: In this paper, we study a learning problem in which a forecaster only observes partial information. By properly rescaling the problem, we heuristically derive a limiting PDE on Wasserstein space which characterizes the asymptotic behavior of the regret of the forecaster. Using a verification type argument, we show that the problem of obtaining regret bounds and efficient algorithms can be tackled by finding appropriate smooth sub/supersolutions of this parabolic PDE.",
+    "path": "papers/22/09/2209.01256.json",
+    "total_tokens": 821,
+    "translated_title": "部分监测下遗憾边界的偏微分方程方法",
+    "translated_abstract": "在本文中，我们研究了一个预测者只能观察到部分信息的学习问题。通过适当地对问题进行重新缩放，我们启发式地推导出Wasserstein空间上的一个极限偏微分方程（PDE），该方程刻画了预测者遗憾的渐近行为。利用验证型的论证方法，我们表明，获取遗憾边界和设计高效算法的问题可以通过寻找该抛物型偏微分方程的适当光滑下解/上解来解决。",
+    "tldr": "本文通过推导Wasserstein空间上的极限偏微分方程来刻画部分监测学习问题中遗憾的渐近行为，并证明寻找该抛物型PDE的光滑下解/上解即可获得遗憾边界和高效算法。",
+    "en_tdlr": "This paper derives a limiting PDE on Wasserstein space characterizing the asymptotic regret behavior in partial monitoring, showing that smooth sub/supersolutions of this parabolic PDE yield regret bounds and efficient algorithms."
+}

@@ -1,0 +1,12 @@
+{
+    "title": "Structure-aware Compression Diffusion Models",
+    "abstract": "arXiv:2612.32987v1 Announce Type: new  Abstract: The conventional reverse diffusion process focuses on the log-likelihoods based denoising, which may neglect the intrinsic laws in the natural world. In this work, we propose the Structure-aware Compression Diffusion Models (SCDM), with a novel reverse diffusion process that enforces the lifting and compression operation towards learning the low-dimensional structures of the original data. Our SCDM outperforms the conventional diffusion models on both physical datasets and image datasets. Besides, the experiments demonstrate that the low-dimensional structures learned by SCDM align well with scientific theories in several physical data generation tasks.",
+    "link": "https://arxiv.org/abs/2612.32987",
+    "context": "Title: Structure-aware Compression Diffusion Models\nAbstract: arXiv:2612.32987v1 Announce Type: new  Abstract: The conventional reverse diffusion process focuses on the log-likelihoods based denoising, which may neglect the intrinsic laws in the natural world. In this work, we propose the Structure-aware Compression Diffusion Models (SCDM), with a novel reverse diffusion process that enforces the lifting and compression operation towards learning the low-dimensional structures of the original data. Our SCDM outperforms the conventional diffusion models on both physical datasets and image datasets. Besides, the experiments demonstrate that the low-dimensional structures learned by SCDM align well with scientific theories in several physical data generation tasks.",
+    "path": "papers/26/12/2612.32987.json",
+    "total_tokens": 911,
+    "translated_title": "结构感知压缩扩散模型",
+    "translated_abstract": "传统的反向扩散过程专注于基于对数似然的去噪，这可能忽略自然界中的内在规律。在这项工作中，我们提出了结构感知压缩扩散模型（SCDM），其采用一种新颖的反向扩散过程，通过强制执行提升和压缩操作来学习原始数据的低维结构。我们的SCDM在物理数据集和图像数据集上的表现均优于传统扩散模型。此外，实验表明，SCDM学习到的低维结构与若干物理数据生成任务中的科学理论高度吻合。",
+    "tldr": "本文提出结构感知压缩扩散模型（SCDM），通过在反向扩散过程中引入提升与压缩操作来学习数据的低维结构，在物理和图像数据集上优于传统扩散模型，且所学结构与科学理论高度吻合。",
+    "en_tdlr": "This paper proposes Structure-aware Compression Diffusion Models (SCDM), which incorporate lifting and compression operations into the reverse diffusion process to learn low-dimensional data structures, outperforming conventional diffusion models on physical and image datasets while aligning well with scientific theories."
+}

@@ -1,0 +1,12 @@
+{
+    "title": "Rows and Columns: Gibbard's Theorems on Restricted Domains",
+    "abstract": "arXiv:2612.31716v1 Announce Type: new  Abstract: A strict preference profile can be written as a zero-one matrix with individuals as rows and pairwise comparisons as columns. We use this representation to prove a unified generalization of Gibbard's (1973; 1977) voting theorems and show how their conclusions can diverge under natural restrictions on preferences.",
+    "link": "https://arxiv.org/abs/2612.31716",
+    "context": "Title: Rows and Columns: Gibbard's Theorems on Restricted Domains\nAbstract: arXiv:2612.31716v1 Announce Type: new  Abstract: A strict preference profile can be written as a zero-one matrix with individuals as rows and pairwise comparisons as columns. We use this representation to prove a unified generalization of Gibbard's (1973; 1977) voting theorems and show how their conclusions can diverge under natural restrictions on preferences.",
+    "path": "papers/26/12/2612.31716.json",
+    "total_tokens": 882,
+    "translated_title": "行与列：受限域上的吉伯德定理",
+    "translated_abstract": "一个严格偏好档案可以写成一个零一矩阵，其中个体作为行，两两比较作为列。我们利用这种表示方法证明了吉伯德（1973；1977）投票定理的一个统一推广，并展示了在偏好受到自然限制的情况下，这些定理的结论如何可能出现分歧。",
+    "tldr": "本文通过将严格偏好档案表示为以个体为行、两两比较为列的零一矩阵，统一推广了吉伯德的投票定理，并揭示在偏好受限域下这些定理的结论可能产生分歧。",
+    "en_tdlr": "This paper represents strict preference profiles as zero-one matrices with individuals as rows and pairwise comparisons as columns, proving a unified generalization of Gibbard's voting theorems and showing how their conclusions can diverge under natural restrictions on preferences."
+}
