@@ -1,0 +1,12 @@
+{
+    "title": "Stability in Matching with Negative Externalities via Leximin",
+    "abstract": "arXiv:2612.37235v1 Announce Type: new  Abstract: We establish the existence of a pairwise stable matching admitting no justified envy in two classes of many-to-one matching problems with negative externalities (peer effects). In these settings, the negative externalities arise from competition for scarce resources at an institution, and known approaches to establishing the existence of a pairwise stable matching are not applicable. Instead, for our proofs we adapt a leximin technique from the literature on congestion games. Beyond existence, this approach also yields an automatic proof that in one of our settings, a stable matching can be reached from any matching by a sequence of blocks.",
+    "link": "https://arxiv.org/abs/2612.37235",
+    "context": "Title: Stability in Matching with Negative Externalities via Leximin\nAbstract: arXiv:2612.37235v1 Announce Type: new  Abstract: We establish the existence of a pairwise stable matching admitting no justified envy in two classes of many-to-one matching problems with negative externalities (peer effects). In these settings, the negative externalities arise from competition for scarce resources at an institution, and known approaches to establishing the existence of a pairwise stable matching are not applicable. Instead, for our proofs we adapt a leximin technique from the literature on congestion games. Beyond existence, this approach also yields an automatic proof that in one of our settings, a stable matching can be reached from any matching by a sequence of blocks.",
+    "path": "papers/26/12/2612.37235.json",
+    "total_tokens": 896,
+    "translated_title": "基于Leximin方法的负外部性匹配稳定性研究",
+    "translated_abstract": "我们在两类具有负外部性（同伴效应）的多对一匹配问题中，证明了不存在正当嫉妒的成对稳定匹配的存在性。在这些设定下，负外部性源于机构内对稀缺资源的竞争，而已有的证明成对稳定匹配存在性的方法在此并不适用。因此，我们在证明中借鉴了拥塞博弈文献中的leximin技术。除存在性结论外，该方法还自动地给出了如下证明：在其中一类设定下，从任意匹配出发，通过一系列阻断操作均可达到稳定匹配。",
+    "tldr": "该论文在两类存在负外部性的多对一匹配问题中，借助拥塞博弈中的leximin技术，证明了无正当嫉妒的成对稳定匹配的存在性，并证明可通过一系列阻断操作达到稳定匹配。",
+    "en_tdlr": "This paper establishes the existence of pairwise stable matchings without justified envy in two classes of many-to-one matching problems with negative externalities, by adapting a leximin technique from congestion games, and shows stability is reachable through a sequence of blocking steps."
+}

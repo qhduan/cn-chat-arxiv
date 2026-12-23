@@ -1,0 +1,13 @@
+{
+    "title": "Scandalous: Characterizing Knowing Error in Football Decisions",
+    "abstract": "arXiv:2612.37045v1 Announce Type: cross  Abstract: Scandalous characterizes the probability that an incorrect officiating action was taken with knowledge of the required correct action. With mistake probability $e>0$ and a same-scope actual-knowledge floor $\\kappa$, the sharp lower bound on knowledge conditional on mistake is $\\max\\{0,1-(1-\\kappa)/e\\}$. Our Scandalous Certification Theorem composes valid verdict, reference-reliability and knowledge guarantees without assuming independence between their validity events. A worked Arsenal--Manchester City case gives an exact conditional incident-score interval of $[82.70,92.70]$ under declared reviewer, phase and knowledge assumptions, and a separately reported public-evidence index. A three-season benchmark links all 1,140 Premier League fixtures to 159 public decision questions, 290 audience polls and 18 detailed cases with 42 attributed person--target records. The focal incident shares the highest strict commentary index with seven his",
+    "link": "https://arxiv.org/abs/2612.37045",
+    "context": "Title: Scandalous: Characterizing Knowing Error in Football Decisions\nAbstract: arXiv:2612.37045v1 Announce Type: cross  Abstract: Scandalous characterizes the probability that an incorrect officiating action was taken with knowledge of the required correct action. With mistake probability $e>0$ and a same-scope actual-knowledge floor $\\kappa$, the sharp lower bound on knowledge conditional on mistake is $\\max\\{0,1-(1-\\kappa)/e\\}$. Our Scandalous Certification Theorem composes valid verdict, reference-reliability and knowledge guarantees without assuming independence between their validity events. A worked Arsenal--Manchester City case gives an exact conditional incident-score interval of $[82.70,92.70]$ under declared reviewer, phase and knowledge assumptions, and a separately reported public-evidence index. A three-season benchmark links all 1,140 Premier League fixtures to 159 public decision questions, 290 audience polls and 18 detailed cases with 42 attributed person--target records. The focal incident shares the highest strict commentary index with seven his",
+    "path": "papers/26/12/2612.37045.json",
+    "total_tokens": 1550,
+    "translated_title": "丑闻：刻画足球判罚决策中的明知性错误",
+    "pending": [
+        "translated_abstract",
+        "tldr"
+    ]
+}

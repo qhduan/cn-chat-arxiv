@@ -1,0 +1,12 @@
+{
+    "title": "Mechanism design with a status quo game",
+    "abstract": "arXiv:2612.36886v1 Announce Type: new  Abstract: I study a mechanism design problem in which a rejection of the principal's offer leads to a status quo game whose payoffs depend on the beliefs about the agent's type. The principal evaluates a mechanism by the worst equilibrium of the induced accept--reject game and there is no revelation principle. Nevertheless, I show that often her problem reduces to a maximization over incentive compatible allocations subject to a new individual rationality constraint, which depends on the status quo payoffs at all beliefs. The reduction holds if, for example, the status quo game is played with a delay and the principal can offer its allocations without the delay.",
+    "link": "https://arxiv.org/abs/2612.36886",
+    "context": "Title: Mechanism design with a status quo game\nAbstract: arXiv:2612.36886v1 Announce Type: new  Abstract: I study a mechanism design problem in which a rejection of the principal's offer leads to a status quo game whose payoffs depend on the beliefs about the agent's type. The principal evaluates a mechanism by the worst equilibrium of the induced accept--reject game and there is no revelation principle. Nevertheless, I show that often her problem reduces to a maximization over incentive compatible allocations subject to a new individual rationality constraint, which depends on the status quo payoffs at all beliefs. The reduction holds if, for example, the status quo game is played with a delay and the principal can offer its allocations without the delay.",
+    "path": "papers/26/12/2612.36886.json",
+    "total_tokens": 989,
+    "translated_title": "带有现状博弈的机制设计",
+    "translated_abstract": "我研究了一类机制设计问题，其中代理人对委托人提议的拒绝会导致一个现状博弈，该博弈的收益取决于关于代理人类型的信念。委托人通过诱导出的接受-拒绝博弈的最差均衡来评估机制，且在此设定下显示原理不再成立。尽管如此，我证明委托人的问题通常可以简化为在满足一个新型个人理性约束的条件下、对激励相容配置进行最大化的问题，该约束依赖于所有信念下的现状收益。例如，当现状博弈存在延迟进行、而委托人可以无延迟地提供其配置时，该简化成立。",
+    "tldr": "本文研究代理人拒绝提议后进入现状博弈的机制设计问题，证明尽管显示原理失效，委托人的问题通常仍可简化为在新型个人理性约束下对激励相容配置的最大化问题。",
+    "en_tdlr": "This paper studies mechanism design where rejection of the offer leads to a status quo game, showing that despite the failure of the revelation principle, the principal's problem often reduces to maximizing over incentive-compatible allocations subject to a new individual rationality constraint."
+}

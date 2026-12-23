@@ -1,0 +1,12 @@
+{
+    "title": "When Does Physical Information Help Learning? Minimax Rates for Regression under an Approximate Physical Law",
+    "abstract": "arXiv:2612.37278v1 Announce Type: cross  Abstract: We consider the problem of estimating a regression function from the observations contaminated by random noise when the function satisfies a known linear physical law only approximately. Our estimator is based on physics-informed kernel ridge regression (PI-KRR), where the squared residual of the law is added to the objective of kernel ridge regression. We derive non-asymptotic upper bounds for the expected squared prediction error of this estimator. When the kernel and the physical operator share an eigenbasis with paired polynomial spectra, matching lower bounds show that suitably tuned PI-KRR attains the minimax rate.",
+    "link": "https://arxiv.org/abs/2612.37278",
+    "context": "Title: When Does Physical Information Help Learning? Minimax Rates for Regression under an Approximate Physical Law\nAbstract: arXiv:2612.37278v1 Announce Type: cross  Abstract: We consider the problem of estimating a regression function from the observations contaminated by random noise when the function satisfies a known linear physical law only approximately. Our estimator is based on physics-informed kernel ridge regression (PI-KRR), where the squared residual of the law is added to the objective of kernel ridge regression. We derive non-asymptotic upper bounds for the expected squared prediction error of this estimator. When the kernel and the physical operator share an eigenbasis with paired polynomial spectra, matching lower bounds show that suitably tuned PI-KRR attains the minimax rate.",
+    "path": "papers/26/12/2612.37278.json",
+    "total_tokens": 972,
+    "translated_title": "物理信息何时有助于学习？近似物理定律下回归的极小极大速率",
+    "translated_abstract": "我们研究在函数仅近似满足已知线性物理定律的情况下，如何从被随机噪声污染的观测数据中估计回归函数的问题。我们的估计器基于物理信息核岭回归（PI-KRR），即将物理定律的残差平方项加入到核岭回归的目标函数中。我们推导了该估计器期望平方预测误差的非渐近上界。当核函数与物理算子共享具有配对多项式谱的特征基时，相匹配的下界表明经过适当调参的PI-KRR能够达到极小极大速率。",
+    "tldr": "本文提出物理信息核岭回归（PI-KRR）方法，并证明当核函数与物理算子共享配对多项式谱的特征基时，适当调参的PI-KRR在近似物理定律约束下的回归问题中可达到极小极大最优速率。",
+    "en_tdlr": "This paper proposes physics-informed kernel ridge regression (PI-KRR) and proves that, when the kernel and the physical operator share an eigenbasis with paired polynomial spectra, suitably tuned PI-KRR attains the minimax optimal rate for regression under an approximate physical law."
+}

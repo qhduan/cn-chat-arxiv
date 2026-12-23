@@ -1,0 +1,11 @@
+{
+    "title": "Rethinking World Models: Turning Intermediate Results into Premises",
+    "abstract": "arXiv:2612.35533v1 Announce Type: new  Abstract: We ask how a neural network should organize its computation, and use this question to examine the design of world models. We propose an ideal state machine that can discover and evaluate intermediate propositions or representations on its own. We then train a neural network to approximate this machine directly. With about one tenth as many parameters as LeWM (1.8M versus 18M) and just one epoch of training, our model improves mean success on the generalization sets of four visual control tasks by 16.25 percentage points. Fitting the state machine to LeWM's representations also substantially improves planning on Push-T. Experiments that intervene on the intermediate propositions show that the machine makes use of what it generates.",
+    "link": "https://arxiv.org/abs/2612.35533",
+    "context": "Title: Rethinking World Models: Turning Intermediate Results into Premises\nAbstract: arXiv:2612.35533v1 Announce Type: new  Abstract: We ask how a neural network should organize its computation, and use this question to examine the design of world models. We propose an ideal state machine that can discover and evaluate intermediate propositions or representations on its own. We then train a neural network to approximate this machine directly. With about one tenth as many parameters as LeWM (1.8M versus 18M) and just one epoch of training, our model improves mean success on the generalization sets of four visual control tasks by 16.25 percentage points. Fitting the state machine to LeWM's representations also substantially improves planning on Push-T. Experiments that intervene on the intermediate propositions show that the machine makes use of what it generates.",
+    "path": "papers/26/12/2612.35533.json",
+    "total_tokens": 1037,
+    "translated_title": "重新思考世界模型：将中间结果转化为前提",
+    "translated_abstract": "我们探究神经网络应如何组织其计算，并借助这一问题来审视世界模型的设计。我们提出了一种理想的状态机，它能够自主发现并评估中间命题或表示。随后，我们训练一个神经网络来直接近似该状态机。该模型的参数量约为LeWM的十分之一（180万对1800万），且仅需一个训练周期，就能在四个视觉控制任务的泛化集合上将平均成功率提升16.25个百分点。将状态机拟合到LeWM的表示上，也显著改善了Push-T任务上的规划性能。对中间命题进行干预的实验表明，该状态机确实利用了它所自主生成的内容。",
+    "tldr": "该论文提出一种理想状态机范式，让神经网络自主发现并评估中间命题作为计算前提，以LeWM十分之一的参数量和仅一个训练周期，在四个视觉控制任务的泛化集上将平均成功率提升16.25个百分点。"
+}

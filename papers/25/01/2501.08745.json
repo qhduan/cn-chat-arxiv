@@ -1,0 +1,12 @@
+{
+    "title": "Is magnitude 'generically continuous' for finite metric spaces?",
+    "abstract": "arXiv:2501.08745v3 Announce Type: replace-cross  Abstract: Magnitude is a real-valued invariant of metric spaces which, in the finite setting, can be understood as recording the 'effective number of points' in a space as the scale of the metric varies. Motivated by applications in topological data analysis, this paper investigates the stability of magnitude: its continuity properties with respect to the Gromov-Hausdorff topology. We show that magnitude is nowhere continuous on the Gromov-Hausdorff space of finite metric spaces. Yet, we find evidence to suggest that it may be 'generically continuous', in the sense that generic Gromov-Hausdorff limits are preserved by magnitude. We make the case that, in fact, 'generic stability' is what matters for applicability.",
+    "link": "https://arxiv.org/abs/2501.08745",
+    "context": "Title: Is magnitude 'generically continuous' for finite metric spaces?\nAbstract: arXiv:2501.08745v3 Announce Type: replace-cross  Abstract: Magnitude is a real-valued invariant of metric spaces which, in the finite setting, can be understood as recording the 'effective number of points' in a space as the scale of the metric varies. Motivated by applications in topological data analysis, this paper investigates the stability of magnitude: its continuity properties with respect to the Gromov-Hausdorff topology. We show that magnitude is nowhere continuous on the Gromov-Hausdorff space of finite metric spaces. Yet, we find evidence to suggest that it may be 'generically continuous', in the sense that generic Gromov-Hausdorff limits are preserved by magnitude. We make the case that, in fact, 'generic stability' is what matters for applicability.",
+    "path": "papers/25/01/2501.08745.json",
+    "total_tokens": 1139,
+    "translated_title": "有限度量空间上的幅度是否是“泛型连续的”？",
+    "translated_abstract": "幅度是度量空间的一个实值不变量，在有限情形下，它可以被理解为记录当度量尺度变化时空间中“有效点的数量”。受拓扑数据分析中应用的启发，本文研究了幅度的稳定性，即其关于Gromov-Hausdorff拓扑的连续性质。我们证明了幅度在有限度量空间的Gromov-Hausdorff空间上处处不连续。然而，我们找到了证据表明幅度可能是“泛型连续的”，也就是说，泛型Gromov-Hausdorff极限会被幅度所保持。我们进一步论证，事实上，“泛型稳定性”才是决定其实际适用性的关键所在。",
+    "tldr": "本文证明了有限度量空间的幅度在Gromov-Hausdorff空间上处处不连续，但提供了其可能是“泛型连续的”证据，并论证了泛型稳定性才是拓扑数据分析应用中真正重要的性质。",
+    "en_tdlr": "This paper proves that magnitude is nowhere continuous on the Gromov-Hausdorff space of finite metric spaces, yet provides evidence that it may be 'generically continuous' and argues that generic stability is what matters for practical applications."
+}

@@ -1,0 +1,12 @@
+{
+    "title": "Hypothetical Expected Utility",
+    "abstract": "arXiv:2106.15979v3 Announce Type: replace-cross  Abstract: I provide a concrete definition of a decision maker's (DM's) hypothetical reasoning as her distortion of events in a(n objective) state-space. By leveraging the connection between hypothetical reasoning and the perception of implication, I show errors in reasoning are fully identified by observable behavior. I investigate the implications of faulty hypothetical reasoning in a generalization of subjective expected utility, wherein the DM acts in accordance with her distorted state-space. This model provides a unified, testable explanation for many empirical deviations from rational behavior and yields a methodology to identify flawed hypothetical reasoning from standard economic data.",
+    "link": "https://arxiv.org/abs/2106.15979",
+    "context": "Title: Hypothetical Expected Utility\nAbstract: arXiv:2106.15979v3 Announce Type: replace-cross  Abstract: I provide a concrete definition of a decision maker's (DM's) hypothetical reasoning as her distortion of events in a(n objective) state-space. By leveraging the connection between hypothetical reasoning and the perception of implication, I show errors in reasoning are fully identified by observable behavior. I investigate the implications of faulty hypothetical reasoning in a generalization of subjective expected utility, wherein the DM acts in accordance with her distorted state-space. This model provides a unified, testable explanation for many empirical deviations from rational behavior and yields a methodology to identify flawed hypothetical reasoning from standard economic data.",
+    "path": "papers/21/06/2106.15979.json",
+    "total_tokens": 931,
+    "translated_title": "假设期望效用",
+    "translated_abstract": "我为决策者（DM）的假设推理提供了一个具体定义，即她将假设推理视为对（客观）状态空间中事件的一种扭曲。通过利用假设推理与蕴含感知之间的联系，我证明了推理错误可以完全通过可观察的行为来识别。我在主观期望效用理论的推广框架中研究了有缺陷的假设推理所产生的影响，在该框架中，决策者依据其被扭曲的状态空间进行决策。该模型为许多偏离理性行为的实证现象提供了统一的、可检验的解释，并提出了一种从标准经济数据中识别有缺陷假设推理的方法论。",
+    "tldr": "该论文提出“假设期望效用”模型，将决策者的假设推理定义为对客观状态空间中事件的扭曲，证明推理错误可完全由可观察行为识别，从而为非理性行为提供了统一且可检验的解释，并能从标准经济数据中识别有缺陷的假设推理。",
+    "en_tdlr": "This paper proposes a \"Hypothetical Expected Utility\" model that defines a decision maker's hypothetical reasoning as her distortion of events in an objective state-space, showing that reasoning errors are fully identifiable from observable behavior and providing a unified, testable explanation for empirical deviations from rational behavior."
+}
