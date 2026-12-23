@@ -4,10 +4,9 @@
     "link": "https://arxiv.org/abs/2612.37045",
     "context": "Title: Scandalous: Characterizing Knowing Error in Football Decisions\nAbstract: arXiv:2612.37045v1 Announce Type: cross  Abstract: Scandalous characterizes the probability that an incorrect officiating action was taken with knowledge of the required correct action. With mistake probability $e>0$ and a same-scope actual-knowledge floor $\\kappa$, the sharp lower bound on knowledge conditional on mistake is $\\max\\{0,1-(1-\\kappa)/e\\}$. Our Scandalous Certification Theorem composes valid verdict, reference-reliability and knowledge guarantees without assuming independence between their validity events. A worked Arsenal--Manchester City case gives an exact conditional incident-score interval of $[82.70,92.70]$ under declared reviewer, phase and knowledge assumptions, and a separately reported public-evidence index. A three-season benchmark links all 1,140 Premier League fixtures to 159 public decision questions, 290 audience polls and 18 detailed cases with 42 attributed person--target records. The focal incident shares the highest strict commentary index with seven his",
     "path": "papers/26/12/2612.37045.json",
-    "total_tokens": 1550,
-    "translated_title": "丑闻：刻画足球判罚决策中的明知性错误",
-    "pending": [
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1547,
+    "translated_title": "Scandalous：刻画足球判罚决策中的“明知故犯”错误",
+    "translated_abstract": "Scandalous 刻画了错误的裁判判罚行为是在“明知所需正确行动”的情况下发生的概率。在错误概率 $e>0$ 与同范围实际知情下限 $\\kappa$ 给定的条件下，错误发生时知情概率的精确下界为 $\\max\\{0,1-(1-\\kappa)/e\\}$。我们的 Scandalous 认证定理在有效裁决、参照可靠性与知情保证之间进行组合，且无需假设其有效性事件相互独立。以阿森纳—曼城案例为例，在声明的审阅者、阶段与知情假设下，得到了精确的条件事件得分区间 $[82.70,92.70]$，并单独报告了公共证据指数。三个赛季的基准研究将全部 1,140 场英超比赛与 159 个公开判罚问题、290 项观众投票以及 18 个包含 42 条归因人物—对象记录的详细案例关联起来。焦点事件与七个其他案例共享最高的严格评论指数……",
+    "tldr": "该论文提出\"Scandalous\"框架，通过精确下界 $\\max\\{0,1-(1-\\kappa)/e\\}$ 和无需独立性假设的认证定理来量化足球判罚中“明知故犯”错误的概率，并以涵盖三个赛季全部英超比赛的基准数据集进行验证。",
+    "en_tdlr": "The paper introduces \"Scandalous,\" a framework that quantifies the probability that a wrong football officiating decision was knowingly incorrect, deriving a sharp lower bound and an independence-free certification theorem, validated on a three-season benchmark covering all Premier League fixtures."
 }
