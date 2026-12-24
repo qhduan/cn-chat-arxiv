@@ -1,0 +1,12 @@
+{
+    "title": "Vivid Memories: Fine-Grained Trajectory Memory For On-Policy Agent Self-Distillation",
+    "abstract": "arXiv:2612.38171v1 Announce Type: new  Abstract: An agent can make a mistake and repair it in the same rollout, yet a shared rollout advantage gives both actions identical credit. Compressing the rollout into a skill can also obscure the circumstances that distinguish the two decisions. We introduce VIVID, which preserves the agent's own trajectories and uses individual turns twice during training. Before acting, the agent retrieves examples from successful and failed attempts in similar states. After each rollout, an offline judge labels the turns to scale their group-relative advantages without reversing their signs. At evaluation, the trained policy acts without retrieval or a judge.",
+    "link": "https://arxiv.org/abs/2612.38171",
+    "context": "Title: Vivid Memories: Fine-Grained Trajectory Memory For On-Policy Agent Self-Distillation\nAbstract: arXiv:2612.38171v1 Announce Type: new  Abstract: An agent can make a mistake and repair it in the same rollout, yet a shared rollout advantage gives both actions identical credit. Compressing the rollout into a skill can also obscure the circumstances that distinguish the two decisions. We introduce VIVID, which preserves the agent's own trajectories and uses individual turns twice during training. Before acting, the agent retrieves examples from successful and failed attempts in similar states. After each rollout, an offline judge labels the turns to scale their group-relative advantages without reversing their signs. At evaluation, the trained policy acts without retrieval or a judge.",
+    "path": "papers/26/12/2612.38171.json",
+    "total_tokens": 1065,
+    "translated_title": "生动记忆：面向在策略智能体自蒸馏的细粒度轨迹记忆",
+    "translated_abstract": "智能体可能在同一次滚动执行中犯错后又将其修正，然而共享的滚动执行优势会给这两个动作相同的信用。将滚动执行压缩为技能也可能掩盖区分这两个决策的具体情境。我们提出VIVID，它保留智能体自身的轨迹，并在训练过程中对单个回合进行两次使用。在行动之前，智能体从相似状态下成功和失败的尝试中检索示例。每次滚动执行之后，一个离线判官会对各个回合进行标注，以缩放它们的组相对优势而不改变其符号。在评估时，训练好的策略无需检索或判官即可行动。",
+    "tldr": "提出VIVID方法，通过保留智能体自身轨迹并两次利用单个回合——行动前检索相似状态下的成败示例、行动后用离线判官在不反转符号的情况下缩放回合级组相对优势——实现细粒度轨迹记忆以改进在策略智能体自蒸馏，且评估时无需检索或判官。",
+    "en_tdlr": "VIVID enables fine-grained trajectory memory for on-policy agent self-distillation by preserving the agent's own trajectories and using each turn twice—retrieving success/failure examples from similar states before acting and scaling turn-level group-relative advantages via an offline judge after rollouts—without needing retrieval or a judge at evaluation time."
+}

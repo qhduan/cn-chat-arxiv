@@ -1,0 +1,12 @@
+{
+    "title": "Learning Random Diffeomorphisms and Stochastic Flow of Diffeomorphisms on Compact Manifolds",
+    "abstract": "arXiv:2612.39319v1 Announce Type: cross  Abstract: Stochastic flow of diffeomorphisms and random diffeomorphisms appear in generative models and image analysism, and learning them might be of significant importance. In this article we show how to learn stochastic flow of diffeomorphisms on connected paracompact $C^\\infty$ manifold constructively. Furthermore, if the manifold is compact, we show one can theoretically learn any random diffeomorphisms in the identity component of the Compact Smooth Manifold.",
+    "link": "https://arxiv.org/abs/2612.39319",
+    "context": "Title: Learning Random Diffeomorphisms and Stochastic Flow of Diffeomorphisms on Compact Manifolds\nAbstract: arXiv:2612.39319v1 Announce Type: cross  Abstract: Stochastic flow of diffeomorphisms and random diffeomorphisms appear in generative models and image analysism, and learning them might be of significant importance. In this article we show how to learn stochastic flow of diffeomorphisms on connected paracompact $C^\\infty$ manifold constructively. Furthermore, if the manifold is compact, we show one can theoretically learn any random diffeomorphisms in the identity component of the Compact Smooth Manifold.",
+    "path": "papers/26/12/2612.39319.json",
+    "total_tokens": 850,
+    "translated_title": "紧流形上随机微分同胚与微分同胚随机流的学习",
+    "translated_abstract": "微分同胚随机流和随机微分同胚出现在生成模型和图像分析中，学习它们可能具有重要意义。在本文中，我们展示了如何在连通仿紧 $C^\\infty$ 光滑流形上构造性地学习微分同胚随机流。此外，如果该流形是紧的，我们证明理论上可以学习紧光滑流形单位连通分支中的任何随机微分同胚。",
+    "tldr": "本文提出了在连通仿紧光滑流形上构造性地学习微分同胚随机流的方法，并证明了对于紧流形，理论上可以学习其单位连通分支中的任意随机微分同胚。",
+    "en_tdlr": "This paper constructively learns stochastic flows of diffeomorphisms on connected paracompact smooth manifolds and proves that, for compact manifolds, any random diffeomorphism in the identity component of the compact smooth manifold can theoretically be learned."
+}

@@ -1,0 +1,12 @@
+{
+    "title": "Machine learning holomorphic modular forms via eta products",
+    "abstract": "arXiv:2612.39526v1 Announce Type: cross  Abstract: We address the question of whether machines can learn to reconstruct holomorphic modular forms from a finite set of sequential Fourier coefficients. Under the assumption of modularity, we show that a transformer architecture that we trained on a suitable dataset can reliably reproduce and predict eta products and sums of eta products. We discuss applications and extensions of our methods. We also provide explanations of classical arguments and algorithms for how one can do this exactly in simple cases, although the applicability of this method is soon overtaken by ML methods.",
+    "link": "https://arxiv.org/abs/2612.39526",
+    "context": "Title: Machine learning holomorphic modular forms via eta products\nAbstract: arXiv:2612.39526v1 Announce Type: cross  Abstract: We address the question of whether machines can learn to reconstruct holomorphic modular forms from a finite set of sequential Fourier coefficients. Under the assumption of modularity, we show that a transformer architecture that we trained on a suitable dataset can reliably reproduce and predict eta products and sums of eta products. We discuss applications and extensions of our methods. We also provide explanations of classical arguments and algorithms for how one can do this exactly in simple cases, although the applicability of this method is soon overtaken by ML methods.",
+    "path": "papers/26/12/2612.39526.json",
+    "total_tokens": 808,
+    "translated_title": "通过eta乘积机器学习全纯模形式",
+    "translated_abstract": "我们研究了机器能否从有限的顺序傅里叶系数集合中学习重构全纯模形式这一问题。在模性假设下，我们展示了在合适的数据集上训练的Transformer架构能够可靠地再现和预测eta乘积以及eta乘积之和。我们讨论了这些方法的应用与扩展。我们还解释了经典的论证与算法，说明在简单情形下如何精确实现这一点，尽管这种方法的适用范围很快就会被机器学习方法所超越。",
+    "tldr": "本文证明在模性假设下，经适当数据集训练的Transformer模型能够从有限的傅里叶系数中可靠地重构并预测全纯模形式的eta乘积及其和。",
+    "en_tdlr": "Under modularity assumptions, a properly trained transformer model can reliably reconstruct and predict eta products and sums of eta products of holomorphic modular forms from a finite set of Fourier coefficients."
+}

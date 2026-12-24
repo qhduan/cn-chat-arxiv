@@ -1,0 +1,12 @@
+{
+    "title": "Causal Hypergraph Memory for Self-Evolving Multimodal Multilingual Agentic RAG",
+    "abstract": "arXiv:2612.39079v1 Announce Type: cross  Abstract: Multimodal multilingual Retrieval-Augmented Generation (MMRAG) seeks to retrieve relevant information across diverse modalities and languages. Most existing approaches rely on pairwise similarity and static memories, limiting their ability to capture higher-order relationships and adapt to evolving knowledge, especially for low-resource languages. To address these issues, we propose RMMMCHM, a causal hypergraph memory framework for self-evolving multimodal MMRAG. RM$^3$CHM captures higher-order relationships across entities, modalities, and languages. Experimental evaluation shows that RMMMCHM improves retrieval and generation performance compared to state-of-the-art baselines.",
+    "link": "https://arxiv.org/abs/2612.39079",
+    "context": "Title: Causal Hypergraph Memory for Self-Evolving Multimodal Multilingual Agentic RAG\nAbstract: arXiv:2612.39079v1 Announce Type: cross  Abstract: Multimodal multilingual Retrieval-Augmented Generation (MMRAG) seeks to retrieve relevant information across diverse modalities and languages. Most existing approaches rely on pairwise similarity and static memories, limiting their ability to capture higher-order relationships and adapt to evolving knowledge, especially for low-resource languages. To address these issues, we propose RMMMCHM, a causal hypergraph memory framework for self-evolving multimodal MMRAG. RM$^3$CHM captures higher-order relationships across entities, modalities, and languages. Experimental evaluation shows that RMMMCHM improves retrieval and generation performance compared to state-of-the-art baselines.",
+    "path": "papers/26/12/2612.39079.json",
+    "total_tokens": 1085,
+    "translated_title": "面向自进化多模态多语言智能体RAG的因果超图记忆",
+    "translated_abstract": "多模态多语言检索增强生成（MMRAG）旨在跨多种模态和语言检索相关信息。现有的大多数方法依赖于成对相似度和静态记忆，这限制了它们捕获高阶关系以及适应不断演化的知识的能力，尤其是在低资源语言场景下。为了解决这些问题，我们提出了RMMMCHM，这是一个面向自进化多模态MMRAG的因果超图记忆框架。RM$^3$CHM能够捕获实体、模态和语言之间的高阶关系。实验评估表明，与最先进的基线方法相比，RMMMCHM提升了检索和生成性能。",
+    "tldr": "提出了因果超图记忆框架RMMMCHM，通过捕获实体、模态和语言之间的高阶关系并实现自进化记忆，显著提升了多模态多语言RAG的检索与生成性能，尤其有利于低资源语言。",
+    "en_tdlr": "We propose RMMMCHM, a causal hypergraph memory framework that captures higher-order relationships across entities, modalities, and languages with self-evolving memory, improving retrieval and generation performance for multimodal multilingual agentic RAG."
+}

@@ -1,0 +1,12 @@
+{
+    "title": "Subjective Team Evaluation with Expectations-Based Loss-Averse Agents",
+    "abstract": "arXiv:2612.38383v1 Announce Type: new  Abstract: Subjective team performance evaluation favors tournaments because the principal can reward one agent with funds that would otherwise be burned when the other performs poorly. I show how expectations-based loss aversion changes this trade-off. When agents' reference distributions adjust to effort, a risky payment after a low evaluation can be worse than nothing and thus deter shirking. The other agent then plays two roles. When he also fails, funds otherwise burned can finance this payment, and his signal is the randomization device that makes it risky. Relative, joint, and independent evaluation can each be optimal, even when agents produce independently.",
+    "link": "https://arxiv.org/abs/2612.38383",
+    "context": "Title: Subjective Team Evaluation with Expectations-Based Loss-Averse Agents\nAbstract: arXiv:2612.38383v1 Announce Type: new  Abstract: Subjective team performance evaluation favors tournaments because the principal can reward one agent with funds that would otherwise be burned when the other performs poorly. I show how expectations-based loss aversion changes this trade-off. When agents' reference distributions adjust to effort, a risky payment after a low evaluation can be worse than nothing and thus deter shirking. The other agent then plays two roles. When he also fails, funds otherwise burned can finance this payment, and his signal is the randomization device that makes it risky. Relative, joint, and independent evaluation can each be optimal, even when agents produce independently.",
+    "path": "papers/26/12/2612.38383.json",
+    "total_tokens": 947,
+    "translated_title": "具有基于期望的损失厌恶代理的主观团队评估",
+    "translated_abstract": "主观团队绩效评估倾向于锦标赛机制，因为委托人可以用其中一个代理人表现不佳时本会被浪费掉的资金来奖励另一个代理人。我展示了基于期望的损失厌恶如何改变这一权衡。当代理人的参考分布随努力程度调整时，低评估后的风险性支付可能比没有任何支付更糟，从而能够阻止偷懒行为。此时另一个代理人扮演了两种角色：当他也失败时，原本会被浪费的资金可以用来资助这笔支付，而他的信号则是使该支付具有风险性的随机化装置。因此，即使代理人是独立进行生产的，相对评估、联合评估和独立评估都可能各自成为最优选择。",
+    "tldr": "基于期望的损失厌恶使低评估后的风险性支付能够阻止团队代理人偷懒，从而即使代理人间相互独立生产，相对、联合和独立评估都可能成为最优的主观团队评估方式。",
+    "en_tdlr": "Expectations-based loss aversion makes risky payments after low evaluations deter shirking in subjective team evaluation, so that relative, joint, and independent evaluation can each be optimal even when agents produce independently."
+}

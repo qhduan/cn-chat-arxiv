@@ -1,0 +1,12 @@
+{
+    "title": "Badgers: Generating Bad Data from Causal Graphs to Test Data-Driven Software",
+    "abstract": "arXiv:2612.38777v1 Announce Type: cross  Abstract: Data quality deficits can cause unexpected failures in data-driven software. Existing injection methods often ignore causal dependencies, and causal approaches to analysing, detecting, and generating defects for robustness testing remain emerging. In this paper, we present an extension of the open-source Python library badgers and a causal approach for generating data quality deficits such as missingness, imbalance, drift, noise, and outliers. The goal is to support robustness testing through reproducible, causally specified data deficits. We illustrate the potential through a simple structural causal model.",
+    "link": "https://arxiv.org/abs/2612.38777",
+    "context": "Title: Badgers: Generating Bad Data from Causal Graphs to Test Data-Driven Software\nAbstract: arXiv:2612.38777v1 Announce Type: cross  Abstract: Data quality deficits can cause unexpected failures in data-driven software. Existing injection methods often ignore causal dependencies, and causal approaches to analysing, detecting, and generating defects for robustness testing remain emerging. In this paper, we present an extension of the open-source Python library badgers and a causal approach for generating data quality deficits such as missingness, imbalance, drift, noise, and outliers. The goal is to support robustness testing through reproducible, causally specified data deficits. We illustrate the potential through a simple structural causal model.",
+    "path": "papers/26/12/2612.38777.json",
+    "total_tokens": 928,
+    "translated_title": "Badgers：基于因果图生成不良数据以测试数据驱动的软件",
+    "translated_abstract": "数据质量缺陷可能导致数据驱动软件出现意外的故障。现有的缺陷注入方法往往忽略因果依赖关系，而用于鲁棒性测试的因果分析、检测与缺陷生成方法仍处于新兴阶段。本文提出了开源 Python 库 badgers 的扩展版本，以及一种基于因果的方法，用于生成数据质量缺陷，例如数据缺失、不平衡、漂移、噪声和异常值。其目标是通过可复现的、由因果规范指定的数据缺陷来支持鲁棒性测试。我们通过一个简单的结构因果模型展示了该方法的潜力。",
+    "tldr": "本文扩展了开源 Python 库 badgers，提出一种基于因果图的方法来生成缺失、不平衡、漂移、噪声和异常值等数据质量缺陷，以支持数据驱动软件的可复现鲁棒性测试。",
+    "en_tdlr": "This paper extends the open-source Python library badgers with a causal-graph-based approach to generate data quality deficits such as missingness, imbalance, drift, noise, and outliers, enabling reproducible robustness testing of data-driven software."
+}

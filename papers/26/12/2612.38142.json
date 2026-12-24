@@ -1,0 +1,12 @@
+{
+    "title": "Price Elasticities in Mixed Logit Demand Models",
+    "abstract": "arXiv:2612.38142v1 Announce Type: new  Abstract: Logit demand models with constant coefficients are known to produce stylized own-price elasticities. We show that commonly used random coefficient (mixed) logit models often inherit a version of this property. This implies that the marginal costs, markups, and merger effects produced by these models can be largely driven by functional form, rather than data. We apply our results to estimate the demand for toothpaste using a large-scale natural field experiment and find that commonly used mixed logit models are difficult to reconcile with nonparametric estimates. We discuss the consequences of our findings for empirical research.",
+    "link": "https://arxiv.org/abs/2612.38142",
+    "context": "Title: Price Elasticities in Mixed Logit Demand Models\nAbstract: arXiv:2612.38142v1 Announce Type: new  Abstract: Logit demand models with constant coefficients are known to produce stylized own-price elasticities. We show that commonly used random coefficient (mixed) logit models often inherit a version of this property. This implies that the marginal costs, markups, and merger effects produced by these models can be largely driven by functional form, rather than data. We apply our results to estimate the demand for toothpaste using a large-scale natural field experiment and find that commonly used mixed logit models are difficult to reconcile with nonparametric estimates. We discuss the consequences of our findings for empirical research.",
+    "path": "papers/26/12/2612.38142.json",
+    "total_tokens": 850,
+    "translated_title": "混合Logit需求模型中的价格弹性",
+    "translated_abstract": "具有常数系数的Logit需求模型已知会产生程式化的自有价格弹性。我们证明，常用的随机系数（混合）Logit模型往往继承这一性质的一个版本。这意味着由这些模型得出的边际成本、加成率和并购效应可能在很大程度上由函数形式而非数据所驱动。我们运用我们的研究结果，利用大规模自然田野实验来估计牙膏需求，发现常用的混合Logit模型难以与非参数估计结果相吻合。我们讨论了这些发现对实证研究的影响。",
+    "tldr": "常用的随机系数混合Logit需求模型会继承常数系数Logit模型的程式化价格弹性性质，使得其估计出的边际成本、加成率和并购效应主要由函数形式而非数据驱动，且难以与非参数估计结果相吻合。",
+    "en_tdlr": "Commonly used random coefficient (mixed) logit demand models inherit stylized own-price elasticities from constant coefficient logit models, implying that estimated marginal costs, markups, and merger effects may be largely driven by functional form rather than data, and are difficult to reconcile with nonparametric estimates."
+}

@@ -1,0 +1,12 @@
+{
+    "title": "Compromise by \"multimatum\"",
+    "abstract": "arXiv:2601.21275v4 Announce Type: replace  Abstract: We study collective decision-making by two agents. We propose a simple two-stage bargaining protocol, the \\emph{Multimatum}, where agents alternate in proposing menus of policies. A measure over the space of policies plays a dual role. Strategically, it balances bargaining power by requiring that any counterproposal be at least as large as the preceding proposal. On the normative side, it provides a representation of the agents' ordinal preferences and defines a fair compromise. We show that the Multimatum fully implements this compromise solution in subgame-perfect Nash equilibrium. We discuss applications to political economy and sharing with other-regarding preferences.",
+    "link": "https://arxiv.org/abs/2601.21275",
+    "context": "Title: Compromise by \"multimatum\"\nAbstract: arXiv:2601.21275v4 Announce Type: replace  Abstract: We study collective decision-making by two agents. We propose a simple two-stage bargaining protocol, the \\emph{Multimatum}, where agents alternate in proposing menus of policies. A measure over the space of policies plays a dual role. Strategically, it balances bargaining power by requiring that any counterproposal be at least as large as the preceding proposal. On the normative side, it provides a representation of the agents' ordinal preferences and defines a fair compromise. We show that the Multimatum fully implements this compromise solution in subgame-perfect Nash equilibrium. We discuss applications to political economy and sharing with other-regarding preferences.",
+    "path": "papers/26/01/2601.21275.json",
+    "total_tokens": 1040,
+    "translated_title": "通过“多重通牒”达成妥协",
+    "translated_abstract": "我们研究两个主体之间的集体决策问题。我们提出了一个简单的两阶段讨价还价协议——“多重通牒”，其中主体交替提出政策菜单。政策空间上的一个测度发挥着双重作用。在策略层面，它通过要求任何反提案在测度上至少与前一个提案一样大，从而平衡了双方的讨价还价能力。在规范层面，它提供了主体序数偏好的表示，并定义了一个公平的妥协方案。我们证明了“多重通牒”能够在子博弈完美纳什均衡中完全实现这一妥协解。我们还讨论了其在政治经济学以及考虑他者偏好情境下资源共享问题中的应用。",
+    "tldr": "提出“多重通牒”这一两阶段讨价还价协议，利用政策空间上的测度同时平衡谈判力量并定义公平妥协方案，且证明该妥协解可在子博弈完美纳什均衡中被完全实现。",
+    "en_tdlr": "We propose the \"Multimatum,\" a two-stage bargaining protocol in which agents alternate proposing menus of policies, where a measure over the policy space both balances bargaining power and defines a fair compromise that is fully implemented in subgame-perfect Nash equilibrium."
+}

@@ -1,0 +1,12 @@
+{
+    "title": "Symbolic Maximal Multi-Property LTLf Synthesis",
+    "abstract": "arXiv:2601.10651v2 Announce Type: replace  Abstract: We study LTLf synthesis with multiple properties, where satisfying all properties may be impossible. Instead of enumerating subsets of properties, we compute in one fixpoint computation the relation between product-game states and the goal sets that are realizable from them, and we synthesize strategies achieving maximal realizable sets. We develop a fully symbolic algorithm that introduces Boolean goal variables and exploits monotonicity to represent exponentially many goal combinations compactly. Our approach substantially outperforms the current state of the art, with speedups of up to two orders of magnitude.",
+    "link": "https://arxiv.org/abs/2601.10651",
+    "context": "Title: Symbolic Maximal Multi-Property LTLf Synthesis\nAbstract: arXiv:2601.10651v2 Announce Type: replace  Abstract: We study LTLf synthesis with multiple properties, where satisfying all properties may be impossible. Instead of enumerating subsets of properties, we compute in one fixpoint computation the relation between product-game states and the goal sets that are realizable from them, and we synthesize strategies achieving maximal realizable sets. We develop a fully symbolic algorithm that introduces Boolean goal variables and exploits monotonicity to represent exponentially many goal combinations compactly. Our approach substantially outperforms the current state of the art, with speedups of up to two orders of magnitude.",
+    "path": "papers/26/01/2601.10651.json",
+    "total_tokens": 903,
+    "translated_title": "符号化的极大多性质LTLf综合",
+    "translated_abstract": "我们研究具有多个性质的LTLf综合问题，其中同时满足所有性质可能是不可能的。我们不枚举性质的子集，而是在一次不动点计算中计算出乘积博弈状态与从这些状态出发可实现的目标集合之间的关系，并综合出能够实现极大可实现集合的策略。我们开发了一种完全符号化的算法，该算法引入布尔目标变量并利用单调性来紧凑地表示指数级数量的目标组合。我们的方法大幅超越了当前最先进的技术，加速比最高可达两个数量级。",
+    "tldr": "该论文提出了一种完全符号化的极大多性质LTLf综合算法，通过引入布尔目标变量并利用单调性，在一次不动点计算中即可求得实现极大可实现目标集合的策略，相比现有最先进方法加速最高达两个数量级。",
+    "en_tdlr": "This paper proposes a fully symbolic algorithm for maximal multi-property LTLf synthesis that introduces Boolean goal variables and exploits monotonicity to compute strategies achieving maximal realizable goal sets in a single fixpoint computation, outperforming the state of the art by up to two orders of magnitude."
+}

@@ -1,0 +1,12 @@
+{
+    "title": "Exploiting Continuous and Morphological Symmetries for Learning Quadrotor Dynamics",
+    "abstract": "arXiv:2612.39153v1 Announce Type: cross  Abstract: Data-driven methods have seen an explosion in popularity for learning the dynamics of real robots, but require an abundance of carefully balanced training data which is often unavailable in practice. Symmetries, both continuous and morphological, offer a powerful prior. We apply continuous spatial and discrete morphological symmetries together to learned quadrotor forward dynamics. Using established quotient reduction and finite-group averaging on a public real-flight benchmark, we reduce attitude error by up to 37% relative to the unconstrained learned baseline, and validate the approach on a real ground robot. We release our code and ground-robot dataset.",
+    "link": "https://arxiv.org/abs/2612.39153",
+    "context": "Title: Exploiting Continuous and Morphological Symmetries for Learning Quadrotor Dynamics\nAbstract: arXiv:2612.39153v1 Announce Type: cross  Abstract: Data-driven methods have seen an explosion in popularity for learning the dynamics of real robots, but require an abundance of carefully balanced training data which is often unavailable in practice. Symmetries, both continuous and morphological, offer a powerful prior. We apply continuous spatial and discrete morphological symmetries together to learned quadrotor forward dynamics. Using established quotient reduction and finite-group averaging on a public real-flight benchmark, we reduce attitude error by up to 37% relative to the unconstrained learned baseline, and validate the approach on a real ground robot. We release our code and ground-robot dataset.",
+    "path": "papers/26/12/2612.39153.json",
+    "total_tokens": 958,
+    "translated_title": "利用连续对称性与形态对称性学习四旋翼动力学",
+    "translated_abstract": "数据驱动方法在学习真实机器人动力学方面已得到广泛应用，但其需要大量精心平衡的训练数据，而这在实践中往往难以获得。连续对称性与形态对称性为此提供了一种强大的先验。我们将连续空间对称性与离散形态对称性相结合，应用于学习四旋翼的前向动力学模型。在公开的真实飞行基准数据集上，利用已有的商空间约简和有限群平均方法，我们相较于无约束的学习基线将姿态误差最多降低了37%，并在真实地面机器人上验证了该方法的有效性。我们公开了代码和地面机器人数据集。",
+    "tldr": "该论文通过将连续空间对称性与离散形态对称性相结合（利用商空间约简与有限群平均），学习四旋翼前向动力学模型，相比无约束学习基线将姿态误差最多降低37%，并在真实地面机器人上得到验证。",
+    "en_tdlr": "This paper exploits continuous spatial and discrete morphological symmetries together—via quotient reduction and finite-group averaging—to learn quadrotor forward dynamics, reducing attitude error by up to 37% over an unconstrained learned baseline, with validation on a real ground robot."
+}

@@ -1,0 +1,12 @@
+{
+    "title": "Overview of the NTCIR-19 R2C2 (RAG Responses: Confident and Correct?) Task",
+    "abstract": "arXiv:2612.38304v1 Announce Type: new  Abstract: This paper provides an overview of the NTCIR-19 R2C2 (RAG Responses: Confident and Correct) task, a new pilot task that evaluates the confidence scores of responses returned by RAG (Retrieval-Augmented Generation) systems. The task hosted two subtasks: PR (Passage Retrieval) and AC (Answering with Confidence). Eight teams participated in the task; the results represent efforts from seven countries.",
+    "link": "https://arxiv.org/abs/2612.38304",
+    "context": "Title: Overview of the NTCIR-19 R2C2 (RAG Responses: Confident and Correct?) Task\nAbstract: arXiv:2612.38304v1 Announce Type: new  Abstract: This paper provides an overview of the NTCIR-19 R2C2 (RAG Responses: Confident and Correct) task, a new pilot task that evaluates the confidence scores of responses returned by RAG (Retrieval-Augmented Generation) systems. The task hosted two subtasks: PR (Passage Retrieval) and AC (Answering with Confidence). Eight teams participated in the task; the results represent efforts from seven countries.",
+    "path": "papers/26/12/2612.38304.json",
+    "total_tokens": 867,
+    "translated_title": "NTCIR-19 R2C2（RAG响应：置信且正确？）任务概述",
+    "translated_abstract": "本文对NTCIR-19 R2C2（RAG响应：置信且正确？）任务进行了概述，这是一个全新的试点任务，旨在评估RAG（检索增强生成）系统所返回响应的置信度分数。该任务设置了两个子任务：PR（段落检索）和AC（带置信度的回答）。共有八个团队参加了该任务，其成果代表了来自七个国家的努力。",
+    "tldr": "本文概述了NTCIR-19 R2C2这一全新试点任务，其创新之处在于首次评估RAG系统响应的置信度分数，通过段落检索和带置信度回答两个子任务，吸引了来自七个国家的八个团队参与。",
+    "en_tdlr": "This paper presents the NTCIR-19 R2C2 task, a novel pilot task that for the first time evaluates the confidence scores of RAG system responses through two subtasks (Passage Retrieval and Answering with Confidence), attracting eight teams from seven countries."
+}
