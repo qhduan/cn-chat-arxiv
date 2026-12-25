@@ -1,0 +1,11 @@
+{
+    "title": "Approximate Equilibria in Multiplayer Blackwell Games",
+    "abstract": "arXiv:2612.40161v1 Announce Type: new  Abstract: I prove that every multiplayer stochastic game with finitely many players and actions, countably many public states, perfect monitoring, and bounded Borel payoffs admits a Nash $\\varepsilon$-equilibrium in independent behavior strategies for every $\\varepsilon>0$. The result covers multiplayer Blackwell games as the one-state case and allows the distribution of the next state to depend on the entire history of play. I construct finite plans that lead with high probability to a subgame that admits an approximate equilibrium. I show how to extend these plans to infinite play so that no player can gain more than $\\varepsilon$ even by deviating forever.",
+    "link": "https://arxiv.org/abs/2612.40161",
+    "context": "Title: Approximate Equilibria in Multiplayer Blackwell Games\nAbstract: arXiv:2612.40161v1 Announce Type: new  Abstract: I prove that every multiplayer stochastic game with finitely many players and actions, countably many public states, perfect monitoring, and bounded Borel payoffs admits a Nash $\\varepsilon$-equilibrium in independent behavior strategies for every $\\varepsilon>0$. The result covers multiplayer Blackwell games as the one-state case and allows the distribution of the next state to depend on the entire history of play. I construct finite plans that lead with high probability to a subgame that admits an approximate equilibrium. I show how to extend these plans to infinite play so that no player can gain more than $\\varepsilon$ even by deviating forever.",
+    "path": "papers/26/12/2612.40161.json",
+    "total_tokens": 992,
+    "translated_title": "多人Blackwell博弈中的近似均衡",
+    "translated_abstract": "我证明了每一个具有有限数量参与人和动作、可数多个公共状态、完美监测以及有界Borel收益的多方随机博弈，对于任意ε>0，都存在独立行为策略下的Nash ε-均衡。该结果涵盖了多人Blackwell博弈作为单状态情形，并允许下一状态的分布依赖于整个博弈历史。我构造了能以高概率引导至存在近似均衡的子博弈的有限计划，并展示了如何将这些计划扩展到无限博弈过程，使得即使参与人永久偏离，其所能获得的额外收益也不超过ε。",
+    "tldr": "本文证明了在有限参与人和动作、可数公共状态、完美监测及有界Borel收益的多人随机博弈中，对任意ε>0均存在独立行为策略下的Nash ε-均衡，从而将均衡存在性结果推广至多人Blackwell博弈且允许状态转移依赖完整博弈历史的情形。"
+}

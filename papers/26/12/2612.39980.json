@@ -1,0 +1,12 @@
+{
+    "title": "AKM When Mobility May Be Endogenous",
+    "abstract": "arXiv:2612.39980v1 Announce Type: new  Abstract: A common concern in AKM models is that mobility may not be exogenous. Researchers often use mover event studies and related diagnostics to assess this concern. Without restrictions on selection, however, no test of AKM's fit to movers' mean wage changes can establish whether the estimates are biased. We show how a shared-sign assumption on selection, which nests both exogenous mobility and common alternatives such as sorting on match gains, can be used to bound firm and other unit effects. We extend these bounds to many parameters of interest in the literature and develop procedures for inference. In an empirical application, we obtain informative bounds on all of the parameters we consider.",
+    "link": "https://arxiv.org/abs/2612.39980",
+    "context": "Title: AKM When Mobility May Be Endogenous\nAbstract: arXiv:2612.39980v1 Announce Type: new  Abstract: A common concern in AKM models is that mobility may not be exogenous. Researchers often use mover event studies and related diagnostics to assess this concern. Without restrictions on selection, however, no test of AKM's fit to movers' mean wage changes can establish whether the estimates are biased. We show how a shared-sign assumption on selection, which nests both exogenous mobility and common alternatives such as sorting on match gains, can be used to bound firm and other unit effects. We extend these bounds to many parameters of interest in the literature and develop procedures for inference. In an empirical application, we obtain informative bounds on all of the parameters we consider.",
+    "path": "papers/26/12/2612.39980.json",
+    "total_tokens": 962,
+    "translated_title": "当流动性可能内生时的AKM模型",
+    "translated_abstract": "AKM模型中一个普遍的关注点是流动性（劳动者在不同单位间的流动）可能不是外生的。研究者通常使用流动者事件研究及相关诊断方法来评估这一问题。然而，在对选择行为不加任何限制的情况下，没有任何针对AKM对流动者平均工资变化拟合程度的检验能够确定估计结果是否存在偏误。我们展示了如何通过对选择施加“同号”假设（该假设同时涵盖了外生流动性以及诸如基于匹配收益进行分类等常见的替代情形），来对公司效应及其他单位效应进行界限估计。我们将这些界限方法扩展到文献中关注的众多参数上，并开发了相应的统计推断程序。在一项实证应用中，我们为我们所考虑的所有参数都获得了具有信息量的界限。",
+    "tldr": "本文提出当劳动者流动性可能内生时，通过对选择施加同号假设来界定AKM模型中公司效应等关键参数的界限，并开发推断方法，在实证应用中获得了所有参数的有信息量界限。",
+    "en_tdlr": "This paper shows how a shared-sign assumption on selection can bound firm effects and other parameters in AKM models when mobility may be endogenous, with inference procedures and informative empirical bounds."
+}

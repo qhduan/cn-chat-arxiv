@@ -1,0 +1,12 @@
+{
+    "title": "Iris Safety Evaluations: Benchmarking Refusal Behavior Across Content Harms",
+    "abstract": "arXiv:2612.40053v1 Announce Type: new  Abstract: We're open-sourcing the first version of Iris Safety Evaluations (ISE): 1,500 human-written English conversations that test whether models refuse harmful requests while still answering harmless ones, spanning 15 content harm categories. ISE demonstrates how models balance safety and helpfulness. Models behave similarly on clearly harmless and clearly harmful prompts, but their refusal behavior diverges on ambiguous and adversarial gray area prompts. We've released the evaluation dataset on Hugging Face (https://huggingface.co/datasets/reflection/iris-safety-evals) and the code to run it on GitHub (https://github.com/reflection-oss/iris-safety-evals).",
+    "link": "https://arxiv.org/abs/2612.40053",
+    "context": "Title: Iris Safety Evaluations: Benchmarking Refusal Behavior Across Content Harms\nAbstract: arXiv:2612.40053v1 Announce Type: new  Abstract: We're open-sourcing the first version of Iris Safety Evaluations (ISE): 1,500 human-written English conversations that test whether models refuse harmful requests while still answering harmless ones, spanning 15 content harm categories. ISE demonstrates how models balance safety and helpfulness. Models behave similarly on clearly harmless and clearly harmful prompts, but their refusal behavior diverges on ambiguous and adversarial gray area prompts. We've released the evaluation dataset on Hugging Face (https://huggingface.co/datasets/reflection/iris-safety-evals) and the code to run it on GitHub (https://github.com/reflection-oss/iris-safety-evals).",
+    "path": "papers/26/12/2612.40053.json",
+    "total_tokens": 969,
+    "translated_title": "Iris 安全评估：跨内容危害类别的拒答行为基准测试",
+    "translated_abstract": "我们正在开源 Iris 安全评估的首个版本：包含 1,500 条由人工撰写的英文对话，用于测试模型能否在拒绝有害请求的同时仍正常回答无害请求，覆盖 15 个内容危害类别。ISE 展示了模型如何在安全性与有用性之间取得平衡。模型在明显无害和明显有害的提示上表现相似，但在模糊和对抗性的灰色地带提示上，各模型的拒答行为出现了显著分化。该评估数据集已在 Hugging Face 上发布，运行评估的代码也已在 GitHub 上开源。",
+    "tldr": "ISE 是首个开源的安全评估数据集，包含 1,500 条人工撰写英文对话、覆盖 15 个内容危害类别，用于测试模型在拒绝有害请求与回答无害请求之间的平衡，并揭示了模型在灰色地带提示上的拒答行为差异。",
+    "en_tdlr": "ISE is the first open-sourced safety evaluation benchmark of 1,500 human-written English conversations spanning 15 content harm categories, testing how models balance refusing harmful requests while answering harmless ones, and revealing that models' refusal behavior diverges on ambiguous gray-area prompts."
+}

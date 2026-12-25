@@ -1,0 +1,12 @@
+{
+    "title": "What Prevents Health Insurance Take-up? Quantifying Frictions and Policy Responses",
+    "abstract": "arXiv:2612.39940v1 Announce Type: new  Abstract: Participation in the Affordable Care Act health insurance exchanges is low despite generous subsidies. Using MEPS data, we estimate an equilibrium model to evaluate three impediments to take-up: uncompensated care, adverse selection, and myopia. We find that the uninsured pay for only 29.5% of their care. Eliminating uncompensated care would raise participation more than eliminating either other impediment, from 32.5% to 84.1%. The model replicates enrollment growth under the 2021-2025 enhanced subsidies, which raised welfare by $1,440 per consumer annually. Replacing uncompensated care with public insurance of equal actuarial value would unravel the exchanges and raise welfare only modestly.",
+    "link": "https://arxiv.org/abs/2612.39940",
+    "context": "Title: What Prevents Health Insurance Take-up? Quantifying Frictions and Policy Responses\nAbstract: arXiv:2612.39940v1 Announce Type: new  Abstract: Participation in the Affordable Care Act health insurance exchanges is low despite generous subsidies. Using MEPS data, we estimate an equilibrium model to evaluate three impediments to take-up: uncompensated care, adverse selection, and myopia. We find that the uninsured pay for only 29.5% of their care. Eliminating uncompensated care would raise participation more than eliminating either other impediment, from 32.5% to 84.1%. The model replicates enrollment growth under the 2021-2025 enhanced subsidies, which raised welfare by $1,440 per consumer annually. Replacing uncompensated care with public insurance of equal actuarial value would unravel the exchanges and raise welfare only modestly.",
+    "path": "papers/26/12/2612.39940.json",
+    "total_tokens": 1094,
+    "translated_title": "什么阻碍了健康保险的参保？量化摩擦因素与政策应对",
+    "translated_abstract": "尽管有丰厚的补贴，《平价医疗法案》健康保险交易所的参保率仍然很低。利用MEPS（医疗支出小组调查）数据，我们估计了一个均衡模型来评估参保的三大障碍：未补偿医疗、逆向选择和短视行为。我们发现未参保者仅为其医疗费用支付了29.5%。消除未补偿医疗比消除其他任一障碍更能提高参保率，参保率将从32.5%升至84.1%。该模型复现了2021-2025年增强补贴下的参保增长，这些补贴每年为每位消费者带来1,440美元的福利提升。若用具有同等精算价值的公共保险替代未补偿医疗，将导致保险交易所瓦解，且仅能适度提高福利。",
+    "tldr": "研究发现未补偿医疗是阻碍《平价医疗法案》参保的最大因素——消除它可将参保率从32.5%大幅提升至84.1%，而用同等精算价值的公共保险替代未补偿医疗反而会导致保险交易所瓦解。",
+    "en_tdlr": "The study finds that uncompensated care is the largest barrier to ACA insurance take-up—eliminating it would raise participation from 32.5% to 84.1%, whereas replacing it with public insurance of equal actuarial value would unravel the exchanges."
+}

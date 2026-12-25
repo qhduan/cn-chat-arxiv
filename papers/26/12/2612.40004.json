@@ -1,0 +1,12 @@
+{
+    "title": "Clinically Motivated Frequency Constraints Improve Transformer-Based EEG Classification of Dementia",
+    "abstract": "arXiv:2612.40004v1 Announce Type: cross  Abstract: Deep learning models for dementia detection using electroencephalography (EEG) typically rely on broadband signals, including frequency components that may be irrelevant to dementia detection. We hypothesized that restricting the input signal to certain frequency bands which have been established to link to dementia would improve the model's performance. We discovered that a simple preprocessing step, applying a 1--13 Hz bandpass filter covering the delta, theta, and alpha bands, substantially improved performance over raw input signals, yielding a 9.6\\% increase in subject-level macro F1.",
+    "link": "https://arxiv.org/abs/2612.40004",
+    "context": "Title: Clinically Motivated Frequency Constraints Improve Transformer-Based EEG Classification of Dementia\nAbstract: arXiv:2612.40004v1 Announce Type: cross  Abstract: Deep learning models for dementia detection using electroencephalography (EEG) typically rely on broadband signals, including frequency components that may be irrelevant to dementia detection. We hypothesized that restricting the input signal to certain frequency bands which have been established to link to dementia would improve the model's performance. We discovered that a simple preprocessing step, applying a 1--13 Hz bandpass filter covering the delta, theta, and alpha bands, substantially improved performance over raw input signals, yielding a 9.6\\% increase in subject-level macro F1.",
+    "path": "papers/26/12/2612.40004.json",
+    "total_tokens": 917,
+    "translated_title": "临床动机驱动的频率约束改进基于Transformer的脑电图痴呆症分类",
+    "translated_abstract": "使用脑电图（EEG）进行痴呆症检测的深度学习模型通常依赖于宽带信号，其中包含可能与痴呆症检测无关的频率成分。我们假设将输入信号限制在与痴呆症已被证实相关的特定频段内，将会提升模型的性能。我们发现，一个简单的预处理步骤——应用覆盖delta、theta和alpha频段的1–13 Hz带通滤波器——相比原始输入信号显著提升了性能，使受试者级别的宏观F1分数提高了9.6%。",
+    "tldr": "仅通过一个简单的预处理步骤，将脑电信号限制在与痴呆症临床相关的1–13 Hz频段（delta、theta、alpha波段），即可显著提升基于Transformer的脑电痴呆症分类性能，受试者级别宏观F1提高9.6%。",
+    "en_tdlr": "Restricting EEG input to clinically relevant 1–13 Hz frequency bands (delta, theta, and alpha) via a simple bandpass filtering step substantially improves Transformer-based dementia classification, yielding a 9.6% increase in subject-level macro F1."
+}

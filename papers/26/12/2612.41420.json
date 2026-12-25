@@ -1,0 +1,12 @@
+{
+    "title": "Optimal Last-Iterate Rates for Strongly Convex Stochastic Gradient Descent",
+    "abstract": "arXiv:2612.41420v1 Announce Type: cross  Abstract: We study the optimal anytime convergence rate of the last iterate of stochastic gradient descent for nonsmooth strongly convex functions with predetermined step sizes. We prove that the optimal dimension-free anytime rate is $(\\log t)/t$ for both deterministic and stochastic subgradients.",
+    "link": "https://arxiv.org/abs/2612.41420",
+    "context": "Title: Optimal Last-Iterate Rates for Strongly Convex Stochastic Gradient Descent\nAbstract: arXiv:2612.41420v1 Announce Type: cross  Abstract: We study the optimal anytime convergence rate of the last iterate of stochastic gradient descent for nonsmooth strongly convex functions with predetermined step sizes. We prove that the optimal dimension-free anytime rate is $(\\log t)/t$ for both deterministic and stochastic subgradients.",
+    "path": "papers/26/12/2612.41420.json",
+    "total_tokens": 659,
+    "translated_title": "强凸随机梯度下降的最后迭代最优速率",
+    "translated_abstract": "我们研究了随机梯度下降在求解非光滑强凸函数、采用预设步长时，最后迭代点的最优随时收敛率。我们证明了对于确定性次梯度和随机次梯度两种情形，最优的与维度无关的随时收敛率均为 (log t)/t。",
+    "tldr": "本文证明了使用预设步长的随机梯度下降在非光滑强凸函数上，其最后迭代点的最优随时收敛率为 (log t)/t，且该结论对确定性次梯度和随机次梯度均成立。",
+    "en_tdlr": "This paper proves that stochastic gradient descent with predetermined step sizes achieves the optimal dimension-free anytime convergence rate of (log t)/t for its last iterate on nonsmooth strongly convex functions, for both deterministic and stochastic subgradients."
+}

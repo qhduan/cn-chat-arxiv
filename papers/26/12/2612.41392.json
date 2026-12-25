@@ -1,0 +1,12 @@
+{
+    "title": "Waterproof River: An AI Tutor for Waterproof",
+    "abstract": "arXiv:2612.41392v1 Announce Type: new  Abstract: We introduce Waterproof River: An LLM-based tutor that augments the educational software Waterproof. In Waterproof, students can write proofs in controlled natural language. Waterproof River gives additional support with writing proofs in this form. We give an overview of its features, such as helping with syntax, asking for a hint, translating a free-form natural language proof to Waterproof syntax, and asking questions on the lecture notes. We present its implementation and discuss how such a tool could evolve based on in-class experience.",
+    "link": "https://arxiv.org/abs/2612.41392",
+    "context": "Title: Waterproof River: An AI Tutor for Waterproof\nAbstract: arXiv:2612.41392v1 Announce Type: new  Abstract: We introduce Waterproof River: An LLM-based tutor that augments the educational software Waterproof. In Waterproof, students can write proofs in controlled natural language. Waterproof River gives additional support with writing proofs in this form. We give an overview of its features, such as helping with syntax, asking for a hint, translating a free-form natural language proof to Waterproof syntax, and asking questions on the lecture notes. We present its implementation and discuss how such a tool could evolve based on in-class experience.",
+    "path": "papers/26/12/2612.41392.json",
+    "total_tokens": 839,
+    "translated_title": "Waterproof River：Waterproof 的 AI 导师",
+    "translated_abstract": "我们介绍 Waterproof River：一个基于大语言模型（LLM）的导师系统，用于增强教育软件 Waterproof。在 Waterproof 中，学生可以使用受控自然语言撰写证明。Waterproof River 为这种形式的证明写作提供额外支持。我们概述了它的各项功能，例如协助语法、请求提示、将自由格式的自然语言证明翻译为 Waterproof 语法，以及就讲义内容进行提问。我们展示了其实现方式，并讨论了基于课堂使用经验，此类工具未来可能的发展方向。",
+    "tldr": "Waterproof River 是一个基于大语言模型的 AI 导师，为使用受控自然语言撰写数学证明的教育软件 Waterproof 提供语法辅助、提示、证明翻译和讲义问答等支持功能。",
+    "en_tdlr": "Waterproof River is an LLM-based AI tutor that enhances the educational software Waterproof by helping students write proofs in controlled natural language through syntax assistance, hints, proof translation, and Q&A on lecture notes."
+}

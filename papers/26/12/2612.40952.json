@@ -1,0 +1,12 @@
+{
+    "title": "Omega Tide on Tranquillitatis II: Digit Recall Across 4,096 Tokens with 512 Bytes of State",
+    "abstract": "arXiv:2612.40952v1 Announce Type: new  Abstract: We evaluate Omega Tide, a model built on Tranquillitatis II, on language prediction and delayed recall. Tide scored 2.2381 bits per byte on a shared panel of 192 documents and 2.3745 on a fresh sample of the same size. With 512 bytes of persistent state per language stream, it recovered the correct digit in 120 of 120 trials after a gap of 4,096 tokens. A separate bilingual test yielded 121 correct pairs in 128 histories. On LAMBADA, Tide completed only 27 of 3,849 targets without supplied candidates.",
+    "link": "https://arxiv.org/abs/2612.40952",
+    "context": "Title: Omega Tide on Tranquillitatis II: Digit Recall Across 4,096 Tokens with 512 Bytes of State\nAbstract: arXiv:2612.40952v1 Announce Type: new  Abstract: We evaluate Omega Tide, a model built on Tranquillitatis II, on language prediction and delayed recall. Tide scored 2.2381 bits per byte on a shared panel of 192 documents and 2.3745 on a fresh sample of the same size. With 512 bytes of persistent state per language stream, it recovered the correct digit in 120 of 120 trials after a gap of 4,096 tokens. A separate bilingual test yielded 121 correct pairs in 128 histories. On LAMBADA, Tide completed only 27 of 3,849 targets without supplied candidates.",
+    "path": "papers/26/12/2612.40952.json",
+    "total_tokens": 1491,
+    "translated_title": "Tranquillitatis II 上的 Omega Tide：以 512 字节状态实现跨 4,096 个词元的数字回忆",
+    "translated_abstract": "我们在语言预测和延迟回忆任务上评估了构建于 Tranquillitatis II 之上的模型 Omega Tide。在一个由 192 篇文档组成的共享测试集上，Tide 取得了每字节 2.2381 比特的得分，在同等规模的新样本上得分为 2.3745。凭借每个语言流 512 字节的持久状态，在间隔 4,096 个词元之后，它在 120 次试验中全部 120 次都成功恢复出正确的数字。另一项独立的双语测试在 128 个历史记录中得到了 121 个正确的配对。而在 LAMBADA 测试中，在没有提供候选词的情况下，Tide 仅完成了 3,849 个目标中的 27 个。",
+    "tldr": "构建于 Tranquillitatis II 之上的 Omega Tide 模型仅凭每个语言流 512 字节的持久状态，就能在间隔 4,096 个词元后以 120/120 的完美成功率恢复正确数字，但其在无候选词的 LAMBADA 补全任务上表现较差。",
+    "en_tdlr": "Omega Tide, built on Tranquillitatis II, achieves perfect digit recall (120/120 trials) across a 4,096-token gap using only 512 bytes of persistent state per language stream, though it completes only 27 of 3,849 LAMBADA targets without supplied candidates."
+}

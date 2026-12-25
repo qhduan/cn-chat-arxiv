@@ -1,0 +1,12 @@
+{
+    "title": "Thermodynamics of Asset Allocation",
+    "abstract": "arXiv:2612.41262v1 Announce Type: new  Abstract: Going beyond conventional mean variance optimization, we develop a thermodynamically motivated framework for portfolio allocation. Portfolio free energy incorporates two distinct temperatures: an allocation temperature, linked to economic policy uncertainty, controls diversification; a return temperature, linked to financial stress, governs the penalty on higher moments of returns. Together, they allow allocations to respond separately to forecast uncertainty and fat-tailed return risk, with applications including the Wealth Allocation Framework.",
+    "link": "https://arxiv.org/abs/2612.41262",
+    "context": "Title: Thermodynamics of Asset Allocation\nAbstract: arXiv:2612.41262v1 Announce Type: new  Abstract: Going beyond conventional mean variance optimization, we develop a thermodynamically motivated framework for portfolio allocation. Portfolio free energy incorporates two distinct temperatures: an allocation temperature, linked to economic policy uncertainty, controls diversification; a return temperature, linked to financial stress, governs the penalty on higher moments of returns. Together, they allow allocations to respond separately to forecast uncertainty and fat-tailed return risk, with applications including the Wealth Allocation Framework.",
+    "path": "papers/26/12/2612.41262.json",
+    "total_tokens": 885,
+    "translated_title": "资产配置的热力学",
+    "translated_abstract": "超越传统的均值-方差优化方法，我们开发了一个以热力学为启发的投资组合配置框架。投资组合自由能包含两个不同的“温度”：配置温度与经济政策不确定性相关联，控制投资组合的分散化程度；收益温度与金融压力相关联，支配对收益高阶矩的惩罚。二者结合，使得资产配置能够分别应对预测不确定性和肥尾收益风险，其应用包括财富配置框架。",
+    "tldr": "该论文提出了一种基于热力学的投资组合配置框架，通过引入与经济政策不确定性挂钩的“配置温度”和与金融压力挂钩的“收益温度”两个参数，使资产配置能够分别响应预测不确定性与肥尾收益风险，从而超越了传统的均值-方差优化方法。",
+    "en_tdlr": "This paper develops a thermodynamics-inspired portfolio allocation framework that goes beyond mean-variance optimization by introducing an allocation temperature (linked to economic policy uncertainty) that controls diversification and a return temperature (linked to financial stress) that penalizes higher moments of returns, allowing allocations to respond separately to forecast uncertainty and fat-tailed return risk."
+}

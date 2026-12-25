@@ -1,0 +1,12 @@
+{
+    "title": "Bayesian Neural Networks: An Introduction and Survey",
+    "abstract": "arXiv:2006.12024v4 Announce Type: replace-cross  Abstract: Neural Networks (NNs) have provided state-of-the-art results for many challenging machine learning tasks such as detection, regression and classification across the domains of computer vision, speech recognition and natural language processing. Despite their success, they are often implemented in a frequentist scheme, meaning they are unable to reason about uncertainty in their predictions. This article introduces Bayesian Neural Networks (BNNs) and the seminal research regarding their implementation. Different approximate inference methods are compared, and used to highlight where future research can improve on current methods.",
+    "link": "https://arxiv.org/abs/2006.12024",
+    "context": "Title: Bayesian Neural Networks: An Introduction and Survey\nAbstract: arXiv:2006.12024v4 Announce Type: replace-cross  Abstract: Neural Networks (NNs) have provided state-of-the-art results for many challenging machine learning tasks such as detection, regression and classification across the domains of computer vision, speech recognition and natural language processing. Despite their success, they are often implemented in a frequentist scheme, meaning they are unable to reason about uncertainty in their predictions. This article introduces Bayesian Neural Networks (BNNs) and the seminal research regarding their implementation. Different approximate inference methods are compared, and used to highlight where future research can improve on current methods.",
+    "path": "papers/20/06/2006.12024.json",
+    "total_tokens": 786,
+    "translated_title": "贝叶斯神经网络：导论与综述",
+    "translated_abstract": "神经网络（NNs）在许多具有挑战性的机器学习任务中提供了最先进的结果，例如计算机视觉、语音识别和自然语言处理领域的检测、回归和分类。尽管取得了成功，但神经网络通常以频率学派的方式实现，这意味着它们无法对其预测中的不确定性进行推理。本文介绍了贝叶斯神经网络（BNNs）及其实现方面的开创性研究，比较了不同的近似推理方法，并以此来突出未来研究可以在哪些方面改进现有方法。",
+    "tldr": "本文对贝叶斯神经网络及其开创性研究进行了介绍和综述，比较了不同的近似推理方法，并指出了未来研究可以改进现有方法的方向。",
+    "en_tdlr": "This paper introduces and surveys Bayesian Neural Networks and seminal research on their implementation, comparing different approximate inference methods and highlighting where future research can improve on current methods."
+}

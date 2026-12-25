@@ -2,787 +2,457 @@
 
 | Ref | Title | Summary |
 | --- | --- | --- |
-| [^1] | [Continuous Best-Response Dynamics in Concave Games](https://arxiv.org/abs/2612.39751) | 本文利用Bendixson判据、Nash差距和Lyapunov函数等多种技术，证明了凹博弈中连续最优反应动力学（包括所有参与者同速调整的标准版本和参与者特定速度的推广版本）的收敛性。 |
-| [^2] | [Off-Path Experimentation and Equilibrium Selection](https://arxiv.org/abs/2612.39646) | 本文提出“平衡学习极限”概念，证明在完美信息博弈中该学习过程可筛选出唯一的子博弈完美均衡，并刻画了信号博弈中平衡学习极限与实验一致性均衡的结果等价性。 |
-| [^3] | [The Missing First Rung: Young Workers in AI-Exposed Occupations Before and After ChatGPT](https://arxiv.org/abs/2612.39375) | 该研究发现AI高暴露职业中20-24岁年轻劳动者的就业比例显著下滑，且大部分下降发生在ChatGPT发布前后不久，表明AI可能正在侵蚀年轻人进入职场的第一级阶梯。 |
-| [^4] | [Mobility indices for Markov processes with continuous state space](https://arxiv.org/abs/2612.39330) | 本文提出了适用于连续状态空间马尔可夫过程的流动性指数，并将其应用于分析1970-2019年间各国工人人均GDP分布的流动性，发现2000-2010年期间流动性相对较高，而前后时期流动性都非常低。 |
-| [^5] | [Weak Identification in Nonparametric Instrumental Variables Models](https://arxiv.org/abs/2612.39251) | 该论文将非参数工具变量模型中的弱识别刻画为特征值局部趋零的漂移算子序列，证明了截断级数估计量在此框架下达到极小极大最优收敛速度，并揭示当工具变量定位速率达到临界值 $n^{-1}$ 时不存在一致相合的估计量。 |
-| [^6] | [Targeted Treatment with Changeable Types](https://arxiv.org/abs/2612.39233) | 本文研究了当个体可在政策公布后付出成本策略性改变自身类型时的靶向治疗政策设计，刻画了类型改变成本未知情形下的最坏情形最优政策，证明其不同于针对获益最多类型的贪婪政策（后者最坏情形保证为0），且仍能提供正的最坏情形性能保证。 |
-| [^7] | [Matching with Attributes](https://arxiv.org/abs/2612.39028) | 本文提出企业按工人属性而非姓名进行评估的匹配新框架，证明了在该框架的“密度”条件下，弱替代性是保证匹配稳定性的充分且（在最大定义域意义上）必要条件。 |
-| [^8] | [Food Consumption Markets and Spatial Agglomeration](https://arxiv.org/abs/2612.39010) | 食品消费的特殊需求属性（如最低需求量和数量上限）会在空间一般均衡中大幅重塑本地服务业的构成，但对空间集聚的影响较小，且居住与就业集中度的反应方向各不相同。 |
-| [^9] | [A Certainty-Equivalent Maximin Principle for Social Evaluation under Uncertainty](https://arxiv.org/abs/2612.39001) | 该论文以个体“确定性等价福利”衡量不确定消费分配下的福祉，并证明一致无差异、响应性与新公平公理（对伴随收益的厌恶）在无需期望效用假设的前提下，即可导出优先关照最低确定性等价福利个体的最大最小原则及其leximin完全排序。 |
-| [^10] | [A harmonised multiscale dataset of human and Earth systems across political jurisdictions](https://arxiv.org/abs/2612.38928) | 该研究提出了Matrioskale数据集，将1850-2025年间来自80个开放数据源的19,137个人类与地球系统指标统一整合到行政区、国家、国家组和全球四个嵌套空间层级上，并提供领土与人口加权平均值，从而消除跨尺度分析中的隐性不一致性。 |
-| [^11] | [Taking It to Heart: Calibration, Predictive Validity, and the Revision of Survival Expectations after a Cardiovascular Event](https://arxiv.org/abs/2612.38850) | 欧洲女性的主观生存预期系统性低于其实际生命表概率，且这一落差与各国生存率的性别差距同步扩大，但这些主观预期仍具有重要的预测效度。 |
-| [^12] | [AI and the Labor Bubble: A General Equilibrium Theory of the Rise and Fall of Mass Employment](https://arxiv.org/abs/2612.38693) | 该论文构建一般均衡模型并提出“劳动力泡沫”概念，揭示自动化会先扩大工资就业、最终将其消灭，表明大规模工资就业可能只是市场经济发展中的历史偶然现象而非永久性特征。 |
-| [^13] | [Regret Lower Bounds for Best-of-Both-Worlds Bandits under Self-Bounding Constraints](https://arxiv.org/abs/2612.38682) | 该论文证明了自约束条件下两全其美赌博机的最小最大遗憾下界，其与损坏水平相关的√(CS log(TΔ/C))项与Tsallis-INF算法已知上界的主项相匹配，并较已有下界结果有对数因子级别的改进。 |
-| [^14] | [Generative AI in diplomacy: Evidence from the United Nations](https://arxiv.org/abs/2612.38665) | 该研究利用商业AI检测器分析联合国11,000多份国家声明，发现2026年有43%至53%的声明含有AI生成文本，且这种使用在外交官数量少、人均收入低的国家最为普遍，表明AI辅助起草可以弥补外交资源的不足。 |
-| [^15] | [Replications and specification range analyses with selectively blinded AI agents](https://arxiv.org/abs/2612.38654) | 本研究利用选择性盲化（不告知原始结论）的AI智能体重新分析166项社会与行为科学研究，发现中立分析显著降低结果重现率，而反驳分析几乎推翻所有已发表发现的统计显著性，揭示了分析者灵活性与选择性对科学结论的深远影响。 |
-| [^16] | [Adversarial Hiring](https://arxiv.org/abs/2612.38607) | 该论文将招聘筛选建模为博弈，区分信号增强型与信号侵蚀型技术，发现生成式AI侵蚀了简历文本中的信号，促使企业通过招聘中介、内推、经验资历凭证和加强面试等传统方式来防御。 |
-| [^17] | [Point Estimation for Sensitivity Families](https://arxiv.org/abs/2612.38496) | 本文提出了一种基于总体极小极大遗憾准则的敏感性分析点报告方法，同时利用识别区间的中点与宽度信息，并在单边线性族情形下推导出简洁的四分之三规则。 |
-| [^18] | [Stationary Optimality in Dynamic Resource Allocation with Cumulative Fatigue and Congestion](https://arxiv.org/abs/2612.38494) | 本文证明在累积疲劳与拥挤效应下，长记忆加长期平均收益准则时最优恒定混合策略即为平稳最优且不同于分散化均衡，但记忆衰减或规划者贴现/知晓截止日期且行动价值异质时，时变非平稳策略可严格提升收益，其极限值由行动频率路径上的凹规划刻画。 |
-| [^19] | [On General $\Omega^{\flat}$-Discrete Concave Utility Functions](https://arxiv.org/abs/2612.38421) | 该论文通过幺模交换系统提出了广义离散凹效用函数的统一框架，刻画了其封闭性与极大类等性质，并证明这类效用结构是存在普遍整数价格竞争均衡与有效配置的充要基础。 |
-| [^20] | [Subjective Team Evaluation with Expectations-Based Loss-Averse Agents](https://arxiv.org/abs/2612.38383) | 基于期望的损失厌恶使低评估后的风险性支付能够阻止团队代理人偷懒，从而即使代理人间相互独立生产，相对、联合和独立评估都可能成为最优的主观团队评估方式。 |
-| [^21] | [Efficient Estimation of Sharp Bounds in a Class of Potential Outcomes Models](https://arxiv.org/abs/2612.38350) | 本文将无单调性样本选择模型中主层平均处理效应的尖锐下界刻画为单一价格映射的唯一不动点，推导出可显式求解的标量矩方程并证明其可通过牛顿-二分迭代高效计算，所得估计量具有根号 $n$ 一致性、渐近正态性和半参数有效性。 |
-| [^22] | [Testing High-Dimensional Forecasts against Autoregressive Benchmarks](https://arxiv.org/abs/2612.38230) | 本文通过在Student-t冲击的GARCH递归标准冲击上进行分部积分，提出一个修正的预测包含统计量，纠正了高维预测相对于自回归基准（如HAR）样本外检验中因估计噪声方差计入不当而导致的中心偏移，并证明其一致渐近正态性且刻画了局部功效。 |
-| [^23] | [Self-Confirming Similarity: Identification and Excess Cooperation Among AI Agents](https://arxiv.org/abs/2612.38196) | 该论文证明了在AI模型副本构成的行为单一化群体中，对手相似性信念无法由结果数据识别且必然自我确认，从而导致超出正确信念基准的过度合作，并给出了识别副本比例的紧界。 |
-| [^24] | [A General Theory of Dynamic Programming under Long Run Discount Conditions](https://arxiv.org/abs/2612.38181) | 本文建立了一个统一的动态规划理论，允许贴现率依赖于状态和行动，并给出了保证最优策略存在、贝尔曼最优性原理成立以及价值迭代和策略迭代几何收敛的长期贴现条件，该理论可涵盖广泛的偏好结构并应用于经济金融领域。 |
-| [^25] | [A cooperative game-theoretic model of social norms](https://arxiv.org/abs/2612.38165) | 本文利用合作博弈论提出了一种新的社会规范模型，将社会规范视为约束联盟成员可接受分配的个体信念，该模型涵盖多种规范类型并能描述规范的侵蚀过程，揭示了规范对稳定分配的限制、扩展或改变作用。 |
-| [^26] | [Price Elasticities in Mixed Logit Demand Models](https://arxiv.org/abs/2612.38142) | 常用的随机系数混合Logit需求模型会继承常数系数Logit模型的程式化价格弹性性质，使得其估计出的边际成本、加成率和并购效应主要由函数形式而非数据驱动，且难以与非参数估计结果相吻合。 |
-| [^27] | [Mechanism Design Beyond Expected Utility: Dynamic (In)Consistency and Full Surplus Extraction](https://arxiv.org/abs/2612.38125) | 该论文为非期望效用偏好的买方建立了新颖的显示原理，并证明在动态机制下卖方可以近似实现任意配置规则并实现完全剩余提取，且该结果对更广泛的偏好类别和私人信息具有稳健性。 |
-| [^28] | [Zero-sum or free lunch? Framing the green transition in Brazil](https://arxiv.org/abs/2612.38066) | 本研究通过在巴西COP30期间开展的预注册街头实验发现，“零和”与“免费午餐”两种绿色转型框架对公众气候关注度和投票意愿无显著影响，但零和框架显著削弱了公众对企业气候行动的信任及高知群体的行为调整意愿。 |
-| [^29] | [Coasian Delegation](https://arxiv.org/abs/2612.37876) | 该论文研究了委托人无法承诺未来授权规则的重复授权问题，发现均衡授权呈现“底部剥离”形式——高类型代理人聚集于行动上限并随时间从底部逐步分离、交还控制权，而由于缺乏承诺能力，委托人会收紧授权，最终使委托人和几乎所有类型的代理人都受到损害。 |
-| [^30] | [A Tell Is Not a Cartel: When Informative Prices Look Like Algorithmic Collusion](https://arxiv.org/abs/2612.37828) | 该论文证明“价格中包含需求信息”并不能作为算法合谋的证据——在连续时间 Logit 双寡头的深度强化学习实验中，构造上无法合谋的零耐心定价智能体反而比有耐心的智能体泄露更多需求信息，且二者在信号扰乱下的利润损失相近，说明信息性价格可能源于竞争而非合谋。 |
-| [^31] | [Bootstrap inference for interactive fixed effects models under heteroskedasticity and serial dependence](https://arxiv.org/abs/2612.35935) | 本文提出了一种个体内分块wild bootstrap方法，可在异方差和序列相关下对交互固定效应面板模型进行有效推断而无需显式偏差修正，并在模拟中展现出更优的检验水平控制。 |
-| [^32] | [Unlocking AI Usage Data for Labor Market Research: Design Choices and Tradeoffs](https://arxiv.org/abs/2612.15240) | 本文综述了主要AI公司发布的使用数据分析在劳动力市场政策研究中的价值与局限，指出了八项关键问题，并提出一个包含两个报告层级的框架以提升跨平台数据的可比性与可用性。 |
-| [^33] | [An Enforcement Foundation for Constrained Equal Awards](https://arxiv.org/abs/2611.26247) | 本文证明在索赔额可被夸大且审计成本高昂的环境中，约束等额分配（CEA）规则是唯一能在任意报告组合和任意先验分布下最小化预期审计成本、并使真实报告成为弱占优策略的公平分配规则。 |
-| [^34] | [Local and Neighboring Food Retail Supply and Population across Japan's Municipalities](https://arxiv.org/abs/2611.02533) | 本文构建了刻画本地食品零售与人口密度正反馈的局部均衡框架，并利用日本多期人口与经济普查数据发现，本地及周边食品零售供给均与市町村居住人口显著正相关（系数分别为0.0893和0.1364），且本地零售的关联性更强。 |
-| [^35] | [Stable Allocations, Unstable Payment Paths: The Shapley Value and Voluntary Coalition Formation](https://arxiv.org/abs/2609.20421) | 论文揭示Shapley分配虽属于核心而稳定，但其边际贡献支付路径无法激励玩家自愿依次加入联盟，为此提出“支付流”机制，证明任何有效分配都可通过局部、预算平衡的自愿支付流实现，并选取最接近Shapley流的规范实现。 |
-| [^36] | [Equilibrium Architecture in Multi-Battle Contests with Count-Dependent Prizes](https://arxiv.org/abs/2609.02031) | 该论文证明了基于获胜场次数分配奖金的多战场Tullock竞争中均衡的存在性，刻画了纯策略、半纯与双方混合均衡的结构，并发现战场数不超过六个时均衡唯一，而七个战场首次出现多重均衡或双方混合策略。 |
-| [^37] | [Algorithm Design and Physician Liability](https://arxiv.org/abs/2608.13618) | 本文研究了美国责任规则如何影响AI公司的算法设计（针对不同患者群体的准确性权衡）和医生的AI使用决策，揭示责任考量在平衡临床效益与群体差异风险中的关键作用。 |
-| [^38] | [Exactly solvable model for the price diffusivity puzzle under long-range correlated market-order flow](https://arxiv.org/abs/2608.00988) | 通过将平方根价格冲击定律引入LMF模型，构建了可精确求解并映射到Lévy游走框架的非线性时间序列模型，从而解决了长程相关市场订单流的可预测性与布朗运动价格动力学之间的价格扩散之谜。 |
-| [^39] | [Linear Estimation of Structural and Causal Effects for Nonseparable Panel Data](https://arxiv.org/abs/2607.28291) | 本文提出了针对非可分面板数据模型的结构与因果参数线性估计方法，通过带个体特定参数的线性筛近似与偏差校正的个体岭回归平均值进行估计，该估计量具有经验贝叶斯解释，并建立了可容纳离散回归变量且规避部分识别问题的大T渐近理论。 |
-| [^40] | [GDP-Driven Structural and Dynamical Heterogeneity in the Synchronization of Chaotic Macroeconomic Networks](https://arxiv.org/abs/2605.21806) | 该论文提出了一个以GDP作为节点特有参数的混沌宏观经济网络模型，通过基于适应度的连接机制将经济体的局部动力学与网络拓扑结构耦合，从而在统一的复杂系统框架下系统研究网络同步中的动力学异质性与结构异质性。 |
-| [^41] | [Factor-Augmented Panel Regressions and Variance-Weighted Treatment Effects](https://arxiv.org/abs/2604.18078) | 本文证明了含潜在因子的双向面板估计量（主成分估计量和交互固定效应估计量）在完全非参数假设下均一致收敛于相同的方差加权平均处理效应，其权重与给定不可观测异质性下回归变量的条件方差成正比。 |
-| [^42] | [Vertical Assignment with Outside Options](https://arxiv.org/abs/2602.10428) | 该论文研究了代理人拥有私人外部选项且不可进行货币转移的纵向职位分配问题，证明了当外部选项分布满足正则性时，最优机制是向所有代理人提供同一个可刻画的共同彩票，且该彩票可通过设置上限的随机优先机制实施。 |
-| [^43] | [Compromise by "multimatum"](https://arxiv.org/abs/2601.21275) | 提出“多重通牒”这一两阶段讨价还价协议，利用政策空间上的测度同时平衡谈判力量并定义公平妥协方案，且证明该妥协解可在子博弈完美纳什均衡中被完全实现。 |
-| [^44] | [Structural Reinforcement Learning for Heterogeneous Agent Macroeconomics](https://arxiv.org/abs/2512.18892) | 该论文提出结构强化学习方法，以低维价格替代横截面分布作为状态变量，绕开主方程，为传统方法难以求解的异质性主体模型提供了高效的全局求解方案，可在几分钟内完成求解。 |
-| [^45] | [Robust Inference Methods for Latent Group Panel Models Under Possible Group Non-Separation](https://arxiv.org/abs/2511.18550) | 该论文提出了基于选择性条件推断的潜在分组面板模型假设检验方法，即使组间系数不存在分离时也能实现有效且水平正确的统计推断。 |
-| [^46] | [Central Bank Digital Currency, Flight-to-Quality, and Bank Runs in an Agent-Based Model](https://arxiv.org/abs/2510.21071) | 该论文通过基于主体建模的宏观经济模拟发现，央行数字货币的引入会导致银行脱媒并加剧银行挤兑风险，但可通过设置CBDC持有上限有效管控，其对实体经济影响有限，且家庭整体未获得福利增益。 |
-| [^47] | [Climate Attention and the Macroeconomy](https://arxiv.org/abs/2505.04669) | 该论文创新性地构建了基于网络搜索的高频气候关注度指数（CCI），并利用代理SVAR模型证明气候关注冲击会导致消费持续下降、失业率上升且货币政策随之宽松。 |
-| [^48] | [Estimation and Inference in Dynamic Function-on-Function Linear Regression](https://arxiv.org/abs/2503.12611) | 该论文针对动态函数对函数线性回归提出了新的估计与推断方法，通过互协方差算子识别预测子空间并基于因子回归估计斜率曲面，估计量满足根号T速率的泛函中心极限定理，从而支持置信带构建与正式统计推断。 |
-| [^49] | [Incomplete-market CAPM equilibria in continuous time](https://arxiv.org/abs/2408.03134) | 该论文通过建立均值-方差有效性与二次效用最大化之间的联系，刻画了连续时间不完备市场中具有一般均值-方差偏好的CAPM均衡，证明每个代理人的最优策略对应于一个风险容忍度内生确定的二次最优解。 |
-| [^50] | [Information Revelation in Constant-Sum Games: Elections and Beyond](https://arxiv.org/abs/2406.17084) | 本文通过常数和博弈的一般性结果，证明在完备性条件下选举均衡无法有效聚合信息，且政治家可能过度反应，提出了信息聚合的严格界限及社会最优的迎合程度。 |
-| [^51] | [Learning to Maximize (Expected) Utility](https://arxiv.org/abs/2402.16538) | 该研究探讨了在重复相同决策过程中，参与者是否会更倾向于遵循序数和期望效用理论的预测行为，并发现在最后一组决策中有更多个体表现为序数和期望效用最大化者。 |
-| [^52] | [Multiple Randomization Designs: Estimation and Inference with Interference](https://arxiv.org/abs/2112.13495) | 本文提出了一类新实验设计“简单多重随机化设计”（SMRDs），在“局部干扰”这一自然且一般性的跨单元干扰假设下，推导了其估计量的有限样本性质，给出了主效应、直接效应和溢出效应的估计方法及相关中心极限定理，从而能有效应对市场中复杂溢出效应带来的实验设计难题。 |
+| [^1] | [A Polynomial-Time Proportional and Committee-Monotone Rule for Ranked Ballots with Ties and General Constraints](https://arxiv.org/abs/2612.41297) | PACT是首个在任意可行性约束下、通过多项式次运算即可满足固体联盟包含比例性（IPSC）并同时保持委员会单调性的选举规则。 |
+| [^2] | [Drifting apart: Suomi NPP and NOAA-20 nighttime lights across the satellite switch](https://arxiv.org/abs/2612.41248) | 该论文首次系统比较了Suomi NPP与NOAA-20两颗卫星在2018-2025年间六个国家185个区域的夜间灯光数据，发现NOAA-20的灯光读数以每年1.6%至5.1%的速度系统性低于Suomi NPP，警示在卫星切换后直接拼接夜间灯光序列来衡量经济活动会引入严重偏差。 |
+| [^3] | [Silicon Politics: Predicting the Referendum Votes of Swiss Parliamentarians and Voters from Their Posts](https://arxiv.org/abs/2612.41197) | 该研究为瑞士议员和选民分别构建基于公开帖子的语言模型“数字孪生”，用同一测量工具评估政策立场，成功预测了议员83%-86%的公投投票（超越预注册基准12-15个百分点），为研究政治代表性提供了可验证的统一方法。 |
+| [^4] | [Firm Entry, Timing, and Market Choice in Cournot and Stackelberg Duopoly](https://arxiv.org/abs/2612.41189) | 本文构建了双寡头垄断下企业在需求冲击与策略互动中联合决定进入时机与生产区位的动态模型，推导出闭式均衡解，并识别出决定进入时机与区位选择的成本-需求冲击阈值。 |
+| [^5] | [Comparing effects in additive models with applications to electricity prices](https://arxiv.org/abs/2612.41048) | 本文提出一种野区块乘子自助方法，对由相同响应变量联合估计的可加回归模型中两个平滑成分之差进行同时推断，并据此检验德国日前市场中经趋势和季节性调整后的风能与太阳能发电预测对电价的影响是否一致。 |
+| [^6] | [Hilbert Elasticity](https://arxiv.org/abs/2612.40982) | 本文提出希尔伯特弹性作为希克斯替代弹性的推广，给出其闭式计算公式并证明希尔伯特度量下映射存在唯一不动射线，进而为CES交换经济和国际贸易引力模型建立了唯一性条件，解决了后者领域的一个开放问题。 |
+| [^7] | [A Unique Potential Maximizer Need Not Be Robust](https://arxiv.org/abs/2612.40977) | 本文构造了一个势博弈反例，证明唯一的势最大化者对所有精细化并不稳健，首次表明对典型精细化的稳健性严格弱于对所有精细化的稳健性。 |
+| [^8] | [Financing Social Value: Private, Philanthropic, and State Capital](https://arxiv.org/abs/2612.40729) | 该论文比较了私人投资者、慈善基金会与政府在资助社会价值项目时的融资权限，揭示出当私人与社会目标排序出现分歧时，私人投资者会削减代价高昂的保护措施，导致投资与社会福利下降而自身盈余增加，此时社会偏好的资金来源可能转向慈善资本或国家资本。 |
+| [^9] | [Grant or Loan? Allocating Impact Capital under Scarcity](https://arxiv.org/abs/2612.40709) | 本文刻画了公益基金会在优先级债权人将次级债务计入约束性总债务条款时的赠款—次级贷款最优配置，证明在没有边际容量成本等扭曲时小额可回收贷款优于纯赠款，且在内点最优处更严格的债务计入规则不会提高基金会最大化的使命价值。 |
+| [^10] | [Sequential ABCs to Estimate Nonlinear DSGEs](https://arxiv.org/abs/2612.40644) | 该论文提出将近似贝叶斯计算（ABC）嵌入自适应调整核带宽的序贯蒙特卡洛算法，并结合覆盖整个先验支撑集的神经网络代理模型，从而有效实现对非线性DSGE模型的贝叶斯估计。 |
+| [^11] | [Entering the Index: Do AI Benchmark Scores Respond to a Leading Leaderboard?](https://arxiv.org/abs/2612.40417) | 该研究发现，基准一旦进入Artificial Analysis智能指数，同等总体能力的AI模型在其上的得分会显著提高0.37个标准差，且该效应仅出现在推理模型中，表明AI开发者很可能针对权威排行榜所奖励的基准进行了优化。 |
+| [^12] | [Maximum-Likelihood Value: A Currency-Independent Standard of Value from Relative Market Prices](https://arxiv.org/abs/2612.40219) | 该论文提出了“最大似然价值”（MLV）框架，通过建模与观测价格最一致的价值变化，构建了一种不依赖任何报价货币的价值度量，可作为国际估值的中立金融锚定候选标准。 |
+| [^13] | [On Nonlinear Eigenvalue Methods for Estimation and Identification-Robust Inference in Moment Restriction Models](https://arxiv.org/abs/2612.40205) | 该论文利用广义经验似然表示，为连续更新估计量（CUE）建立了非线性特征值刻画，从而针对线性和多项式矩约束模型提供了一种快速、可靠且对识别问题稳健的估计与推断方法。 |
+| [^14] | [Gradient descent updates for a projection-based test of regression specification](https://arxiv.org/abs/2612.40192) | 该论文提出了一种计算简单的投影式回归设定检验方法，通过固定次数的梯度下降步骤更新投影方向，在原假设下方向保持接近初始值从而获得可处理的渐近零分布，在备择假设下则自适应地寻找能揭示模型设定错误的方向。 |
+| [^15] | [Approximate Equilibria in Multiplayer Blackwell Games](https://arxiv.org/abs/2612.40161) | 本文证明了在有限参与人和动作、可数公共状态、完美监测及有界Borel收益的多人随机博弈中，对任意ε>0均存在独立行为策略下的Nash ε-均衡，从而将均衡存在性结果推广至多人Blackwell博弈且允许状态转移依赖完整博弈历史的情形。 |
+| [^16] | [Youth Employment Shares and Prime-Age Educational Upgrading in AI-Exposed Occupations in Korea](https://arxiv.org/abs/2612.40114) | 本研究基于韩国2016-2026年劳动力调查数据发现，AI暴露程度越高的职业青年就业份额下降越多，且这种下降主要由壮年群体的就业变化（伴随其教育水平的提升）所驱动，而非青年就业本身的变化。 |
+| [^17] | [Smooth Ambiguity, Probabilistic Sophistication, and the Bootstrap](https://arxiv.org/abs/2612.40102) | 本文刻画了具有概率复杂性的平滑模糊偏好，证明其等价于允许物种抽样先验或可交换加权自助先验，从而将经典自助法与贝叶斯自助法重新诠释为模糊性下的决策准则。 |
+| [^18] | [Kritik der Neuronalen Vernunft - Pathologies and Remedies in Deep Learning for Dynamic Economic Models](https://arxiv.org/abs/2612.39990) | 本文揭示了深度学习求解动态经济模型时的多种病理（次优配置、约束遗漏、长期水平错置、参数响应低估导致稳健性分析失真），并提出在网络中内嵌约束、非线性最小二乘训练及牛顿步修正等修复方案以保证经济结论可靠。 |
+| [^19] | [AKM When Mobility May Be Endogenous](https://arxiv.org/abs/2612.39980) | 本文提出当劳动者流动性可能内生时，通过对选择施加同号假设来界定AKM模型中公司效应等关键参数的界限，并开发推断方法，在实证应用中获得了所有参数的有信息量界限。 |
+| [^20] | [What Prevents Health Insurance Take-up? Quantifying Frictions and Policy Responses](https://arxiv.org/abs/2612.39940) | 研究发现未补偿医疗是阻碍《平价医疗法案》参保的最大因素——消除它可将参保率从32.5%大幅提升至84.1%，而用同等精算价值的公共保险替代未补偿医疗反而会导致保险交易所瓦解。 |
+| [^21] | [Consistent and Proportional Approval-Based Multiwinner Rules](https://arxiv.org/abs/2612.37812) | 该论文证明中立性是基于批准的多赢家选举中一致性与比例性无法兼得的关键障碍，并证明一旦放弃中立性，可构造出两个一致且多项式时间可计算的规则。 |
+| [^22] | [AI Negotiators on eBay: Market Data versus General Intelligence](https://arxiv.org/abs/2612.31168) | 研究者基于eBay数百万条真实议价数据构建市场克隆体并以此训练了一个仅40亿参数的谈判模型，结果表明尽管前沿大模型能胜过人类谈判者，但这个凭借市场知识、采取“开局强硬、迟迟不让步”策略的小模型作为卖方能取得比前沿模型和人类都更优的成交价格。 |
+| [^23] | [Coarse Learning in Markov Decision Problems](https://arxiv.org/abs/2612.17088) | 该论文提出有限连通马尔可夫决策过程中的粗粒度Q学习模型，证明其连续时间动力学的稳态恰好对应于平滑马尔可夫估值均衡，并刻画了探索消失时低频选择类的评估机制。 |
+| [^24] | [First in, last out: fair drafts along a line and in the long run](https://arxiv.org/abs/2612.02800) | 本文研究了在图结构上保证 EFX 公平性的通用选取顺序，证明路径图上最长的通用选取序列长度为 9/2·n + O(n^{3/4})，并给出匹配构造，使智能体按开始顺序的逆序结束（“先来后走”）。 |
+| [^25] | [Folk Theorems for Social Learning](https://arxiv.org/abs/2611.25280) | 该论文证明，在具有纯信息外部性的重复博弈中，当参与者足够多且足够耐心时，既存在信息完全加总的均衡（即使短视行为本身不携带信息），也存在信息不加总的均衡（即使短视行为能揭示状态），从而刻画了前瞻性主体的社会学习结果的多重可能性。 |
+| [^26] | [Allocative Efficiency and the Returns to Innovation](https://arxiv.org/abs/2610.14969) | 本文揭示在不完全竞争市场中，创新所引发的配置效率变化无法被创新者自身捕获，导致美国上市企业研发的社会回报高达其私人回报的6.24倍。 |
+| [^27] | [Minimally rational reallocation of objects](https://arxiv.org/abs/2609.28174) | 本文证明物品重新配置中的TTC机制与婚姻问题中的DA机制共享相同的公理化基础——个体理性、配对理性与策略防操纵性即可唯一刻画TTC，且当交换循环规模受限时，即使弱理性要求也会排除策略防操纵机制的存在。 |
+| [^28] | [Category of strategic games and presheaf corresponding to solution concepts or welfare criteria](https://arxiv.org/abs/2608.08310) | 本文定义了战略博弈的范畴，并构造了将博弈映射到纳什均衡或帕累托有效策略的预层，揭示了其良定义性依赖于策略映射的反序性条件。 |
+| [^29] | [Watching Trade from Space: Measuring Maritime Trade Using Satellite Imagery](https://arxiv.org/abs/2604.15444) | 本文提出一种仅利用公开卫星数据（合成孔径雷达与夜间灯光）测量港口海运贸易的框架，证明该模型可跨国迁移，并揭示了2022年制裁后俄罗斯贸易向远东重新配置以及从AIS记录中消失的“黑暗航运”活动。 |
+| [^30] | [Withholding Verifiable Information](https://arxiv.org/abs/2206.09918) | 该论文研究有限行动披露博弈，证明任何均衡收益都可以通过一种允许非相邻状态合并的层状划分披露策略来实现，并据此识别出发送者无法从承诺能力中获益的条件。 |
 
 # 详细
 
-[^1]: 凹博弈中的连续最优反应动力学
+[^1]: 一种针对含平局排名选票及一般约束的、多项式时间的比例性与委员会单调性规则
 
-    Continuous Best-Response Dynamics in Concave Games
+    A Polynomial-Time Proportional and Committee-Monotone Rule for Ranked Ballots with Ties and General Constraints
 
-    [https://arxiv.org/abs/2612.39751](https://arxiv.org/abs/2612.39751)
+    [https://arxiv.org/abs/2612.41297](https://arxiv.org/abs/2612.41297)
 
-    本文利用Bendixson判据、Nash差距和Lyapunov函数等多种技术，证明了凹博弈中连续最优反应动力学（包括所有参与者同速调整的标准版本和参与者特定速度的推广版本）的收敛性。
+    PACT是首个在任意可行性约束下、通过多项式次运算即可满足固体联盟包含比例性（IPSC）并同时保持委员会单调性的选举规则。
 
     
 
-    我们研究凹博弈中连续最优反应动力学的收敛性。每个参与者持续调整其行为以趋向最优反应。我们考虑了这些动力学的标准版本（即所有参与者以相同速度进行调整），以及带有参与者特定速度的推广形式。为证明收敛性，我们使用了五种主要技术：(i) Bendixson判据给出了两个参与者、标量行为且最优反应唯一连续情形下的收敛性，我们对参与者更多但相互作用受限的博弈使用了其高维扩展；(ii) Nash差距，即参与者从最优反应中获得的收益的加权和，在社会凹博弈中当调整速度相等时会递减至零，我们将其适配到具有双线性相互作用的单调博弈；(iii) 基于球面反演的Lyapunov函数在最优反应满足两个条件时给出了聚合博弈中的收敛性；(iv) 比较每个参与者的最…（摘要在此处截断）
+    我们研究选举中的比例性问题：选民提交对候选人的排名（排名中可能存在平局），且最终选出的候选人集合必须满足给定的可行性约束。这些约束规定了哪些集合是有效的选举结果，例如对从不同类别中选出的候选人数量施加下限和上限，或者禁止或要求同时选中特定的候选人。该框架还涵盖了带有独立资金池的参与式预算以及其他许多集体决策问题。我们提出了“随时间自适应贡献购买法”（简称PACT），这是第一个在任意可行性约束下满足固体联盟包含比例性（IPSC）的规则，且仅需多项式数量的算术运算，以及对一个用于检验能否扩展为可行结果的预言机的多项式次数调用。对于弱排名的委员会选举，PACT也是第一个多项式时间的规则，能够同时实现比例性与委员会单调性。
 
-    arXiv:2612.39751v1 Announce Type: cross  Abstract: We study the convergence of continuous best-response dynamics in concave games. Each player continuously adjusts her action toward a best response. We consider both the standard version of these dynamics, in which all players adjust at the same speed, and a generalization with player-specific speeds.   To prove convergence, we use five main techniques. (i) Bendixson's criterion gives convergence for two players with scalar actions and unique, continuous best responses, and we use a higher-dimensional extension for games with more players but limited interaction. (ii) The Nash gap, a weighted sum of the players' gains from best responding, decreases to zero in socially concave games when the speeds are equal, and we adapt it to monotone games with bilinear interactions. (iii) A Lyapunov function based on spherical inversion gives convergence in aggregative games under two conditions on the best responses. (iv) Comparing each player's be
+    arXiv:2612.41297v1 Announce Type: cross  Abstract: We study proportionality in elections where voters submit rankings over candidates, possibly with ties, and the selected set of candidates must satisfy given feasibility constraints. These constraints specify which sets are valid outcomes. They can impose lower and upper bounds on the number of candidates selected from different categories, or prevent or require the joint selection of particular candidates. The framework also captures participatory budgeting with separate funding pools and many other collective decision problems. We introduce Purchasing with Adaptive Contributions over Time (in short, PACT), the first rule satisfying Inclusion Proportionality for Solid Coalitions (IPSC) under arbitrary feasibility constraints using polynomially many arithmetic operations and calls to an oracle that tests extendability to a feasible outcome. For committee elections with weak rankings, PACT is also the first polynomial-time rule to joint
     
-[^2]: 非路径实验与均衡选择
+[^2]: 渐行渐远：卫星切换时期的Suomi NPP与NOAA-20夜间灯光数据对比
 
-    Off-Path Experimentation and Equilibrium Selection
+    Drifting apart: Suomi NPP and NOAA-20 nighttime lights across the satellite switch
 
-    [https://arxiv.org/abs/2612.39646](https://arxiv.org/abs/2612.39646)
+    [https://arxiv.org/abs/2612.41248](https://arxiv.org/abs/2612.41248)
 
-    本文提出“平衡学习极限”概念，证明在完美信息博弈中该学习过程可筛选出唯一的子博弈完美均衡，并刻画了信号博弈中平衡学习极限与实验一致性均衡的结果等价性。
+    该论文首次系统比较了Suomi NPP与NOAA-20两颗卫星在2018-2025年间六个国家185个区域的夜间灯光数据，发现NOAA-20的灯光读数以每年1.6%至5.1%的速度系统性低于Suomi NPP，警示在卫星切换后直接拼接夜间灯光序列来衡量经济活动会引入严重偏差。
 
     
 
-    我们研究有限博弈中的稳态学习如何随着参与者变得更有耐心且寿命更长，而在众多纳什均衡中进行选择。如果某个学习极限能够在规划视野（planning horizon）始终至少保持在期望寿命的一个固定正比例的情况下产生，我们就称其为“平衡的”（balanced）。在完美信息博弈中，若不存在任何路径上有参与者多次行动的情形，则在收益无并列（no-ties）条件下，平衡学习会选择出唯一的子博弈完美结果。如果同一参与者可以在同一博弈路径上多次行动，上述结论可能失效。在具有独立先验信念的信号博弈中，对于几乎所有收益，平衡学习极限在结果上等价于“实验一致性均衡”（experimentation-consistent equilibria）。在这类均衡中，每一个非路径信号对每一种类型来说都是严格无利可图的。如果某些类型在接收者对某一非路径信号采取不同反应时可能获益，那么接收者在该非路径上的信念将由从实际反应到相应集合的Kullback-Leibler散度所决定……
+    夜间灯光卫星图像被广泛用于测量区域经济活动。NASA的Black Marble产品自2012年以来一直是经校准的夜间灯光数据的主要来源，该产品基于Suomi NPP卫星上的VIIRS仪器构建，该卫星的数据传输已于2026年11月终止；这一数据序列现在由NOAA-20卫星继续。作者比较了两颗卫星在2018-2025年（两颗卫星均有观测的年份）的年度合成图像，研究对象为六个在纬度、气候、燃气燃烧和照明状况方面各不相同的国家的185个一级行政区：哈萨克斯坦、乌兹别克斯坦、意大利、埃及、越南和肯尼亚。结果显示，两颗卫星的数据序列在所有地区都出现了分离。在排除燃气燃烧区域后，NOAA-20与Suomi NPP灯光的比值在2018-2020年至2023-2025年期间下降了7%至17%，在各区域内部每年下降1.6%至5.1%，并且在185个区域中有183个区域NOAA-20的读数低于Suomi NPP。这种漂移从赤道一直延伸到北纬55度，无论有无积雪覆盖均存在。2018年时被点亮的像元漂移幅度达6%至10%……
 
-    arXiv:2612.39646v1 Announce Type: new  Abstract: We study how steady-state learning in finite games selects among Nash equilibria as agents become patient and long-lived. Call a learning limit balanced if it can arise while the planning horizon remains at least a fixed positive fraction of expected lifetime. In perfect-information games where no one moves multiple times on any path, balanced learning selects the unique subgame-perfect outcome under a no-ties payoff condition. This conclusion can fail if the same player can act multiple times. In signaling games with independent prior beliefs, balanced learning limits are outcome-equivalent to experimentation-consistent equilibria for almost all payoffs. In these equilibria, every off-path signal is strictly unprofitable for every type. If some types could gain under a different receiver response to an off-path signal, the receiver's off-path belief is determined by the Kullback-Leibler divergences from the actual response to the sets o
+    arXiv:2612.41248v1 Announce Type: new  Abstract: Satellite images of nighttime lights are widely used to measure regional economic activity. NASA's Black Marble products, the main source of calibrated nighttime lights since 2012, were built from the VIIRS instrument on the Suomi NPP satellite, whose data delivery ended in November 2026; the series now continues from NOAA-20. I compare the two satellites' annual composites over 2018-2025, the years both observed, in 185 first-level regions of six countries that differ in latitude, climate, gas flaring and lighting: Kazakhstan, Uzbekistan, Italy, Egypt, Vietnam and Kenya. The two series drift apart in all of them. Outside gas flares, the ratio of NOAA-20 to Suomi NPP light fell by 7 to 17% between 2018-2020 and 2023-2025 and by 1.6 to 5.1% a year within regions, and NOAA-20 reads less than Suomi NPP in 183 of the 185 regions. The drift appears from the equator to 55 degrees N, with and without snow. Pixels lit in 2018 drift by 6 to 10%, 
     
-[^3]: 消失的第一级阶梯：ChatGPT发布前后AI高暴露职业中的年轻劳动者
+[^3]: 硅基政治：从公开帖子预测瑞士议员与选民的公投投票
 
-    The Missing First Rung: Young Workers in AI-Exposed Occupations Before and After ChatGPT
+    Silicon Politics: Predicting the Referendum Votes of Swiss Parliamentarians and Voters from Their Posts
 
-    [https://arxiv.org/abs/2612.39375](https://arxiv.org/abs/2612.39375)
+    [https://arxiv.org/abs/2612.41197](https://arxiv.org/abs/2612.41197)
 
-    该研究发现AI高暴露职业中20-24岁年轻劳动者的就业比例显著下滑，且大部分下降发生在ChatGPT发布前后不久，表明AI可能正在侵蚀年轻人进入职场的第一级阶梯。
+    该研究为瑞士议员和选民分别构建基于公开帖子的语言模型“数字孪生”，用同一测量工具评估政策立场，成功预测了议员83%-86%的公投投票（超越预注册基准12-15个百分点），为研究政治代表性提供了可验证的统一方法。
 
     
 
-    在当前AI使用最普遍的职业中，20-24岁劳动者与35-44岁劳动者的人数之比比2014-19年低了五分之一；而在没有测得AI使用的职业中，该比例仅低6%。作者利用2014年至2025年间294个职业的公开数据，探究了谁落后了、何时落后。只有一个年龄组表现出明显的损失：在AI暴露度越高的职业中，20-24岁劳动者的就业下降幅度越大；而在25-34岁、35-44岁和45-54岁年龄段，未发现明显模式。但下降的大部分（按大多数衡量标准超过一半）出现得较早：到2022年，高暴露职业中的比例已比正常水平低15%，而那一年在ChatGPT发布后仅一个月即告结束。若从2022年开始绘制图表，就会错过这一点。高暴露与低暴露职业之间的差距在2025年达到最大，但其自2022年以来的增长尚无法与统计噪音区分开来。数据无法说明是AI、远程办公还是其他因素所致。作者还列出了哪些2026年的数据将（有助于厘清原因）。
+    政治家是否与其所代表的人民持有相同观点，是代议制研究的一个根本性问题，但政治家和选民很少能在同一尺度上进行衡量。我们为每位政治家和选民构建了数字孪生（即以其公开帖子为条件的语言模型），并用同一工具测量他们的政策立场，通过在相同选择上的已记录行为来检验测量结果。瑞士的公投制度使这一研究成为可能：国民议会议员在选民投票决定提案的数月之前，就会对每个提案投下有记录可查的票。双方提供了两项预先注册的测试。对于146名国民议会议员（其投票被单独记录），模型在十个提案共1,371张投票中分别达到了83%和86%的正确预测率，比预先注册的基准高出12至15个百分点。对于654名普通选民（其选票是保密的），模型的答案被加权到选民群体……
 
-    arXiv:2612.39375v1 Announce Type: new  Abstract: In the occupations where AI is now used most, the number of workers aged 20-24 for every worker aged 35-44 is a fifth lower than it was in 2014-19. In occupations with no measured AI use, it is 6% lower. Using public data on 294 occupations from 2014 to 2025, I ask who fell behind, and when. Only one age group shows a clear loss. Employment of workers aged 20-24 fell further where AI exposure is higher; at ages 25-34, 35-44 and 45-54 I find no clear pattern. But much of the fall, by most measures more than half, came early. The ratio in exposed occupations was already 15% below normal in 2022, a year that ended one month after ChatGPT was released. A chart that begins in 2022 misses this. The gap between exposed and unexposed occupations was at its widest in 2025, though its growth since 2022 is not yet distinguishable from noise. The data cannot say whether AI, remote work or something else is the cause. I set out which 2026 figures wou
+    arXiv:2612.41197v1 Announce Type: cross  Abstract: Whether politicians share the views of the people they represent is a founding question of the study of representation, but politicians and voters are rarely measured on the same scale. We build a digital twin of each politician and voter (a language model conditioned on their public posts) and measure their policy positions with one instrument, checking the measurements against recorded behaviour on identical choices. Swiss referendums make this possible: members of parliament cast recorded votes on each proposal months before the electorate decides it. The two sides supply two different pre-registered tests. For 146 members of the National Council, whose votes are individually recorded, the models correctly predicted 83 and 86 per cent of 1,371 votes on ten proposals, 12 to 15 percentage points better than the pre-registered benchmark. For 654 ordinary voters, whose ballots are secret, the models' answers were weighted to the elector
     
-[^4]: 连续状态空间马尔可夫过程的流动性指数
+[^4]: 古诺与斯塔克尔伯格双寡头垄断中的企业进入、进入时机与市场选择
 
-    Mobility indices for Markov processes with continuous state space
+    Firm Entry, Timing, and Market Choice in Cournot and Stackelberg Duopoly
 
-    [https://arxiv.org/abs/2612.39330](https://arxiv.org/abs/2612.39330)
+    [https://arxiv.org/abs/2612.41189](https://arxiv.org/abs/2612.41189)
 
-    本文提出了适用于连续状态空间马尔可夫过程的流动性指数，并将其应用于分析1970-2019年间各国工人人均GDP分布的流动性，发现2000-2010年期间流动性相对较高，而前后时期流动性都非常低。
+    本文构建了双寡头垄断下企业在需求冲击与策略互动中联合决定进入时机与生产区位的动态模型，推导出闭式均衡解，并识别出决定进入时机与区位选择的成本-需求冲击阈值。
 
     
 
-    我们提出了针对离散时间观测数据、由连续状态空间上的马尔可夫转移算子生成的数据的流动性指数，例如每个工人的GDP跨国分布。这些指数通过其谱表示相互关联。虽然计算其中一个指数需要估计转移算子，但其他指数可以直接从观测到的转移对中计算得出。本文给出了大样本估计结果，并使用蒙特卡洛方法研究了小样本性质。这些指数被用于研究1970-2019年期间每个工人GDP跨国分布演变的流动性。我们发现2000-2010年期间流动性相对较高，而在此之前和之后流动性都非常低，这与我们之前对三个子时期平稳分布的估计相一致。
+    本文构建了一个在需求冲击与策略互动下关于企业进入时机与市场选择的动态模型。相互竞争的企业在做出产量决策之前，需决定是尽早进入还是延迟进入市场，以及是在国内还是国外进行生产。我们推导出了古诺均衡产量和斯塔克尔伯格层级结构下数量博弈的闭式解。在极少的假设条件下，本研究确立了对称与非对称进入及区位选择的条件，以及完全混合策略的对称均衡。我们识别出了决定企业进入时机与区位的成本-需求冲击（溢价）阈值。该模型还表明，当策略激励与需求冲击相互作用时，企业可能会在进入时机和区位上采取随机化策略。文中提供了数值例子。进入时机、区位以及混合策略的选择决定了市场结构和企业的竞争地位。通过建模企业关于何时以及何地进入的联合决策（原文摘要至此截断）……
 
-    arXiv:2612.39330v1 Announce Type: new  Abstract: We propose mobility indices for data observed in discrete time and generated by a Markov transition operator on a continuous state space, such as the cross-country distribution of GDP per worker. The indices are related through their spectral representations. While estimation of the transition operator is required to compute one of the indices, the others can be calculated directly from observed transition pairs. Large sample estimation results are stated, and small sample properties are studied using a Monte Carlo approach. The indices are used to study the mobility of the evolution of the cross-country distribution of GDP per worker in the 1970-2019 period. We find evidence of relatively high mobility in the 2000-2010 period and very low mobility both before and after, consistent with our previous estimates of the stationary distributions in the three subperiods.
+    arXiv:2612.41189v1 Announce Type: new  Abstract: This paper develops a dynamic model of firms' entry timing and market choice under demand shocks and strategic interaction. Competing firms decide whether to enter early or delay, and whether to produce domestically or abroad, before making output decisions. We derive closed-form quantity games for Cournot equilibrium output and the Stackelberg hierarchy. With minimal assumptions, the study establishes conditions for symmetric and asymmetric entry and location choices, as well as fully mixed symmetric equilibria. We identify the cost-demand shock (premium) threshold that determines firms' entry timing and location. The model also shows how firms may randomize over both entry timing and location when strategic incentives interact with demand shocks. Numerical examples are provided. Timing, location, and mixed-strategy choices determine market structure and firms' competitive position. By modeling firms' joint decisions about when and wher
     
-[^5]: 非参数工具变量模型中的弱识别
+[^5]: 可加模型中效应的比较及其在电力价格中的应用
 
-    Weak Identification in Nonparametric Instrumental Variables Models
+    Comparing effects in additive models with applications to electricity prices
 
-    [https://arxiv.org/abs/2612.39251](https://arxiv.org/abs/2612.39251)
+    [https://arxiv.org/abs/2612.41048](https://arxiv.org/abs/2612.41048)
 
-    该论文将非参数工具变量模型中的弱识别刻画为特征值局部趋零的漂移算子序列，证明了截断级数估计量在此框架下达到极小极大最优收敛速度，并揭示当工具变量定位速率达到临界值 $n^{-1}$ 时不存在一致相合的估计量。
+    本文提出一种野区块乘子自助方法，对由相同响应变量联合估计的可加回归模型中两个平滑成分之差进行同时推断，并据此检验德国日前市场中经趋势和季节性调整后的风能与太阳能发电预测对电价的影响是否一致。
 
     
 
-    我们将非参数工具变量（NPIV）模型中的弱工具变量刻画为具有局部趋零特征值的漂移算子序列，并阐明了该情形与病态逆问题的区别。利用这一序列，我们推导了Tikhonov正则化估计量和截断级数估计量的收敛速度。重要的是，我们证明截断估计量在某一类分布上达到了极小极大最优收敛速度，而Tikhonov估计量仅在未饱和情形下才能达到该速度。当特征值共享定位因子 $n^{-2\delta}$ 时，对于每个固定的 $\delta<1/2$，两个估计量都是相合的；而当 $\delta = 1/2$ 时，在所考虑的分布类上不存在一致相合的估计量。收敛速度联合取决于结构函数的光滑度、特征值的多项式衰减速度以及工具变量的定位速率。理论结果得到了……（原文截断）
+    风力与太阳能发电倾向于通过优序效应降低电力价格。我们研究在对风力和太阳能发电预测分别进行趋势和季节性调整之后，二者在德国日前电力市场中对价格的影响是否一致。这一问题引发了对可加回归模型中两个中心化平滑成分之差 d=f₁−f₂ 的同时推断。与经典的两样本曲线比较的一个关键区别在于，两个函数 f₁ 和 f₂ 是基于相同的响应变量联合估计得到的，且协变量可能存在同期相关与序列相关。我们提出了一种“野区块乘子自助法”，用以近似估计差值 d̂=f̂₁−f̂₂ 在共同支撑域的内部区间上与真实函数 d 之间的最大绝对偏差的分布。在允许弱序列相关性等的适当正则性条件下……
 
-    arXiv:2612.39251v1 Announce Type: new  Abstract: We characterize weak instruments in nonparametric instrumental variables (NPIV) models as a drifting sequence of operators with local-to-zero eigenvalues, and show the difference between this and the ill-posed inverse problem. Using this sequence, we derive the convergence rate of the Tikhonov-regularized and truncated series estimators. Importantly, we show that the truncated estimator attains the minimax optimal convergence rate over a class of distributions, and the Tikhonov estimator attains the rate only when unsaturated. When eigenvalues share the localization factor $n^{-2\delta}$, both estimators are consistent for each fixed $\delta<1/2$. At $\delta = 1/2$, no estimator is uniformly consistent over the class of distributions considered. Convergence rates depend jointly on the smoothness of the structural function, the speed of polynomial decay of the eigenvalues, and the instrument localization rate. Theoretical results are supp
+    arXiv:2612.41048v1 Announce Type: cross  Abstract: Wind and solar power generation tend to reduce electricity prices through the merit-order effect. We investigate whether the price effects of wind and solar generation forecasts coincide in the German day-ahead market after adjusting both forecasts for trend and seasonality. This question motivates simultaneous inference for the difference $d=f_1-f_2$ between two centered smooth components of an additive regression model. A key distinction from classical two-sample curve comparisons is that the two functions $f_1$ and $f_2$ are estimated jointly from the same responses, and the covariates may exhibit contemporaneous and serial dependence. We propose a wild block multiplier bootstrap to approximate the distribution of the maximum absolute deviation of the estimated difference $\hat d=\hat f_1-\hat f_2$ from the true function $d$ over an interior interval of the common support. Under suitable regularity conditions allowing for weak seria
     
-[^6]: 类型可变情形下的靶向治疗
+[^6]: 希尔伯特弹性
 
-    Targeted Treatment with Changeable Types
+    Hilbert Elasticity
 
-    [https://arxiv.org/abs/2612.39233](https://arxiv.org/abs/2612.39233)
+    [https://arxiv.org/abs/2612.40982](https://arxiv.org/abs/2612.40982)
 
-    本文研究了当个体可在政策公布后付出成本策略性改变自身类型时的靶向治疗政策设计，刻画了类型改变成本未知情形下的最坏情形最优政策，证明其不同于针对获益最多类型的贪婪政策（后者最坏情形保证为0），且仍能提供正的最坏情形性能保证。
+    本文提出希尔伯特弹性作为希克斯替代弹性的推广，给出其闭式计算公式并证明希尔伯特度量下映射存在唯一不动射线，进而为CES交换经济和国际贸易引力模型建立了唯一性条件，解决了后者领域的一个开放问题。
 
     
 
-    我研究了在个体类型可变、且不治疗与治疗两种情形下的类型依存收益同单调的总体中，如何进行靶向治疗。在治疗资源有限的条件下，政策依据个体的类型以及总体类型分布来决定其接受治疗的概率。在政策公布之后、实施之前，每个个体可以付出一定的成本改变自己的类型。我在类型改变成本未知的情形下刻画了最坏情形最优政策。它不同于贪婪政策——后者针对的是从治疗中获益最多的类型。当类型固定时（即类型改变成本高到无法承受），贪婪政策是最优的，这正是靶向治疗研究中的基准情形。但贪婪政策的最坏情形绩效保证为 0。相比之下，为防范并非高到无法承受的类型改变成本而设计的最坏情形最优政策，仍能保证 $\frac{3}{…（摘要原文在此处截断）
+    我们引入希尔伯特弹性作为替代的希克斯弹性的推广。我们提供了计算希尔伯特弹性的简单刻画与闭式公式。通过将压缩映射理论应用于希尔伯特度量，我们证明了严格正空间上希尔伯特弹性小于1的自映射存在唯一的不动射线。对于一般均衡中的CES交换经济，我们结合偏好异质性、禀赋异质性和替代强度得到了一个唯一性条件。对于国际贸易中的普遍引力模型，我们结合地理核与引力常数矩阵的谱半径得到了一个唯一性条件，解决了该领域的一个开放问题。
 
-    arXiv:2612.39233v1 Announce Type: new  Abstract: I study how to target treatment in a population where each subject has a changeable type and the type-contingent payoffs under no treatment and treatment are comonotonic. Given a limited supply of treatment, a policy conditions a subject's treatment probability on the subject's type and the overall type distribution. After a policy is announced but before it is implemented, each subject can change their type at some cost. I characterize the worst-case optimal policy when type-changing costs are unknown. It differs from the greedy policy, which targets the types who benefit the most from treatment.   The greedy policy is optimal when types are fixed---i.e., type-changing costs are prohibitive---which is the benchmark case in targeted treatment. But the greedy policy's worst-case performance guarantee is 0. By contrast, the worst-case optimal policy, designed to guard against non-prohibitive type-changing costs, still guarantees $\frac{3}{
+    arXiv:2612.40982v1 Announce Type: new  Abstract: We introduce the Hilbert elasticity as a generalization of the Hicks elasticity of substitution. We provide simple characterization and closed-form formulas for computing the Hilbert elasticity. Applying the contraction mapping theory on the Hilbert metric, we demonstrate that self-mappings on the strictly positive space with Hilbert elasticity below one admits a unique fixed-ray. For the CES exchange economy in general equilibrium, we obtain a uniqueness condition combining preference heterogeneity, endowment heterogeneity, and substitution strength. For the universal gravity model in international trade, we obtain a uniqueness condition combining geography kernel and the spectral radius of gravity constants matrix, addressing an open problem in this field.
     
-[^7]: 基于属性的匹配
+[^7]: 唯一的势最大化者未必是稳健的
 
-    Matching with Attributes
+    A Unique Potential Maximizer Need Not Be Robust
 
-    [https://arxiv.org/abs/2612.39028](https://arxiv.org/abs/2612.39028)
+    [https://arxiv.org/abs/2612.40977](https://arxiv.org/abs/2612.40977)
 
-    本文提出企业按工人属性而非姓名进行评估的匹配新框架，证明了在该框架的“密度”条件下，弱替代性是保证匹配稳定性的充分且（在最大定义域意义上）必要条件。
+    本文构造了一个势博弈反例，证明唯一的势最大化者对所有精细化并不稳健，首次表明对典型精细化的稳健性严格弱于对所有精细化的稳健性。
 
     
 
-    当企业在工资、工时或任务等合同条款下雇用多名工人时，互补性可能导致无法实现稳定的结果。然而，在许多企业并不将所有合同都视为可替代品的市场中，稳定性依然能够得到保证。那么，什么样的偏好能够保证稳定性？我们提出了一个新框架，其建立在实践中的一个共同特征之上：企业依据工人的属性而非姓名来评估工人，且其偏好在不同人群之间保持一致。我们将这种一致性形式化为“密度”，这是一个在实际应用中易于验证的性质。在密度条件下，弱替代性（即仅要求在涉及不同工人的菜单上满足替代性）对于稳定性是充分的，并且在最大定义域的意义上也是必要的。相比之下，在标准的固定人群模型中，任何仅限于此类菜单的替代性弱化都无法保证稳定性。若再加入弱规模单调性，则可得到相应的最大定义域刻画。
+    我们构造了一个势博弈，其中唯一的势最大化者对所有精细化并不稳健。对于任意小的 $\varepsilon > 0$，该博弈都存在一个 $\varepsilon$-精细化，其具有唯一的贝叶斯纳什均衡，且在该均衡下势最大化者被执行的概率为零。这是首个例子表明，对典型精细化的单值稳健性概念严格弱于对所有精细化的稳健性概念。
 
-    arXiv:2612.39028v1 Announce Type: new  Abstract: When firms hire multiple workers under contractual terms such as wages, hours, or tasks, complementarities can preclude stable outcomes. Yet stability is guaranteed in many markets where firms do not view all contracts as substitutes. Which preferences, then, guarantee stability? We propose a new framework building on a common feature in practice: firms evaluate workers by their attributes rather than their names, and their preferences apply coherently across populations. We formalize this coherence as density, a property easily verified in applications. Under density, weak substitutes, which requires substitutability only over menus involving distinct workers, is sufficient and, in a maximal-domain sense, necessary for stability. In the standard fixed-population model, by contrast, no weakening of substitutes restricted to such menus guarantees stability. Adding weak size monotonicity yields a corresponding maximal-domain characterizati
+    arXiv:2612.40977v1 Announce Type: new  Abstract: We construct a potential game in which the unique potential maximizer is not robust to all elaborations. For arbitrarily small $\varepsilon > 0$, the game admits an $\varepsilon$-elaboration with a unique Bayesian Nash equilibrium in which the potential maximizer is played with probability zero. This is the first example to demonstrate that the singleton-valued notion of robustness to canonical elaborations is strictly weaker than that of robustness to all elaborations.
     
-[^8]: 食品消费市场与空间集聚
+[^8]: 融资社会价值：私人资本、慈善资本与国家资本
 
-    Food Consumption Markets and Spatial Agglomeration
+    Financing Social Value: Private, Philanthropic, and State Capital
 
-    [https://arxiv.org/abs/2612.39010](https://arxiv.org/abs/2612.39010)
+    [https://arxiv.org/abs/2612.40729](https://arxiv.org/abs/2612.40729)
 
-    食品消费的特殊需求属性（如最低需求量和数量上限）会在空间一般均衡中大幅重塑本地服务业的构成，但对空间集聚的影响较小，且居住与就业集中度的反应方向各不相同。
+    该论文比较了私人投资者、慈善基金会与政府在资助社会价值项目时的融资权限，揭示出当私人与社会目标排序出现分歧时，私人投资者会削减代价高昂的保护措施，导致投资与社会福利下降而自身盈余增加，此时社会偏好的资金来源可能转向慈善资本或国家资本。
 
     
 
-    食品消费具有最低生理需求、数量饱和、质量差异化以及替代性供给模式等特征。本文在一个空间一般均衡框架中研究这些属性如何影响城市集中度。家庭跨地点购买食品，而企业则进入市场并竞争当地的劳动力和土地。在这个示例性经济中，最低需求量使餐饮企业数量减少65.8%，但空间集中度几乎没有变化。零售业扩张而餐饮业收缩。数量上限提高了居住集中度并降低了就业集中度。因此，食品需求限制可以在大幅改变本地服务业构成的同时，产生较小且各不相同的居住和就业反应。
+    哪种资本提供者应当为一个具有社会价值的项目提供资金：私人投资者、拥有捐赠基金的基金会，还是政府？我们比较了在实施组织先行投资、而后续资金可能被重新调配的情形下，这三者的融资权限。私人提供者与公共提供者可以选择代价高昂的保护措施；而基金会既有的宗旨则限制了其可选择的替代用途。本文的主要结果将私人合同的调整与社会最优偏好的资金提供者联系起来。在一个明确的二元收益族中，在保护程度固定的情况下，私人排序与社会排序之间的一致性越高，社会福利弱递增，并会改变私人外部收益的分布。我们推导出一个非空的参数区域：在该区域内，投资者会减少保护措施，从而降低投资水平和社会福利，同时增加其自身的财务盈余。因此，在慈善资本与政府资本特征保持不变的情况下，社会偏好的资金提供者可能会从私人投资者转向慈善机构或政府。
 
-    arXiv:2612.39010v1 Announce Type: new  Abstract: Food consumption is associated with minimum physical needs, quantity satiation, quality differentiation, and alternative modes of provision. This paper studies how those attributes affect urban concentration in a spatial general equilibrium. Households purchase across locations, while firms enter and compete for local labor and land. In the illustrative economy, a minimum requirement reduces restaurant enterprise measure by 65.8%, yet spatial concentration changes little. Retail expands while restaurants contract. An upper quantity bound raises residential concentration and lowers employment concentration. Food-demand restrictions can hence change the composition of local services substantially while producing small and different residential and employment responses.
+    arXiv:2612.40729v1 Announce Type: new  Abstract: Which capital provider should finance a socially valuable project: a private investor, an endowed foundation, or government? We compare their financing authority when an implementing organization invests before later funds may be reallocated. Private and public providers choose costly protection; the foundation's existing purpose restricts eligible alternatives. The main result links private contract adjustment to the socially preferred provider. In an explicit binary payoff family, greater agreement between private and social rankings weakly increases welfare with protection held fixed and changes the distribution of private outside payoffs. We derive a nonempty parameter region in which the investor reduces protection, lowering investment and social welfare while increasing its financial surplus. The preferred provider may consequently switch to philanthropy or government, holding their characteristics fixed and maintaining strict nons
     
-[^9]: 不确定性下社会评价的确定性等价最大最小原则
+[^9]: 赠款还是贷款？稀缺条件下的影响力资本配置
 
-    A Certainty-Equivalent Maximin Principle for Social Evaluation under Uncertainty
+    Grant or Loan? Allocating Impact Capital under Scarcity
 
-    [https://arxiv.org/abs/2612.39001](https://arxiv.org/abs/2612.39001)
+    [https://arxiv.org/abs/2612.40709](https://arxiv.org/abs/2612.40709)
 
-    该论文以个体“确定性等价福利”衡量不确定消费分配下的福祉，并证明一致无差异、响应性与新公平公理（对伴随收益的厌恶）在无需期望效用假设的前提下，即可导出优先关照最低确定性等价福利个体的最大最小原则及其leximin完全排序。
+    本文刻画了公益基金会在优先级债权人将次级债务计入约束性总债务条款时的赠款—次级贷款最优配置，证明在没有边际容量成本等扭曲时小额可回收贷款优于纯赠款，且在内点最优处更严格的债务计入规则不会提高基金会最大化的使命价值。
 
     
 
-    我们研究个体消费是状态依存、结果不确定时的社会评价问题。对于每个个体，我们通过询问何种在两种状态下都保持恒定的消费水平会使她对该不确定分配感到无差异来评价该分配，这一共同水平即她的确定性等价福利。随后我们研究一个最大最小原则，该原则赋予确定性等价福利最低的个体以优先权。在一个正规的非参数化两状态偏好域上——该域包含常见的期望效用偏好，但并不强加期望效用假设——我们证明，一致无差异、响应性以及一个新的公平公理（对伴随收益的厌恶）共同蕴含这一原则：只要某一分配的最小确定性等价福利水平严格高于另一分配，它在社会评价中就必须被严格偏好。确定性等价leximin排序则提供了一个自然的完全扩展，用于解决最小福利水平出现并列时的排序问题。
+    一个纯使命型基金会可以通过赠款、次级贷款或二者的组合为受助方提供资金，同时垫付相同金额的现金。我们刻画了当优先级债权人将次级债务计入具有约束力的总债务限制条款时基金会的这一选择。由此导致的商业借款缩减，会与未来公益贷款回收所承载的使命价值形成竞争。我们给出了一个精确的赠款条件，用以区分“契约具有约束力”与“借款额度尚未用尽”这两种情形：在不存在边际容量成本或其他扭曲时，小额可偿还成分优于纯赠款。更严格的债务计入规则在固定贷款金额下会降低当前规模，但可能提高也可能降低最优贷款本金，部分原因在于它改变了可用于偿还基金会的现金。在内点最优解处，即使贷款本金增加，更严格的计入规则也无法提高基金会所实现的最大化使命价值；该结论在合同边界处未必成立。已执行的公益金融协议……（原文摘要在此处截断）
 
-    arXiv:2612.39001v1 Announce Type: new  Abstract: We study social evaluation when individual consumption is state contingent and outcomes are uncertain. For each individual, we evaluate an uncertain allocation by asking what constant consumption level in both states would make her indifferent to that allocation. This common level is her certainty-equivalent welfare. We then study a maximin principle that gives priority to the individual with the lowest certainty-equivalent welfare. On a regular nonparametric two-state preference domain that contains familiar expected-utility preferences but does not impose expected utility, we show that Unanimous Indifference, Responsiveness, and a new equity axiom (Aversion to Attendant Gains) imply this principle: whenever one allocation has a strictly higher minimum certainty-equivalent welfare level than another, it must be strictly socially preferred. The certainty-equivalent leximin ordering provides a natural complete extension, resolving tied mi
+    arXiv:2612.40709v1 Announce Type: new  Abstract: A purpose-only foundation can finance a recipient with a grant, a subordinated loan, or both, while advancing the same amount of cash. We characterise the choice when a senior lender counts junior debt in a binding total-debt covenant. The resulting reduction in commercial borrowing competes with the mission value of future philanthropic loan recoveries. An exact grant condition distinguishes a binding covenant from unused borrowing headroom: absent a marginal capacity cost or another distortion, a small repayable component dominates a pure grant. Stricter counting reduces current scale at any fixed loan amount but may raise or lower the optimal loan principal, partly because it changes the cash available to repay the foundation. At an interior optimum, stricter counting cannot increase the foundation's maximised mission value even when loan principal increases; the result need not hold at contract boundaries. Executed social-finance agr
     
-[^10]: 一个跨政治辖区的人类与地球系统协调多尺度数据集
+[^10]: 使用序贯近似贝叶斯计算估计非线性动态随机一般均衡（DSGE）模型
 
-    A harmonised multiscale dataset of human and Earth systems across political jurisdictions
+    Sequential ABCs to Estimate Nonlinear DSGEs
 
-    [https://arxiv.org/abs/2612.38928](https://arxiv.org/abs/2612.38928)
+    [https://arxiv.org/abs/2612.40644](https://arxiv.org/abs/2612.40644)
 
-    该研究提出了Matrioskale数据集，将1850-2025年间来自80个开放数据源的19,137个人类与地球系统指标统一整合到行政区、国家、国家组和全球四个嵌套空间层级上，并提供领土与人口加权平均值，从而消除跨尺度分析中的隐性不一致性。
+    该论文提出将近似贝叶斯计算（ABC）嵌入自适应调整核带宽的序贯蒙特卡洛算法，并结合覆盖整个先验支撑集的神经网络代理模型，从而有效实现对非线性DSGE模型的贝叶斯估计。
 
     
 
-    耦合的人类与地球系统过程在嵌套的地理尺度上展开。然而，环境观测数据建立在规则网格之上，而社会经济统计则遵循随时间变化的政治边界。局限于单一尺度的分析会遗漏大量的国家内部差异，而在边界未对齐、有效单元和权重缺失的情况下进行跨尺度转换会引入隐性的不一致性。我们提出了Matrioskale，这是一个协调的多尺度数据集，包含来自80个开放数据源、涵盖28个领域的19,137个人类与地球系统指标。该数据集主要覆盖1850-2025年，连接了四个嵌套层级——3,205个一级行政区、260个版本化的国家和领土、54个国际划分体系中的973个国家组，以及全球范围——同时还包含测地海岸带。精确的多边形-网格相交计算同时提供了领土加权和人口加权两种平均值（人口加权可使一个国家的平均温度变化超过10……
+    非线性动态随机一般均衡（DSGE）模型的估计面临两个计算挑战：模型需要在大量参数取值下进行求解，且似然函数需要用非线性滤波器进行近似。这两个挑战各自都已存在独立的应对方法，我们在一个贝叶斯流程中将这两种思路结合起来。我们将近似贝叶斯计算（ABC）——它只需对模型进行模拟，并将模拟得到的样本统计量与观测数据进行比较——嵌入到序贯蒙特卡洛算法中，该算法自适应地降低核带宽，并在ABC似然函数的近似变得不稳定之前停止。模型通过一个覆盖整个先验支撑集的神经网络代理模型仅需求解一次。我们以一个不可逆投资模型为例演示了该方法。
 
-    arXiv:2612.38928v1 Announce Type: cross  Abstract: Coupled human and Earth system processes unfold across nested geographical scales. However, environmental observations sit on regular grids whereas socioeconomic statistics follow political borders that change over time. Analyses confined to a single scale miss substantial within-country variation, and moving across scales without aligned boundaries, valid cells, and weights introduces silent inconsistencies. We present Matrioskale, a harmonised multiscale dataset of 19,137 human and Earth system indicators drawn from 80 open sources across 28 domains. Spanning mainly 1850-2025, it links four nested levels - 3,205 first-order subnational regions, 260 versioned countries and territories, 973 country groups in 54 international partitions, and the globe - alongside geodesic coastal bands. Exact polygon-grid intersections provide both territorial and population-weighted averages (which can shift a country's mean temperature by more than 10
+    arXiv:2612.40644v1 Announce Type: new  Abstract: The estimation of nonlinear dynamic stochastic general equilibrium (DSGE) models poses two computational challenges: the model has to be solved for many parameter values, and the likelihood function has to be approximated with a nonlinear filter. Each challenge has been circumvented individually, and we combine the two ideas in a Bayesian procedure. We embed approximate Bayesian computation (ABC), which only requires simulating the model and comparing simulated to observed sample statistics, into a sequential Monte Carlo algorithm that lowers the kernel bandwidth adaptively and stops before the approximation of the ABC likelihood becomes unstable. The model is solved once with a neural network surrogate that covers the entire prior support. We illustrate the method with an irreversible investment model.
     
-[^11]: 铭记于心：心血管事件后生存预期的校准、预测效度与修正
+[^11]: 进入指数：AI基准分数会对权威排行榜做出反应吗？
 
-    Taking It to Heart: Calibration, Predictive Validity, and the Revision of Survival Expectations after a Cardiovascular Event
+    Entering the Index: Do AI Benchmark Scores Respond to a Leading Leaderboard?
 
-    [https://arxiv.org/abs/2612.38850](https://arxiv.org/abs/2612.38850)
+    [https://arxiv.org/abs/2612.40417](https://arxiv.org/abs/2612.40417)
 
-    欧洲女性的主观生存预期系统性低于其实际生命表概率，且这一落差与各国生存率的性别差距同步扩大，但这些主观预期仍具有重要的预测效度。
+    该研究发现，基准一旦进入Artificial Analysis智能指数，同等总体能力的AI模型在其上的得分会显著提高0.37个标准差，且该效应仅出现在推理模型中，表明AI开发者很可能针对权威排行榜所奖励的基准进行了优化。
 
     
 
-    在欧洲所有国家中，女性都比男性长寿，但在老年阶段她们报告的健康状况却更差。我们证明这种“健康-生存悖论”同样延伸到了人们的生存信念上。欧洲健康、老龄化与退休调查（SHARE，涵盖28个国家，2004-2022年）询问受访者在0到100的量表上评估自己活到某一目标年龄的概率。生命表显示，女性达到这些年龄的概率比男性高出9个百分点，然而男性平均给出63%，女性仅给出61%。女性陈述的预期比其生命表概率低10个百分点，而男性的预期则与其生命表概率基本相符，且这一落差在女性生存优势最大的地区最为显著：在26个国家中，该落差与各国生存率的性别差距呈一一对应地扩大。即使采用纳入预测死亡率改善的队列生命表，这一模式依然不变。这些主观信念确实承载着真实信息：在控制健康等条件的情况下，陈述概率高出10个百分点的受访者在跟踪调查期间的死亡风险降低7%。
+    AI开发者在第三方综合指数所奖励的基准上展开竞争。利用Artificial Analysis排行榜的存档，我们逐日恢复了其智能指数的构成，并研究了2025-26年间四次修订中进入该指数的十个基准。描述性发现十分稳健：在总体能力相同的模型之间进行比较，在某个基准进入指数后发布的模型，相对于指数地位未发生变化的基准，在该基准上的得分高出0.37个标准差（当以十个基准修订作为处理单位时，95%置信区间为0.28-0.47）。这种上升在纳入指数之前并不存在，在模型内部和模型家族内部依然成立，在加入同领域类别的对照组后依然成立，并不反映Artificial Analysis的重新评分，且仅限于推理模型。至于该指数是否是其原因，尚无法被因果识别。主要的替代解释是新基准本身会迅速改进，而答案取决于比较方式：净……（摘要原文在此处截断）
 
-    arXiv:2612.38850v1 Announce Type: new  Abstract: Women outlive men in every European country, yet at older ages they report worse health. We show that this health-survival paradox extends to survival beliefs. The Survey of Health, Ageing and Retirement in Europe (28 countries, 2004-2022) asks respondents the chance, from 0 to 100, of living to a target age. Life tables put women's chances of reaching these ages nine percentage points above men's, yet men state 63% on average and women 61%. Women's stated expectations fall 10 points short of their life-table chances while men's are close, and the shortfall is largest where women's survival advantage is largest: across 26 countries it widens one-for-one with the national sex gap in survival. Cohort life tables, incorporating projected mortality improvements, leave this pattern unchanged. These beliefs carry real information: respondents who state a 10-point higher chance face a 7% lower hazard of dying during the panel, holding health co
+    arXiv:2612.40417v1 Announce Type: new  Abstract: AI developers compete on the benchmarks that third-party composite indices reward. Using an archive of the Artificial Analysis leaderboard, we recover the composition of its Intelligence Index day by day and study the ten benchmarks that entered it in four revisions in 2025-26. The descriptive finding is robust: comparing models of the same general capability, those released after a benchmark enters score 0.37 standard deviations higher on it, relative to benchmarks whose index status did not change (95% interval 0.28-0.47 when the ten benchmark-revisions are the units of treatment). The rise is absent before inclusion, holds within models and model families and against controls from the same domain class, does not reflect AA's re-scoring, and is confined to reasoning models. Whether the index causes it is not identified. The main alternative is that new benchmarks improve quickly anyway, and the answer depends on the comparison: net of 
     
-[^12]: 人工智能与劳动力泡沫：大规模就业兴衰的一般均衡理论
+[^12]: 最大似然价值：一种源自相对市场价格、独立于货币的价值标准
 
-    AI and the Labor Bubble: A General Equilibrium Theory of the Rise and Fall of Mass Employment
+    Maximum-Likelihood Value: A Currency-Independent Standard of Value from Relative Market Prices
 
-    [https://arxiv.org/abs/2612.38693](https://arxiv.org/abs/2612.38693)
+    [https://arxiv.org/abs/2612.40219](https://arxiv.org/abs/2612.40219)
 
-    该论文构建一般均衡模型并提出“劳动力泡沫”概念，揭示自动化会先扩大工资就业、最终将其消灭，表明大规模工资就业可能只是市场经济发展中的历史偶然现象而非永久性特征。
+    该论文提出了“最大似然价值”（MLV）框架，通过建模与观测价格最一致的价值变化，构建了一种不依赖任何报价货币的价值度量，可作为国际估值的中立金融锚定候选标准。
 
     
 
-    人工智能的进步引发了人们对机器可能取代大量工人的担忧。我们构建了一个一般均衡模型，解释自动化如何可能先扩大工资就业、最终又将其消灭。自动化虽然减少了员工所需完成的任务，但也能帮助企业家监督更多生产活动。随着更具生产力的企业不断扩张，一些个体经营者为他人工作反而能获得更高收入。然而，当自动化接近完成时，即使是大企业也仅需少量员工。我们将工资劳动者在人口中占比这种先升后降的现象称为“劳动力泡沫”，这一概念揭示了大规模工资就业可能是市场经济中一个具有历史偶然性的特征。我们证明，若产出中的工资份额具有非负的初始斜率，则工资就业最初会上升，且其峰值晚于工资份额的峰值。该结论在我们模型中对于企业家能力与工人能力之间的任何相关性均成立。
+    我们提出一种由市场价格推导出的中性价值度量，作为国际估值的候选金融锚定标准。市场价格揭示了交换比率，但如何跨日期比较价值仍是悬而未决的问题。我们对交换价值的变化进行建模，并选择与观测价格一致的最可能变化。从几何归一化出发，我们通过逐步纳入资产间规模和依赖性的差异，推导出最大似然价值（MLV）。对于固定的资产选择和估计程序，所估计的价值变化对标价货币具有不变性。我们使用货币和全球股票来演示该计算方法。虽然作为金融锚定标准的实际验证仍是一项开放任务，但该框架提供了一种从市场价格更新共同指数的方法，而无需固定任何货币或资产的价值。
 
-    arXiv:2612.38693v1 Announce Type: new  Abstract: Advances in artificial intelligence have raised concerns that machines could displace large numbers of workers. We develop a general equilibrium model that explains how automation might first expand wage employment and eventually eliminate it. Automation leaves fewer tasks for employees but can also help entrepreneurs oversee more production. As more productive firms expand, some proprietors can earn more working for someone else. When automation is nearly complete, however, even large firms need few employees. We call the resulting rise and fall in the population share of wage earners the labor bubble, which captures the idea that mass wage employment may be a historically contingent feature of market economies. We prove that if the wage share of output has a nonnegative initial slope, wage employment initially rises and peaks later than the wage share. This holds for every correlation between entrepreneurial and worker ability in our b
+    arXiv:2612.40219v1 Announce Type: cross  Abstract: We propose a neutral measure of value derived from market prices as a candidate financial anchor for international valuation. Market prices reveal exchange ratios but leave open how to compare values across dates. We model changes in exchange value and select the most likely changes consistent with observed prices. Starting from geometric normalization, we derive Maximum-Likelihood Value (MLV) by successively incorporating differences in scale and dependence across assets. For a fixed asset selection and estimation procedure, the estimated value changes are invariant to the currency of quotation. We illustrate the calculation using currencies and global equities. While practical validation as a financial anchor remains an open task, the framework provides a way to update a common index from market prices without fixing the value of any currency or asset.
     
-[^13]: 自约束条件下两全其美赌博机的遗憾下界
+[^13]: 关于矩约束模型中估计与识别稳健推断的非线性特征值方法
 
-    Regret Lower Bounds for Best-of-Both-Worlds Bandits under Self-Bounding Constraints
+    On Nonlinear Eigenvalue Methods for Estimation and Identification-Robust Inference in Moment Restriction Models
 
-    [https://arxiv.org/abs/2612.38682](https://arxiv.org/abs/2612.38682)
+    [https://arxiv.org/abs/2612.40205](https://arxiv.org/abs/2612.40205)
 
-    该论文证明了自约束条件下两全其美赌博机的最小最大遗憾下界，其与损坏水平相关的√(CS log(TΔ/C))项与Tsallis-INF算法已知上界的主项相匹配，并较已有下界结果有对数因子级别的改进。
+    该论文利用广义经验似然表示，为连续更新估计量（CUE）建立了非线性特征值刻画，从而针对线性和多项式矩约束模型提供了一种快速、可靠且对识别问题稳健的估计与推断方法。
 
     
 
-    我们研究了自约束条件下“两全其美”（best-of-both-worlds）赌博机问题的遗憾下界。对于K个臂和T轮的情形，该约束要求遗憾至少为间隙参数Δ乘以除固定臂 i* 之外各臂的期望选择次数减去损坏水平C。当损失可能依赖于过去的动作时，我们证明了在C的中间取值范围内，所有策略的最小最大遗憾下界的阶为√(CS log(TΔ/C))，其中S=(K-1)/Δ。我们的下界在常数因子内匹配了Masoudian等人(2021)针对Tsallis-INF算法所得上界的主项，并将Ito等人(2021)下界中的√(CK/Δ)项改进了√(log(TΔ/C))量级的因子。当损失在第一轮开始前就已确定时，对于固定的K和Δ，最小最大遗憾中依赖于C的项的阶为√(CS)。对于依赖于臂的间隙参数，我们的下界表明……（摘要原文在此处截断）
+    尽管Hansen等人（1996）提出的连续更新估计量（CUE）具有吸引人的理论性质，但它在广义矩估计的实际应用中使用有限。一个潜在的原因是，即使在简单的线性矩约束下，其非凸准则函数也可能表现出高度不规则的行为以及多个局部极值，这使得传统的优化方法不可靠。这些困难在存在大量弱识别矩条件和异方差性的情形中尤其严重，而这恰恰是该估计量最具吸引力的场景。基于广义经验似然表示，我们得到了CUE的非线性特征值刻画。对于线性和多项式矩约束，这一刻画提供了一种快速且可靠的估计程序，其除了计算特征值之外均具有解析形式。我们进一步展示了相关的特征值刻画如何……（摘要原文在此处截断）
 
-    arXiv:2612.38682v1 Announce Type: cross  Abstract: We study regret lower bounds for best-of-both-worlds bandits under a self-bounding constraint. For $K$ arms and $T$ rounds, the constraint requires regret to be at least the gap parameter $\Delta$ times the expected number of selections of arms other than a fixed arm $i^*$ minus the corruption level $C$. When losses may depend on past actions, we prove a minimax lower bound of order $\sqrt{CS\log(T\Delta/C)}$ over all policies for an intermediate range of $C$, where $S=(K-1)/\Delta$. Our bound matches the leading term of the upper bound of \citet{Masoudian2021} for Tsallis-INF up to a constant factor and improves on the $\sqrt{CK/\Delta}$ term in the lower bound of \citet{Ito2021onoptimal} by a factor of order $\sqrt{\log(T\Delta/C)}$. When losses are determined before the first round, the term depending on $C$ in the minimax regret is of order $\sqrt{CS}$ for fixed $K$ and $\Delta$. For arm-dependent gap parameters, our lower bound fo
+    arXiv:2612.40205v1 Announce Type: new  Abstract: Despite its attractive theoretical properties, the continuously updating estimator (CUE) of Hansen et al. (1996) has seen limited use in applications of the generalized method of moments. One potential reason is that, even under simple linear moment restrictions, its nonconvex criterion can exhibit highly irregular behavior and multiple local extrema that make conventional optimization methods unreliable. These difficulties are particularly consequential in settings with many weakly identifying moment conditions and heteroskedasticity, precisely where this estimator is most attractive. Building on a generalized empirical likelihood representation, we obtain a nonlinear eigenvalue characterization of the CUE. For linear and polynomial moment restrictions, this characterization yields a fast and reliable estimation procedure that is analytical up to the computation of eigenvalues. We further show how related eigenvalue characterizations al
     
-[^14]: 外交中的生成式人工智能：来自联合国的证据
+[^14]: 基于投影的回归设定检验的梯度下降更新方法
 
-    Generative AI in diplomacy: Evidence from the United Nations
+    Gradient descent updates for a projection-based test of regression specification
 
-    [https://arxiv.org/abs/2612.38665](https://arxiv.org/abs/2612.38665)
+    [https://arxiv.org/abs/2612.40192](https://arxiv.org/abs/2612.40192)
 
-    该研究利用商业AI检测器分析联合国11,000多份国家声明，发现2026年有43%至53%的声明含有AI生成文本，且这种使用在外交官数量少、人均收入低的国家最为普遍，表明AI辅助起草可以弥补外交资源的不足。
+    该论文提出了一种计算简单的投影式回归设定检验方法，通过固定次数的梯度下降步骤更新投影方向，在原假设下方向保持接近初始值从而获得可处理的渐近零分布，在备择假设下则自适应地寻找能揭示模型设定错误的方向。
 
     
 
-    我们考察了生成式人工智能在联合国外交声明中的使用程度。我们使用两款商业AI检测器Pangram和GPTZero，对2022年至2026年期间的11,000多份国家声明进行评分，并报告了三项关键发现。首先，虽然在ChatGPT发布之前检测器未标记任何声明，但在2026年，它们将43%至53%的声明识别为至少包含部分AI生成的文本。其次，这一现象在外交官较少且人均收入较低的国家中最为普遍，而在大国及共同协商形成的决议中比例最低。第三，被AI标记的声明与同一国家的其他声明相比，使用了更长的词汇、更多的名词化和更短的句子，但我们没有发现内容同质化的有力证据。我们的研究结果表明，AI辅助起草可能弥补外交资源的不足，并讨论了其对国际参与的影响。
+    回归设定检验评估预定模型的残差在给定回归变量的条件下均值是否为零。以单个指数替代完整的回归变量向量进行条件化可以缓解维度灾难。然而，在原假设下，单个指数的投影方向并非唯一确定。这种“不可识别性”在自适应选择方向时会使统计推断变得复杂，而对方向进行全局搜索的计算成本可能很高。为了解决这些困难，我们提出了一个计算简单的检验方法，该方法使用固定次数的梯度下降步骤来更新投影方向。在原假设下，更新后的方向保持接近其初始值，从而产生易于处理的渐近零分布。在备择假设下，更新过程会自适应地寻找能够揭示模型设定错误的方向。我们还建立了野自助法用于近似检验统计量零分布的渐近有效性。
 
-    arXiv:2612.38665v1 Announce Type: cross  Abstract: We examine the extent to which generative AI is used in diplomatic statements at the United Nations. We score more than 11,000 national statements from 2022 to 2026 with two commercial AI detectors, Pangram and GPTZero, and report three key findings. First, whereas the detectors flag no statements before the release of ChatGPT, in 2026 they identify between 43 and 53 percent of statements as incorporating at least some AI-generated text. Second, prevalence is highest among countries with fewer diplomats and low per-capita income, and lowest among major powers and in jointly negotiated resolutions. Third, AI-flagged statements use longer words, more nominalizations, and shorter sentences than other statements by the same country, but we do not find strong evidence of homogenization of content. Our findings suggest that AI-assisted drafting may compensate for a lack of diplomatic resources, and we discuss implications for participation, 
+    arXiv:2612.40192v1 Announce Type: cross  Abstract: Tests of regression specification assess whether the residual from a prespecified model has mean zero conditional on the regressors. Conditioning on a single index in place of the full regressor vector can mitigate the curse of dimensionality. Under the null, however, the projection direction for the single index is not uniquely determined. This ``lack of identification'' can complicate inference when the direction is chosen adaptively, and a global search over directions can be computationally demanding. To address these difficulties, we propose a computationally simple test that updates the direction using a fixed number of gradient descent steps. Under the null, the updated direction remains close to its starting value, yielding a tractable asymptotic null distribution. Under the alternative, the updates adaptively seek directions that reveal misspecification. We also establish the asymptotic validity of a wild bootstrap for approxi
     
-[^15]: 使用选择性盲化的AI智能体进行重复验证与设定范围分析
+[^15]: 多人Blackwell博弈中的近似均衡
 
-    Replications and specification range analyses with selectively blinded AI agents
+    Approximate Equilibria in Multiplayer Blackwell Games
 
-    [https://arxiv.org/abs/2612.38654](https://arxiv.org/abs/2612.38654)
+    [https://arxiv.org/abs/2612.40161](https://arxiv.org/abs/2612.40161)
 
-    本研究利用选择性盲化（不告知原始结论）的AI智能体重新分析166项社会与行为科学研究，发现中立分析显著降低结果重现率，而反驳分析几乎推翻所有已发表发现的统计显著性，揭示了分析者灵活性与选择性对科学结论的深远影响。
+    本文证明了在有限参与人和动作、可数公共状态、完美监测及有界Borel收益的多人随机博弈中，对任意ε>0均存在独立行为策略下的Nash ε-均衡，从而将均衡存在性结果推广至多人Blackwell博弈且允许状态转移依赖完整博弈历史的情形。
 
     
 
-    已发表的科学发现往往反映了分析同一数据的众多合理方法中的一种。重新分析通常会向分析人员展示原始研究发现，这可能影响他们的分析选择。本研究使用AI智能体重新分析了社会与行为科学领域的166项研究，仅向其提供假设和数据。在每项研究的五个独立会话中，智能体首先进行其认为最合适的分析（中立分析），然后分别寻找支持（支持分析）和反驳（反驳分析）该假设的证据。在5%的显著性水平上，92%的已发表结果显著，而中立分析中仅68%显著，支持分析中则高达96%。在0.1%的显著性水平上，已发表分析与中立分析产生显著结果的频率相近（分别为39%和37%）。反驳分析推翻了几乎所有已发表发现的统计显著性，并在约五分之一的情况下产生了方向相反的显著效应。结果的范围……
+    我证明了每一个具有有限数量参与人和动作、可数多个公共状态、完美监测以及有界Borel收益的多方随机博弈，对于任意ε>0，都存在独立行为策略下的Nash ε-均衡。该结果涵盖了多人Blackwell博弈作为单状态情形，并允许下一状态的分布依赖于整个博弈历史。我构造了能以高概率引导至存在近似均衡的子博弈的有限计划，并展示了如何将这些计划扩展到无限博弈过程，使得即使参与人永久偏离，其所能获得的额外收益也不超过ε。
 
-    arXiv:2612.38654v1 Announce Type: cross  Abstract: Published scientific findings often reflect one of many defensible ways to analyse the same data. Reanalyses typically reveal the original findings to analysts, potentially influencing their analytical choices. Here we use AI agents to reanalyse 166 studies in the social and behavioural sciences, providing only the hypothesis and the data. In five separate sessions per study, agents first conducted the analysis they considered most appropriate (Neutral), then searched for evidence supporting (Pro) and contradicting (Contra) the hypothesis. At the 5% level, 92% of published results were significant, against 68% of Neutral and 96% of Pro analyses. At the 0.1% level, published and Neutral analyses yielded significant results similarly often (39% and 37%). Contra analyses overturned the statistical significance of nearly all published findings and yielded significant effects in the opposite direction in about one fifth. The range of result
+    arXiv:2612.40161v1 Announce Type: new  Abstract: I prove that every multiplayer stochastic game with finitely many players and actions, countably many public states, perfect monitoring, and bounded Borel payoffs admits a Nash $\varepsilon$-equilibrium in independent behavior strategies for every $\varepsilon>0$. The result covers multiplayer Blackwell games as the one-state case and allows the distribution of the next state to depend on the entire history of play. I construct finite plans that lead with high probability to a subgame that admits an approximate equilibrium. I show how to extend these plans to infinite play so that no player can gain more than $\varepsilon$ even by deviating forever.
     
-[^16]: 对抗性招聘
+[^16]: 韩国受人工智能影响的职业中青年就业份额与壮年群体教育提升
 
-    Adversarial Hiring
+    Youth Employment Shares and Prime-Age Educational Upgrading in AI-Exposed Occupations in Korea
 
-    [https://arxiv.org/abs/2612.38607](https://arxiv.org/abs/2612.38607)
+    [https://arxiv.org/abs/2612.40114](https://arxiv.org/abs/2612.40114)
 
-    该论文将招聘筛选建模为博弈，区分信号增强型与信号侵蚀型技术，发现生成式AI侵蚀了简历文本中的信号，促使企业通过招聘中介、内推、经验资历凭证和加强面试等传统方式来防御。
+    本研究基于韩国2016-2026年劳动力调查数据发现，AI暴露程度越高的职业青年就业份额下降越多，且这种下降主要由壮年群体的就业变化（伴随其教育水平的提升）所驱动，而非青年就业本身的变化。
 
     
 
-    我们研究了影响招聘信号的技术在两种截然不同的情境下对劳动力市场的影响：2023年以来求职者对生成式AI的使用，以及2010年代企业对自动化测评的采用。我们将招聘筛选建模为一个博弈，其中技术选择会改变信息环境，企业则内生地制定筛选政策。该模型区分了“信号增强型”技术与“信号侵蚀型”技术，并对二者对招聘的影响做出了相反的预测。我们使用一个新的面板数据进行检验，该数据关联了近1万家企业（占美国就业的12%）的招聘流程与结果。通过追踪求职者简历随时间的变化，我们发现AI侵蚀了文本中的信号。对于在缺乏“AI无法伪造信号”的职业中的初级岗位，企业通过更多地使用招聘人员和内推等传统渠道进行招聘、更加依赖工作经验和资历凭证、并加强面试等方式来抵御信号侵蚀。
+    2016年，韩国35-54岁的工薪劳动者持有高等教育学位的可能性低于20-29岁的年轻人（52.5%对59.6%）。到2026年，这一排名发生了逆转（71.0%对63.4%）。我们利用韩国地区劳动力调查（2016年下半年至2026年上半年）的20个半年度数据波次，考察这一变化对解读暴露于人工智能（AI）的职业中青年就业份额的含义。通过比较2021-2022年与2023年至2026年上半年，在基准AI暴露指数上每高出一个标准差的职业，其青年份额额外下降了1.08个百分点。精确对称分解显示，壮年与青年就业变化分别贡献了-1.19和+0.11个百分点，而基准青年人数估计为+0.42对数点（95%置信区间为-3.46至+4.30）。在替代性暴露度量下，壮年就业同样作出了更大的估计贡献。
 
-    arXiv:2612.38607v1 Announce Type: cross  Abstract: We study the labor market consequences of technologies that affect signals in hiring across two contrasting settings: applicant use of generative AI since 2023 and firm adoption of automated assessments in the 2010s. We model screening as a game in which technology choices alter the information environment and firms endogenously set screening policies. The model distinguishes signal-enhancing from signal-eroding technologies, and makes opposing predictions for their impacts on hiring. We test the model using a new panel linking hiring processes and outcomes for nearly 10,000 firms, comprising 12% of US employment. Tracking changes in workers' resumes over time, we find that AI erodes signal in text. For entry-level roles in occupations with few AI-proof signals, firms defend against signal erosion by hiring more through traditional channels like recruiters and referrals, relying more on experience and credentials, intensifying intervie
+    arXiv:2612.40114v1 Announce Type: new  Abstract: In 2016, Korean wage earners aged 35-54 were less likely to hold a tertiary degree than those aged 20-29 (52.5% versus 59.6%). By 2026, the ranking had reversed (71.0% versus 63.4%). We use 20 semiannual waves of Korea's Local Area Labor Force Survey (2016H2-2026H1) to examine what this change means for interpreting youth employment shares in occupations exposed to artificial intelligence (AI). Comparing 2021-2022 with 2023 through the first half of 2026, occupations one standard deviation higher on our baseline AI exposure index saw a 1.08 percentage point larger decline in the youth share. Exact symmetric decomposition shows that changes in prime-age and youth employment contributed -1.19 and +0.11 percentage points, respectively, while the baseline youth headcount estimate was +0.42 log points (95% confidence interval, -3.46 to +4.30). Prime-age employment also made the larger estimated contribution under alternative exposure measures
     
-[^17]: 敏感性族的点估计
+[^17]: 平滑模糊性、概率复杂性与自助法
 
-    Point Estimation for Sensitivity Families
+    Smooth Ambiguity, Probabilistic Sophistication, and the Bootstrap
 
-    [https://arxiv.org/abs/2612.38496](https://arxiv.org/abs/2612.38496)
+    [https://arxiv.org/abs/2612.40102](https://arxiv.org/abs/2612.40102)
 
-    本文提出了一种基于总体极小极大遗憾准则的敏感性分析点报告方法，同时利用识别区间的中点与宽度信息，并在单边线性族情形下推导出简洁的四分之三规则。
+    本文刻画了具有概率复杂性的平滑模糊偏好，证明其等价于允许物种抽样先验或可交换加权自助先验，从而将经典自助法与贝叶斯自助法重新诠释为模糊性下的决策准则。
 
     
 
-    敏感性族记录了在识别假设的每一次允许偏离下，标量参数所对应的识别区间。我们研究从此类族中得到的点报告，其中基准可以是点识别的或部分识别的。针对平方误差下的点报告，我们提出了相对于一个知晓敏感性预算但仍面临其区间内部不确定性的预言者的总体极小极大遗憾准则。由此得到的点报告同时利用了每个区间的中点和宽度。当中点发生变化时，该点报告是两个绑定中点的加权平均；同样的预算也支持一个最不利先验。从点识别基准出发的单边线性族产生了四分之三规则，而截断线性族则给出了带估计边界的闭式扩展。附录中建立的潜在结果框架，从可观测的相容性与一个限制条件出发构造了敏感性曲线。
+    我们刻画了相对于概率测度 $q$ 具有概率复杂性的平滑模糊偏好。当 $q$ 为非原子测度时，该性质成立当且仅当该偏好允许一个以 $q$ 为基础概率的“物种抽样”先验。这一类先验包括在贝叶斯非参数统计中处于核心地位的先验，例如狄利克雷过程和 Pitman–Yor 过程。当 $q$ 是不同观测的经验分布时，概率复杂性成立当且仅当该偏好允许一个由“可交换加权自助法”生成的先验，从而将普通自助法和贝叶斯自助法重新诠释为模糊性下的决策准则。在狄利克雷过程先验下，我们得到二阶期望效用作为特例，以及乘数偏好和 Burg 熵散度偏好作为极限情形。
 
-    arXiv:2612.38496v1 Announce Type: new  Abstract: A sensitivity family records the identified interval for a scalar parameter at each permitted departure from an identifying assumption. We study point reports from such families, allowing the benchmark to be point-identified or partially identified. For squared-error point reporting, we propose population minimax regret relative to an oracle who knows the sensitivity budget but still faces the uncertainty within its interval. The resulting point report uses both the midpoint and the width of each interval. When midpoints vary, it is a weighted average of two binding midpoints; the same budgets support a least-favorable prior. A one-sided linear family starting from a point-identified benchmark yields a three-quarter rule, and a clipped linear family gives a closed-form extension with estimated bounds. A potential-outcomes framework, set out in an appendix, constructs the sensitivity curves from observable compatibility and a restriction 
+    arXiv:2612.40102v1 Announce Type: new  Abstract: We characterize smooth ambiguity preferences that are probabilistically sophisticated with respect to a probability measure $q$. For nonatomic $q$, this holds if and only if the preference admits a \textit{species-sampling} prior with base probability $q$. This class includes priors that are central to Bayesian nonparametric statistics, such as Dirichlet and Pitman--Yor processes. When $q$ is the empirical distribution of distinct observations, probabilistic sophistication holds if and only if the preference admits a prior generated by an \textit{exchangeably weighted bootstrap}, recasting the ordinary and Bayesian bootstraps as decision criteria under ambiguity. Under Dirichlet process priors, we obtain second-order expected utility as a special case and multiplier and Burg-entropy divergence preferences as limiting cases.
     
-[^18]: 具有累积疲劳与拥挤效应的动态资源配置中的平稳最优性
+[^18]: 神经理性批判——动态经济模型深度学习中的病理与对策
 
-    Stationary Optimality in Dynamic Resource Allocation with Cumulative Fatigue and Congestion
+    Kritik der Neuronalen Vernunft - Pathologies and Remedies in Deep Learning for Dynamic Economic Models
 
-    [https://arxiv.org/abs/2612.38494](https://arxiv.org/abs/2612.38494)
+    [https://arxiv.org/abs/2612.39990](https://arxiv.org/abs/2612.39990)
 
-    本文证明在累积疲劳与拥挤效应下，长记忆加长期平均收益准则时最优恒定混合策略即为平稳最优且不同于分散化均衡，但记忆衰减或规划者贴现/知晓截止日期且行动价值异质时，时变非平稳策略可严格提升收益，其极限值由行动频率路径上的凹规划刻画。
+    本文揭示了深度学习求解动态经济模型时的多种病理（次优配置、约束遗漏、长期水平错置、参数响应低估导致稳健性分析失真），并提出在网络中内嵌约束、非线性最小二乘训练及牛顿步修正等修复方案以保证经济结论可靠。
 
     
 
-    我们研究相同智能体之间的重复博弈，其中智能体从某一行动中获得的收益随该行动在过去出现频率的上升而下降，这种衰减既体现在智能体自身的历史中（疲劳），也体现在群体历史中（拥挤）。规划者何时应当随时间改变行动频率，而非维持平稳的混合策略？在长记忆与长期平均收益准则下，没有任何策略能优于最优的恒定混合策略，而该恒定混合通常不同于分散化均衡的混合。然而，当记忆发生衰减时，非平稳策略可以严格改善收益。在长记忆下，当行动价值是异质的，且规划者要么有耐心但对未来进行贴现，要么知道最终日期时，改变混合策略也严格更优。在这两种情形下，极限值通过行动频率路径上的一个凹规划求解得到。我们将基础模型在三个方向上进行了扩展：刻画最优的有限期限路径、实现规划者的…（原文摘要在此处截断）
+    我们展示了如何检验并修复基于仿真、无监督的深度学习求解器所得到的动态经济模型的解，这些模型超出了传统方法的适用范围。由于政策函数仅由均衡条件隐式定义，其中的微小误差是判断求解精度的主要依据；我们探讨了这些误差应小到什么程度，经济结论才算可靠。仅基于模型一阶条件进行的标准训练，可能在产生较小欧拉误差的同时收敛到次优的资源配置、遗漏偶尔紧的约束，并错置长期水平。当用一个网络跨不同参数值求解模型时，它还可能低估结果对参数变化的响应：这会导致结构性估计出现偏差，并且在稳健性分析中，最不准确的估计反而看起来最稳健。为了使这类求解器成为稳健的工具，我们将约束直接内嵌到网络中，采用非线性最小二乘法进行训练，并应用一次牛顿（Newton）……
 
-    arXiv:2612.38494v1 Announce Type: new  Abstract: We study repeated play by identical agents whose payoff from an action declines with the past frequency of that action, both in the agent's own history (fatigue) and in the history of the population (congestion). When should a planner vary action frequencies over time rather than maintain a stationary mix? With long memory and a long-run average payoff criterion, no strategy outperforms the best constant mix, which generally differs from the decentralized equilibrium mix. When memory fades, however, non-stationary strategies can strictly improve payoffs. Varying the mix is also strictly better under long memory when action values are heterogeneous and the planner either is patient but discounts the future or knows the final date. In both cases, the limit value solves a concave program over paths of action frequencies. We extend the base model in three directions. We characterize the optimal finite-horizon path, implement the planner's mi
+    arXiv:2612.39990v1 Announce Type: new  Abstract: We show how to check and repair solutions of simulation-based, unsupervised deep learning solvers for dynamic economic models beyond the reach of conventional methods. Because policies are defined only implicitly by equilibrium conditions, small errors in them serve as the primary evidence of accuracy; we ask how small they should be for economic conclusions to be reliable. Standard training on a model's first-order conditions can yield small Euler errors while converging to suboptimal allocations, missing occasionally binding constraints, and misplacing long-run levels. When one network solves a model across parameter values, it can also understate how outcomes respond to parameters: structural estimates are then biased, and in a robustness analysis the least accurate estimate looks the most robust. To make these solvers a robust tool, we build constraints directly into the network, train by nonlinear least squares, and apply one Newton
     
-[^19]: 关于一般 $\Omega^{\flat}$-离散凹效用函数
+[^19]: 当流动性可能内生时的AKM模型
 
-    On General $\Omega^{\flat}$-Discrete Concave Utility Functions
+    AKM When Mobility May Be Endogenous
 
-    [https://arxiv.org/abs/2612.38421](https://arxiv.org/abs/2612.38421)
+    [https://arxiv.org/abs/2612.39980](https://arxiv.org/abs/2612.39980)
 
-    该论文通过幺模交换系统提出了广义离散凹效用函数的统一框架，刻画了其封闭性与极大类等性质，并证明这类效用结构是存在普遍整数价格竞争均衡与有效配置的充要基础。
+    本文提出当劳动者流动性可能内生时，通过对选择施加同号假设来界定AKM模型中公司效应等关键参数的界限，并开发推断方法，在实证应用中获得了所有参数的有信息量界限。
 
     
 
-    我们通过与一个幺模交换系统相关的单一交换条件，在有限整数域上引入了离散凹效用函数。这一通用框架适用于各种不可分割商品，并刻画了普遍替代性、普遍单点改进以及幺模需求类型。我们建立了该类函数在聚合和线性扰动下的封闭性，刻画了极大类，并推导出剩余与福利的界。分离性结果给出了整数价格下的竞争均衡，并支持每一种有效配置。一个逆命题识别了在何种条件下普遍的整数价格均衡必然要求这种效用结构。这些结果为分析具有不可分割性时的均衡、福利与市场设计提供了一个基于效用的框架。
+    AKM模型中一个普遍的关注点是流动性（劳动者在不同单位间的流动）可能不是外生的。研究者通常使用流动者事件研究及相关诊断方法来评估这一问题。然而，在对选择行为不加任何限制的情况下，没有任何针对AKM对流动者平均工资变化拟合程度的检验能够确定估计结果是否存在偏误。我们展示了如何通过对选择施加“同号”假设（该假设同时涵盖了外生流动性以及诸如基于匹配收益进行分类等常见的替代情形），来对公司效应及其他单位效应进行界限估计。我们将这些界限方法扩展到文献中关注的众多参数上，并开发了相应的统计推断程序。在一项实证应用中，我们为我们所考虑的所有参数都获得了具有信息量的界限。
 
-    arXiv:2612.38421v1 Announce Type: new  Abstract: We introduce discrete concave utility functions on finite integer domains through a single exchange condition associated with a unimodular exchange system. This general framework accommodates a wide variety of indivisible commodities and characterizes universal gross substitutes, universal single improvement, and unimodular demand types. We establish closure under aggregation and linear perturbations, characterize maximal classes, and derive surplus and welfare bounds. Separation results yield competitive equilibrium with integer prices and support every efficient allocation. A converse identifies conditions under which universal integer-price equilibrium requires this utility structure. The results provide a utility-based framework for analyzing equilibrium, welfare, and market design with indivisibilities.
+    arXiv:2612.39980v1 Announce Type: new  Abstract: A common concern in AKM models is that mobility may not be exogenous. Researchers often use mover event studies and related diagnostics to assess this concern. Without restrictions on selection, however, no test of AKM's fit to movers' mean wage changes can establish whether the estimates are biased. We show how a shared-sign assumption on selection, which nests both exogenous mobility and common alternatives such as sorting on match gains, can be used to bound firm and other unit effects. We extend these bounds to many parameters of interest in the literature and develop procedures for inference. In an empirical application, we obtain informative bounds on all of the parameters we consider.
     
-[^20]: 具有基于期望的损失厌恶代理的主观团队评估
+[^20]: 什么阻碍了健康保险的参保？量化摩擦因素与政策应对
 
-    Subjective Team Evaluation with Expectations-Based Loss-Averse Agents
+    What Prevents Health Insurance Take-up? Quantifying Frictions and Policy Responses
 
-    [https://arxiv.org/abs/2612.38383](https://arxiv.org/abs/2612.38383)
+    [https://arxiv.org/abs/2612.39940](https://arxiv.org/abs/2612.39940)
 
-    基于期望的损失厌恶使低评估后的风险性支付能够阻止团队代理人偷懒，从而即使代理人间相互独立生产，相对、联合和独立评估都可能成为最优的主观团队评估方式。
+    研究发现未补偿医疗是阻碍《平价医疗法案》参保的最大因素——消除它可将参保率从32.5%大幅提升至84.1%，而用同等精算价值的公共保险替代未补偿医疗反而会导致保险交易所瓦解。
 
     
 
-    主观团队绩效评估倾向于锦标赛机制，因为委托人可以用其中一个代理人表现不佳时本会被浪费掉的资金来奖励另一个代理人。我展示了基于期望的损失厌恶如何改变这一权衡。当代理人的参考分布随努力程度调整时，低评估后的风险性支付可能比没有任何支付更糟，从而能够阻止偷懒行为。此时另一个代理人扮演了两种角色：当他也失败时，原本会被浪费的资金可以用来资助这笔支付，而他的信号则是使该支付具有风险性的随机化装置。因此，即使代理人是独立进行生产的，相对评估、联合评估和独立评估都可能各自成为最优选择。
+    尽管有丰厚的补贴，《平价医疗法案》健康保险交易所的参保率仍然很低。利用MEPS（医疗支出小组调查）数据，我们估计了一个均衡模型来评估参保的三大障碍：未补偿医疗、逆向选择和短视行为。我们发现未参保者仅为其医疗费用支付了29.5%。消除未补偿医疗比消除其他任一障碍更能提高参保率，参保率将从32.5%升至84.1%。该模型复现了2021-2025年增强补贴下的参保增长，这些补贴每年为每位消费者带来1,440美元的福利提升。若用具有同等精算价值的公共保险替代未补偿医疗，将导致保险交易所瓦解，且仅能适度提高福利。
 
-    arXiv:2612.38383v1 Announce Type: new  Abstract: Subjective team performance evaluation favors tournaments because the principal can reward one agent with funds that would otherwise be burned when the other performs poorly. I show how expectations-based loss aversion changes this trade-off. When agents' reference distributions adjust to effort, a risky payment after a low evaluation can be worse than nothing and thus deter shirking. The other agent then plays two roles. When he also fails, funds otherwise burned can finance this payment, and his signal is the randomization device that makes it risky. Relative, joint, and independent evaluation can each be optimal, even when agents produce independently.
+    arXiv:2612.39940v1 Announce Type: new  Abstract: Participation in the Affordable Care Act health insurance exchanges is low despite generous subsidies. Using MEPS data, we estimate an equilibrium model to evaluate three impediments to take-up: uncompensated care, adverse selection, and myopia. We find that the uninsured pay for only 29.5% of their care. Eliminating uncompensated care would raise participation more than eliminating either other impediment, from 32.5% to 84.1%. The model replicates enrollment growth under the 2021-2025 enhanced subsidies, which raised welfare by $1,440 per consumer annually. Replacing uncompensated care with public insurance of equal actuarial value would unravel the exchanges and raise welfare only modestly.
     
-[^21]: 一类潜在结果模型中尖锐界的高效估计
+[^21]: 一致且比例的基于批准的多赢家规则
 
-    Efficient Estimation of Sharp Bounds in a Class of Potential Outcomes Models
+    Consistent and Proportional Approval-Based Multiwinner Rules
 
-    [https://arxiv.org/abs/2612.38350](https://arxiv.org/abs/2612.38350)
+    [https://arxiv.org/abs/2612.37812](https://arxiv.org/abs/2612.37812)
 
-    本文将无单调性样本选择模型中主层平均处理效应的尖锐下界刻画为单一价格映射的唯一不动点，推导出可显式求解的标量矩方程并证明其可通过牛顿-二分迭代高效计算，所得估计量具有根号 $n$ 一致性、渐近正态性和半参数有效性。
+    该论文证明中立性是基于批准的多赢家选举中一致性与比例性无法兼得的关键障碍，并证明一旦放弃中立性，可构造出两个一致且多项式时间可计算的规则。
 
     
 
-    我们研究了总体份额仅被部分识别的主层内的平均潜在结果与平均处理效应。在不带单调性假设的样本选择模型中，未知的条件份额同时决定了修剪的数量和聚合权重。我们将尖锐下界刻画为一个映射的唯一不动点，该映射从候选处理效应映射到由由此产生的分配所隐含的平均处理效应。单一的“价格”决定了每个协变量取值处的最优份额。我们为该不动点推导出一个显式的标量矩方程，并刻画了需要多少次牛顿-二分法迭代才能使计算误差相对于抽样误差可以忽略不计。在适当的正则性条件下，我们的估计量具有根号 $n$ 一致性、渐近正态性以及半参数有效性。我们针对一般类别的潜在结果（模型）推导出了相应的矩方程。
+    我们研究了基于批准的委员会选举中，多项式时间可计算的规则能在多大程度上同时满足一致性与比例性。我们发现中立性是同时实现这些理想性质的关键障碍。即使是对于弱形式的中立性和非常基本的比例性形式，每个同时满足两者的 一致规则都是难以处理的：寻找获胜委员会是FNP难的，因此除非P=NP，否则无法在多项式时间内完成；而验证一个给定委员会是否获胜，除非NP=coNP，否则甚至不属于NP。一旦放弃中立性，就可能得到积极的结果。我们提出了两个一致的、多项式时间可计算的规则：一个扩展了D'Hondt方法，另一个满足正当代表。然而，对于其他比例性概念，放松中立性并不足够，因为完美代表和层状比例性均与一致性不相容，且这与计算复杂性无关。
 
-    arXiv:2612.38350v1 Announce Type: new  Abstract: We study average potential outcomes and average treatment effects within principal strata whose population shares are partially identified. In the sample selection model without monotonicity, the unknown conditional shares determine both the amount of trimming and the aggregation weights. We characterize the sharp lower bound as the unique fixed point of the map from a candidate treatment effect to the average treatment effect implied by the resulting allocation. A single price determines the optimal share at every covariate value. We derive an explicit scalar moment equation for this fixed point and characterize how many Newton--bisection iterations suffice to make computational error negligible relative to sampling error. Under suitable regularity conditions, our estimator is root-$n$ consistent, asymptotically normal, and semiparametrically efficient. We derive a corresponding moment equation for the general class of potential outcome
+    arXiv:2612.37812v1 Announce Type: cross  Abstract: We study the extent to which polynomial-time computable rules for approval-based committee elections can satisfy both consistency and proportionality. We identify neutrality as a key obstacle to achieving these desiderata simultaneously. Even for a weak form of neutrality and a very basic form of proportionality, every consistent rule satisfying both is intractable: finding a winning committee is FNP-hard and thus cannot be done in polynomial time unless P=NP, while verifying whether a given committee wins is not even in NP unless NP=coNP. Once neutrality is dropped, positive results become possible. We introduce two consistent, polynomial-time computable rules, one extending the D'Hondt method and one satisfying justified representation. For other notions of proportionality, however, relaxing neutrality does not suffice, as neither perfect representation nor laminar proportionality is compatible with consistency, regardless of computa
     
-[^22]: 以自回归基准检验高维预测
+[^22]: eBay上的AI谈判者：市场数据与通用智能之争
 
-    Testing High-Dimensional Forecasts against Autoregressive Benchmarks
+    AI Negotiators on eBay: Market Data versus General Intelligence
 
-    [https://arxiv.org/abs/2612.38230](https://arxiv.org/abs/2612.38230)
+    [https://arxiv.org/abs/2612.31168](https://arxiv.org/abs/2612.31168)
 
-    本文通过在Student-t冲击的GARCH递归标准冲击上进行分部积分，提出一个修正的预测包含统计量，纠正了高维预测相对于自回归基准（如HAR）样本外检验中因估计噪声方差计入不当而导致的中心偏移，并证明其一致渐近正态性且刻画了局部功效。
+    研究者基于eBay数百万条真实议价数据构建市场克隆体并以此训练了一个仅40亿参数的谈判模型，结果表明尽管前沿大模型能胜过人类谈判者，但这个凭借市场知识、采取“开局强硬、迟迟不让步”策略的小模型作为卖方能取得比前沿模型和人类都更优的成交价格。
 
     
 
-    样本外检验在判断众多预测变量是否优于自回归基准时，会将较大模型的估计噪声方差计入其成绩。当基准模型对目标变量的滞后项进行回归时（正如波动率预测中的HAR模型那样），预测权重依赖于它们所乘的新息，导致这种“信用”出现中心偏移。本文在具有Student-t冲击的GARCH递归的标准冲击中进行分部积分，得到一个修正的预测包含统计量，在无增量信号的零假设下，该统计量在每个预测时点的条件均值均为零。在通过扩展的预窗口样本估计冗余参数后，学生化统计量在GARCH-t类上具有一致渐近正态性。修正后的平方误差比较还附带一个均值为零的噪声惩罚项，其长期方差随预测权重在各窗口间重叠程度的增加而增大；当该重叠较大时，其局部功效随之下降。
+    我们为一个真实市场——eBay的“最佳报价”平台——构建了AI谈判者，并将它们与在该平台上交易的人类进行对比。利用数百万次谈判数据，我们首先微调了一个语言模型，以再现买家和卖家如何讨价还价以及他们所写的内容。这个市场的克隆体与留出的真实谈判高度吻合，并作为我们的实验平台：在其中，我们为交易者未观测到的保留价格设定了边界，让前沿大语言模型（LLM）取代人类交易者的位置，并通过强化学习训练了一个我们自己的小型谈判者。前沿LLM在谈判中胜过它们所面对的人类交易者。然而，一个在与市场克隆体对抗中训练的四十亿参数模型，作为卖方，其表现超越了前沿模型和人类卖家。它的优势在于对市场的了解，并借此获得了更好的价格而非更多的交易：它开局强硬、让步较晚——这是人类卖家不会采用的策略，而真实谈判数据表明该策略确实有利可图。
 
-    arXiv:2612.38230v1 Announce Type: new  Abstract: Out-of-sample tests of whether many predictors improve on an autoregressive benchmark credit the larger model with the variance of its estimation noise. When the benchmark regresses on lags of the target, as the HAR does in volatility forecasting, the forecast weights depend on the innovations they multiply and the credit is miscentred. I integrate by parts in the standardised shocks of a GARCH recursion with Student-$t$ shocks and obtain a corrected forecast-encompassing statistic that has conditional mean zero at every origin under the null of no incremental signal. With nuisance parameters estimated on an expanding pre-window sample, the studentised statistic is asymptotically normal uniformly over a GARCH-$t$ class. The corrected squared-error comparison carries in addition a mean-zero noise penalty whose long-run variance grows with how far the forecast weights overlap across windows; where that overlap is large, its local power fal
+    arXiv:2612.31168v1 Announce Type: cross  Abstract: We build AI negotiators for a real market, eBay's Best Offer platform, and measure them against the humans who trade there. Using millions of negotiations, we first fine-tune a language model to reproduce how buyers and sellers bargain and what they write. This clone of the market matches held-out negotiations closely and serves as our laboratory: in it we bound traders' unobserved reservation prices, put frontier large language models (LLMs) in the place of human traders, and train a small negotiator of our own by reinforcement learning. Frontier LLMs out-negotiate the human traders they face. Yet a four-billion-parameter model trained against the clone improves, as a seller, on both frontier play and the human sellers. Its edge is knowledge of the market, which it turns into better prices, not more deals: it opens firm and concedes later, a strategy human sellers do not follow and the real negotiations show to pay. Good AI negotiatio
     
-[^23]: 自我确认的相似性：AI智能体中的识别问题与过度合作
+[^23]: 马尔可夫决策问题中的粗粒度学习
 
-    Self-Confirming Similarity: Identification and Excess Cooperation Among AI Agents
+    Coarse Learning in Markov Decision Problems
 
-    [https://arxiv.org/abs/2612.38196](https://arxiv.org/abs/2612.38196)
+    [https://arxiv.org/abs/2612.17088](https://arxiv.org/abs/2612.17088)
 
-    该论文证明了在AI模型副本构成的行为单一化群体中，对手相似性信念无法由结果数据识别且必然自我确认，从而导致超出正确信念基准的过度合作，并给出了识别副本比例的紧界。
+    该论文提出有限连通马尔可夫决策过程中的粗粒度Q学习模型，证明其连续时间动力学的稳态恰好对应于平滑马尔可夫估值均衡，并刻画了探索消失时低频选择类的评估机制。
 
     
 
-    arXiv:2612.38196v1 公告类型：交叉 摘要：同一个AI模型的副本越来越多地在策略性环境中相遇，如果每一方都相信对手的行动会与自己同步变动，它们就能在一次性困境博弈中实现合作。我们探讨当数据由群体自身的行为产生时，匿名博弈能否约束这种信念。驱动行为的那部分信念——即对手策略与自己策略的同步程度——无法由结果数据识别：一个副本在观测上等价于采用相同策略的陌生人，因此在行为单一化的环境中（所有谱系都采用相同策略），任何相似性信念都是自我确认的。重复匹配则可以将副本比例识别至精确的行为克隆体，并给出一个由Christoffel函数表示的紧界。我们的主要结果关注2×2博弈中的均衡，此时陌生人正是群体本身。相对于正确信念基准的过度合作由行为的集中度所界定……
+    我们研究有限连通马尔可夫决策过程中的粗粒度Q学习。决策者将状态-动作对划分为相似类，并利用所选类的实际收益以及她对下一菜单赋予的贴现延续价值来更新该类的估值。她的随机选择既决定了她今天汇总的观测数据，也决定了她明天从中学习的状态。我们推导了估值与类访问频率的连续时间动力学。这些动力学的稳态恰恰是平滑马尔可夫估值均衡，且在任何有限敏感度水平下都存在。在均衡中，估值引导选择，且每个估值等于在该选择行为所诱导的平稳状态分布下、以选择其所属类为条件的预期动态收益。随着探索消失，一个很少被选择的类会在“到达某状态与选择该类的联合稀有性”最低之处被评估。这可以同时维持采纳与……（原文摘要在此处被截断）
 
-    arXiv:2612.38196v1 Announce Type: cross  Abstract: Copies of one AI model increasingly meet in strategic settings, and they can cooperate in one-shot dilemmas if each believes that its partner's play moves with its own. We ask whether anonymous play can discipline that belief when the population's own behaviour generates the data. The part of the belief that drives behaviour, how closely a partner's policy moves with one's own, is not identified by outcome data: a copy is observationally equivalent to a stranger who plays the same policy, so in a behavioural monoculture, where all lineages use the same policy, every similarity belief is self-confirming. Repeated matches identify the share of copies up to exact behavioural clones, with a sharp bound given by a Christoffel function. Our main results concern equilibrium in $2\times2$ games, where the strangers are the population itself. Excess cooperation over the correct-belief benchmark is then bounded by the concentration of behaviour 
+    arXiv:2612.17088v1 Announce Type: new  Abstract: We study coarse Q-learning in finite communicating Markov decision processes. A decision maker partitions state-action pairs into similarity classes and updates the chosen class's valuation using its realized reward and the discounted continuation value she assigns to the next menu. Her stochastic choices shape both the observations she pools today and the states she learns from tomorrow. We derive continuous-time dynamics for valuations and class visit frequencies. Their steady states are precisely the smooth Markov valuation equilibria, which exist at every finite sensitivity. In equilibrium, valuations guide choices, and each valuation equals the expected dynamic payoff conditional on choosing its class under the stationary state distribution those choices induce. As exploration vanishes, a rarely chosen class is assessed where the combined rarity of reaching a state and choosing the class is lowest. This can sustain both adoption and
     
-[^24]: 长期贴现条件下动态规划的一般理论
+[^24]: 先来后走：路径上的公平选取与长序列情形
 
-    A General Theory of Dynamic Programming under Long Run Discount Conditions
+    First in, last out: fair drafts along a line and in the long run
 
-    [https://arxiv.org/abs/2612.38181](https://arxiv.org/abs/2612.38181)
+    [https://arxiv.org/abs/2612.02800](https://arxiv.org/abs/2612.02800)
 
-    本文建立了一个统一的动态规划理论，允许贴现率依赖于状态和行动，并给出了保证最优策略存在、贝尔曼最优性原理成立以及价值迭代和策略迭代几何收敛的长期贴现条件，该理论可涵盖广泛的偏好结构并应用于经济金融领域。
+    本文研究了在图结构上保证 EFX 公平性的通用选取顺序，证明路径图上最长的通用选取序列长度为 9/2·n + O(n^{3/4})，并给出匹配构造，使智能体按开始顺序的逆序结束（“先来后走”）。
 
     
 
-    在许多经济和金融模型中，贴现率取决于经济环境和个体代理人的选择。本文发展了一个统一的动态规划理论，能够容纳依赖于状态和行动的贴现率。我们给出了长期贴现限制条件，在这些条件下最优策略存在、贝尔曼最优性原理成立，且价值迭代和策略迭代均几何收敛。该理论针对抽象动态规划构建，使其能够涵盖广泛的偏好结构，以及为Q学习和结构估计设计的表述形式。该方法通过加权上确界范数扩展到无界奖励的情形。应用领域包括企业投资、可再生资源和内生耐心。
+    在选取机制中，各智能体按照一个在其偏好被知晓之前就已固定的顺序逐件挑选物品。如果每当智能体以 Borda 分值 m, m-1, …, 1 对 m 件物品进行估值时，真诚挑选所产生的分配在图 G 的每条边上都是“去除任意一件物品后无嫉妒”（EFX）的，则称该顺序对于智能体构成的图 G 是“通用的”。在完全图上，通用顺序最多包含 2n 件物品；而当 G 的每个连通分量至少有三个顶点时，其长度关于智能体数量 n 是线性的。我们证明，在路径图上，最长的通用顺序包含 9/2·n + O(n^{3/4}) 件物品。对于每个独立数为 α(G) 的连通图 G，上界 3n + 3α(G) + O(n^{3/4}) 来自对选取过程末尾附近挑选次数的计数。与之匹配的构造让相邻的智能体分别获得四件和五件物品，并使各智能体按其开始顺序的逆序结束：先来者后走。更长的选取……
 
-    arXiv:2612.38181v1 Announce Type: cross  Abstract: In many economic and financial models, discount rates depend on the economic environment and the choices of individual agents. This paper develops a unified theory of dynamic programming that accommodates state- and action-dependent discount rates. We provide long-run discount restrictions under which an optimal policy exists, Bellman's principle of optimality holds, and value and policy iteration converge geometrically. The theory is formulated for abstract dynamic programs, which allows it to cover a wide range of preference structures, as well as formulations designed for Q-learning and structural estimation. The method extends to unbounded rewards via weighted supremum norms. Applications include firm investment, renewable resources and endogenous patience.
+    arXiv:2612.02800v1 Announce Type: cross  Abstract: In a draft, agents pick items one at a time in an order that is fixed before their preferences are known. An order is \emph{universal} for a graph $G$ on the agents if, whenever the agents value the $m$ items by the Borda scores $m,m-1,\dots,1$, sincere picking yields an allocation that is envy-free up to any item (EFX) along every edge of $G$. On complete graphs universal orders have at most $2n$ items, and whenever every component of $G$ has at least three vertices their length is linear in the number $n$ of agents.   We show that on a path the longest universal order has $\frac92n+O(n^{3/4})$ items. The upper bound, $3n+3\alpha(G)+O(n^{3/4})$ for every connected graph $G$ with independence number $\alpha(G)$, comes from counting the picks near the end of the draft. The matching construction gives neighbouring agents four and five items and lets the agents finish in the reverse order of their start: first in, last out.   Longer draft
     
-[^25]: 社会规范的合作博弈论模型
+[^25]: 社会学习的无名氏定理
 
-    A cooperative game-theoretic model of social norms
+    Folk Theorems for Social Learning
 
-    [https://arxiv.org/abs/2612.38165](https://arxiv.org/abs/2612.38165)
+    [https://arxiv.org/abs/2611.25280](https://arxiv.org/abs/2611.25280)
 
-    本文利用合作博弈论提出了一种新的社会规范模型，将社会规范视为约束联盟成员可接受分配的个体信念，该模型涵盖多种规范类型并能描述规范的侵蚀过程，揭示了规范对稳定分配的限制、扩展或改变作用。
+    该论文证明，在具有纯信息外部性的重复博弈中，当参与者足够多且足够耐心时，既存在信息完全加总的均衡（即使短视行为本身不携带信息），也存在信息不加总的均衡（即使短视行为能揭示状态），从而刻画了前瞻性主体的社会学习结果的多重可能性。
 
     
 
-    社会规范此前一直采用非合作博弈论和演化博弈论进行建模，但这些方法并未考虑玩家的联盟。然而，联盟是社会情境（如剩余分配、投票和讨价还价）中不可或缺的组成部分。合作博弈论为分析此类情境提供了框架，我们利用该框架构建了一个约束玩家行为的社会规范理论。我们提出，社会规范是个体的信念，它约束着特定联盟中的玩家所能获得的可接受分配。该理论涵盖了多种类型的规范，包括指令性规范、普遍性规范、角色规范和道德规范。此外，该理论还能通过玩家对联盟形成过程的观察来建模规范的侵蚀。在这一框架下，我们展示了社会规范如何根据玩家信念的性质及其所面对的博弈，来限制、扩展或导致严格不同的稳定分配。
+    我们研究具有纯信息外部性的重复博弈。每个参与者观察一个条件独立的信号，随后反复采取公开可观察的行动，以最大化其预期折现收益，该收益仅取决于状态和参与者自身的行动。我们证明，当参与者数量足够多且足够有耐心时，存在信息得以加总的均衡：参与者的收益近似于完全信息下的收益。即使在新近（短视）博弈下行动不包含信息，这一结论依然成立。反之，即使短视博弈能够揭示真实状态，也存在信息未能加总的均衡：收益近似于自给自足状态下的水平。我们的结果刻画了具有前瞻性参与者的社会学习博弈可能出现的各种均衡结果的范围。
 
-    arXiv:2612.38165v1 Announce Type: new  Abstract: Social norms have been modeled with non-cooperative and evolutionary game theory, which do not consider coalitions of players. Yet coalitions are integral to social situations such as surplus division, voting, and bargaining. Cooperative game theory provides a framework to analyze situations of this nature, which we use to build a theory of social norms that govern the behavior of players. We propose that social norms are individuals' beliefs that govern the acceptable allocations that players in a given coalition can receive. The theory encompasses several types of norms, including prescriptive, universal, role, and moral. Further, it can model the erosion of norms through players' observations of the coalition formation process. Within this framework, we show how social norms can restrict, expand, or lead to strictly different stable allocations depending on the nature of players' beliefs and the game they face.
+    arXiv:2611.25280v1 Announce Type: new  Abstract: We study repeated games with purely informational externalities. Each player observes a single conditionally independent signal and then repeatedly takes publicly observed actions to maximize their expected discounted payoff, which depends only on the state and their own action. We show that, when there are sufficiently many players and they are sufficiently patient, there exist equilibria where information is aggregated: the players' payoffs approximate the full-information payoff. This holds even if actions are uninformative under myopic play. Conversely, even if myopic play reveals the state, there also exist equilibria where information is not aggregated: payoffs approximate those under autarky. Our results speak to the range of possible outcomes of social learning games with forward-looking agents.
     
-[^26]: 混合Logit需求模型中的价格弹性
+[^26]: 配置效率与创新的回报
 
-    Price Elasticities in Mixed Logit Demand Models
+    Allocative Efficiency and the Returns to Innovation
 
-    [https://arxiv.org/abs/2612.38142](https://arxiv.org/abs/2612.38142)
+    [https://arxiv.org/abs/2610.14969](https://arxiv.org/abs/2610.14969)
 
-    常用的随机系数混合Logit需求模型会继承常数系数Logit模型的程式化价格弹性性质，使得其估计出的边际成本、加成率和并购效应主要由函数形式而非数据驱动，且难以与非参数估计结果相吻合。
+    本文揭示在不完全竞争市场中，创新所引发的配置效率变化无法被创新者自身捕获，导致美国上市企业研发的社会回报高达其私人回报的6.24倍。
 
     
 
-    具有常数系数的Logit需求模型已知会产生程式化的自有价格弹性。我们证明，常用的随机系数（混合）Logit模型往往继承这一性质的一个版本。这意味着由这些模型得出的边际成本、加成率和并购效应可能在很大程度上由函数形式而非数据所驱动。我们运用我们的研究结果，利用大规模自然田野实验来估计牙膏需求，发现常用的混合Logit模型难以与非参数估计结果相吻合。我们讨论了这些发现对实证研究的影响。
+    创新通过其增加的技术以及其在不同加成的生产者之间引发的重新配置来改变福利。当生产者设定加成时，创新者自身的产出和价格调整在边际上没有私人价值，因此重新配置只能通过其他企业的反应才能转化为利润。对于在其市场中规模较小的创新者，在数量竞争或价格竞争下，配置效率的变化（其量级与创新的成本节约相同）不会为其利润带来任何收益。一个工艺创新者所获得的回报仅是其成本节约，同时放弃了自身及下游企业对新增产出的加成。就2015年的美国上市公司而言，这些被放弃的加成平均占成本节约的14%至26%，而对于拥有56%销售额的创新者，配置效率的上升或下降幅度超过私人回报的十分之一。结合估计出的溢出效应，申请专利企业的研发的社会回报是其私人回报的6.24倍。
 
-    arXiv:2612.38142v1 Announce Type: new  Abstract: Logit demand models with constant coefficients are known to produce stylized own-price elasticities. We show that commonly used random coefficient (mixed) logit models often inherit a version of this property. This implies that the marginal costs, markups, and merger effects produced by these models can be largely driven by functional form, rather than data. We apply our results to estimate the demand for toothpaste using a large-scale natural field experiment and find that commonly used mixed logit models are difficult to reconcile with nonparametric estimates. We discuss the consequences of our findings for empirical research.
+    arXiv:2610.14969v2 Announce Type: replace  Abstract: Innovation changes welfare through the technology it adds and the reallocation it causes between producers with different markups. When producers set markups, an innovator's own output and price adjustments have no private value at the margin, so reallocation reaches its profit only through others' responses. For an innovator small in its markets, none of the change in allocative efficiency, which is of the same order as its cost saving, reaches its profit under quantity or price competition. A process innovator is paid its cost saving, forgoing its own and downstream markups on added output. For U.S. public firms in 2015, these average 14 to 26 percent of that saving, and allocative efficiency rises or falls by more than a tenth of the private return for innovators holding 56 percent of sales. With estimated spillovers, patenting firms' R&D has a social return 6.24 times its private return.
     
-[^27]: 超越期望效用理论的机制设计：动态（不）一致性与完全剩余提取
+[^27]: 物品重新配置的最小理性要求
 
-    Mechanism Design Beyond Expected Utility: Dynamic (In)Consistency and Full Surplus Extraction
+    Minimally rational reallocation of objects
 
-    [https://arxiv.org/abs/2612.38125](https://arxiv.org/abs/2612.38125)
+    [https://arxiv.org/abs/2609.28174](https://arxiv.org/abs/2609.28174)
 
-    该论文为非期望效用偏好的买方建立了新颖的显示原理，并证明在动态机制下卖方可以近似实现任意配置规则并实现完全剩余提取，且该结果对更广泛的偏好类别和私人信息具有稳健性。
+    本文证明物品重新配置中的TTC机制与婚姻问题中的DA机制共享相同的公理化基础——个体理性、配对理性与策略防操纵性即可唯一刻画TTC，且当交换循环规模受限时，即使弱理性要求也会排除策略防操纵机制的存在。
 
     
 
-    我们研究了在客观风险下，将一个不可分割物品出售给具有非期望效用偏好买方的机制设计问题。买方的风险偏好表现出常数风险厌恶特征，而其信息偏好则基本不受限制。我们为成熟老练的非期望效用主体开发了一种新颖的显示原理，并建立了买方信息租金与配置规则之间类似Myerson式的联系。我们进而证明，在不受限制的动态机制下，卖方可以近似实现任何配置概率规则，包括非单调的规则，以及相关剩余的任何分配方式，包括完全剩余提取。完全剩余提取对于更广泛的非期望效用偏好类别以及关于风险和信息偏好的私人信息具有稳健性。相比之下，对配置彩票的阶段数量或分支结构施加的限制可能会大幅限制卖方的能力。
+    匹配理论主要围绕两个经典规则发展：婚姻问题中的延迟接受算法（DA）与物品重新配置问题中的最优交易循环机制（TTC）。尽管这两种规则通过不同的程序运作，我们证明它们建立在共同的公理化基础之上。在婚姻问题中，稳定性可分解为个体理性与配对理性，一个经典结果表明DA可由这两个公理加上提议方的策略防操纵性来刻画。我们证明，个体理性、配对理性与策略防操纵性同样刻画了TTC。更进一步，仅需三个关于个体和配对的弱理性公理，加上策略防操纵性，即可唯一地确定TTC。因此，即便是很弱的理性要求，在交换循环规模存在上限的情况下，也会排除策略防操纵的实现。
 
-    arXiv:2612.38125v1 Announce Type: new  Abstract: We study mechanism design for selling an indivisible object to a buyer with non-expected-utility preferences under objective risk. The buyer's risk preference exhibits constant risk aversion, while his information preference is largely unrestricted. We develop a novel revelation principle for sophisticated non-expected-utility agents and establish Myersonian-style links between the buyer's information rent and the allocation rule. We then show that, with unrestricted dynamic mechanisms, the seller can approximately implement any allocation probability rule, including non-monotone ones, and any division of the associated surplus, including full surplus extraction. Full surplus extraction is robust to broader classes of non-expected-utility preferences and to private information about risk and information preferences. By contrast, restrictions on the number of stages or the branching structure of allocation lotteries can substantially limi
+    arXiv:2609.28174v1 Announce Type: new  Abstract: Matching theory has largely evolved around two canonical rules: deferred acceptance (DA) in the marriage problem and top trading cycles (TTC) in the object reallocation problem. Although the two rules operate through different procedures, we show that they rest on a common axiomatic foundation. In the marriage problem, stability decomposes into individual rationality and pair rationality, and a classic result characterizes DA by these two axioms together with strategy-proofness for the proposing side. We show that individual rationality, pair rationality, and strategy-proofness likewise characterize TTC. More strongly, three weak rationality axioms concerning individuals and pairs, together with strategy-proofness, uniquely determine TTC. Even weak rationality requirements therefore rule out strategy-proof implementation when there is a cap on the size of exchange cycles.
     
-[^28]: 零和博弈还是免费午餐？巴西绿色转型的叙事框架研究
+[^28]: 战略博弈的范畴与对应解概念或福利准则的预层
 
-    Zero-sum or free lunch? Framing the green transition in Brazil
+    Category of strategic games and presheaf corresponding to solution concepts or welfare criteria
 
-    [https://arxiv.org/abs/2612.38066](https://arxiv.org/abs/2612.38066)
+    [https://arxiv.org/abs/2608.08310](https://arxiv.org/abs/2608.08310)
 
-    本研究通过在巴西COP30期间开展的预注册街头实验发现，“零和”与“免费午餐”两种绿色转型框架对公众气候关注度和投票意愿无显著影响，但零和框架显著削弱了公众对企业气候行动的信任及高知群体的行为调整意愿。
+    本文定义了战略博弈的范畴，并构造了将博弈映射到纳什均衡或帕累托有效策略的预层，揭示了其良定义性依赖于策略映射的反序性条件。
 
     
 
-    气候政策的传播方式对公众支持度至关重要。传播者可以将绿色转型框架化为共享利益的“免费午餐”，或框架化为存在赢家和输家的“零和博弈”。我们在巴西COP30气候大会期间开展了一项预注册实验，通过面对面街头访谈来检验哪种框架更有效。我们将圣保罗市（已知该地区气候接受度较高）的840名成年人随机均等地分配至框架视频组或无视频对照组。与我们的假设相反，两种框架在关注度、负担分担、行为调整意愿或气候投票等指标上并未表现出差异。然而，与免费午餐框架相比，零和博弈信息使认为企业在气候变化问题上有所行动的受访者比例降低了16至19个百分点，且该结果在多重检验校正后依然稳健。在信息掌握程度较高的受访者中，与对照组相比，零和博弈信息还降低了其调整自身行为的意愿。免费午餐式的信息可能会滋生人们的自满情绪……（原文摘要至此截断）
+    arXiv:2608.08310v2 公告类型：替换 摘要：我们定义了一个战略博弈的范畴，其中态射是由玩家集合之间的映射和策略剖面集合之间具有特定性质的映射组成的对，并证明该范畴是良定义的。对于策略剖面集合之间的映射，我们考虑了三种情况：它们可能关于每个玩家的偏好关系是保序的、反序的或嵌入序的。我们定义了一个在博弈范畴上取值于集合范畴的预层，该预层将每个战略博弈映射到策略剖面集合，并给出了该预层良定义的条件。对于集合范畴中的态射，我们考虑了两种情况：它们可以是关系或映射。我们定义了一个将每个战略博弈映射到纳什均衡集合（分别地，帕累托有效策略剖面集合）的预层，并证明当且仅当策略剖面集合之间的映射是反序的时，该预层才是良定义的。
 
-    arXiv:2612.38066v1 Announce Type: new  Abstract: How climate policies are communicated matters for public support. Communicators can frame the transition as a `free lunch' of shared benefits or as `zero-sum', with winners and losers. We test which works better in a pre-registered experiment using face-to-face street interviews during COP30 in Brazil. We randomly and evenly assigned 840 adults in S\~ao Paulo City, where climate acceptance is known to be high, to either a framing video or a no-video control. Contrary to our hypothesis, the frames did not differ on indices of concern, burden sharing, willingness to adjust, or climate voting. However, versus the free-lunch frame, the zero-sum message reduced the share believing firms are doing something on climate change by 16--19 percentage points, robust to multiple-testing correction. Among well-informed respondents, it also reduced willingness to adjust behaviour relative to the control. Free-lunch messages may breed complacency about 
+    arXiv:2608.08310v2 Announce Type: replace  Abstract: We define a category of strategic games in which a morphism is a pair of a map between sets of players and a map between sets of strategy profiles with specific properties and show that this category is well-defined. Three cases are considered for the maps between sets of strategy profiles: they may be order-preserving, order-reflecting or order-embedding with respect to each player's preference relation. We define a presheaf on the category of games valued in a category of sets that sends each strategic game to a set of strategy profiles and present conditions for this presheaf to be well-defined. Two cases are considered for the morphisms in the category of sets: they may be relations or maps. We define a presheaf that sends each strategic game to the set of Nash equilibria (resp. Pareto efficient strategy profiles) and show that this presheaf is well-defined if and only if the maps between sets of strategy profiles are order-refle
     
-[^29]: 科斯式授权
+[^29]: 从太空观察贸易：利用卫星图像测量海运贸易
 
-    Coasian Delegation
+    Watching Trade from Space: Measuring Maritime Trade Using Satellite Imagery
 
-    [https://arxiv.org/abs/2612.37876](https://arxiv.org/abs/2612.37876)
+    [https://arxiv.org/abs/2604.15444](https://arxiv.org/abs/2604.15444)
 
-    该论文研究了委托人无法承诺未来授权规则的重复授权问题，发现均衡授权呈现“底部剥离”形式——高类型代理人聚集于行动上限并随时间从底部逐步分离、交还控制权，而由于缺乏承诺能力，委托人会收紧授权，最终使委托人和几乎所有类型的代理人都受到损害。
+    本文提出一种仅利用公开卫星数据（合成孔径雷达与夜间灯光）测量港口海运贸易的框架，证明该模型可跨国迁移，并揭示了2022年制裁后俄罗斯贸易向远东重新配置以及从AIS记录中消失的“黑暗航运”活动。
 
     
 
-    我们研究对代理人的重复授权问题，该代理人私下观察到一个持久不变的类型，且偏好比委托人更高的行动。委托人在每个时期选择允许哪些行动，但无法对未来授权规则作出承诺。因此，代理人可能隐瞒信息以保留自身的自由裁量权。我们证明，当博弈双方足够有耐心时，在自然的一类马尔可夫均衡中，授权呈现“底部剥离”的形式：最高类型的一个大区间聚集在行动上限处，随时间推移，小群体从该池子的底部通过选择低于上限的行动逐渐分离出来，此后委托人收回对他们的决策控制权。委托人需要在通过剥离实现更快的信息学习与实施更严格的控制之间进行权衡。我们证明，她通过给予比在可承诺情形下更少的自由裁量权来解决这一权衡。因此，无法作出承诺不仅损害了委托人自身的利益，也损害了几乎每一种类型代理人的利益。
+    本文结合合成孔径雷达图像、夜间灯光和港口特征，仅使用公开可得的数据来测量港口层面的海运贸易。我们在模型从未见过的港口上评估该框架——先在美国港口训练、在欧洲港口测试，然后将训练和测试顺序颠倒——发现这种映射关系在两个方向上均能成功迁移。将该框架应用于2022年制裁后的俄罗斯港口，我们发现贸易发生了重新配置，其中远东是唯一一个增速快于所有俄罗斯港口共同变动趋势的海域。该方法是对基于自动识别系统（AIS）的方法的补充：在应答器正常广播的地方，基于AIS的估计与官方统计数据高度吻合；而在制裁之后，雷达持续记录到俄罗斯西部港口的活动，这些活动已从AIS记录中消失，而这正是“黑暗航运”集中的地方。
 
-    arXiv:2612.37876v1 Announce Type: new  Abstract: We study repeated delegation to an agent who privately observes a persistent type and prefers higher actions than the principal. The principal chooses which actions to allow in each period but cannot commit to future delegation rules. The agent may therefore conceal information to preserve her discretion. We show that, when players are sufficiently patient, delegation in a natural class of Markov equilibria takes the form of bottom skimming. A large interval of the highest types pool at a cap, and over time, small groups separate from the bottom of this pool by choosing actions below the cap, after which the principal takes control of their decisions. The principal trades off faster learning through skimming against tighter control. We show that she resolves this trade-off by granting less discretion than she would under commitment. The inability to commit thus harms not only the principal but also almost every type of agent.
+    arXiv:2604.15444v2 Announce Type: replace  Abstract: This paper combines synthetic aperture radar imagery, nighttime lights, and port characteristics to measure port-level maritime trade using only publicly available data. We evaluate the framework at ports the model has never observed, training on United States ports and testing on European ports and then reversing the exercise, and find that the mapping transfers in both directions. Applying the framework to Russian ports after the 2022 sanctions, we find reallocation, with the Far East the only basin rising faster than the movement common to all Russian ports. The approach complements methods based on the Automatic Identification System: where transponders broadcast, AIS-based estimates track official statistics closely, and after the sanctions the radar keeps recording activity at western Russian ports that disappears from the AIS record, which is where dark shipping concentrates.
     
-[^30]: 泄露信息不等于卡特尔：当信息性价格貌似算法合谋时
+[^30]: 隐匿可验证信息
 
-    A Tell Is Not a Cartel: When Informative Prices Look Like Algorithmic Collusion
+    Withholding Verifiable Information
 
-    [https://arxiv.org/abs/2612.37828](https://arxiv.org/abs/2612.37828)
+    [https://arxiv.org/abs/2206.09918](https://arxiv.org/abs/2206.09918)
 
-    该论文证明“价格中包含需求信息”并不能作为算法合谋的证据——在连续时间 Logit 双寡头的深度强化学习实验中，构造上无法合谋的零耐心定价智能体反而比有耐心的智能体泄露更多需求信息，且二者在信号扰乱下的利润损失相近，说明信息性价格可能源于竞争而非合谋。
+    该论文研究有限行动披露博弈，证明任何均衡收益都可以通过一种允许非相邻状态合并的层状划分披露策略来实现，并据此识别出发送者无法从承诺能力中获益的条件。
 
     
 
-    当一个定价算法比其竞争对手掌握更多需求信息时，它的价格可能会泄露它所知道的内容。人们很容易据此得出结论：这些算法通过“发信号”来协调——对手的价格因此变得能反映需求信息，而当信号被打乱时利润会下降。我们在连续时间 Logit 双寡头模型中用深度强化学习智能体检验了这一说法。我们首先证明：竞争性价格对需求变动的传导至多只有五分之一，而联合垄断价格的传导幅度至少是竞争性价格的两倍；此外，短视的竞争者会留下与“发信号”企业完全相同的信息痕迹。随后，我们训练了“零耐心”的双胞胎智能体——它们在构造上就不可能合谋。结果显示：无信息一方价格中所包含的信息量反而高于有耐心的学习者（0.78 对 0.45 nats），在信号被打乱时的利润损失也大体相近，而其利润低于竞争水平。仅替换对手所看到的价格而……（原文摘要至此截断）
+    我们研究一类有限行动的披露博弈，其中发送者的偏好与状态无关，而接收者的最优行动仅取决于期望状态。虽然这类博弈中接收者偏好的均衡涉及完全披露，但其他均衡尚未得到充分理解。我们证明，任何均衡收益都可以通过一种对应于具有层状结构的划分的披露策略来实现，该结构允许非相邻状态进行合并。在发送者偏好的均衡中，这种结构在诱导更有利于发送者的行动与阻止偏离行为之间取得平衡。基于这一洞察，我们识别出了在哪些条件下发送者无法从承诺能力中获益。
 
-    arXiv:2612.37828v1 Announce Type: new  Abstract: When one pricing algorithm knows more about demand than its rival, its prices can reveal what it knows. It is tempting to conclude that the algorithms coordinate by signalling: the rival's price becomes informative about demand, and profits fall when the signal is scrambled. We test this account with deep reinforcement learners in a continuous-time logit duopoly. We first prove that competitive prices pass through at most one fifth of a demand shift, while joint-monopoly prices pass through at least twice as much as competitive ones, and that short-sighted competitors leave the same informational traces as signalling firms. We then train zero-patience twins, which cannot collude by construction. They show more information in the uninformed firm's price than patient learners ($0.78$ against $0.45$ nats) and broadly similar losses under scrambling, while earning less than competitive profits. Replacing only the price the rival sees, and no
-    
-[^31]: 异方差与序列相关下交互固定效应模型的Bootstrap推断
-
-    Bootstrap inference for interactive fixed effects models under heteroskedasticity and serial dependence
-
-    [https://arxiv.org/abs/2612.35935](https://arxiv.org/abs/2612.35935)
-
-    本文提出了一种个体内分块wild bootstrap方法，可在异方差和序列相关下对交互固定效应面板模型进行有效推断而无需显式偏差修正，并在模拟中展现出更优的检验水平控制。
-
-    
-
-    我们研究了在异方差和序列相关条件下，具有交互固定效应的线性面板模型中的Bootstrap推断。对因子和载荷的估计可能会给最小二乘估计量带来渐近偏差。我们建立了一些高阶条件，在这些条件下，基于残差的Bootstrap能够再现最小二乘估计量的极限分布，包括其可能非零的均值。由于拟合残差与估计的因子正交，每个个体使用单一wild bootstrap乘子无法再现非零的时间偏差。我们提出了一种个体内分块wild bootstrap方法，并验证其满足这些条件，从而在无需显式偏差修正的情况下实现有效推断。我们还提出了一种数据驱动的分块长度选择规则。在模拟实验中，我们的bootstrap t检验平均而言比现有竞争性检验具有更好的检验水平控制。我们考察了离婚法改革对离婚率的影响……
-
-    arXiv:2612.35935v1 Announce Type: new  Abstract: We study bootstrap inference in linear panel models with interactive fixed effects under heteroskedasticity and serial dependence. Estimating the factors and loadings can induce asymptotic bias in the least squares estimator. We establish high-level conditions under which a residual-based bootstrap reproduces the limiting distribution of the least squares estimator, including its possibly nonzero mean. Because the fitted residuals are orthogonal to the estimated factors, a single wild bootstrap multiplier per individual cannot reproduce a nonzero temporal bias. We propose a within-individual block wild bootstrap and verify that it satisfies these conditions, allowing valid inference without explicit bias correction. We also propose a data-driven block length selection rule. In simulations, our bootstrap $t$ tests provide better size control on average than competing tests. We examine the effects of divorce law reforms on divorce rates an
-    
-[^32]: 解锁AI使用数据用于劳动力市场研究：设计选择与权衡
-
-    Unlocking AI Usage Data for Labor Market Research: Design Choices and Tradeoffs
-
-    [https://arxiv.org/abs/2612.15240](https://arxiv.org/abs/2612.15240)
-
-    本文综述了主要AI公司发布的使用数据分析在劳动力市场政策研究中的价值与局限，指出了八项关键问题，并提出一个包含两个报告层级的框架以提升跨平台数据的可比性与可用性。
-
-    
-
-    随着前沿AI系统自广泛普及以来的几年里使用量迅速增长，各国政府面临制定AI与就业相关政策的压力。Anthropic、OpenAI、微软和谷歌已开始分析并发布基于使用数据的研究发现——即记录人们要求AI系统执行任务的匿名化数据。一项综述认为这些研究前景可观，但指出了八项目前限制其发现可靠指导政策的局限性，其中最重要的是跨平台缺乏可比性以及无法合并各家的统计数据。这八项局限中有两个主要是报告层面的问题，可以通过统一的报告标准在很大程度上解决；另外六个主要是测量层面的问题，统一标准只能加以约束，解决这些问题需要进一步的研究和外部数据支持。我们提出了一个包含两个报告层级的框架：其一为基于共享定义、跨开发商可比较的公开发布数据……
-
-    arXiv:2612.15240v1 Announce Type: cross  Abstract: Governments are under pressure to set policy on AI and jobs, as use of frontier AI has grown rapidly in the few years since these systems became widely available. Anthropic, OpenAI, Microsoft, and Google have begun to analyze and publish findings from usage data: anonymized records of what people ask AI systems to do. A review finds these studies promising, but identifies eight limitations that currently restrict how reliably their findings can inform policy, the most important being the lack of comparability across platforms and the inability to combine their statistics. Two are mainly reporting problems, which a common reporting standard could largely address, and six are mainly measurement problems, which a standard can only contain: progress on them requires further research and external data. We propose a framework of two reporting tiers: public releases based on shared definitions and comparable across developers, which would mea
-    
-[^33]: 约束等额分配规则的执行基础
-
-    An Enforcement Foundation for Constrained Equal Awards
-
-    [https://arxiv.org/abs/2611.26247](https://arxiv.org/abs/2611.26247)
-
-    本文证明在索赔额可被夸大且审计成本高昂的环境中，约束等额分配（CEA）规则是唯一能在任意报告组合和任意先验分布下最小化预期审计成本、并使真实报告成为弱占优策略的公平分配规则。
-
-    
-
-    标准的索赔问题将索赔额视为给定。我们研究当经认证的索赔额可以通过一个私人知情且验证成本高昂的成分加以扩充时，规则选择会发生怎样的变化。在一个二元环境中，同等待遇、索赔有界性和效率对夸大索赔的收益施加了一个严格的下界，从而使真实报告成为弱占优策略所需的预期审计量也随之有了下界。约束等额分配（CEA）规则通过一种关联审计策略，在每一个报告组合处都达到这一下界。反之，每一个逐组合审计量最小的规则都是CEA规则。这一逐点结果还使CEA成为在真实索赔的任意先验分布下都能最小化预期验证成本的唯一可容许规则。
-
-    arXiv:2611.26247v1 Announce Type: new  Abstract: Standard claims problems take claims as given. We ask how rule selection changes when a certified claim can be augmented by a privately known component that is costly to verify. In a binary environment, equal treatment of equals, claim boundedness, and efficiency impose a sharp lower bound on the gain from exaggeration and hence on the expected auditing needed for truthful reporting to be weakly dominant. The constrained equal awards (CEA) rule attains this bound at every report profile through a correlated audit policy. Conversely, every profilewise audit-minimal rule is CEA. The pointwise result also makes CEA the unique admissible rule that minimizes expected verification cost under every prior over true claims.
-    
-[^34]: 日本各市町村的地方及周边食品零售供给与人口
-
-    Local and Neighboring Food Retail Supply and Population across Japan's Municipalities
-
-    [https://arxiv.org/abs/2611.02533](https://arxiv.org/abs/2611.02533)
-
-    本文构建了刻画本地食品零售与人口密度正反馈的局部均衡框架，并利用日本多期人口与经济普查数据发现，本地及周边食品零售供给均与市町村居住人口显著正相关（系数分别为0.0893和0.1364），且本地零售的关联性更强。
-
-    
-
-    本文考察了日本各市町村食品零售供给与居住人口之间的关系。我构建了一个局部均衡框架，其中本地食品零售改善消费便利性，而人口密度支持零售业进入。该框架允许正的本地反馈效应，并区分了本地零售与周边地区的消费机会。利用日本2010年、2015年和2020年人口普查以及2012年、2016年和2021年经济普查数据，我估计了包含空间滞后解释变量的市町村固定效应模型。结果显示，本地及周边食品饮料零售供给（FRS）均与居住人口呈正相关，相应系数分别为0.0893和0.1364，且在引入都道府县×调查波次固定效应后系数仍保持为正。基于同样本的比较表明，标准化的本地FRS关联性强于周边食品零售供给的关联性。
-
-    arXiv:2611.02533v1 Announce Type: new  Abstract: This paper examines the relationship between food retail supply and resident population across Japanese municipalities. I develop a partial-equilibrium framework in which local food retail improves consumption convenience and population density supports retail entry. The framework allows positive local feedback and distinguishes local retail from neighboring consumption opportunities. Using Japan's 2010, 2015, and 2020 Population Censuses and the 2012, 2016, and 2021 Economic Censuses, I estimate municipality fixed-effects specifications with spatially lagged explanatory variables. Local and neighboring food and beverage retail supply (FRS) are positively associated with resident population. The corresponding coefficients are 0.0893 and 0.1364, respectively, and remain positive when prefecture-by-wave fixed effects are introduced. A common-sample comparison shows that the standardized local FRS association is stronger than that of food-s
-    
-[^35]: 稳定分配、不稳定支付路径：Shapley值与自愿联盟形成
-
-    Stable Allocations, Unstable Payment Paths: The Shapley Value and Voluntary Coalition Formation
-
-    [https://arxiv.org/abs/2609.20421](https://arxiv.org/abs/2609.20421)
-
-    论文揭示Shapley分配虽属于核心而稳定，但其边际贡献支付路径无法激励玩家自愿依次加入联盟，为此提出“支付流”机制，证明任何有效分配都可通过局部、预算平衡的自愿支付流实现，并选取最接近Shapley流的规范实现。
-
-    
-
-    Shapley值的随机顺序解释既规定了最终分配，也规定了一条支付路径：当玩家加入时，她获得此时的边际贡献。我们探讨玩家是否会自愿遵循这一路径。如果玩家预期随着联盟扩大其边际贡献将会上升，她可能更愿意等待。这在凸博弈中造成了一种张力：Shapley分配属于核心，但除可加博弈外，与之对应的边际贡献支付路径并不支持自愿加入。我们通过引入“支付流”将这两个概念分离，支付流在每个联盟转移时划分所产生的剩余。当允许带符号支付时，任何有效分配都可以通过局部、预算平衡的自愿支付流来实现。我们通过最小化与Shapley流的距离来选择一个规范的实现方式，并证明该问题在对称基数博弈中会大幅简化。
-
-    arXiv:2609.20421v1 Announce Type: new  Abstract: The random-order interpretation of the Shapley value specifies both a terminal allocation and a payment path: when a player enters, she receives her marginal contribution at that moment. We ask whether players would voluntarily follow this path. A player may prefer to wait if her marginal contribution is expected to rise as the coalition grows. This creates a tension in convex games. The Shapley allocation belongs to the core, but, except in additive games, the associated marginal-contribution payment path does not support voluntary entry. We separate these two objects by introducing payment flows that divide the surplus created at each coalition transition. Every efficient allocation can be implemented by a local, budget-balanced voluntary flow when signed payments are available. We select a canonical implementation by minimizing the distance from the Shapley flow, and show that the problem simplifies sharply in symmetric cardinality ga
-    
-[^36]: 基于胜负场数决定奖金的多战场竞争中的均衡结构
-
-    Equilibrium Architecture in Multi-Battle Contests with Count-Dependent Prizes
-
-    [https://arxiv.org/abs/2609.02031](https://arxiv.org/abs/2609.02031)
-
-    该论文证明了基于获胜场次数分配奖金的多战场Tullock竞争中均衡的存在性，刻画了纯策略、半纯与双方混合均衡的结构，并发现战场数不超过六个时均衡唯一，而七个战场首次出现多重均衡或双方混合策略。
-
-    
-
-    两个边际成本可能不同的竞争者在完全相同的战场集合上展开竞争，各战场由歧视性幂次至多为一的Tullock技术所支配。一个对称的分配方案依据获胜场次数来划分固定的总奖金。在允许不参与竞争、各战场投入不同努力水平以及任意混合策略的条件下，我们证明了均衡的存在性与一致性。均衡可以是纯策略均衡、半纯均衡（仅一方采用混合策略）或双方混合均衡；在双方混合均衡中，每个竞争者至多使用可数多个正努力水平。具有不同结构的多个均衡可以共存，并产生相同的期望努力、奖金份额、成本与收益。对于任意可行的分配方案和成本比率，当战场数不超过六个时均衡是唯一的，而七个战场首次允许多重均衡或双方混合策略的出现。我们还完整刻画了多数规则下所有均衡的特征。
-
-    arXiv:2609.02031v1 Announce Type: new  Abstract: Two contestants with possibly different marginal costs compete across identical battlefields governed by a Tullock technology with discriminatory power at most one. A symmetric schedule divides a fixed prize according to the number of victories. Allowing for inactivity, unequal efforts across battlefields, and arbitrary mixed strategies, we prove the existence and uniformity of equilibrium. Equilibrium may be pure, semi-pure (one contestant mixes), or two-sided mixed; in a two-sided mixed equilibrium, each contestant uses at most countably many positive effort levels. Multiple equilibria with different structures can coexist while generating the same expected effort, prize share, cost, and payoff. For every admissible schedule and cost ratio, equilibrium is unique with six or fewer battlefields, whereas seven first permits multiplicity or two-sided mixing. We also characterize all equilibria under majority rule.
-    
-[^37]: 算法设计与医生责任
-
-    Algorithm Design and Physician Liability
-
-    [https://arxiv.org/abs/2608.13618](https://arxiv.org/abs/2608.13618)
-
-    本文研究了美国责任规则如何影响AI公司的算法设计（针对不同患者群体的准确性权衡）和医生的AI使用决策，揭示责任考量在平衡临床效益与群体差异风险中的关键作用。
-
-    
-
-    摘要：单一的临床算法在不同患者群体间可能产生不均衡的准确性，随着人工智能（AI）在临床决策中的普及，这种差异引发的担忧日益增长。为此，美国引入了一项责任规则，规定当医疗服务提供者依赖有差异的算法导致错误临床决策时，需承担责任。我们研究了此类责任考量如何重塑（i）AI公司的算法设计决策（这些决策决定群体特定准确性）以及（ii）医生在医疗服务中使用AI的决策。AI公司为两个患者群体设计算法，提高弱势群体准确性的成本更高。医生（作为最终负责的决策者）随后决定是否咨询AI，权衡临床不确定性的减少与AI错误不成比例地影响弱势群体时预期的责任风险。
-
-    arXiv:2608.13618v1 Announce Type: new  Abstract: A single clinical algorithm can deliver unequal accuracy across patient groups, and concern about such disparity has grown as artificial intelligence (AI) spreads through clinical decision-making. In response, a liability rule introduced in the United States holds healthcare providers responsible when their reliance on disparate algorithms contributes to erroneous clinical decisions. We examine how such liability considerations reshape (i) an AI firm's algorithm design decisions that drive group-specific accuracy and (ii) a physician's decisions to use AI in healthcare delivery. The AI firm designs an algorithm for two patient groups, and improving accuracy for the disadvantaged group is more costly. The physician (who remains the accountable decision-maker) then decides whether to consult AI, weighing the reduction in clinical uncertainty against expected liability exposure when AI errors disproportionately affect the disadvantaged grou
-    
-[^38]: 长程相关市场订单流下价格扩散之谜的精确可解模型
-
-    Exactly solvable model for the price diffusivity puzzle under long-range correlated market-order flow
-
-    [https://arxiv.org/abs/2608.00988](https://arxiv.org/abs/2608.00988)
-
-    通过将平方根价格冲击定律引入LMF模型，构建了可精确求解并映射到Lévy游走框架的非线性时间序列模型，从而解决了长程相关市场订单流的可预测性与布朗运动价格动力学之间的价格扩散之谜。
-
-    
-
-    我们通过将平方根价格冲击定律融入Lillo--Mike--Farmer（LMF）模型，开发了一个精确可解的非线性时间序列模型，以解决可预测市场订单流下的价格扩散之谜。在金融市场微观结构中，价格动力学在长时间尺度上近似由布朗运动描述已是公认的结论。然而，众所周知，由于长程相关性，市场订单流具有明显的可预测性，这一点在LMF模型中得到了数学表述。由于市场订单通常具有正的价格冲击，可预测的市场订单流似乎与布朗运动的价格动力学相矛盾。在这项工作中，我们通过开发基于平方根价格冲击定律、推广LMF模型的非线性时间序列模型来解决这一扩散之谜。我们的时间序列模型可以在数学上映射到Lévy游走框架——一类精确可解的模型。
-
-    arXiv:2608.00988v2 Announce Type: replace-cross  Abstract: We develop an exactly solvable nonlinear time-series model by incorporating the square-root price-impact law into the Lillo--Mike--Farmer (LMF) model to resolve the price diffusivity puzzle under predictable market-order flow. In financial market microstructure, it is well established that the price dynamics are approximately described by Brownian motion at long times. However, it is also well-known that market-order flow is clearly predictable due to long-range correlations, as mathematically formulated by the LMF model. Since market orders have a positive price impact in general, predictable market-order flow seems to contradict Brownian price dynamics. In this work, we resolve this diffusivity puzzle by developing nonlinear time-series models that generalize the LMF model based on the square-root price-impact law. Our time-series models can be mathematically mapped onto the L\'evy-walk framework---an exactly solvable class o
-    
-[^39]: 非可分面板数据中结构与因果效应的线性估计
-
-    Linear Estimation of Structural and Causal Effects for Nonseparable Panel Data
-
-    [https://arxiv.org/abs/2607.28291](https://arxiv.org/abs/2607.28291)
-
-    本文提出了针对非可分面板数据模型的结构与因果参数线性估计方法，通过带个体特定参数的线性筛近似与偏差校正的个体岭回归平均值进行估计，该估计量具有经验贝叶斯解释，并建立了可容纳离散回归变量且规避部分识别问题的大T渐近理论。
-
-    
-
-    本文针对使用面板数据的非可分模型，开发了结构参数与因果参数的线性估计方法。这些模型包含了未观测的、随时间变化的个体异质性，且这种异质性可能与回归变量相关。估计方法基于通过带个体特定参数的线性筛（sieve）设定对条件平均潜在结果进行近似。所关注的效应通过偏差校正后的个体岭回归平均值来估计。我们展示了该方法如何应用于估计因果效应、反事实消费者福利以及个体应税收入弹性的平均值。我们证明了所提出的估计量具有经验贝叶斯解释，并具备许多其他有用的性质。我们建立了大T渐近理论，该理论能够处理离散回归变量，并在此情形下避免了部分识别问题。我们运用这些方法来估计平均……
-
-    arXiv:2607.28291v2 Announce Type: replace  Abstract: This paper develops linear estimators for structural and causal parameters of nonseparable models using panel data. These models incorporate unobserved, time-varying, individual heterogeneity, which may be correlated with the regressors. Estimation is based on an approximation of a conditional average potential outcome by a linear sieve specification with individual-specific parameters. Effects of interest are estimated by a bias corrected average of individual ridge regressions. We demonstrate how this approach can be applied to estimate causal effects, counterfactual consumer welfare, and averages of individual taxable income elasticities. We show that the proposed estimator has an empirical Bayes interpretation and possesses a number of other useful properties. We formulate Large-$T$ asymptotics that can accommodate discrete regressors and which bypass partial identification in this case. We employ the methods to estimate average 
-    
-[^40]: GDP驱动的混沌宏观经济网络同步中的结构与动力学异质性
-
-    GDP-Driven Structural and Dynamical Heterogeneity in the Synchronization of Chaotic Macroeconomic Networks
-
-    [https://arxiv.org/abs/2605.21806](https://arxiv.org/abs/2605.21806)
-
-    该论文提出了一个以GDP作为节点特有参数的混沌宏观经济网络模型，通过基于适应度的连接机制将经济体的局部动力学与网络拓扑结构耦合，从而在统一的复杂系统框架下系统研究网络同步中的动力学异质性与结构异质性。
-
-    
-
-    我们研究了耦合混沌宏观经济系统网络中同步现象的产生。每个节点代表一个非线性动力系统，在此被解释为一个经济体，其局部状态由三个关键变量描述：储蓄、国内生产总值（GDP）和外国资本流入。这些经济体通过一个基于适应度的概率函数相互作用或连接，该函数依赖于一个节点特有的内在经济参数，从而将局部动力学性质与网络结构耦合起来。所提出的建模框架旨在提供一个统一的复杂系统研究框架，其中与局部节点动力学差异相关的动力学异质性，以及由非均匀相互作用模式产生的结构异质性，都可以得到系统的研究。基于对原始模型以及通过平均场近似所获得模型的数值模拟，我们分析了同步……
-
-    arXiv:2605.21806v2 Announce Type: replace-cross  Abstract: We investigate the emergence of synchronization in a network of coupled chaotic macroeconomic systems. Each node represents a nonlinear dynamical system, interpreted here as an economy, whose local state is described by three key variables savings, gross domestic product (GDP), and foreign capital inflows. These economies interact or are connected through a fitness-based probability function that depends on an intrinsic node-specific economic parameter, thereby coupling local dynamical properties to the network structure.The proposed formulation aim to provide a unified complex systems framework in which dynamical heterogeneity, related to the differences in the local node dynamics, and structural heterogeneity, arising from nonuniform interaction patterns, can be systematically investigated. Based on numerical simulations of the original model together with the one obtained from a mean-field approximation, we analyze synchroni
-    
-[^41]: 因子增强的面板回归与方差加权处理效应
-
-    Factor-Augmented Panel Regressions and Variance-Weighted Treatment Effects
-
-    [https://arxiv.org/abs/2604.18078](https://arxiv.org/abs/2604.18078)
-
-    本文证明了含潜在因子的双向面板估计量（主成分估计量和交互固定效应估计量）在完全非参数假设下均一致收敛于相同的方差加权平均处理效应，其权重与给定不可观测异质性下回归变量的条件方差成正比。
-
-    
-
-    我们通过方差加权平均处理效应的视角重新审视具有不可观测异质性的面板回归。基于横截面OLS和单向固定效应面板的既有结果，我们证明了包含潜在因子的双向面板估计量，具体而言是Greenaway-McGrevy、Han和Sul（2012）的主成分估计量以及Bai（2009）的交互固定效应估计量，在完全非参数假设下也收敛于可解释的估计对象。两个估计量一致地估计相同的单位-时间特定处理效应的方差加权平均值，其中权重与给定不可观测异质性条件下回归变量的条件方差成比例。该结果要求估计的因子数量随样本量增长，且适用于单个回归变量的情形。我们还讨论了扩展到多个回归变量以及进行统计推断时所面临的挑战。
-
-    arXiv:2604.18078v2 Announce Type: replace  Abstract: We revisit panel regressions with unobserved heterogeneity through the lens of variance-weighted average treatment effects. Building on established results for cross-sectional OLS and one-way fixed effects panels, we show that two-way panel estimators with latent factors, specifically the principal components estimator of Greenaway-McGrevy, Han, and Sul (2012) and the interactive fixed effects estimator of Bai (2009), also converge to interpretable estimands under fully nonparametric assumptions. Both estimators consistently estimate the same variance-weighted average of unit-time-specific treatment effects, where the weights are proportional to the conditional variance of the regressor given the unobserved heterogeneity. The result requires the number of estimated factors to grow with sample size and applies to the single regressor case. We discuss challenges which arise when extending to multiple regressors and to inference.
-    
-[^42]: 带有外部选项的纵向分配问题
-
-    Vertical Assignment with Outside Options
-
-    [https://arxiv.org/abs/2602.10428](https://arxiv.org/abs/2602.10428)
-
-    该论文研究了代理人拥有私人外部选项且不可进行货币转移的纵向职位分配问题，证明了当外部选项分布满足正则性时，最优机制是向所有代理人提供同一个可刻画的共同彩票，且该彩票可通过设置上限的随机优先机制实施。
-
-    
-
-    一位机制设计者在不允许货币转移的情况下，向连续统中的众多代理人提供具有纵向差异的职位。代理人拥有私人信息性质的外部选项，并可能在事后拒绝所提供的职位。设计者对职位被填补的数量具有偏好。当外部选项的分布满足正则性条件时，最优机制会向所有代理人提供同一个共同彩票，我们对这一彩票进行了刻画。在额外的凹性条件下，共同彩票还能同时最大化代理人的福利。当正则性不满足时，最优机制可能需要通过不同的彩票对代理人进行筛选以区分其类型。共同彩票可以通过设置上限的随机优先机制来实施。我们的结论源于凸序论证以及对代理人参与概率的分解。
-
-    arXiv:2602.10428v2 Announce Type: replace  Abstract: A designer offers vertically differentiated positions to a continuum of agents without transfers. Agents have private outside options and may reject their offers ex post. The designer has preferences over the quantities of positions filled. When the distribution of outside options is regular, an optimal mechanism offers all agents a common lottery, which we characterize. Under an additional concavity condition, a common lottery also maximizes agent welfare. Without regularity, optimality may require screening agents with distinct lotteries. Common lotteries are implementable as capped random priority mechanisms. Our results follow from a convex-order argument and a decomposition of agents' participation probabilities.
-    
-[^43]: 通过“多重通牒”达成妥协
-
-    Compromise by "multimatum"
-
-    [https://arxiv.org/abs/2601.21275](https://arxiv.org/abs/2601.21275)
-
-    提出“多重通牒”这一两阶段讨价还价协议，利用政策空间上的测度同时平衡谈判力量并定义公平妥协方案，且证明该妥协解可在子博弈完美纳什均衡中被完全实现。
-
-    
-
-    我们研究两个主体之间的集体决策问题。我们提出了一个简单的两阶段讨价还价协议——“多重通牒”，其中主体交替提出政策菜单。政策空间上的一个测度发挥着双重作用。在策略层面，它通过要求任何反提案在测度上至少与前一个提案一样大，从而平衡了双方的讨价还价能力。在规范层面，它提供了主体序数偏好的表示，并定义了一个公平的妥协方案。我们证明了“多重通牒”能够在子博弈完美纳什均衡中完全实现这一妥协解。我们还讨论了其在政治经济学以及考虑他者偏好情境下资源共享问题中的应用。
-
-    arXiv:2601.21275v4 Announce Type: replace  Abstract: We study collective decision-making by two agents. We propose a simple two-stage bargaining protocol, the \emph{Multimatum}, where agents alternate in proposing menus of policies. A measure over the space of policies plays a dual role. Strategically, it balances bargaining power by requiring that any counterproposal be at least as large as the preceding proposal. On the normative side, it provides a representation of the agents' ordinal preferences and defines a fair compromise. We show that the Multimatum fully implements this compromise solution in subgame-perfect Nash equilibrium. We discuss applications to political economy and sharing with other-regarding preferences.
-    
-[^44]: 异质性主体宏观经济学的结构强化学习
-
-    Structural Reinforcement Learning for Heterogeneous Agent Macroeconomics
-
-    [https://arxiv.org/abs/2512.18892](https://arxiv.org/abs/2512.18892)
-
-    该论文提出结构强化学习方法，以低维价格替代横截面分布作为状态变量，绕开主方程，为传统方法难以求解的异质性主体模型提供了高效的全局求解方案，可在几分钟内完成求解。
-
-    
-
-    我们提出了一种构建和求解带有总量风险的异质性主体模型的新方法。我们用低维度价格替代横截面分布作为状态变量，并直接从模拟路径中计算主体对均衡价格的预期。为此，我们引入了一种结构强化学习方法，该方法通过模拟来处理价格，同时利用主体个体动态的结构性知识。我们的SRL方法为异质性主体模型提供了一种通用且高效的全局求解方法，它绕开了主方程，并能处理传统方法难以应对的模型。我们通过五个应用展示了该方法，包括一个具有两个市场出清资产价格的投资组合选择模型，以及粘性价格和粘性工资的HANK模型，所有这些模型我们都在几分钟内完成了全局求解。
-
-    arXiv:2512.18892v2 Announce Type: replace-cross  Abstract: We present a new approach to formulating and solving heterogeneous agent models with aggregate risk. We replace the cross-sectional distribution with low-dimensional prices as state variables and compute agents' expectations over equilibrium prices directly from simulated paths. To do so, we introduce a structural reinforcement learning (SRL) method which treats prices via simulation while exploiting structural knowledge of agents' individual dynamics. Our SRL method yields a general and highly efficient global solution method for heterogeneous agent models that sidesteps the Master equation and handles models traditional methods struggle with. We illustrate the approach with five applications, including a portfolio choice model with two market-clearing asset prices as well as sticky-price and sticky-wage HANK models, all of which we solve globally within minutes.
-    
-[^45]: 在可能不存在组间分离情形下的潜在分组面板模型稳健推断方法
-
-    Robust Inference Methods for Latent Group Panel Models Under Possible Group Non-Separation
-
-    [https://arxiv.org/abs/2511.18550](https://arxiv.org/abs/2511.18550)
-
-    该论文提出了基于选择性条件推断的潜在分组面板模型假设检验方法，即使组间系数不存在分离时也能实现有效且水平正确的统计推断。
-
-    
-
-    我们针对系数具有潜在分组结构的线性面板模型中的一般线性假设，发展了稳健推断方法。由于分组和系数是从同一数据中估计得到的，有效的推断必须考虑分组估计带来的不确定性。我们采用基于Wald统计量在给定估计分组条件下分布的选择性条件推断方法。该条件分布是一个截断的χ²分布，我们对两种估计量分别给出了解析刻画。即使在不存在组间分离（即各组的特定系数之间未被分离）的情况下，所提出的检验程序仍然有效。当组间分离成立时，这些检验保持正确的检验水平，且功效损失很小。在误差服从高斯分布且协方差已知的情形下，我们的检验是精确的，允许序列相关和截面相关；在一般误差且协方差经过估计的情形下，检验渐近有效。与多数聚类后推断文献不同……
-
-    arXiv:2511.18550v3 Announce Type: replace  Abstract: We develop robust inference for general linear hypotheses in linear panel models with latent group structure in the coefficients. Because groups and coefficients are estimated from the same data, valid inference must account for group-estimation uncertainty. We use selective conditional inference based on the Wald statistic's distribution given the estimated groups. This conditional distribution is a truncated $\chi^2$ distribution and is characterized analytically for each of two estimators. The procedures remain valid even without group separation, that is, when group-specific coefficients are not separated. When separation holds, they remain correctly sized and lose little power. Our tests are exact under Gaussian errors with known covariance, allowing serial correlation and cross-sectional dependence, and asymptotically valid under general errors with estimated covariance. Unlike much of the post-clustering inference literature f
-    
-[^46]: 基于主体建模视角下的央行数字货币、避险转移与银行挤兑
-
-    Central Bank Digital Currency, Flight-to-Quality, and Bank Runs in an Agent-Based Model
-
-    [https://arxiv.org/abs/2510.21071](https://arxiv.org/abs/2510.21071)
-
-    该论文通过基于主体建模的宏观经济模拟发现，央行数字货币的引入会导致银行脱媒并加剧银行挤兑风险，但可通过设置CBDC持有上限有效管控，其对实体经济影响有限，且家庭整体未获得福利增益。
-
-    
-
-    本文在一个宏观经济基于主体建模的框架中，分析了引入央行数字货币（CBDC）对实体经济、金融稳定和福利的影响。该模型刻画了企业、银行和家庭在劳动力市场、商品市场、信贷市场和银行间市场的互动行为。家庭会根据对其开户银行风险的主观感知，将流动性从银行存款转移至央行数字货币。CBDC的引入会导致银行“脱媒”，并提高银行挤兑发生的概率。银行违约在正常时期有所减少，但在最坏情景下反而增加。这一效应可以通过对CBDC持有量设置上限来加以管控。设置持有上限的CBDC对实体经济的影响很小：企业贷款利率有所上升，信贷以有限程度下降。CBDC还会带来财富向企业再分配。家庭整体并未获得福利增益（同时伴随着从非资产持有家庭向资产持有家庭的转移）。
-
-    arXiv:2510.21071v3 Announce Type: replace  Abstract: We analyse real economy, financial stability and welfare impacts associated with the introduction of a Central Bank Digital Currency (CBDC) in a macroeconomic agent-based model. The model considers firms, banks, and households interacting in the labour, goods, credit, and interbank markets. Households move their liquidity from deposits to CBDC based on the perceived riskiness of their banks. The introduction of CBDC disintermediates banks and increases the probability of bank runs. Bank defaults decrease in normal times and increase in the worst scenario. The effect can be managed by introducing a limit on CBDC holdings. Adoption of CBDC with a cap has little effect on the real economy. The interest rate on loans to firms goes up and credit goes down in a limited way. CBDC leads to a redistribution of wealth to firms. No welfare gain for households as a whole is obtained (with a transfer from non-owner to owner households). Neutral e
-    
-[^47]: 气候关注与宏观经济
-
-    Climate Attention and the Macroeconomy
-
-    [https://arxiv.org/abs/2505.04669](https://arxiv.org/abs/2505.04669)
-
-    该论文创新性地构建了基于网络搜索的高频气候关注度指数（CCI），并利用代理SVAR模型证明气候关注冲击会导致消费持续下降、失业率上升且货币政策随之宽松。
-
-    
-
-    我们提出了气候关注度指数（CCI），这是一个基于网络搜索活动构建的美国气候相关关注度高频指标，反映了人们对气候相关信息的实际需求。CCI衡量了气候显著性的一个独特维度，与现有基于调查、媒体报道和社交媒体的指标形成互补。我们以美洲以外地区发生的严重气候相关灾害作为外部工具变量，在代理结构向量自回归（SVAR）模型中识别气候相关关注度的创新冲击。研究发现，正向的气候关注冲击之后，家庭消费出现持续性下降，失业率逐渐上升，而核心通胀反应较弱，货币政策则对经济活动的恶化采取了宽松应对。这些结果对CCI的不同构建方式均具有稳健性，包括排除天然气相关搜索的指标等。
-
-    arXiv:2505.04669v2 Announce Type: replace  Abstract: We introduce the Climate Concern Index (CCI), a high-frequency measure of U.S. climate-related attention constructed from web-search activity and capturing revealed demand for climate-related information. The CCI measures a distinct dimension of climate salience that complements existing indicators based on surveys, media coverage, and social media. We identify innovations in climate-related attention using severe climate-related disasters outside the Americas as an external instrument in a proxy SVAR, while controlling for realized domestic physical climate risk. A positive climate-attention shock is followed by a persistent decline in household consumption and a gradual increase in unemployment, whereas core inflation responds only weakly and monetary policy accommodates the deterioration in economic activity. These results are robust to alternative constructions of the CCI, including measures that exclude natural-gas searches and 
-    
-[^48]: 动态函数对函数线性回归中的估计与推断
-
-    Estimation and Inference in Dynamic Function-on-Function Linear Regression
-
-    [https://arxiv.org/abs/2503.12611](https://arxiv.org/abs/2503.12611)
-
-    该论文针对动态函数对函数线性回归提出了新的估计与推断方法，通过互协方差算子识别预测子空间并基于因子回归估计斜率曲面，估计量满足根号T速率的泛函中心极限定理，从而支持置信带构建与正式统计推断。
-
-    
-
-    我们为动态函数对函数线性回归开发了估计与推断方法。当回归变量为无限维时，估计无约束的斜率曲面是一个不适定的逆问题，且标准估计量不一定具有高斯极限。因此，我们假设每个回归变量由一个有限维的因子成分和一个可能无限维的剩余部分组成，该剩余部分不进入响应变量的条件均值。我们通过互协方差算子识别预测子空间，并通过对估计出的因子进行回归来估计斜率曲面。该估计量满足根号T速率的泛函中心极限定理。结合长程协方差的一致估计量，这为构建置信带和进行正式的统计推断提供了基础。我们还提出了一种用于确定因子个数的泛函特征值差估计量。在一项关于德国电力（市场）的应用中……（原文摘要在此处被截断）
-
-    arXiv:2503.12611v3 Announce Type: replace  Abstract: We develop estimation and inference methods for dynamic function-on-function linear regression. With infinite-dimensional regressors, estimating the unrestricted slope surface is an ill-posed inverse problem, and standard estimators need not have a Gaussian limit. We therefore assume that each regressor consists of a finite-dimensional factor component and a potentially infinite-dimensional remainder that does not enter the conditional mean of the response. We identify the predictive subspaces from cross-covariance operators and estimate the slope surfaces by regression on estimated factors. The estimator satisfies a functional central limit theorem at the root-$T$ rate. Together with a consistent estimator of the long-run covariance, this provides the basis for confidence bands and formal statistical inference. We also introduce a functional eigenvalue-difference estimator of the number of factors. In an application to German electr
-    
-[^49]: 连续时间下不完备市场的CAPM均衡
-
-    Incomplete-market CAPM equilibria in continuous time
-
-    [https://arxiv.org/abs/2408.03134](https://arxiv.org/abs/2408.03134)
-
-    该论文通过建立均值-方差有效性与二次效用最大化之间的联系，刻画了连续时间不完备市场中具有一般均值-方差偏好的CAPM均衡，证明每个代理人的最优策略对应于一个风险容忍度内生确定的二次最优解。
-
-    
-
-    我们研究了具有一般均值-方差偏好形式 $U(\mu,\sigma)$ 的连续时间CAPM均衡，其中 $U$ 是严格拟凹的，对终端财富的均值 $\mu$ 递增，对其波动率 $\sigma$ 递减。我们的框架同时容纳了金融资产与生产性资产以及不可交易的禀赋。在均值-方差偏好为线性的情形下，我们允许均衡由一般半鞅驱动；在一般均值-方差偏好的情形下，允许均衡由连续半鞅驱动。其关键洞察在于均值-方差有效性与二次效用最大化之间的联系。我们首先通过一个以总风险容忍度为指标的显式均衡价格过程族来刻画二次均衡。随后我们证明，每个代理人的最优均值-方差策略都对应于一个具有内生确定风险容忍度的二次最优解。这一对应关系降低了...
-
-    arXiv:2408.03134v3 Announce Type: replace-cross  Abstract: We study continuous-time CAPM equilibria with general mean-variance preferences of the form $U(\mu,\sigma)$, where $U$ is strictly quasiconcave, increasing in the mean $\mu$ and decreasing in the volatility $\sigma$ of terminal wealth. Our framework accommodates both financial and productive assets with nontradeable endowments. We allow for equilibria driven by general semimartingales in the case of linear mean-variance preferences and by continuous semimartingales in the case of general mean-variance preferences. The key insight is a connection between mean-variance efficiency and quadratic utility maximisation. We first characterise quadratic equilibria through an explicit family of equilibrium price processes indexed by the aggregate risk tolerance. We then show that each agent's optimal mean-variance strategy corresponds to a quadratic optimum with an endogenously determined risk tolerance. This correspondence reduces the m
-    
-[^50]: 常数和博弈中的信息揭示：选举及其超越
-
-    Information Revelation in Constant-Sum Games: Elections and Beyond
-
-    [https://arxiv.org/abs/2406.17084](https://arxiv.org/abs/2406.17084)
-
-    本文通过常数和博弈的一般性结果，证明在完备性条件下选举均衡无法有效聚合信息，且政治家可能过度反应，提出了信息聚合的严格界限及社会最优的迎合程度。
-
-    
-
-    摘要：arXiv:2406.17084v3 公告类型：替换 摘要：选举是否聚合了以职位为导向的候选人的私人信息？我们的答案源于一个关于类型无关收益的两玩家常数和贝叶斯博弈的一般性结果。在“完备性”统计条件下，每个“可识别”的均衡都是事后均衡。应用于唐斯式选举时，事后性质意味着信息聚合的严格界限：均衡选民福利至多等于对单一候选人信息的有效利用。在典型设定中，政治家可能“反迎合”（对信息过度反应），而某种程度的迎合将对社会有益。我们讨论了事后结果的其他应用。
-
-    arXiv:2406.17084v3 Announce Type: replace  Abstract: Do elections aggregate the private information of office-motivated candidates? Our answer stems from a general result for two-player constant-sum Bayesian games with type-independent payoffs. Under a "completeness" statistical condition, every "identifiable" equilibrium is an ex-post equilibrium. Applied to Downsian elections, the ex-post property implies a sharp bound on information aggregation: equilibrium voter welfare is at best equal to the efficient use of a single candidate's information. In canonical specifications, politicians may "anti-pander" (overreact to their information), whereas some degree of pandering would be socially beneficial. We discuss other applications of the ex-post result.
-    
-[^51]: 学习最大化（预期）效用
-
-    Learning to Maximize (Expected) Utility
-
-    [https://arxiv.org/abs/2402.16538](https://arxiv.org/abs/2402.16538)
-
-    该研究探讨了在重复相同决策过程中，参与者是否会更倾向于遵循序数和期望效用理论的预测行为，并发现在最后一组决策中有更多个体表现为序数和期望效用最大化者。
-
-    
-
-    我们研究了在选择实验中，参与者是否会在重复从相同菜单中做出决策且没有接收任何反馈的情况下，学会表现出与序数和期望效用理论预测更加接近的行为。我们设计并实施了一项非强制选择的实验室实验，使用了金钱彩票，并每个菜单重复五次，旨在从多个行为角度测试这一假设。在我们从英国和德国的308名受试者中的数据中，显著更多的个体在他们最后15个相同决策问题中是序数效用和期望效用的最大化者，而不是在第一个15个中。此外，大约四分之一和五分之一的所有受试者，在实验中都以这些模式做决策，几乎一半显示出非平凡的不同。在那些始终理性的个体与满足随机效用理论核心原则的个体之间存在明显的重叠。
-
-    arXiv:2402.16538v1 Announce Type: new  Abstract: We study if participants in a choice experiment learn to behave in ways that are closer to the predictions of ordinal and expected utility theory as they make decisions from the same menus repeatedly and without receiving feedback of any kind. We designed and implemented a non-forced-choice lab experiment with money lotteries and five repetitions per menu that aimed to test this hypothesis from many behavioural angles. In our data from 308 subjects in the UK and Germany, significantly more individuals were ordinal- and expected-utility maximizers in their last 15 than in their first 15 identical decision problems. Furthermore, around a quarter and a fifth of all subjects, respectively, decided in those modes throughout the experiment, with nearly half revealing non-trivial indifferences. A considerable overlap was found between those consistently rational individuals and the ones who satisfied core principles of random utility theory. Fi
-    
-[^52]: 多重随机化设计：存在干扰时的估计与推断
-
-    Multiple Randomization Designs: Estimation and Inference with Interference
-
-    [https://arxiv.org/abs/2112.13495](https://arxiv.org/abs/2112.13495)
-
-    本文提出了一类新实验设计“简单多重随机化设计”（SMRDs），在“局部干扰”这一自然且一般性的跨单元干扰假设下，推导了其估计量的有限样本性质，给出了主效应、直接效应和溢出效应的估计方法及相关中心极限定理，从而能有效应对市场中复杂溢出效应带来的实验设计难题。
-
-    
-
-    完全随机化实验最初由Fisher和Neyman于20世纪30年代提出，至今仍在实践中被广泛使用，甚至应用于在线实验中。然而，这类设计对于回答市场中的标准问题价值有限，因为在市场中，多个主体群体会进行策略性互动，从而产生复杂的溢出效应模式。在本文中，我们推导了“简单多重随机化设计”（SMRDs）这一类新实验设计的可处理估计量的有限样本性质，该设计能够在随机实验中考虑复杂的溢出效应。我们的推导是在一种自然且一般的跨单元干扰形式下进行的，我们将其称为“局部干扰”。我们讨论了主效应、直接效应和溢出效应的估计，并给出了相关的中心极限定理。
-
-    arXiv:2112.13495v5 Announce Type: replace-cross  Abstract: Completely randomized experiments, originally developed by Fisher and Neyman in the 1930s, are still widely used in practice, even in online experimentation. However, such designs are of limited value for answering standard questions in marketplaces, where multiple populations of agents interact strategically, leading to complex patterns of spillover effects. In this paper, we derive the finite-sample properties of tractable estimators for "Simple Multiple Randomization Designs" (SMRDs), a new class of experimental designs which account for complex spillover effects in randomized experiments. Our derivations are obtained under a natural and general form of cross-unit interference, which we call "local interference". We discuss the estimation of main effects, direct effects, and spillovers, and present associated central limit theorems.
+    arXiv:2206.09918v5 Announce Type: replace  Abstract: We study a class of finite-action disclosure games in which the sender's preferences are state-independent and the receiver's optimal action depends only on the expected state. While receiver-preferred equilibria in these games involve full revelation, other equilibria are less well understood. We show that any equilibrium payoff can be obtained with a disclosure strategy corresponding to a partition with a laminar structure that allows pooling of nonadjacent states. In a sender-preferred equilibrium, such a structure balances inducing actions more favorable to the sender against deterring deviations. Leveraging this insight, we identify conditions under which the sender does not benefit from commitment power.
     
 

@@ -1,0 +1,12 @@
+{
+    "title": "Large Language Models",
+    "abstract": "arXiv:2612.40786v1 Announce Type: new  Abstract: This book grew out of the lecture notes for the course \\emph{Large Language Models}, an undergraduate course offered in the Department of Computer and Data Science, Faculty of Mathematical Science, Shahid Beheshti University, Tehran, Iran. Because the notes ended up covering a large amount of material, I decided to turn them into a book.",
+    "link": "https://arxiv.org/abs/2612.40786",
+    "context": "Title: Large Language Models\nAbstract: arXiv:2612.40786v1 Announce Type: new  Abstract: This book grew out of the lecture notes for the course \\emph{Large Language Models}, an undergraduate course offered in the Department of Computer and Data Science, Faculty of Mathematical Science, Shahid Beheshti University, Tehran, Iran. Because the notes ended up covering a large amount of material, I decided to turn them into a book.",
+    "path": "papers/26/12/2612.40786.json",
+    "total_tokens": 594,
+    "translated_title": "大语言模型",
+    "translated_abstract": "本书源于《大语言模型》课程的讲义，该课程是伊朗德黑兰沙希德·贝赫什提大学数学科学学院计算机与数据科学系开设的一门本科课程。由于这些讲义最终涵盖了大量的内容，作者决定将其整理成书。",
+    "tldr": "本书源自伊朗沙希德·贝赫什提大学的大语言模型本科课程讲义，系统整理了该领域的大量教学内容。",
+    "en_tdlr": "This book grew out of undergraduate lecture notes for a Large Language Models course at Shahid Beheshti University, systematically compiling extensive teaching material on the subject."
+}

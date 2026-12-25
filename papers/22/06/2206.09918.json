@@ -1,0 +1,12 @@
+{
+    "title": "Withholding Verifiable Information",
+    "abstract": "arXiv:2206.09918v5 Announce Type: replace  Abstract: We study a class of finite-action disclosure games in which the sender's preferences are state-independent and the receiver's optimal action depends only on the expected state. While receiver-preferred equilibria in these games involve full revelation, other equilibria are less well understood. We show that any equilibrium payoff can be obtained with a disclosure strategy corresponding to a partition with a laminar structure that allows pooling of nonadjacent states. In a sender-preferred equilibrium, such a structure balances inducing actions more favorable to the sender against deterring deviations. Leveraging this insight, we identify conditions under which the sender does not benefit from commitment power.",
+    "link": "https://arxiv.org/abs/2206.09918",
+    "context": "Title: Withholding Verifiable Information\nAbstract: arXiv:2206.09918v5 Announce Type: replace  Abstract: We study a class of finite-action disclosure games in which the sender's preferences are state-independent and the receiver's optimal action depends only on the expected state. While receiver-preferred equilibria in these games involve full revelation, other equilibria are less well understood. We show that any equilibrium payoff can be obtained with a disclosure strategy corresponding to a partition with a laminar structure that allows pooling of nonadjacent states. In a sender-preferred equilibrium, such a structure balances inducing actions more favorable to the sender against deterring deviations. Leveraging this insight, we identify conditions under which the sender does not benefit from commitment power.",
+    "path": "papers/22/06/2206.09918.json",
+    "total_tokens": 891,
+    "translated_title": "隐匿可验证信息",
+    "translated_abstract": "我们研究一类有限行动的披露博弈，其中发送者的偏好与状态无关，而接收者的最优行动仅取决于期望状态。虽然这类博弈中接收者偏好的均衡涉及完全披露，但其他均衡尚未得到充分理解。我们证明，任何均衡收益都可以通过一种对应于具有层状结构的划分的披露策略来实现，该结构允许非相邻状态进行合并。在发送者偏好的均衡中，这种结构在诱导更有利于发送者的行动与阻止偏离行为之间取得平衡。基于这一洞察，我们识别出了在哪些条件下发送者无法从承诺能力中获益。",
+    "tldr": "该论文研究有限行动披露博弈，证明任何均衡收益都可以通过一种允许非相邻状态合并的层状划分披露策略来实现，并据此识别出发送者无法从承诺能力中获益的条件。",
+    "en_tdlr": "This paper shows that in finite-action disclosure games, any equilibrium payoff can be achieved through a laminar-partition disclosure strategy that allows pooling of nonadjacent states, and uses this insight to characterize conditions under which the sender does not benefit from commitment power."
+}

@@ -1,0 +1,12 @@
+{
+    "title": "Semantically aligned fault diagnosis from PFMEA to sensor observations",
+    "abstract": "arXiv:2612.40341v1 Announce Type: new  Abstract: Process failure mode and effects analysis (PFMEA) is a central quality management artifact in manufacturing, yet its failure descriptions are typically decoupled from sensor observations. We address this gap by proposing SAFD, a semantically aligned fault-diagnosis method that maps PFMEA failure records to sensor data clusters using a large language model-based agent. SAFD has four steps: (1) hypothesis generation from PFMEA, (2) feature extraction, (3) unsupervised clustering, and (4) hypothesis-cluster matching. The resulting alignment yields three diagnostic states: matched, ghost, and silent. We validate SAFD on a public bearing-fault benchmark and a live industrial laser-welding process.",
+    "link": "https://arxiv.org/abs/2612.40341",
+    "context": "Title: Semantically aligned fault diagnosis from PFMEA to sensor observations\nAbstract: arXiv:2612.40341v1 Announce Type: new  Abstract: Process failure mode and effects analysis (PFMEA) is a central quality management artifact in manufacturing, yet its failure descriptions are typically decoupled from sensor observations. We address this gap by proposing SAFD, a semantically aligned fault-diagnosis method that maps PFMEA failure records to sensor data clusters using a large language model-based agent. SAFD has four steps: (1) hypothesis generation from PFMEA, (2) feature extraction, (3) unsupervised clustering, and (4) hypothesis-cluster matching. The resulting alignment yields three diagnostic states: matched, ghost, and silent. We validate SAFD on a public bearing-fault benchmark and a live industrial laser-welding process.",
+    "path": "papers/26/12/2612.40341.json",
+    "total_tokens": 1024,
+    "translated_title": "基于PFMEA与传感器观测的语义对齐故障诊断",
+    "translated_abstract": "过程失效模式与影响分析（PFMEA）是制造业中核心的质量管理工具，但其失效描述通常与传感器观测数据相互脱节。为弥合这一差距，我们提出了SAFD——一种语义对齐的故障诊断方法，该方法利用基于大语言模型的智能体将PFMEA失效记录映射到传感器数据聚类。SAFD包含四个步骤：（1）从PFMEA生成假设，（2）特征提取，（3）无监督聚类，（4）假设-聚类匹配。由此产生的对齐结果形成三种诊断状态：匹配、幽灵和静默。我们在公开的轴承故障基准数据集和一个实际工业激光焊接过程中对SAFD进行了验证。",
+    "tldr": "该论文提出SAFD方法，利用基于大语言模型的智能体将PFMEA失效记录与传感器数据聚类进行语义对齐，弥合了质量管理文档与传感器观测之间的脱节，实现自动化故障诊断。",
+    "en_tdlr": "The paper proposes SAFD, a semantically aligned fault-diagnosis method that uses an LLM-based agent to map PFMEA failure records to sensor data clusters, bridging the gap between quality management documentation and sensor observations for automated fault diagnosis."
+}

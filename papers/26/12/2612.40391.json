@@ -1,0 +1,12 @@
+{
+    "title": "From Model Performance to Clinical Value in Medical Artificial Intelligence",
+    "abstract": "arXiv:2612.40391v1 Announce Type: new  Abstract: Medical artificial intelligence encompasses predictive, generative, agentic, embodied, and drug-discovery systems with distinct outputs and clinical implications. We propose a claim-matched evaluation framework linking AI outputs and intended uses to five evidence dimensions: technical validity, external validity, workflow validity, clinical or experimental utility, and lifecycle validity. By distinguishing benchmark performance from real-world value, this framework provides a unified approach to evaluating clinical translation across diverse medical AI systems.",
+    "link": "https://arxiv.org/abs/2612.40391",
+    "context": "Title: From Model Performance to Clinical Value in Medical Artificial Intelligence\nAbstract: arXiv:2612.40391v1 Announce Type: new  Abstract: Medical artificial intelligence encompasses predictive, generative, agentic, embodied, and drug-discovery systems with distinct outputs and clinical implications. We propose a claim-matched evaluation framework linking AI outputs and intended uses to five evidence dimensions: technical validity, external validity, workflow validity, clinical or experimental utility, and lifecycle validity. By distinguishing benchmark performance from real-world value, this framework provides a unified approach to evaluating clinical translation across diverse medical AI systems.",
+    "path": "papers/26/12/2612.40391.json",
+    "total_tokens": 851,
+    "translated_title": "从模型性能到临床价值：医疗人工智能评估新范式",
+    "translated_abstract": "医疗人工智能涵盖预测型、生成型、智能体型、具身型以及药物发现等系统，它们具有不同的输出形式和临床意义。我们提出了一个“声明匹配”的评估框架，将AI输出及其预期用途与五个证据维度相联系：技术有效性、外部有效性、工作流有效性、临床或实验效用，以及生命周期有效性。通过区分基准测试性能与真实世界价值，该框架为评估各类医疗人工智能系统的临床转化提供了一种统一的方法。",
+    "tldr": "该论文提出一个声明匹配的评估框架，将医疗AI的输出与预期用途对应到技术有效性、外部有效性、工作流有效性、临床/实验效用和生命周期有效性五个证据维度，通过区分基准性能与真实世界价值，为多样化医疗AI系统的临床转化评估提供了统一方法。",
+    "en_tdlr": "The paper proposes a claim-matched evaluation framework linking AI outputs and intended uses to five evidence dimensions, distinguishing benchmark performance from real-world value to provide a unified approach for evaluating clinical translation across diverse medical AI systems."
+}

@@ -1,0 +1,12 @@
+{
+    "title": "CoreCalc: A Core Sequent Calculus Tool",
+    "abstract": "arXiv:2612.41391v1 Announce Type: cross  Abstract: We present a tool for teaching classical propositional logic using the sequent calculus. The tool is a concise formalization in the Isabelle proof assistant. The formalization shows that the proof system is sound and complete. The tool has been used for several years as a gentle introduction to propositional logic and automated reasoning in courses for computer science students.",
+    "link": "https://arxiv.org/abs/2612.41391",
+    "context": "Title: CoreCalc: A Core Sequent Calculus Tool\nAbstract: arXiv:2612.41391v1 Announce Type: cross  Abstract: We present a tool for teaching classical propositional logic using the sequent calculus. The tool is a concise formalization in the Isabelle proof assistant. The formalization shows that the proof system is sound and complete. The tool has been used for several years as a gentle introduction to propositional logic and automated reasoning in courses for computer science students.",
+    "path": "papers/26/12/2612.41391.json",
+    "total_tokens": 772,
+    "translated_title": "CoreCalc：一个核心相继式演算工具",
+    "translated_abstract": "我们提出了一个使用相继式演算来教授经典命题逻辑的工具。该工具是在 Isabelle 证明助手中完成的一个简洁形式化。该形式化证明了该证明系统的可靠性与完备性。该工具多年来一直被用于计算机科学专业学生的课程中，作为命题逻辑和自动推理的入门引导。",
+    "tldr": "本文开发了基于 Isabelle 证明助手的形式化教学工具 CoreCalc，通过简洁的形式化证明了经典命题逻辑相继式演算系统的可靠性与完备性，并已多年用作计算机科学课程中命题逻辑与自动推理的入门教学。",
+    "en_tdlr": "CoreCalc is a concise Isabelle formalization of the sequent calculus for classical propositional logic that proves the system's soundness and completeness, and has been used for years as a gentle introduction to propositional logic and automated reasoning in computer science courses."
+}

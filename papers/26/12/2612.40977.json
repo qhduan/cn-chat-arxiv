@@ -1,0 +1,12 @@
+{
+    "title": "A Unique Potential Maximizer Need Not Be Robust",
+    "abstract": "arXiv:2612.40977v1 Announce Type: new  Abstract: We construct a potential game in which the unique potential maximizer is not robust to all elaborations. For arbitrarily small $\\varepsilon > 0$, the game admits an $\\varepsilon$-elaboration with a unique Bayesian Nash equilibrium in which the potential maximizer is played with probability zero. This is the first example to demonstrate that the singleton-valued notion of robustness to canonical elaborations is strictly weaker than that of robustness to all elaborations.",
+    "link": "https://arxiv.org/abs/2612.40977",
+    "context": "Title: A Unique Potential Maximizer Need Not Be Robust\nAbstract: arXiv:2612.40977v1 Announce Type: new  Abstract: We construct a potential game in which the unique potential maximizer is not robust to all elaborations. For arbitrarily small $\\varepsilon > 0$, the game admits an $\\varepsilon$-elaboration with a unique Bayesian Nash equilibrium in which the potential maximizer is played with probability zero. This is the first example to demonstrate that the singleton-valued notion of robustness to canonical elaborations is strictly weaker than that of robustness to all elaborations.",
+    "path": "papers/26/12/2612.40977.json",
+    "total_tokens": 912,
+    "translated_title": "唯一的势最大化者未必是稳健的",
+    "translated_abstract": "我们构造了一个势博弈，其中唯一的势最大化者对所有精细化并不稳健。对于任意小的 $\\varepsilon > 0$，该博弈都存在一个 $\\varepsilon$-精细化，其具有唯一的贝叶斯纳什均衡，且在该均衡下势最大化者被执行的概率为零。这是首个例子表明，对典型精细化的单值稳健性概念严格弱于对所有精细化的稳健性概念。",
+    "tldr": "本文构造了一个势博弈反例，证明唯一的势最大化者对所有精细化并不稳健，首次表明对典型精细化的稳健性严格弱于对所有精细化的稳健性。",
+    "en_tdlr": "This paper constructs a potential game whose unique potential maximizer is not robust to all elaborations, providing the first example showing that singleton-valued robustness to canonical elaborations is strictly weaker than robustness to all elaborations."
+}
