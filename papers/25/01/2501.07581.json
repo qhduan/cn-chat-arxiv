@@ -1,0 +1,12 @@
+{
+    "title": "Optimal Execution Strategies Incorporating Internal Liquidity Through Market Making",
+    "abstract": "arXiv:2501.07581v3 Announce Type: replace  Abstract: This paper introduces a new algorithmic execution model that integrates interbank limit and market orders with internal liquidity generated through market making. Based on the Cartea et al.\\cite{cartea2015algorithmic} framework, we incorporate market impact in interbank orders while excluding it for internal market-making transactions. Our model aims to optimize the balance between interbank and internal liquidity, reducing market impact and improving execution efficiency.",
+    "link": "https://arxiv.org/abs/2501.07581",
+    "context": "Title: Optimal Execution Strategies Incorporating Internal Liquidity Through Market Making\nAbstract: arXiv:2501.07581v3 Announce Type: replace  Abstract: This paper introduces a new algorithmic execution model that integrates interbank limit and market orders with internal liquidity generated through market making. Based on the Cartea et al.\\cite{cartea2015algorithmic} framework, we incorporate market impact in interbank orders while excluding it for internal market-making transactions. Our model aims to optimize the balance between interbank and internal liquidity, reducing market impact and improving execution efficiency.",
+    "path": "papers/25/01/2501.07581.json",
+    "total_tokens": 783,
+    "translated_title": "结合做市内部流动性的最优执行策略",
+    "translated_abstract": "本文提出了一种新的算法执行模型，该模型将银行间限价单和市价单与通过做市产生的内部流动性相结合。基于 Cartea 等人的框架，我们在银行间订单中考虑了市场冲击，而对内部做市交易则不计入市场冲击。该模型旨在优化银行间流动性与内部流动性之间的平衡，从而降低市场冲击并提高执行效率。",
+    "tldr": "该论文基于 Cartea 框架提出了一种融合银行间订单与做市内部流动性的最优执行模型，通过区分两类交易的市场冲击来优化流动性平衡，从而降低市场冲击并提升执行效率。",
+    "en_tdlr": "This paper proposes an optimal execution model that integrates interbank limit and market orders with internally generated market-making liquidity, distinguishing market impact between the two transaction types to optimize liquidity balance, reduce market impact, and improve execution efficiency."
+}

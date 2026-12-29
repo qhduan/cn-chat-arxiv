@@ -1,0 +1,12 @@
+{
+    "title": "PCBA-Bench: Can Language-Model Agents Design Circuit Boards That Work?",
+    "abstract": "arXiv:2612.43456v1 Announce Type: new  Abstract: Can an agent deliver a circuit board that works when a supply drops out or a load changes? PCBA-Bench tests four agents on 100 challenging board designs selected using their observed performance. Each agent attempts each task once and passes only if the delivered files meet every requirement in the executable grader. The agents pass 74, 70, 56 and 25 tasks. In 46 of 50 wrong decisions involving a circuit principle, the same run had stated or applied the principle elsewhere. In 118 of 148 failed checks with a passing self-test and a cause label, the test shared the design's mistaken assumption.",
+    "link": "https://arxiv.org/abs/2612.43456",
+    "context": "Title: PCBA-Bench: Can Language-Model Agents Design Circuit Boards That Work?\nAbstract: arXiv:2612.43456v1 Announce Type: new  Abstract: Can an agent deliver a circuit board that works when a supply drops out or a load changes? PCBA-Bench tests four agents on 100 challenging board designs selected using their observed performance. Each agent attempts each task once and passes only if the delivered files meet every requirement in the executable grader. The agents pass 74, 70, 56 and 25 tasks. In 46 of 50 wrong decisions involving a circuit principle, the same run had stated or applied the principle elsewhere. In 118 of 148 failed checks with a passing self-test and a cause label, the test shared the design's mistaken assumption.",
+    "path": "papers/26/12/2612.43456.json",
+    "total_tokens": 1078,
+    "translated_title": "PCBA-Bench：语言模型智能体能设计出可用的电路板吗？",
+    "translated_abstract": "当电源中断或负载发生变化时，智能体能交付一块正常工作的电路板吗？PCBA-Bench 根据智能体的实际表现，选取了100个具有挑战性的电路板设计任务来测试四个智能体。每个智能体对每项任务只尝试一次，且只有当交付的文件满足可执行评分器中的全部要求时才算通过。结果显示，四个智能体分别通过了74、70、56和25项任务。在50个涉及电路原理的错误决策中，有46个在同一运行过程中曾在别处正确陈述或应用过该原理。在148个带有原因标签且自测通过但检查失败的情况中，有118个情况下测试与设计共享了同样的错误假设。",
+    "tldr": "PCBA-Bench 基准通过100个具有挑战性的电路板设计任务评估四个语言模型智能体，发现其通过率很低，且失败往往源于自测与设计共享相同的错误假设、以及对已知晓电路原理的误用。",
+    "en_tdlr": "PCBA-Bench evaluates four language-model agents on 100 challenging circuit board design tasks, revealing low pass rates and that failures often stem from self-tests sharing the design's mistaken assumptions and agents misapplying circuit principles they elsewhere state or apply correctly."
+}

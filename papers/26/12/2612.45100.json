@@ -1,0 +1,12 @@
+{
+    "title": "Optimal Rates for Learning $k$-Means",
+    "abstract": "arXiv:2612.45100v1 Announce Type: new  Abstract: We determine the minimax expected excess risk of $k$-means clustering from $n$ independent samples of an unknown distribution on the unit ball of $\\mathbb{R}^d$. For all $k\\ge 3$, $d\\ge 1$ and $n\\ge 1$ it is, up to absolute constants, $k^{-2/d}\\min\\{1,\\sqrt{k\\min(d,1+\\log k)/n}\\}$. For fixed $d$ and small fixed $\\varepsilon>0$, we also show that estimating the optimal cost up to $\\varepsilon k^{-2/d}$ takes $\\Theta(k/\\log k)$ samples, whereas finding centers of this accuracy takes $\\Theta(k)$.",
+    "link": "https://arxiv.org/abs/2612.45100",
+    "context": "Title: Optimal Rates for Learning $k$-Means\nAbstract: arXiv:2612.45100v1 Announce Type: new  Abstract: We determine the minimax expected excess risk of $k$-means clustering from $n$ independent samples of an unknown distribution on the unit ball of $\\mathbb{R}^d$. For all $k\\ge 3$, $d\\ge 1$ and $n\\ge 1$ it is, up to absolute constants, $k^{-2/d}\\min\\{1,\\sqrt{k\\min(d,1+\\log k)/n}\\}$. For fixed $d$ and small fixed $\\varepsilon>0$, we also show that estimating the optimal cost up to $\\varepsilon k^{-2/d}$ takes $\\Theta(k/\\log k)$ samples, whereas finding centers of this accuracy takes $\\Theta(k)$.",
+    "path": "papers/26/12/2612.45100.json",
+    "total_tokens": 1035,
+    "translated_title": "学习k-均值聚类的最优速率",
+    "translated_abstract": "我们确定了在 $\\mathbb{R}^d$ 单位球上从未知分布的 $n$ 个独立样本进行 $k$-均值聚类的极小极大期望超额风险。对于所有 $k\\ge 3$、$d\\ge 1$ 和 $n\\ge 1$，该风险在绝对常数意义下为 $k^{-2/d}\\min\\{1,\\sqrt{k\\min(d,1+\\log k)/n}\\}$。对于固定的 $d$ 和小的固定 $\\varepsilon>0$，我们还证明：将最优代价估计到 $\\varepsilon k^{-2/d}$ 的精度需要 $\\Theta(k/\\log k)$ 个样本，而找到达到该精度的聚类中心则需要 $\\Theta(k)$ 个样本。",
+    "tldr": "该论文确定了k-均值聚类学习的极小极大最优超额风险率，并揭示了估计最优代价与寻找精确聚类中心所需样本量的差异（分别为 $\\Theta(k/\\log k)$ 与 $\\Theta(k)$）。",
+    "en_tdlr": "This paper establishes the minimax optimal excess risk rate for k-means clustering and shows that estimating the optimal cost requires Θ(k/log k) samples, whereas finding centers of that accuracy requires Θ(k)."
+}

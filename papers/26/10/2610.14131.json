@@ -1,0 +1,12 @@
+{
+    "title": "On physical implementability of reinforcement-learning-driven reasoning",
+    "abstract": "arXiv:2610.14131v2 Announce Type: replace-cross  Abstract: In the machine learning community, the reinforcement-learning-driven reasoning process has been intensively studied since around 2025. In this article, we present a negative result on the hardware implementation of this reinforcement-learning-driven reasoning process in a physical neural network model in the presence of a reward external potential energy for a given reward. In this hardware implementation, the existence of a chain of thought in dynamics contradicts the Lyapunov stability of the system.",
+    "link": "https://arxiv.org/abs/2610.14131",
+    "context": "Title: On physical implementability of reinforcement-learning-driven reasoning\nAbstract: arXiv:2610.14131v2 Announce Type: replace-cross  Abstract: In the machine learning community, the reinforcement-learning-driven reasoning process has been intensively studied since around 2025. In this article, we present a negative result on the hardware implementation of this reinforcement-learning-driven reasoning process in a physical neural network model in the presence of a reward external potential energy for a given reward. In this hardware implementation, the existence of a chain of thought in dynamics contradicts the Lyapunov stability of the system.",
+    "path": "papers/26/10/2610.14131.json",
+    "total_tokens": 826,
+    "translated_title": "关于强化学习驱动推理的物理可实现性",
+    "translated_abstract": "在机器学习领域，自2025年前后起，强化学习驱动的推理过程得到了广泛而深入的研究。在本文中，我们给出了一个否定性结果：在存在针对给定奖励的外部势能的情况下，该强化学习驱动的推理过程难以在物理神经网络模型中进行硬件实现。在这种硬件实现中，动力学中思维链的存在与系统的李雅普诺夫稳定性相矛盾。",
+    "tldr": "本文提出了一个否定性结论——在物理神经网络中，动力学中的思维链与系统的李雅普诺夫稳定性相矛盾，因此强化学习驱动的推理过程无法在物理硬件上实现。",
+    "en_tdlr": "This paper presents a negative result that the existence of a chain of thought in dynamics contradicts the Lyapunov stability of the system, making reinforcement-learning-driven reasoning physically unimplementable in physical neural networks."
+}

@@ -1,0 +1,13 @@
+{
+    "title": "T2UE: Generating Unlearnable Examples from Text Descriptions",
+    "abstract": "arXiv:2508.03091v2 Announce Type: replace  Abstract: Large-scale pre-training frameworks like CLIP have revolutionized multimodal learning, but their reliance on web-scraped datasets, frequently containing private user data, raises serious concerns about misuse. Unlearnable Examples (UEs) have emerged as a promising countermeasure against unauthorized model training, employing carefully crafted unlearnable noise to disrupt the learning of meaningful representations from protected data. Current approaches typically generate UEs by jointly optimizing unlearnable noise for both images and their associated text descriptions (or labels). However, this optimization process is often computationally prohibitive for on-device execution, forcing reliance on external third-party services. This creates a fundamental privacy paradox: users must initially expose their data to these very services to achieve protection, thereby compromising privacy in the process. Such a contradiction has severely hin",
+    "link": "https://arxiv.org/abs/2508.03091",
+    "context": "Title: T2UE: Generating Unlearnable Examples from Text Descriptions\nAbstract: arXiv:2508.03091v2 Announce Type: replace  Abstract: Large-scale pre-training frameworks like CLIP have revolutionized multimodal learning, but their reliance on web-scraped datasets, frequently containing private user data, raises serious concerns about misuse. Unlearnable Examples (UEs) have emerged as a promising countermeasure against unauthorized model training, employing carefully crafted unlearnable noise to disrupt the learning of meaningful representations from protected data. Current approaches typically generate UEs by jointly optimizing unlearnable noise for both images and their associated text descriptions (or labels). However, this optimization process is often computationally prohibitive for on-device execution, forcing reliance on external third-party services. This creates a fundamental privacy paradox: users must initially expose their data to these very services to achieve protection, thereby compromising privacy in the process. Such a contradiction has severely hin",
+    "path": "papers/25/08/2508.03091.json",
+    "total_tokens": 1506,
+    "translated_title": "T2UE：从文本描述生成不可学习样本",
+    "pending": [
+        "translated_abstract",
+        "tldr"
+    ]
+}

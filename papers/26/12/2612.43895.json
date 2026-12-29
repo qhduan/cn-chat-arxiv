@@ -1,0 +1,12 @@
+{
+    "title": "Simon's Principle and the Sustainability of Automated Proof-Solving",
+    "abstract": "arXiv:2612.43895v1 Announce Type: new  Abstract: This paper presents a model of the structural failure of the automated proof-solving market. We show that automated proof production consumes human intellectual capacity not only by producing new proofs faster than they can be examined, but also by eroding the accumulated semantic agreements that make human review tractable in the first place.",
+    "link": "https://arxiv.org/abs/2612.43895",
+    "context": "Title: Simon's Principle and the Sustainability of Automated Proof-Solving\nAbstract: arXiv:2612.43895v1 Announce Type: new  Abstract: This paper presents a model of the structural failure of the automated proof-solving market. We show that automated proof production consumes human intellectual capacity not only by producing new proofs faster than they can be examined, but also by eroding the accumulated semantic agreements that make human review tractable in the first place.",
+    "path": "papers/26/12/2612.43895.json",
+    "total_tokens": 681,
+    "translated_title": "西蒙原理与自动证明求解的可持续性",
+    "translated_abstract": "本文提出了一个关于自动证明求解市场结构性失效的模型。我们证明，自动证明的产生通过两种方式消耗人类的智力资源：一方面，它产出新证明的速度超过了人类审查这些证明的速度；另一方面，它侵蚀了那些长期积累的、使人类审查成为可能的语义共识。",
+    "tldr": "本文通过建模揭示自动证明求解市场的结构性失效——自动证明系统不仅以超出人类审查能力的速度产出证明，还会侵蚀支撑人类审查的语义共识，从而双重消耗人类的智力资源。",
+    "en_tdlr": "This paper models the structural failure of the automated proof-solving market, showing that automated proof production consumes human intellectual capacity both by producing proofs faster than they can be reviewed and by eroding the semantic agreements that make human review tractable in the first place."
+}

@@ -1,0 +1,12 @@
+{
+    "title": "ImiAgent: Geometry-Grounded Agentic Imitation for Robotic Manipulation",
+    "abstract": "arXiv:2612.41945v1 Announce Type: cross  Abstract: Reference demonstrations convey rich interaction constraints, yet existing robot agents often struggle to translate them into precise actions or resort to shortcuts that satisfy task success without faithful imitation. We introduce ImiAgent, a geometry-grounded agentic imitation framework that transfers demonstrated relations to the current scene through geometric tools and learns how to imitate through practice and self-harness refinement. Our initial experiments on four RoboDojo tasks show that ImiAgent backed by GPT-6 Sol outperforms agent systems powered by GPT-6 Astra while preserving demonstrated interaction constraints.",
+    "link": "https://arxiv.org/abs/2612.41945",
+    "context": "Title: ImiAgent: Geometry-Grounded Agentic Imitation for Robotic Manipulation\nAbstract: arXiv:2612.41945v1 Announce Type: cross  Abstract: Reference demonstrations convey rich interaction constraints, yet existing robot agents often struggle to translate them into precise actions or resort to shortcuts that satisfy task success without faithful imitation. We introduce ImiAgent, a geometry-grounded agentic imitation framework that transfers demonstrated relations to the current scene through geometric tools and learns how to imitate through practice and self-harness refinement. Our initial experiments on four RoboDojo tasks show that ImiAgent backed by GPT-6 Sol outperforms agent systems powered by GPT-6 Astra while preserving demonstrated interaction constraints.",
+    "path": "papers/26/12/2612.41945.json",
+    "total_tokens": 975,
+    "translated_title": "ImiAgent：面向机器人操作的基于几何的智能体模仿框架",
+    "translated_abstract": "参考示范蕴含着丰富的交互约束，然而现有的机器人智能体往往难以将其转化为精确的动作，或者采取走捷径的方式，在不忠实模仿的情况下达成任务成功。我们提出了ImiAgent，这是一个基于几何的智能体模仿框架，它通过几何工具将示范中的关系迁移到当前场景，并通过反复练习和自我约束精炼来学习如何进行模仿。我们在四个RoboDojo任务上的初步实验表明，由GPT-6 Sol支持的ImiAgent优于由GPT-6 Astra驱动的智能体系统，同时保留了示范中的交互约束。",
+    "tldr": "提出ImiAgent，一个基于几何的智能体模仿框架，通过几何工具将示范关系迁移到当前场景并通过练习与自我约束精炼学习模仿，在RoboDojo任务上超越了GPT-6 Astra驱动的系统且忠实保留了示范中的交互约束。",
+    "en_tdlr": "ImiAgent is a geometry-grounded agentic imitation framework that transfers demonstrated relations to the current scene via geometric tools and learns to imitate through practice and self-harness refinement, outperforming GPT-6 Astra-based agent systems while faithfully preserving demonstrated interaction constraints."
+}

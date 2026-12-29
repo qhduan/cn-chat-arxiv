@@ -1,0 +1,12 @@
+{
+    "title": "When Communication Design Substitutes for Information Design",
+    "abstract": "arXiv:2612.44555v1 Announce Type: new  Abstract: Under information design, the designer uses only players' reported types to determine what information each player receives. Under communication design, the designer sets the rules for cheap talk, including the number of rounds. Two players cannot reproduce certain outcomes of information design in any finite conversation, whatever the rules. If an uninformed third party with arbitrary preferences joins the conversation, the designer can choose rules that make those outcomes attainable. In finite Bayesian games with at least three players, both designs yield the same set of equilibrium outcomes. Four rounds suffice for three players and two for four or more.",
+    "link": "https://arxiv.org/abs/2612.44555",
+    "context": "Title: When Communication Design Substitutes for Information Design\nAbstract: arXiv:2612.44555v1 Announce Type: new  Abstract: Under information design, the designer uses only players' reported types to determine what information each player receives. Under communication design, the designer sets the rules for cheap talk, including the number of rounds. Two players cannot reproduce certain outcomes of information design in any finite conversation, whatever the rules. If an uninformed third party with arbitrary preferences joins the conversation, the designer can choose rules that make those outcomes attainable. In finite Bayesian games with at least three players, both designs yield the same set of equilibrium outcomes. Four rounds suffice for three players and two for four or more.",
+    "path": "papers/26/12/2612.44555.json",
+    "total_tokens": 1040,
+    "translated_title": "当沟通设计可以替代信息设计时",
+    "translated_abstract": "在信息设计下，设计者仅根据参与者报告的类型来决定每个参与者接收何种信息。在沟通设计下，设计者为“廉价磋商”设定规则，包括磋商的轮数。本文证明：两个参与者在任何有限轮数的对话中，无论规则如何设定，都无法复现信息设计的某些结果；但如果让一个不掌握信息、偏好任意的第三方加入对话，设计者就可以通过选择规则使这些结果得以实现。在至少有三名参与者的有限贝叶斯博弈中，两种设计产生的均衡结果集合完全相同：三名参与者时四轮磋商即可，四名或更多参与者时两轮即可。",
+    "tldr": "本文证明在至少有三名参与者的有限贝叶斯博弈中，只需设定廉价磋商的沟通规则（三人四轮、四人及以上两轮，或引入无信息的第三方），沟通设计即可实现与信息设计完全相同的均衡结果集合。",
+    "en_tdlr": "This paper shows that in finite Bayesian games with at least three players, communication design—merely setting rules for cheap talk (four rounds for three players, two for four or more, or adding an uninformed third party)—achieves exactly the same set of equilibrium outcomes as information design."
+}

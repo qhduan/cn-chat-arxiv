@@ -1,0 +1,12 @@
+{
+    "title": "Estimation and inference in models with multiple behavioural equilibria",
+    "abstract": "arXiv:2512.04541v4 Announce Type: replace  Abstract: We develop estimation and inference methods for a macroeconomic model with potentially multiple behavioural equilibria, where agents form expectations using a constant-gain learning rule. We discuss identification, estimation, and inference for the structural parameters and propose uniform confidence bands for the equilibria. When equilibrium solutions are repeated, mixed convergence rates and non-standard limit distributions emerge. Monte Carlo simulations and an empirical application illustrate the finite-sample performance of our methods.",
+    "link": "https://arxiv.org/abs/2512.04541",
+    "context": "Title: Estimation and inference in models with multiple behavioural equilibria\nAbstract: arXiv:2512.04541v4 Announce Type: replace  Abstract: We develop estimation and inference methods for a macroeconomic model with potentially multiple behavioural equilibria, where agents form expectations using a constant-gain learning rule. We discuss identification, estimation, and inference for the structural parameters and propose uniform confidence bands for the equilibria. When equilibrium solutions are repeated, mixed convergence rates and non-standard limit distributions emerge. Monte Carlo simulations and an empirical application illustrate the finite-sample performance of our methods.",
+    "path": "papers/25/12/2512.04541.json",
+    "total_tokens": 794,
+    "translated_title": "具有多重行为均衡的模型中的估计与推断",
+    "translated_abstract": "我们为一种具有潜在多重行为均衡的宏观经济模型开发了估计与推断方法，其中经济主体使用恒定增益学习规则形成预期。我们讨论了结构参数的识别、估计与推断问题，并为均衡提出了均匀置信带。当均衡解出现重根时，会产生混合收敛速度和非标准极限分布。蒙特卡洛模拟和一项实证应用展示了我们方法的有限样本表现。",
+    "tldr": "该论文为经济主体采用恒定增益学习、可能存在多重行为均衡的宏观经济模型建立了估计与推断方法，提出均衡的均匀置信带，并解决了重根均衡带来的混合收敛速度与非标准极限分布问题。",
+    "en_tdlr": "This paper develops estimation and inference methods for macroeconomic models with potentially multiple behavioural equilibria under constant-gain learning, proposing uniform confidence bands for equilibria and addressing mixed convergence rates and non-standard limit distributions arising from repeated equilibrium solutions."
+}

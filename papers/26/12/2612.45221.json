@@ -1,0 +1,11 @@
+{
+    "title": "A test suite for reconciling quantum theory and gravity",
+    "abstract": "arXiv:2612.45221v1 Announce Type: cross  Abstract: Unlike recent breakthroughs in mathematics, results in quantum gravity have no equivalent of a Lean proof by which they can be checked. I therefore propose a test suite for assessing theories which claim to reconcile quantum theory with general relativity. This also allows research in the field to scale as AI capabilities increase. I discuss why some of the test suite checks are included, and then some of the limitations of such a test suite, and what sample runs reveal about the current capabilities of LLMs when it comes to building a theory of physics in comparison to proving a theorem in mathematics.",
+    "link": "https://arxiv.org/abs/2612.45221",
+    "context": "Title: A test suite for reconciling quantum theory and gravity\nAbstract: arXiv:2612.45221v1 Announce Type: cross  Abstract: Unlike recent breakthroughs in mathematics, results in quantum gravity have no equivalent of a Lean proof by which they can be checked. I therefore propose a test suite for assessing theories which claim to reconcile quantum theory with general relativity. This also allows research in the field to scale as AI capabilities increase. I discuss why some of the test suite checks are included, and then some of the limitations of such a test suite, and what sample runs reveal about the current capabilities of LLMs when it comes to building a theory of physics in comparison to proving a theorem in mathematics.",
+    "path": "papers/26/12/2612.45221.json",
+    "total_tokens": 849,
+    "translated_title": "一个用于调和量子理论与引力的测试套件",
+    "translated_abstract": "与数学领域的近期突破不同，量子引力方面的研究结果没有类似 Lean 证明那样的机制可供检验。因此，我提出了一个测试套件，用于评估那些声称将量子理论与广义相对论相调和的理论。这也能使该领域的研究随着人工智能能力的提升而得以扩展。我讨论了测试套件中某些检查项被纳入的原因，随后探讨了此类测试套件的一些局限性，以及试运行结果所揭示的——大语言模型在构建物理学理论方面与证明数学定理方面相比，当前能力有何差异。",
+    "tldr": "本文提出了一个用于评估调和量子理论与广义相对论之理论的测试套件，使该领域研究能随人工智能能力提升而扩展，并借此揭示了大语言模型在构建物理理论方面的能力与证明数学定理相比有何差异。"
+}

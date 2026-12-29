@@ -1,0 +1,12 @@
+{
+    "title": "An $H$-space structure on $S^7$ in homotopy type theory",
+    "abstract": "arXiv:2612.45268v1 Announce Type: cross  Abstract: We describe a successful autoformalization of an untruncated $H$-space structure on $S^7$ in the setting of agda-unimath, a major library of formal proofs in homotopy type theory.",
+    "link": "https://arxiv.org/abs/2612.45268",
+    "context": "Title: An $H$-space structure on $S^7$ in homotopy type theory\nAbstract: arXiv:2612.45268v1 Announce Type: cross  Abstract: We describe a successful autoformalization of an untruncated $H$-space structure on $S^7$ in the setting of agda-unimath, a major library of formal proofs in homotopy type theory.",
+    "path": "papers/26/12/2612.45268.json",
+    "total_tokens": 656,
+    "translated_title": "同伦类型论中 S⁷ 上的 H-空间结构",
+    "translated_abstract": "我们描述了在 agda-unimath（同伦类型论领域的一个大型形式化证明库）中，对 S⁷ 上未截断的 H-空间结构进行的一次成功的自动形式化。",
+    "tldr": "本文在同伦类型论的形式化证明库 agda-unimath 中，成功实现了对 S⁷ 上未截断 H-空间结构的自动形式化。",
+    "en_tdlr": "This paper presents a successful autoformalization of an untruncated H-space structure on S⁷ in homotopy type theory within the agda-unimath library."
+}

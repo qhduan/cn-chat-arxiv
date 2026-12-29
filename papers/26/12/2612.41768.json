@@ -1,0 +1,11 @@
+{
+    "title": "State-Conditional Trading Behavior Across Onchain Execution Identities",
+    "abstract": "arXiv:2612.41768v1 Announce Type: new  Abstract: Uniswap v3 swaps are signed by addresses whose trades can be followed over time. If addresses respond differently to market conditions, modeling this should improve order-flow forecasts. Two models give each address its own propensity to buy; one shares the response to the lagged market state, the other varies it by latent class. The class model improves held-out log score by 0.108 nats per swap in the development pool and passes a pre-specified test in three of four overlapping pools. Responses differ across addresses, although an exploratory rule based on past trading recovers most of the gain in three pools.",
+    "link": "https://arxiv.org/abs/2612.41768",
+    "context": "Title: State-Conditional Trading Behavior Across Onchain Execution Identities\nAbstract: arXiv:2612.41768v1 Announce Type: new  Abstract: Uniswap v3 swaps are signed by addresses whose trades can be followed over time. If addresses respond differently to market conditions, modeling this should improve order-flow forecasts. Two models give each address its own propensity to buy; one shares the response to the lagged market state, the other varies it by latent class. The class model improves held-out log score by 0.108 nats per swap in the development pool and passes a pre-specified test in three of four overlapping pools. Responses differ across addresses, although an exploratory rule based on past trading recovers most of the gain in three pools.",
+    "path": "papers/26/12/2612.41768.json",
+    "total_tokens": 959,
+    "translated_title": "跨链上执行身份的状态条件交易行为",
+    "translated_abstract": "Uniswap v3 的兑换交易由地址签署，这些地址的交易可以随时间被追踪。如果不同地址对市场条件的反应不同，那么对这一点建模应当能改善订单流预测。本文提出两个模型为每个地址赋予其各自的买入倾向：其中一个模型让所有地址共享对滞后市场状态的响应，另一个模型则通过潜在类别使响应因地址而异。类别模型在开发池中将留出样本的每笔兑换对数得分提高了 0.108 nats，并在四个重叠池中的三个通过了预先设定的检验。各地址间的响应确实存在差异，不过一个基于历史交易的探索性规则在三个池中恢复了大部分增益。",
+    "tldr": "本文通过对 Uniswap v3 链上地址构建状态条件模型（尤其是潜在类别模型）来刻画不同地址对市场状态响应的异质性，从而显著提升了订单流预测的表现。"
+}

@@ -1,0 +1,12 @@
+{
+    "title": "A coding interpretation of the EM algorithm",
+    "abstract": "arXiv:2612.42895v1 Announce Type: cross  Abstract: The expectation-maximization (EM) algorithm can be understood as a search for the shortest description of the observed data. Starting from this idea, we derive EM and explain the origin of its $Q$-function, the monotone increase of the likelihood, and its convergence behavior. The same perspective leads naturally to variational Bayes. Two worked examples, one of which can be followed by hand, illustrate the main ideas.",
+    "link": "https://arxiv.org/abs/2612.42895",
+    "context": "Title: A coding interpretation of the EM algorithm\nAbstract: arXiv:2612.42895v1 Announce Type: cross  Abstract: The expectation-maximization (EM) algorithm can be understood as a search for the shortest description of the observed data. Starting from this idea, we derive EM and explain the origin of its $Q$-function, the monotone increase of the likelihood, and its convergence behavior. The same perspective leads naturally to variational Bayes. Two worked examples, one of which can be followed by hand, illustrate the main ideas.",
+    "path": "papers/26/12/2612.42895.json",
+    "total_tokens": 811,
+    "translated_title": "EM算法的一种编码解释",
+    "translated_abstract": "期望最大化（EM）算法可以被理解为对观测数据最短描述的一种搜索。基于这一思想，我们推导出EM算法，并解释了其 $Q$ 函数的来源、似然的单调递增性质以及收敛行为。同样的视角也自然地引出了变分贝叶斯方法。文中给出了两个详细演算的例子，其中之一可以手动推演，用以阐明主要思想。",
+    "tldr": "本文从“寻找观测数据最短描述”的编码视角重新推导EM算法，解释了其Q函数的来源、似然单调递增与收敛行为，并将该视角自然推广到变分贝叶斯方法。",
+    "en_tdlr": "This paper derives the EM algorithm from a coding perspective of searching for the shortest description of observed data, explaining its Q-function, monotone likelihood increase, and convergence behavior, and naturally extending this view to variational Bayes."
+}

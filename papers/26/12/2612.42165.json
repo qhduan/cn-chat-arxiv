@@ -1,0 +1,11 @@
+{
+    "title": "Exposure-Aware Generative Creator Ranking",
+    "abstract": "arXiv:2612.42165v1 Announce Type: cross  Abstract: LLM-based generative rankers can produce ordered creator identifiers from project descriptions, but standard next-token prediction provides little control over how exposure is allocated across creators with different levels of prior visibility. We propose \\textsc{REDS}, an exposure-aware distribution shaping framework for generative creator ranking. \\textsc{REDS} regularizes the project-local creator distribution using KL-based objectives over visibility-aware group and creator-level exposure targets. Experiments on two creator leaderboards show that \\textsc{REDS} improves ranking relevance, shifts exposure toward less visible but relevant creators, and reduces visibility concentration across creator groups and individual creators.",
+    "link": "https://arxiv.org/abs/2612.42165",
+    "context": "Title: Exposure-Aware Generative Creator Ranking\nAbstract: arXiv:2612.42165v1 Announce Type: cross  Abstract: LLM-based generative rankers can produce ordered creator identifiers from project descriptions, but standard next-token prediction provides little control over how exposure is allocated across creators with different levels of prior visibility. We propose \\textsc{REDS}, an exposure-aware distribution shaping framework for generative creator ranking. \\textsc{REDS} regularizes the project-local creator distribution using KL-based objectives over visibility-aware group and creator-level exposure targets. Experiments on two creator leaderboards show that \\textsc{REDS} improves ranking relevance, shifts exposure toward less visible but relevant creators, and reduces visibility concentration across creator groups and individual creators.",
+    "path": "papers/26/12/2612.42165.json",
+    "total_tokens": 938,
+    "translated_title": "曝光感知的生成式创作者排序",
+    "translated_abstract": "基于大语言模型（LLM）的生成式排序器可以根据项目描述生成有序的创作者标识符列表，但标准的下一词元预测方式对于如何在具有不同先前知名度的创作者之间分配曝光量几乎没有控制能力。我们提出了REDS，这是一个面向生成式创作者排序的曝光感知分布塑形框架。REDS通过基于KL散度的目标函数，在知名度感知的群体级和创作者级曝光目标上对项目局部的创作者分布进行正则化。在两个创作者排行榜上的实验表明，REDS提升了排序相关性，将曝光量向知名度较低但相关的创作者转移，并降低了创作者群体和个体创作者之间的知名度集中度。",
+    "tldr": "REDS是一个曝光感知的分布塑形框架，通过基于KL散度的目标函数对生成式创作者排序进行正则化，在提升排序相关性的同时，将更多曝光量分配给知名度较低但相关的创作者，从而降低曝光集中度。"
+}

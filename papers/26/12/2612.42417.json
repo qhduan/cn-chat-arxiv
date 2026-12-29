@@ -1,0 +1,12 @@
+{
+    "title": "Can extra cash cause more loans to default?",
+    "abstract": "arXiv:2612.42417v1 Announce Type: new  Abstract: A cash transfer can make it worthwhile to skip an affordable payment today to protect a more valuable loan due after an uncertain paycheck. We hold debts and the income law fixed. When households face the same income lottery without advance signals, both the probability of at least one default and the probability of two defaults can rise. The later loan then becomes safer and each household's expected payoff increases. Under log-concave income survival, we characterize the distributions of repayment priorities that permit this outcome for some contracts. Exponential income suffices whenever it is possible. Allowing households to decide on both loans after income arrives rules out either increase.",
+    "link": "https://arxiv.org/abs/2612.42417",
+    "context": "Title: Can extra cash cause more loans to default?\nAbstract: arXiv:2612.42417v1 Announce Type: new  Abstract: A cash transfer can make it worthwhile to skip an affordable payment today to protect a more valuable loan due after an uncertain paycheck. We hold debts and the income law fixed. When households face the same income lottery without advance signals, both the probability of at least one default and the probability of two defaults can rise. The later loan then becomes safer and each household's expected payoff increases. Under log-concave income survival, we characterize the distributions of repayment priorities that permit this outcome for some contracts. Exponential income suffices whenever it is possible. Allowing households to decide on both loans after income arrives rules out either increase.",
+    "path": "papers/26/12/2612.42417.json",
+    "total_tokens": 964,
+    "translated_title": "额外的现金会导致更多贷款违约吗？",
+    "translated_abstract": "一笔现金转移支付可能使得家庭放弃当下本可负担的还款变得划算，从而保护一笔在不确定的收入到账后才到期的、更有价值的贷款。我们保持债务结构和收入分布规律不变。当家庭面对同样的收入随机性且没有预先信号时，至少一次违约的概率和两次违约的概率都可能上升。此时，后到期的贷款反而变得更安全，每个家庭的期望收益也有所提高。在对数凹的收入生存函数条件下，我们刻画了允许某些合同出现这种结果的还款优先级分布；只要这种情况可能发生，指数收入分布就足以实现它。而如果允许家庭在收入到账后再对两笔贷款同时做出决定，则上述任何一种违约概率的上升都不会发生。",
+    "tldr": "本文发现，在收入不确定的情况下，现金转移支付可能通过激励家庭策略性地放弃当下可负担的还款以保护更有价值的后续贷款，反而同时提高至少一次违约和两次违约的概率。",
+    "en_tdlr": "This paper shows that cash transfers can paradoxically raise both the probability of at least one default and of two defaults, as households strategically skip affordable payments to protect more valuable loans due after uncertain income."
+}

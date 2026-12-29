@@ -1,0 +1,11 @@
+{
+    "title": "When and Why Gating Helps Attention",
+    "abstract": "arXiv:2612.41667v1 Announce Type: new  Abstract: In this version of the work, we compare a G1 position output gate against a learned sink logit in decoder-only Transformers. Both mechanisms lower held-out loss, but G1, with 8,224 extra parameters, does not bring any meaningful gain over the sink with only just 32 at this scale of 4.3M parameters. However, behind this small difference, our explorations revealed useful behaviours of G1. Much of what its gates depend on is the identity of the current token, and the gates are not sparse. Interestingly, the cost of removing the gates (replacing them with their mean values) is largest for multi-token words and names, which are the instances the model often has to copy from context, and it is larger again for repeated words.",
+    "link": "https://arxiv.org/abs/2612.41667",
+    "context": "Title: When and Why Gating Helps Attention\nAbstract: arXiv:2612.41667v1 Announce Type: new  Abstract: In this version of the work, we compare a G1 position output gate against a learned sink logit in decoder-only Transformers. Both mechanisms lower held-out loss, but G1, with 8,224 extra parameters, does not bring any meaningful gain over the sink with only just 32 at this scale of 4.3M parameters. However, behind this small difference, our explorations revealed useful behaviours of G1. Much of what its gates depend on is the identity of the current token, and the gates are not sparse. Interestingly, the cost of removing the gates (replacing them with their mean values) is largest for multi-token words and names, which are the instances the model often has to copy from context, and it is larger again for repeated words.",
+    "path": "papers/26/12/2612.41667.json",
+    "total_tokens": 1069,
+    "translated_title": "门控何时以及为何有助于注意力机制",
+    "translated_abstract": "在这项工作的此版本中，我们在仅解码器的Transformer中比较了G1位置输出门与可学习的sink logit。两种机制都能降低保留集损失，但在4.3M参数的规模下，G1（带8,224个额外参数）相比仅有32个参数的sink并未带来任何有意义的增益。然而，在这一微小差异的背后，我们的探索揭示了G1的一些有用行为。其门控在很大程度上取决于当前token的身份，并且门控并不稀疏。有趣的是，移除门控（用其均值替换）的代价在多token单词和人名上最大——这些正是模型经常需要从上下文中复制的内容，而对于重复出现的单词，这种代价更大。",
+    "tldr": "在小规模Transformer中，G1位置门控相比仅32个参数的sink logit并无实质性性能优势，但研究发现门控主要依赖当前token身份且不稀疏，移除门控对模型从上下文复制多token词汇、人名及重复单词的能力损害最大。"
+}

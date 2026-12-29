@@ -1,0 +1,12 @@
+{
+    "title": "Transparency Through Rumor",
+    "abstract": "arXiv:2612.44758v1 Announce Type: new  Abstract: Rumors are pervasive in social life and often viewed as impeding information sharing. However, we show that even rumors that contain no information can elicit information that informed parties might otherwise withhold. Using a model of verifiable disclosure, we demonstrate how rumors can weaken incentives for information withholding, making it unsustainable and thereby fostering greater transparency. Our experiment supports the predicted separation incentives and finds worse receiver inference overall. Further analysis suggests this stems from a tension between informational gains and rumor-induced inference difficulties. Our analysis thus highlights that even entirely uninformative rumors can have instrumental value in information seeking.",
+    "link": "https://arxiv.org/abs/2612.44758",
+    "context": "Title: Transparency Through Rumor\nAbstract: arXiv:2612.44758v1 Announce Type: new  Abstract: Rumors are pervasive in social life and often viewed as impeding information sharing. However, we show that even rumors that contain no information can elicit information that informed parties might otherwise withhold. Using a model of verifiable disclosure, we demonstrate how rumors can weaken incentives for information withholding, making it unsustainable and thereby fostering greater transparency. Our experiment supports the predicted separation incentives and finds worse receiver inference overall. Further analysis suggests this stems from a tension between informational gains and rumor-induced inference difficulties. Our analysis thus highlights that even entirely uninformative rumors can have instrumental value in information seeking.",
+    "path": "papers/26/12/2612.44758.json",
+    "total_tokens": 848,
+    "translated_title": "通过谣言实现透明",
+    "translated_abstract": "谣言在社会生活中无处不在，通常被视为阻碍信息共享的因素。然而，我们的研究表明，即使是完全不含信息的谣言，也能引出知情方原本可能隐瞒的信息。通过一个可验证披露模型，我们展示了谣言如何削弱隐瞒信息的动机，使隐瞒行为难以为继，从而促进更大的透明度。我们的实验验证了所预测的分离动机，并发现接收者的整体推断质量有所下降。进一步分析表明，这源于信息收益与谣言引发的推断困难之间的张力。因此，我们的分析强调，即使完全没有信息量的谣言，在信息搜寻中也可以具有工具性价值。",
+    "tldr": "即使完全不含信息的谣言也能削弱知情者隐瞒信息的动机，使其难以为继，从而在信息搜寻中发挥促进透明度的工具性价值。",
+    "en_tdlr": "Even entirely uninformative rumors can undermine informed parties' incentives to withhold information, making concealment unsustainable and thereby serving as an instrument for fostering transparency in information seeking."
+}

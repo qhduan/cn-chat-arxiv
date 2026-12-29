@@ -1,0 +1,12 @@
+{
+    "title": "Probabilistic Modelling is Sufficient for Causal Inference",
+    "abstract": "arXiv:2512.23408v2 Announce Type: replace-cross  Abstract: Causal inference is a key research area in machine learning, yet confusion reigns over the tools needed to tackle it. There are prevalent claims in the machine learning literature that you need a bespoke causal framework or notation to answer causal questions. In this paper, we want to make it clear that you \\emph{can} answer any causal inference question within the realm of probabilistic modelling and inference, without causal-specific tools or notation. Through concrete examples, we demonstrate how causal questions can be tackled by writing down the probability of everything. Lastly, we reinterpret causal tools as emerging from standard probabilistic modelling and inference, elucidating their necessity and utility.",
+    "link": "https://arxiv.org/abs/2512.23408",
+    "context": "Title: Probabilistic Modelling is Sufficient for Causal Inference\nAbstract: arXiv:2512.23408v2 Announce Type: replace-cross  Abstract: Causal inference is a key research area in machine learning, yet confusion reigns over the tools needed to tackle it. There are prevalent claims in the machine learning literature that you need a bespoke causal framework or notation to answer causal questions. In this paper, we want to make it clear that you \\emph{can} answer any causal inference question within the realm of probabilistic modelling and inference, without causal-specific tools or notation. Through concrete examples, we demonstrate how causal questions can be tackled by writing down the probability of everything. Lastly, we reinterpret causal tools as emerging from standard probabilistic modelling and inference, elucidating their necessity and utility.",
+    "path": "papers/25/12/2512.23408.json",
+    "total_tokens": 911,
+    "translated_title": "概率建模足以进行因果推断",
+    "translated_abstract": "因果推断是机器学习中的一个关键研究领域，然而对于解决它所需的工具仍存在诸多困惑。机器学习文献中普遍存在这样的说法：需要专门的因果框架或符号体系才能回答因果问题。在本文中，我们想明确指出：完全可以在概率建模与推断的范畴内回答任何因果推断问题，而无需因果专用工具或符号。通过具体示例，我们展示了如何通过写出万物的概率来解决因果问题。最后，我们将因果工具重新诠释为从标准概率建模与推断中自然产生的产物，阐明了它们的必要性和实用性。",
+    "tldr": "本文证明仅依靠概率建模与推断就足以回答任何因果推断问题，无需专用因果框架或符号，并将因果工具重新诠释为标准概率方法的自然产物。",
+    "en_tdlr": "This paper demonstrates that standard probabilistic modelling and inference alone are sufficient to answer any causal inference question, without causal-specific tools or notation, and reinterprets causal tools as naturally emerging from probabilistic methods."
+}
