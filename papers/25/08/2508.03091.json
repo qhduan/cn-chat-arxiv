@@ -4,10 +4,9 @@
     "link": "https://arxiv.org/abs/2508.03091",
     "context": "Title: T2UE: Generating Unlearnable Examples from Text Descriptions\nAbstract: arXiv:2508.03091v2 Announce Type: replace  Abstract: Large-scale pre-training frameworks like CLIP have revolutionized multimodal learning, but their reliance on web-scraped datasets, frequently containing private user data, raises serious concerns about misuse. Unlearnable Examples (UEs) have emerged as a promising countermeasure against unauthorized model training, employing carefully crafted unlearnable noise to disrupt the learning of meaningful representations from protected data. Current approaches typically generate UEs by jointly optimizing unlearnable noise for both images and their associated text descriptions (or labels). However, this optimization process is often computationally prohibitive for on-device execution, forcing reliance on external third-party services. This creates a fundamental privacy paradox: users must initially expose their data to these very services to achieve protection, thereby compromising privacy in the process. Such a contradiction has severely hin",
     "path": "papers/25/08/2508.03091.json",
-    "total_tokens": 1506,
-    "translated_title": "T2UE：从文本描述生成不可学习样本",
-    "pending": [
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1208,
+    "translated_title": "T2UE：基于文本描述生成不可学习样本",
+    "translated_abstract": "像CLIP这样的大规模预训练框架彻底改变了多模态学习，但它们对网络爬取数据集的依赖（这些数据集经常包含用户的私人数据）引发了严重的滥用担忧。不可学习样本作为一种应对未经授权模型训练的有前景的对策，采用精心设计的不可学习噪声来破坏从受保护数据中学习有意义的表征。当前的方法通常通过针对图像及其相关文本描述（或标签）联合优化不可学习噪声来生成不可学习样本。然而，这一优化过程对于设备端执行而言计算成本过高，迫使用户依赖外部第三方服务。这造成了一个根本性的隐私悖论：用户必须首先将数据暴露给这些服务才能实现保护，从而在这一过程中损害了隐私。这种矛盾严重阻碍了……",
+    "tldr": "该论文提出T2UE方法，仅通过文本描述即可生成不可学习样本，避免了现有方法因需将用户数据上传至第三方服务而导致的隐私悖论。",
+    "en_tdlr": "T2UE enables generating unlearnable examples directly from text descriptions, resolving the privacy paradox where users must expose their data to third-party services in order to protect it."
 }
