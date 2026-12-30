@@ -1,0 +1,12 @@
+{
+    "title": "Neural networks in contact geometry",
+    "abstract": "arXiv:2612.47119v1 Announce Type: cross  Abstract: This article introduces contact neural nets (ContNN) and proves they satisfy the universal approximation theorem in the space of (co-orientation preserving) contactomorphisms of $\\R^{2n+1}.$ It suffices to use two types of contact layers, each with a single hidden neuron (a fixed nonaffine single-variable function between two trainable affine maps). A forthcoming version of this article includes some applications. The article contains both a conventional proof and a Lean proof.",
+    "link": "https://arxiv.org/abs/2612.47119",
+    "context": "Title: Neural networks in contact geometry\nAbstract: arXiv:2612.47119v1 Announce Type: cross  Abstract: This article introduces contact neural nets (ContNN) and proves they satisfy the universal approximation theorem in the space of (co-orientation preserving) contactomorphisms of $\\R^{2n+1}.$ It suffices to use two types of contact layers, each with a single hidden neuron (a fixed nonaffine single-variable function between two trainable affine maps). A forthcoming version of this article includes some applications. The article contains both a conventional proof and a Lean proof.",
+    "path": "papers/26/12/2612.47119.json",
+    "total_tokens": 829,
+    "translated_title": "接触几何中的神经网络",
+    "translated_abstract": "本文介绍了接触神经网络，并证明它们在 $\\R^{2n+1}$ 的（保持余定向的）接触同胚空间中满足万能逼近定理。只需使用两种类型的接触层，每层仅含单个隐藏神经元（即位于两个可训练仿射映射之间的固定非仿射单变量函数）。本文即将发布的版本将包含一些应用。文章同时提供了传统证明和 Lean 形式化证明。",
+    "tldr": "本文提出接触神经网络，并证明其只需两种各含单隐藏神经元的接触层，即可在 $\\R^{2n+1}$ 的（保持余定向的）接触同胚空间中满足万能逼近定理，且同时给出了传统证明与 Lean 形式化证明。",
+    "en_tdlr": "This paper introduces contact neural networks (ContNN) and proves they satisfy the universal approximation theorem in the space of (co-orientation preserving) contactomorphisms of $\\R^{2n+1}$ using only two types of contact layers with a single hidden neuron each, accompanied by both a conventional and a Lean proof."
+}

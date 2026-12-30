@@ -1,0 +1,12 @@
+{
+    "title": "Merging Optical Networking Specialist and Data-Driven Knowledge via Neuro-Symbolic AI",
+    "abstract": "arXiv:2612.46532v1 Announce Type: new  Abstract: Data-driven models can learn shortcuts that mislead decisions. We propose neuro-symbolic models merging monitoring data with specialist knowledge. In QoT estimation, ours matches test accuracy, cuts resource-assignment query errors 2.7x-6.9x, and improves modulation format decisions.",
+    "link": "https://arxiv.org/abs/2612.46532",
+    "context": "Title: Merging Optical Networking Specialist and Data-Driven Knowledge via Neuro-Symbolic AI\nAbstract: arXiv:2612.46532v1 Announce Type: new  Abstract: Data-driven models can learn shortcuts that mislead decisions. We propose neuro-symbolic models merging monitoring data with specialist knowledge. In QoT estimation, ours matches test accuracy, cuts resource-assignment query errors 2.7x-6.9x, and improves modulation format decisions.",
+    "path": "papers/26/12/2612.46532.json",
+    "total_tokens": 751,
+    "translated_title": "通过神经符号人工智能融合光网络专家知识与数据驱动知识",
+    "translated_abstract": "数据驱动模型可能会学到误导决策的“捷径”。我们提出了将监测数据与专家知识相融合的神经符号模型。在光传输质量（QoT）估计任务中，我们的模型在保持相同测试精度的同时，将资源分配查询错误降低了2.7至6.9倍，并改进了调制格式的决策。",
+    "tldr": "该论文提出神经符号人工智能方法，将光网络专家知识与监测数据相融合，在保持QoT估计精度的同时，将资源分配查询错误降低2.7至6.9倍并改善调制格式决策。",
+    "en_tdlr": "This paper proposes neuro-symbolic AI models that merge optical networking specialist knowledge with monitoring data, matching QoT estimation accuracy while cutting resource-assignment query errors by 2.7x-6.9x and improving modulation format decisions."
+}

@@ -1,0 +1,12 @@
+{
+    "title": "Obstacle Shape Optimization with Differentiable Voronoi Mesher",
+    "abstract": "arXiv:2612.46453v1 Announce Type: new  Abstract: We present a fully differentiable framework for obstacle shape optimization in fluid flow, integrating mesh generation, discrete system assembly, sparse linear solving, and drag evaluation into an end-to-end differentiable pipeline. Coupling this architecture with Voronoi meshes, finite-volume discretization, and L-BFGS optimization yields a highly reliable solver. Numerical experiments with Stokes flow confirm that the method converges consistently for different shape initializations.",
+    "link": "https://arxiv.org/abs/2612.46453",
+    "context": "Title: Obstacle Shape Optimization with Differentiable Voronoi Mesher\nAbstract: arXiv:2612.46453v1 Announce Type: new  Abstract: We present a fully differentiable framework for obstacle shape optimization in fluid flow, integrating mesh generation, discrete system assembly, sparse linear solving, and drag evaluation into an end-to-end differentiable pipeline. Coupling this architecture with Voronoi meshes, finite-volume discretization, and L-BFGS optimization yields a highly reliable solver. Numerical experiments with Stokes flow confirm that the method converges consistently for different shape initializations.",
+    "path": "papers/26/12/2612.46453.json",
+    "total_tokens": 955,
+    "translated_title": "基于可微分Voronoi网格生成器的障碍物形状优化",
+    "translated_abstract": "我们提出了一个用于流体流动中障碍物形状优化的完全可微分框架，将网格生成、离散系统组装、稀疏线性求解和阻力评估集成到一个端到端的可微分流水线中。将该架构与Voronoi网格、有限体积离散化和L-BFGS优化相结合，得到了一个高度可靠的求解器。基于Stokes流的数值实验证实，该方法对于不同的形状初始化均能一致收敛。",
+    "tldr": "该论文提出了一个将网格生成、离散系统组装、稀疏线性求解与阻力评估整合为端到端可微分流水线的障碍物形状优化框架，结合Voronoi网格、有限体积离散化和L-BFGS优化实现了高可靠性求解器，并在Stokes流数值实验中验证了其对不同形状初始化的一致收敛性。",
+    "en_tdlr": "This paper presents a fully differentiable end-to-end framework for obstacle shape optimization in fluid flow, integrating mesh generation, discrete system assembly, sparse linear solving, and drag evaluation, which achieves a highly reliable solver that converges consistently across different shape initializations in Stokes flow experiments."
+}

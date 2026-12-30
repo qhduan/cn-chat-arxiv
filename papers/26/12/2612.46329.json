@@ -1,0 +1,12 @@
+{
+    "title": "Learning ReLU Networks with Few Negative Output Weights in Polynomial Time",
+    "abstract": "arXiv:2612.46329v1 Announce Type: new  Abstract: For fixed $r$, we learn arbitrarily wide ReLU networks with at most $r$ negative output weights in polynomial time. We assume exact labels on standard Gaussian inputs, one bias-free hidden layer, unit hidden directions and total absolute output weight at most one. For general $r$, we achieve mean squared error $\\varepsilon$ at fixed confidence in time $2^{O((r+1)^3)}(2/\\varepsilon)^{O((r+1)^2)}\\mathrm{poly}(d,k)$ for input dimension $d$ and width $k$. Our reduction to learning a function of at most $r$ projections keeps the exponents of $d$ and $k$ independent of $r$.",
+    "link": "https://arxiv.org/abs/2612.46329",
+    "context": "Title: Learning ReLU Networks with Few Negative Output Weights in Polynomial Time\nAbstract: arXiv:2612.46329v1 Announce Type: new  Abstract: For fixed $r$, we learn arbitrarily wide ReLU networks with at most $r$ negative output weights in polynomial time. We assume exact labels on standard Gaussian inputs, one bias-free hidden layer, unit hidden directions and total absolute output weight at most one. For general $r$, we achieve mean squared error $\\varepsilon$ at fixed confidence in time $2^{O((r+1)^3)}(2/\\varepsilon)^{O((r+1)^2)}\\mathrm{poly}(d,k)$ for input dimension $d$ and width $k$. Our reduction to learning a function of at most $r$ projections keeps the exponents of $d$ and $k$ independent of $r$.",
+    "path": "papers/26/12/2612.46329.json",
+    "total_tokens": 1046,
+    "translated_title": "在多项式时间内学习具有少量负输出权重的ReLU网络",
+    "translated_abstract": "对于固定的 $r$，我们在多项式时间内学习具有至多 $r$ 个负输出权重的任意宽度ReLU网络。我们假设标准高斯输入上的精确标签、一个无偏置的隐藏层、单位长度的隐藏方向以及总绝对输出权重不超过一。对于一般的 $r$，在输入维度为 $d$、宽度为 $k$ 的情况下，我们在时间 $2^{O((r+1)^3)}(2/\\varepsilon)^{O((r+1)^2)}\\mathrm{poly}(d,k)$ 内以固定置信度达到均方误差 $\\varepsilon$。我们通过将其归约为学习一个至多依赖 $r$ 个投影的函数，使得 $d$ 和 $k$ 的指数与 $r$ 无关。",
+    "tldr": "本文提出多项式时间算法学习具有至多 $r$ 个负输出权重的任意宽度ReLU网络，且维度和宽度的复杂度指数与 $r$ 无关。",
+    "en_tdlr": "This paper presents polynomial-time algorithms for learning arbitrarily wide ReLU networks with at most $r$ negative output weights, with exponents of dimension and width independent of $r$."
+}

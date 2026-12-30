@@ -1,0 +1,12 @@
+{
+    "title": "Timbre Uniformity Visualization for Percussion Training Using Contrastive Loss",
+    "abstract": "arXiv:2612.46181v1 Announce Type: cross  Abstract: This study examines the technique of playing uniform sound in percussion fundamental techniques. Some systems have dealt with loudness, rhythm, and playing form deviations to support practice. By contrast, this study focuses on timbre and expresses its uniformity through visualization. We propose a convolutional neural networks-based model using a contrastive loss, which reflects the human perception of air-conducted sound and discuss the difference in timbre uniformity between advanced players and beginners.",
+    "link": "https://arxiv.org/abs/2612.46181",
+    "context": "Title: Timbre Uniformity Visualization for Percussion Training Using Contrastive Loss\nAbstract: arXiv:2612.46181v1 Announce Type: cross  Abstract: This study examines the technique of playing uniform sound in percussion fundamental techniques. Some systems have dealt with loudness, rhythm, and playing form deviations to support practice. By contrast, this study focuses on timbre and expresses its uniformity through visualization. We propose a convolutional neural networks-based model using a contrastive loss, which reflects the human perception of air-conducted sound and discuss the difference in timbre uniformity between advanced players and beginners.",
+    "path": "papers/26/12/2612.46181.json",
+    "total_tokens": 816,
+    "translated_title": "基于对比损失的打击乐训练音色均匀性可视化",
+    "translated_abstract": "本研究探讨了打击乐基础技术中演奏均匀音色的技巧。已有一些系统针对响度、节奏和演奏姿态偏差进行处理以辅助练习。相比之下，本研究聚焦于音色，并通过可视化方式表达其均匀性。我们提出了一种基于卷积神经网络、采用对比损失的模型，该模型反映了人对空气传导声音的感知，并讨论了高水平演奏者与初学者之间音色均匀性的差异。",
+    "tldr": "本研究提出一种基于对比损失的卷积神经网络模型，将打击乐演奏中的音色均匀性可视化，反映人对气导声的感知，并可用于区分高水平演奏者与初学者的音色均匀性差异。",
+    "en_tdlr": "This study proposes a CNN-based model using contrastive loss to visualize timbre uniformity in percussion training, reflecting human perception of air-conducted sound and distinguishing advanced players from beginners."
+}

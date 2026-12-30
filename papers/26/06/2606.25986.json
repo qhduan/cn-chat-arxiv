@@ -1,0 +1,12 @@
+{
+    "title": "The Inference-Compute Frontier for Limit Order Book Prediction",
+    "abstract": "arXiv:2606.25986v3 Announce Type: replace  Abstract: We study how the loss in limit order book prediction scales with the amount of computation used at inference time. On FI-2010 we find that a power law fit to the losses of non-neural models predicts much of the improvement we obtain by using a neural network. However, the network using the shortest history of the order book already achieves nearly all of this improvement.   To vary the amount of computation without changing the information available to the network, we then fix the history and vary the network width. In this setting we predict the change in loss more accurately by simply predicting no change than by extrapolating the power law.",
+    "link": "https://arxiv.org/abs/2606.25986",
+    "context": "Title: The Inference-Compute Frontier for Limit Order Book Prediction\nAbstract: arXiv:2606.25986v3 Announce Type: replace  Abstract: We study how the loss in limit order book prediction scales with the amount of computation used at inference time. On FI-2010 we find that a power law fit to the losses of non-neural models predicts much of the improvement we obtain by using a neural network. However, the network using the shortest history of the order book already achieves nearly all of this improvement.   To vary the amount of computation without changing the information available to the network, we then fix the history and vary the network width. In this setting we predict the change in loss more accurately by simply predicting no change than by extrapolating the power law.",
+    "path": "papers/26/06/2606.25986.json",
+    "total_tokens": 1021,
+    "translated_title": "限价订单簿预测的推理计算前沿",
+    "translated_abstract": "我们研究了限价订单簿预测中的损失如何随推理时所使用计算量的变化而缩放。在FI-2010数据集上，我们发现对非神经网络模型损失的幂律拟合能够预测我们通过使用神经网络所获得的大部分改进。然而，使用最短订单簿历史记录的网络已经实现了几乎全部的这种改进。为了在不改变网络可用信息的情况下改变计算量，我们随后固定历史长度并改变网络宽度。在这种设置下，通过简单地预测“损失不变”来预测损失的变化，比外推幂律更为准确。",
+    "tldr": "该研究发现限价订单簿预测的损失随推理计算量呈幂律关系，但神经网络仅带来有限的额外改进，且增加网络宽度所引起的损失变化用“无变化”来预测比幂律外推更准确。",
+    "en_tdlr": "This study finds that limit order book prediction loss scales with inference-time compute according to a power law, but neural networks yield limited additional improvement, and loss changes from widening the network are better predicted by assuming no change than by extrapolating the power law."
+}

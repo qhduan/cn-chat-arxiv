@@ -1,0 +1,12 @@
+{
+    "title": "Scalar-Stepsize Nonuniform Monte Carlo Optimistic Policy Iteration",
+    "abstract": "arXiv:2606.15978v2 Announce Type: replace  Abstract: We study Monte Carlo optimistic policy iteration with one state-value update per rollout and a single scalar stepsize shared by all states. Uniform sampling guarantees convergence in finite discounted Markov decision processes. In two states, we prove almost sure convergence under every fixed sampling distribution with full support. In three states, however, arbitrarily small departures from uniform sampling can induce cycling. For any three distinct positive starting probabilities $q_1",
+    "link": "https://arxiv.org/abs/2606.15978",
+    "context": "Title: Scalar-Stepsize Nonuniform Monte Carlo Optimistic Policy Iteration\nAbstract: arXiv:2606.15978v2 Announce Type: replace  Abstract: We study Monte Carlo optimistic policy iteration with one state-value update per rollout and a single scalar stepsize shared by all states. Uniform sampling guarantees convergence in finite discounted Markov decision processes. In two states, we prove almost sure convergence under every fixed sampling distribution with full support. In three states, however, arbitrarily small departures from uniform sampling can induce cycling. For any three distinct positive starting probabilities $q_1",
+    "path": "papers/26/06/2606.15978.json",
+    "total_tokens": 1141,
+    "translated_title": "标量步长的非均匀蒙特卡洛乐观策略迭代",
+    "translated_abstract": "我们研究了每次rollout进行一次状态值更新、且所有状态共享单一标量步长的蒙特卡洛乐观策略迭代。均匀采样可以保证在有限折扣马尔可夫决策过程中收敛。在两个状态的情形下，我们证明了在任意具有全支撑集的固定采样分布下均几乎必然收敛。然而，在三个状态的情形下，与均匀采样的任意微小偏差都可能引发循环。对于任意三个不同的正起始概率 $q_1...（摘要在此处截断）",
+    "tldr": "该论文证明了采用单一标量步长的蒙特卡洛乐观策略迭代在均匀采样下于有限折扣MDP中收敛，两状态下任意全支撑分布均保证几乎必然收敛，但在三状态下即使与均匀采样存在极小偏差也可能导致循环。",
+    "en_tdlr": "This paper proves that Monte Carlo optimistic policy iteration with a single scalar stepsize converges under uniform sampling in finite discounted MDPs, converges almost surely under any full-support distribution in two-state problems, but can cycle in three states under arbitrarily small departures from uniform sampling."
+}

@@ -1,0 +1,12 @@
+{
+    "title": "Procedural Memory for Language Agents: A Neurosymbolic Perspective on Explicit Goal Structure",
+    "abstract": "arXiv:2610.25996v2 Announce Type: replace  Abstract: Large language models remain unreliable on long-horizon tasks requiring procedural reasoning. We argue that a key cause is the absence of explicit procedural memory: accessible, modifiable knowledge of how tasks are accomplished, distinct from semantic and episodic memory. Goal-Oriented Graphs offer such a representation, encoding goals and prerequisite dependencies as inspectable symbolic structure. We examine their construction, the challenges they pose, and principles for integrating them with neural reasoning.",
+    "link": "https://arxiv.org/abs/2610.25996",
+    "context": "Title: Procedural Memory for Language Agents: A Neurosymbolic Perspective on Explicit Goal Structure\nAbstract: arXiv:2610.25996v2 Announce Type: replace  Abstract: Large language models remain unreliable on long-horizon tasks requiring procedural reasoning. We argue that a key cause is the absence of explicit procedural memory: accessible, modifiable knowledge of how tasks are accomplished, distinct from semantic and episodic memory. Goal-Oriented Graphs offer such a representation, encoding goals and prerequisite dependencies as inspectable symbolic structure. We examine their construction, the challenges they pose, and principles for integrating them with neural reasoning.",
+    "path": "papers/26/10/2610.25996.json",
+    "total_tokens": 860,
+    "translated_title": "语言智能体的程序性记忆：显式目标结构的神经符号学视角",
+    "translated_abstract": "大型语言模型在需要程序性推理的长时程任务上仍然表现不可靠。我们认为一个关键原因在于缺乏显式程序性记忆，即关于任务如何完成的可访问、可修改的知识，它区别于语义记忆和情景记忆。面向目标图（Goal-Oriented Graphs）提供了这样一种表示方式，它将目标及其先决条件依赖关系编码为可检查的符号结构。我们考察了这种图的构建方法、它所带来的挑战，以及将其与神经推理相整合的原则。",
+    "tldr": "论文提出“面向目标图”作为语言智能体的显式程序性记忆表示，以可检查的符号结构编码目标与依赖关系，从而解决大型语言模型在长时程程序性推理任务上不可靠的问题。",
+    "en_tdlr": "The paper proposes Goal-Oriented Graphs as an explicit procedural memory representation for language agents, encoding goals and prerequisite dependencies as inspectable symbolic structures to address LLMs' unreliability on long-horizon procedural reasoning tasks."
+}

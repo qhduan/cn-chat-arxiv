@@ -1,0 +1,13 @@
+{
+    "title": "Behavioral Control and Capability Transfer with Closed-Form Weight Edits in Language Models",
+    "abstract": "arXiv:2612.45750v1 Announce Type: new  Abstract: A closed-form weight edit can change a model's decisions. Does it also improve the outcome? We compute edits from activations by projection or constrained regression. On Qwen3.8-27B, two policies shared one output direction per layer. Together they raised the decline rate on fresh medication-dosing requests from 2.3% to 83.7% and lowered it on a previously used benign set from 68.3% to 5.5%. We measured adherence without grading the new answers. In our main comparison, we derived 12 edits directly from seven quantized Qwen and DeepSeek checkpoints. All 12 more than halved the decline rate among judgeable responses to harmful JailbreakBench prompts. MMLU accuracy fell by 0.8 to 5.9 percentage points. Two edits changed overall tool-use accuracy by less than one point but lowered accuracy by 6.8 to 11.3 points when no tool applied. On 217 coding problems, neither of two edits clearly outperformed its random-direction control. Agents edited ",
+    "link": "https://arxiv.org/abs/2612.45750",
+    "context": "Title: Behavioral Control and Capability Transfer with Closed-Form Weight Edits in Language Models\nAbstract: arXiv:2612.45750v1 Announce Type: new  Abstract: A closed-form weight edit can change a model's decisions. Does it also improve the outcome? We compute edits from activations by projection or constrained regression. On Qwen3.8-27B, two policies shared one output direction per layer. Together they raised the decline rate on fresh medication-dosing requests from 2.3% to 83.7% and lowered it on a previously used benign set from 68.3% to 5.5%. We measured adherence without grading the new answers. In our main comparison, we derived 12 edits directly from seven quantized Qwen and DeepSeek checkpoints. All 12 more than halved the decline rate among judgeable responses to harmful JailbreakBench prompts. MMLU accuracy fell by 0.8 to 5.9 percentage points. Two edits changed overall tool-use accuracy by less than one point but lowered accuracy by 6.8 to 11.3 points when no tool applied. On 217 coding problems, neither of two edits clearly outperformed its random-direction control. Agents edited ",
+    "path": "papers/26/12/2612.45750.json",
+    "total_tokens": 1406,
+    "pending": [
+        "translated_title",
+        "translated_abstract",
+        "tldr"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "title": "Nice Bargaining Games",
+    "abstract": "arXiv:2612.46013v1 Announce Type: new  Abstract: I study a general class of stochastic games of bargaining and coalition formation. I allow random preference shocks over agreements and intersperse interim strategic form interactions between bargaining stages that can affect state transitions. I show that for almost all payoff parameters there exists a finite, odd number of stationary Markov equilibrium outcome distributions and derive a sufficient condition for uniqueness. Under a mild extra condition, each equilibrium is locally expressible as a continuously differentiable function of model parameters.",
+    "link": "https://arxiv.org/abs/2612.46013",
+    "context": "Title: Nice Bargaining Games\nAbstract: arXiv:2612.46013v1 Announce Type: new  Abstract: I study a general class of stochastic games of bargaining and coalition formation. I allow random preference shocks over agreements and intersperse interim strategic form interactions between bargaining stages that can affect state transitions. I show that for almost all payoff parameters there exists a finite, odd number of stationary Markov equilibrium outcome distributions and derive a sufficient condition for uniqueness. Under a mild extra condition, each equilibrium is locally expressible as a continuously differentiable function of model parameters.",
+    "path": "papers/26/12/2612.46013.json",
+    "total_tokens": 1018,
+    "translated_title": "良态讨价还价博弈",
+    "translated_abstract": "我研究了一类一般化的关于讨价还价与联盟形成的随机博弈。我允许协议偏好受到随机冲击，并在讨价还价阶段之间穿插可能影响状态转移的过渡性策略式互动。我证明，对几乎所有收益参数而言，存在有限个（奇数个）平稳马尔可夫均衡结果分布，并推导出了均衡唯一性的充分条件。在一个温和的附加条件下，每个均衡都可以局部地表示为模型参数的连续可微函数。",
+    "tldr": "本文研究了一类包含随机偏好冲击和过渡性策略互动的讨价还价与联盟形成随机博弈，证明了对几乎所有收益参数存在有限奇数个平稳马尔可夫均衡结果分布，给出了唯一性的充分条件，并表明均衡在局部上是模型参数的连续可微函数。",
+    "en_tdlr": "This paper studies a general class of stochastic bargaining and coalition formation games with random preference shocks, showing that for almost all payoff parameters there exists a finite, odd number of stationary Markov equilibrium outcome distributions, deriving a sufficient condition for uniqueness, and proving each equilibrium is locally a continuously differentiable function of model parameters."
+}

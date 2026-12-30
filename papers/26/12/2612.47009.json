@@ -1,0 +1,12 @@
+{
+    "title": "Russian and Brazilian draughts are solved",
+    "abstract": "arXiv:2612.47009v1 Announce Type: new  Abstract: We prove that both Russian and Brazilian draughts, two relatives of checkers, are draws: From the starting position, neither player can force a win. For each game, a computer search linked the starting position to tables of solved endgames with more than 600 billion positions. We generated certificates with over a billion small claims, each checkable by looking one move ahead. Several verifying programs checked all certificates and endgame tables. One of them, written in Lean, has a formally verified proof that it can accept only if the game is a draw. Anyone can repeat these checks without repeating the search.",
+    "link": "https://arxiv.org/abs/2612.47009",
+    "context": "Title: Russian and Brazilian draughts are solved\nAbstract: arXiv:2612.47009v1 Announce Type: new  Abstract: We prove that both Russian and Brazilian draughts, two relatives of checkers, are draws: From the starting position, neither player can force a win. For each game, a computer search linked the starting position to tables of solved endgames with more than 600 billion positions. We generated certificates with over a billion small claims, each checkable by looking one move ahead. Several verifying programs checked all certificates and endgame tables. One of them, written in Lean, has a formally verified proof that it can accept only if the game is a draw. Anyone can repeat these checks without repeating the search.",
+    "path": "papers/26/12/2612.47009.json",
+    "total_tokens": 937,
+    "translated_title": "俄罗斯跳棋与巴西跳棋已被解决",
+    "translated_abstract": "我们证明了俄罗斯跳棋和巴西跳棋——国际跳棋（西洋跳棋）的两个近亲变体——均为平局：从起始局面开始，任何一方玩家都无法强制获胜。对于每种游戏，计算机搜索将起始局面与包含超过6000亿个局面的已解决残局数据库连接起来。我们生成了包含超过10亿个小型断言的证书，每个断言都可通过向前推演一步来验证。多个验证程序检查了所有证书和残局数据库。其中一个用Lean语言编写的验证程序拥有经过形式化验证的证明，确保它只有在游戏确实为平局时才会接受结果。任何人都可以重复这些检查，而无需重新执行整个搜索过程。",
+    "tldr": "本文通过计算机搜索、可验证证书和Lean形式化验证，首次证明俄罗斯跳棋和巴西跳棋从起始局面出发均为平局，任何一方都无法强制获胜。",
+    "en_tdlr": "This paper proves that both Russian and Brazilian draughts are draws from the starting position, using computer search linked to over 600-billion-position endgame tables and certificates verified by a formally verified Lean checker."
+}
