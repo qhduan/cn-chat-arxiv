@@ -1,0 +1,12 @@
+{
+    "title": "Red-Teaming Reasoning Monitors by Compressing Hidden Scratchpads",
+    "abstract": "arXiv:2612.47859v1 Announce Type: new  Abstract: One of the most promising defenses against misaligned AI systems is to detect when they misbehave by monitoring their reasoning. Evaluating the robustness of reasoning monitors requires eliciting AI models to perform covert, misaligned actions that can be used to stress-test monitors. Thus far, existing methods (e.g., prompt optimization, finetuning) largely fail at eliciting successful evasion at a level greater than plain prompting. In this paper, we study the landscape of unmonitorability elicitations. We propose Scratchpad Compression, an RL-based method that achieves substantially higher successful evasion scores than all other elicitations we test, allowing for more effective red-teaming of misbehavior monitors.",
+    "link": "https://arxiv.org/abs/2612.47859",
+    "context": "Title: Red-Teaming Reasoning Monitors by Compressing Hidden Scratchpads\nAbstract: arXiv:2612.47859v1 Announce Type: new  Abstract: One of the most promising defenses against misaligned AI systems is to detect when they misbehave by monitoring their reasoning. Evaluating the robustness of reasoning monitors requires eliciting AI models to perform covert, misaligned actions that can be used to stress-test monitors. Thus far, existing methods (e.g., prompt optimization, finetuning) largely fail at eliciting successful evasion at a level greater than plain prompting. In this paper, we study the landscape of unmonitorability elicitations. We propose Scratchpad Compression, an RL-based method that achieves substantially higher successful evasion scores than all other elicitations we test, allowing for more effective red-teaming of misbehavior monitors.",
+    "path": "papers/26/12/2612.47859.json",
+    "total_tokens": 881,
+    "translated_title": "通过压缩隐藏思维草稿对推理监控器进行红队测试",
+    "translated_abstract": "对抗错位AI系统最有前景的防御手段之一是通过监控其推理过程来检测不当行为。评估推理监控器的鲁棒性需要诱导AI模型执行隐蔽的、错位的行为，以便对监控器进行压力测试。迄今为止，现有方法（如提示优化、微调）在很大程度上未能诱导出超越普通提示水平的成功规避行为。在本文中，我们研究了不可监控性诱导方法的整体图景。我们提出了“草稿压缩”，这是一种基于强化学习的方法，相比我们测试的所有其他诱导方法，该方法实现了显著更高的成功规避分数，从而能够对不当行为监控器进行更有效的红队测试。",
+    "tldr": "本文提出一种基于强化学习的“草稿压缩”方法，能显著提升诱导AI模型规避推理监控的成功率，为不当行为监控器提供了更有效的红队测试手段。",
+    "en_tdlr": "This paper proposes Scratchpad Compression, an RL-based method that achieves substantially higher successful evasion scores than all other elicitation methods, enabling more effective red-teaming of AI misbehavior monitors."
+}

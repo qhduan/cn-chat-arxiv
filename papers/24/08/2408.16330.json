@@ -1,0 +1,12 @@
+{
+    "title": "Sensitivity Analysis for Dynamic Discrete Choice Models",
+    "abstract": "arXiv:2408.16330v2 Announce Type: replace  Abstract: In dynamic discrete choice models, some parameters, such as the discount factor, are fixed instead of being estimated. This paper proposes two sensitivity analysis procedures for dynamic discrete choice models with respect to the fixed parameters. First, I develop a local sensitivity measure that estimates the change in the target parameter for a unit change in the fixed parameter. This measure is fast to compute because it does not require model re-estimation. Second, I propose a global sensitivity analysis procedure that uses model primitives to study the relationship between target parameters and fixed parameters. I show how to apply the sensitivity analysis procedures of this paper through two empirical applications.",
+    "link": "https://arxiv.org/abs/2408.16330",
+    "context": "Title: Sensitivity Analysis for Dynamic Discrete Choice Models\nAbstract: arXiv:2408.16330v2 Announce Type: replace  Abstract: In dynamic discrete choice models, some parameters, such as the discount factor, are fixed instead of being estimated. This paper proposes two sensitivity analysis procedures for dynamic discrete choice models with respect to the fixed parameters. First, I develop a local sensitivity measure that estimates the change in the target parameter for a unit change in the fixed parameter. This measure is fast to compute because it does not require model re-estimation. Second, I propose a global sensitivity analysis procedure that uses model primitives to study the relationship between target parameters and fixed parameters. I show how to apply the sensitivity analysis procedures of this paper through two empirical applications.",
+    "path": "papers/24/08/2408.16330.json",
+    "total_tokens": 888,
+    "translated_title": "动态离散选择模型的敏感性分析",
+    "translated_abstract": "在动态离散选择模型中，某些参数（如贴现因子）是固定设定的，而非通过估计得到。本文针对动态离散选择模型中的固定参数，提出了两种敏感性分析程序。首先，我开发了一种局部敏感性度量方法，用于估计固定参数发生单位变化时目标参数的变化量。由于该方法无需重新估计模型，因此计算速度很快。其次，我提出了一种全局敏感性分析程序，该程序利用模型基本要素来研究目标参数与固定参数之间的关系。我通过两个实证应用展示了如何应用本文提出的敏感性分析程序。",
+    "tldr": "本文提出了针对动态离散选择模型中固定参数（如贴现因子）的局部和全局两种敏感性分析程序，其中局部度量无需重新估计模型即可快速计算固定参数变化对目标参数的影响。",
+    "en_tdlr": "This paper proposes local and global sensitivity analysis procedures for dynamic discrete choice models with respect to fixed parameters such as the discount factor, where the local sensitivity measure can be computed quickly without model re-estimation."
+}

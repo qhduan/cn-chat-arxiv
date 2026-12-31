@@ -1,0 +1,12 @@
+{
+    "title": "When to Check in Batched pass@k",
+    "abstract": "arXiv:2612.48406v1 Announce Type: new  Abstract: Stopping hides what other batch schedules would cost. For exchangeable grade-cost pairs, we estimate a fixed schedule's expected bill with minimum variance among estimators unbiased for every such law under the given logging design. On iid problems with costs bounded above and away from zero, learning from paid batches matches the leading hard-budget mean squared error of the cheapest fixed schedule using the same pass estimator. At unit cost, both the learner and balanced schedules attain the minimax limit against interleaved sampling. A synthetic example shows why a smaller variance need not improve the choice of a schedule.",
+    "link": "https://arxiv.org/abs/2612.48406",
+    "context": "Title: When to Check in Batched pass@k\nAbstract: arXiv:2612.48406v1 Announce Type: new  Abstract: Stopping hides what other batch schedules would cost. For exchangeable grade-cost pairs, we estimate a fixed schedule's expected bill with minimum variance among estimators unbiased for every such law under the given logging design. On iid problems with costs bounded above and away from zero, learning from paid batches matches the leading hard-budget mean squared error of the cheapest fixed schedule using the same pass estimator. At unit cost, both the learner and balanced schedules attain the minimax limit against interleaved sampling. A synthetic example shows why a smaller variance need not improve the choice of a schedule.",
+    "path": "papers/26/12/2612.48406.json",
+    "total_tokens": 1362,
+    "translated_title": "批式 pass@k 评估中何时进行检查",
+    "translated_abstract": "停止规则掩盖了其他批处理调度方案本可能花费的成本。对于可交换的成绩-成本对，我们在给定日志记录设计下，从对所有此类分布均无偏的估计量中，以最小方差估计固定调度的期望费用。在成本有上界且远离零的独立同分布问题上，从已付费批次中学习的方法，在使用相同 pass 估计量时，能够匹配最便宜固定调度的主要硬预算均方误差。在单位成本下，学习器和平衡调度相对于交错采样均可达到极小极大极限。一个合成示例说明了为什么方差更小未必能改进调度方案的选择。",
+    "tldr": "本文为批式 pass@k 评估中固定停止调度的期望成本构造了最小方差无偏估计量，证明从已付费批次学习可匹配最便宜固定调度的主要硬预算均方误差（单位成本下达到对交错采样的极小极大极限），并通过合成示例指出更小的方差并不必然带来更优的调度选择。",
+    "en_tdlr": "This paper derives minimum-variance unbiased estimators for the expected cost of a fixed stopping schedule in batched pass@k evaluation, proves that learning from paid batches matches the leading hard-budget MSE of the cheapest fixed schedule (attaining the minimax limit at unit cost), and shows via a synthetic example that smaller variance need not improve schedule choice."
+}

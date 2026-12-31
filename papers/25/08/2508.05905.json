@@ -1,0 +1,12 @@
+{
+    "title": "The Fourth State: Signed-Zero Ternary for Stable LLM Quantization (and More)",
+    "abstract": "arXiv:2508.05905v2 Announce Type: replace  Abstract: Quantization is usually regarded as a means to trade quality of performance for reduced compute requirements, i.e., as a suboptimal approximation. However, if examined in terms of a fixed overall resource budget, a very different perspective arises. We introduce Signed-Zero Ternary (SZT), a 2-bit quantization that deterministically provides gradient information with no forward-path penalty. Our analysis provides evidence that it may improve information density compared to non-quantized alternatives.",
+    "link": "https://arxiv.org/abs/2508.05905",
+    "context": "Title: The Fourth State: Signed-Zero Ternary for Stable LLM Quantization (and More)\nAbstract: arXiv:2508.05905v2 Announce Type: replace  Abstract: Quantization is usually regarded as a means to trade quality of performance for reduced compute requirements, i.e., as a suboptimal approximation. However, if examined in terms of a fixed overall resource budget, a very different perspective arises. We introduce Signed-Zero Ternary (SZT), a 2-bit quantization that deterministically provides gradient information with no forward-path penalty. Our analysis provides evidence that it may improve information density compared to non-quantized alternatives.",
+    "path": "papers/25/08/2508.05905.json",
+    "total_tokens": 525,
+    "translated_title": "第四种状态：用于稳定LLM量化的带符号零三值量化（及更多）",
+    "translated_abstract": "量化通常被视为以牺牲性能质量来换取更低计算需求的手段，即作为一种次优近似。然而，如果从固定的总体资源预算角度来审视，则会出现一种截然不同的视角。我们提出了带符号零三值量化（Signed-Zero Ternary，SZT），这是一种2比特量化方法，能够确定性地提供梯度信息，且在前向传播路径上没有任何性能损失。我们的分析提供了证据表明，与未量化的替代方案相比，该方法可能改善信息密度。",
+    "tldr": "提出带符号零三值量化（SZT）这一2比特量化方法，可在前向传播无性能损失的情况下确定性地提供梯度信息，并可能比未量化方案具有更高的信息密度。",
+    "en_tdlr": "Introduces Signed-Zero Ternary (SZT), a 2-bit quantization method that deterministically provides gradient information with no forward-path penalty, potentially achieving higher information density than non-quantized alternatives."
+}

@@ -1,0 +1,12 @@
+{
+    "title": "Swing options under waiting constraints",
+    "abstract": "arXiv:2612.48194v1 Announce Type: new  Abstract: This paper concerns the theoretical and numerical investigation of swing options with waiting time constraints that depend on exercise decisions. We first establish the existence of an optimal exercise strategy under a Markovian jump-diffusion state process. We then characterise the option value through a coupled partial integro-differential equation and quasi-variational inequality (PIDE--QVI), and prove the existence and the comparison principle of the viscosity solution. Finally, a numerical valuation approach based on the dynamic Chebyshev method is developed, and numerical experiments illustrate how waiting time constraints can shape optimal exercise decisions.",
+    "link": "https://arxiv.org/abs/2612.48194",
+    "context": "Title: Swing options under waiting constraints\nAbstract: arXiv:2612.48194v1 Announce Type: new  Abstract: This paper concerns the theoretical and numerical investigation of swing options with waiting time constraints that depend on exercise decisions. We first establish the existence of an optimal exercise strategy under a Markovian jump-diffusion state process. We then characterise the option value through a coupled partial integro-differential equation and quasi-variational inequality (PIDE--QVI), and prove the existence and the comparison principle of the viscosity solution. Finally, a numerical valuation approach based on the dynamic Chebyshev method is developed, and numerical experiments illustrate how waiting time constraints can shape optimal exercise decisions.",
+    "path": "papers/26/12/2612.48194.json",
+    "total_tokens": 939,
+    "translated_title": "具有等待约束的摇摆期权",
+    "translated_abstract": "本文对具有依赖于行权决策的等待时间约束的摇摆期权进行了理论与数值研究。我们首先在马尔可夫跳跃扩散状态过程下证明了最优行权策略的存在性。随后，我们通过耦合的偏积分微分方程与拟变分不等式系统（PIDE-QVI）来刻画期权价值，并证明了粘性解的存在性及比较原理。最后，我们开发了一种基于动态切比雪夫方法的数值定价方法，数值实验展示了等待时间约束如何影响最优行权决策。",
+    "tldr": "本文针对具有依赖行权决策的等待时间约束的摇摆期权，建立了完整的理论框架并证明最优行权策略的存在性，通过PIDE-QVI系统刻画期权价值并证明粘性解的性质，同时开发了基于动态切比雪夫方法的高效数值定价算法。",
+    "en_tdlr": "This paper establishes a complete theoretical framework for swing options with exercise-dependent waiting time constraints, proving the existence of optimal exercise strategies and characterizing the option value through a coupled PIDE-QVI system with viscosity solution results, while developing an efficient numerical valuation method based on the dynamic Chebyshev approach."
+}

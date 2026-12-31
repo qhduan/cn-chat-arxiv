@@ -1,0 +1,12 @@
+{
+    "title": "Causal Mask in One Neuron",
+    "abstract": "arXiv:2612.47381v1 Announce Type: new  Abstract: Removing the causal mask from a pre-trained language model can sharply increase next-token loss even though the last position already sees the entire prefix. We find that much of this increase can be reversed by letting one arbitrarily chosen interior token attend only to itself in every layer, or even by editing a single feedforward neuron at that position. We can identify this neuron and determine its activation value using only single-token inputs. Setting the neuron to this fixed value at the same position recovers a median of over 85% of the excess loss across 14 pre-trained models without an added BOS token while attention remains fully bidirectional.",
+    "link": "https://arxiv.org/abs/2612.47381",
+    "context": "Title: Causal Mask in One Neuron\nAbstract: arXiv:2612.47381v1 Announce Type: new  Abstract: Removing the causal mask from a pre-trained language model can sharply increase next-token loss even though the last position already sees the entire prefix. We find that much of this increase can be reversed by letting one arbitrarily chosen interior token attend only to itself in every layer, or even by editing a single feedforward neuron at that position. We can identify this neuron and determine its activation value using only single-token inputs. Setting the neuron to this fixed value at the same position recovers a median of over 85% of the excess loss across 14 pre-trained models without an added BOS token while attention remains fully bidirectional.",
+    "path": "papers/26/12/2612.47381.json",
+    "total_tokens": 954,
+    "translated_title": "单个神经元中的因果掩码",
+    "translated_abstract": "从预训练语言模型中移除因果掩码会急剧增加下一个词预测的损失，尽管最后一个位置已经能够看到整个前缀。我们发现，让任意选定的一个内部词元在每一层中只关注自身，甚至只需编辑该位置的单个前馈神经元，就能逆转大部分这种损失增加。我们可以仅使用单词元输入来识别这个神经元并确定其激活值。在保持注意力完全双向且不添加BOS词元的情况下，将该神经元在同一位置设置为此固定值，可以在14个预训练模型中恢复中位数超过85%的超额损失。",
+    "tldr": "移除因果掩码导致的损失激增，仅需编辑该位置的单个前馈神经元即可恢复超过85%，同时注意力保持完全双向。",
+    "en_tdlr": "The loss spike from removing the causal mask can be largely reversed by editing a single feedforward neuron, recovering over 85% of the excess loss while attention remains fully bidirectional."
+}

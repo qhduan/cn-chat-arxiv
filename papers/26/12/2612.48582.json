@@ -1,0 +1,13 @@
+{
+    "title": "RoboDB: Retrieval-Augmented Robot In-Context Learning from Internet Demonstrations",
+    "abstract": "arXiv:2612.48582v1 Announce Type: cross  Abstract: Frontier models such as GPT-6 Astra and Claude Opus 5.6 have shown strong robotics capabilities, controlling real robots directly without robot-specific training. While they already perform well on simple tasks, recent work shows that on more complex tasks they benefit from in-context learning with demonstrations of the same task, collected beforehand on the same robot in the same scene. In this paper, we show that robots can instead benefit from experience retrieved from internet-scale robot data, an approach we call Robot RAG. Specifically, we build RoboDB, a database that cleans and indexes robot episodes from more than 11K datasets on Hugging Face. At execution time, a robot-use agent (RUA) queries RoboDB with its task instruction and a photo of its scene, and selects the useful ones among the retrieved episodes, which were recorded on other robots. It then reasons about how this experience carries over to its own scene before it a",
+    "link": "https://arxiv.org/abs/2612.48582",
+    "context": "Title: RoboDB: Retrieval-Augmented Robot In-Context Learning from Internet Demonstrations\nAbstract: arXiv:2612.48582v1 Announce Type: cross  Abstract: Frontier models such as GPT-6 Astra and Claude Opus 5.6 have shown strong robotics capabilities, controlling real robots directly without robot-specific training. While they already perform well on simple tasks, recent work shows that on more complex tasks they benefit from in-context learning with demonstrations of the same task, collected beforehand on the same robot in the same scene. In this paper, we show that robots can instead benefit from experience retrieved from internet-scale robot data, an approach we call Robot RAG. Specifically, we build RoboDB, a database that cleans and indexes robot episodes from more than 11K datasets on Hugging Face. At execution time, a robot-use agent (RUA) queries RoboDB with its task instruction and a photo of its scene, and selects the useful ones among the retrieved episodes, which were recorded on other robots. It then reasons about how this experience carries over to its own scene before it a",
+    "path": "papers/26/12/2612.48582.json",
+    "total_tokens": 1325,
+    "translated_title": "RoboDB：基于互联网演示数据的检索增强机器人上下文学习",
+    "pending": [
+        "translated_abstract",
+        "tldr"
+    ]
+}

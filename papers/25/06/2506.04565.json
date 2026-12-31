@@ -1,0 +1,12 @@
+{
+    "title": "From Standalone LLMs to Integrated Intelligence: A Survey of Compound Al Systems",
+    "abstract": "arXiv:2506.04565v3 Announce Type: replace-cross  Abstract: A growing share of state-of-the-art AI results comes not from a single model but from compound AI systems (CAIS): large language models working with retrievers, tools, perception modules, and control logic. The research behind them is scattered across separate communities. This survey brings it together along four axes: retrieval-augmented generation, LLM agents, multimodal LLMs, and orchestration. It compares the design choices within each axis and shows how errors, cost, latency, and security risks travel between them. It also covers evaluation practice and guidance on when a single model is still enough.",
+    "link": "https://arxiv.org/abs/2506.04565",
+    "context": "Title: From Standalone LLMs to Integrated Intelligence: A Survey of Compound Al Systems\nAbstract: arXiv:2506.04565v3 Announce Type: replace-cross  Abstract: A growing share of state-of-the-art AI results comes not from a single model but from compound AI systems (CAIS): large language models working with retrievers, tools, perception modules, and control logic. The research behind them is scattered across separate communities. This survey brings it together along four axes: retrieval-augmented generation, LLM agents, multimodal LLMs, and orchestration. It compares the design choices within each axis and shows how errors, cost, latency, and security risks travel between them. It also covers evaluation practice and guidance on when a single model is still enough.",
+    "path": "papers/25/06/2506.04565.json",
+    "total_tokens": 1035,
+    "translated_title": "从独立大语言模型到集成智能：复合人工智能系统综述",
+    "translated_abstract": "越来越多的最先进人工智能成果并非来自单一模型，而是来自复合人工智能系统（CAIS）：大语言模型与检索器、工具、感知模块和控制逻辑协同工作。相关研究分散在各个独立的研究社区中。本综述从四个维度将这些研究汇聚在一起：检索增强生成、大语言模型智能体、多模态大语言模型和编排调度。它比较了每个维度内的设计选择，并展示了错误、成本、延迟和安全风险如何在这些维度之间传播。本综述还涵盖了评估实践，以及关于何时单一模型仍然足够使用的指导建议。",
+    "tldr": "该综述将分散于各研究社区的复合人工智能系统研究沿检索增强生成、大语言模型智能体、多模态大语言模型和编排调度四个维度进行系统梳理，比较了各维度内的设计选择，并揭示了错误、成本、延迟和安全风险在不同模块间的传播规律。",
+    "en_tdlr": "This survey consolidates scattered research on compound AI systems (CAIS) along four axes—retrieval-augmented generation, LLM agents, multimodal LLMs, and orchestration—comparing design choices within each and analyzing how errors, cost, latency, and security risks propagate across modules."
+}

@@ -1,0 +1,12 @@
+{
+    "title": "Limit laws for Beta-Bernoulli Multi-armed Bandits with Thompson Sampling",
+    "abstract": "arXiv:2612.47415v1 Announce Type: cross  Abstract: In this paper we investigate the asymptotic behaviour of the conditional error probability of Thompson sampling in stochastic multi-armed Bernoulli bandits with independent beta priors and a unique optimal arm and establish that the normalized conditional error probability converges in distribution if and only if the logarithmic jump distribution associated with each suboptimal arm is non-arithmetic. In the arithmetic case, we establish phase-dependent limiting distributions. We also show that the contributions of distinct suboptimal arms are independent in every subsequential limiting distribution.",
+    "link": "https://arxiv.org/abs/2612.47415",
+    "context": "Title: Limit laws for Beta-Bernoulli Multi-armed Bandits with Thompson Sampling\nAbstract: arXiv:2612.47415v1 Announce Type: cross  Abstract: In this paper we investigate the asymptotic behaviour of the conditional error probability of Thompson sampling in stochastic multi-armed Bernoulli bandits with independent beta priors and a unique optimal arm and establish that the normalized conditional error probability converges in distribution if and only if the logarithmic jump distribution associated with each suboptimal arm is non-arithmetic. In the arithmetic case, we establish phase-dependent limiting distributions. We also show that the contributions of distinct suboptimal arms are independent in every subsequential limiting distribution.",
+    "path": "papers/26/12/2612.47415.json",
+    "total_tokens": 919,
+    "translated_title": "基于汤普森采样的Beta-Bernoulli多臂赌博机的极限定律",
+    "translated_abstract": "本文研究了在具有独立Beta先验和唯一最优臂的随机多臂Bernoulli赌博机中，汤普森采样条件错误概率的渐近行为，并证明了规范化条件错误概率依分布收敛当且仅当与每个次优臂相关联的对数跳跃分布是非格点的。在格点情形下，我们建立了依赖相位的极限分布。我们还证明了在每一个子序列极限分布中，不同次优臂的贡献是相互独立的。",
+    "tldr": "本文证明了在具有独立Beta先验的多臂Bernoulli赌博机中，汤普森采样的规范化条件错误概率依分布收敛当且仅当次优臂的对数跳跃分布为非格点分布，且不同次优臂在极限分布中的贡献相互独立。",
+    "en_tdlr": "This paper establishes that the normalized conditional error probability of Thompson sampling in Beta-Bernoulli multi-armed bandits converges in distribution if and only if the logarithmic jump distributions of suboptimal arms are non-arithmetic, with distinct suboptimal arms contributing independently in all subsequential limiting distributions."
+}

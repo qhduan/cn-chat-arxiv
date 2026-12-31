@@ -1,0 +1,12 @@
+{
+    "title": "Context-Freeness of Lambek Grammars with Finite Atomic Assumptions",
+    "abstract": "arXiv:2612.48941v1 Announce Type: cross  Abstract: We prove that finitely many atomic assumptions \\({p_1,\\ldots,p_k\\seq q}\\), \\(k\\geq1\\), preserve the context-freeness of Lambek grammars, answering a question of Buszkowski. We allow recursive assumptions and also treat the calculus with brackets. To each cut-free derivation we assign a chordal graph. The distance between the endpoints of an antecedent fragment bounds the size of an interpolant for that fragment. This bound yields a binary reduction lemma and an effective translation into context-free grammars. Derivability in either calculus is \\(\\NP\\)-complete, whether the assumptions are part of the input or fixed in advance.",
+    "link": "https://arxiv.org/abs/2612.48941",
+    "context": "Title: Context-Freeness of Lambek Grammars with Finite Atomic Assumptions\nAbstract: arXiv:2612.48941v1 Announce Type: cross  Abstract: We prove that finitely many atomic assumptions \\({p_1,\\ldots,p_k\\seq q}\\), \\(k\\geq1\\), preserve the context-freeness of Lambek grammars, answering a question of Buszkowski. We allow recursive assumptions and also treat the calculus with brackets. To each cut-free derivation we assign a chordal graph. The distance between the endpoints of an antecedent fragment bounds the size of an interpolant for that fragment. This bound yields a binary reduction lemma and an effective translation into context-free grammars. Derivability in either calculus is \\(\\NP\\)-complete, whether the assumptions are part of the input or fixed in advance.",
+    "path": "papers/26/12/2612.48941.json",
+    "total_tokens": 1133,
+    "translated_title": "具有有限原子假设的兰贝克文法的上下文无关性",
+    "translated_abstract": "我们证明了有限多个原子假设 \\({p_1,\\ldots,p_k\\seq q}\\)（其中 \\(k\\geq1\\)）能够保持兰贝克文法的上下文无关性，从而回答了 Buszkowski 提出的一个问题。我们允许递归假设，并且还处理了带括号的演算。对于每一个无切割推导，我们为其指派一个弦图。前件片段的端点之间的距离为该片段的插值大小提供了上界。这一上界给出了一个二元归约引理，以及一种到上下文无关文法的有效翻译。无论假设是作为输入的一部分还是事先固定，这两种演算中的可推导性都是 NP-完全的。",
+    "tldr": "本文证明了有限多个原子假设能保持兰贝克文法的上下文无关性，回答了 Buszkowski 的问题，并通过弦图与插值大小上界构造出到上下文无关文法的有效翻译算法。",
+    "en_tdlr": "This paper proves that finitely many atomic assumptions preserve the context-freeness of Lambek grammars, answering Buszkowski's question, and provides an effective translation into context-free grammars via chordal graphs and bounds on interpolant size."
+}

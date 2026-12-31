@@ -1,0 +1,12 @@
+{
+    "title": "A new architecture of high-order deep neural networks that learn martingales",
+    "abstract": "arXiv:2505.03789v3 Announce Type: replace  Abstract: A new deep-learning neural network architecture based on high-order weak approximation algorithms for stochastic differential equations (SDEs) is proposed. The architecture enables the efficient learning of martingales by deep learning models. The behaviour of deep neural networks based on this architecture, when applied to the problem of pricing financial derivatives, is also examined. The core of this new architecture lies in the high-order weak approximation algorithms of the explicit Runge--Kutta type, wherein the approximation is realised solely through iterative compositions and linear combinations of vector fields of the target SDEs.",
+    "link": "https://arxiv.org/abs/2505.03789",
+    "context": "Title: A new architecture of high-order deep neural networks that learn martingales\nAbstract: arXiv:2505.03789v3 Announce Type: replace  Abstract: A new deep-learning neural network architecture based on high-order weak approximation algorithms for stochastic differential equations (SDEs) is proposed. The architecture enables the efficient learning of martingales by deep learning models. The behaviour of deep neural networks based on this architecture, when applied to the problem of pricing financial derivatives, is also examined. The core of this new architecture lies in the high-order weak approximation algorithms of the explicit Runge--Kutta type, wherein the approximation is realised solely through iterative compositions and linear combinations of vector fields of the target SDEs.",
+    "path": "papers/25/05/2505.03789.json",
+    "total_tokens": 857,
+    "translated_title": "一种能够学习鞅的高阶深度神经网络新架构",
+    "translated_abstract": "本文提出了一种基于随机微分方程（SDE）高阶弱逼近算法的新型深度学习神经网络架构。该架构使深度学习模型能够高效地学习鞅。文章还考察了基于该架构的深度神经网络在应用于金融衍生品定价问题时的表现。这一新架构的核心在于显式Runge-Kutta类型的高阶弱逼近算法，其中逼近过程仅通过目标SDE向量场的迭代复合与线性组合来实现。",
+    "tldr": "该论文提出了一种基于随机微分方程显式Runge-Kutta型高阶弱逼近算法的新型深度神经网络架构，可高效学习鞅并应用于金融衍生品定价问题。",
+    "en_tdlr": "This paper proposes a new deep neural network architecture based on explicit Runge-Kutta type high-order weak approximation algorithms for SDEs, enabling efficient learning of martingales with applications to financial derivative pricing."
+}
