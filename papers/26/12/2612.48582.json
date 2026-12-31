@@ -4,10 +4,9 @@
     "link": "https://arxiv.org/abs/2612.48582",
     "context": "Title: RoboDB: Retrieval-Augmented Robot In-Context Learning from Internet Demonstrations\nAbstract: arXiv:2612.48582v1 Announce Type: cross  Abstract: Frontier models such as GPT-6 Astra and Claude Opus 5.6 have shown strong robotics capabilities, controlling real robots directly without robot-specific training. While they already perform well on simple tasks, recent work shows that on more complex tasks they benefit from in-context learning with demonstrations of the same task, collected beforehand on the same robot in the same scene. In this paper, we show that robots can instead benefit from experience retrieved from internet-scale robot data, an approach we call Robot RAG. Specifically, we build RoboDB, a database that cleans and indexes robot episodes from more than 11K datasets on Hugging Face. At execution time, a robot-use agent (RUA) queries RoboDB with its task instruction and a photo of its scene, and selects the useful ones among the retrieved episodes, which were recorded on other robots. It then reasons about how this experience carries over to its own scene before it a",
     "path": "papers/26/12/2612.48582.json",
-    "total_tokens": 1325,
-    "translated_title": "RoboDB：基于互联网演示数据的检索增强机器人上下文学习",
-    "pending": [
-        "translated_abstract",
-        "tldr"
-    ]
+    "total_tokens": 1335,
+    "translated_title": "RoboDB：基于互联网演示的检索增强式机器人上下文学习",
+    "translated_abstract": "诸如GPT-6 Astra和Claude Opus 5.6等前沿模型已展现出强大的机器人能力，无需针对机器人的专门训练即可直接控制真实机器人。虽然这些模型在简单任务上已经表现良好，但最近的研究表明，在更复杂的任务上，它们可以通过上下文学习获益，即利用预先在同一机器人、同一场景中收集的相同任务的演示。在本文中，我们展示了机器人可以从互联网规模的机器人数据中检索经验而获益，我们将这种方法称为机器人RAG（Robot RAG）。具体而言，我们构建了RoboDB，这是一个对来自Hugging Face上超过11K个数据集的机器人轨迹进行清洗和索引的数据库。在执行任务时，机器人使用智能体（RUA）以任务指令和场景照片查询RoboDB，并从检索到的轨迹（这些轨迹是在其他机器人上录制的）中挑选出有用的部分。随后，它会推理这些经验如何迁移到自己的场景中，然后再执行动作。",
+    "tldr": "本文提出了Robot RAG方法并构建了RoboDB数据库，通过从互联网规模（超过11K数据集）的机器人数据中检索并筛选相关经验，使通用前沿模型无需针对性训练即可在复杂机器人任务上受益于其他机器人的演示。",
+    "en_tdlr": "This paper proposes Robot RAG with RoboDB, a database that cleans and indexes robot episodes from over 11K internet datasets, enabling frontier models to benefit from experience recorded on other robots by retrieving and selecting relevant demonstrations at execution time."
 }
