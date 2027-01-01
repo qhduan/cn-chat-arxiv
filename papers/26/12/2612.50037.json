@@ -1,0 +1,12 @@
+{
+    "title": "Optimal Performance Ratings under Ability Signaling",
+    "abstract": "arXiv:2612.50037v1 Announce Type: new  Abstract: A principal designs a performance rating to motivate effort from agents with career concerns and private information about their ability. The rating maps an agent's effort to a possibly stochastic signal. The market infers ability from the signal, and its belief determines the agent's future wage. More informative ratings motivate effort by making wages more responsive to it, but also reveal more about ability, reducing the wage premium needed to induce effort from low-ability agents. When effort costs are strictly convex, the optimal rating can resolve this trade-off through randomization: it overrates low-ability agents by partially pooling them with higher-ability agents.",
+    "link": "https://arxiv.org/abs/2612.50037",
+    "context": "Title: Optimal Performance Ratings under Ability Signaling\nAbstract: arXiv:2612.50037v1 Announce Type: new  Abstract: A principal designs a performance rating to motivate effort from agents with career concerns and private information about their ability. The rating maps an agent's effort to a possibly stochastic signal. The market infers ability from the signal, and its belief determines the agent's future wage. More informative ratings motivate effort by making wages more responsive to it, but also reveal more about ability, reducing the wage premium needed to induce effort from low-ability agents. When effort costs are strictly convex, the optimal rating can resolve this trade-off through randomization: it overrates low-ability agents by partially pooling them with higher-ability agents.",
+    "path": "papers/26/12/2612.50037.json",
+    "total_tokens": 1260,
+    "translated_title": "能力信号传递下的最优绩效评级",
+    "translated_abstract": "委托人设计一个绩效评级机制，以激励那些关心职业前景且对自身能力拥有私人信息的代理人付出努力。该评级将代理人的努力映射为一个可能是随机的信号。市场从该信号中推断代理人的能力，市场信念决定了代理人的未来工资。信息量更大的评级通过使工资对努力更加敏感来激励努力，但同时也会揭示更多关于能力的信息，从而降低诱使低能力代理人付出努力所需的工资溢价。当努力成本严格凸时，最优评级可以通过随机化来解决这一权衡：它通过将低能力代理人与更高能力的代理人部分混同，从而高估低能力代理人。",
+    "tldr": "本文证明，当努力成本严格凸时，最优绩效评级通过随机化将低能力代理人与高能力代理人部分混同（即高估低能力者），从而在激励努力与保护工资溢价之间实现最优权衡。",
+    "en_tdlr": "When effort costs are strictly convex, the optimal performance rating resolves the trade-off between incentivizing effort and revealing ability through randomization, partially pooling low-ability agents with higher-ability agents to overrate them."
+}

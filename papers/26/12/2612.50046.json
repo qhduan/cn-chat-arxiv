@@ -1,0 +1,11 @@
+{
+    "title": "Monotonicity in the Fair Allocation of Indivisible Goods",
+    "abstract": "arXiv:2612.50046v1 Announce Type: new  Abstract: In the allocation of indivisible goods, monotonicity notions govern how agents' utilities change when extra goods or agents are added. We show that any rule guaranteeing envy-freeness up to a fixed number of goods and Pareto optimality violates both resource- and population-monotonicity. On the other hand, we prove that a lexicographic refinement of the round-robin algorithm satisfies envy-freeness up to one good, possible Pareto optimality, and both monotonicity notions.",
+    "link": "https://arxiv.org/abs/2612.50046",
+    "context": "Title: Monotonicity in the Fair Allocation of Indivisible Goods\nAbstract: arXiv:2612.50046v1 Announce Type: new  Abstract: In the allocation of indivisible goods, monotonicity notions govern how agents' utilities change when extra goods or agents are added. We show that any rule guaranteeing envy-freeness up to a fixed number of goods and Pareto optimality violates both resource- and population-monotonicity. On the other hand, we prove that a lexicographic refinement of the round-robin algorithm satisfies envy-freeness up to one good, possible Pareto optimality, and both monotonicity notions.",
+    "path": "papers/26/12/2612.50046.json",
+    "total_tokens": 956,
+    "translated_title": "不可分割物品公平分配中的单调性",
+    "translated_abstract": "在不可分割物品的分配问题中，单调性概念刻画了当添加额外的物品或参与人时代理人效用的变化方式。我们证明，任何保证固定数量物品内无嫉妒性（envy-freeness up to a fixed number of goods）与帕累托最优性的分配规则，都必然同时违反资源单调性和人口单调性。另一方面，我们证明轮转算法的一个字典序精化版本能够同时满足至多一件物品的无嫉妒性（EF1）、可能帕累托最优性以及这两种单调性。",
+    "tldr": "本文证明任何同时保证固定数量物品内无嫉妒性与帕累托最优性的分配规则必然违反资源和人口单调性，并提出轮转算法的字典序精化版本可同时满足EF1、可能帕累托最优性和这两种单调性。"
+}

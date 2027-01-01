@@ -1,0 +1,12 @@
+{
+    "title": "The Sample Complexity of Private PAC Learning",
+    "abstract": "arXiv:2612.50950v1 Announce Type: new  Abstract: We propose stable radius a new combinatorial measure for hypothesis classes that exactly characterises the sample complexity of approximate differentially private PAC learning. This resolves an open question asked in several prior works including Nissim et al. (2026).",
+    "link": "https://arxiv.org/abs/2612.50950",
+    "context": "Title: The Sample Complexity of Private PAC Learning\nAbstract: arXiv:2612.50950v1 Announce Type: new  Abstract: We propose stable radius a new combinatorial measure for hypothesis classes that exactly characterises the sample complexity of approximate differentially private PAC learning. This resolves an open question asked in several prior works including Nissim et al. (2026).",
+    "path": "papers/26/12/2612.50950.json",
+    "total_tokens": 600,
+    "translated_title": "私有PAC学习的样本复杂度",
+    "translated_abstract": "我们提出了稳定半径，这是一种针对假设类的新组合度量方法，能够精确刻画近似差分隐私PAC学习的样本复杂度。这一结果解决了包括Nissim等人（2026）在内的多项先前工作中提出的开放性问题。",
+    "tldr": "论文提出“稳定半径”这一新的假设类组合度量，精确刻画了近似差分隐私PAC学习的样本复杂度，从而解决了此前多项研究中的开放性问题。",
+    "en_tdlr": "This paper proposes \"stable radius,\" a new combinatorial measure for hypothesis classes that exactly characterizes the sample complexity of approximate differentially private PAC learning, resolving an open question from several prior works."
+}

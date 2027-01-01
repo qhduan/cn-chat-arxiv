@@ -1,0 +1,12 @@
+{
+    "title": "Robust inference for dynamic causal analysis: A Bayesian approach to weak instruments in macroeconomics",
+    "abstract": "arXiv:2612.50964v1 Announce Type: new  Abstract: We develop Bayesian methods for inference on the dynamic effects of structural shocks identified with external instruments. Our approach relies on a prior that is agnostic about instrument strength, so that posterior uncertainty appropriately reflects weak identification, a common problem in macroeconomics. We show how to implement this approach in local projections and structural vector autoregressions.",
+    "link": "https://arxiv.org/abs/2612.50964",
+    "context": "Title: Robust inference for dynamic causal analysis: A Bayesian approach to weak instruments in macroeconomics\nAbstract: arXiv:2612.50964v1 Announce Type: new  Abstract: We develop Bayesian methods for inference on the dynamic effects of structural shocks identified with external instruments. Our approach relies on a prior that is agnostic about instrument strength, so that posterior uncertainty appropriately reflects weak identification, a common problem in macroeconomics. We show how to implement this approach in local projections and structural vector autoregressions.",
+    "path": "papers/26/12/2612.50964.json",
+    "total_tokens": 764,
+    "translated_title": "动态因果分析的稳健推断：宏观经济中弱工具变量的贝叶斯方法",
+    "translated_abstract": "我们开发了贝叶斯方法，用于对通过外部工具变量识别的结构性冲击的动态效应进行推断。我们的方法依赖于一个对工具变量强度不预设立场的先验分布，从而使后验不确定性能够恰当地反映弱识别问题——这是宏观经济学中的常见难题。我们展示了如何在局部投影模型和结构向量自回归（SVAR）模型中实施这一方法。",
+    "tldr": "提出了一种对工具变量强度保持中立的贝叶斯先验方法，使后验不确定性能够恰当反映弱识别问题，实现对外部工具变量识别的结构性冲击动态效应的稳健推断，并可在局部投影和SVAR模型中实施。",
+    "en_tdlr": "Proposes a Bayesian approach with a prior agnostic to instrument strength, so posterior uncertainty appropriately reflects weak identification, enabling robust inference on the dynamic effects of externally instrumented structural shocks in local projections and SVARs."
+}

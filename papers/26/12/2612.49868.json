@@ -1,0 +1,12 @@
+{
+    "title": "A $2$-closed permutation group with nonuniversal first-order invariant networks",
+    "abstract": "arXiv:2612.49868v1 Announce Type: new  Abstract: We give a counterexample to a conjecture of Maron--Fetaya--Segol--Lipman on the universality of certain neural networks. More precisely let $G\\cong S_6$ act on the $15$ unordered pairs of a six-element set. We show that this permutation group is $2$-closed, but every first-order $G$-invariant neural network, with arbitrary activation function, identifies the edge indicator vectors of a six-cycle and two disjoint triangle graphs. Since these vectors can be separated by a $G$-invariant cubic polynomial, we get that the latter cannot be approximated arbitrarily well by such neural networks.",
+    "link": "https://arxiv.org/abs/2612.49868",
+    "context": "Title: A $2$-closed permutation group with nonuniversal first-order invariant networks\nAbstract: arXiv:2612.49868v1 Announce Type: new  Abstract: We give a counterexample to a conjecture of Maron--Fetaya--Segol--Lipman on the universality of certain neural networks. More precisely let $G\\cong S_6$ act on the $15$ unordered pairs of a six-element set. We show that this permutation group is $2$-closed, but every first-order $G$-invariant neural network, with arbitrary activation function, identifies the edge indicator vectors of a six-cycle and two disjoint triangle graphs. Since these vectors can be separated by a $G$-invariant cubic polynomial, we get that the latter cannot be approximated arbitrarily well by such neural networks.",
+    "path": "papers/26/12/2612.49868.json",
+    "total_tokens": 1605,
+    "translated_title": "一个具有非普适一阶不变网络的 2-闭置换群",
+    "translated_abstract": "我们针对 Maron–Fetaya–Segol–Lipman 关于某类神经网络普适性的猜想给出了一个反例。更精确地说，令同构于 S₆ 的群 G 作用在六元集合的 15 个无序对上。我们证明该置换群是 2-闭的，但任何一阶 G-不变神经网络，无论采用何种激活函数，都会将六边形（6-循环图）与两个不相交三角形图的边指示向量视为相同。由于这些向量可以被一个 G-不变的三次多项式所区分，因此该多项式无法被此类神经网络任意精确地逼近。",
+    "tldr": "本文通过构造一个 2-闭的置换群（S₆ 作用于六元集的无序对）作为反例，推翻了 Maron 等人关于一阶 G-不变神经网络普适性的猜想：这类网络无论激活函数如何选取都无法区分六边形图与两个不相交三角形，而一个三次 G-不变多项式却能做到。",
+    "en_tdlr": "This paper disproves the Maron–Fetaya–Segol–Lipman universality conjecture by constructing a 2-closed permutation group (S₆ acting on the unordered pairs of a six-element set) for which first-order G-invariant neural networks, with any activation function, cannot distinguish a 6-cycle from two disjoint triangles, even though a cubic G-invariant polynomial can."
+}

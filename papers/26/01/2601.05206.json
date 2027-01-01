@@ -1,0 +1,12 @@
+{
+    "title": "Confidence and Organizations",
+    "abstract": "arXiv:2601.05206v2 Announce Type: replace  Abstract: Miscalibrated beliefs are widely viewed as detrimental to organizational decision-making. This article develops a theory of the level of employee confidence that organizations prefer when their interests conflict. I analyze the belief design probem, namely how an employee making delegated decisions is optimally induced to interpret private information. The ideal employee acts as if his disagreement with the organization did not depend on his information. A well-calibrated employee is optimal exactly when private information does not affect this disagreement. Overconfidence is optimal when the disagreement varies moderately and moves against he action the organization desires.",
+    "link": "https://arxiv.org/abs/2601.05206",
+    "context": "Title: Confidence and Organizations\nAbstract: arXiv:2601.05206v2 Announce Type: replace  Abstract: Miscalibrated beliefs are widely viewed as detrimental to organizational decision-making. This article develops a theory of the level of employee confidence that organizations prefer when their interests conflict. I analyze the belief design probem, namely how an employee making delegated decisions is optimally induced to interpret private information. The ideal employee acts as if his disagreement with the organization did not depend on his information. A well-calibrated employee is optimal exactly when private information does not affect this disagreement. Overconfidence is optimal when the disagreement varies moderately and moves against he action the organization desires.",
+    "path": "papers/26/01/2601.05206.json",
+    "total_tokens": 1022,
+    "translated_title": "信心与组织",
+    "translated_abstract": "校准失准的信念通常被认为不利于组织的决策。本文构建了一个关于当组织与员工利益冲突时，组织所偏好的员工信心水平的理论。我分析了信念设计问题，即如何最优地引导做出授权决策的员工去解读其私有信息。理想的员工在决策时表现得仿佛其与组织的分歧并不依赖于他所拥有的信息。恰好当私有信息不影响这种分歧时，拥有良好校准信念的员工是最优的。而当分歧变化适中且朝着与组织所期望行动相反的方向变动时，过度自信才是最优的。",
+    "tldr": "本文研究当组织与员工利益冲突时组织偏好的员工信心水平，发现只有当私有信息不影响员工与组织的分歧时良好校准的信念才最优，而当分歧随信息适度变化并逆向于组织期望行动时，过度自信反而对组织是最优的。",
+    "en_tdlr": "When organizational and employee interests conflict, well-calibrated employee beliefs are optimal only if private information does not affect the disagreement with the organization, while overconfidence becomes optimal when that disagreement varies moderately against the organization's desired action."
+}

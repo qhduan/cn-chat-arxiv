@@ -1,0 +1,12 @@
+{
+    "title": "Degressive Pricing: Theory and Evidence from China's Railways",
+    "abstract": "arXiv:2612.49602v1 Announce Type: new  Abstract: China's 1997 railway pricing rules prescribe degressive pricing. We show that this principle, together with scale consistency and fare boundedness, characterizes a family of power rules on lines with at least four stops. A trip's share of the full-route fare equals its cost share raised to a common exponent between zero and one. This single parameter summarizes degression in fare schedules. We analyze over two million published fares in China and find that degression is markedly weaker for high-speed second class than for conventional hard seats. Within service categories, sleepers consistently exhibit stronger degression than seats.",
+    "link": "https://arxiv.org/abs/2612.49602",
+    "context": "Title: Degressive Pricing: Theory and Evidence from China's Railways\nAbstract: arXiv:2612.49602v1 Announce Type: new  Abstract: China's 1997 railway pricing rules prescribe degressive pricing. We show that this principle, together with scale consistency and fare boundedness, characterizes a family of power rules on lines with at least four stops. A trip's share of the full-route fare equals its cost share raised to a common exponent between zero and one. This single parameter summarizes degression in fare schedules. We analyze over two million published fares in China and find that degression is markedly weaker for high-speed second class than for conventional hard seats. Within service categories, sleepers consistently exhibit stronger degression than seats.",
+    "path": "papers/26/12/2612.49602.json",
+    "total_tokens": 990,
+    "translated_title": "递减定价：来自中国铁路的理论与证据",
+    "translated_abstract": "中国1997年的铁路定价规则规定了递减定价（即里程越长、单位票价越低）。我们证明，这一原则与规模一致性和票价有界性相结合，在至少有四个停靠站的线路上刻画了一族幂法则：一次行程占全程票价的份额等于其成本份额的幂，幂指数介于零和一之间。这一单一参数概括了票价表中的递减程度。我们分析了中国的两百余万条公布票价，发现高速二等座的递减程度明显弱于普通硬座；在同一服务类别内部，卧铺始终表现出比坐席更强的递减。",
+    "tldr": "该论文用一个幂指数参数刻画了中国铁路的递减定价规则，并基于两百余万条实际票价数据发现，高速二等座的票价递减程度明显弱于普通硬座，且卧铺的递减程度始终强于坐席。",
+    "en_tdlr": "This paper characterizes China's degressive railway pricing with a single power-rule exponent and, using over two million published fares, finds markedly weaker degression for high-speed second class than for conventional hard seats, with sleepers consistently exhibiting stronger degression than seats."
+}
